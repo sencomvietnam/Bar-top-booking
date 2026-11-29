@@ -4,7 +4,7 @@ description: "Cocktail bar Sài Gòn nào ngon? STIR, The Enigma Mansion, Dot Ba
 keyword: "cocktail bar sài gòn"
 date: 2026-11-29
 updated: 2026-11-29
-cover: /img/bars/sg/181-the-enigma-mansion/01.webp
+cover: /img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Cocktail bar Sài Gòn với quầy bar và ánh đèn ấm"
 tags: [Sài Gòn, Cocktail bar, Quận 1]
 city: sg
@@ -23,7 +23,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Quầy bar STIR trên phố Lê Thánh Tôn, Quận 1](/img/bars/sg/180-stir/01.webp)
+![Quầy bar STIR trên phố Lê Thánh Tôn, Quận 1](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### The Enigma Mansion
 
@@ -31,7 +31,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Nội thất cổ điển tại The Enigma Mansion, Sài Gòn](/img/bars/sg/181-the-enigma-mansion/01.webp)
+![Nội thất cổ điển tại The Enigma Mansion, Sài Gòn](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### Dot Bar Drinkery & Kitchen
 

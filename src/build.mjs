@@ -1230,7 +1230,12 @@ sitemapPage(); pages.push({ path: 'so-do-web/', priority: '0.5' });
 if (KTV.length) { ktvListPage(); pages.push({ path: 'karaoke-ha-noi/', priority: '0.8' }); for (const k of KTV) { ktvPage(k); pages.push({ path: k.path, priority: '0.6', images: k.imageSeo || [] }); } }
 for (const b of BARS) { barPage(b); pages.push({ path: b.path, priority: '0.7', images: b.imageSeo || [] }); }
 blogIndex(); pages.push({ path: 'blog/', priority: '0.8' });
-POSTS.forEach((p, i) => { postPage(p, i); pages.push({ path: p.path, lastmod: p.updated, priority: '0.8' }); });
+const postImgs = p => { const seen = new Set(); const out = [];
+  const add = (src, alt) => { src = (src || '').replace(/^https?:\/\/[^/]+/, '').replace(new RegExp('^' + BASE.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), '/'); if (!/^\/img\/(bars|ktv)\//.test(src) || seen.has(src)) return; seen.add(src); out.push({ src, alt, title: alt, caption: alt }); };
+  add(p.cover, p.coverAlt);
+  for (const m of (p.html || '').matchAll(/<img[^>]*?src="([^"]+)"[^>]*?alt="([^"]*)"/g)) add(m[1], m[2].replace(/&amp;/g, '&').replace(/&quot;/g, '"'));
+  return out; };
+POSTS.forEach((p, i) => { postPage(p, i); pages.push({ path: p.path, lastmod: p.updated, priority: '0.8', images: postImgs(p) }); });
 badgePage(); pages.push({ path: 'huy-hieu/', priority: '0.3' });
 aboutPage(); pages.push({ path: 'gioi-thieu/', priority: '0.5' });
 editorPage();

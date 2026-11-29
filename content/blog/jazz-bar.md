@@ -4,7 +4,7 @@ description: "Jazz bar nào có nhạc sống? 10 quán jazz ở Hà Nội, Sài
 keyword: "jazz bar"
 date: 2026-11-20
 updated: 2026-11-20
-cover: /img/bars/hn/90-binh-minh-jazz-club/01.webp
+cover: /img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Ban nhạc jazz biểu diễn trong quán bar ánh đèn ấm"
 tags: [Jazz bar, Nhạc sống, Hà Nội, Sài Gòn]
 bars: [binh-minh-jazz-club, le-club-bar-sofitel-legend-metropole, bee-znees, tadioto, sax-n-art-jazz-club, the-rabbit-hole, snuffbox-speakeasy, rooftop-garden-bar-rex-hotel, the-1920-s-lounge, woody-classic-bar]
@@ -23,7 +23,7 @@ Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm. Xem thêm 
 - Nhạc: jazz sống mỗi tối
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sân khấu nhạc jazz tại Binh Minh Jazz Club, Hà Nội](/img/bars/hn/90-binh-minh-jazz-club/01.webp)
+![Sân khấu nhạc jazz tại Binh Minh Jazz Club, Hà Nội](/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### Le Club Bar – Sofitel Legend Metropole
 
@@ -31,7 +31,7 @@ Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm. Xem thêm 
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Le Club Bar trong khách sạn Sofitel Legend Metropole Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/01.webp)
+![Le Club Bar trong khách sạn Sofitel Legend Metropole Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### Bee'Znees
 
@@ -56,7 +56,7 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Ban nhạc jazz tại Sax n' Art Jazz Club, Sài Gòn](/img/bars/sg/190-sax-n-art-jazz-club/01.webp)
+![Ban nhạc jazz tại Sax n' Art Jazz Club, Sài Gòn](/img/bars/sg/190-sax-n-art-jazz-club/sax-n-art-jazz-club-jazz-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### The Rabbit Hole
 
@@ -86,7 +86,7 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
 - Giờ mở cửa: 18:30 – 01:30
 - Mức chi tham khảo: từ 300.000đ/người
 
-![The 1920's Lounge với nhạc jazz sống ở Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/01.webp)
+![The 1920's Lounge với nhạc jazz sống ở Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/the-1920-s-lounge-jazz-bar-da-nang-khong-gian-01-topchill.webp)
 
 ### Woody Classic Bar (Đà Lạt)
 

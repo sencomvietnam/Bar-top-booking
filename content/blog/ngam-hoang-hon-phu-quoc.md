@@ -4,7 +4,7 @@ description: "Ngắm hoàng hôn Phú Quốc ở đâu đẹp? 9 sky bar, beach 
 keyword: "ngắm hoàng hôn phú quốc"
 date: 2026-11-29
 updated: 2026-11-29
-cover: /img/bars/pq/145-sunset-sanato-beach-club/01.webp
+cover: /img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "Ngắm hoàng hôn Phú Quốc từ beach club bên bờ biển"
 tags: [Phú Quốc, Hoàng hôn, Beach club]
 city: pq
@@ -24,7 +24,7 @@ Xem thêm bài [bar Phú Quốc](/blog/bar-phu-quoc/) và [beach club Phú Quố
 - Giờ mở cửa: 17:00 – 00:00
 - Mức chi tham khảo: từ 450.000đ/người
 
-![INK 360 Rooftop Bar trên tầng 19 nhìn biển Bãi Trường](/img/bars/pq/142-ink-360-rooftop-bar/01.webp)
+![INK 360 Rooftop Bar trên tầng 19 nhìn biển Bãi Trường](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp)
 
 ### Chuồn Chuồn Bistro & Skybar
 
@@ -47,7 +47,7 @@ Xem thêm bài [bar Phú Quốc](/blog/bar-phu-quoc/) và [beach club Phú Quố
 
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Sunset Sanato Beach Club với tác phẩm điêu khắc trên bãi biển](/img/bars/pq/145-sunset-sanato-beach-club/01.webp)
+![Sunset Sanato Beach Club với tác phẩm điêu khắc trên bãi biển](/img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
 
 ### OCSEN Beach Bar & Club
 

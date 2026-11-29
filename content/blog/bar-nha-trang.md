@@ -4,7 +4,7 @@ description: "Bar Nha Trang nào đáng đi? 12 rooftop ngắm vịnh, beach clu
 keyword: "bar nha trang"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/nt/124-skylight-nha-trang/01.webp
+cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Bar Nha Trang trên cao nhìn ra vịnh về đêm"
 tags: [Nha Trang, Rooftop, Beach club]
 city: nt
@@ -31,7 +31,7 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 - Phù hợp: nhóm bạn, khách du lịch muốn ngắm toàn cảnh thành phố
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Skylight Nha Trang trên nóc khách sạn Premier Havana](/img/bars/nt/124-skylight-nha-trang/01.webp)
+![Skylight Nha Trang trên nóc khách sạn Premier Havana](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
 ### Altitude Rooftop Bar
 
@@ -46,7 +46,7 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Lunar Rooftop Bar & Grill trên tầng thượng Nha Trang Center](/img/bars/nt/134-lunar-rooftop-bar-grill/01.webp)
+![Lunar Rooftop Bar & Grill trên tầng thượng Nha Trang Center](/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
 ### Riviera Rooftop Bar & Restaurant
 
@@ -64,7 +64,7 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 - Phù hợp: cả du khách lẫn nhóm bạn
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Sailing Club Nha Trang trên bãi biển Trần Phú](/img/bars/nt/126-sailing-club-nha-trang/01.webp)
+![Sailing Club Nha Trang trên bãi biển Trần Phú](/img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-01-topchill.webp)
 
 ## Club quẩy đêm
 

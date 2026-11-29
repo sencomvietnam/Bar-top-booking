@@ -4,7 +4,7 @@ description: "Beer club là gì, khác bar thế nào? 8 beer club, quán bia c�
 keyword: "beer club"
 date: 2026-11-24
 updated: 2026-11-24
-cover: /img/bars/sg/221-district-k/01.webp
+cover: /img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "Beer club sôi động với sân khấu neon và đông khách"
 tags: [Beer club, Pub, Kinh nghiệm]
 bars: [district-k, inu-beer-club-va-lounge, knight-beer-club, century-pub-va-beer-garden, happy-bear-beer-bar, tiem-bia-nha-an, beer-zone-vinh-phu-41, thon-yang-ky]
@@ -32,7 +32,7 @@ Beer club hợp khi bạn **đi nhóm 6–15 người**, muốn nghe nhạc sôi
 - Giờ mở cửa: 16:00 – 02:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sân khấu neon tại District K, beer club Quận 1, Sài Gòn](/img/bars/sg/221-district-k/02.webp)
+![Sân khấu neon tại District K, beer club Quận 1, Sài Gòn](/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-03-topchill.webp)
 
 Xem thêm bài [club Sài Gòn](/blog/club-sai-gon/).
 
@@ -47,7 +47,7 @@ Cần Thơ là nơi beer club phát triển mạnh, tập trung ở phường C�
 - Giờ mở cửa: 16:00 – 01:00
 - Mức chi tham khảo: từ 600.000đ/người
 
-![INU Beer Club & Lounge trên đường Trần Phú, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/01.webp)
+![INU Beer Club & Lounge trên đường Trần Phú, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-01-topchill.webp)
 
 ### Knight Beer Club
 
@@ -71,7 +71,7 @@ Xem thêm bài [bar Cần Thơ](/blog/bar-can-tho/).
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Century Pub & Beer Garden trên đường Lê Lợi, Huế](/img/bars/hue/117-century-pub-beer-garden/01.webp)
+![Century Pub & Beer Garden trên đường Lê Lợi, Huế](/img/bars/hue/117-century-pub-beer-garden/century-pub-beer-garden-garden-bar-hue-khong-gian-01-topchill.webp)
 
 ### Happy Bear Beer Bar (Phú Quốc)
 

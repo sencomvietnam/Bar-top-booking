@@ -4,7 +4,7 @@ description: "Club Sài Gòn nào đáng đi? 9 club, lounge Quận 1, Quận 3:
 keyword: "club sài gòn"
 date: 2026-11-17
 updated: 2026-11-17
-cover: /img/bars/sg/220-cine-saigon/01.webp
+cover: /img/bars/sg/220-cine-saigon/cine-saigon-club-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "Club Sài Gòn với sân khấu ánh sáng và đám đông trên sàn nhảy"
 tags: [Sài Gòn, Club, Quận 1]
 city: sg
@@ -31,7 +31,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 - Nhạc: Vinahouse
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Sân khấu và ánh sáng tại Canalis Club, Sài Gòn](/img/bars/sg/214-canalis-club/01.webp)
+![Sân khấu và ánh sáng tại Canalis Club, Sài Gòn](/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-02-topchill.webp)
 
 ### CINÉ Saigon
 
@@ -40,7 +40,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 - Giờ mở cửa: 21:00 – 03:00
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Đám đông và hiệu ứng khói tại CINÉ Saigon](/img/bars/sg/220-cine-saigon/02.webp)
+![Đám đông và hiệu ứng khói tại CINÉ Saigon](/img/bars/sg/220-cine-saigon/cine-saigon-club-sai-gon-khong-gian-03-topchill.webp)
 
 ### D-Rave Club SGN
 
@@ -57,7 +57,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 - Giờ mở cửa: 21:00 – 03:00
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Không gian công nghiệp và DJ tại Khu 13 Sài Gòn](/img/bars/sg/215-khu-13-sai-gon/01.webp)
+![Không gian công nghiệp và DJ tại Khu 13 Sài Gòn](/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-02-topchill.webp)
 
 ### Weeknd SGN
 
@@ -83,7 +83,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 - Dress code: trang phục dự tiệc, nam không mang dép lê
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Ánh đèn và quả cầu disco tại Fetti Social Club](/img/bars/sg/219-fetti-social-club/01.webp)
+![Ánh đèn và quả cầu disco tại Fetti Social Club](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp)
 
 ### District K
 
@@ -92,7 +92,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 - Giờ mở cửa: 16:00 – 02:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sân khấu neon tại District K, Sài Gòn](/img/bars/sg/221-district-k/01.webp)
+![Sân khấu neon tại District K, Sài Gòn](/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-02-topchill.webp)
 
 ### Apocalypse Now
 

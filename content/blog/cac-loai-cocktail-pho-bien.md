@@ -4,7 +4,7 @@ description: "Các loại cocktail phổ biến: Mojito, Margarita, Old Fashione
 keyword: "các loại cocktail"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/hn/80-ne-cocktail-bar/01.webp
+cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Bartender pha chế cocktail tại Nê Cocktail Bar, Hà Nội"
 tags: [Đồ uống, Cocktail]
 bars: [ne-cocktail-bar, gallery-bespoke-cocktail-bar, the-haflington, hybrid-nha-trang, stir, snuffbox-speakeasy]

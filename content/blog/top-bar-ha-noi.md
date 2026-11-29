@@ -4,7 +4,7 @@ description: "Top bar Hà Nội: APLUS HANOI, 1900 Le Théâtre, Hero Club, Trac
 keyword: "top bar hà nội"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/hn/19-aplus-hanoi/01.webp
+cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Top bar Hà Nội: sàn nhảy APLUS HANOI về đêm"
 tags: [Hà Nội, Club, Top bar]
 city: hn
@@ -38,7 +38,7 @@ Mức chi là giá tham khảo cho 2–3 đồ uống, giá thực tế tuỳ đ
 - Mức chi tham khảo: từ 300.000đ/người
 - **Ưu đãi qua TopChill:** giảm 5% bill, đến trong khung 19:00–21:00 giảm thêm 5%
 
-![Sàn nhảy APLUS HANOI, 78 Yên Phụ, Ba Đình](/img/bars/hn/19-aplus-hanoi/02.webp)
+![Sàn nhảy APLUS HANOI, 78 Yên Phụ, Ba Đình](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-03-topchill.webp)
 
 APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổng đài sẽ nhận ưu đãi trên. Đây cũng là lý do APLUS đứng đầu danh sách.
 
@@ -51,7 +51,7 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 - Mức chi tham khảo: từ 600.000đ/người
 - Lưu ý: khách cần đủ 18 tuổi và mang theo giấy tờ tùy thân
 
-![1900 Le Théâtre trên phố Tạ Hiện, Hoàn Kiếm](/img/bars/hn/92-1900-le-theatre/01.webp)
+![1900 Le Théâtre trên phố Tạ Hiện, Hoàn Kiếm](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp)
 
 ## 3. Hero Club
 
@@ -61,7 +61,7 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 - Phù hợp: ai thích không khí club gần gũi, cá tính
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Hero Club trên phố Yên Phụ, Ba Đình](/img/bars/hn/93-hero-club/01.webp)
+![Hero Club trên phố Yên Phụ, Ba Đình](/img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-02-topchill.webp)
 
 ## 4. Track 42
 

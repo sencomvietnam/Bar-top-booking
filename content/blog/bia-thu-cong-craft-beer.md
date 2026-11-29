@@ -4,7 +4,7 @@ description: "Bia thủ công (craft beer) là gì? Phân biệt IPA, pale ale, 
 keyword: "bia thủ công"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/hn/95-turtle-lake-brewing-company/01.webp
+cover: /img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Bia thủ công IPA của Turtle Lake Brewing Company, Hà Nội"
 tags: [Đồ uống, Bia thủ công]
 bars: [standing-bar, turtle-lake-brewing-company, heart-of-darkness-craft-brewery, imperial-craft-bia-brewpub, louisiane-brewhouse, happy-bear-beer-bar, t-pub-craft-beer-station]

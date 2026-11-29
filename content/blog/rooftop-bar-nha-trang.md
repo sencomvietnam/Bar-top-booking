@@ -4,7 +4,7 @@ description: "Rooftop bar Nha Trang nào view đẹp? Skylight tầng 43–45, A
 keyword: "rooftop bar nha trang"
 date: 2026-11-29
 updated: 2026-11-29
-cover: /img/bars/nt/124-skylight-nha-trang/01.webp
+cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Nha Trang trên cao nhìn ra vịnh và đường Trần Phú về đêm"
 tags: [Nha Trang, Rooftop, Sky bar]
 city: nt
@@ -24,7 +24,7 @@ Xem thêm [rooftop bar Nha Trang](/rooftop-bar-nha-trang/) và bài [bar Nha Tra
 - Giờ mở cửa: 17:30 – 01:00
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Skylight Nha Trang trên tầng 45 nhìn toàn cảnh phố biển](/img/bars/nt/124-skylight-nha-trang/01.webp)
+![Skylight Nha Trang trên tầng 45 nhìn toàn cảnh phố biển](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
 ### Lunar Rooftop Bar & Grill
 
@@ -41,7 +41,7 @@ Xem thêm [rooftop bar Nha Trang](/rooftop-bar-nha-trang/) và bài [bar Nha Tra
 - Giờ mở cửa: 17:00 – 00:00
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Altitude Rooftop Bar trên tầng 28 Sheraton Nha Trang](/img/bars/nt/125-altitude-rooftop-bar/01.webp)
+![Altitude Rooftop Bar trên tầng 28 Sheraton Nha Trang](/img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
 ### Riviera Rooftop Bar & Restaurant
 

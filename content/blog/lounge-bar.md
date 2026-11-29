@@ -4,7 +4,7 @@ description: "Lounge bar là gì, khác bar và club thế nào? 12 lounge từ 
 keyword: "lounge bar"
 date: 2026-11-25
 updated: 2026-11-25
-cover: /img/bars/sg/178-blank-lounge/01.webp
+cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Lounge bar trên cao nhìn toàn cảnh thành phố về đêm"
 tags: [Lounge, Hà Nội, Sài Gòn]
 bars: [blank-lounge, 2-lam-son, fetti-social-club, the-summit-pan-pacific-hanoi, tadioto, maxx-bar-va-lounge, pavo-cuisine-va-mixology, mode-dj-lounge, vita-club, imperial-dragon-lounge, u-s-bar-the-art-of-mixology, envy-lounge-bar]
@@ -29,7 +29,7 @@ author: "Ban biên tập TopChill"
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Blank Lounge trên tầng 75 Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/01.webp)
+![Blank Lounge trên tầng 75 Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp)
 
 ### 2 Lam Son (Park Hyatt Saigon)
 
@@ -52,7 +52,7 @@ author: "Ban biên tập TopChill"
 
 - Mức chi tham khảo: từ 450.000đ/người
 
-![The Summit trên tầng 20 Pan Pacific Hanoi nhìn ra Hồ Tây](/img/bars/hn/78-the-summit-pan-pacific-hanoi/01.webp)
+![The Summit trên tầng 20 Pan Pacific Hanoi nhìn ra Hồ Tây](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-01-topchill.webp)
 
 ### Tadioto
 
@@ -75,7 +75,7 @@ author: "Ban biên tập TopChill"
 - Giờ mở cửa: 17:00 – 03:00
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Quầy bar 360 độ tại Pavo Cuisine & Mixology, Đà Nẵng](/img/bars/dn/70-pavo-cuisine-mixology/01.webp)
+![Quầy bar 360 độ tại Pavo Cuisine & Mixology, Đà Nẵng](/img/bars/dn/70-pavo-cuisine-mixology/pavo-cuisine-mixology-lounge-da-nang-khong-gian-01-topchill.webp)
 
 ### Mode DJ Lounge (Cần Thơ)
 

@@ -4,7 +4,7 @@ description: "Bar Bình Dương nào đáng đi? 8 lounge, pub, cocktail bar ở
 keyword: "bar bình dương"
 date: 2026-11-15
 updated: 2026-11-15
-cover: /img/bars/bd/21-vita-club/01.webp
+cover: /img/bars/bd/21-vita-club/vita-club-lounge-binh-duong-khong-gian-01-topchill.webp
 coverAlt: "Lounge ở trung tâm Thủ Dầu Một, Bình Dương về đêm"
 tags: [Bình Dương, Lounge, Pub]
 city: bd
@@ -30,7 +30,7 @@ Xem toàn bộ danh sách tại trang [bar Bình Dương](/bar-binh-duong/) và 
 - Phù hợp: nhóm bạn muốn đi chơi đêm có âm nhạc sôi động
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Vita Club trên tầng 4 Becamex Tower, Thủ Dầu Một](/img/bars/bd/21-vita-club/01.webp)
+![Vita Club trên tầng 4 Becamex Tower, Thủ Dầu Một](/img/bars/bd/21-vita-club/vita-club-lounge-binh-duong-khong-gian-01-topchill.webp)
 
 ### Imperial Dragon Lounge
 
@@ -50,7 +50,7 @@ Xem thêm các [lounge Bình Dương](/lounge-binh-duong/).
 - Giờ mở cửa: 17:00 – 01:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Bee Beer Cocktail ở phường Hòa Phú, Thủ Dầu Một](/img/bars/bd/23-bee-beer-cocktail/01.webp)
+![Bee Beer Cocktail ở phường Hòa Phú, Thủ Dầu Một](/img/bars/bd/23-bee-beer-cocktail/bee-beer-cocktail-cocktail-bar-binh-duong-khong-gian-01-topchill.webp)
 
 Chưa biết gọi gì? Đọc [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
 
@@ -68,7 +68,7 @@ Chưa biết gọi gì? Đọc [các loại cocktail phổ biến](/blog/cac-loa
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![JD's Bar & Grill ở khu dân cư Chánh Nghĩa, Thủ Dầu Một](/img/bars/bd/20-jd-s-bar-grill/01.webp)
+![JD's Bar & Grill ở khu dân cư Chánh Nghĩa, Thủ Dầu Một](/img/bars/bd/20-jd-s-bar-grill/jd-s-bar-grill-pub-binh-duong-khong-gian-01-topchill.webp)
 
 ### Nhà Xưởng Số 3 - Coffee & Beer Bar
 

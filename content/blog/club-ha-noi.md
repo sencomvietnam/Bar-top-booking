@@ -4,7 +4,7 @@ description: "Club Hà Nội nào đáng đi? APLUS, 1900 Le Théâtre, Hero Clu
 keyword: "club hà nội"
 date: 2026-11-18
 updated: 2026-11-18
-cover: /img/bars/hn/19-aplus-hanoi/01.webp
+cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Club Hà Nội với sân khấu ánh sáng và đám đông trên sàn nhảy"
 tags: [Hà Nội, Club, Yên Phụ]
 city: hn
@@ -30,7 +30,7 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 - Nhạc: EDM, trance, techno
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sân khấu và ánh sáng tại APLUS HANOI, phố Yên Phụ](/img/bars/hn/19-aplus-hanoi/01.webp)
+![Sân khấu và ánh sáng tại APLUS HANOI, phố Yên Phụ](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
 
 ### Hero Club
 
@@ -39,7 +39,7 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 - Nhạc: deep house, hip-hop, R&B
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Sàn nhảy và ánh sáng laser tại Hero Club Hà Nội](/img/bars/hn/93-hero-club/01.webp)
+![Sàn nhảy và ánh sáng laser tại Hero Club Hà Nội](/img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-02-topchill.webp)
 
 ### Track 42
 
@@ -55,7 +55,7 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 
 - Mức chi tham khảo: từ 600.000đ/người
 
-![Không gian 1900 Le Théâtre trên phố Tạ Hiện](/img/bars/hn/92-1900-le-theatre/01.webp)
+![Không gian 1900 Le Théâtre trên phố Tạ Hiện](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp)
 
 ### Cosmos Club
 
@@ -64,7 +64,7 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 - Giờ mở cửa: 21:00 – 04:00
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Sân khấu DJ và màn LED tại Cosmos Club, Tràng Tiền](/img/bars/hn/213-cosmos-club/01.webp)
+![Sân khấu DJ và màn LED tại Cosmos Club, Tràng Tiền](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-01-topchill.webp)
 
 ### Maxx Bar & Lounge
 

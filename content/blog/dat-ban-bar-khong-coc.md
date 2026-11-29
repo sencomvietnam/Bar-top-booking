@@ -4,7 +4,7 @@ description: "Đặt bàn bar không cọc qua TopChill: chọn quán, gửi yê
 keyword: "đặt bàn bar không cọc"
 date: 2026-11-12
 updated: 2026-11-12
-cover: /img/bars/hn/19-aplus-hanoi/01.webp
+cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Không gian APLUS HANOI tại Hà Nội, quán được dùng minh họa cách mở bảng đặt bàn"
 tags: [Đặt bàn, Kinh nghiệm]
 bars: [aplus-hanoi, hero-club]
@@ -47,13 +47,13 @@ Hai ví dụ dưới đây giúp bạn nhận diện đường đi từ trang qu
 
 [APLUS HANOI](/bar/aplus-hanoi/) là club tại 78 Yên Phụ, khu vực Ba Đình, Hà Nội. Dữ liệu quán trên TopChill ghi nhận dòng nhạc EDM, trance và techno. Nếu đây là trải nghiệm nhóm đang tìm, bạn có thể [mở bảng đặt bàn APLUS HANOI](/?dat=19) rồi chọn thông tin buổi đi.
 
-![Không gian APLUS HANOI, club tại Ba Đình, Hà Nội](/img/bars/hn/19-aplus-hanoi/02.webp)
+![Không gian APLUS HANOI, club tại Ba Đình, Hà Nội](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-03-topchill.webp)
 
 ### Ví dụ với Hero Club
 
 [Hero Club](/bar/hero-club/) nằm tại 42M Yên Phụ, Trúc Bạch, Ba Đình, Hà Nội. Loại hình trong dữ liệu là club, với deep house, hip-hop và R&B. Bạn có thể [mở bảng đặt bàn Hero Club](/?dat=93), kiểm tra lại tên quán rồi chọn ngày, giờ và số khách của nhóm.
 
-![Không gian Hero Club tại Trúc Bạch, Ba Đình, Hà Nội](/img/bars/hn/93-hero-club/02.webp)
+![Không gian Hero Club tại Trúc Bạch, Ba Đình, Hà Nội](/img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-03-topchill.webp)
 
 Trong bảng đặt bàn, hãy đọc lựa chọn của đúng quán thay vì áp dụng mức chi hoặc loại bàn của quán khác. Nếu chưa rõ một mục, dùng nút gọi để hỏi trước khi gửi yêu cầu. Việc mở bảng hoặc bấm gửi chỉ bắt đầu quá trình liên hệ; bạn vẫn cần nhận xác nhận bàn cụ thể.
 

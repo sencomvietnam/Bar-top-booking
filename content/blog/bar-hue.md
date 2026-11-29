@@ -4,7 +4,7 @@ description: "Bar Huế nào đáng đi? 12 quán ở phố Tây Phạm Ngũ Lã
 keyword: "bar huế"
 date: 2026-11-11
 updated: 2026-11-11
-cover: /img/bars/hue/121-zenith-bar/01.webp
+cover: /img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-01-topchill.webp
 coverAlt: "Bar Huế trên cao nhìn ra sông Hương về đêm"
 tags: [Huế, Phố Tây, Rooftop]
 city: hue
@@ -30,7 +30,7 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 - Phù hợp: cặp đôi, nhóm nhỏ
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Zenith Bar trên tầng cao khách sạn Meliá Vinpearl Hue](/img/bars/hue/121-zenith-bar/01.webp)
+![Zenith Bar trên tầng cao khách sạn Meliá Vinpearl Hue](/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-01-topchill.webp)
 
 ### BarLab
 
@@ -48,7 +48,7 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 - Giờ mở cửa: 21:00 – 02:00
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Đông Bar trên phố Phạm Ngũ Lão, Huế](/img/bars/hue/111-dong-bar/01.webp)
+![Đông Bar trên phố Phạm Ngũ Lão, Huế](/img/bars/hue/111-dong-bar/dong-bar-club-hue-khong-gian-01-topchill.webp)
 
 ### Brown Eyes Bar
 

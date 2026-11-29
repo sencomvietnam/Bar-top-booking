@@ -4,7 +4,7 @@ description: "Bar nhạc sống nào hay? 12 quán có ban nhạc rock, acoustic
 keyword: "bar nhạc sống"
 date: 2026-11-28
 updated: 2026-11-28
-cover: /img/bars/dn/65-on-the-radio-bar/01.webp
+cover: /img/bars/dn/65-on-the-radio-bar/on-the-radio-bar-pub-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Bar nhạc sống với ban nhạc biểu diễn trên sân khấu đèn vàng"
 tags: [Nhạc sống, Acoustic, Pub]
 bars: [saigon-saigon-rooftop-bar, rooftop-garden-bar-rex-hotel, on-the-radio-bar, esco-beach-bar-lounge-va-restaurant, heyla-cocktail-bar, the-escape-bar-va-cafe, booze-cruise-sports-bar-va-grill, the-cheeky-traveller-english-pub-va-bar, luna-bar, black-pearl-bar, fang-pub, funky-bar-halong]
@@ -20,7 +20,7 @@ author: "Ban biên tập TopChill"
 
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Saigon Saigon Rooftop Bar trên sân thượng khách sạn Caravelle](/img/bars/sg/174-saigon-saigon-rooftop-bar/01.webp)
+![Saigon Saigon Rooftop Bar trên sân thượng khách sạn Caravelle](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
 
 ### Rooftop Garden Bar – Rex Hotel
 
@@ -37,7 +37,7 @@ author: "Ban biên tập TopChill"
 - Giờ mở cửa: 19:00 – 02:00
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Sân khấu ban nhạc tại On The Radio Bar, Đà Nẵng](/img/bars/dn/65-on-the-radio-bar/01.webp)
+![Sân khấu ban nhạc tại On The Radio Bar, Đà Nẵng](/img/bars/dn/65-on-the-radio-bar/on-the-radio-bar-pub-da-nang-khong-gian-01-topchill.webp)
 
 ### Esco Beach Bar
 
@@ -61,7 +61,7 @@ author: "Ban biên tập TopChill"
 - Giờ mở cửa: 14:00 – 23:45
 - Mức chi tham khảo: từ 300.000đ/người
 
-![The Escape Bar & Café phong cách thập niên 1970 ở Đà Lạt](/img/bars/dl/54-the-escape-bar-cafe/01.webp)
+![The Escape Bar & Café phong cách thập niên 1970 ở Đà Lạt](/img/bars/dl/54-the-escape-bar-cafe/the-escape-bar-cafe-pub-da-lat-khong-gian-01-topchill.webp)
 
 ## Nha Trang và Phú Quốc
 

@@ -4,7 +4,7 @@ description: "Đi bar nên uống gì? Gợi ý cocktail, bia, whisky và đồ 
 keyword: "đi bar nên uống gì"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/sg/193-dram-bar/02.webp
+cover: /img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "Hai ly cocktail trên bàn tại Dram Bar, Sài Gòn"
 tags: [Đồ uống, Kinh nghiệm, Người mới]
 bars: [dram-bar, the-haflington, standing-bar, angelina-sofitel-legend-metropole]

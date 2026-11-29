@@ -4,7 +4,7 @@ description: "Cocktail bar Hà Nội nào ngon? Nê, Workshop14, The Black Sheep
 keyword: "cocktail bar hà nội"
 date: 2026-11-21
 updated: 2026-11-21
-cover: /img/bars/hn/80-ne-cocktail-bar/01.webp
+cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy cocktail bar ở phố cổ Hà Nội về đêm"
 tags: [Hà Nội, Cocktail bar, Phố cổ]
 city: hn
@@ -30,7 +30,7 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Quầy bar Nê Cocktail Bar trên phố Tống Duy Tân](/img/bars/hn/80-ne-cocktail-bar/01.webp)
+![Quầy bar Nê Cocktail Bar trên phố Tống Duy Tân](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Alchemist Cocktail Bar
 
@@ -47,7 +47,7 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 - Giờ mở cửa: 16:00 – 00:30
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Workshop14, cocktail bar nhỏ ven Hồ Tây](/img/bars/hn/82-workshop14/01.webp)
+![Workshop14, cocktail bar nhỏ ven Hồ Tây](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### Polite & Co
 
@@ -63,7 +63,7 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Không gian tường gạch, sofa da tại Gallery Bespoke Cocktail Bar](/img/bars/hn/85-gallery-bespoke-cocktail-bar/01.webp)
+![Không gian tường gạch, sofa da tại Gallery Bespoke Cocktail Bar](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Black Sheep
 

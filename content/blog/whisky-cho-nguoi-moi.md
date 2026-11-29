@@ -4,7 +4,7 @@ description: "Whisky cho người mới: phân biệt Scotch, bourbon, whisky Nh
 keyword: "whisky cho người mới"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/01.webp
+cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar whisky tại Angelina, Sofitel Legend Metropole Hà Nội"
 tags: [Đồ uống, Whisky]
 bars: [angelina-sofitel-legend-metropole, dram-bar, secret-lounge-hue]

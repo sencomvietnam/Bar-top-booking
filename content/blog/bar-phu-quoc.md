@@ -4,7 +4,7 @@ description: "Bar Phú Quốc nào đáng đi? 12 beach club ngắm hoàng hôn,
 keyword: "bar phú quốc"
 date: 2026-11-08
 updated: 2026-11-08
-cover: /img/bars/pq/140-ocsen-beach-bar-club/01.webp
+cover: /img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "Bar Phú Quốc sát biển Bãi Trường lúc hoàng hôn"
 tags: [Phú Quốc, Beach club, Rooftop]
 city: pq
@@ -32,7 +32,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 - Phù hợp: nhóm bạn, du khách muốn thư giãn bên biển
 - Mức chi tham khảo: từ 350.000đ/người
 
-![OCSEN Beach Bar & Club sát biển Bãi Trường](/img/bars/pq/140-ocsen-beach-bar-club/01.webp)
+![OCSEN Beach Bar & Club sát biển Bãi Trường](/img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
 
 ### Sailing Club Phu Quoc
 
@@ -47,7 +47,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 - Phù hợp: gia đình, cặp đôi, nhóm bạn
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Sunset Sanato Beach Club ở Bãi Trường, Phú Quốc](/img/bars/pq/145-sunset-sanato-beach-club/01.webp)
+![Sunset Sanato Beach Club ở Bãi Trường, Phú Quốc](/img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
 
 ### Night Beach
 
@@ -65,7 +65,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 - Phù hợp: hẹn hò, gặp gỡ bạn bè
 - Mức chi tham khảo: từ 450.000đ/người
 
-![INK 360 Rooftop Bar trên tầng 19 InterContinental Phu Quoc](/img/bars/pq/142-ink-360-rooftop-bar/01.webp)
+![INK 360 Rooftop Bar trên tầng 19 InterContinental Phu Quoc](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp)
 
 ### Chuồn Chuồn Bistro & Skybar
 

@@ -4,7 +4,7 @@ description: "Bar Đà Nẵng nào đáng đi? 14 rooftop nhìn sông Hàn, beac
 keyword: "bar đà nẵng"
 date: 2026-11-13
 updated: 2026-11-13
-cover: /img/bars/dn/55-sky36/01.webp
+cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Bar Đà Nẵng trên cao nhìn ra sông Hàn về đêm"
 tags: [Đà Nẵng, Rooftop, Beach club]
 city: dn
@@ -30,7 +30,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Nẵng](/bar-da-nang/), [bar H�
 - Giờ mở cửa: 18:00 – 02:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sky36 trên tầng 35–37 Novotel Danang nhìn ra sông Hàn](/img/bars/dn/55-sky36/01.webp)
+![Sky36 trên tầng 35–37 Novotel Danang nhìn ra sông Hàn](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
 
 ### Endless Summer Rooftop Bar & Lounge
 
@@ -52,7 +52,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Nẵng](/bar-da-nang/), [bar H�
 
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Horizon Bar trên tầng 36 Four Points by Sheraton Danang](/img/bars/dn/57-horizon-bar/01.webp)
+![Horizon Bar trên tầng 36 Four Points by Sheraton Danang](/img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp)
 
 ### Sky 21 Bar & Bistro
 
@@ -113,7 +113,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Nẵng](/bar-da-nang/), [bar H�
 
 - Mức chi tham khảo: từ 300.000đ–350.000đ/người
 
-![The 1920's Lounge với nhạc jazz sống ở Hải Châu, Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/01.webp)
+![The 1920's Lounge với nhạc jazz sống ở Hải Châu, Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/the-1920-s-lounge-jazz-bar-da-nang-khong-gian-01-topchill.webp)
 
 ## So sánh nhanh bar Đà Nẵng
 

@@ -4,7 +4,7 @@ description: "Mocktail là gì? Gợi ý đồ uống không cồn ở bar: Virg
 keyword: "mocktail"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/02.webp
+cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Bartender sau quầy bar tại Gallery Bespoke Cocktail Bar, Hà Nội"
 tags: [Đồ uống, Mocktail, Không cồn]
 bars: [dram-bar, u-s-bar-the-art-of-mixology, gallery-bespoke-cocktail-bar, the-haflington]

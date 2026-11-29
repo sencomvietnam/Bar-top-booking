@@ -4,7 +4,7 @@ description: "Rooftop bar Đà Nẵng nào view đẹp? 6 sky bar nhìn sông H�
 keyword: "rooftop bar đà nẵng"
 date: 2026-11-28
 updated: 2026-11-28
-cover: /img/bars/dn/57-horizon-bar/01.webp
+cover: /img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Đà Nẵng trên cao nhìn ra biển và thành phố"
 tags: [Đà Nẵng, Rooftop, Sky bar]
 city: dn
@@ -29,7 +29,7 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 - Giờ mở cửa: 18:00 – 02:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sky36 trên tầng cao khách sạn Novotel nhìn ra sông Hàn](/img/bars/dn/55-sky36/01.webp)
+![Sky36 trên tầng cao khách sạn Novotel nhìn ra sông Hàn](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
 
 ### Brilliant Top Bar
 
@@ -45,7 +45,7 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 - Giờ mở cửa: 16:30 – 00:00
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Endless Summer Rooftop trên tầng 25 Wink Hotel Đà Nẵng](/img/bars/dn/56-endless-summer-rooftop-bar-lounge/01.webp)
+![Endless Summer Rooftop trên tầng 25 Wink Hotel Đà Nẵng](/img/bars/dn/56-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-da-nang-khong-gian-01-topchill.webp)
 
 ## Rooftop view biển Mỹ Khê
 
@@ -55,7 +55,7 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Horizon Bar trên tầng 36 nhìn ra biển Mỹ Khê](/img/bars/dn/57-horizon-bar/01.webp)
+![Horizon Bar trên tầng 36 nhìn ra biển Mỹ Khê](/img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp)
 
 ### Sky 21 Bar & Bistro
 

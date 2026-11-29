@@ -4,7 +4,7 @@ description: "Bar Đà Lạt nào đáng đi? 12 quán cocktail, speakeasy, pub 
 keyword: "bar đà lạt"
 date: 2026-11-09
 updated: 2026-11-09
-cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/01.webp
+cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
 coverAlt: "Quán cocktail bar Đà Lạt về đêm"
 tags: [Đà Lạt, Cocktail bar, Nhạc sống]
 city: dl
@@ -30,7 +30,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 - Phù hợp: hẹn hò, nhóm bạn
 - Mức chi tham khảo: từ 300.000đ/người
 
-![On The Rocks Cocktail Bar trên đường Trương Công Định, Đà Lạt](/img/bars/dl/47-on-the-rocks-cocktail-bar/01.webp)
+![On The Rocks Cocktail Bar trên đường Trương Công Định, Đà Lạt](/img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp)
 
 ### Gemination Eatery & Bar
 
@@ -52,7 +52,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![The Balcony Speakeasy Bar ở trung tâm Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/01.webp)
+![The Balcony Speakeasy Bar ở trung tâm Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/the-balcony-speakeasy-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
 
 ### Fox's Den
 
@@ -102,7 +102,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Maze Bar (100 Roofs Café) gần chợ Đà Lạt](/img/bars/dl/45-maze-bar-100-roofs-cafe/01.webp)
+![Maze Bar (100 Roofs Café) gần chợ Đà Lạt](/img/bars/dl/45-maze-bar-100-roofs-cafe/maze-bar-100-roofs-cafe-pub-da-lat-khong-gian-01-topchill.webp)
 
 ### Rain Night Club
 

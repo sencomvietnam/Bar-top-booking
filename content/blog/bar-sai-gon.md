@@ -4,7 +4,7 @@ description: "Bar Sài Gòn nào đáng đi? 15 rooftop, lounge Landmark 81, spe
 keyword: "bar sài gòn"
 date: 2026-11-14
 updated: 2026-11-14
-cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/01.webp
+cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Bar Sài Gòn trên sân thượng nhìn ra trung tâm Quận 1 về đêm"
 tags: [Sài Gòn, Rooftop, Speakeasy]
 city: sg
@@ -30,7 +30,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Saigon Saigon Rooftop Bar trên sân thượng khách sạn Caravelle](/img/bars/sg/174-saigon-saigon-rooftop-bar/01.webp)
+![Saigon Saigon Rooftop Bar trên sân thượng khách sạn Caravelle](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
 
 ### Chill Skybar
 
@@ -57,7 +57,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Blank Lounge trên tầng 75 Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/01.webp)
+![Blank Lounge trên tầng 75 Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp)
 
 ### Rooftop Garden Bar – Rex Hotel
 
@@ -92,7 +92,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 - Giờ mở cửa: 18:00 – 02:00
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Lối vào bar ngầm The Rabbit Hole, Sài Gòn](/img/bars/sg/189-the-rabbit-hole/01.webp)
+![Lối vào bar ngầm The Rabbit Hole, Sài Gòn](/img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### Drinking & Healing
 

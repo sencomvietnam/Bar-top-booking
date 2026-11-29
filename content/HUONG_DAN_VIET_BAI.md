@@ -23,8 +23,13 @@ Mỗi ngày viết **1 bài** tiếng Việt, chuẩn SEO, đăng vào `content/
 
 ## 3. Ảnh
 
-- Chỉ dùng ảnh có sẵn trong kho của web: `content/img/bars/<city>/<id-slug>/NN.webp` (đường dẫn trong bài viết dạng `/img/bars/<city>/<id-slug>/NN.webp`, đúng như trường `images` của bar trong data.json).
-- `cover:` = ảnh đầu tiên của bar nổi bật nhất trong bài. Chèn thêm 2–4 ảnh trong thân bài, mỗi ảnh của một bar được nhắc tới, alt mô tả có tên bar + thành phố: `![Không gian Cloud Sky Bar, phố cổ Hà Nội](/img/bars/hn/79-cloud-sky-bar/02.webp)`.
+- Chỉ dùng ảnh có sẵn trong kho của web, copy đúng đường dẫn trong trường `images` của bar/karaoke trong data.json. Tên file ảnh đã chuẩn SEO dạng `/img/bars/<city>/<id-thu-muc>/<ten-quan>-<loai>-<thanh-pho>-khong-gian-NN-topchill.webp` (vd `/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp`), karaoke dạng `/img/ktv/<slug>/<slug>-khong-gian-karaoke-ha-noi-NN-topchill.webp`.
+- **Chuẩn SEO ảnh (bắt buộc):**
+  - Tên file không dấu, gạch nối, có tên quán + thành phố. KHÔNG dùng tên vô nghĩa (`01.webp`, `9life.webp`, `IMG_123.jpg`).
+  - Mọi ảnh phải có metadata nhúng (tiêu đề, mô tả, nơi đăng TopChill.vn, link trang quán, bản quyền ghi trung thực: ảnh TopChill tự có ghi © TopChill.vn, ảnh sưu tầm ghi rõ là ảnh sưu tầm). Thêm ảnh mới vào kho thì chạy `node src/img-seo.mjs` để tự đổi tên + gắn metadata + sửa đường dẫn. Kiểm tra: `node src/img-seo.mjs --check` phải báo `chưa chuẩn: 0`.
+  - Alt ảnh 8–15 từ, mô tả đúng nội dung ảnh, có tên quán + khu vực/thành phố, ảnh bìa có từ khoá chính. Không nhồi từ khoá, không để alt trống.
+  - Mỗi bài: ảnh bìa + 2–4 ảnh trong thân bài, mỗi ảnh một quán khác nhau.
+- `cover:` = ảnh đầu tiên của bar nổi bật nhất trong bài. Chèn thêm 2–4 ảnh trong thân bài, mỗi ảnh của một bar được nhắc tới, alt mô tả có tên bar + thành phố: `![Không gian Cloud Sky Bar, phố cổ Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)`.
 - Kiểm tra file ảnh tồn tại trước khi dùng. Không tải ảnh từ web khác (bản quyền).
 
 ## 4. Định dạng file
@@ -36,7 +41,7 @@ description: "140–160 ký tự, chứa từ khoá, nói rõ lợi ích khi đ�
 keyword: "từ khoá chính viết thường"
 date: YYYY-MM-DD
 updated: YYYY-MM-DD
-cover: /img/bars/.../01.webp
+cover: /img/bars/<city>/<id-thu-muc>/<ten-quan>-<loai>-<thanh-pho>-khong-gian-01-topchill.webp
 coverAlt: "Mô tả ảnh bìa có từ khoá"
 tags: [Thành phố, Loại hình]
 city: hn            # mã thành phố nếu bài về 1 thành phố: hn sg dn nt pq dl hp vt ql ct hue bd
@@ -65,7 +70,7 @@ Thân bài (1.000–1.600 từ):
 
 1. `git pull --rebase origin main`
 2. Viết file `content/blog/<slug>.md` (slug không dấu, gạch ngang, chứa từ khoá).
-3. `node src/build.mjs` phải chạy không lỗi, có `blog/<slug>/index.html`. Kiểm tra mọi ảnh trong bài tồn tại.
+3. `node src/build.mjs` phải chạy không lỗi, có `blog/<slug>/index.html`. Kiểm tra mọi ảnh trong bài tồn tại và `node src/img-seo.mjs --check` báo `chưa chuẩn: 0`.
 4. **Chỉ commit file bài viết** (không commit file build): `git checkout -- . ':!content/blog'` rồi `git add content/blog/<slug>.md`.
 5. Commit "Cẩm nang: <tiêu đề>" và `git push origin main` (thử lại tối đa 4 lần nếu lỗi mạng). GitHub Actions tự build và đăng.
 

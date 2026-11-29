@@ -25,6 +25,8 @@ jobs:
           node-version: 20
       - name: Cài công cụ nén code
         run: npm install --no-audit --no-fund
+      - name: Chuẩn SEO ảnh (tên file + metadata TopChill)
+        run: node src/img-seo.mjs
       - name: Build
         run: node src/build.mjs
       - name: Commit trang đã build

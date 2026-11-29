@@ -4,7 +4,7 @@ description: "Rooftop bar Hà Nội nào view đẹp? 5 sky bar ở phố cổ, 
 keyword: "rooftop bar hà nội"
 date: 2026-11-04
 updated: 2026-11-04
-cover: /img/bars/hn/76-lighthouse-sky-bar/01.webp
+cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Hà Nội nhìn ra phố cổ về đêm"
 tags: [Hà Nội, Rooftop]
 city: hn
@@ -32,7 +32,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 - Phù hợp: hẹn hò, nhóm nhỏ, khách du lịch
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Lighthouse Sky Bar trên phố Hàng Bè, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/02.webp)
+![Lighthouse Sky Bar trên phố Hàng Bè, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)
 
 ### Moonlight Sky Bar
 
@@ -50,7 +50,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 - Phù hợp: nhóm bạn, du khách ở quanh phố cổ
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Cloud Sky Bar nhìn ra phố cổ Hà Nội lúc hoàng hôn](/img/bars/hn/79-cloud-sky-bar/01.webp)
+![Cloud Sky Bar nhìn ra phố cổ Hà Nội lúc hoàng hôn](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ## Rooftop view toàn cảnh thành phố
 
@@ -62,7 +62,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 - Phù hợp: hẹn hò, tiếp khách, dịp đặc biệt
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Top of Hanoi trên tầng thượng Lotte Center, Ba Đình](/img/bars/hn/75-top-of-hanoi/01.webp)
+![Top of Hanoi trên tầng thượng Lotte Center, Ba Đình](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Summit (Pan Pacific Hanoi)
 

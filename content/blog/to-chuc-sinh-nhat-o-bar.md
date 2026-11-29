@@ -4,7 +4,7 @@ description: "Tổ chức sinh nhật ở bar cần chuẩn bị gì, chi phí b
 keyword: "tổ chức sinh nhật ở bar"
 date: 2026-11-26
 updated: 2026-11-26
-cover: /img/bars/bd/22-imperial-dragon-lounge/01.webp
+cover: /img/bars/bd/22-imperial-dragon-lounge/imperial-dragon-lounge-lounge-binh-duong-khong-gian-01-topchill.webp
 coverAlt: "Tổ chức sinh nhật ở bar cùng nhóm bạn trong lounge"
 tags: [Sinh nhật, Kinh nghiệm, Đặt bàn]
 bars: [maxx-bar-va-lounge, the-black-sheep, sky36, inu-beer-club-va-lounge, imperial-dragon-lounge, chich-pub-food-va-beer, new-square-bar, endless-summer-rooftop-bar-va-lounge-hai-phong, fang-pub, la-sirena-bar-va-grill]
@@ -45,7 +45,7 @@ Gọi tổng đài TopChill **0838 000 222**: tổng đài hỏi giúp chính s�
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Không gian nhà hát cocktail tại The Black Sheep, Hà Nội](/img/bars/hn/83-the-black-sheep/01.webp)
+![Không gian nhà hát cocktail tại The Black Sheep, Hà Nội](/img/bars/hn/83-the-black-sheep/the-black-sheep-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### Sky36 (Đà Nẵng)
 
@@ -53,7 +53,7 @@ Gọi tổng đài TopChill **0838 000 222**: tổng đài hỏi giúp chính s�
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sky36 trên tầng cao khách sạn Novotel, Đà Nẵng](/img/bars/dn/55-sky36/01.webp)
+![Sky36 trên tầng cao khách sạn Novotel, Đà Nẵng](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
 
 ### INU Beer Club & Lounge (Cần Thơ)
 
@@ -68,7 +68,7 @@ Gọi tổng đài TopChill **0838 000 222**: tổng đài hỏi giúp chính s�
 
 - Mức chi tham khảo: từ 300.000–350.000đ/người
 
-![Imperial Dragon Lounge ở Thủ Dầu Một, Bình Dương](/img/bars/bd/22-imperial-dragon-lounge/01.webp)
+![Imperial Dragon Lounge ở Thủ Dầu Một, Bình Dương](/img/bars/bd/22-imperial-dragon-lounge/imperial-dragon-lounge-lounge-binh-duong-khong-gian-01-topchill.webp)
 
 ### New Square Bar (Hạ Long)
 

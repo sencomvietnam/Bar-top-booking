@@ -4,7 +4,7 @@ description: "Bar hẹn hò Hà Nội nào lãng mạn? 9 quán cho cặp đôi:
 keyword: "bar hẹn hò hà nội"
 date: 2026-11-28
 updated: 2026-11-28
-cover: /img/bars/hn/77-moonlight-sky-bar/01.webp
+cover: /img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Bar hẹn hò Hà Nội trên cao nhìn ra phố cổ về đêm"
 tags: [Hà Nội, Hẹn hò, Cặp đôi]
 city: hn
@@ -27,7 +27,7 @@ author: "Ban biên tập TopChill"
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Moonlight Sky Bar nhìn ra phố cổ Hà Nội về đêm](/img/bars/hn/77-moonlight-sky-bar/01.webp)
+![Moonlight Sky Bar nhìn ra phố cổ Hà Nội về đêm](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ### Lighthouse Sky Bar
 
@@ -45,7 +45,7 @@ author: "Ban biên tập TopChill"
 - Giờ mở cửa: 17:00 – 00:00
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Top of Hanoi trên tầng thượng Lotte Center](/img/bars/hn/75-top-of-hanoi/01.webp)
+![Top of Hanoi trên tầng thượng Lotte Center](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Summit
 
@@ -61,7 +61,7 @@ author: "Ban biên tập TopChill"
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Le Club Bar trong khách sạn Sofitel Legend Metropole Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/01.webp)
+![Le Club Bar trong khách sạn Sofitel Legend Metropole Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### Polite & Co
 

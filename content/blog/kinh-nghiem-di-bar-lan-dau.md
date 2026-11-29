@@ -4,7 +4,7 @@ description: "Lần đầu đi bar nên chuẩn bị gì? Cách chọn quán, h�
 keyword: "kinh nghiệm đi bar lần đầu"
 date: 2026-11-12
 updated: 2026-11-12
-cover: /img/bars/hn/19-aplus-hanoi/01.webp
+cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Kinh nghiệm đi bar lần đầu, không gian quầy bar về đêm"
 tags: [Kinh nghiệm, Người mới]
 bars: [aplus-hanoi, hero-club, track-42, top-of-hanoi, lighthouse-sky-bar, chill-skybar, social-club-rooftop-bar, sky36, brilliant-top-bar, horizon-bar, sky-21-bar-va-bistro]

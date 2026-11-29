@@ -4,7 +4,7 @@ description: "Bar Cần Thơ nào đáng đi? 11 beer club, club, sky bar và co
 keyword: "bar cần thơ"
 date: 2026-11-12
 updated: 2026-11-12
-cover: /img/bars/ct/35-iris-sky-bar/01.webp
+cover: /img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp
 coverAlt: "Bar Cần Thơ trên sân thượng nhìn ra thành phố về đêm"
 tags: [Cần Thơ, Club, Cocktail bar]
 city: ct
@@ -31,7 +31,7 @@ Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/) và [bar N
 - Phù hợp: giới trẻ, nhóm tổ chức sinh nhật
 - Mức chi tham khảo: từ 600.000đ/người
 
-![INU Beer Club & Lounge trên đường Trần Phú, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/01.webp)
+![INU Beer Club & Lounge trên đường Trần Phú, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-01-topchill.webp)
 
 ### Golf Club
 
@@ -63,7 +63,7 @@ Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/) và [bar N
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Mode DJ Lounge trên đường 30 Tháng 4, Cần Thơ](/img/bars/ct/33-mode-dj-lounge/01.webp)
+![Mode DJ Lounge trên đường 30 Tháng 4, Cần Thơ](/img/bars/ct/33-mode-dj-lounge/mode-dj-lounge-lounge-can-tho-khong-gian-01-topchill.webp)
 
 ## Sky bar ngắm thành phố
 
@@ -89,7 +89,7 @@ Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/) và [bar N
 - Phù hợp: cặp đôi, nhóm muốn trò chuyện
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Déjà Vu Cocktail & Wine Bar nhìn ra hồ Xáng Thổi, Cần Thơ](/img/bars/ct/38-deja-vu-cocktail-wine-bar/01.webp)
+![Déjà Vu Cocktail & Wine Bar nhìn ra hồ Xáng Thổi, Cần Thơ](/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-01-topchill.webp)
 
 ### LEGI Cocktails & Dining
 

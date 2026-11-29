@@ -4,7 +4,7 @@ description: "Bar Hạ Long nào đáng đi? 12 quán beach club, rooftop ngắm
 keyword: "bar hạ long"
 date: 2026-11-06
 updated: 2026-11-06
-cover: /img/bars/ql/156-valley-beach-club/01.webp
+cover: /img/bars/ql/156-valley-beach-club/valley-beach-club-beach-club-ha-long-khong-gian-02-topchill.webp
 coverAlt: "Bar Hạ Long ven biển Bãi Cháy về đêm"
 tags: [Hạ Long, Beach club, Rooftop]
 city: ql
@@ -31,7 +31,7 @@ Xem toàn bộ danh sách tại trang [bar Hạ Long](/bar-ha-long/).
 - Phù hợp: nhóm bạn thích tiệc bãi biển
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Valley Beach Club trên bãi tắm Sun Group, Bãi Cháy](/img/bars/ql/156-valley-beach-club/01.webp)
+![Valley Beach Club trên bãi tắm Sun Group, Bãi Cháy](/img/bars/ql/156-valley-beach-club/valley-beach-club-beach-club-ha-long-khong-gian-02-topchill.webp)
 
 ### Chill Beach Bar
 
@@ -50,7 +50,7 @@ Xem toàn bộ danh sách tại trang [bar Hạ Long](/bar-ha-long/).
 - Khu vực: Hồng Gai
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Sky21 Bar & Lounge nhìn ra vịnh Hạ Long từ tầng 21](/img/bars/ql/157-sky21-bar-lounge/01.webp)
+![Sky21 Bar & Lounge nhìn ra vịnh Hạ Long từ tầng 21](/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-01-topchill.webp)
 
 ### On The Rocks
 
@@ -87,7 +87,7 @@ Xem toàn bộ danh sách tại trang [bar Hạ Long](/bar-ha-long/).
 
 - Mức chi tham khảo: từ 600.000đ/người
 
-![New Hạ Long Club, vũ trường lớn ở phường Yết Kiêu](/img/bars/ql/162-new-ha-long-club/01.webp)
+![New Hạ Long Club, vũ trường lớn ở phường Yết Kiêu](/img/bars/ql/162-new-ha-long-club/new-ha-long-club-club-ha-long-khong-gian-02-topchill.webp)
 
 ### FOM Club
 

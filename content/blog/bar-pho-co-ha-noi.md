@@ -4,7 +4,7 @@ description: "Bar phố cổ Hà Nội nào đáng đi? 12 sky bar Hàng Bè, M�
 keyword: "bar phố cổ hà nội"
 date: 2026-11-23
 updated: 2026-11-23
-cover: /img/bars/hn/76-lighthouse-sky-bar/01.webp
+cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Bar phố cổ Hà Nội trên sân thượng nhìn ra mái nhà phố cổ về đêm"
 tags: [Hà Nội, Phố cổ, Hoàn Kiếm]
 city: hn
@@ -31,7 +31,7 @@ Xem toàn bộ danh sách tại trang [bar Hoàn Kiếm](/bar-hoan-kiem/) và [b
 - Giờ mở cửa: 17:00 – 00:00
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Lighthouse Sky Bar trên mái khách sạn ở phố Hàng Bè, phố cổ Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/01.webp)
+![Lighthouse Sky Bar trên mái khách sạn ở phố Hàng Bè, phố cổ Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ### Moonlight Sky Bar
 
@@ -39,7 +39,7 @@ Xem toàn bộ danh sách tại trang [bar Hoàn Kiếm](/bar-hoan-kiem/) và [b
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Mô hình cầu Long Biên trên quầy Moonlight Sky Bar, phố Mã Mây](/img/bars/hn/77-moonlight-sky-bar/01.webp)
+![Mô hình cầu Long Biên trên quầy Moonlight Sky Bar, phố Mã Mây](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ### Cloud Sky Bar
 
@@ -57,7 +57,7 @@ Xem thêm [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/).
 
 - Mức chi tham khảo: từ 300.000đ/người (Nê), 350.000đ/người (The Black Sheep)
 
-![Quầy bar Nê Cocktail Bar trên phố Tống Duy Tân](/img/bars/hn/80-ne-cocktail-bar/01.webp)
+![Quầy bar Nê Cocktail Bar trên phố Tống Duy Tân](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### Gallery Bespoke và Bee'Znees (Phùng Hưng)
 
@@ -87,7 +87,7 @@ Xem thêm [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) và [speakeasy Vi
 
 - Mức chi tham khảo: từ 600.000đ/người
 
-![Sàn nhảy 1900 Le Théâtre trên phố Tạ Hiện](/img/bars/hn/92-1900-le-theatre/01.webp)
+![Sàn nhảy 1900 Le Théâtre trên phố Tạ Hiện](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp)
 
 ### Cosmos Club
 

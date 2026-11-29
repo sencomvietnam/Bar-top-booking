@@ -4,7 +4,7 @@ description: "Speakeasy là gì, ở đâu? 14 bar ẩn mình sau kệ sách, b�
 keyword: "speakeasy"
 date: 2026-11-19
 updated: 2026-11-19
-cover: /img/bars/sg/189-the-rabbit-hole/01.webp
+cover: /img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Quán bar speakeasy ánh đèn mờ, ẩn mình trong thành phố"
 tags: [Speakeasy, Cocktail bar, Hà Nội, Sài Gòn]
 bars: [bee-znees, the-haflington, the-alchemist-cocktail-bar, polite-va-co, the-rabbit-hole, snuffbox-speakeasy, madam-kew, drinking-va-healing, dram-bar, united-bar-danang, the-craftsman-cocktail-bar, hybrid-nha-trang, bittersweet-va-co, the-balcony-speakeasy-bar]
@@ -30,7 +30,7 @@ Phần lớn nằm trong phố cổ Hoàn Kiếm. Xem thêm [cocktail bar Hà N�
 - Giờ mở cửa: 19:00 – 00:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Không gian thập niên 1920 tại Bee'Znees, Hà Nội](/img/bars/hn/86-bee-znees/01.webp)
+![Không gian thập niên 1920 tại Bee'Znees, Hà Nội](/img/bars/hn/86-bee-znees/bee-znees-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Haflington
 
@@ -39,7 +39,7 @@ Phần lớn nằm trong phố cổ Hoàn Kiếm. Xem thêm [cocktail bar Hà N�
 - Giờ mở cửa: 15:00 – 01:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Quầy bar và bộ xương khủng long tại The Haflington](/img/bars/hn/81-the-haflington/01.webp)
+![Quầy bar và bộ xương khủng long tại The Haflington](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Alchemist Cocktail Bar
 
@@ -64,7 +64,7 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 - Giờ mở cửa: 18:00 – 02:00
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Lối vào bốt điện thoại của The Rabbit Hole, Sài Gòn](/img/bars/sg/189-the-rabbit-hole/01.webp)
+![Lối vào bốt điện thoại của The Rabbit Hole, Sài Gòn](/img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### Snuffbox Speakeasy
 
@@ -78,7 +78,7 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Không gian kể chuyện tại Madam Kew, Quận 1](/img/bars/sg/185-madam-kew/01.webp)
+![Không gian kể chuyện tại Madam Kew, Quận 1](/img/bars/sg/185-madam-kew/madam-kew-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### Drinking & Healing
 
@@ -122,7 +122,7 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 - Giờ mở cửa: 18:00 – 01:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Bittersweet & Co., speakeasy trên đảo Phú Quốc](/img/bars/pq/144-bittersweet-co/01.webp)
+![Bittersweet & Co., speakeasy trên đảo Phú Quốc](/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-01-topchill.webp)
 
 ### The Balcony Speakeasy Bar (Đà Lạt)
 
