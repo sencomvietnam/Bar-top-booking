@@ -142,9 +142,9 @@ const cityImgs = c => (CITY_IMG[c.id] || []).concat(POOL.club.slice(0, 2));
 const bookHref = b => href('') + '?dat=' + b.id;
 
 /* ảnh có dự phòng: thử lần lượt các ảnh, hết thì ẩn để lộ nền gradient */
-function img(ids, w, alt, { eager = false, ratio = [16, 9] } = {}) {
+function img(ids, w, alt, { eager = false, ratio = [16, 9], title = '' } = {}) {
   ids = [].concat(ids).filter(Boolean);
-  return `<img src="${esc(UNS(ids[0], w))}" data-c="${esc(ids.slice(1).join('|'))}" data-w="${w}" alt="${esc(alt)}" width="${w}" height="${Math.round(w * ratio[1] / ratio[0])}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  return `<img src="${esc(UNS(ids[0], w))}" data-c="${esc(ids.slice(1).join('|'))}" data-w="${w}" alt="${esc(alt)}"${title ? ` title="${esc(title)}"` : ''} width="${w}" height="${Math.round(w * ratio[1] / ratio[0])}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 }
 
 /* ---------- 2. Markdown tối giản ---------- */
@@ -622,7 +622,12 @@ const KTV = (DATA.ktv || []).filter(k => !k.hidden).map(k => ({ ...k, area: ktvA
   .sort((a, b) => ((a.pin || 999) - (b.pin || 999)) || (KTV_SEG.indexOf(a.segment) - KTV_SEG.indexOf(b.segment)));
 const ktvAddr = k => (k.addr && k.addr.toLowerCase().includes(k.area.toLowerCase())) ? k.addr : [k.addr, k.area].filter(Boolean).join(', ');
 const ktvPrice = k => k.price && k.price.length === 2 ? `${k.price[0]}k–${k.price[1]}k/giờ` : 'Gọi để báo giá';
-const ktvPh = (k, w = 640) => k.images && k.images.length ? img(k.images, w, `${k.name} – karaoke ${k.area}, Hà Nội`, { ratio: [16, 10] }) : `<div class="kv-ph" aria-hidden="true"><span>🎤</span><i>${esc(k.segment)}</i></div>`;
+const imageSeo = (entity, i, fallback) => (entity.imageSeo || [])[i] || { src: (entity.images || [])[i], alt: fallback, title: fallback, caption: fallback };
+const ktvPh = (k, w = 640) => {
+  if (!k.images || !k.images.length) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span><i>${esc(k.segment)}</i></div>`;
+  const meta = imageSeo(k, 0, `${k.name} – karaoke ${k.area}, Hà Nội`);
+  return img(k.images, w, meta.alt, { ratio: [16, 10], title: meta.title });
+};
 function ktvCard(k, i) {
   return `<article class="kv-card" data-seg="${esc(k.segment)}" data-area="${esc(k.area)}">
   <a class="kv-img" href="${href(k.path)}">${ktvPh(k)}<span class="kv-seg">${k.segment === 'Đối tác' ? '⭐ TOP ĐỐI TÁC' : esc(k.segment)}</span>${i != null ? `<span class="kv-no">#${i + 1}</span>` : ''}</a>
@@ -671,7 +676,8 @@ function ktvPage(k) {
   const crumbs = [['Trang chủ', ''], ['Karaoke Hà Nội', 'karaoke-ha-noi/'], [k.name, k.path]];
   const near = KTV.filter(x => x !== k && (x.area === k.area || x.segment === k.segment)).slice(0, 3);
   const maps = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(k.name + ', ' + k.addr + ', ' + k.area + ', Hà Nội');
-  const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', name: k.name, url: url(k.path), address: { '@type': 'PostalAddress', streetAddress: k.addr, addressLocality: k.area, addressRegion: 'Hà Nội', addressCountry: 'VN' }, ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }];
+  const ldImages = (k.imageSeo || []).map((m, i) => ({ '@type': 'ImageObject', contentUrl: absImg(k.images[i]), name: m.title, caption: m.caption, ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) }));
+  const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', name: k.name, url: url(k.path), image: ldImages, address: { '@type': 'PostalAddress', streetAddress: k.addr, addressLocality: k.area, addressRegion: 'Hà Nội', addressCountry: 'VN' }, ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }];
   const body = `
 <div class="kv-hero"><div class="wrap">${crumbsHtml(crumbs)}
   <div class="kv-head"><div class="kv-img big">${ktvPh(k, 1200)}<span class="kv-seg">${k.segment === 'Đối tác' ? '⭐ TOP ĐỐI TÁC' : esc(k.segment)}</span></div>
@@ -682,7 +688,8 @@ function ktvPage(k) {
 </div></div>
 <section class="sec"><div class="wrap narrow prose">
   <h2>Giới thiệu ${esc(k.name)}</h2><p>${esc(k.desc)}</p>
-  ${k.images && k.images.length > 1 ? `<h3>Ảnh ${esc(k.name)}</h3><div class="kv-gal">${k.images.map((u, i) => `<a href="${u}" target="_blank" rel="noopener"><img src="${u}" alt="${esc(k.name)} – ảnh ${i + 1}" loading="lazy" decoding="async"></a>`).join('')}</div>` : ''}
+  ${k.stockImage ? `<p class="kv-note">${esc(k.stockImage.notice)} · <a href="${esc(k.stockImage.source)}" target="_blank" rel="nofollow noopener">${esc(k.stockImage.credit)}</a></p>` : ''}
+  ${k.images && k.images.length > 1 ? `<h3>Ảnh ${esc(k.name)}</h3><div class="kv-gal">${k.images.map((u, i) => { const m = imageSeo(k, i, `${k.name} – ảnh ${i + 1}`); return `<figure><a href="${u}" target="_blank" rel="noopener"><img src="${u}" alt="${esc(m.alt)}" title="${esc(m.title)}" loading="lazy" decoding="async"></a><figcaption>${esc(m.caption)}</figcaption></figure>`; }).join('')}</div>` : ''}
   ${k.features && k.features.length ? `<h3>Điểm nổi bật</h3><ul>${k.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
   <table class="kv-tb"><tr><th>Địa chỉ</th><td>${esc(ktvAddr(k))}, Hà Nội</td></tr><tr><th>Phân khúc</th><td>${esc(k.segment)}</td></tr><tr><th>Giá phòng tham khảo</th><td>${esc(ktvPrice(k))}</td></tr><tr><th>Giờ mở cửa</th><td>${esc(k.hours || 'Gọi tổng đài để xác nhận')}</td></tr></table>
   <p class="kv-note">Thông tin tổng hợp từ nguồn công khai, giá và giờ có thể thay đổi. Gọi ${esc(CFG.hotline)} để xác nhận trước khi đến.</p>
@@ -843,16 +850,17 @@ function barPage(b) {
       <div class="perk"><b class="v">-10%</b><div><b>Giảm thêm theo hạng thành viên</b><small>Silver 5%, Vàng 8%, Platinum 10% bill. Newbie: hỗ trợ 24/7, không cần cọc.</small></div></div>
     </div>` : `<h2>Đặt bàn qua TopChill</h2>
     <div class="perkbox"><div class="perk"><b class="v">📞</b><div><b>Tổng đài giữ bàn giúp bạn</b><small>Giảm đến ${PROMO.max}% bill khi đặt ${esc(PROMO.advance)} hoặc đến giờ vàng ${esc(PROMO.golden)}, mức giảm tuỳ bar. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để tổng đài báo ưu đãi và giữ bàn.</small></div></div></div>`;
+  const heroImageMeta = imageSeo(b, 0, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`);
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
-  <section class="phero">${img(barImgs(b), 1400, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`, { eager: true })}
+  <section class="phero">${img(barImgs(b), 1400, heroImageMeta.alt, { eager: true, title: heroImageMeta.title })}
     <div class="phero-in">
       <span class="eyebrow">${esc(b.type)} · ${esc(b.area)}, ${esc(c.name)}${b.boost === 'top' ? ' · Top ' + esc(c.name) : ''}</span>
       <h1>${esc(b.name)}</h1>
       <p class="lead">${b.rating ? `<span class="rate">★ ${b.rating.toFixed(1)}</span> · ${fmt(b.reviews)} đánh giá trên TopChill · ` : ''}${esc(b.music || b.type)}</p>
       ${p ? `<div class="chips"><span class="chip gold">Giảm ${b.deal}% bill</span>${b.gpct ? `<span class="chip neon">⚡ Giờ vàng ${b.gLabel} -${b.gpct}%</span>` : ''}${b.bonus ? `<span class="chip">🎁 ${esc(b.bonus)}</span>` : ''}</div>` : ''}
       <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${bookHref(b)}">Đặt Bàn Ngay</a></div>
-      ${b.images && b.images.length ? '' : '<span class="muted" style="font-size:12px;color:#cfc6dd">Ảnh minh hoạ</span>'}
+      ${b.stockImage ? `<span class="muted" style="font-size:12px;color:#cfc6dd">${esc(b.stockImage.notice)}</span>` : ''}
     </div>
   </section>
 </div>
@@ -869,8 +877,9 @@ function barPage(b) {
       ${b.music ? `<tr><th scope="row">Nhạc</th><td>${esc(b.music)}</td></tr>` : ''}
       ${b.dress ? `<tr><th scope="row">Dress code</th><td>${esc(b.dress)}</td></tr>` : ''}
     </tbody></table>
-    ${(b.images || []).length > 1 ? `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:18px">${b.images.map((u, i) => `<img src="${esc(BASE + u.replace(/^\//, ''))}" alt="${esc(b.name)} ${esc(c.name)} ảnh ${i + 1}" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px">`).join('')}</div>` : ''}
+    ${(b.images || []).length > 1 ? `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:18px">${b.images.map((u, i) => { const m = imageSeo(b, i, `${b.name} ${c.name} ảnh ${i + 1}`); return `<figure><img src="${esc(BASE + u.replace(/^\//, ''))}" alt="${esc(m.alt)}" title="${esc(m.title)}" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px"><figcaption class="muted" style="font-size:12px">${esc(m.caption)}</figcaption></figure>`; }).join('')}</div>` : ''}
     ${(b.photoSources || []).length ? `<p class="muted" style="font-size:12px;margin-top:8px">Ảnh sưu tầm từ: ${b.photoSources.slice(0, 5).map((u, i) => `<a href="${esc(u)}" target="_blank" rel="nofollow noopener">[${i + 1}]</a>`).join(' ')}. Chủ ảnh cần gỡ vui lòng liên hệ ${esc(CFG.hotline)}.</p>` : ''}
+    ${b.stockImage ? `<p class="muted" style="font-size:12px;margin-top:8px">${esc(b.stockImage.notice)} · <a href="${esc(b.stockImage.source)}" target="_blank" rel="nofollow noopener">${esc(b.stockImage.credit)}</a>.</p>` : ''}
     ${srcs.length ? `<p class="muted" style="font-size:13px;margin-top:12px">Nguồn thông tin: ${srcs.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="nofollow noopener">[${i + 1}]</a>`).join(' ')}. Thông tin có thể thay đổi, gọi ${esc(CFG.hotline)} để xác nhận.</p>` : ''}
     ${story.html}
     ${EVENTS.some(e => e.bar === b) ? `<h2 style="margin-top:28px">Sự kiện sắp tới tại ${esc(b.name)}</h2>${eventList(EVENTS.filter(e => e.bar === b))}` : ''}
@@ -883,7 +892,8 @@ function barPage(b) {
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về ${esc(b.name)}</h2>${faqHtml(faq)}</div></section>
 ${others.length ? `<section class="sec"><div class="wrap"><h2>Bar khác ở ${esc(c.name)}</h2><div class="cards">${others.map(barCardSmall).join('')}</div><p style="margin-top:16px"><a class="btn btn-ghost" href="${href(c.path)}">Xem tất cả bar ${esc(c.name)}</a></p></div></section>` : ''}
 ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi bar</h2><div class="cards">${morePosts.map(postCard).join('')}</div></div></section>` : ''}`;
-  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', name: b.name, url: url(b.path), image: UNS(barImgs(b)[0], 1200),
+  const bizImages = (b.imageSeo || []).map((m, i) => ({ '@type': 'ImageObject', contentUrl: absImg(b.images[i]), name: m.title, caption: m.caption, ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) }));
+  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', name: b.name, url: url(b.path), image: bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200),
     telephone: CFG.hotline,
     address: { '@type': 'PostalAddress', streetAddress: b.addr || b.area, addressLocality: `${b.area}, ${c.name}`, addressCountry: 'VN' } };
   if (hk) biz.openingHours = `Mo-Su ${b.hours.replace(/\s/g, '').replace('–', '-')}`;
@@ -1139,8 +1149,11 @@ const APP_ROUTES = [
 /* ---------- 12. 404, sitemap, robots ---------- */
 function misc(pages) {
   write('404.html', page({ title: 'Không tìm thấy trang – TopChill', desc: 'Trang bạn tìm không tồn tại.', pathRel: '404.html', noindex: true }, `<div class="wrap narrow" style="padding-block:60px"><h1 style="font-size:44px;text-transform:uppercase">Không tìm thấy trang</h1><p class="muted" style="margin-top:12px">Đường dẫn có thể đã đổi. Chọn thành phố để tìm bar tối nay:</p><div class="citylinks" style="margin-top:16px">${CITIES.filter(x => BARS.some(b => b.city === x.id)).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)}</a>`).join('')}</div><p style="margin-top:20px"><a class="btn btn-gold" href="${href('')}">Về trang chủ</a></p></div>`));
-  const urls = pages.filter(p => !p.noindex).map(p => `  <url><loc>${url(p.path)}</loc><lastmod>${p.lastmod || TODAY}</lastmod>${p.priority ? `<priority>${p.priority}</priority>` : ''}</url>`).join('\n');
-  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
+  const urls = pages.filter(p => !p.noindex).map(p => {
+    const imageTags = (p.images || []).map(m => `<image:image><image:loc>${esc(absImg(m.src))}</image:loc><image:title>${esc(m.title || m.alt || '')}</image:title>${m.caption ? `<image:caption>${esc(m.caption)}</image:caption>` : ''}</image:image>`).join('');
+    return `  <url><loc>${url(p.path)}</loc><lastmod>${p.lastmod || TODAY}</lastmod>${p.priority ? `<priority>${p.priority}</priority>` : ''}${imageTags}</url>`;
+  }).join('\n');
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`);
   write('robots.txt', INDEX
     ? `User-agent: *\nAllow: /\nDisallow: ${BASE}viet-bai/\nDisallow: ${BASE}quan-ly/\nDisallow: ${BASE}src/\nDisallow: ${BASE}content/\nDisallow: ${BASE}*?dat=\nDisallow: ${BASE}*?tp=\n\nSitemap: ${url('sitemap.xml')}\n`
     : `# Đang ở chế độ demo: chặn Google lập chỉ mục.\n# Bật "allowIndexing": true trong src/config.json khi đã có dữ liệu bar thật và tên miền chính thức.\nUser-agent: *\nDisallow: /\n`);
@@ -1191,8 +1204,11 @@ fs.copyFileSync(path.join(ROOT, 'src/install.js'), path.join(OUT, 'assets/instal
 // ảnh bar đã up
 { const src = path.join(ROOT, 'content/img/bars'), dst = path.join(OUT, 'img/bars');
   const cp = (a, b) => { fs.mkdirSync(b, { recursive: true }); for (const f of fs.readdirSync(a, { withFileTypes: true })) { if (f.isDirectory()) cp(path.join(a, f.name), path.join(b, f.name)); else if (/\.(webp|jpe?g|png)$/i.test(f.name)) fs.copyFileSync(path.join(a, f.name), path.join(b, f.name)); } };
+  if (fs.existsSync(dst)) fs.rmSync(dst, { recursive: true, force: true });
   if (fs.existsSync(src)) cp(src, dst);
-  const ks = path.join(ROOT, 'content/img/ktv'); if (fs.existsSync(ks)) cp(ks, path.join(OUT, 'img/ktv')); }
+  const ks = path.join(ROOT, 'content/img/ktv'), kd = path.join(OUT, 'img/ktv');
+  if (fs.existsSync(kd)) fs.rmSync(kd, { recursive: true, force: true });
+  if (fs.existsSync(ks)) cp(ks, kd); }
 GENERATED.push('assets/site.css', 'assets/chat.css', 'assets/chat.js', 'assets/ghep.js', 'assets/hscroll.js', 'assets/music.js', 'assets/install.js');
 {
   const order = ranked(BARS);
@@ -1211,8 +1227,8 @@ for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8'
 { const ni = eventsPage(); pages.push({ path: 'su-kien/', priority: '0.7', noindex: ni }); }
 ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
 sitemapPage(); pages.push({ path: 'so-do-web/', priority: '0.5' });
-if (KTV.length) { ktvListPage(); pages.push({ path: 'karaoke-ha-noi/', priority: '0.8' }); for (const k of KTV) { ktvPage(k); pages.push({ path: k.path, priority: '0.6' }); } }
-for (const b of BARS) { barPage(b); pages.push({ path: b.path, priority: '0.7' }); }
+if (KTV.length) { ktvListPage(); pages.push({ path: 'karaoke-ha-noi/', priority: '0.8' }); for (const k of KTV) { ktvPage(k); pages.push({ path: k.path, priority: '0.6', images: k.imageSeo || [] }); } }
+for (const b of BARS) { barPage(b); pages.push({ path: b.path, priority: '0.7', images: b.imageSeo || [] }); }
 blogIndex(); pages.push({ path: 'blog/', priority: '0.8' });
 POSTS.forEach((p, i) => { postPage(p, i); pages.push({ path: p.path, lastmod: p.updated, priority: '0.8' }); });
 badgePage(); pages.push({ path: 'huy-hieu/', priority: '0.3' });
