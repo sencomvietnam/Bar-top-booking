@@ -1174,7 +1174,7 @@
       "bonus": "",
       "rating": 4.9,
       "reviews": 100,
-      "hours": "19:00 – 04:00",
+      "hours": "21:00 – 03:00",
       "price": [
         300,
         1000
@@ -1241,7 +1241,24 @@
           "title": "APLUS HANOI – Club Hà Nội | TopChill",
           "caption": "Không gian APLUS HANOI tại Ba Đình, Hà Nội"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://www.technoairlines.com/club/aplus-hanoi",
+          "https://vietcetera.com/vn/a-plus-hanoi-gay-tieng-vang-quoc-te-lan-dau-gop-mat-trong-top-100-dj-mag-vi-tri-67-cao-nhat-viet-nam-2025",
+          "https://www.l-acoustics.com/fr/?p=1071213",
+          "https://www.tripadvisor.co.uk/Attraction_Review-g293924-d27168092-Reviews-A_Plus_Hanoi-Hanoi.html"
+        ],
+        "capacity": 800,
+        "age": "18+",
+        "dress": "Không mang dép tông (flip-flops)",
+        "highlights": [
+          "Hạng 43 DJ Mag Top 100 Clubs 2026 (lần đầu lọt top ở hạng 67 năm 2025)",
+          "Hệ thống âm thanh L-Acoustics",
+          "Sức chứa khoảng 800 khách"
+        ]
+      }
     },
     {
       "id": 20,
@@ -1290,7 +1307,16 @@
           "title": "JD's Bar & Grill – Pub Bình Dương | TopChill",
           "caption": "Không gian JD's Bar & Grill tại Thủ Dầu Một (P. Chánh Nghĩa), Bình Dương"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://www.foody.vn/binh-duong/bar-pub"
+        ],
+        "highlights": [
+          "Pizza đế mỏng được khách khen trên Foody"
+        ]
+      }
     },
     {
       "id": 21,
@@ -1370,7 +1396,19 @@
           "title": "Vita Club – Lounge Bình Dương | TopChill",
           "caption": "Không gian Vita Club tại Thủ Dầu Một, Bình Dương"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://www.foody.vn/binh-duong/bar-pub",
+          "https://www.foody.vn/binh-duong/vita-bbq-becamex-tower"
+        ],
+        "highlights": [
+          "Nằm trên tầng 4 tòa nhà Becamex Tower",
+          "Thường mời ca sĩ về hát",
+          "Cuối tuần nên đặt bàn trước vì hay hết bàn"
+        ]
+      }
     },
     {
       "id": 22,
@@ -1380,7 +1418,6 @@
       "addr": "25 Nguyễn Đình Chiểu, TP. Thủ Dầu Một, Bình Dương",
       "type": "Lounge",
       "hours": "18:00 – 00:00",
-      "hoursKnown": true,
       "price": [
         350,
         750
@@ -1426,7 +1463,17 @@
           "title": "Imperial Dragon Lounge – Lounge Bình Dương | TopChill",
           "caption": "Không gian Imperial Dragon Lounge tại Thủ Dầu Một, Bình Dương"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://mytour.vn/en/blog/bai-viet/discover-the-most-unique-bars-in-binh-duong-mytourvn.html"
+        ],
+        "highlights": [
+          "Ca sĩ, DJ nổi tiếng biểu diễn cuối tuần",
+          "Hay được chọn tổ chức tiệc sinh nhật"
+        ]
+      }
     },
     {
       "id": 23,
@@ -1436,7 +1483,6 @@
       "addr": "27 Lê Lai, P. Hòa Phú, TP. Thủ Dầu Một, Bình Dương",
       "type": "Cocktail bar",
       "hours": "17:00 – 01:00",
-      "hoursKnown": true,
       "price": [
         300,
         700
@@ -1503,7 +1549,19 @@
           "title": "Bee Beer Cocktail – Cocktail bar Bình Dương | TopChill",
           "caption": "Không gian Bee Beer Cocktail tại Thủ Dầu Một (P. Hòa Phú), Bình Dương"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://mia.vn/cam-nang-du-lich/bee-beer-cocktail-dia-diem-chill-bac-nhat-danh-cho-gioi-tre-6733",
+          "https://mytour.vn/vi/blog/bai-viet/bee-beer-cocktail-diem-chill-hap-dan-nhat-cho-gioi-tre.html"
+        ],
+        "highlights": [
+          "Có khu trong nhà và ngoài trời",
+          "Đối diện rừng cây xanh mát",
+          "Menu bia, cocktail, burger, combo shisha"
+        ]
+      }
     },
     {
       "id": 24,
@@ -1719,7 +1777,6 @@
       "addr": "81A Trần Phú, P. Cái Khế, Q. Ninh Kiều, Cần Thơ",
       "type": "Club",
       "hours": "16:00 – 01:00",
-      "hoursKnown": true,
       "price": [
         600,
         1100
@@ -1789,7 +1846,19 @@
           "title": "INU Beer Club & Lounge – Club Cần Thơ | TopChill",
           "caption": "Không gian INU Beer Club & Lounge tại Ninh Kiều (P. Cái Khế), Cần Thơ"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://mytour.vn/vi/blog/bai-viet/top-6-quan-bar-doc-dao-tai-can-tho.html",
+          "https://toplist.vn/top-list/quan-bar-lon-nhat-tai-can-tho-14699.htm"
+        ],
+        "highlights": [
+          "Có tầng lửng, quầy bar chính đặt ở giữa",
+          "Sự kiện hàng tuần với ca sĩ nổi tiếng",
+          "Rượu nhập khẩu và cocktail do bartender pha"
+        ]
+      }
     },
     {
       "id": 29,
@@ -1869,7 +1938,19 @@
           "title": "Golf Club – Club Cần Thơ | TopChill",
           "caption": "Không gian Golf Club tại Ninh Kiều (P. Cái Khế), Cần Thơ"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://mytour.vn/vi/blog/bai-viet/top-6-quan-bar-doc-dao-tai-can-tho.html",
+          "https://toplist.vn/top-list/quan-bar-lon-nhat-tai-can-tho-14699.htm"
+        ],
+        "highlights": [
+          "Hệ thống âm thanh, ánh sáng và dàn DJ nhập khẩu",
+          "Có dàn dancer biểu diễn",
+          "Thường đông, nguồn khuyên đặt bàn trước"
+        ]
+      }
     },
     {
       "id": 30,
@@ -1878,14 +1959,13 @@
       "area": "Ninh Kiều (P. Cái Khế)",
       "addr": "127 Trần Văn Khéo, P. Cái Khế, Q. Ninh Kiều, Cần Thơ",
       "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "17:00 – 02:00",
       "price": [
         400,
         1100
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Ca sĩ, DJ, vũ đoàn biểu diễn",
       "dress": "",
       "desc": "777 Club là club tại 127 Trần Văn Khéo, phường Cái Khế, quận Ninh Kiều, nằm trong các danh sách quán bar lớn tại Cần Thơ. Club đã hoạt động nhiều năm, thường xuyên có chương trình biểu diễn với ca sĩ, DJ và vũ đoàn. Đây là lựa chọn dành cho nhóm bạn muốn trải nghiệm không khí club sôi động về đêm ở trung tâm Ninh Kiều.",
       "rating": null,
@@ -1958,7 +2038,20 @@
           "title": "777 Club – Club Cần Thơ | TopChill",
           "caption": "Không gian 777 Club tại Ninh Kiều (P. Cái Khế), Cần Thơ"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://impresstravel.com/?p=50435",
+          "https://toplist.vn/top-list/quan-bar-lon-nhat-tai-can-tho-14699.htm"
+        ],
+        "vip": "Có gói VIP",
+        "highlights": [
+          "Chương trình biểu diễn ca sĩ, DJ, vũ công mỗi tối",
+          "Cocktail signature từ 150.000đ",
+          "Có combo rượu ngoại"
+        ]
+      }
     },
     {
       "id": 31,
@@ -2030,7 +2123,8 @@
           "title": "XK Club – Club Cần Thơ | TopChill",
           "caption": "Không gian XK Club tại Ninh Kiều, Cần Thơ"
         }
-      ]
+      ],
+      "verify": "closed?"
     },
     {
       "id": 32,
@@ -2618,8 +2712,7 @@
       "area": "Trung tâm Đà Lạt",
       "addr": "76 Trương Công Định",
       "type": "Cocktail bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "19:30 – 00:00",
       "price": [
         400,
         800
@@ -2687,7 +2780,19 @@
           "title": "The Fog Bar – Cocktail bar Đà Lạt | TopChill",
           "caption": "Không gian The Fog Bar tại Trung tâm Đà Lạt, Đà Lạt"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://mytour.vn/en/blog/bai-viet/top-10-trendiest-bars-in-lam-dong-province.html",
+          "https://toplist.vn/top-list/quan-bar-noi-tieng-nhat-o-lam-dong-22859.htm"
+        ],
+        "highlights": [
+          "Tường vẽ graffiti, cửa kính",
+          "Chai rượu treo ngược trên trần",
+          "Quán nhỏ nhưng có DJ mỗi tối"
+        ]
+      }
     },
     {
       "id": 43,
@@ -3007,7 +3112,8 @@
           "title": "The Balcony Speakeasy Bar – Cocktail bar Đà Lạt | TopChill",
           "caption": "Không gian The Balcony Speakeasy Bar tại Trung tâm Đà Lạt, Đà Lạt"
         }
-      ]
+      ],
+      "verify": "moved?"
     },
     {
       "id": 47,
@@ -3081,8 +3187,7 @@
       "area": "Trung tâm Đà Lạt",
       "addr": "24 Trương Công Định",
       "type": "Cocktail bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "15:00 – 01:00",
       "price": [
         300,
         1200
@@ -3161,7 +3266,19 @@
           "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt | TopChill",
           "caption": "Không gian Gemination Eatery & Bar tại Trung tâm Đà Lạt, Đà Lạt"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://thedotmagazine.com/we-go-native-at-dalats-gemination-cocktail-bar/",
+          "https://kupi.com/en-ae/explore/vietnam/da-lat/gemination-eatery-and-bar-da-lat"
+        ],
+        "highlights": [
+          "Do đội ngũ On The Rocks Đà Lạt mở",
+          "Cocktail dùng nông sản Đà Lạt (vd Bell Pepper từ 3 loại ớt Đà Lạt)",
+          "Giếng trời kính nhìn ra hàng bạch đàn"
+        ]
+      }
     },
     {
       "id": 49,
@@ -4140,13 +4257,12 @@
       "addr": "325 Trần Hưng Đạo",
       "type": "Club",
       "hours": "20:00 – 04:00",
-      "hoursKnown": true,
       "price": [
         450,
         750
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Pop thương mại, hip-hop, nhạc throwback",
       "dress": "",
       "desc": "New Golden Pine Pub & Club là phiên bản mới của Golden Pine, quán pub từng quen thuộc với khách quốc tế trên đường Bạch Đằng, nay chuyển về 325 Trần Hưng Đạo, Sơn Trà. Quán có không khí thân thiện, sôi động, thường có DJ và mở đến gần sáng. Phù hợp với khách du lịch và những ai muốn kéo dài cuộc vui sau nửa đêm.",
       "rating": null,
@@ -4219,7 +4335,18 @@
           "title": "New Golden Pine Pub & Club – Club Đà Nẵng | TopChill",
           "caption": "Không gian New Golden Pine Pub & Club tại Sơn Trà, Đà Nẵng"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://gtrip.vn/travel-blogs/bars-in-da-nang"
+        ],
+        "highlights": [
+          "Có đêm ladies' night",
+          "Có bàn bi-a",
+          "Đồ uống giá bình dân"
+        ]
+      }
     },
     {
       "id": 63,
@@ -6490,7 +6617,25 @@
           "title": "1900 Le Théâtre – Club Hà Nội | TopChill",
           "caption": "Không gian 1900 Le Théâtre tại Hoàn Kiếm, Hà Nội"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://djmag.com/top100clubs/2024/44/1900-le-theatre",
+          "https://www.vietnamairlines.com/en/plan-book/travel/travel-guide/hanoi-nightclub",
+          "https://www.viberate.com/venue/1900-le-theatre",
+          "https://www.technoairlines.com/club/1900-le-theatre-hanoi",
+          "https://mia.vn/cam-nang-du-lich/night-club-1900-le-theatre-13866"
+        ],
+        "capacity": 1500,
+        "age": "18+",
+        "highlights": [
+          "Hạng 44 DJ Mag Top 100 Clubs 2024",
+          "Sức chứa 1.500 khách (DJ Mag 2024)",
+          "Vé vào cửa Thứ Sáu – Thứ Bảy 200.000đ kèm 1 đồ uống"
+        ],
+        "hoursNote": "21:00 – 02:00"
+      }
     },
     {
       "id": 93,
@@ -6581,7 +6726,21 @@
           "title": "Hero Club – Club Hà Nội | TopChill",
           "caption": "Không gian Hero Club tại Ba Đình, Hà Nội"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://www.rustycompass.com/vietnam-travel-guide-233/hanoi-5/nightlife-17/hero-club-hanoi-1124",
+          "https://www.airbnb.com.vn/things-to-do/places/1548562",
+          "https://www.foody.vn/ha-noi/hero-bar-yen-phu",
+          "https://vinpearl.com/en/hanoi-night-clubs"
+        ],
+        "highlights": [
+          "Quầy DJ đặt trong cabin xe tải Liên Xô cũ",
+          "Phong cách công nghiệp, tranh tường siêu anh hùng và tranh cổ động",
+          "Có 2 tầng; đặt trước để có bàn ở tầng 1"
+        ]
+      }
     },
     {
       "id": 94,
@@ -7212,14 +7371,13 @@
       "area": "Hải An",
       "addr": "335 Văn Cao, Hải An",
       "type": "Pub",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "15:00 – 02:00",
       "price": [
         300,
         600
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Nhạc nền nhẹ; ban nhạc/ca sĩ biểu diễn live một số ngày",
       "dress": "",
       "desc": "Buzz Pub là pub theo phong cách Ireland truyền thống tại số 335 Văn Cao, quận Hải An, Hải Phòng. Không gian dùng nhiều gỗ, ánh sáng dịu và quầy bar dài kiểu pub châu Âu, phục vụ đồ ăn nhanh, cocktail, mocktail và bia tươi, có các buổi biểu diễn của nghệ sĩ trẻ. Quán quen thuộc với cả khách địa phương lẫn người nước ngoài sống và làm việc tại thành phố.",
       "rating": null,
@@ -7291,7 +7449,19 @@
           "title": "Buzz Pub – Pub Hải Phòng | TopChill",
           "caption": "Không gian Buzz Pub tại Hải An, Hải Phòng"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://kupi.com/en/explore/vietnam/haiphong/buzz-pub",
+          "https://mytour.vn/en/blog/bai-viet/top-7-most-famous-bars-in-hai-phong-mytour.html"
+        ],
+        "highlights": [
+          "Nội thất phong cách pub Ireland, quầy bar dài",
+          "Chiếu bóng đá Ngoại hạng Anh",
+          "Cocktail, mocktail, bia tươi"
+        ]
+      }
     },
     {
       "id": 104,
@@ -7702,7 +7872,6 @@
       "addr": "3 Phạm Ngũ Lão",
       "type": "Club",
       "hours": "21:00 – 02:00",
-      "hoursKnown": true,
       "price": [
         500,
         1000
@@ -7772,7 +7941,18 @@
           "title": "Đông Bar – Club Huế | TopChill",
           "caption": "Không gian Đông Bar tại Thuận Hóa (khu phố Tây), Huế"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vinwonders.com/en/wonderpedia/news/hue-bars/",
+          "https://vietnamdiscovery.com/hue/top-lists/best-nightclubs-in-hue/"
+        ],
+        "highlights": [
+          "Trang trí retro tông đỏ gạch",
+          "DJ set trực tiếp"
+        ]
+      }
     },
     {
       "id": 112,
@@ -7782,7 +7962,6 @@
       "addr": "56 Chu Văn An",
       "type": "Club",
       "hours": "17:00 – 03:00",
-      "hoursKnown": true,
       "price": [
         500,
         800
@@ -7829,7 +8008,18 @@
           "title": "Brown Eyes Bar – Club Huế | TopChill",
           "caption": "Không gian Brown Eyes Bar tại Thuận Hóa (khu phố Tây), Huế"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vinwonders.com/en/wonderpedia/news/hue-bars/",
+          "https://vietnamdiscovery.com/hue/top-lists/best-nightclubs-in-hue/"
+        ],
+        "highlights": [
+          "Sàn nhảy rộng",
+          "Mở đến 3 giờ sáng"
+        ]
+      }
     },
     {
       "id": 113,
@@ -7845,7 +8035,7 @@
         800
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Acoustic live và DJ",
       "dress": "",
       "desc": "DMZ Bar & Restaurant là pub tại 60 Lê Lợi, trên tuyến phố về đêm của khu phố Tây Huế, trang trí theo chủ đề quân sự. Quán phục vụ cocktail, rượu vang cùng các món Việt và Âu, nhân viên phục vụ nhanh và thân thiện. Phù hợp cho một tối thư giãn với bạn bè hoặc ghé lại sau khi dạo phố Tây.",
       "rating": null,
@@ -7908,7 +8098,21 @@
           "title": "DMZ Bar & Restaurant – Pub Huế | TopChill",
           "caption": "Không gian DMZ Bar & Restaurant tại Thuận Hóa (khu phố Tây), Huế"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vinwonders.com/en/wonderpedia/news/hue-bars/",
+          "https://vietnamdiscovery.com/hue/top-lists/best-nightclubs-in-hue/",
+          "https://www.airbnb.se/things-to-do/places/782836"
+        ],
+        "highlights": [
+          "Hoạt động từ năm 1994",
+          "Trang trí chủ đề quân sự",
+          "Có bàn bi-a"
+        ],
+        "hoursNote": "07:00 – 00:00"
+      }
     },
     {
       "id": 114,
@@ -7917,14 +8121,13 @@
       "area": "Thuận Hóa",
       "addr": "15/42 Nguyễn Công Trứ",
       "type": "Whisky bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "13:00 – 02:00",
       "price": [
         300,
         600
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Soft rock, ballad",
       "dress": "",
       "desc": "Secret Lounge Hue là lounge nằm trong hẻm 42 Nguyễn Công Trứ, có không gian sân vườn ngoài trời thư thái. Quán được giới thiệu với bộ sưu tập whisky phong phú cùng nhiều loại bia thủ công trong và ngoài nước, bên cạnh thực đơn cocktail sáng tạo. Chỗ ngồi có hạn nên nên đặt trước, phù hợp cho nhóm bạn muốn nhâm nhi trong không khí yên tĩnh.",
       "rating": null,
@@ -7965,7 +8168,19 @@
           "title": "Secret Lounge Hue – Whisky bar Huế | TopChill",
           "caption": "Không gian Secret Lounge Hue tại Thuận Hóa, Huế"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vinwonders.com/en/wonderpedia/news/hue-bars/",
+          "https://vietnamdiscovery.com/hue/top-lists/best-nightclubs-in-hue/"
+        ],
+        "highlights": [
+          "Khu vườn ngoài trời",
+          "2 bàn bi-a",
+          "TV lớn chiếu thể thao"
+        ]
+      }
     },
     {
       "id": 115,
@@ -8042,7 +8257,18 @@
           "title": "Imperial Craft Bia Brewpub – Pub Huế | TopChill",
           "caption": "Không gian Imperial Craft Bia Brewpub tại Thuận Hóa, Huế"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vinwonders.com/en/wonderpedia/news/hue-bars/"
+        ],
+        "highlights": [
+          "14 vòi bia thủ công, 12 loại ủ tại chỗ",
+          "Bia đặc trưng Tomb Town American Amber"
+        ],
+        "hoursNote": "14:00 – 23:00"
+      }
     },
     {
       "id": 116,
@@ -8835,8 +9061,7 @@
       "area": "Phường Nha Trang (Lộc Thọ cũ)",
       "addr": "38 Trần Phú",
       "type": "Club",
-      "hours": "20:00 – 02:00",
-      "hoursKnown": true,
+      "hours": "21:00 – 02:00",
       "price": [
         450,
         850
@@ -8916,7 +9141,20 @@
           "title": "HK Club Nha Trang – Club Nha Trang | TopChill",
           "caption": "Không gian HK Club Nha Trang tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vinwonders.com/vi/wonderpedia/news/top-quan-bar-nha-trang-quay-xuyen-man-dem-hot/",
+          "https://pk.trip.com/toplist/tripbest/nha-trang-best-clubs-100900005351/"
+        ],
+        "minSpend": "Miễn phí vé vào cửa",
+        "highlights": [
+          "Club dưới lòng đất, tầng hầm khách sạn Havana",
+          "Trần phủ đèn LED 3D",
+          "Tên cũ Havana Club"
+        ]
+      }
     },
     {
       "id": 128,
@@ -9122,7 +9360,8 @@
           "title": "Why Not Bar – Club Nha Trang | TopChill",
           "caption": "Không gian Why Not Bar tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang"
         }
-      ]
+      ],
+      "verify": "moved?"
     },
     {
       "id": 131,
@@ -9131,8 +9370,7 @@
       "area": "Phường Nha Trang (Lộc Thọ cũ)",
       "addr": "Công viên Bốn Mùa, 38 Trần Phú",
       "type": "Club",
-      "hours": "18:00 – 02:30",
-      "hoursKnown": true,
+      "hours": "20:00 – 02:00",
       "price": [
         500,
         900
@@ -9212,7 +9450,20 @@
           "title": "Paradise Club – Club Nha Trang | TopChill",
           "caption": "Không gian Paradise Club tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vinwonders.com/vi/wonderpedia/news/top-quan-bar-nha-trang-quay-xuyen-man-dem-hot/",
+          "https://pk.trip.com/toplist/tripbest/nha-trang-best-clubs-100900005351/"
+        ],
+        "vip": "Có khu sofa VIP và Super VIP",
+        "highlights": [
+          "Diện tích hơn 1.000 m²",
+          "Loa McCauley, laser, khói CO2",
+          "Màn LED 3D lớn trên sân khấu"
+        ]
+      }
     },
     {
       "id": 132,
@@ -9722,7 +9973,7 @@
         950
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Nhạc sống",
       "dress": "",
       "desc": "OCSEN Beach Bar & Club là quán bar nằm sát biển Bãi Trường, trong hẻm 124 Trần Hưng Đạo, xã Dương Tơ, Phú Quốc. Không gian trang trí đơn giản bằng gỗ, có ghế lười và nhiều chỗ ngồi hướng ra biển để ngắm hoàng hôn, thực đơn đồ uống đa dạng. Buổi tối quán có biểu diễn múa lửa, phù hợp với nhóm bạn và du khách muốn thư giãn bên bờ biển.",
       "rating": null,
@@ -9785,7 +10036,18 @@
           "title": "OCSEN Beach Bar & Club – Beach club Phú Quốc | TopChill",
           "caption": "Không gian OCSEN Beach Bar & Club tại Bãi Trường – Dương Tơ, Phú Quốc"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://visitphuquoc.com.vn/en/ocsen-beach-bar-club-771",
+          "https://vinpearl.com/en/best-bars-in-phu-quoc"
+        ],
+        "highlights": [
+          "Bãi biển hướng hoàng hôn",
+          "Có nhạc sống và sự kiện buổi tối"
+        ]
+      }
     },
     {
       "id": 141,
@@ -9862,7 +10124,18 @@
           "title": "Chuồn Chuồn Bistro & Skybar – Rooftop Phú Quốc | TopChill",
           "caption": "Không gian Chuồn Chuồn Bistro & Skybar tại Đồi Sao Mai, Dương Đông, Phú Quốc"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://visitphuquoc.com.vn/en/chuon-chuon-bistro-skybar-767"
+        ],
+        "highlights": [
+          "Nằm trên đồi, view toàn cảnh thị trấn Dương Đông và biển",
+          "Quán xây quanh một cây lớn",
+          "Điểm ngắm hoàng hôn"
+        ]
+      }
     },
     {
       "id": 142,
@@ -9871,8 +10144,7 @@
       "area": "Bãi Trường",
       "addr": "Tầng 19, InterContinental Phu Quoc Long Beach Resort",
       "type": "Rooftop",
-      "hours": "17:00 – 00:00",
-      "hoursKnown": true,
+      "hours": "17:00 – 23:00",
       "price": [
         450,
         1050
@@ -9933,7 +10205,18 @@
           "title": "INK 360 Rooftop Bar – Rooftop Phú Quốc | TopChill",
           "caption": "Không gian INK 360 Rooftop Bar tại Bãi Trường, Phú Quốc"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://phuquoc.intercontinental.com/dining/ink-360/"
+        ],
+        "highlights": [
+          "Rooftop bar cao nhất Phú Quốc, tầng 19",
+          "Thiết kế xúc tu lấy cảm hứng Kraken của Ashley Sutton",
+          "View toàn cảnh biển và hoàng hôn"
+        ]
+      }
     },
     {
       "id": 143,
@@ -9949,7 +10232,7 @@
         800
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "DJ set",
       "dress": "",
       "desc": "Sailing Club Phu Quoc là beach club bên bờ Bãi Trường, thuộc khu phức hợp Phu Quoc Marina, cạnh InterContinental. Nơi đây có hồ bơi vô cực với quầy bar dưới nước, ghế tắm nắng và lounge bar ven biển, phục vụ cả đồ ăn châu Á. Khi đêm xuống có biểu diễn múa lửa và DJ, phù hợp với du khách muốn kết hợp ăn tối và tiệc tùng bên biển.",
       "rating": null,
@@ -10014,7 +10297,18 @@
           "title": "Sailing Club Phu Quoc – Beach club Phú Quốc | TopChill",
           "caption": "Không gian Sailing Club Phu Quoc tại Bãi Trường, Phú Quốc"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vietnam.travel/things-to-do/sailing-club-phu-quoc"
+        ],
+        "highlights": [
+          "Hồ bơi vô cực hướng biển có swim-up bar",
+          "Show múa lửa trên cát lúc hoàng hôn",
+          "Nội thất của Gfab Architects bằng mây, tre"
+        ]
+      }
     },
     {
       "id": 144,
@@ -10024,7 +10318,6 @@
       "addr": "185 Trần Hưng Đạo",
       "type": "Cocktail bar",
       "hours": "18:00 – 01:00",
-      "hoursKnown": true,
       "price": [
         300,
         700
@@ -10079,7 +10372,18 @@
           "title": "Bittersweet & Co. – Cocktail bar Phú Quốc | TopChill",
           "caption": "Không gian Bittersweet & Co. tại Dương Đông – Trần Hưng Đạo, Phú Quốc"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://visitphuquoc.com.vn/en/bittersweet-co-bar-761",
+          "https://www.tatlerasia.com/dining/bittersweet-co-vn-en"
+        ],
+        "highlights": [
+          "Cocktail không menu, pha theo yêu cầu",
+          "Speakeasy ẩn sau một cửa hàng sô-cô-la"
+        ]
+      }
     },
     {
       "id": 145,
@@ -10088,8 +10392,7 @@
       "area": "Bãi Trường – Dương Tơ",
       "addr": "Ấp 3, đường Bào, Dương Tơ",
       "type": "Beach club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "08:00 – 22:00",
       "price": [
         500,
         1100
@@ -10160,7 +10463,19 @@
           "title": "Sunset Sanato Beach Club – Beach club Phú Quốc | TopChill",
           "caption": "Không gian Sunset Sanato Beach Club tại Bãi Trường – Dương Tơ, Phú Quốc"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/sunset-sanato-phu-quoc-review-2026-a-check-in-guide-28278",
+          "https://mia.vn/cam-nang-du-lich/bai-bien-sunset-sanato-21449"
+        ],
+        "minSpend": "Vé vào cổng 100.000đ/người",
+        "highlights": [
+          "Vé vào 100.000đ/người",
+          "Khách lưu trú Sunset Sanato Resort vào beach club miễn phí"
+        ]
+      }
     },
     {
       "id": 146,
@@ -10878,13 +11193,12 @@
       "addr": "Đường bao biển bãi tắm Sun Group, Bãi Cháy",
       "type": "Beach club",
       "hours": "08:00 – 02:00",
-      "hoursKnown": true,
       "price": [
         500,
         1200
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "DJ, Beach party",
       "dress": "",
       "desc": "Valley Beach Club là beach club ngoài trời ngay trên bãi tắm Sun Group, đường bao biển Bãi Cháy, Hạ Long. Ban ngày khách có thể thư giãn và xuống tắm biển, buổi tối nơi đây tổ chức các sự kiện âm nhạc với hệ thống loa K2-L'Acoustics. Không gian mở rộng rãi, thường rất đông vào mùa du lịch hè, phù hợp với nhóm bạn thích tiệc bãi biển.",
       "rating": null,
@@ -10959,7 +11273,19 @@
           "title": "Valley Beach Club – Beach club Hạ Long | TopChill",
           "caption": "Không gian Valley Beach Club tại Bãi Cháy, Hạ Long"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://toplist.vn/top-list/quan-bar-noi-tieng-nhat-tp-ha-long-quang-ninh-54381.htm",
+          "https://mytour.vn/vi/blog/bai-viet/top-10-quan-beer-club-noi-tieng-o-tinh-quang-ninh.html"
+        ],
+        "highlights": [
+          "Nằm ngay bãi biển, không gian mở",
+          "Từng có Tuấn Hưng, Noo Phước Thịnh và nhiều DJ biểu diễn",
+          "Có đội dancer chuyên nghiệp"
+        ]
+      }
     },
     {
       "id": 157,
@@ -11229,7 +11555,6 @@
       "addr": "Tổ 7, Khu 4, Bãi Cháy",
       "type": "Club",
       "hours": "20:00 – 02:00",
-      "hoursKnown": true,
       "price": [
         500,
         1100
@@ -11285,7 +11610,21 @@
           "title": "H Club – Club Hạ Long | TopChill",
           "caption": "Không gian H Club tại Bãi Cháy, Hạ Long"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://toplist.vn/top-list/quan-bar-noi-tieng-nhat-tp-ha-long-quang-ninh-54381.htm",
+          "https://mytour.vn/vi/blog/bai-viet/top-10-quan-beer-club-noi-tieng-o-tinh-quang-ninh.html"
+        ],
+        "capacity": 1200,
+        "vip": "Có khu VIP 30 bàn, mỗi bàn VIP có booth dancer riêng",
+        "highlights": [
+          "Sức chứa 1.200 khách, diện tích 4.000 m²",
+          "Khu VIP 30 bàn đặt tên theo địa danh Hạ Long",
+          "Âm thanh nhập khẩu từ London"
+        ]
+      }
     },
     {
       "id": 162,
@@ -11294,8 +11633,7 @@
       "area": "Yết Kiêu",
       "addr": "Tổ 6, Khu 6, Yết Kiêu",
       "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "19:00 – 04:00",
       "price": [
         600,
         1500
@@ -11351,7 +11689,20 @@
           "title": "New Hạ Long Club – Club Hạ Long | TopChill",
           "caption": "Không gian New Hạ Long Club tại Yết Kiêu, Hạ Long"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://toplist.vn/top-list/quan-bar-noi-tieng-nhat-tp-ha-long-quang-ninh-54381.htm",
+          "https://mytour.vn/vi/blog/bai-viet/top-10-quan-beer-club-noi-tieng-o-tinh-quang-ninh.html"
+        ],
+        "capacity": 1500,
+        "highlights": [
+          "Sức chứa 1.500 khách",
+          "Vốn đầu tư hơn 3 triệu USD",
+          "Sân khấu trung tâm lớn, có ca sĩ và DJ biểu diễn"
+        ]
+      }
     },
     {
       "id": 163,
@@ -11857,8 +12208,7 @@
       "area": "Bãi Cháy",
       "addr": "",
       "type": "Beach club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "10:30 – 23:00",
       "price": [
         500,
         900
@@ -11931,7 +12281,18 @@
           "title": "Chill Beach Bar – Beach club Hạ Long | TopChill",
           "caption": "Không gian Chill Beach Bar tại Bãi Cháy, Hạ Long"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://ph.trip.com/restaurant/vietnam/tuan%20chau/detail/Chill%20Beach%20Bar%20-%20H%E1%BA%A1%20Long-153187623",
+          "https://vinpearl.com/en/bai-chay-beach-ha-long"
+        ],
+        "highlights": [
+          "Quán bar bên bãi biển đường Kỳ Quan, Bãi Cháy",
+          "View núi đá vôi vịnh Hạ Long"
+        ]
+      }
     },
     {
       "id": 172,
@@ -13629,7 +13990,7 @@
         700
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "DJ từ khoảng 22:00; acoustic mỗi tối thứ Bảy",
       "dress": "",
       "desc": "OASKY Restaurant & Lounge là rooftop bar trên tầng 36 tòa Oasky (Sơn Thịnh 2), 02 Lê Hồng Phong, phường Thắng Tam, Vũng Tàu. Từ độ cao này, khách có thể nhìn bao quát cả thành phố lẫn biển. Thời điểm được yêu thích nhất là lúc hoàng hôn, các tối cuối tuần thường có sự kiện, phù hợp cho buổi hẹn hò, gặp gỡ bạn bè hoặc tiếp khách.",
       "rating": null,
@@ -13691,7 +14052,20 @@
           "title": "OASKY Restaurant & Lounge – Rooftop Vũng Tàu | TopChill",
           "caption": "Không gian OASKY Restaurant & Lounge tại Thắng Tam, Vũng Tàu"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://mia.vn/cam-nang-du-lich/ngam-canh-ngoan-muc-tren-tang-cao-oasky-restaurant-lounge-vung-tau-1263",
+          "https://toplist.vn/top-list/quan-rooftop-bar-noi-tieng-o-vung-tau-56885.htm"
+        ],
+        "highlights": [
+          "Tầng 36 tòa Sơn Thịnh 2, view biển – thành phố",
+          "DJ biểu diễn từ khoảng 22:00",
+          "Nhạc acoustic tối thứ Bảy"
+        ],
+        "hoursNote": "15:00 – 03:00"
+      }
     },
     {
       "id": 195,
@@ -13701,7 +14075,6 @@
       "addr": "Tầng 20, Fusion Suites, 2 Trương Công Định",
       "type": "Rooftop",
       "hours": "10:00 – 23:00",
-      "hoursKnown": true,
       "price": [
         500,
         900
@@ -13770,7 +14143,19 @@
           "title": "Breeze Rooftop Bar – Rooftop Vũng Tàu | TopChill",
           "caption": "Không gian Breeze Rooftop Bar tại Phường 2, Vũng Tàu"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://toplist.vn/top-list/quan-rooftop-bar-noi-tieng-o-vung-tau-56885.htm",
+          "https://vietnamcoracle.com/fusion-suites-vung-tau-review"
+        ],
+        "highlights": [
+          "Hồ bơi vô cực trên tầng thượng",
+          "Chòi nghỉ có rèm cạnh hồ bơi",
+          "View hoàng hôn Bãi Trước"
+        ]
+      }
     },
     {
       "id": 196,
@@ -13780,7 +14165,6 @@
       "addr": "117 Thùy Vân",
       "type": "Rooftop",
       "hours": "15:30 – 23:00",
-      "hoursKnown": true,
       "price": [
         400,
         1300
@@ -13850,7 +14234,18 @@
           "title": "On The Top Bar – ibis Styles – Rooftop Vũng Tàu | TopChill",
           "caption": "Không gian On The Top Bar – ibis Styles tại Thắng Tam, Vũng Tàu"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://toplist.vn/top-list/quan-rooftop-bar-noi-tieng-o-vung-tau-56885.htm",
+          "https://all.accor.com/hotel/B2U9/index.en.shtml"
+        ],
+        "highlights": [
+          "Bar hồ bơi trên tầng thượng ibis Styles",
+          "Hồ bơi vô cực, view 360° hướng Bãi Sau"
+        ]
+      }
     },
     {
       "id": 197,
@@ -14817,7 +15212,8 @@
           "title": "Track 42 – Club Hà Nội | TopChill",
           "caption": "Không gian Track 42 tại Ba Đình, Hà Nội"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "dress": "",
@@ -14869,7 +15265,8 @@
           "title": "Maxx Bar & Lounge – Lounge Hà Nội | TopChill",
           "caption": "Không gian Maxx Bar & Lounge tại Hoàn Kiếm, Hà Nội"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "dress": "",
@@ -14933,7 +15330,14 @@
           "title": "Cosmos Club – Club Hà Nội | TopChill",
           "caption": "Không gian Cosmos Club tại Hoàn Kiếm, Hà Nội"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vinpearl.com/en/hanoi-night-clubs",
+          "https://vinwonders.com/en/wonderpedia/news/hanoi-night-clubs-top-11-choices/"
+        ]
+      }
     },
     {
       "id": 214,
@@ -15025,7 +15429,19 @@
           "title": "Canalis Club – Club Sài Gòn | TopChill",
           "caption": "Không gian Canalis Club tại Quận 3, Sài Gòn"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vinwonders.com/en/wonderpedia/news/night-clubs-in-ho-chi-minh-city/"
+        ],
+        "highlights": [
+          "Màn hình LED lớn bao quanh không gian",
+          "Sân khấu trung tâm với DJ, vũ công biểu diễn",
+          "Có dịch vụ chai (bottle service)"
+        ],
+        "hoursNote": "20:30 – 02:00"
+      }
     },
     {
       "id": 215,
@@ -15035,7 +15451,6 @@
       "addr": "175/22 Phạm Ngũ Lão",
       "type": "Club",
       "hours": "21:00 – 03:00",
-      "hoursKnown": true,
       "price": [
         400,
         1000
@@ -15116,7 +15531,23 @@
           "title": "Khu 13 Sài Gòn – Club Sài Gòn | TopChill",
           "caption": "Không gian Khu 13 Sài Gòn tại Quận 1, Sài Gòn"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://khu13saigon.com/en"
+        ],
+        "capacity": 200,
+        "vip": "Có khu VIP Sofa và Ultra VIP (bàn, không phải phòng kín)",
+        "minSpend": "Tối thiểu: Standing 759.000đ; Stage Area 2.399.000đ; VIP Sofa 5.399.000đ; Ultra VIP 12.999.000đ (chưa VAT, phí dịch vụ)",
+        "age": "18+",
+        "dress": "Phong cách, năng động; không dép lê, đồ thể thao",
+        "highlights": [
+          "Sức chứa khoảng 200 khách",
+          "Trần LED đổi hiệu ứng theo nhạc, khung thép và lưới kim loại",
+          "Sự kiện hằng tuần 7E EXTENSION: FRIDAY 13"
+        ]
+      }
     },
     {
       "id": 216,
@@ -15174,7 +15605,18 @@
           "credit": "Unsplash",
           "source": "https://unsplash.com/s/photos/club"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://www.nightlifevietnam.com/vi/places/frolic-bar"
+        ],
+        "highlights": [
+          "Show drag mỗi tối thứ Bảy",
+          "Bar LGBTQ+ do chủ là người đồng tính điều hành",
+          "Mỗi đêm một chủ đề riêng"
+        ]
+      }
     },
     {
       "id": 217,
@@ -15233,7 +15675,8 @@
           "credit": "Unsplash",
           "source": "https://unsplash.com/s/photos/jazz%20bar"
         }
-      ]
+      ],
+      "verify": "closed?"
     },
     {
       "id": 218,
@@ -15242,8 +15685,7 @@
       "area": "Quận 1",
       "addr": "11-21 Hàm Nghi",
       "type": "Club",
-      "hours": "21:00 – 03:00",
-      "hoursKnown": false,
+      "hours": "22:00 – 03:00",
       "price": [
         400,
         1000
@@ -15315,7 +15757,23 @@
           "title": "D-Rave Club SGN – Club Sài Gòn | TopChill",
           "caption": "Không gian D-Rave Club SGN tại Quận 1, Sài Gòn"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://vibessaigon.com/projects/d-rave-club-sgn-ham-nghi-quan-1/",
+          "https://chillvietnam.com/d-rave-club-rave-till-dawn-giua-trung-tam-quan-1/"
+        ],
+        "capacity": 200,
+        "vip": "Có khu VIP Sofa riêng cho nhóm lớn/sự kiện",
+        "age": "18+",
+        "dress": "Smart casual trở lên; không dép lê, quần đùi thể thao",
+        "highlights": [
+          "Vòng đèn 360° quanh sàn nhảy",
+          "Sức chứa khoảng 200 khách",
+          "Lady Night thứ Tư, Special Guest Night thứ Sáu"
+        ]
+      }
     },
     {
       "id": 219,
@@ -15400,7 +15858,23 @@
           "title": "Fetti Social Club – Lounge Sài Gòn | TopChill",
           "caption": "Không gian Fetti Social Club tại Quận 1, Sài Gòn"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://fetticlubsaigon.com/en"
+        ],
+        "vip": "Có Sofa V và Sofa SVIP sát sân khấu/DJ",
+        "minSpend": "Tối thiểu (CN–T5 / T6–T7): Zone C 0 / 3 triệu; Sofa V 3 / 6 triệu; Sofa SVIP 6 / 12 triệu",
+        "age": "18+",
+        "dress": "Smart casual; không dép lê, đồ thể thao",
+        "highlights": [
+          "Quầy DJ tròn dưới cụm quả cầu gương lớn",
+          "Nội thất đỏ thẫm, rèm nhung đỏ",
+          "DJ resident mỗi tối, Ladies Night theo chủ đề"
+        ],
+        "hoursNote": "20:00 – 02:00"
+      }
     },
     {
       "id": 220,
@@ -15410,7 +15884,6 @@
       "addr": "148 Cống Quỳnh",
       "type": "Club",
       "hours": "21:00 – 03:00",
-      "hoursKnown": true,
       "price": [
         500,
         1200
@@ -15492,7 +15965,22 @@
           "title": "CINÉ Saigon – Club Sài Gòn | TopChill",
           "caption": "Không gian CINÉ Saigon tại Quận 1, Sài Gòn"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://cineclubsaigon.com/en/faq"
+        ],
+        "capacity": 800,
+        "vip": "Có hạng bàn VIP Sofa",
+        "age": "18+",
+        "dress": "Smart casual; không dép lê, quần thể thao, áo ba lỗ",
+        "highlights": [
+          "Sức chứa 800 chỗ",
+          "Nằm trên nền rạp Thăng Long cũ",
+          "Lọt DJ Mag Top 100 Clubs"
+        ]
+      }
     },
     {
       "id": 221,
@@ -15502,7 +15990,6 @@
       "addr": "30 Thủ Khoa Huân",
       "type": "Club",
       "hours": "16:00 – 02:00",
-      "hoursKnown": true,
       "price": [
         300,
         800
@@ -15584,7 +16071,25 @@
           "title": "District K – Club Sài Gòn | TopChill",
           "caption": "Không gian District K tại Quận 1, Sài Gòn"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://districtk.com.vn/en",
+          "https://vinwonders.com/en/wonderpedia/news/night-clubs-in-ho-chi-minh-city/"
+        ],
+        "capacity": 400,
+        "vip": "Có bàn VIP Private khu riêng và phòng VIP cho tiệc",
+        "privateRoom": true,
+        "minSpend": "Tối thiểu: Bar 300.000đ; Sofa Standard 1,5 triệu; Sofa Premium 4,5 triệu; VIP Private 10 triệu (chưa VAT 10%, phí DV 5%)",
+        "age": "18+",
+        "dress": "Smart casual; không dép lê, đồ thể thao, áo ba lỗ",
+        "highlights": [
+          "Phố neon trong nhà, xe Cadillac cổ",
+          "Khu game: bi-a, bóng bàn, arcade, air hockey",
+          "Fire show, nhóm nhảy, CO2 và pháo giấy"
+        ]
+      }
     },
     {
       "id": 222,
@@ -15594,7 +16099,6 @@
       "addr": "Tầng 3, 66 Huỳnh Thúc Kháng",
       "type": "Club",
       "hours": "22:00 – 05:00",
-      "hoursKnown": true,
       "price": [
         500,
         1200
@@ -15676,7 +16180,23 @@
           "title": "Weeknd SGN – Club Sài Gòn | TopChill",
           "caption": "Không gian Weeknd SGN tại Quận 1, Sài Gòn"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://weekndclubsaigon.com.vn/en"
+        ],
+        "capacity": 300,
+        "vip": "Có bàn VIP riêng tư nhất, nhìn trọn sàn nhảy",
+        "minSpend": "Sofa 5.990.000đ (1–4 khách); Premium 10.990.000đ (1–8); VIP 19.900.000đ (1–10), chưa VAT, phí DV",
+        "openDays": "Thứ Sáu – Chủ nhật",
+        "age": "18+",
+        "highlights": [
+          "Sức chứa 300 khách",
+          "Âm thanh và laser đồng bộ theo nhạc",
+          "Đêm chủ đề với show khách mời"
+        ]
+      }
     },
     {
       "id": 223,
@@ -16021,14 +16541,13 @@
       "area": "Quận Hải Châu",
       "addr": "Lô 1, A9.4, Khu Công Viên Bắc Đài Tưởng Niệm, Phường Hòa Cường Bắc, Quận Hải Châu",
       "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "20:00 – 04:00",
       "price": [
         0,
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Dàn DJ, nhạc thịnh hành",
       "dress": "",
       "desc": "ADM Club Đà Nẵng là club tại Lô 1, A9.4, Khu Công Viên Bắc Đài Tưởng Niệm, Phường Hòa Cường Bắc, Quận Hải Châu, Đà Nẵng. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
@@ -16060,7 +16579,19 @@
           "title": "ADM Club Đà Nẵng – Club Đà Nẵng | TopChill",
           "caption": "Không gian ADM Club Đà Nẵng tại Quận Hải Châu, Đà Nẵng"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://danangfantasticity.com/en/bar-en/adm-club-new-club-but-is-a-stormar-club-that-was-crowded-nightly",
+          "https://vinpearl.com/en/da-nang-clubs"
+        ],
+        "highlights": [
+          "Hệ thống ánh sáng hiện đại, kiến trúc thực tế ảo chủ đề cyber city",
+          "Phục vụ rượu cao cấp và champagne",
+          "Mini-game có thưởng"
+        ]
+      }
     },
     {
       "id": 231,
@@ -16108,7 +16639,8 @@
           "title": "Airdrop Club – Club Đà Nẵng | TopChill",
           "caption": "Không gian Airdrop Club tại Quận Hải Châu, Đà Nẵng"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 232,
@@ -16204,7 +16736,8 @@
           "title": "AMG Lounge & Bar – Lounge Hạ Long | TopChill",
           "caption": "Không gian AMG Lounge & Bar tại Thành phố Uông Bí, Hạ Long"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 234,
@@ -16684,7 +17217,8 @@
           "title": "Big3Ball – Club Hạ Long | TopChill",
           "caption": "Không gian Big3Ball tại Thành phố Hạ Long, Hạ Long"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 244,
@@ -16780,7 +17314,8 @@
           "title": "Black Hole Bar – Club Đà Nẵng | TopChill",
           "caption": "Không gian Black Hole Bar tại Quận Ngũ Hành Sơn, Đà Nẵng"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 246,
@@ -16828,7 +17363,8 @@
           "title": "Blank Lounge And Bar – Lounge Đà Nẵng | TopChill",
           "caption": "Không gian Blank Lounge And Bar tại Quận Sơn Trà, Đà Nẵng"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 247,
@@ -17020,7 +17556,8 @@
           "title": "BUNNY Bar & Lounge 1 – Lounge Đà Nẵng | TopChill",
           "caption": "Không gian BUNNY Bar & Lounge 1 tại Quận Hải Châu, Đà Nẵng"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 251,
@@ -17260,7 +17797,8 @@
           "title": "Cartier Lounge – Lounge Nha Trang | TopChill",
           "caption": "Không gian Cartier Lounge tại Thành phố Nha Trang, Nha Trang"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 256,
@@ -17596,7 +18134,8 @@
           "title": "Đất Cảng Club – Club Hải Phòng | TopChill",
           "caption": "Không gian Đất Cảng Club tại Huyện Kiến Thụy, Hải Phòng"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 263,
@@ -17701,14 +18240,13 @@
       "area": "Thành phố Nha Trang",
       "addr": "51A Vân Đồn, Phường Phước Hòa, Thành phố Nha Trang, Khánh Hòa",
       "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "20:00 – 02:00",
       "price": [
         0,
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Vinahouse, EDM, Deep House",
       "dress": "",
       "desc": "DOM là club tại 51A Vân Đồn, Phường Phước Hòa, Thành phố Nha Trang, Khánh Hòa, Nha Trang. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
@@ -17740,7 +18278,16 @@
           "title": "DOM – Club Nha Trang | TopChill",
           "caption": "Không gian DOM tại Thành phố Nha Trang, Nha Trang"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://waytovietnam.com/travel-guides/Entertainment/night-clubs-entertainment-in-nha-trang.htm"
+        ],
+        "highlights": [
+          "Nội thất phong cách industrial: quầy bar trung tâm, tường gạch thô, đèn neon"
+        ]
+      }
     },
     {
       "id": 266,
@@ -17788,7 +18335,8 @@
           "title": "Dragon Club – Club Bình Dương | TopChill",
           "caption": "Không gian Dragon Club tại Thành phố Bến Cát, Bình Dương"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 267,
@@ -18652,7 +19200,8 @@
           "title": "HMT Club – Club Hải Phòng | TopChill",
           "caption": "Không gian HMT Club tại Quận Lê Chân, Hải Phòng"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 285,
@@ -18892,7 +19441,17 @@
           "title": "Human TDM – Club Bình Dương | TopChill",
           "caption": "Không gian Human TDM tại Thành phố Thủ Dầu Một, Bình Dương"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://toplist.vn/top-list/quan-bar-doc-dao-nhat-nen-thu-tai-binh-duong-57373.htm"
+        ],
+        "highlights": [
+          "Thường mời ca sĩ nổi tiếng biểu diễn",
+          "Lịch sự kiện dày"
+        ]
+      }
     },
     {
       "id": 290,
@@ -19084,7 +19643,8 @@
           "title": "Kaizen Club – Club Cần Thơ | TopChill",
           "caption": "Không gian Kaizen Club tại Quận Ninh Kiều, Cần Thơ"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 294,
@@ -19180,7 +19740,8 @@
           "title": "Khu 13 Cần Thơ – Club Cần Thơ | TopChill",
           "caption": "Không gian Khu 13 Cần Thơ tại Quận Ninh Kiều, Cần Thơ"
         }
-      ]
+      ],
+      "verify": "moved?"
     },
     {
       "id": 296,
@@ -19516,7 +20077,8 @@
           "title": "LOX Vũng Tàu – Club Vũng Tàu | TopChill",
           "caption": "Không gian LOX Vũng Tàu tại Thành phố Vũng Tàu, Vũng Tàu"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 303,
@@ -20108,7 +20670,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "DJ chuyên nghiệp, nhạc Nonstop bass mạnh; ca sĩ biểu diễn",
       "dress": "",
       "desc": "MONACO BAR - RESTAURANT là club tại 156 Nguyễn Công Trứ, Phường 8, Thành phố Đà Lạt, Lâm Đồng, Đà Lạt. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
@@ -20140,7 +20702,18 @@
           "title": "MONACO BAR - RESTAURANT – Club Đà Lạt | TopChill",
           "caption": "Không gian MONACO BAR - RESTAURANT tại Thành phố Đà Lạt, Đà Lạt"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://mytour.vn/en/blog/bai-viet/top-10-trendiest-bars-in-lam-dong-province.html"
+        ],
+        "highlights": [
+          "Ca sĩ biểu diễn mỗi đêm",
+          "Nhạc Nonstop do DJ chuyên nghiệp chơi",
+          "Nên đặt bàn trước khi đi nhóm"
+        ]
+      }
     },
     {
       "id": 316,
@@ -20380,7 +20953,8 @@
           "title": "New HAVEN Club – Club Hải Phòng | TopChill",
           "caption": "Không gian New HAVEN Club tại Quận Hồng Bàng, Hải Phòng"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 321,
@@ -20396,7 +20970,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Vinahouse, House, Remix; DJ",
       "dress": "",
       "desc": "NEW MDM CLUB là club tại Thửa 1, Lô 26 Đường Lê Hồng Phong, Phường Đông Khê, Quận Ngô Quyền, TP. Hải Phòng, Hải Phòng. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
@@ -20428,7 +21002,21 @@
           "title": "NEW MDM CLUB – Club Hải Phòng | TopChill",
           "caption": "Không gian NEW MDM CLUB tại Quận Ngô Quyền, Hải Phòng"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://thuonghieucongluan.com.vn/new-mdm-club-diem-an-choi-hoanh-trang-bac-nhat-hai-phong-a81422.html",
+          "https://mytour.vn/en/blog/bai-viet/top-7-most-famous-bars-in-hai-phong-mytour.html"
+        ],
+        "vip": "Có vị trí bàn VIP",
+        "highlights": [
+          "Hơn 100 bàn",
+          "3 tầng, mỗi tầng khoảng 1.000 m²",
+          "Đèn laser, màn hình độ phân giải cao"
+        ],
+        "hoursNote": "21:00 – 02:00"
+      }
     },
     {
       "id": 322,
@@ -20668,7 +21256,8 @@
           "title": "Omega – Club Đà Lạt | TopChill",
           "caption": "Không gian Omega tại Thành phố Đà Lạt, Đà Lạt"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 327,
@@ -20956,7 +21545,8 @@
           "title": "QUẬN 1 – Club Huế | TopChill",
           "caption": "Không gian QUẬN 1 tại Thành phố Huế, Huế"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 333,
@@ -21052,7 +21642,8 @@
           "title": "Red Sky Club – Club Hải Phòng | TopChill",
           "caption": "Không gian Red Sky Club tại Huyện Cát Hải, Hải Phòng"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 335,
@@ -21196,7 +21787,8 @@
           "title": "Rooftop Lounge Nha Trang – Lounge Nha Trang | TopChill",
           "caption": "Không gian Rooftop Lounge Nha Trang tại Thành phố Nha Trang, Nha Trang"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 338,
@@ -22828,7 +23420,8 @@
           "title": "UNIC Lounge – Lounge Vũng Tàu | TopChill",
           "caption": "Không gian UNIC Lounge tại Thành phố Vũng Tàu, Vũng Tàu"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 372,
@@ -22924,7 +23517,8 @@
           "title": "Venus Lounge – Lounge Vũng Tàu | TopChill",
           "caption": "Không gian Venus Lounge tại Thành phố Vũng Tàu, Vũng Tàu"
         }
-      ]
+      ],
+      "verify": "no-source"
     },
     {
       "id": 374,
@@ -23164,7 +23758,19 @@
           "title": "Warm Night Club – Club Đà Lạt | TopChill",
           "caption": "Không gian Warm Night Club tại Thành phố Đà Lạt, Đà Lạt"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-03",
+        "sources": [
+          "https://mytour.vn/en/blog/bai-viet/top-10-trendiest-bars-in-lam-dong-province.html"
+        ],
+        "capacity": 1000,
+        "highlights": [
+          "Diện tích trên 2.000 m²",
+          "Sân khấu 3 tầng biểu diễn với màn LED",
+          "Hệ thống âm thanh, ánh sáng công suất lớn"
+        ]
+      }
     },
     {
       "id": 379,

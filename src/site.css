@@ -105,6 +105,7 @@ p{margin:0}
 .info{width:100%;border-collapse:collapse;font-size:15px;background:var(--surface);border-radius:16px;overflow:hidden;border:1px solid var(--line)}
 .info th,.info td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .info th{width:34%;color:var(--muted);font-weight:600}
+.qfacts{margin:10px 0 6px;padding-left:20px;line-height:1.7}.qfacts li{margin:4px 0}.qfacts em{font-style:normal;font-size:13px}
 .info tr:last-child th,.info tr:last-child td{border-bottom:0}
 .grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:start}
 .perkbox{display:flex;flex-direction:column;gap:10px}

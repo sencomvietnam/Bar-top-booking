@@ -78,6 +78,33 @@ const pad = n => String(n).padStart(2, '0');
 const P = b => b.partner !== false;
 const hoursTxt = b => b.hoursKnown === false ? 'Liên hệ tổng đài' : b.hours;
 const priceTxtS = b => b.priceKnown === false ? 'Giá: liên hệ' : `${b.price[0]}k–${b.price[1]}k/người`;
+// Nhóm khách phù hợp theo loại hình — luôn ghi rõ là ƯỚC TÍNH, không phải số liệu quán công bố.
+const GROUP_EST = { Club: [4, 20], Lounge: [2, 12], Rooftop: [2, 10], 'Cocktail bar': [2, 6], Pub: [2, 12], 'Beach club': [2, 15], 'Jazz bar': [2, 6], 'Whisky bar': [2, 6], 'Garden bar': [2, 10] };
+const FIT_EST = { Club: 'nhóm bạn quẩy, sinh nhật, tiệc cuối năm', Lounge: 'tiếp khách, sinh nhật, nhóm bạn trò chuyện', Rooftop: 'hẹn hò, ngắm thành phố, tiếp khách', 'Cocktail bar': 'hẹn hò, nhóm nhỏ thưởng thức cocktail', Pub: 'nhóm bạn uống bia, xem bóng đá, liên hoan', 'Beach club': 'nhóm bạn, du lịch, ngắm hoàng hôn', 'Jazz bar': 'hẹn hò, nghe nhạc sống', 'Whisky bar': 'tiếp khách, nhâm nhi whisky', 'Garden bar': 'nhóm bạn, ngồi ngoài trời' };
+function quickFacts(b, c) {
+  const f = b.facts || {}, pk = b.priceKnown !== false, hk = b.hoursKnown !== false, L = [];
+  L.push(`<b>${esc(b.name)}</b> là ${esc(b.type.toLowerCase())} ở ${esc(b.area)}, ${esc(c.name)}${b.addr ? `, địa chỉ ${esc(b.addr)}` : ''}.`);
+  if (hk) L.push(`Giờ mở cửa: ${esc(b.hours)}${f.openDays ? ` (${esc(f.openDays)})` : ''}${f.hoursNote ? ` <em class="muted">(có nguồn ghi ${esc(f.hoursNote)})</em>` : ''}.`);
+  else if (f.hoursNote) L.push(`Giờ mở cửa: theo nguồn công khai khoảng ${esc(f.hoursNote)} <em class="muted">(các nguồn ghi khác nhau, gọi tổng đài xác nhận)</em>.`);
+  else if (f.openDays) L.push(`Ngày mở cửa: ${esc(f.openDays)}.`);
+  if (f.capacity) L.push(`Sức chứa: khoảng ${fmt(f.capacity)} khách.`);
+  if (f.vip) L.push(f.vip === true ? 'Có khu/bàn VIP.' : `VIP: ${esc(String(f.vip).replace(/\.$/, ''))}.`);
+  if (f.minSpend) L.push(`Giá bàn / chi phí vào cửa: ${esc(String(f.minSpend).replace(/\.$/, ''))}.`);
+  if (f.privateRoom === true) L.push('Có phòng riêng (private room) cho nhóm.');
+  L.push(pk ? `Mức chi tham khảo: ${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ mỗi người.` : 'Mức chi: chưa có giá công bố, gọi tổng đài để hỏi.');
+  if (b.music || f.music) L.push(`Nhạc: ${esc(f.music || b.music)}.`);
+  if (f.dress || b.dress) L.push(`Dress code: ${esc(f.dress || b.dress)}.`);
+  if (f.age) L.push(`Độ tuổi: chỉ nhận khách ${esc(f.age)}, mang CCCD.`);
+  (f.highlights || []).filter(h => !/sức chứa/i.test(h)).slice(0, 3).forEach(h => L.push(`${esc(h)}.`.replace(/\.\.$/, '.')));
+  const g = GROUP_EST[b.type];
+  if (g && !f.capacity) L.push(`Nhóm phù hợp: khoảng ${g[0]}–${g[1]} người <em class="muted">(ước tính theo loại hình)</em>.`);
+  if (FIT_EST[b.type]) L.push(`Hợp với: ${FIT_EST[b.type]} <em class="muted">(ước tính)</em>.`);
+  L.push(`Đặt bàn: gọi tổng đài TopChill ${esc(CFG.hotline)}, không cần cọc${P(b) ? `, giảm ${b.deal}% bill` : ''}.`);
+  const fs_ = (f.sources || []).filter(u => /^https:\/\//.test(u)).slice(0, 4);
+  return `<h2 style="margin-top:28px">Thông tin nhanh về ${esc(b.name)}</h2>
+    <ul class="qfacts">${L.map(x => `<li>${x}</li>`).join('')}</ul>
+    <p class="muted" style="font-size:12px">${f.checked ? `Số liệu kiểm tra ${fmtDate(f.checked)}` : 'Số liệu tổng hợp'} từ nguồn công khai${fs_.length ? `: ${fs_.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="nofollow noopener">[${i + 1}]</a>`).join(' ')}` : ''}. Mục ghi "ước tính" là TopChill ước lượng, không phải quán công bố.</p>`;
+}
 for (const b of BARS) {
   if (!P(b)) { b.deal = 0; b.gpct = 0; b.bonus = ''; b.rating = null; b.reviews = 0; }
   const o = +b.hours.slice(0, 2); let c = +b.hours.slice(8, 10); if (c <= o) c += 24;
@@ -462,6 +489,95 @@ function landingPage(L) {
 }
 
 
+/* ---------- 7b2. Trang theo nhu cầu (VIP, sinh nhật, nhóm đông, tiếp khách) ---------- */
+const NEED_DEF = [
+  { key: 'vip', slug: 'bar-vip', label: 'Bar có bàn VIP', types: ['Club', 'Lounge', 'Rooftop', 'Whisky bar'], score: b => (b.facts?.vip ? 3 : 0) + (b.facts?.minSpend ? 1 : 0),
+    intro: 'Danh sách bar, club, lounge có khu bàn VIP hoặc sofa riêng cho nhóm muốn ngồi thoáng, gần sân khấu, có phục vụ riêng.',
+    crit: 'Quán có thông tin khu VIP, giá bàn công bố được xếp trước. Quán chưa công bố được đánh dấu "Hỏi tổng đài" để bạn xác nhận trước khi đi.',
+    tips: ['Hỏi rõ mức chi tối thiểu (minimum spend) của từng hạng bàn, đã gồm VAT và phí dịch vụ chưa.', 'Bàn VIP cuối tuần hết sớm, nên giữ trước 1–2 ngày.', 'Nhóm trên 10 người nên hỏi bàn ghép hoặc khu riêng.', 'Mang CCCD, club chỉ nhận khách từ 18 tuổi.'] },
+  { key: 'sinh-nhat', slug: 'bar-sinh-nhat', label: 'Bar tổ chức sinh nhật', types: ['Club', 'Lounge', 'Rooftop', 'Pub', 'Beach club'], score: b => (b.facts?.vip ? 2 : 0) + (b.facts?.capacity ? 1 : 0),
+    intro: 'Gợi ý bar, lounge, rooftop hợp tổ chức sinh nhật: có bàn nhóm, nhạc vui, nhiều quán nhận mang bánh hoặc hỗ trợ trang trí.',
+    crit: 'Ưu tiên quán có bàn nhóm, khu VIP hoặc sức chứa lớn. Việc mang bánh, trang trí, bắn pháo giấy tuỳ quy định từng quán, tổng đài sẽ hỏi giúp bạn.',
+    tips: ['Báo trước số khách và giờ đến để quán xếp bàn đủ chỗ.', 'Hỏi quán có cho mang bánh, có phụ thu cắt bánh không.', 'Muốn trang trí bàn, chiếu tên lên màn LED thì hỏi trước 1 ngày.', 'Đi nhóm đông nên đặt bàn VIP hoặc sofa để ngồi chung.'] },
+  { key: 'nhom-dong', slug: 'bar-nhom-dong', label: 'Bar cho nhóm đông', types: ['Club', 'Pub', 'Beach club', 'Lounge'], score: b => (b.facts?.capacity || 0) / 100,
+    intro: 'Bar, club, pub rộng, nhiều bàn lớn, hợp nhóm 10–30 người đi liên hoan, tất niên, team building buổi tối.',
+    crit: 'Quán có sức chứa công bố lớn được xếp trước. Quán chưa công bố sức chứa thì nhóm phù hợp là ước tính theo loại hình.',
+    tips: ['Đặt trước ít nhất 1 ngày với nhóm trên 10 người.', 'Hỏi quán có khu riêng, ghép bàn dài hay sofa lớn.', 'Thống nhất ngân sách mỗi người trước để chọn hạng bàn.', 'Về bằng taxi hoặc xe công nghệ, không lái xe sau khi uống.'] },
+  { key: 'tiep-khach', slug: 'bar-tiep-khach', label: 'Bar tiếp khách', types: ['Lounge', 'Rooftop', 'Whisky bar', 'Cocktail bar', 'Jazz bar'], score: b => (b.facts?.vip ? 1 : 0),
+    intro: 'Lounge, rooftop, whisky bar không gian sang, nhạc vừa phải, đủ yên để nói chuyện: hợp tiếp đối tác, khách công ty buổi tối.',
+    crit: 'Chọn quán nhạc không quá lớn, chỗ ngồi sofa hoặc view đẹp. Mức chi là giá tham khảo, gọi tổng đài để hỏi bàn yên tĩnh.',
+    tips: ['Đặt bàn góc hoặc khu ít ồn, tránh sát loa.', 'Rooftop nên đến trước 19h để có bàn view đẹp.', 'Hỏi trước quán có xuất hoá đơn VAT không.', 'Dress code smart casual là an toàn nhất.'] },
+];
+const NEEDS = [];
+for (const cid of ['hn', 'sg', 'dn']) {
+  const c = cityOf(cid);
+  for (const d of NEED_DEF) {
+    const pool = BARS.filter(b => b.city === cid && !b.verify && d.types.includes(b.type));
+    if (pool.length < 5) continue;
+    const order = ranked(pool);
+    const bars = pool.slice().sort((a, b) => (d.score(b) - d.score(a)) || (order.indexOf(a) - order.indexOf(b))).slice(0, 10);
+    NEEDS.push({ ...d, city: cid, c, name: `${d.label} ${c.name}`, path: `${d.slug}-${slugify(c.name)}/`, bars });
+  }
+}
+function needPage(N) {
+  const c = N.c, bars = N.bars, n = bars.length;
+  const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [N.name, N.path]];
+  const priced = bars.filter(b => b.priceKnown !== false && b.price && b.price[1] > 0);
+  const lo = priced.length ? Math.min(...priced.map(b => b.price[0])) : 0, hi = priced.length ? Math.max(...priced.map(b => b.price[1])) : 0;
+  const withFacts = bars.filter(b => b.facts);
+  const title = clip(`${N.name}: ${n} quán, giá bàn, sức chứa`, 60);
+  const desc = clip(`${N.name}: ${bars.slice(0, 3).map(b => b.name).join(', ')}… So sánh sức chứa, khu VIP, giá bàn, giờ mở cửa. Đặt bàn không cọc.`, 145);
+  const cap = b => b.facts?.capacity ? `~${fmt(b.facts.capacity)} khách` : (GROUP_EST[b.type] ? `${GROUP_EST[b.type][0]}–${GROUP_EST[b.type][1]} người/nhóm*` : '–');
+  const vipTxt = b => b.facts?.minSpend ? esc(b.facts.minSpend) : b.facts?.vip ? 'Có khu VIP' : 'Hỏi tổng đài';
+  const table = `<div class="tbl"><table><thead><tr><th>Quán</th><th>Khu vực</th><th>Sức chứa</th><th>VIP / giá bàn</th><th>Mức chi tham khảo</th><th>Giờ mở cửa</th></tr></thead><tbody>${bars.map(b => `<tr><td><a href="${href(b.path)}">${esc(b.name)}</a></td><td>${esc(b.area)}</td><td>${cap(b)}</td><td>${vipTxt(b)}</td><td>${b.priceKnown !== false ? `${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td><td>${esc(hoursTxt(b))}</td></tr>`).join('')}</tbody></table></div>
+  <p class="muted" style="font-size:12px;margin-top:8px">* Ước tính theo loại hình, không phải số quán công bố. Sức chứa, giá bàn có số cụ thể lấy từ nguồn công khai của quán, kiểm tra ${fmtDate(TODAY)}; có thể thay đổi.</p>`;
+  const sib = NEEDS.filter(x => x.city === N.city && x !== N), same = NEEDS.filter(x => x.key === N.key && x !== N);
+  const top = bars[0];
+  const faq = [
+    { q: `${N.name} nào nên đi?`, a: `${bars.slice(0, 4).map(b => b.name).join(', ')} đang đứng đầu danh sách ${N.name.toLowerCase()} trên TopChill. Gọi ${CFG.hotline} để tổng đài kiểm tra bàn trống tối nay.` },
+    ...(withFacts.some(b => b.facts.minSpend) ? [{ q: `Giá bàn VIP ở ${c.name} bao nhiêu?`, a: withFacts.filter(b => b.facts.minSpend).slice(0, 3).map(b => `${b.name}: ${b.facts.minSpend}`).join('. ') + '. Giá theo công bố của quán, có thể thay đổi.' }] : []),
+    ...(withFacts.some(b => b.facts.capacity) ? [{ q: `Bar nào ở ${c.name} có sức chứa lớn?`, a: withFacts.filter(b => b.facts.capacity).sort((a, b) => b.facts.capacity - a.facts.capacity).slice(0, 4).map(b => `${b.name} khoảng ${fmt(b.facts.capacity)} khách`).join(', ') + ' (theo nguồn công khai).' }] : []),
+    ...(lo ? [{ q: `Đi ${N.label.toLowerCase()} ở ${c.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người, chưa tính bàn VIP có mức chi tối thiểu riêng.` }] : []),
+    { q: `Đặt ${N.label.toLowerCase()} qua TopChill có cần cọc không?`, a: `Không. Gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số trên web, tổng đài gọi lại xác nhận bàn, số khách và giờ đến.` },
+  ];
+  const body = `
+<div class="wrap">${crumbsHtml(crumbs)}
+  <section class="phero">${img(barImgs(top), 1400, `${N.name}: ${top.name}`, { eager: true })}
+    <div class="phero-in">
+      <span class="eyebrow">${n} quán · cập nhật ${fmtDate(TODAY)}</span>
+      <h1>${esc(N.name)}</h1>
+      <p class="lead">${esc(N.intro)}</p>
+      <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></div>
+    </div>
+  </section>
+</div>
+<section class="sec"><div class="wrap narrow">
+  <h2>So sánh nhanh ${esc(N.name)}</h2>
+  <p class="lead-p" style="margin-bottom:14px">${esc(N.crit)}</p>
+  ${table}
+</div></section>
+<section class="sec"><div class="wrap">
+  <h2>${n} quán ${esc(N.label.toLowerCase())} ở ${esc(c.name)}</h2>
+  <ol class="blist">${bitems(bars, c)}</ol>
+</div></section>
+<section class="sec"><div class="wrap narrow">
+  <h2>Kinh nghiệm đặt ${esc(N.label.toLowerCase())}</h2>
+  <div class="prose"><ul>${N.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+  ${N.key === 'sinh-nhat' ? `<p>Xem thêm <a href="${href('blog/to-chuc-sinh-nhat-o-bar/')}">kinh nghiệm tổ chức sinh nhật ở bar</a>.</p>` : ''}</div>
+  <aside class="ctabox"><b>Giữ bàn ${esc(N.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số, tổng đài TopChill hỏi bàn trống, giá bàn và giữ chỗ giúp bạn, không cần cọc.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
+</div></section>
+<section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp</h2>${faqHtml(faq)}</div></section>
+<section class="sec"><div class="wrap">
+  <h2>Nhu cầu khác ở ${esc(c.name)}</h2>
+  <div class="citylinks"><a href="${href(c.path)}">Tất cả bar ${esc(c.name)}</a>${sib.map(x => `<a href="${href(x.path)}">${esc(x.name)}</a>`).join('')}</div>
+  ${same.length ? `<h2 style="margin-top:28px">${esc(N.label)} ở thành phố khác</h2><div class="citylinks">${same.map(x => `<a href="${href(x.path)}">${esc(x.name)}</a>`).join('')}</div>` : ''}
+</div></section>`;
+  const ld = [breadcrumbLd(crumbs),
+    { '@context': 'https://schema.org', '@type': 'ItemList', name: N.name, itemListElement: bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: url(b.path), name: b.name })) },
+    faqLd(faq)];
+  write(N.path + 'index.html', page({ title, desc, pathRel: N.path, image: barImgs(top)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
+}
+
 /* ---------- 7c. Trang khu vực ---------- */
 function areaPage(A) {
   const c = cityOf(A.city), bars = A.bars, n = bars.length;
@@ -812,6 +928,7 @@ ${faq.length ? `<section class="sec"><div class="wrap narrow"><h2>Câu hỏi th�
 ${related.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi bar</h2><div class="cards">${related.map(postCard).join('')}</div></div></section>` : ''}
 ${AREAS.filter(x => x.city === c.id).length ? `<section class="sec"><div class="wrap"><h2>Bar ${esc(c.name)} theo khu vực</h2><div class="citylinks">${AREAS.filter(x => x.city === c.id).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)} <small>${x.bars.length}</small></a>`).join('')}</div></div></section>` : ''}
 ${EVENTS.some(e => e.bar.city === c.id) ? `<section class="sec"><div class="wrap narrow"><h2>Sự kiện sắp tới ở ${esc(c.name)}</h2>${eventList(EVENTS.filter(e => e.bar.city === c.id).slice(0, 6))}<p><a href="${href('su-kien/')}">Xem tất cả sự kiện →</a></p></div></section>` : ''}
+${NEEDS.some(x => x.city === c.id) ? `<section class="sec"><div class="wrap"><h2>Tìm bar ${esc(c.name)} theo nhu cầu</h2><div class="citylinks">${NEEDS.filter(x => x.city === c.id).map(x => `<a href="${href(x.path)}">${esc(x.name)}</a>`).join('')}</div></div></section>` : ''}
 ${Object.values(LAND).filter(x => x.city === c.id).length ? `<section class="sec"><div class="wrap"><h2>Tìm bar ${esc(c.name)} theo loại hình</h2><div class="citylinks">${Object.values(LAND).filter(x => x.city === c.id).map(x => `<a href="${href(x.path)}">${esc(x.name)} <small>${x.bars.length}</small></a>`).join('')}</div></div></section>` : ''}
 <section class="sec"><div class="wrap"><h2>Bar ở thành phố khác</h2><div class="citylinks">${CITIES.filter(x => x.id !== c.id && BARS.some(b => b.city === x.id)).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)}</a>`).join('')}</div></div></section>`;
   const ld = [
@@ -868,6 +985,7 @@ function barPage(b) {
   <div>
     <h2>Giới thiệu ${esc(b.name)}</h2>
     <div class="prose"><p>${esc(b.desc)}</p></div>
+    ${quickFacts(b, c)}
     <h2 style="margin-top:28px">Thông tin cần biết</h2>
     <table class="info"><tbody>
       <tr><th scope="row">Địa chỉ</th><td>${esc(where)}</td></tr>
@@ -898,6 +1016,10 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
     address: { '@type': 'PostalAddress', streetAddress: b.addr || b.area, addressLocality: `${b.area}, ${c.name}`, addressCountry: 'VN' } };
   if (hk) biz.openingHours = `Mo-Su ${b.hours.replace(/\s/g, '').replace('–', '-')}`;
   if (pk) biz.priceRange = `${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ`;
+  { const f = b.facts || {};
+    if (f.capacity) biz.maximumAttendeeCapacity = f.capacity;
+    const am = [f.vip && 'Khu VIP', f.privateRoom === true && 'Phòng riêng'].filter(Boolean);
+    if (am.length) biz.amenityFeature = am.map(n => ({ '@type': 'LocationFeatureSpecification', name: n, value: true }));  }
   const ld = [breadcrumbLd(crumbs), biz, faqLd(faq), ...EVENTS.filter(e => e.bar === b).map(eventLd)];
   write(b.path + 'index.html', page({ title, desc, pathRel: b.path, image: barImgs(b)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', bookHref(b)) }));
 }
@@ -1154,8 +1276,26 @@ function misc(pages) {
     return `  <url><loc>${url(p.path)}</loc><lastmod>${p.lastmod || TODAY}</lastmod>${p.priority ? `<priority>${p.priority}</priority>` : ''}${imageTags}</url>`;
   }).join('\n');
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`);
+  // llms.txt: bản tóm tắt cho ChatGPT, Gemini, Perplexity, Claude đọc và trích dẫn
+  if (INDEX) {
+    const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}, không cần đặt cọc. Mỗi trang quán có địa chỉ, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp.`, '',
+      `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn không cọc, tổng đài gọi lại xác nhận', `- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`, ''];
+    for (const c of CITIES) {
+      const list = ranked(BARS.filter(b => b.city === c.id)).slice(0, 25); if (!list.length) continue;
+      L.push(`## Bar ${c.name}`, '', `- [Tất cả bar ${c.name}](${url(c.path)})`);
+      for (const N of NEEDS.filter(x => x.city === c.id)) L.push(`- [${N.name}](${url(N.path)}): ${N.bars.slice(0, 5).map(b => b.name).join(', ')}`);
+      for (const b of list) L.push(`- [${b.name}](${url(b.path)})${b.facts?.capacity ? ` (sức chứa ~${b.facts.capacity} khách${b.facts.vip ? ', có khu VIP' : ''})` : b.facts?.vip ? ' (có khu VIP)' : ''}: ${b.type}, ${b.addr && b.addr.toLowerCase().includes(String(b.area).toLowerCase()) ? b.addr : [b.addr, b.area].filter(Boolean).join(', ')}. Giờ: ${hoursTxt(b)}. ${priceTxtS(b)}${b.music ? '. Nhạc: ' + b.music : ''}`);
+      L.push('');
+    }
+    if (KTV.length) { L.push('## Karaoke Hà Nội', '', `- [Danh sách karaoke Hà Nội](${url('karaoke-ha-noi/')})`); for (const k of KTV.slice(0, 25)) L.push(`- [${k.name}](${url(k.path)}): ${ktvAddr(k)}, Hà Nội. ${ktvPrice(k)}`); L.push(''); }
+    L.push('## Cẩm nang', ''); for (const p of POSTS) L.push(`- [${p.title}](${url(p.path)}): ${p.description}`);
+    L.push('', '## Khác', '', `- [Ghép bàn đi bar](${url('ghep-ban/')})`, `- [Sơ đồ web](${url('so-do-web/')})`, `- [Giới thiệu](${url('gioi-thieu/')})`, '');
+    write('llms.txt', L.join('\n'));
+  }
+  const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'Google-Extended', 'PerplexityBot', 'ClaudeBot', 'Claude-SearchBot', 'Applebot-Extended', 'Bingbot'];
+  const DIS = `Disallow: ${BASE}viet-bai/\nDisallow: ${BASE}quan-ly/\nDisallow: ${BASE}src/\nDisallow: ${BASE}content/\nDisallow: ${BASE}*?dat=\nDisallow: ${BASE}*?tp=\n`;
   write('robots.txt', INDEX
-    ? `User-agent: *\nAllow: /\nDisallow: ${BASE}viet-bai/\nDisallow: ${BASE}quan-ly/\nDisallow: ${BASE}src/\nDisallow: ${BASE}content/\nDisallow: ${BASE}*?dat=\nDisallow: ${BASE}*?tp=\n\nSitemap: ${url('sitemap.xml')}\n`
+    ? `${AI_BOTS.map(b => `User-agent: ${b}`).join('\n')}\nAllow: /\n${DIS}\nUser-agent: *\nAllow: /\nDisallow: ${BASE}viet-bai/\nDisallow: ${BASE}quan-ly/\nDisallow: ${BASE}src/\nDisallow: ${BASE}content/\nDisallow: ${BASE}*?dat=\nDisallow: ${BASE}*?tp=\n\nSitemap: ${url('sitemap.xml')}\n`
     : `# Đang ở chế độ demo: chặn Google lập chỉ mục.\n# Bật "allowIndexing": true trong src/config.json khi đã có dữ liệu bar thật và tên miền chính thức.\nUser-agent: *\nDisallow: /\n`);
 }
 
@@ -1223,6 +1363,7 @@ const pages = [{ path: '', priority: '1.0' }, { path: 'kham-pha/', priority: '0.
 homePage();
 for (const c of CITIES) { const r = cityPage(c); pages.push({ path: r.path, noindex: r.noindex, priority: '0.9' }); }
 for (const L of Object.values(LAND)) { landingPage(L); pages.push({ path: L.path, priority: '0.8' }); }
+for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8' }); }
 for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8' }); }
 { const ni = eventsPage(); pages.push({ path: 'su-kien/', priority: '0.7', noindex: ni }); }
 ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
