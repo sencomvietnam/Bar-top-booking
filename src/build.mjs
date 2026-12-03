@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { barStory, TYPE, COMMON_TIPS } from './bar-story.mjs';
 import { CITY_SEO } from './seo-data.mjs';
 import { LOGO } from './logo.mjs';
+import { tcScore, TC_CRITERIA } from './score.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Thư mục đầu ra: mặc định gốc repo (GitHub Pages). Cloudflare Pages dùng OUT_DIR=dist để chỉ đưa bản build lên, không kèm mã nguồn.
@@ -45,6 +46,7 @@ const LIVE_BARS = DATA.bars.filter(b => !b.hidden).map(b => {
   const x = { ...b };
   if (x.promoUntil && x.promoUntil < TODAY_ISO) { x.bonus = 'Ưu đãi mới đang cập nhật, chat tổng đài để hỏi'; x.bonusNote = ''; }
   x.images = (x.images || []).map(p => p.startsWith('/') ? (CFG.basePath.replace(/\/$/, '') + p) : p);
+  x.tc = tcScore(x);
   return x;
 });
 let APP = fs.readFileSync(path.join(ROOT, 'src/app.html'), 'utf8');
@@ -77,6 +79,8 @@ const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
 const pad = n => String(n).padStart(2, '0');
 const P = b => b.partner !== false;
 const hoursTxt = b => b.hoursKnown === false ? 'Liên hệ tổng đài' : b.hours;
+/* Điểm TopChill: điểm biên tập (src/score.mjs), không phải đánh giá của khách */
+const tcBadge = b => b.tc ? `<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>` : '';
 const priceTxtS = b => b.priceKnown === false ? 'Giá: liên hệ' : `${b.price[0]}k–${b.price[1]}k/người`;
 // Gallery ảnh: vuốt ngang trên điện thoại, lưới trên máy tính, bấm để phóng to (lightbox).
 const galSrc = u => /^https?:/.test(u) ? u : (BASE + String(u).replace(/^\//, ''));
@@ -126,7 +130,7 @@ for (const b of BARS) if (BARS.some(x => x !== b && slugify(x.name) === slugify(
 APP = APP.replace('const SLUGS={};', 'const SLUGS=' + JSON.stringify(Object.fromEntries(BARS.map(b => [b.id, b.slug]))) + ';');
 const rankOrder = { top: 0, hot: 1, null: 2 };
 const pinOf = b => b.pin || 999;
-const ranked = list => list.slice().sort((a, b) => (pinOf(a) - pinOf(b)) || (rankOrder[a.boost] - rankOrder[b.boost]) || (P(b) - P(a)) || (b.rating || 0) - (a.rating || 0));
+const ranked = list => list.slice().sort((a, b) => (pinOf(a) - pinOf(b)) || (rankOrder[a.boost] - rankOrder[b.boost]) || (P(b) - P(a)) || (b.rating || 0) - (a.rating || 0) || ((b.tc?.s || 0) - (a.tc?.s || 0)));
 const TYPE_SLUG = { 'Rooftop': 'rooftop-bar', 'Club': 'club', 'Pub': 'pub', 'Lounge': 'lounge', 'Cocktail bar': 'cocktail-bar', 'Jazz bar': 'jazz-bar', 'Whisky bar': 'whisky-bar', 'Beach club': 'beach-club', 'Garden bar': 'garden-bar' };
 const typeName = t => { const l = (TYPE[t] || {}).label || t.toLowerCase(); return l.charAt(0).toUpperCase() + l.slice(1); };
 const LAND = {};   // `${city}|${type}` -> { path, name, type, city, bars }
@@ -378,7 +382,7 @@ function footer() {
     <p class="note">Thông tin bar tổng hợp từ nguồn công khai, có thể thay đổi; gọi ${esc(CFG.hotline)} để xác nhận trước khi đi. Uống có trách nhiệm, không lái xe sau khi uống rượu bia.</p></div>
   <div><h4>Bar theo thành phố</h4>${cityLinks}</div>
   <div><h4>Cẩm nang</h4>${postLinks}<a href="${href('blog/')}">Tất cả bài viết</a></div>
-  <div><h4>TopChill</h4><a href="${href('gioi-thieu/')}">Giới thiệu TopChill</a><a href="${href('ghep-ban/')}">Ghép bàn online</a><a href="${href('so-do-web/')}">Sơ đồ web</a><a href="${href('su-kien/')}">Sự kiện &amp; lịch DJ</a><a href="${href('thanh-vien/')}">Hạng thành viên</a><a href="${href('chu-bar/')}">Dành cho chủ bar</a><a href="${href('huy-hieu/')}">Huy hiệu đối tác</a><a href="tel:${CFG.hotline.replace(/\s/g, '')}">Hotline ${esc(CFG.hotline)}</a><a href="https://zalo.me/${CFG.zalo}" target="_blank" rel="noopener">Zalo ${esc(CFG.hotline)}</a><a href="https://t.me/${CFG.telegram}" target="_blank" rel="noopener">Telegram ${esc(CFG.hotline)}</a></div>
+  <div><h4>TopChill</h4><a href="${href('gioi-thieu/')}">Giới thiệu TopChill</a><a href="${href('ghep-ban/')}">Ghép bàn online</a><a href="${href('so-do-web/')}">Sơ đồ web</a><a href="${href('su-kien/')}">Sự kiện &amp; lịch DJ</a><a href="${href('thanh-vien/')}">Hạng thành viên</a><a href="${href('chu-bar/')}">Dành cho chủ bar</a><a href="${href('huy-hieu/')}">Huy hiệu đối tác</a><a href="${href('diem-topchill/')}">Điểm TopChill</a><a href="tel:${CFG.hotline.replace(/\s/g, '')}">Hotline ${esc(CFG.hotline)}</a><a href="https://zalo.me/${CFG.zalo}" target="_blank" rel="noopener">Zalo ${esc(CFG.hotline)}</a><a href="https://t.me/${CFG.telegram}" target="_blank" rel="noopener">Telegram ${esc(CFG.hotline)}</a></div>
 </div></footer>`;
 }
 
@@ -412,7 +416,7 @@ function postCard(p) {
 }
 function barCardSmall(b) {
   const c = cityOf(b.city);
-  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`)}</div><div class="card-b"><span class="meta">${b.rating ? `<span class="rate">★ ${b.rating.toFixed(1)}</span>` : ''}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%, không cần cọc`}</p></div></a>`;
+  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`)}</div><div class="card-b"><span class="meta">${tcBadge(b)}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%, không cần cọc`}</p></div></a>`;
 }
 
 /* ---------- 6. Trang thành phố ---------- */
@@ -874,7 +878,7 @@ function bitems(bars, c) {
   return bars.map((b, i) => `<li class="bitem ${b.boost === 'top' ? 'top' : ''}">
     <div class="bitem-ph">${img(barImgs(b), 600, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`, { eager: i === 0 })}<span class="rk">#${i + 1}</span></div>
     <div class="bitem-b">
-      <span class="meta">${b.rating ? `<span class="rate">★ ${b.rating.toFixed(1)}</span><span>${fmt(b.reviews)} đánh giá</span>` : ''}<span>${esc(b.area)}</span><span>${esc(b.type)}</span></span>
+      <span class="meta">${tcBadge(b)}<span>${esc(b.area)}</span><span>${esc(b.type)}</span></span>
       <h3><a href="${href(b.path)}">${esc(b.name)}</a></h3>
       <p>${esc(b.desc)}</p>
       ${P(b) ? `<div class="chips on-surface"><span class="chip gold">Giảm ${b.deal}% bill</span>${b.gpct ? `<span class="chip neon">⚡ Giờ vàng ${b.gLabel} -${b.gpct}%</span>` : ''}${b.bonus ? `<span class="chip">🎁 ${esc(b.bonus)}</span>` : ''}</div>` : ''}
@@ -981,7 +985,7 @@ function barPage(b) {
     <div class="phero-in">
       <span class="eyebrow">${esc(b.type)} · ${esc(b.area)}, ${esc(c.name)}${b.boost === 'top' ? ' · Top ' + esc(c.name) : ''}</span>
       <h1>${esc(b.name)}</h1>
-      <p class="lead">${b.rating ? `<span class="rate">★ ${b.rating.toFixed(1)}</span> · ${fmt(b.reviews)} đánh giá trên TopChill · ` : ''}${esc(b.music || b.type)}</p>
+      <p class="lead">${b.tc ? `<a class="tcsc" href="#diem-topchill"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</a> · ` : ''}${b.rating ? `<span class="rate">★ ${b.rating.toFixed(1)}</span> · ${fmt(b.reviews)} đánh giá · ` : ''}${esc(b.music || b.type)}</p>
       ${p ? `<div class="chips"><span class="chip gold">Giảm ${b.deal}% bill</span>${b.gpct ? `<span class="chip neon">⚡ Giờ vàng ${b.gLabel} -${b.gpct}%</span>` : ''}${b.bonus ? `<span class="chip">🎁 ${esc(b.bonus)}</span>` : ''}</div>` : ''}
       <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${bookHref(b)}">Đặt Bàn Ngay</a></div>
       ${b.stockImage ? `<span class="muted" style="font-size:12px;color:#cfc6dd">${esc(b.stockImage.notice)}</span>` : ''}
@@ -994,6 +998,7 @@ function barPage(b) {
     <h2>Giới thiệu ${esc(b.name)}</h2>
     <div class="prose"><p>${esc(b.desc)}</p></div>
     ${quickFacts(b, c)}
+    ${tcBlock(b)}
     <h2 style="margin-top:28px">Thông tin cần biết</h2>
     <table class="info"><tbody>
       <tr><th scope="row">Địa chỉ</th><td>${esc(where)}</td></tr>
@@ -1089,6 +1094,32 @@ function blogIndex() {
 }
 
 /* ---------- 9b. Giới thiệu ---------- */
+function tcBlock(b) {
+  if (!b.tc) return '';
+  return `<h2 id="diem-topchill" style="margin-top:28px">Điểm TopChill: ${b.tc.s.toFixed(1)}/10</h2>
+    <div class="tcb">${TC_CRITERIA.map(k => `<div class="tcb-r"><span>${k.name}</span><i><u style="width:${b.tc[k.k] * 10}%"></u></i><b>${b.tc[k.k].toFixed(1)}</b></div>`).join('')}</div>
+    <p class="muted" style="font-size:12px">Điểm biên tập do TopChill chấm theo dữ liệu công khai về quán, không phải đánh giá của khách. <a href="${href('diem-topchill/')}">Cách chấm điểm</a>.</p>`;
+}
+function tcPage() {
+  const crumbs = [['Trang chủ', ''], ['Điểm TopChill', 'diem-topchill/']];
+  const scored = BARS.filter(b => b.tc);
+  const body = `
+<div class="wrap narrow">${crumbsHtml(crumbs)}
+  <header class="post-head"><span class="eyebrow">Phương pháp</span><h1>Điểm TopChill là gì?</h1>
+  <p class="lead">Điểm TopChill là <b>điểm biên tập</b> thang 10 do TopChill chấm cho từng bar, club, lounge, dựa trên dữ liệu công khai về quán. Đây <b>không phải điểm đánh giá của khách</b> và không có "số lượt đánh giá".</p></header>
+  <div class="prose">
+    <h2>4 tiêu chí chấm điểm</h2>
+    <p>Mỗi tiêu chí chấm trên thang 10. Điểm TopChill là trung bình cộng của 4 tiêu chí, làm tròn 1 chữ số thập phân.</p>
+    <ul>${TC_CRITERIA.map(k => `<li><b>${k.name}:</b> ${k.how}</li>`).join('')}</ul>
+    <h2>Nguồn dữ liệu</h2>
+    <p>Dữ liệu lấy từ thông tin quán tự công bố (website, fanpage), các trang review công khai và ảnh thực tế TopChill thu thập. Quán đang chờ xác minh địa chỉ hoặc nghi đã đóng cửa sẽ <b>không được chấm điểm</b>.</p>
+    <h2>Điểm có thay đổi không?</h2>
+    <p>Có. Điểm được tính lại mỗi khi thông tin quán cập nhật. Chủ quán thấy thông tin chưa đúng có thể gọi ${esc(CFG.hotline)} để TopChill kiểm tra lại. Quán trả phí hay không <b>không ảnh hưởng</b> đến điểm.</p>
+    <p>Hiện có ${scored.length} quán được chấm điểm. Xem danh sách tại <a href="${href('kham-pha/')}">Khám phá bar</a>.</p>
+  </div>
+</div>`;
+  write('diem-topchill/index.html', page({ title: 'Điểm TopChill: cách chấm điểm bar, club theo 4 tiêu chí', desc: 'Điểm TopChill là điểm biên tập thang 10 chấm theo không gian, âm nhạc, giá và vị trí của từng bar, club. Không phải đánh giá của khách.', pathRel: 'diem-topchill/' }, body));
+}
 function aboutPage() {
   const crumbs = [['Trang chủ', ''], ['Giới thiệu', 'gioi-thieu/']];
   const tel = CFG.hotline.replace(/\s/g, '');
@@ -1289,7 +1320,7 @@ function misc(pages) {
       const list = ranked(BARS.filter(b => b.city === c.id)).slice(0, 25); if (!list.length) continue;
       L.push(`## Bar ${c.name}`, '', `- [Tất cả bar ${c.name}](${url(c.path)})`);
       for (const N of NEEDS.filter(x => x.city === c.id)) L.push(`- [${N.name}](${url(N.path)}): ${N.bars.slice(0, 5).map(b => b.name).join(', ')}`);
-      for (const b of list) L.push(`- [${b.name}](${url(b.path)})${b.facts?.capacity ? ` (sức chứa ~${b.facts.capacity} khách${b.facts.vip ? ', có khu VIP' : ''})` : b.facts?.vip ? ' (có khu VIP)' : ''}: ${b.type}, ${b.addr && b.addr.toLowerCase().includes(String(b.area).toLowerCase()) ? b.addr : [b.addr, b.area].filter(Boolean).join(', ')}. Giờ: ${hoursTxt(b)}. ${priceTxtS(b)}${b.music ? '. Nhạc: ' + b.music : ''}`);
+      for (const b of list) L.push(`- [${b.name}](${url(b.path)})${b.tc ? ` (Điểm TopChill ${b.tc.s.toFixed(1)}/10, điểm biên tập)` : ''}${b.facts?.capacity ? ` (sức chứa ~${b.facts.capacity} khách${b.facts.vip ? ', có khu VIP' : ''})` : b.facts?.vip ? ' (có khu VIP)' : ''}: ${b.type}, ${b.addr && b.addr.toLowerCase().includes(String(b.area).toLowerCase()) ? b.addr : [b.addr, b.area].filter(Boolean).join(', ')}. Giờ: ${hoursTxt(b)}. ${priceTxtS(b)}${b.music ? '. Nhạc: ' + b.music : ''}`);
       L.push('');
     }
     if (KTV.length) { L.push('## Karaoke Hà Nội', '', `- [Danh sách karaoke Hà Nội](${url('karaoke-ha-noi/')})`); for (const k of KTV.slice(0, 25)) L.push(`- [${k.name}](${url(k.path)}): ${ktvAddr(k)}, Hà Nội. ${ktvPrice(k)}`); L.push(''); }
@@ -1336,7 +1367,7 @@ async function minifyAll() {
 // dọn đầu ra cũ (chỉ các thư mục do build quản lý)
 if (OUT !== ROOT) fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
-for (const d of [...Object.values(LAND).map(x => x.path.replace(/\/$/, '')), ...AREAS.map(x => x.path.replace(/\/$/, '')), 'su-kien', 'bar', 'blog', 'viet-bai', 'huy-hieu', 'gioi-thieu', 'kham-pha', 'thanh-vien', 'hoi-nhom', 'chu-bar', 'assets', 'mau-bia', 'img', 'quan-ly', ...CITIES.map(c => c.slug)]) fs.rmSync(path.join(OUT, d), { recursive: true, force: true });
+for (const d of [...Object.values(LAND).map(x => x.path.replace(/\/$/, '')), ...AREAS.map(x => x.path.replace(/\/$/, '')), 'su-kien', 'bar', 'blog', 'viet-bai', 'huy-hieu', 'gioi-thieu', 'diem-topchill', 'kham-pha', 'thanh-vien', 'hoi-nhom', 'chu-bar', 'assets', 'mau-bia', 'img', 'quan-ly', ...CITIES.map(c => c.slug)]) fs.rmSync(path.join(OUT, d), { recursive: true, force: true });
 for (const f of fs.readdirSync(path.join(ROOT, 'public'))) { fs.copyFileSync(path.join(ROOT, 'public', f), path.join(OUT, f)); GENERATED.push(f); }
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'src/site.css'), path.join(OUT, 'assets/site.css'));
@@ -1385,6 +1416,7 @@ const postImgs = p => { const seen = new Set(); const out = [];
 POSTS.forEach((p, i) => { postPage(p, i); pages.push({ path: p.path, lastmod: p.updated, priority: '0.8', images: postImgs(p) }); });
 badgePage(); pages.push({ path: 'huy-hieu/', priority: '0.3' });
 aboutPage(); pages.push({ path: 'gioi-thieu/', priority: '0.5' });
+tcPage(); pages.push({ path: 'diem-topchill/', priority: '0.4' });
 editorPage();
 adminPage();
 { // trang so sánh mẫu bìa (nội bộ, noindex)

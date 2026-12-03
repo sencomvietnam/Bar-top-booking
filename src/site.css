@@ -513,3 +513,13 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .phero:not(.bhead .phero) .lead{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 }
 @media (max-width:720px){.bitem-b>.meta:last-of-type span:nth-child(2)::before{display:none;content:none}}
+/* Điểm TopChill (điểm biên tập) */
+.tcsc{display:inline-flex;align-items:center;gap:5px;color:var(--gold);font-weight:700;text-decoration:none;white-space:nowrap}
+.tcsc b{display:inline-block;background:var(--gold);color:#1a1206;border-radius:6px;padding:0 6px;font-size:.95em;line-height:1.5}
+.meta .tcsc::before{display:none!important;content:none!important}
+.tcb{display:grid;gap:8px;max-width:460px;margin:6px 0 8px}
+.tcb-r{display:grid;grid-template-columns:150px 1fr 34px;align-items:center;gap:10px;font-size:14px}
+.tcb-r i{height:8px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}
+.tcb-r u{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2,#ffd27a));text-decoration:none}
+.tcb-r b{text-align:right;color:var(--gold)}
+@media (max-width:720px){.tcb-r{grid-template-columns:120px 1fr 30px;font-size:13px}}

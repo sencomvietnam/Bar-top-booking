@@ -1132,6 +1132,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .rk-perks .pk{font-size:12px;padding:4px 9px}
   .rk-cta .btn{min-height:42px;font-size:14.5px}
 }
+.tcsc{display:inline-flex;align-items:center;gap:4px;color:var(--gold);font-weight:700;white-space:nowrap}.tcsc b{background:var(--gold);color:#1a1206;border-radius:5px;padding:0 5px;line-height:1.45}
 </style>
 
 <header class="hdr"><div class="wrap hdr-in">
@@ -1260,7 +1261,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
     <div class="rail" id="cityRail2"></div>
     <div class="filters">
       <div class="field"><label for="fType">Loại hình</label><select id="fType"><option value="">Tất cả</option><option>Rooftop</option><option>Lounge</option><option>Club</option><option>Cocktail bar</option><option>Beach club</option><option>Pub</option><option>Jazz bar</option><option>Whisky bar</option><option>Garden bar</option></select></div>
-      <div class="field"><label for="fSort">Sắp xếp</label><select id="fSort"><option value="top">Nổi bật</option><option value="golden">Giờ vàng giảm sâu</option><option value="rating">Đánh giá cao</option><option value="deal">Ưu đãi lớn</option><option value="reviews">Nhiều review</option></select></div>
+      <div class="field"><label for="fSort">Sắp xếp</label><select id="fSort"><option value="top">Nổi bật</option><option value="golden">Giờ vàng giảm sâu</option><option value="rating">Điểm TopChill cao</option><option value="deal">Ưu đãi lớn</option></select></div>
       <div class="field"><label for="fQ">Tìm</label><input id="fQ" placeholder="Tên bar, khu vực…"></div>
       <div class="count num" id="barsCount"></div>
     </div>
@@ -1486,7 +1487,7 @@ const BARS=[
 ];
 const pad=n=>String(n).padStart(2,'0');
 /* Khung giờ: mở cửa → đóng cửa, 2 giờ đầu là giờ vàng */
-const isP=b=>b.partner!==false;const addrTxt=b=>[b.addr,b.addr&&b.addr.includes(b.area)?'':b.area,cityName(b.city)].filter(Boolean).join(', ');const addrHTML=b=>`<div class="addr"><span class="ico">📍</span>${escH(addrTxt(b))}</div>`;const hrs=b=>b.hoursKnown===false?'Liên hệ tổng đài':b.hours;const priceTxt=b=>b.priceKnown===false?'Giá: liên hệ tổng đài':`Từ <b>${b.price[0]}k</b> – ${b.price[1]}k / người`;
+const isP=b=>b.partner!==false;const tcB=b=>b.tc?`<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>`:'';const addrTxt=b=>[b.addr,b.addr&&b.addr.includes(b.area)?'':b.area,cityName(b.city)].filter(Boolean).join(', ');const addrHTML=b=>`<div class="addr"><span class="ico">📍</span>${escH(addrTxt(b))}</div>`;const hrs=b=>b.hoursKnown===false?'Liên hệ tổng đài':b.hours;const priceTxt=b=>b.priceKnown===false?'Giá: liên hệ tổng đài':`Từ <b>${b.price[0]}k</b> – ${b.price[1]}k / người`;
 CITIES.forEach(c=>{c.n=BARS.filter(b=>b.city===c.id).length});
 BARS.forEach(b=>{if(!isP(b)){b.deal=0;b.gpct=0;b.bonus='';b.rating=null;b.reviews=0}const o=+b.hours.slice(0,2);let c=+b.hours.slice(8,10);if(c<=o)c+=24;b.open=o;b.close=c;b.slots=[];for(let t=o;t<c;t++)b.slots.push(pad(t%24)+':00');b.golden=b.gpct?b.slots.slice(0,2):[];b.gLabel=`${b.golden[0]}–${pad((o+2)%24)}:00`});
 
@@ -1594,7 +1595,7 @@ function renderFlash(){
   tb.innerHTML=tabs.map(([id,n])=>`<button type="button" class="${id===cur?'on':''}" data-fs="${id}">${n}</button>`).join('');
   tb.onclick=e=>{const b=e.target.closest('[data-fs]');if(b){FS=b.dataset.fs;renderFlash()}};
   const rank={top:0,hot:1,null:2};
-  const list=BARS.filter(b=>b.city===cur).sort((a,b)=>((a.pin||999)-(b.pin||999))||(rank[a.boost]-rank[b.boost])||(isP(b)-isP(a))||(b.rating||0)-(a.rating||0)).slice(0,5);
+  const list=BARS.filter(b=>b.city===cur).sort((a,b)=>((a.pin||999)-(b.pin||999))||(rank[a.boost]-rank[b.boost])||(isP(b)-isP(a))||(b.rating||0)-(a.rating||0)||((b.tc?.s||0)-(a.tc?.s||0))).slice(0,5);
   row.innerHTML=list.map((b,i)=>{
     const ph=barImg(b,600);
     const off=isP(b)&&b.deal?`<small>GIẢM</small>${b.deal+(b.gpct||0)}%`:`<small>GIẢM ĐẾN</small>__PROMO_MAX__%`;
@@ -1622,7 +1623,7 @@ function renderRank(){
   tb.innerHTML=tabs.map(([id,n])=>`<button class="chip ${rk===id?'on':''}" data-rk="${id}">${n}</button>`).join('')+'<a class="chip" href="/kham-pha/">Tỉnh khác →</a>';
   tb.onclick=e=>{const b=e.target.closest('[data-rk]');if(b){RK=b.dataset.rk;renderRank()}};
   const rank={top:0,hot:1,null:2};
-  const list=BARS.filter(b=>!rk||b.city===rk).sort((a,b)=>(isHere(b)-isHere(a))||((a.pin||999)-(b.pin||999))||(rank[a.boost]-rank[b.boost])||(isP(b)-isP(a))||(b.rating||0)-(a.rating||0)).slice(0,5);
+  const list=BARS.filter(b=>!rk||b.city===rk).sort((a,b)=>(isHere(b)-isHere(a))||((a.pin||999)-(b.pin||999))||(rank[a.boost]-rank[b.boost])||(isP(b)-isP(a))||(b.rating||0)-(a.rating||0)||((b.tc?.s||0)-(a.tc?.s||0))).slice(0,5);
   const f=list[0],rest=list.slice(1);
   document.getElementById('rank').innerHTML=`
     <article class="rk1" data-id="${f.id}" tabindex="0" role="button" aria-label="${f.name}">
@@ -1631,12 +1632,12 @@ function renderRank(){
         ${hereNote(f)}<div class="meta"><span>${cityName(f.city)}</span><span>${f.area}</span><span>${f.type}</span></div>
         <h3>${f.name}</h3>
         ${addrHTML(f)}
-        <div class="rk-rate">${f.rating?`<b>★ ${f.rating.toFixed(1)}</b> <span class="muted num">· ${fmt(f.reviews)} đánh giá · ${escH(f.music)}</span>`:`<span class="muted">${escH(f.music||f.type)}</span>`}</div>
+        <div class="rk-rate">${tcB(f)}<span class="muted">${f.tc?' · ':''}${escH(f.music||f.type)}</span></div>
         <div class="rk-perks">${isP(f)?`<span class="pk gold">Giảm ${f.deal}% bill</span>${f.gpct?`<span class="pk neon">⚡ Giờ vàng ${f.gLabel} -${f.gpct}%</span>`:''}${f.bonus?`<span class="pk">🎁 ${escH(f.bonus)}</span>`:''}`:'<span class="pk gold">📞 Gọi nhận ưu đãi đến __PROMO_MAX__%</span>'}</div>
         <div class="rk-cta"><span class="price num">${f.priceKnown===false?'Giá: liên hệ':`Từ <b>${f.price[0]}k</b> / người`}</span><button class="btn btn-gold" data-book="${f.id}">Đặt Bàn Ngay</button></div>
       </div>
     </article>
-    <ol class="rk-list">${rest.map((b,i)=>`<li class="rk-row" data-id="${b.id}" tabindex="0" role="button" aria-label="${b.name}"><span class="rk-n">${i+2}</span><div class="rk-th">${barImg(b,300)}</div><div class="rk-info">${isHere(b)?'<span class="here-mini">📍 Khu vực bạn</span>':''}<b>${b.name}</b><span class="rk-addr">📍 ${escH(addrTxt(b))}</span><span class="meta"><span>${cityName(b.city)}</span><span>${b.type}</span></span><span class="rk-mini">${isP(b)?`${b.rating?`<span class="r">★ ${b.rating.toFixed(1)}</span> · `:''}<span class="d">-${b.deal}%</span>${b.gpct?` · <span class="g">⚡ -${b.gpct}%</span>`:''}`:'Đặt qua tổng đài'}</span></div><button class="btn btn-gold btn-sm" data-book="${b.id}">Đặt Bàn Ngay</button></li>`).join('')}</ol>`;
+    <ol class="rk-list">${rest.map((b,i)=>`<li class="rk-row" data-id="${b.id}" tabindex="0" role="button" aria-label="${b.name}"><span class="rk-n">${i+2}</span><div class="rk-th">${barImg(b,300)}</div><div class="rk-info">${isHere(b)?'<span class="here-mini">📍 Khu vực bạn</span>':''}<b>${b.name}</b><span class="rk-addr">📍 ${escH(addrTxt(b))}</span><span class="meta"><span>${cityName(b.city)}</span><span>${b.type}</span></span><span class="rk-mini">${b.tc?tcB(b)+' · ':''}${isP(b)?`<span class="d">-${b.deal}%</span>${b.gpct?` · <span class="g">⚡ -${b.gpct}%</span>`:''}`:'Đặt qua tổng đài'}</span></div><button class="btn btn-gold btn-sm" data-book="${b.id}">Đặt Bàn Ngay</button></li>`).join('')}</ol>`;
 }
 function renderPerks(){
   const P=[
@@ -1659,7 +1660,7 @@ function cardHTML(b){
   return `<article class="card ${b.boost==='top'?'top':''}" data-id="${b.id}" tabindex="0" role="button" aria-label="${b.name}">
     <div class="art">${barImg(b,700)}
       <div class="badges">${b.boost==='top'?'<span class="badge top">★ Top</span>':''}${b.boost==='hot'?'<span class="badge hot">Hot</span>':''}<span class="badge type">${b.type}</span></div>
-      ${b.rating?`<div class="rating"><i>★</i>${b.rating.toFixed(1)} <span class="num">(${fmt(b.reviews)})</span></div>`:''}${b.images&&b.images.length?'':'<span class="demo-ph">Ảnh minh hoạ</span>'}</div>
+      ${b.tc?`<div class="rating" title="Điểm TopChill: điểm biên tập"><i>◆</i>${b.tc.s.toFixed(1)} <span>Điểm TopChill</span></div>`:''}${b.images&&b.images.length?'':'<span class="demo-ph">Ảnh minh hoạ</span>'}</div>
     <div class="card-body">
       ${hereNote(b)}<h3>${b.name}</h3>
       <div class="meta"><span>${cityName(b.city)}</span><span>${b.area}</span><span>${b.music}</span></div>
@@ -1703,7 +1704,7 @@ function renderBars(){
   cityChips(document.getElementById('cityRail2'),F.city,id=>{F.city=id;if(curView==='bars')history.replaceState(null,'','/kham-pha/'+(id?'?tp='+id:''));renderBars()});
   let list=BARS.filter(b=>(!F.city||b.city===F.city)&&(!F.type||b.type===F.type)&&(!F.q||(b.name+b.area+cityName(b.city)).toLowerCase().includes(F.q.toLowerCase())));
   const rank={top:0,hot:1,null:2};
-  list.sort((a,b)=>(!F.city&&(isHere(b)-isHere(a)))||(F.sort==='rating'?b.rating-a.rating:F.sort==='deal'?b.deal-a.deal:F.sort==='reviews'?b.reviews-a.reviews:F.sort==='golden'?(b.gpct-a.gpct)||b.rating-a.rating:((a.pin||999)-(b.pin||999))||(rank[a.boost]-rank[b.boost])||(b.rating||0)-(a.rating||0)));
+  list.sort((a,b)=>(!F.city&&(isHere(b)-isHere(a)))||(F.sort==='rating'?(b.tc?.s||0)-(a.tc?.s||0):F.sort==='deal'?b.deal-a.deal:F.sort==='reviews'?b.reviews-a.reviews:F.sort==='golden'?(b.gpct-a.gpct)||b.rating-a.rating:((a.pin||999)-(b.pin||999))||(rank[a.boost]-rank[b.boost])||(b.rating||0)-(a.rating||0)));
   document.getElementById('barsTitle').textContent=F.city?`Bar ${cityName(F.city)}`:'Tất cả bar';
   document.getElementById('barsCount').textContent=`${list.length} bar${F.city?' · '+(CITIES.find(c=>c.id===F.city).n)+' bar tại '+cityName(F.city):''}`;
   mountCards(document.getElementById('barsGrid'),list);
@@ -1763,7 +1764,7 @@ function openBar(id,time,fromRoute){
   document.getElementById('sheet').innerHTML=`
     <div class="sheet-art${cur.images&&cur.images.length?' has-real':''}">${cur.images&&cur.images.length?heroStage(cur.images[0],cur.name):barImg(cur,1400)}<button class="close" id="closeM" aria-label="Đóng">✕</button><button type="button" class="share-bar" id="shareBar" aria-label="Gửi link bar này">🔗 Gửi link</button>
       <div class="sheet-title"><div class="badges" style="position:static;margin-bottom:8px">${cur.boost==='top'?'<span class="badge top">★ Top '+cityName(cur.city)+'</span>':''}${cur.boost==='hot'?'<span class="badge hot">Hot</span>':''}<span class="badge type">${cur.type}</span></div><h2>${cur.name}</h2>
-      <div class="meta" style="margin-top:6px;font-size:14px">${cur.rating?`<span>★ ${cur.rating.toFixed(1)} (${fmt(cur.reviews)} đánh giá)</span>`:''}<span>${cur.area}, ${cityName(cur.city)}</span><span>${cur.addr}</span></div></div></div>
+      <div class="meta" style="margin-top:6px;font-size:14px">${cur.tc?`<span>${tcB(cur)}</span>`:''}<span>${cur.area}, ${cityName(cur.city)}</span><span>${cur.addr}</span></div></div></div>
     <div class="sheet-body">
       <div style="min-width:0">
         <p style="font-size:15.5px">${cur.desc}</p>
