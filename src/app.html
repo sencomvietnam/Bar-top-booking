@@ -616,24 +616,22 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
   .mq-acts button,.mq-acts a{min-height:62px;border-radius:16px;background:linear-gradient(160deg,#ffd98a,#f0b545);color:#1a1206;font-weight:800;font-size:12.5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;line-height:1.1}
   .mq-acts i{font-style:normal;font-size:24px}
 
-  /* xếp hạng: mỗi bar một thẻ to */
-  .rk-tabs .chip{min-height:46px;font-size:15px;padding:10px 18px}
-  .rank{gap:14px}
-  .rk1-body h3{font-size:30px}
-  .rk-perks .pk{font-size:14px;padding:7px 12px}
-  .rk-cta{flex-direction:column;align-items:stretch}
-  .rk-cta .price{text-align:center;font-size:14px}
-  .rk-cta .btn,.rk-row .btn{min-height:54px;font-size:17px;border-radius:14px}
-  .rk-list{gap:14px}
-  .rk-row{display:flex;flex-direction:column;padding:0;gap:0;overflow:hidden;position:relative;border-radius:20px}
+  /* xếp hạng: dòng gọn, 1 màn hình thấy 4–5 bar */
+  .rk-tabs .chip{min-height:40px;font-size:14px;padding:8px 14px}
+  .rank{gap:10px}
+  .rk-cta{flex-direction:row;align-items:center}
+  .rk-cta .price{font-size:13px}
+  .rk-cta .btn{min-height:42px;font-size:14.5px;border-radius:999px}
+  .rk-list{gap:8px}
+  .rk-row{display:grid;grid-template-columns:24px 76px 1fr auto;gap:9px;padding:8px 10px 8px 6px;border-radius:14px;align-items:center}
   .rk-row:hover{transform:none}
-  .rk-th{width:100%;height:auto;aspect-ratio:16/8;border-radius:0}
-  .rk-n{position:absolute;top:10px;left:14px;z-index:2;font-size:46px;color:#ffd98a;-webkit-text-stroke:0;text-shadow:0 2px 14px rgba(0,0,0,.8)}
-  .rk-info{padding:12px 16px 0;gap:4px}
-  .rk-info b{font-size:24px}
-  .rk-info .meta{display:flex;font-size:14px}
-  .rk-mini{font-size:16px}
-  .rk-row .btn{margin:12px 16px 16px}
+  .rk-th{width:76px;height:60px;border-radius:10px}
+  .rk-n{font-size:22px}
+  .rk-info{gap:1px}
+  .rk-info b{font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rk-info .meta{font-size:11.5px}
+  .rk-mini{font-size:12px}
+  .rk-row .btn{min-height:34px;font-size:12.5px;padding:6px 11px;margin:0;border-radius:999px}
 
   /* ưu đãi: 4 dòng rõ ràng */
   .perks{grid-template-columns:1fr;gap:10px}
@@ -1093,6 +1091,41 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 .kvs-b{display:flex;flex-direction:column;gap:3px;padding:10px 12px 12px}.kvs-b b{font-size:15px;line-height:1.25}.kvs-b small{color:#c7d2fe;font-size:12.5px}
 .kvs-card.more{align-items:center;justify-content:center;gap:8px;padding:20px;text-align:center;font-weight:800;color:#67e8f9}.kvs-card.more b{font-size:40px}
 .bnav a.bn-kv{color:#a5f3fc;font-weight:800}
+
+/* Điện thoại: danh sách gọn, 1 màn hình thấy 4–5 bar */
+@media (max-width:720px){
+  #barsGrid{display:flex!important;flex-direction:column;gap:10px}
+  #barsGrid .card{flex-direction:row;align-items:stretch;border-radius:16px;min-height:0}
+  #barsGrid .card:hover{transform:none}
+  #barsGrid .card .art{flex:0 0 108px;aspect-ratio:auto;min-height:118px}
+  #barsGrid .card .art::after{display:none}
+  #barsGrid .card .badges{top:6px;left:6px;gap:3px}
+  #barsGrid .card .badges .badge{font-size:10px;padding:2px 6px}
+  #barsGrid .card .badges .badge.type{display:none}
+  #barsGrid .card .rating{font-size:11px;bottom:6px;left:6px;top:auto;right:auto;padding:2px 6px}
+  #barsGrid .card .demo-ph{display:none}
+  #barsGrid .card-body{margin-top:0;padding:9px 11px 10px;gap:3px;min-width:0;flex:1}
+  #barsGrid .card h3{font-size:17px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #barsGrid .card .meta{font-size:11.5px;gap:2px 6px}
+  #barsGrid .card .meta span:nth-child(3){display:none}
+  #barsGrid .card .deal,#barsGrid .card .ghline{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  #barsGrid .card .deal .ico,#barsGrid .card .ghline .ico{display:none}
+  #barsGrid .card .bonus,#barsGrid .card .here-note{display:none}
+  #barsGrid .card .addr{font-size:11.5px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  #barsGrid .card-foot{flex-direction:row;align-items:center;margin-top:3px;gap:6px}
+  #barsGrid .card-foot .price{font-size:12.5px;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  #barsGrid .card .ghline{display:none}
+  #barsGrid .card .art{min-height:104px}
+  #barsGrid .card-foot .btn{min-height:34px;font-size:13px;padding:6px 12px;border-radius:999px}
+  .rk1-ph{aspect-ratio:16/6.5}
+  .rk-no{font-size:44px}
+  .rk1-body{padding:12px 14px 14px;gap:6px}
+  .rk1-body h3{font-size:24px}
+  .rk1-body .addr{font-size:12.5px;margin:0}
+  .rk-rate{font-size:12.5px}
+  .rk-perks .pk{font-size:12px;padding:4px 9px}
+  .rk-cta .btn{min-height:42px;font-size:14.5px}
+}
 </style>
 
 <header class="hdr"><div class="wrap hdr-in">
