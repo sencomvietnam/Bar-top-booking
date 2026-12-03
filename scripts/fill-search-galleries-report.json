@@ -1,0 +1,402 @@
+[
+  {
+    "name": "JD's Bar & Grill",
+    "need": 2,
+    "added": 0,
+    "query": "\"JD's Bar & Grill\" Bình Dương Thủ Dầu Một (P. Chánh Nghĩa)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Imperial Dragon Lounge",
+    "need": 1,
+    "added": 0,
+    "query": "\"Imperial Dragon Lounge\" Bình Dương Thủ Dầu Một",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Chích Pub - Food & Beer",
+    "need": 1,
+    "added": 0,
+    "query": "\"Chích Pub - Food & Beer\" Bình Dương Thủ Dầu Một (P. Phú Cường)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Beer Zone - Vĩnh Phú 41",
+    "need": 1,
+    "added": 0,
+    "query": "\"Beer Zone - Vĩnh Phú 41\" Bình Dương Thuận An (P. Lái Thiêu)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Ngáo - Coffee & Beer",
+    "need": 2,
+    "added": 0,
+    "query": "\"Ngáo - Coffee & Beer\" Bình Dương Dĩ An (P. Đông Hòa)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "The Grand ANAN Hotel Nightclub",
+    "need": 2,
+    "added": 0,
+    "query": "\"The Grand ANAN Hotel Nightclub\" Cần Thơ Ninh Kiều",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Mode DJ Lounge",
+    "need": 2,
+    "added": 0,
+    "query": "\"Mode DJ Lounge\" Cần Thơ Ninh Kiều (P. Xuân Khánh)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Knight Beer Club",
+    "need": 2,
+    "added": 0,
+    "query": "\"Knight Beer Club\" Cần Thơ Ninh Kiều (P. Cái Khế)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Holiday One Sky Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"Holiday One Sky Bar\" Cần Thơ Ninh Kiều (P. Cái Khế)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Hiraeth Cocktail Bar & Kitchen",
+    "need": 2,
+    "added": 0,
+    "query": "\"Hiraeth Cocktail Bar & Kitchen\" Cần Thơ Ninh Kiều",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "LEGI Cocktails & Dining",
+    "need": 1,
+    "added": 0,
+    "query": "\"LEGI Cocktails & Dining\" Cần Thơ Bình Thủy",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Thôn Yang Kỳ",
+    "need": 2,
+    "added": 0,
+    "query": "\"Thôn Yang Kỳ\" Cần Thơ Ninh Kiều (P. Cái Khế)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Rain Night Club",
+    "need": 1,
+    "added": 0,
+    "query": "\"Rain Night Club\" Đà Lạt Trung tâm Đà Lạt",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Vấn Cocktail Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"Vấn Cocktail Bar\" Đà Nẵng Hải Châu",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Le Club Bar (Sofitel Legend Metropole)",
+    "need": 1,
+    "added": 0,
+    "query": "\"Le Club Bar (Sofitel Legend Metropole)\" Hà Nội Hoàn Kiếm",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Endless Summer Rooftop Bar & Lounge",
+    "need": 1,
+    "added": 0,
+    "query": "\"Endless Summer Rooftop Bar & Lounge\" Hải Phòng Hồng Bàng",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Insider Cocktail Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"Insider Cocktail Bar\" Hải Phòng Hồng Bàng",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "People Cocktail",
+    "need": 2,
+    "added": 0,
+    "query": "\"People Cocktail\" Hải Phòng Lê Chân",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Royal Disco",
+    "need": 1,
+    "added": 0,
+    "query": "\"Royal Disco\" Hải Phòng Ngô Quyền",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Guzzle Pub & Café",
+    "need": 1,
+    "added": 0,
+    "query": "\"Guzzle Pub & Café\" Hải Phòng Lê Chân",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Brown Eyes Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"Brown Eyes Bar\" Huế Thuận Hóa (khu phố Tây)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Secret Lounge Hue",
+    "need": 1,
+    "added": 0,
+    "query": "\"Secret Lounge Hue\" Huế Thuận Hóa",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "BarLab",
+    "need": 1,
+    "added": 0,
+    "query": "\"BarLab\" Huế Thuận Hóa (khu phố Tây)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Xà Bần Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"Xà Bần Bar\" Huế Phú Nhuận",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Booze Cruise Sports Bar & Grill",
+    "need": 2,
+    "added": 0,
+    "query": "\"Booze Cruise Sports Bar & Grill\" Nha Trang Phường Nha Trang (Lộc Thọ cũ)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Z Beach",
+    "need": 2,
+    "added": 0,
+    "query": "\"Z Beach\" Nha Trang Phường Nha Trang (Lộc Thọ cũ)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Lunar Rooftop Bar & Grill",
+    "need": 1,
+    "added": 0,
+    "query": "\"Lunar Rooftop Bar & Grill\" Nha Trang Phường Nha Trang (Lộc Thọ cũ)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Aqualine Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"Aqualine Bar\" Nha Trang Phường Nha Trang (Lộc Thọ cũ)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "The S Hookah",
+    "need": 2,
+    "added": 0,
+    "query": "\"The S Hookah\" Nha Trang Đảo Hòn Tre (Vinpearl Harbour)",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Luna Bar",
+    "need": 2,
+    "added": 0,
+    "query": "\"Luna Bar\" Phú Quốc Dương Đông",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Love Drunkery Cocktail Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"Love Drunkery Cocktail Bar\" Hạ Long Hồng Gai",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "On The Rocks",
+    "need": 2,
+    "added": 0,
+    "query": "\"On The Rocks\" Hạ Long Bãi Cháy",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "The Mine Bar",
+    "need": 2,
+    "added": 0,
+    "query": "\"The Mine Bar\" Hạ Long Bãi Cháy",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Brothers Pub",
+    "need": 2,
+    "added": 0,
+    "query": "\"Brothers Pub\" Hạ Long Bãi Cháy",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Hot Pub - Cafe & Lounge",
+    "need": 2,
+    "added": 0,
+    "query": "\"Hot Pub - Cafe & Lounge\" Hạ Long Bãi Cháy",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Funky Bar Halong",
+    "need": 1,
+    "added": 0,
+    "query": "\"Funky Bar Halong\" Hạ Long Bãi Cháy",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Dot Bar Drinkery & Kitchen",
+    "need": 2,
+    "added": 0,
+    "query": "\"Dot Bar Drinkery & Kitchen\" Sài Gòn Quận 1",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Heart of Darkness Craft Brewery",
+    "need": 1,
+    "added": 0,
+    "query": "\"Heart of Darkness Craft Brewery\" Sài Gòn Quận 1",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "No 21 Eatery & Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"No 21 Eatery & Bar\" Vũng Tàu Phường 1",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Anora Cocktail Bar",
+    "need": 2,
+    "added": 0,
+    "query": "\"Anora Cocktail Bar\" Vũng Tàu TP. Vũng Tàu",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "TGT Disco Club",
+    "need": 1,
+    "added": 0,
+    "query": "\"TGT Disco Club\" Vũng Tàu Phường 2",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Summer Wine Corner Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"Summer Wine Corner Bar\" Vũng Tàu Phường 1",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Pineapple Beach Bar",
+    "need": 1,
+    "added": 0,
+    "query": "\"Pineapple Beach Bar\" Vũng Tàu TP. Vũng Tàu",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Frolic Bar",
+    "need": 2,
+    "added": 0,
+    "query": "\"Frolic Bar\" Sài Gòn Quận 1",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Carmen Bar",
+    "need": 2,
+    "added": 0,
+    "query": "\"Carmen Bar\" Sài Gòn Quận 1",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Karaoke Hoàng Gia (Karaoke Royal)",
+    "need": 2,
+    "added": 0,
+    "query": "\"Karaoke Hoàng Gia (Karaoke Royal)\" Hà Nội Cầu Giấy",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Sunny Royal Karaoke - Xã Đàn",
+    "need": 2,
+    "added": 0,
+    "query": "\"Sunny Royal Karaoke - Xã Đàn\" Hà Nội Đống Đa",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Karaoke KTV Trung Kính",
+    "need": 2,
+    "added": 0,
+    "query": "\"Karaoke KTV Trung Kính\" Hà Nội Cầu Giấy",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "iSing Karaoke - Trần Duy Hưng",
+    "need": 2,
+    "added": 0,
+    "query": "\"iSing Karaoke - Trần Duy Hưng\" Hà Nội Cầu Giấy",
+    "picked": [],
+    "candidatePreview": []
+  },
+  {
+    "name": "Karaoke Nàng Tiên Cá",
+    "need": 2,
+    "added": 0,
+    "query": "\"Karaoke Nàng Tiên Cá\" Hà Nội Cầu Giấy",
+    "picked": [],
+    "candidatePreview": []
+  }
+]

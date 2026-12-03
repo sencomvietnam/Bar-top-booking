@@ -9,8 +9,9 @@
 //       node src/img-seo.mjs --check (chỉ báo ảnh chưa chuẩn, exit 1 nếu có)
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
 const SITE = 'https://topchill.vn';
 const BRAND = 'TopChill.vn';
