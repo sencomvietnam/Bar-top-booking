@@ -1288,7 +1288,9 @@
       "hue": 100,
       "menu": [],
       "images": [
-        "/img/bars/bd/20-jd-s-bar-grill/jd-s-bar-grill-pub-binh-duong-khong-gian-01-topchill.webp"
+        "/img/bars/bd/20-jd-s-bar-grill/jd-s-bar-grill-pub-binh-duong-khong-gian-01-topchill.webp",
+        "/img/bars/bd/20-jd-s-bar-grill/jd-s-bar-va-grill-pub-binh-duong-khong-gian-02-topchill.webp",
+        "/img/bars/bd/20-jd-s-bar-grill/jd-s-bar-va-grill-pub-binh-duong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -1298,7 +1300,8 @@
       ],
       "priceEst": true,
       "photoSources": [
-        "https://www.foody.vn/binh-duong/dia-diem-phuc-vu-bia"
+        "https://www.foody.vn/binh-duong/dia-diem-phuc-vu-bia",
+        "https://www.facebook.com/JDs-Bar-and-Grill-761332730561912"
       ],
       "imageSeo": [
         {
@@ -1306,6 +1309,22 @@
           "alt": "JD's Bar & Grill – Pub tại Thủ Dầu Một (P. Chánh Nghĩa), Bình Dương",
           "title": "JD's Bar & Grill – Pub Bình Dương | TopChill",
           "caption": "Không gian JD's Bar & Grill tại Thủ Dầu Một (P. Chánh Nghĩa), Bình Dương"
+        },
+        {
+          "src": "/img/bars/bd/20-jd-s-bar-grill/jd-s-bar-va-grill-pub-binh-duong-khong-gian-02-topchill.webp",
+          "alt": "Khách ngồi quây quần tại bàn trong JD's Bar & Grill",
+          "title": "JD's Bar & Grill – Pub Bình Dương | TopChill",
+          "caption": "Không gian ấm cúng bên trong JD's Bar & Grill, Thủ Dầu Một",
+          "credit": "Facebook - JD's Bar and Grill",
+          "source": "https://www.facebook.com/JDs-Bar-and-Grill-761332730561912"
+        },
+        {
+          "src": "/img/bars/bd/20-jd-s-bar-grill/jd-s-bar-va-grill-pub-binh-duong-khong-gian-03-topchill.webp",
+          "alt": "Khu vực quầy bar bên trong JD's Bar & Grill",
+          "title": "JD's Bar & Grill – Pub Bình Dương | TopChill",
+          "caption": "Góc quầy bar với kệ rượu tại JD's Bar & Grill",
+          "credit": "Facebook - JD's Bar and Grill",
+          "source": "https://www.facebook.com/JDs-Bar-and-Grill-761332730561912"
         }
       ],
       "facts": {
@@ -1438,7 +1457,8 @@
       "menu": [],
       "images": [
         "/img/bars/bd/22-imperial-dragon-lounge/imperial-dragon-lounge-lounge-binh-duong-khong-gian-01-topchill.webp",
-        "/img/bars/bd/22-imperial-dragon-lounge/imperial-dragon-lounge-lounge-binh-duong-khong-gian-02-topchill.webp"
+        "/img/bars/bd/22-imperial-dragon-lounge/imperial-dragon-lounge-lounge-binh-duong-khong-gian-02-topchill.webp",
+        "/img/bars/bd/22-imperial-dragon-lounge/imperial-dragon-lounge-lounge-binh-duong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -1462,6 +1482,14 @@
           "alt": "Imperial Dragon Lounge – Lounge tại Thủ Dầu Một, Bình Dương",
           "title": "Imperial Dragon Lounge – Lounge Bình Dương | TopChill",
           "caption": "Không gian Imperial Dragon Lounge tại Thủ Dầu Một, Bình Dương"
+        },
+        {
+          "src": "/img/bars/bd/22-imperial-dragon-lounge/imperial-dragon-lounge-lounge-binh-duong-khong-gian-03-topchill.webp",
+          "alt": "Imperial Dragon Lounge – Lounge tại Thủ Dầu Một, Bình Dương",
+          "title": "Imperial Dragon Lounge – Lounge Bình Dương | TopChill",
+          "caption": "Không gian Imperial Dragon Lounge tại Thủ Dầu Một, Bình Dương",
+          "credit": "mytour.vn",
+          "source": "https://mytour.vn/en/blog/bai-viet/discover-the-most-unique-bars-in-binh-duong-mytourvn.html"
         }
       ],
       "facts": {
@@ -1592,7 +1620,8 @@
       "menu": [],
       "images": [
         "/img/bars/bd/24-chich-pub-food-beer/chich-pub-food-beer-pub-binh-duong-khong-gian-01-topchill.webp",
-        "/img/bars/bd/24-chich-pub-food-beer/chich-pub-food-beer-pub-binh-duong-khong-gian-02-topchill.webp"
+        "/img/bars/bd/24-chich-pub-food-beer/chich-pub-food-beer-pub-binh-duong-khong-gian-02-topchill.webp",
+        "/img/bars/bd/24-chich-pub-food-beer/chich-pub-food-va-beer-pub-binh-duong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -1601,7 +1630,8 @@
       ],
       "priceEst": true,
       "photoSources": [
-        "https://www.foody.vn/binh-duong/bar-pub"
+        "https://www.foody.vn/binh-duong/bar-pub",
+        "https://www.foody.vn/binh-duong/chich-pub-food-beer"
       ],
       "imageSeo": [
         {
@@ -1615,6 +1645,14 @@
           "alt": "Chích Pub - Food & Beer – Pub tại Thủ Dầu Một (P. Phú Cường), Bình Dương",
           "title": "Chích Pub - Food & Beer – Pub Bình Dương | TopChill",
           "caption": "Không gian Chích Pub - Food & Beer tại Thủ Dầu Một (P. Phú Cường), Bình Dương"
+        },
+        {
+          "src": "/img/bars/bd/24-chich-pub-food-beer/chich-pub-food-va-beer-pub-binh-duong-khong-gian-03-topchill.webp",
+          "alt": "Góc sân ngoài trời trang trí thùng phuy và hoa hồng tại Chích Pub",
+          "title": "Chích Pub - Food & Beer – Pub Bình Dương | TopChill",
+          "caption": "Không gian ngoài trời độc đáo với trang trí thùng phuy tái chế tại Chích Pub - Food & Beer",
+          "credit": "Foody.vn (ảnh review của Helen Nguyen)",
+          "source": "https://www.foody.vn/binh-duong/chich-pub-food-beer"
         }
       ]
     },
@@ -1715,7 +1753,8 @@
       "menu": [],
       "images": [
         "/img/bars/bd/26-beer-zone-vinh-phu-41/beer-zone-vinh-phu-41-pub-binh-duong-khong-gian-01-topchill.webp",
-        "/img/bars/bd/26-beer-zone-vinh-phu-41/beer-zone-vinh-phu-41-pub-binh-duong-khong-gian-02-topchill.webp"
+        "/img/bars/bd/26-beer-zone-vinh-phu-41/beer-zone-vinh-phu-41-pub-binh-duong-khong-gian-02-topchill.webp",
+        "/img/bars/bd/26-beer-zone-vinh-phu-41/beer-zone-vinh-phu-41-pub-binh-duong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -1738,6 +1777,14 @@
           "alt": "Beer Zone - Vĩnh Phú 41 – Pub tại Thuận An (P. Lái Thiêu), Bình Dương",
           "title": "Beer Zone - Vĩnh Phú 41 – Pub Bình Dương | TopChill",
           "caption": "Không gian Beer Zone - Vĩnh Phú 41 tại Thuận An (P. Lái Thiêu), Bình Dương"
+        },
+        {
+          "src": "/img/bars/bd/26-beer-zone-vinh-phu-41/beer-zone-vinh-phu-41-pub-binh-duong-khong-gian-03-topchill.webp",
+          "alt": "Beer Zone - Vĩnh Phú 41 – Pub tại Thuận An (P. Lái Thiêu), Bình Dương",
+          "title": "Beer Zone - Vĩnh Phú 41 – Pub Bình Dương | TopChill",
+          "caption": "Không gian Beer Zone - Vĩnh Phú 41 tại Thuận An (P. Lái Thiêu), Bình Dương",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/binh-duong/food/beer-club"
         }
       ]
     },
@@ -1769,7 +1816,9 @@
       "hue": 128,
       "menu": [],
       "images": [
-        "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-beer-pub-binh-duong-khong-gian-01-topchill.webp"
+        "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-beer-pub-binh-duong-khong-gian-01-topchill.webp",
+        "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-va-beer-pub-binh-duong-khong-gian-02-topchill.webp",
+        "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-va-beer-pub-binh-duong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -1778,7 +1827,8 @@
       ],
       "priceEst": true,
       "photoSources": [
-        "https://www.foody.vn/binh-duong/food/beer-club"
+        "https://www.foody.vn/binh-duong/food/beer-club",
+        "https://www.foody.vn/binh-duong/ngao-coffee-beer"
       ],
       "imageSeo": [
         {
@@ -1786,6 +1836,22 @@
           "alt": "Ngáo - Coffee & Beer – Pub tại Dĩ An (P. Đông Hòa), Bình Dương",
           "title": "Ngáo - Coffee & Beer – Pub Bình Dương | TopChill",
           "caption": "Không gian Ngáo - Coffee & Beer tại Dĩ An (P. Đông Hòa), Bình Dương"
+        },
+        {
+          "src": "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-va-beer-pub-binh-duong-khong-gian-02-topchill.webp",
+          "alt": "Ảnh đại diện quán Ngáo - Coffee & Beer trên Foody",
+          "title": "Ngáo - Coffee & Beer – Pub Bình Dương | TopChill",
+          "caption": "Không gian quán Ngáo - Coffee & Beer tại Dĩ An, Bình Dương",
+          "credit": "Foody.vn",
+          "source": "https://www.foody.vn/binh-duong/ngao-coffee-beer"
+        },
+        {
+          "src": "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-va-beer-pub-binh-duong-khong-gian-03-topchill.webp",
+          "alt": "Góc không gian bên trong quán Ngáo - Coffee & Beer",
+          "title": "Ngáo - Coffee & Beer – Pub Bình Dương | TopChill",
+          "caption": "Một góc trang trí bên trong Ngáo - Coffee & Beer",
+          "credit": "Foody.vn (album Không gian)",
+          "source": "https://www.foody.vn/binh-duong/ngao-coffee-beer"
         }
       ]
     },
@@ -2227,7 +2293,9 @@
       "hue": 294,
       "menu": [],
       "images": [
-        "/img/bars/ct/33-mode-dj-lounge/mode-dj-lounge-lounge-can-tho-khong-gian-01-topchill.webp"
+        "/img/bars/ct/33-mode-dj-lounge/mode-dj-lounge-lounge-can-tho-khong-gian-01-topchill.webp",
+        "/img/bars/ct/33-mode-dj-lounge/mode-dj-lounge-lounge-can-tho-khong-gian-02-topchill.webp",
+        "/img/bars/ct/33-mode-dj-lounge/mode-dj-lounge-lounge-can-tho-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -2237,7 +2305,8 @@
       ],
       "priceEst": true,
       "photoSources": [
-        "https://www.foody.vn/can-tho/bar-pub-tai-quan-ninh-kieu"
+        "https://www.foody.vn/can-tho/bar-pub-tai-quan-ninh-kieu",
+        "https://www.foody.vn/can-tho/mode-dj-lounge-can-tho"
       ],
       "imageSeo": [
         {
@@ -2245,6 +2314,22 @@
           "alt": "Mode DJ Lounge – Lounge tại Ninh Kiều (P. Xuân Khánh), Cần Thơ",
           "title": "Mode DJ Lounge – Lounge Cần Thơ | TopChill",
           "caption": "Không gian Mode DJ Lounge tại Ninh Kiều (P. Xuân Khánh), Cần Thơ"
+        },
+        {
+          "src": "/img/bars/ct/33-mode-dj-lounge/mode-dj-lounge-lounge-can-tho-khong-gian-02-topchill.webp",
+          "alt": "Mode DJ Lounge – Lounge tại Ninh Kiều (P. Xuân Khánh), Cần Thơ",
+          "title": "Mode DJ Lounge – Lounge Cần Thơ | TopChill",
+          "caption": "Không gian Mode DJ Lounge tại Ninh Kiều (P. Xuân Khánh), Cần Thơ",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/can-tho/bar-pub-tai-quan-ninh-kieu"
+        },
+        {
+          "src": "/img/bars/ct/33-mode-dj-lounge/mode-dj-lounge-lounge-can-tho-khong-gian-03-topchill.webp",
+          "alt": "Khách nhảy nhạc và ca sĩ biểu diễn trong không gian đèn laser tại Mode DJ Lounge",
+          "title": "Mode DJ Lounge – Lounge Cần Thơ | TopChill",
+          "caption": "Không khí sôi động với dàn đèn laser và sân khấu DJ tại Mode DJ Lounge, Cần Thơ",
+          "credit": "Foody.vn (ảnh review của Nhã Thanh)",
+          "source": "https://www.foody.vn/can-tho/mode-dj-lounge-can-tho"
         }
       ]
     },
@@ -2276,7 +2361,9 @@
       "hue": 18,
       "menu": [],
       "images": [
-        "/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-01-topchill.webp"
+        "/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-01-topchill.webp",
+        "/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-02-topchill.webp",
+        "/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -2285,7 +2372,8 @@
       ],
       "priceEst": true,
       "photoSources": [
-        "https://www.foody.vn/can-tho/bar-pub-tai-quan-ninh-kieu"
+        "https://www.foody.vn/can-tho/bar-pub-tai-quan-ninh-kieu",
+        "https://www.foody.vn/can-tho/knight-beer-club"
       ],
       "imageSeo": [
         {
@@ -2293,6 +2381,22 @@
           "alt": "Knight Beer Club – Club tại Ninh Kiều (P. Cái Khế), Cần Thơ",
           "title": "Knight Beer Club – Club Cần Thơ | TopChill",
           "caption": "Không gian Knight Beer Club tại Ninh Kiều (P. Cái Khế), Cần Thơ"
+        },
+        {
+          "src": "/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-02-topchill.webp",
+          "alt": "Bàn shisha và không gian đèn laser bên trong Knight Beer Club",
+          "title": "Knight Beer Club – Club Cần Thơ | TopChill",
+          "caption": "Góc bàn với shisha và ánh đèn laser đặc trưng tại Knight Beer Club, Cần Thơ",
+          "credit": "Foody.vn (ảnh review của Yum Luxe)",
+          "source": "https://www.foody.vn/can-tho/knight-beer-club"
+        },
+        {
+          "src": "/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-03-topchill.webp",
+          "alt": "Khu vực quầy với biển chữ K trang trí tại Knight Beer Club",
+          "title": "Knight Beer Club – Club Cần Thơ | TopChill",
+          "caption": "Không gian quầy bar với biển hiệu chữ K đặc trưng của Knight Beer Club",
+          "credit": "Foody.vn (ảnh review của Yum Luxe)",
+          "source": "https://www.foody.vn/can-tho/knight-beer-club"
         }
       ]
     },
@@ -2405,7 +2509,9 @@
       "menu": [],
       "images": [
         "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp",
-        "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-02-topchill.webp"
+        "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-02-topchill.webp",
+        "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-03-topchill.webp",
+        "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-04-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -2430,6 +2536,22 @@
           "alt": "Holiday One Sky Bar – Rooftop tại Ninh Kiều (P. Cái Khế), Cần Thơ",
           "title": "Holiday One Sky Bar – Rooftop Cần Thơ | TopChill",
           "caption": "Không gian Holiday One Sky Bar tại Ninh Kiều (P. Cái Khế), Cần Thơ"
+        },
+        {
+          "src": "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-03-topchill.webp",
+          "alt": "Holiday One Sky Bar – Rooftop tại Ninh Kiều (P. Cái Khế), Cần Thơ",
+          "title": "Holiday One Sky Bar – Rooftop Cần Thơ | TopChill",
+          "caption": "Không gian Holiday One Sky Bar tại Ninh Kiều (P. Cái Khế), Cần Thơ",
+          "credit": "galatravel.vn",
+          "source": "https://galatravel.vn/holiday-one-can-tho-hotel.htm"
+        },
+        {
+          "src": "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-04-topchill.webp",
+          "alt": "Holiday One Sky Bar – Rooftop tại Ninh Kiều (P. Cái Khế), Cần Thơ",
+          "title": "Holiday One Sky Bar – Rooftop Cần Thơ | TopChill",
+          "caption": "Không gian Holiday One Sky Bar tại Ninh Kiều (P. Cái Khế), Cần Thơ",
+          "credit": "galatravel.vn",
+          "source": "https://galatravel.vn/holiday-one-can-tho-hotel.htm"
         }
       ]
     },
@@ -2461,7 +2583,9 @@
       "hue": 306,
       "menu": [],
       "images": [
-        "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-kitchen-cocktail-bar-can-tho-khong-gian-01-topchill.webp"
+        "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-kitchen-cocktail-bar-can-tho-khong-gian-01-topchill.webp",
+        "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-va-kitchen-cocktail-bar-can-tho-khong-gian-02-topchill.webp",
+        "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-va-kitchen-cocktail-bar-can-tho-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -2479,6 +2603,22 @@
           "alt": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar tại Ninh Kiều, Cần Thơ",
           "title": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Cần Thơ | TopChill",
           "caption": "Không gian Hiraeth Cocktail Bar & Kitchen tại Ninh Kiều, Cần Thơ"
+        },
+        {
+          "src": "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-va-kitchen-cocktail-bar-can-tho-khong-gian-02-topchill.webp",
+          "alt": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar tại Ninh Kiều, Cần Thơ",
+          "title": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Cần Thơ | TopChill",
+          "caption": "Không gian Hiraeth Cocktail Bar & Kitchen tại Ninh Kiều, Cần Thơ",
+          "credit": "impresstravel.com",
+          "source": "https://impresstravel.com/?p=54991"
+        },
+        {
+          "src": "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-va-kitchen-cocktail-bar-can-tho-khong-gian-03-topchill.webp",
+          "alt": "Quầy bar với kệ rượu và trang trí tại Hiraeth Cocktail Bar & Kitchen",
+          "title": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Cần Thơ | TopChill",
+          "caption": "Khu vực quầy bar chính của Hiraeth Cocktail Bar & Kitchen, Cần Thơ",
+          "credit": "Impress Travel (ảnh nguồn TripAdvisor)",
+          "source": "https://impresstravel.com/?p=54991"
         }
       ]
     },
@@ -2581,7 +2721,8 @@
       "menu": [],
       "images": [
         "/img/bars/ct/39-legi-cocktails-dining/legi-cocktails-dining-cocktail-bar-can-tho-khong-gian-01-topchill.webp",
-        "/img/bars/ct/39-legi-cocktails-dining/legi-cocktails-dining-cocktail-bar-can-tho-khong-gian-02-topchill.webp"
+        "/img/bars/ct/39-legi-cocktails-dining/legi-cocktails-dining-cocktail-bar-can-tho-khong-gian-02-topchill.webp",
+        "/img/bars/ct/39-legi-cocktails-dining/legi-cocktails-va-dining-cocktail-bar-can-tho-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -2606,6 +2747,14 @@
           "alt": "LEGI Cocktails & Dining – Cocktail bar tại Bình Thủy, Cần Thơ",
           "title": "LEGI Cocktails & Dining – Cocktail bar Cần Thơ | TopChill",
           "caption": "Không gian LEGI Cocktails & Dining tại Bình Thủy, Cần Thơ"
+        },
+        {
+          "src": "/img/bars/ct/39-legi-cocktails-dining/legi-cocktails-va-dining-cocktail-bar-can-tho-khong-gian-03-topchill.webp",
+          "alt": "LEGI Cocktails & Dining – Cocktail bar tại Bình Thủy, Cần Thơ",
+          "title": "LEGI Cocktails & Dining – Cocktail bar Cần Thơ | TopChill",
+          "caption": "Không gian LEGI Cocktails & Dining tại Bình Thủy, Cần Thơ",
+          "credit": "evendo.com",
+          "source": "https://evendo.com/locations/vietnam/can-tho/bar/legi-cocktails-dining"
         }
       ]
     },
@@ -2637,7 +2786,9 @@
       "hue": 327,
       "menu": [],
       "images": [
-        "/img/bars/ct/40-thon-yang-ky/thon-yang-ky-pub-can-tho-khong-gian-01-topchill.webp"
+        "/img/bars/ct/40-thon-yang-ky/thon-yang-ky-pub-can-tho-khong-gian-01-topchill.webp",
+        "/img/bars/ct/40-thon-yang-ky/thon-yang-ky-pub-can-tho-khong-gian-02-topchill.webp",
+        "/img/bars/ct/40-thon-yang-ky/thon-yang-ky-pub-can-tho-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -2645,21 +2796,34 @@
         "https://www.kupi.com/en-ae/explore/vietnam/can-tho/thon-yang-ky-can-tho"
       ],
       "priceEst": true,
-      "stockImage": {
-        "sourceId": "1509030450996-dd1a26dda07a",
-        "source": "https://unsplash.com/s/photos/pub",
-        "credit": "Unsplash",
-        "notice": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm"
-      },
       "imageSeo": [
         {
           "src": "/img/bars/ct/40-thon-yang-ky/thon-yang-ky-pub-can-tho-khong-gian-01-topchill.webp",
-          "alt": "Pub về đêm – ảnh minh họa cho Thôn Yang Kỳ tại Cần Thơ",
+          "alt": "Cổng vào với biển hiệu neon \"THÔN YANG KỲ\" tại chi nhánh Cần Thơ",
           "title": "Thôn Yang Kỳ – Pub Cần Thơ | TopChill",
-          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
-          "credit": "Unsplash",
-          "source": "https://unsplash.com/s/photos/pub"
+          "caption": "Cổng vào Thôn Yang Kỳ - Cần Thơ, 01 Trần Văn Giàu, Cái Khế, Ninh Kiều",
+          "credit": "Google Maps (ảnh khách hàng 'le cuong')",
+          "source": "https://www.google.com/maps/search/Th%C3%B4n+Yang+K%E1%BB%B3+01+Tr%E1%BA%A7n+V%C4%83n+Gi%C3%A0u+C%E1%BA%A7n+Th%C6%A1"
+        },
+        {
+          "src": "/img/bars/ct/40-thon-yang-ky/thon-yang-ky-pub-can-tho-khong-gian-02-topchill.webp",
+          "alt": "Không gian sân thượng với logo thương hiệu \"THÔN YANG KỲ\" trên trần nhà",
+          "title": "Thôn Yang Kỳ – Pub Cần Thơ | TopChill",
+          "caption": "Khu vực bàn ăn ngoài trời với logo quán trên mái, Thôn Yang Kỳ Cần Thơ",
+          "credit": "Thôn Yang Kỳ (ảnh nội thất có watermark thương hiệu, xác minh qua logo và biển \"CÁ MÊN\")",
+          "source": "https://www.google.com/maps/search/Th%C3%B4n+Yang+K%E1%BB%B3+01+Tr%E1%BA%A7n+V%C4%83n+Gi%C3%A0u+C%E1%BA%A7n+Th%C6%A1"
+        },
+        {
+          "src": "/img/bars/ct/40-thon-yang-ky/thon-yang-ky-pub-can-tho-khong-gian-03-topchill.webp",
+          "alt": "Khu vực bàn ghế gỗ với logo \"THÔN YANG KỲ\" phát sáng trên trần",
+          "title": "Thôn Yang Kỳ – Pub Cần Thơ | TopChill",
+          "caption": "Không gian bàn ghế gỗ phong cách làng quê tại Thôn Yang Kỳ Cần Thơ",
+          "credit": "Thôn Yang Kỳ (ảnh nội thất có watermark thương hiệu, xác minh trực tiếp trên ảnh)",
+          "source": "https://www.google.com/maps/search/Th%C3%B4n+Yang+K%E1%BB%B3+01+Tr%E1%BA%A7n+V%C4%83n+Gi%C3%A0u+C%E1%BA%A7n+Th%C6%A1"
         }
+      ],
+      "photoSources": [
+        "https://www.google.com/maps/search/Th%C3%B4n+Yang+K%E1%BB%B3+01+Tr%E1%BA%A7n+V%C4%83n+Gi%C3%A0u+C%E1%BA%A7n+Th%C6%A1"
       ]
     },
     {
@@ -3623,7 +3787,8 @@
       "menu": [],
       "images": [
         "/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-01-topchill.webp",
-        "/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-02-topchill.webp"
+        "/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-02-topchill.webp",
+        "/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -3647,6 +3812,14 @@
           "alt": "Rain Night Club – Club tại Trung tâm Đà Lạt, Đà Lạt",
           "title": "Rain Night Club – Club Đà Lạt | TopChill",
           "caption": "Không gian Rain Night Club tại Trung tâm Đà Lạt, Đà Lạt"
+        },
+        {
+          "src": "/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp",
+          "alt": "Rain Night Club – Club tại Trung tâm Đà Lạt, Đà Lạt",
+          "title": "Rain Night Club – Club Đà Lạt | TopChill",
+          "caption": "Không gian Rain Night Club tại Trung tâm Đà Lạt, Đà Lạt",
+          "credit": "toplist.vn",
+          "source": "https://toplist.vn/top-list/quan-bar-noi-tieng-nhat-o-lam-dong-22859.htm"
         }
       ]
     },
@@ -4847,7 +5020,8 @@
       "menu": [],
       "images": [
         "/img/bars/dn/69-van-cocktail-bar/van-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp",
-        "/img/bars/dn/69-van-cocktail-bar/van-cocktail-bar-cocktail-bar-da-nang-khong-gian-02-topchill.webp"
+        "/img/bars/dn/69-van-cocktail-bar/van-cocktail-bar-cocktail-bar-da-nang-khong-gian-02-topchill.webp",
+        "/img/bars/dn/69-van-cocktail-bar/van-cocktail-bar-cocktail-bar-da-nang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -4872,6 +5046,14 @@
           "alt": "Vấn Cocktail Bar – Cocktail bar tại Hải Châu, Đà Nẵng",
           "title": "Vấn Cocktail Bar – Cocktail bar Đà Nẵng | TopChill",
           "caption": "Không gian Vấn Cocktail Bar tại Hải Châu, Đà Nẵng"
+        },
+        {
+          "src": "/img/bars/dn/69-van-cocktail-bar/van-cocktail-bar-cocktail-bar-da-nang-khong-gian-03-topchill.webp",
+          "alt": "Vấn Cocktail Bar – Cocktail bar tại Hải Châu, Đà Nẵng",
+          "title": "Vấn Cocktail Bar – Cocktail bar Đà Nẵng | TopChill",
+          "caption": "Không gian Vấn Cocktail Bar tại Hải Châu, Đà Nẵng",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/da-nang/dia-diem-phuc-vu-cocktail"
         }
       ]
     },
@@ -6361,7 +6543,8 @@
       "menu": [],
       "images": [
         "/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-01-topchill.webp",
-        "/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-02-topchill.webp"
+        "/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-02-topchill.webp",
+        "/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -6386,6 +6569,14 @@
           "alt": "Le Club Bar (Sofitel Legend Metropole) – Jazz bar tại Hoàn Kiếm, Hà Nội",
           "title": "Le Club Bar (Sofitel Legend Metropole) – Jazz bar Hà Nội | TopChill",
           "caption": "Không gian Le Club Bar (Sofitel Legend Metropole) tại Hoàn Kiếm, Hà Nội"
+        },
+        {
+          "src": "/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-03-topchill.webp",
+          "alt": "Le Club Bar (Sofitel Legend Metropole) – Jazz bar tại Hoàn Kiếm, Hà Nội",
+          "title": "Le Club Bar (Sofitel Legend Metropole) – Jazz bar Hà Nội | TopChill",
+          "caption": "Không gian Le Club Bar (Sofitel Legend Metropole) tại Hoàn Kiếm, Hà Nội",
+          "credit": "wowweekend.vn",
+          "source": "https://wowweekend.vn/kham-pha-giac-mo-anh-sang-huyen-ao-va-mua-le-hoi-dieu-ky-tai-metropole-ha-noi.html"
         }
       ]
     },
@@ -6949,7 +7140,8 @@
       "menu": [],
       "images": [
         "/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-01-topchill.webp",
-        "/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-02-topchill.webp"
+        "/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-02-topchill.webp",
+        "/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-va-lounge-rooftop-hai-phong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -6974,6 +7166,14 @@
           "alt": "Endless Summer Rooftop Bar & Lounge – Rooftop tại Hồng Bàng, Hải Phòng",
           "title": "Endless Summer Rooftop Bar & Lounge – Rooftop Hải Phòng | TopChill",
           "caption": "Không gian Endless Summer Rooftop Bar & Lounge tại Hồng Bàng, Hải Phòng"
+        },
+        {
+          "src": "/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-va-lounge-rooftop-hai-phong-khong-gian-03-topchill.webp",
+          "alt": "Endless Summer Rooftop Bar & Lounge – Rooftop tại Hồng Bàng, Hải Phòng",
+          "title": "Endless Summer Rooftop Bar & Lounge – Rooftop Hải Phòng | TopChill",
+          "caption": "Không gian Endless Summer Rooftop Bar & Lounge tại Hồng Bàng, Hải Phòng",
+          "credit": "wink-hotels.com",
+          "source": "https://wink-hotels.com/?p=6053"
         }
       ]
     },
@@ -7226,7 +7426,8 @@
       "menu": [],
       "images": [
         "/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
-        "/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-02-topchill.webp"
+        "/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
+        "/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -7250,6 +7451,14 @@
           "alt": "Insider Cocktail Bar – Cocktail bar tại Hồng Bàng, Hải Phòng",
           "title": "Insider Cocktail Bar – Cocktail bar Hải Phòng | TopChill",
           "caption": "Không gian Insider Cocktail Bar tại Hồng Bàng, Hải Phòng"
+        },
+        {
+          "src": "/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-03-topchill.webp",
+          "alt": "Insider Cocktail Bar – Cocktail bar tại Hồng Bàng, Hải Phòng",
+          "title": "Insider Cocktail Bar – Cocktail bar Hải Phòng | TopChill",
+          "caption": "Không gian Insider Cocktail Bar tại Hồng Bàng, Hải Phòng",
+          "credit": "wink-hotels.com",
+          "source": "https://wink-hotels.com/?p=6053"
         }
       ]
     },
@@ -7281,7 +7490,9 @@
       "hue": 219,
       "menu": [],
       "images": [
-        "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp"
+        "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
+        "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
+        "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -7303,7 +7514,26 @@
           "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
           "credit": "Unsplash",
           "source": "https://unsplash.com/s/photos/cocktail%20bar"
+        },
+        {
+          "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
+          "alt": "Poster sự kiện 'Pitcher Lady' tại People Cocktail với không gian quán phía sau",
+          "title": "People Cocktail – Cocktail bar Hải Phòng | TopChill",
+          "caption": "Không khí sôi động bên trong People Cocktail vào tối thứ Tư hàng tuần",
+          "credit": "Toplist.vn (poster sự kiện của People Cocktail)",
+          "source": "https://www.toplist.vn/top-list/quan-cocktail-hai-phong-hot-trend-gioi-tre-khong-the-bo-lo-66768.htm"
+        },
+        {
+          "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-03-topchill.webp",
+          "alt": "Khách hàng vây quanh quầy bar tại People Cocktail trong sự kiện tối thứ Năm",
+          "title": "People Cocktail – Cocktail bar Hải Phòng | TopChill",
+          "caption": "Quầy bar nhộn nhịp tại People Cocktail, 159 Quán Nam, Lê Chân, Hải Phòng",
+          "credit": "Toplist.vn (poster sự kiện của People Cocktail)",
+          "source": "https://www.toplist.vn/top-list/quan-cocktail-hai-phong-hot-trend-gioi-tre-khong-the-bo-lo-66768.htm"
         }
+      ],
+      "photoSources": [
+        "https://www.toplist.vn/top-list/quan-cocktail-hai-phong-hot-trend-gioi-tre-khong-the-bo-lo-66768.htm"
       ]
     },
     {
@@ -7647,7 +7877,8 @@
       "menu": [],
       "images": [
         "/img/bars/hp/107-guzzle-pub-cafe/guzzle-pub-cafe-pub-hai-phong-khong-gian-01-topchill.webp",
-        "/img/bars/hp/107-guzzle-pub-cafe/guzzle-pub-cafe-pub-hai-phong-khong-gian-02-topchill.webp"
+        "/img/bars/hp/107-guzzle-pub-cafe/guzzle-pub-cafe-pub-hai-phong-khong-gian-02-topchill.webp",
+        "/img/bars/hp/107-guzzle-pub-cafe/guzzle-pub-va-cafe-pub-hai-phong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -7670,6 +7901,14 @@
           "alt": "Guzzle Pub & Café – Pub tại Lê Chân, Hải Phòng",
           "title": "Guzzle Pub & Café – Pub Hải Phòng | TopChill",
           "caption": "Không gian Guzzle Pub & Café tại Lê Chân, Hải Phòng"
+        },
+        {
+          "src": "/img/bars/hp/107-guzzle-pub-cafe/guzzle-pub-va-cafe-pub-hai-phong-khong-gian-03-topchill.webp",
+          "alt": "Guzzle Pub & Café – Pub tại Lê Chân, Hải Phòng",
+          "title": "Guzzle Pub & Café – Pub Hải Phòng | TopChill",
+          "caption": "Không gian Guzzle Pub & Café tại Lê Chân, Hải Phòng",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/hai-phong/bar-pub"
         }
       ]
     },
@@ -8013,7 +8252,8 @@
       "menu": [],
       "images": [
         "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-01-topchill.webp",
-        "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp"
+        "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp",
+        "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -8038,6 +8278,14 @@
           "alt": "Brown Eyes Bar – Club tại Thuận Hóa (khu phố Tây), Huế",
           "title": "Brown Eyes Bar – Club Huế | TopChill",
           "caption": "Không gian Brown Eyes Bar tại Thuận Hóa (khu phố Tây), Huế"
+        },
+        {
+          "src": "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-03-topchill.webp",
+          "alt": "Brown Eyes Bar – Club tại Thuận Hóa (khu phố Tây), Huế",
+          "title": "Brown Eyes Bar – Club Huế | TopChill",
+          "caption": "Không gian Brown Eyes Bar tại Thuận Hóa (khu phố Tây), Huế",
+          "credit": "vnguide.vn",
+          "source": "https://vnguide.vn/restaurant/brown-eyes-bar"
         }
       ],
       "facts": {
@@ -8173,7 +8421,8 @@
       "menu": [],
       "images": [
         "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp",
-        "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-02-topchill.webp"
+        "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-02-topchill.webp",
+        "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -8198,6 +8447,14 @@
           "alt": "Secret Lounge Hue – Whisky bar tại Thuận Hóa, Huế",
           "title": "Secret Lounge Hue – Whisky bar Huế | TopChill",
           "caption": "Không gian Secret Lounge Hue tại Thuận Hóa, Huế"
+        },
+        {
+          "src": "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-03-topchill.webp",
+          "alt": "Secret Lounge Hue – Whisky bar tại Thuận Hóa, Huế",
+          "title": "Secret Lounge Hue – Whisky bar Huế | TopChill",
+          "caption": "Không gian Secret Lounge Hue tại Thuận Hóa, Huế",
+          "credit": "vnguide.vn",
+          "source": "https://vnguide.vn/restaurant/secret-lounge-hue"
         }
       ],
       "facts": {
@@ -8330,7 +8587,8 @@
       "menu": [],
       "images": [
         "/img/bars/hue/116-barlab/barlab-rooftop-hue-khong-gian-01-topchill.webp",
-        "/img/bars/hue/116-barlab/barlab-rooftop-hue-khong-gian-02-topchill.webp"
+        "/img/bars/hue/116-barlab/barlab-rooftop-hue-khong-gian-02-topchill.webp",
+        "/img/bars/hue/116-barlab/barlab-rooftop-hue-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -8355,6 +8613,14 @@
           "alt": "BarLab – Rooftop tại Thuận Hóa (khu phố Tây), Huế",
           "title": "BarLab – Rooftop Huế | TopChill",
           "caption": "Không gian BarLab tại Thuận Hóa (khu phố Tây), Huế"
+        },
+        {
+          "src": "/img/bars/hue/116-barlab/barlab-rooftop-hue-khong-gian-03-topchill.webp",
+          "alt": "BarLab – Rooftop tại Thuận Hóa (khu phố Tây), Huế",
+          "title": "BarLab – Rooftop Huế | TopChill",
+          "caption": "Không gian BarLab tại Thuận Hóa (khu phố Tây), Huế",
+          "credit": "vnguide.vn",
+          "source": "https://vnguide.vn/restaurant/barlab-rooftop"
         }
       ]
     },
@@ -8537,7 +8803,8 @@
       "menu": [],
       "images": [
         "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-01-topchill.webp",
-        "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-02-topchill.webp"
+        "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-02-topchill.webp",
+        "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -8562,6 +8829,14 @@
           "alt": "Xà Bần Bar – Club tại Phú Nhuận, Huế",
           "title": "Xà Bần Bar – Club Huế | TopChill",
           "caption": "Không gian Xà Bần Bar tại Phú Nhuận, Huế"
+        },
+        {
+          "src": "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-03-topchill.webp",
+          "alt": "Xà Bần Bar – Club tại Phú Nhuận, Huế",
+          "title": "Xà Bần Bar – Club Huế | TopChill",
+          "caption": "Không gian Xà Bần Bar tại Phú Nhuận, Huế",
+          "credit": "mytour.vn",
+          "source": "https://mytour.vn/vi/blog/bai-viet/xa-stress-cuoi-tuan-voi-5-quan-bar-dang-cap-tai-hue.html"
         }
       ]
     },
@@ -9297,7 +9572,9 @@
       "hue": 291,
       "menu": [],
       "images": [
-        "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-grill-pub-nha-trang-khong-gian-01-topchill.webp"
+        "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-grill-pub-nha-trang-khong-gian-01-topchill.webp",
+        "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-02-topchill.webp",
+        "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -9315,6 +9592,22 @@
           "alt": "Booze Cruise Sports Bar & Grill – Pub tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
           "title": "Booze Cruise Sports Bar & Grill – Pub Nha Trang | TopChill",
           "caption": "Không gian Booze Cruise Sports Bar & Grill tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang"
+        },
+        {
+          "src": "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-02-topchill.webp",
+          "alt": "Booze Cruise Sports Bar & Grill – Pub tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
+          "title": "Booze Cruise Sports Bar & Grill – Pub Nha Trang | TopChill",
+          "caption": "Không gian Booze Cruise Sports Bar & Grill tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
+          "credit": "bestpricetravel.com",
+          "source": "https://www.bestpricetravel.com/travel-guide/nha-trang-nightlife-2710.html"
+        },
+        {
+          "src": "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-03-topchill.webp",
+          "alt": "Booze Cruise Sports Bar & Grill – Pub tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
+          "title": "Booze Cruise Sports Bar & Grill – Pub Nha Trang | TopChill",
+          "caption": "Không gian Booze Cruise Sports Bar & Grill tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
+          "credit": "bestpricetravel.com",
+          "source": "https://www.bestpricetravel.com/travel-guide/nha-trang-nightlife-2710.html"
         }
       ]
     },
@@ -9533,7 +9826,9 @@
       "hue": 193,
       "menu": [],
       "images": [
-        "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-01-topchill.webp"
+        "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-01-topchill.webp",
+        "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-02-topchill.webp",
+        "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -9542,21 +9837,34 @@
         "https://nz.trip.com/toplist/tripbest/nha-trang-best-bars-100900005327"
       ],
       "priceEst": true,
-      "stockImage": {
-        "sourceId": "1559592413-7cec4d0cae2b",
-        "source": "https://unsplash.com/s/photos/beach%20club",
-        "credit": "Unsplash",
-        "notice": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm"
-      },
       "imageSeo": [
         {
           "src": "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-01-topchill.webp",
-          "alt": "Beach club về đêm – ảnh minh họa cho Z Beach tại Nha Trang",
+          "alt": "Quầy bar gỗ mái lá với biển hiệu neon 'Z BEACH' và 'SAIGON CHILL' về đêm",
           "title": "Z Beach – Beach club Nha Trang | TopChill",
-          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
-          "credit": "Unsplash",
-          "source": "https://unsplash.com/s/photos/beach%20club"
+          "caption": "Quầy bar với biển hiệu neon 'Z BEACH' nổi bật về đêm tại 96A Trần Phú, Nha Trang",
+          "credit": "Wanderlog (ảnh venue Z Beach Nha Trang)",
+          "source": "https://wanderlog.com/place/details/4230408/z-beach-nha-trang"
+        },
+        {
+          "src": "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-02-topchill.webp",
+          "alt": "Hàng ghế lười (bean bag) màu cam trên bãi cát về đêm với skyline Nha Trang phía xa",
+          "title": "Z Beach – Beach club Nha Trang | TopChill",
+          "caption": "Khu vực ghế lười cam đặc trưng trên bãi biển, view skyline Nha Trang về đêm tại Z Beach",
+          "credit": "Wanderlog (ảnh venue Z Beach Nha Trang)",
+          "source": "https://wanderlog.com/place/details/4230408/z-beach-nha-trang"
+        },
+        {
+          "src": "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-03-topchill.webp",
+          "alt": "Quầy phục vụ đồ uống với tủ lạnh và đồ decor ban đêm tại Z Beach",
+          "title": "Z Beach – Beach club Nha Trang | TopChill",
+          "caption": "Góc quầy phục vụ đồ uống về đêm tại Z Beach, Nha Trang",
+          "credit": "Wanderlog (ảnh venue Z Beach Nha Trang)",
+          "source": "https://wanderlog.com/place/details/4230408/z-beach-nha-trang"
         }
+      ],
+      "photoSources": [
+        "https://wanderlog.com/place/details/4230408/z-beach-nha-trang"
       ]
     },
     {
@@ -9665,7 +9973,8 @@
       "menu": [],
       "images": [
         "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-01-topchill.webp",
-        "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-02-topchill.webp"
+        "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-02-topchill.webp",
+        "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-va-grill-rooftop-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -9688,6 +9997,14 @@
           "alt": "Lunar Rooftop Bar & Grill – Rooftop tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
           "title": "Lunar Rooftop Bar & Grill – Rooftop Nha Trang | TopChill",
           "caption": "Không gian Lunar Rooftop Bar & Grill tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang"
+        },
+        {
+          "src": "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-va-grill-rooftop-nha-trang-khong-gian-03-topchill.webp",
+          "alt": "Lunar Rooftop Bar & Grill – Rooftop tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
+          "title": "Lunar Rooftop Bar & Grill – Rooftop Nha Trang | TopChill",
+          "caption": "Không gian Lunar Rooftop Bar & Grill tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/khanh-hoa/bar-pub-phu-hop-hen-ho"
         }
       ]
     },
@@ -9918,7 +10235,8 @@
       "menu": [],
       "images": [
         "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-01-topchill.webp",
-        "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-02-topchill.webp"
+        "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-02-topchill.webp",
+        "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -9943,6 +10261,14 @@
           "alt": "Aqualine Bar – Lounge tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
           "title": "Aqualine Bar – Lounge Nha Trang | TopChill",
           "caption": "Không gian Aqualine Bar tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang"
+        },
+        {
+          "src": "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-03-topchill.webp",
+          "alt": "Aqualine Bar – Lounge tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
+          "title": "Aqualine Bar – Lounge Nha Trang | TopChill",
+          "caption": "Không gian Aqualine Bar tại Phường Nha Trang (Lộc Thọ cũ), Nha Trang",
+          "credit": "agoda.com",
+          "source": "https://www.agoda.com/intercontinental-nha-trang/hotel/nha-trang-vn.html"
         }
       ]
     },
@@ -9974,7 +10300,9 @@
       "hue": 207,
       "menu": [],
       "images": [
-        "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-01-topchill.webp"
+        "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-01-topchill.webp",
+        "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-02-topchill.webp",
+        "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -9996,7 +10324,26 @@
           "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
           "credit": "Unsplash",
           "source": "https://unsplash.com/s/photos/lounge"
+        },
+        {
+          "src": "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-02-topchill.webp",
+          "alt": "Nội thất sang trọng với logo chữ S phát sáng và biển hiệu Hookah Lounge tại The S Hookah",
+          "title": "The S Hookah – Lounge Nha Trang | TopChill",
+          "caption": "Khu vực sofa và kệ rượu với logo 'S' phát sáng tại The S Hookah Lounge, Nha Trang",
+          "credit": "The S Hookah (xác minh qua logo chữ S và biển hiệu \"HOOKAH LOUNGE\" trong ảnh)",
+          "source": "https://web.archive.org/web/20250215210155/https://shookahlounge.thes.vn/"
+        },
+        {
+          "src": "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-03-topchill.webp",
+          "alt": "Bộ shisha và đồ ăn nhẹ trên bàn tròn tại The S Hookah Nha Trang",
+          "title": "The S Hookah – Lounge Nha Trang | TopChill",
+          "caption": "Set shisha và đồ ăn phục vụ tại The S Hookah Lounge, Vinpearl Harbour, Nha Trang",
+          "credit": "Website chính thức (lưu trữ Wayback Machine)",
+          "source": "https://web.archive.org/web/20250215210155/https://shookahlounge.thes.vn/"
         }
+      ],
+      "photoSources": [
+        "https://web.archive.org/web/20250215210155/https://shookahlounge.thes.vn/"
       ]
     },
     {
@@ -10782,7 +11129,9 @@
       "hue": 73,
       "menu": [],
       "images": [
-        "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp"
+        "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp",
+        "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp",
+        "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -10799,6 +11148,22 @@
           "alt": "Luna Bar – Pub tại Dương Đông, Phú Quốc",
           "title": "Luna Bar – Pub Phú Quốc | TopChill",
           "caption": "Không gian Luna Bar tại Dương Đông, Phú Quốc"
+        },
+        {
+          "src": "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp",
+          "alt": "Luna Bar – Pub tại Dương Đông, Phú Quốc",
+          "title": "Luna Bar – Pub Phú Quốc | TopChill",
+          "caption": "Không gian Luna Bar tại Dương Đông, Phú Quốc",
+          "credit": "expatolife.com",
+          "source": "https://www.expatolife.com/bars-clubs-phu-quoc-vietnam/"
+        },
+        {
+          "src": "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-03-topchill.webp",
+          "alt": "Luna Bar – Pub tại Dương Đông, Phú Quốc",
+          "title": "Luna Bar – Pub Phú Quốc | TopChill",
+          "caption": "Không gian Luna Bar tại Dương Đông, Phú Quốc",
+          "credit": "expatolife.com",
+          "source": "https://www.expatolife.com/bars-clubs-phu-quoc-vietnam/"
         }
       ]
     },
@@ -11436,7 +11801,8 @@
       "menu": [],
       "images": [
         "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-01-topchill.webp",
-        "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-02-topchill.webp"
+        "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-02-topchill.webp",
+        "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -11459,6 +11825,14 @@
           "alt": "Love Drunkery Cocktail Bar – Cocktail bar tại Hồng Gai, Hạ Long",
           "title": "Love Drunkery Cocktail Bar – Cocktail bar Hạ Long | TopChill",
           "caption": "Không gian Love Drunkery Cocktail Bar tại Hồng Gai, Hạ Long"
+        },
+        {
+          "src": "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-03-topchill.webp",
+          "alt": "Love Drunkery Cocktail Bar – Cocktail bar tại Hồng Gai, Hạ Long",
+          "title": "Love Drunkery Cocktail Bar – Cocktail bar Hạ Long | TopChill",
+          "caption": "Không gian Love Drunkery Cocktail Bar tại Hồng Gai, Hạ Long",
+          "credit": "9life.com.vn",
+          "source": "https://www.9life.com.vn/products/love-drunkery-cocktail-more-154-to-hien-thanh"
         }
       ]
     },
@@ -11567,7 +11941,9 @@
       "hue": 315,
       "menu": [],
       "images": [
-        "/img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-01-topchill.webp"
+        "/img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-01-topchill.webp",
+        "/img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-02-topchill.webp",
+        "/img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -11576,7 +11952,9 @@
       ],
       "priceEst": true,
       "photoSources": [
-        "https://travelviet.net/vn/review-du-lich/quang-ninh/kham-pha-mot-goc-nhin-moi-ve-ha-long-tu-rooftop-bar-on-the-rocks"
+        "https://travelviet.net/vn/review-du-lich/quang-ninh/kham-pha-mot-goc-nhin-moi-ve-ha-long-tu-rooftop-bar-on-the-rocks",
+        "https://www.google.com/maps/place/On+The+Rocks/@20.9637,107.0498,17z",
+        "https://www.discoverasr.com/en/citadines-halong"
       ],
       "imageSeo": [
         {
@@ -11584,6 +11962,22 @@
           "alt": "On The Rocks – Rooftop tại Bãi Cháy, Hạ Long",
           "title": "On The Rocks – Rooftop Hạ Long | TopChill",
           "caption": "Không gian On The Rocks tại Bãi Cháy, Hạ Long"
+        },
+        {
+          "src": "/img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-02-topchill.webp",
+          "alt": "Không gian rooftop ngắm hoàng hôn vịnh Hạ Long tại On The Rocks",
+          "title": "On The Rocks – Rooftop Hạ Long | TopChill",
+          "caption": "View hoàng hôn trên vịnh Hạ Long từ rooftop bar On The Rocks",
+          "credit": "Google Maps",
+          "source": "https://www.google.com/maps/place/On+The+Rocks/@20.9637,107.0498,17z"
+        },
+        {
+          "src": "/img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-03-topchill.webp",
+          "alt": "Quầy bar với cây xanh trang trí và view vịnh tại On The Rocks",
+          "title": "On The Rocks – Rooftop Hạ Long | TopChill",
+          "caption": "Quầy pha chế với không gian xanh mát, view vịnh Hạ Long tại On The Rocks rooftop bar",
+          "credit": "Website chính thức Citadines/Ascott (discoverasr.com)",
+          "source": "https://www.discoverasr.com/en/citadines-halong"
         }
       ]
     },
@@ -11949,7 +12343,9 @@
       "hue": 252,
       "menu": [],
       "images": [
-        "/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-01-topchill.webp"
+        "/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-01-topchill.webp",
+        "/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-02-topchill.webp",
+        "/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -11967,6 +12363,22 @@
           "alt": "The Mine Bar – Pub tại Bãi Cháy, Hạ Long",
           "title": "The Mine Bar – Pub Hạ Long | TopChill",
           "caption": "Không gian The Mine Bar tại Bãi Cháy, Hạ Long"
+        },
+        {
+          "src": "/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-02-topchill.webp",
+          "alt": "The Mine Bar – Pub tại Bãi Cháy, Hạ Long",
+          "title": "The Mine Bar – Pub Hạ Long | TopChill",
+          "caption": "Không gian The Mine Bar tại Bãi Cháy, Hạ Long",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/quang-ninh/bar-pub"
+        },
+        {
+          "src": "/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-03-topchill.webp",
+          "alt": "The Mine Bar – Pub tại Bãi Cháy, Hạ Long",
+          "title": "The Mine Bar – Pub Hạ Long | TopChill",
+          "caption": "Không gian The Mine Bar tại Bãi Cháy, Hạ Long",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/quang-ninh/bar-pub"
         }
       ]
     },
@@ -11998,7 +12410,9 @@
       "hue": 202,
       "menu": [],
       "images": [
-        "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-01-topchill.webp"
+        "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-01-topchill.webp",
+        "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-02-topchill.webp",
+        "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -12015,6 +12429,22 @@
           "alt": "Brothers Pub – Pub tại Bãi Cháy, Hạ Long",
           "title": "Brothers Pub – Pub Hạ Long | TopChill",
           "caption": "Không gian Brothers Pub tại Bãi Cháy, Hạ Long"
+        },
+        {
+          "src": "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-02-topchill.webp",
+          "alt": "Brothers Pub – Pub tại Bãi Cháy, Hạ Long",
+          "title": "Brothers Pub – Pub Hạ Long | TopChill",
+          "caption": "Không gian Brothers Pub tại Bãi Cháy, Hạ Long",
+          "credit": "danhsach.vn",
+          "source": "https://danhsach.vn/quang-ninh/dia-diem-uy-tin/top-danh-sach-dia-diem-bar-bub-beer-club-dang-cap-chat-nhat-tai-ha-long-3832383264.html"
+        },
+        {
+          "src": "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-03-topchill.webp",
+          "alt": "Brothers Pub – Pub tại Bãi Cháy, Hạ Long",
+          "title": "Brothers Pub – Pub Hạ Long | TopChill",
+          "caption": "Không gian Brothers Pub tại Bãi Cháy, Hạ Long",
+          "credit": "danhsach.vn",
+          "source": "https://danhsach.vn/quang-ninh/dia-diem-uy-tin/top-danh-sach-dia-diem-bar-bub-beer-club-dang-cap-chat-nhat-tai-ha-long-3832383264.html"
         }
       ]
     },
@@ -12046,7 +12476,9 @@
       "hue": 230,
       "menu": [],
       "images": [
-        "/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-lounge-pub-ha-long-khong-gian-01-topchill.webp"
+        "/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-lounge-pub-ha-long-khong-gian-01-topchill.webp",
+        "/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-va-lounge-pub-ha-long-khong-gian-02-topchill.webp",
+        "/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-va-lounge-pub-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -12063,6 +12495,22 @@
           "alt": "Hot Pub - Cafe & Lounge – Pub tại Bãi Cháy, Hạ Long",
           "title": "Hot Pub - Cafe & Lounge – Pub Hạ Long | TopChill",
           "caption": "Không gian Hot Pub - Cafe & Lounge tại Bãi Cháy, Hạ Long"
+        },
+        {
+          "src": "/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-va-lounge-pub-ha-long-khong-gian-02-topchill.webp",
+          "alt": "Hot Pub - Cafe & Lounge – Pub tại Bãi Cháy, Hạ Long",
+          "title": "Hot Pub - Cafe & Lounge – Pub Hạ Long | TopChill",
+          "caption": "Không gian Hot Pub - Cafe & Lounge tại Bãi Cháy, Hạ Long",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/quang-ninh/bar-pub-tai-tp-ha-long"
+        },
+        {
+          "src": "/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-va-lounge-pub-ha-long-khong-gian-03-topchill.webp",
+          "alt": "Hot Pub - Cafe & Lounge – Pub tại Bãi Cháy, Hạ Long",
+          "title": "Hot Pub - Cafe & Lounge – Pub Hạ Long | TopChill",
+          "caption": "Không gian Hot Pub - Cafe & Lounge tại Bãi Cháy, Hạ Long",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/quang-ninh/bar-pub-tai-tp-ha-long"
         }
       ]
     },
@@ -12095,7 +12543,8 @@
       "menu": [],
       "images": [
         "/img/bars/ql/168-funky-bar-halong/funky-bar-halong-pub-ha-long-khong-gian-01-topchill.webp",
-        "/img/bars/ql/168-funky-bar-halong/funky-bar-halong-pub-ha-long-khong-gian-02-topchill.webp"
+        "/img/bars/ql/168-funky-bar-halong/funky-bar-halong-pub-ha-long-khong-gian-02-topchill.webp",
+        "/img/bars/ql/168-funky-bar-halong/funky-bar-halong-pub-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -12118,6 +12567,14 @@
           "alt": "Funky Bar Halong – Pub tại Bãi Cháy, Hạ Long",
           "title": "Funky Bar Halong – Pub Hạ Long | TopChill",
           "caption": "Không gian Funky Bar Halong tại Bãi Cháy, Hạ Long"
+        },
+        {
+          "src": "/img/bars/ql/168-funky-bar-halong/funky-bar-halong-pub-ha-long-khong-gian-03-topchill.webp",
+          "alt": "Funky Bar Halong – Pub tại Bãi Cháy, Hạ Long",
+          "title": "Funky Bar Halong – Pub Hạ Long | TopChill",
+          "caption": "Không gian Funky Bar Halong tại Bãi Cháy, Hạ Long",
+          "credit": "foody.vn",
+          "source": "https://www.foody.vn/quang-ninh/bar-pub"
         }
       ]
     },
@@ -13492,7 +13949,9 @@
       "hue": 208,
       "menu": [],
       "images": [
-        "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-kitchen-cocktail-bar-sai-gon-khong-gian-01-topchill.webp"
+        "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-kitchen-cocktail-bar-sai-gon-khong-gian-01-topchill.webp",
+        "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-02-topchill.webp",
+        "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -13510,6 +13969,22 @@
           "alt": "Dot Bar Drinkery & Kitchen – Cocktail bar tại Quận 1, Sài Gòn",
           "title": "Dot Bar Drinkery & Kitchen – Cocktail bar Sài Gòn | TopChill",
           "caption": "Không gian Dot Bar Drinkery & Kitchen tại Quận 1, Sài Gòn"
+        },
+        {
+          "src": "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-02-topchill.webp",
+          "alt": "Dot Bar Drinkery & Kitchen – Cocktail bar tại Quận 1, Sài Gòn",
+          "title": "Dot Bar Drinkery & Kitchen – Cocktail bar Sài Gòn | TopChill",
+          "caption": "Không gian Dot Bar Drinkery & Kitchen tại Quận 1, Sài Gòn",
+          "credit": "tatlerasia.com",
+          "source": "https://www.tatlerasia.com/lifestyle/travel/tatler-best-in-class-bar-vietnam-2025-bar"
+        },
+        {
+          "src": "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-03-topchill.webp",
+          "alt": "Dot Bar Drinkery & Kitchen – Cocktail bar tại Quận 1, Sài Gòn",
+          "title": "Dot Bar Drinkery & Kitchen – Cocktail bar Sài Gòn | TopChill",
+          "caption": "Không gian Dot Bar Drinkery & Kitchen tại Quận 1, Sài Gòn",
+          "credit": "tatlerasia.com",
+          "source": "https://www.tatlerasia.com/lifestyle/travel/tatler-best-in-class-bar-vietnam-2025-bar"
         }
       ]
     },
@@ -13945,7 +14420,8 @@
       "menu": [],
       "images": [
         "/img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-01-topchill.webp",
-        "/img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-02-topchill.webp"
+        "/img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-02-topchill.webp",
+        "/img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -13970,6 +14446,14 @@
           "alt": "Heart of Darkness Craft Brewery – Pub tại Quận 1, Sài Gòn",
           "title": "Heart of Darkness Craft Brewery – Pub Sài Gòn | TopChill",
           "caption": "Không gian Heart of Darkness Craft Brewery tại Quận 1, Sài Gòn"
+        },
+        {
+          "src": "/img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-03-topchill.webp",
+          "alt": "Heart of Darkness Craft Brewery – Pub tại Quận 1, Sài Gòn",
+          "title": "Heart of Darkness Craft Brewery – Pub Sài Gòn | TopChill",
+          "caption": "Không gian Heart of Darkness Craft Brewery tại Quận 1, Sài Gòn",
+          "credit": "heartofdarknessbrewery.com",
+          "source": "https://heartofdarknessbrewery.com/"
         }
       ]
     },
@@ -14577,7 +15061,8 @@
       "menu": [],
       "images": [
         "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-01-topchill.webp",
-        "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp"
+        "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp",
+        "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-va-bar-cocktail-bar-vung-tau-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -14600,6 +15085,14 @@
           "alt": "No 21 Eatery & Bar – Cocktail bar tại Phường 1, Vũng Tàu",
           "title": "No 21 Eatery & Bar – Cocktail bar Vũng Tàu | TopChill",
           "caption": "Không gian No 21 Eatery & Bar tại Phường 1, Vũng Tàu"
+        },
+        {
+          "src": "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-va-bar-cocktail-bar-vung-tau-khong-gian-03-topchill.webp",
+          "alt": "No 21 Eatery & Bar – Cocktail bar tại Phường 1, Vũng Tàu",
+          "title": "No 21 Eatery & Bar – Cocktail bar Vũng Tàu | TopChill",
+          "caption": "Không gian No 21 Eatery & Bar tại Phường 1, Vũng Tàu",
+          "credit": "mytour.vn",
+          "source": "https://mytour.vn/en/blog/bai-viet/top-7-popular-cocktail-bars-in-vung-tau-mytour.html"
         }
       ]
     },
@@ -15158,7 +15651,8 @@
       "menu": [],
       "images": [
         "/img/bars/vt/209-summer-wine-corner-bar/summer-wine-corner-bar-pub-vung-tau-khong-gian-01-topchill.webp",
-        "/img/bars/vt/209-summer-wine-corner-bar/summer-wine-corner-bar-pub-vung-tau-khong-gian-02-topchill.webp"
+        "/img/bars/vt/209-summer-wine-corner-bar/summer-wine-corner-bar-pub-vung-tau-khong-gian-02-topchill.webp",
+        "/img/bars/vt/209-summer-wine-corner-bar/summer-wine-corner-bar-pub-vung-tau-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -15167,7 +15661,8 @@
       ],
       "priceEst": true,
       "photoSources": [
-        "https://www.foody.vn/vung-tau/bar-pub-phuc-vu-ruou-vang"
+        "https://www.foody.vn/vung-tau/bar-pub-phuc-vu-ruou-vang",
+        "https://www.google.com/maps/place/Corner+Bar/data=!4m7!3m6!1s0x31756f8d03a156c5:0x1efaecbeba8ba074!8m2!3d10.3427217!4d107.0751407!16s%2Fg%2F11c6008c4r"
       ],
       "imageSeo": [
         {
@@ -15181,6 +15676,14 @@
           "alt": "Summer Wine Corner Bar – Pub tại Phường 1, Vũng Tàu",
           "title": "Summer Wine Corner Bar – Pub Vũng Tàu | TopChill",
           "caption": "Không gian Summer Wine Corner Bar tại Phường 1, Vũng Tàu"
+        },
+        {
+          "src": "/img/bars/vt/209-summer-wine-corner-bar/summer-wine-corner-bar-pub-vung-tau-khong-gian-03-topchill.webp",
+          "alt": "Mặt tiền quán với bảng hiệu 'Summer Wine Corner Bar' tại Vũng Tàu",
+          "title": "Summer Wine Corner Bar – Pub Vũng Tàu | TopChill",
+          "caption": "Toàn cảnh mặt tiền Summer Wine Corner Bar, 26 Quang Trung, Vũng Tàu",
+          "credit": "Google Maps",
+          "source": "https://www.google.com/maps/place/Corner+Bar/data=!4m7!3m6!1s0x31756f8d03a156c5:0x1efaecbeba8ba074!8m2!3d10.3427217!4d107.0751407!16s%2Fg%2F11c6008c4r"
         }
       ]
     },
@@ -15213,7 +15716,8 @@
       "menu": [],
       "images": [
         "/img/bars/vt/210-pineapple-beach-bar/pineapple-beach-bar-cocktail-bar-vung-tau-khong-gian-01-topchill.webp",
-        "/img/bars/vt/210-pineapple-beach-bar/pineapple-beach-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp"
+        "/img/bars/vt/210-pineapple-beach-bar/pineapple-beach-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp",
+        "/img/bars/vt/210-pineapple-beach-bar/pineapple-beach-bar-cocktail-bar-vung-tau-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -15222,7 +15726,8 @@
       ],
       "priceEst": true,
       "photoSources": [
-        "https://www.foody.vn/vung-tau/bar-pub"
+        "https://www.foody.vn/vung-tau/bar-pub",
+        "https://www.google.com/maps/place/Pineapple+Beach+Bar/data=!4m7!3m6!1s0x3175655dcd29c229:0xa00de41820a87d0c!8m2!3d10.3277455!4d107.0808193!16s%2Fg%2F11f403jf9c"
       ],
       "imageSeo": [
         {
@@ -15236,6 +15741,14 @@
           "alt": "Pineapple Beach Bar – Cocktail bar tại TP. Vũng Tàu, Vũng Tàu",
           "title": "Pineapple Beach Bar – Cocktail bar Vũng Tàu | TopChill",
           "caption": "Không gian Pineapple Beach Bar tại TP. Vũng Tàu, Vũng Tàu"
+        },
+        {
+          "src": "/img/bars/vt/210-pineapple-beach-bar/pineapple-beach-bar-cocktail-bar-vung-tau-khong-gian-03-topchill.webp",
+          "alt": "Không gian trong nhà trang trí bóng bay tại Pineapple Beach Bar",
+          "title": "Pineapple Beach Bar – Cocktail bar Vũng Tàu | TopChill",
+          "caption": "Không gian sự kiện trang trí bóng bay vàng-trắng tại Pineapple Beach Bar, Vũng Tàu",
+          "credit": "Google Maps",
+          "source": "https://www.google.com/maps/place/Pineapple+Beach+Bar/data=!4m7!3m6!1s0x3175655dcd29c229:0xa00de41820a87d0c!8m2!3d10.3277455!4d107.0808193!16s%2Fg%2F11f403jf9c"
         }
       ]
     },
@@ -15725,7 +16238,9 @@
       "hue": 280,
       "menu": [],
       "images": [
-        "/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-01-topchill.webp"
+        "/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-01-topchill.webp",
+        "/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-02-topchill.webp",
+        "/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -15738,20 +16253,30 @@
         "https://qlist.app/venues/District-1/Frolic-Bar/UzFyRm93Q2VuQStsZDNCZGFscGsvUQ"
       ],
       "pin": 3,
-      "stockImage": {
-        "sourceId": "1786376461576-bc24acdd9a24",
-        "source": "https://unsplash.com/s/photos/club",
-        "credit": "Unsplash",
-        "notice": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm"
-      },
       "imageSeo": [
         {
           "src": "/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Club về đêm – ảnh minh họa cho Frolic Bar tại Sài Gòn",
+          "alt": "Mặt tiền biển hiệu neon Frolic Bar tại 151 Đề Thám, Quận 1, Sài Gòn",
           "title": "Frolic Bar – Club Sài Gòn | TopChill",
-          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
-          "credit": "Unsplash",
-          "source": "https://unsplash.com/s/photos/club"
+          "caption": "Mặt tiền Frolic Bar với biển hiệu neon tại 151 Đề Thám, Quận 1",
+          "credit": "GayCities",
+          "source": "https://hochiminhcity.gaycities.com/bars/310189-frolic-bar"
+        },
+        {
+          "src": "/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-02-topchill.webp",
+          "alt": "Không gian quầy bar với tranh tường pop-art tại Frolic Bar Sài Gòn",
+          "title": "Frolic Bar – Club Sài Gòn | TopChill",
+          "caption": "Khu vực quầy bar với tranh tường phong cách pop-art tại Frolic Bar, 151 Đề Thám, Quận 1",
+          "credit": "Nightlife Vietnam",
+          "source": "https://www.nightlifevietnam.com/vi/places/frolic-bar"
+        },
+        {
+          "src": "/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-03-topchill.webp",
+          "alt": "Vũ công biểu diễn trong trang phục lông vũ đính đá tại show đêm của Frolic Bar",
+          "title": "Frolic Bar – Club Sài Gòn | TopChill",
+          "caption": "Màn trình diễn go-go dancer trong trang phục lộng lẫy tại Frolic Bar",
+          "credit": "QLIST",
+          "source": "https://qlist.app/venues/District-1/Frolic-Bar/UzFyRm93Q2VuQStsZDNCZGFscGsvUQ"
         }
       ],
       "facts": {
@@ -15764,7 +16289,12 @@
           "Bar LGBTQ+ do chủ là người đồng tính điều hành",
           "Mỗi đêm một chủ đề riêng"
         ]
-      }
+      },
+      "photoSources": [
+        "https://hochiminhcity.gaycities.com/bars/310189-frolic-bar",
+        "https://www.nightlifevietnam.com/vi/places/frolic-bar",
+        "https://qlist.app/venues/District-1/Frolic-Bar/UzFyRm93Q2VuQStsZDNCZGFscGsvUQ"
+      ]
     },
     {
       "id": 217,
@@ -15794,7 +16324,9 @@
       "hue": 151,
       "menu": [],
       "images": [
-        "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp"
+        "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp",
+        "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-02-topchill.webp",
+        "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -15822,9 +16354,29 @@
           "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
           "credit": "Unsplash",
           "source": "https://unsplash.com/s/photos/jazz%20bar"
+        },
+        {
+          "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-02-topchill.webp",
+          "alt": "Không gian tầng trệt gạch mộc với đèn lồng và thùng rượu tại Carmen Bar Sài Gòn",
+          "title": "Carmen Bar – Jazz bar Sài Gòn | TopChill",
+          "caption": "Góc không gian ấm cúng với gạch mộc, đèn lồng và thùng gỗ trang trí tại Carmen Bar, 8 Lý Tự Trọng",
+          "credit": "Google Maps (ảnh đại diện doanh nghiệp)",
+          "source": "https://www.google.com/maps/search/Carmen+Bar+8+L%C3%BD+T%E1%BB%B1+Tr%E1%BB%8Dng+Saigon"
+        },
+        {
+          "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp",
+          "alt": "Ban nhạc trực tiếp biểu diễn với ca sĩ nữ và nghệ sĩ đội sombrero tại Carmen Bar",
+          "title": "Carmen Bar – Jazz bar Sài Gòn | TopChill",
+          "caption": "Đêm nhạc sống với ban nhạc flamenco/latin tại Carmen Bar Sài Gòn",
+          "credit": "Wanderlog (ảnh venue Carmen Bar)",
+          "source": "https://itin-dev.wanderlogstatic.com/freeImage/if0fud4bblNNvvIySVu20Omt81TECrQx"
         }
       ],
-      "verify": "closed?"
+      "verify": "closed?",
+      "photoSources": [
+        "https://www.google.com/maps/search/Carmen+Bar+8+L%C3%BD+T%E1%BB%B1+Tr%E1%BB%8Dng+Saigon",
+        "https://itin-dev.wanderlogstatic.com/freeImage/if0fud4bblNNvvIySVu20Omt81TECrQx"
+      ]
     },
     {
       "id": 218,
@@ -30873,7 +31425,9 @@
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
       ],
       "images": [
-        "/img/ktv/karaoke-hoang-gia-karaoke-royal/karaoke-hoang-gia-karaoke-royal-anh-minh-hoa-karaoke-ha-noi.webp"
+        "/img/ktv/karaoke-hoang-gia-karaoke-royal/karaoke-hoang-gia-karaoke-royal-anh-minh-hoa-karaoke-ha-noi.webp",
+        "/img/ktv/karaoke-hoang-gia-karaoke-royal/karaoke-hoang-gia-karaoke-royal-khong-gian-karaoke-ha-noi-02-topchill.webp",
+        "/img/ktv/karaoke-hoang-gia-karaoke-royal/karaoke-hoang-gia-karaoke-royal-khong-gian-karaoke-ha-noi-03-topchill.webp"
       ],
       "pin": null,
       "hidden": false,
@@ -30891,7 +31445,27 @@
           "caption": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm",
           "credit": "Kane Reinholdtsen / Unsplash",
           "source": "https://unsplash.com/photos/LETdkk7wHQk"
+        },
+        {
+          "src": "/img/ktv/karaoke-hoang-gia-karaoke-royal/karaoke-hoang-gia-karaoke-royal-khong-gian-karaoke-ha-noi-02-topchill.webp",
+          "alt": "Mặt tiền Karaoke Hoàng Gia (Royal) với biển số nhà 31-33 Nguyễn Khang",
+          "title": "Karaoke Hoàng Gia (Karaoke Royal) – karaoke Cầu Giấy, Hà Nội",
+          "caption": "Mặt tiền Karaoke Hoàng Gia - Royal, 31 Nguyễn Khang, Cầu Giấy, Hà Nội",
+          "credit": "Google Maps (ảnh doanh nghiệp)",
+          "source": "https://www.google.com/maps/search/Karaoke+Ho%C3%A0ng+Gia+31+Nguy%E1%BB%85n+Khang+Ha+Noi"
+        },
+        {
+          "src": "/img/ktv/karaoke-hoang-gia-karaoke-royal/karaoke-hoang-gia-karaoke-royal-khong-gian-karaoke-ha-noi-03-topchill.webp",
+          "alt": "Phòng hát sang trọng tông đỏ-vàng với sofa da tại Karaoke Royal (Hoàng Gia)",
+          "title": "Karaoke Hoàng Gia (Karaoke Royal) – karaoke Cầu Giấy, Hà Nội",
+          "caption": "Không gian phòng hát sang trọng tại Karaoke Royal (Hoàng Gia), khu vực Trung Hòa - Cầu Giấy",
+          "credit": "Green SM (bài viết tổng hợp karaoke Trung Hòa - Cầu Giấy)",
+          "source": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
         }
+      ],
+      "photoSources": [
+        "https://www.google.com/maps/search/Karaoke+Ho%C3%A0ng+Gia+31+Nguy%E1%BB%85n+Khang+Ha+Noi",
+        "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
       ]
     },
     {
@@ -31049,7 +31623,9 @@
         "https://mytour.vn/en/blog/bai-viet/discover-the-top-7-vip-karaoke-venues-in-hanoi.html"
       ],
       "images": [
-        "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-anh-minh-hoa-karaoke-ha-noi.webp"
+        "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-anh-minh-hoa-karaoke-ha-noi.webp",
+        "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-02-topchill.webp",
+        "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-03-topchill.webp"
       ],
       "pin": null,
       "hidden": false,
@@ -31067,7 +31643,26 @@
           "caption": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm",
           "credit": "Singa Karaoke / Unsplash",
           "source": "https://unsplash.com/photos/bJnJO4DTczw"
+        },
+        {
+          "src": "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-02-topchill.webp",
+          "alt": "Phòng VIP mạ vàng với đèn LED xanh tại Sunny Royal Karaoke - Xã Đàn",
+          "title": "Sunny Royal Karaoke - Xã Đàn – karaoke Đống Đa, Hà Nội",
+          "caption": "Nội thất phòng VIP mạ vàng, đèn LED tại Sunny Royal Karaoke, 215 Xã Đàn",
+          "credit": "Google Maps (ảnh doanh nghiệp/khách hàng)",
+          "source": "https://www.google.com/maps/search/Sunny+Royal+Karaoke+215+X%C3%A3+%C4%90%C3%A0n+%C4%90%E1%BB%91ng+%C4%90a+Ha+Noi"
+        },
+        {
+          "src": "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-03-topchill.webp",
+          "alt": "Góc phòng hát với bàn kính và trang trí pha lê tại Sunny Royal Karaoke - Xã Đàn",
+          "title": "Sunny Royal Karaoke - Xã Đàn – karaoke Đống Đa, Hà Nội",
+          "caption": "Bàn tiếp khách trang trí pha lê sang trọng tại Sunny Royal Karaoke - Xã Đàn",
+          "credit": "Google Maps (ảnh doanh nghiệp/khách hàng)",
+          "source": "https://www.google.com/maps/search/Sunny+Royal+Karaoke+215+X%C3%A3+%C4%90%C3%A0n+%C4%90%E1%BB%91ng+%C4%90a+Ha+Noi"
         }
+      ],
+      "photoSources": [
+        "https://www.google.com/maps/search/Sunny+Royal+Karaoke+215+X%C3%A3+%C4%90%C3%A0n+%C4%90%E1%BB%91ng+%C4%90a+Ha+Noi"
       ]
     },
     {
@@ -31238,7 +31833,8 @@
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay"
       ],
       "images": [
-        "/img/ktv/karaoke-ktv-trung-kinh/karaoke-ktv-trung-kinh-anh-minh-hoa-karaoke-ha-noi.webp"
+        "/img/ktv/karaoke-ktv-trung-kinh/karaoke-ktv-trung-kinh-anh-minh-hoa-karaoke-ha-noi.webp",
+        "/img/ktv/karaoke-ktv-trung-kinh/karaoke-ktv-trung-kinh-khong-gian-karaoke-ha-noi-02-topchill.webp"
       ],
       "pin": null,
       "hidden": false,
@@ -31256,7 +31852,18 @@
           "caption": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm",
           "credit": "Singa Karaoke / Unsplash",
           "source": "https://unsplash.com/photos/zddcsUv2DUE"
+        },
+        {
+          "src": "/img/ktv/karaoke-ktv-trung-kinh/karaoke-ktv-trung-kinh-khong-gian-karaoke-ha-noi-02-topchill.webp",
+          "alt": "Phòng hát với hệ thống đèn LED nhấp nháy tại Karaoke KTV Trung Kính",
+          "title": "Karaoke KTV Trung Kính – karaoke Cầu Giấy, Hà Nội",
+          "caption": "Phòng Karaoke KTV Trung Kính với hệ thống đèn LED nhấp nháy, 190 Trung Kính",
+          "credit": "Green SM (bài viết tổng hợp karaoke Trung Kính - Cầu Giấy, ảnh sưu tầm Internet)",
+          "source": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay"
         }
+      ],
+      "photoSources": [
+        "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay"
       ]
     },
     {
@@ -31562,7 +32169,9 @@
         "https://www.greensm.com/vn-vi/news/quan-karaoke-tran-duy-hung-cau-giay"
       ],
       "images": [
-        "/img/ktv/ising-karaoke-tran-duy-hung/ising-karaoke-tran-duy-hung-anh-minh-hoa-karaoke-ha-noi.webp"
+        "/img/ktv/ising-karaoke-tran-duy-hung/ising-karaoke-tran-duy-hung-anh-minh-hoa-karaoke-ha-noi.webp",
+        "/img/ktv/ising-karaoke-tran-duy-hung/ising-karaoke-tran-duy-hung-khong-gian-karaoke-ha-noi-02-topchill.webp",
+        "/img/ktv/ising-karaoke-tran-duy-hung/ising-karaoke-tran-duy-hung-khong-gian-karaoke-ha-noi-03-topchill.webp"
       ],
       "pin": null,
       "hidden": false,
@@ -31580,7 +32189,27 @@
           "caption": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm",
           "credit": "Singa Karaoke / Unsplash",
           "source": "https://unsplash.com/photos/ql98Uga1IvA"
+        },
+        {
+          "src": "/img/ktv/ising-karaoke-tran-duy-hung/ising-karaoke-tran-duy-hung-khong-gian-karaoke-ha-noi-02-topchill.webp",
+          "alt": "Bộ sưu tập các phòng hát với thiết kế độc đáo tại iSing Karaoke Trần Duy Hưng",
+          "title": "iSing Karaoke - Trần Duy Hưng – karaoke Cầu Giấy, Hà Nội",
+          "caption": "Mỗi phòng tại iSing Karaoke Trần Duy Hưng đều có thiết kế độc đáo riêng",
+          "credit": "9life.com.vn (qua bài tổng hợp Green SM, ghi rõ \"ảnh do 9life.com.vn cung cấp\")",
+          "source": "https://www.greensm.com/vn-vi/news/quan-karaoke-tran-duy-hung-cau-giay"
+        },
+        {
+          "src": "/img/ktv/ising-karaoke-tran-duy-hung/ising-karaoke-tran-duy-hung-khong-gian-karaoke-ha-noi-03-topchill.webp",
+          "alt": "Phòng VIP nội thất cổ điển mạ vàng tại iSing Karaoke Trần Duy Hưng",
+          "title": "iSing Karaoke - Trần Duy Hưng – karaoke Cầu Giấy, Hà Nội",
+          "caption": "Phòng VIP sang trọng tại iSing Karaoke, 116 Trần Duy Hưng",
+          "credit": "Foody.vn (ảnh venue chính thức)",
+          "source": "https://www.foody.vn/ha-noi/ising-karaoke"
         }
+      ],
+      "photoSources": [
+        "https://www.greensm.com/vn-vi/news/quan-karaoke-tran-duy-hung-cau-giay",
+        "https://www.foody.vn/ha-noi/ising-karaoke"
       ]
     },
     {
@@ -31601,7 +32230,9 @@
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
       ],
       "images": [
-        "/img/ktv/karaoke-nang-tien-ca/karaoke-nang-tien-ca-anh-minh-hoa-karaoke-ha-noi.webp"
+        "/img/ktv/karaoke-nang-tien-ca/karaoke-nang-tien-ca-anh-minh-hoa-karaoke-ha-noi.webp",
+        "/img/ktv/karaoke-nang-tien-ca/karaoke-nang-tien-ca-khong-gian-karaoke-ha-noi-02-topchill.webp",
+        "/img/ktv/karaoke-nang-tien-ca/karaoke-nang-tien-ca-khong-gian-karaoke-ha-noi-03-topchill.webp"
       ],
       "pin": null,
       "hidden": false,
@@ -31619,7 +32250,26 @@
           "caption": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm",
           "credit": "Chad Stembridge / Unsplash",
           "source": "https://unsplash.com/photos/uNj9-Ex697U"
+        },
+        {
+          "src": "/img/ktv/karaoke-nang-tien-ca/karaoke-nang-tien-ca-khong-gian-karaoke-ha-noi-02-topchill.webp",
+          "alt": "Các kiểu phòng hát độc đáo mang phong cách Louis Vuitton và dát vàng tại Karaoke Nàng Tiên Cá",
+          "title": "Karaoke Nàng Tiên Cá – karaoke Cầu Giấy, Hà Nội",
+          "caption": "Đa dạng kiểu phòng hát độc đáo tại Karaoke Nàng Tiên Cá, khu vực Trung Hòa",
+          "credit": "Green SM (bài viết tổng hợp karaoke Trung Hòa - Cầu Giấy)",
+          "source": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
+        },
+        {
+          "src": "/img/ktv/karaoke-nang-tien-ca/karaoke-nang-tien-ca-khong-gian-karaoke-ha-noi-03-topchill.webp",
+          "alt": "Bàn tiệc với bia Corona và nước uống phục vụ khách tại Karaoke Nàng Tiên Cá",
+          "title": "Karaoke Nàng Tiên Cá – karaoke Cầu Giấy, Hà Nội",
+          "caption": "Chất lượng phục vụ đồ uống tại Karaoke Nàng Tiên Cá",
+          "credit": "Green SM (bài viết tổng hợp karaoke Trung Hòa - Cầu Giấy)",
+          "source": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
         }
+      ],
+      "photoSources": [
+        "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
       ]
     },
     {
