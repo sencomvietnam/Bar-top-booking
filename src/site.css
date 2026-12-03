@@ -501,7 +501,10 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .bitem .chips{gap:4px}
   .bitem .chips .chip{font-size:11px;padding:2px 8px}
   .bitem .chips .chip:nth-child(n+2){display:none}
-  .bitem-b>.meta:last-of-type span:not(:nth-child(2)){display:none}
+  .bitem-b>.meta:last-of-type span:not(:nth-child(2)):not(:last-child){display:none}
+  .bitem-b>.meta:last-of-type{flex-direction:column;gap:1px}
+  .bitem-b>.meta:last-of-type span:last-child{color:var(--fg);font-size:12.5px;line-height:1.35}
+  .bitem-b>.meta:last-of-type span::before{display:none!important;content:none!important}
   .bitem .acts{margin-top:4px;gap:6px}
   .bitem .acts .btn{flex:0 0 auto;min-height:34px;font-size:13px;padding:6px 14px}
   .bitem .acts .btn-ghost{display:none}
