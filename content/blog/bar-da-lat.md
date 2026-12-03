@@ -5,7 +5,7 @@ keyword: "bar đà lạt"
 date: 2026-11-09
 updated: 2026-11-09
 cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
-coverAlt: "Quán cocktail bar Đà Lạt về đêm"
+coverAlt: "On The Rocks, quán cocktail bar Đà Lạt ấm cúng về đêm"
 tags: [Đà Lạt, Cocktail bar, Nhạc sống]
 city: dl
 bars: [on-the-rocks-cocktail-bar, gemination-eatery-va-bar, the-fog-bar, b21-bar, the-balcony-speakeasy-bar, fox-s-den, leon-bar, heyla-cocktail-bar, woody-classic-bar, maze-bar-100-roofs-cafe, the-escape-bar-va-cafe, rain-night-club]

@@ -47,7 +47,7 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 - Giờ mở cửa: 16:00 – 00:30
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Workshop14, cocktail bar nhỏ ven Hồ Tây](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+![Workshop14, cocktail bar nhỏ ấm cúng ven Hồ Tây, Hà Nội](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### Polite & Co
 

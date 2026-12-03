@@ -5,7 +5,7 @@ keyword: "đặt bàn bar không cọc"
 date: 2026-11-12
 updated: 2026-11-12
 cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Không gian APLUS HANOI tại Hà Nội, quán được dùng minh họa cách mở bảng đặt bàn"
+coverAlt: "Không gian APLUS HANOI ở Yên Phụ, minh họa đặt bàn bar không cọc"
 tags: [Đặt bàn, Kinh nghiệm]
 bars: [aplus-hanoi, hero-club]
 author: "Ban biên tập TopChill"

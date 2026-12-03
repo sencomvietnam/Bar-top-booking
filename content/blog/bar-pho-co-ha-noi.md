@@ -5,7 +5,7 @@ keyword: "bar phố cổ hà nội"
 date: 2026-11-23
 updated: 2026-11-23
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Bar phố cổ Hà Nội trên sân thượng nhìn ra mái nhà phố cổ về đêm"
+coverAlt: "Lighthouse Sky Bar, bar phố cổ Hà Nội trên sân thượng về đêm"
 tags: [Hà Nội, Phố cổ, Hoàn Kiếm]
 city: hn
 bars: [lighthouse-sky-bar, moonlight-sky-bar, cloud-sky-bar, ne-cocktail-bar, the-black-sheep, gallery-bespoke-cocktail-bar, bee-znees, the-haflington, polite-va-co, binh-minh-jazz-club, 1900-le-theatre, cosmos-club]
