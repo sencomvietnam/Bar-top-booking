@@ -445,7 +445,7 @@ ${CHAT_TAGS()}
 </html>
 `;
 }
-const mctaBar = (label, link, callLabel = 'Gọi nhận ưu đãi') => `<div class="mcta"><a class="btn call" href="tel:${CFG.hotline.replace(/\s/g, '')}" aria-label="Gọi tổng đài ${esc(CFG.hotline)}">📞 ${callLabel}</a><a class="btn btn-gold" href="${link}">${esc(label)}</a></div>`;
+const mctaBar = (label, link, callLabel = PROMO_ON ? 'Gọi nhận ưu đãi' : 'Gọi giữ bàn') => `<div class="mcta"><a class="btn call" href="tel:${CFG.hotline.replace(/\s/g, '')}" aria-label="Gọi tổng đài ${esc(CFG.hotline)}">📞 ${callLabel}</a><a class="btn btn-gold" href="${link}">${esc(label)}</a></div>`;
 
 /* ---------- 5. Thẻ dùng chung ---------- */
 function postCard(p) {
@@ -1093,7 +1093,7 @@ function postPage(p, idx) {
   <div class="cover">${img([p.cover, POOL.cocktail[0]], 1400, p.coverAlt, { eager: true, ratio: [16, 8] })}</div>
   <div class="post-grid">
     <div class="prose">${p.html}
-      <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, đặt bàn không cần cọc, hạng thành viên giảm đến 10% bill.</p><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></aside>
+      <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>${PROMO_ON ? 'Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, đặt bàn không cần cọc, hạng thành viên giảm đến 10% bill.' : `Giữ bàn qua tổng đài 24/7, không cần cọc. Gọi ${esc(CFG.hotline)} hoặc để lại số, tổng đài gọi lại xác nhận.`}</p><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></aside>
       ${p.tags.length ? `<div class="tags">${p.tags.map(t => `<a href="${href('blog/')}#${slugify(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
       <div class="share">Chia sẻ:
         <a class="btn btn-ghost" href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener">Facebook</a>
@@ -1244,7 +1244,9 @@ document.getElementById('bcopy').onclick=function(){var m=document.getElementByI
 
 /* ---------- 10. Khu viết bài ---------- */
 function editorPage() {
-  const tpl = fs.readFileSync(path.join(ROOT, 'src/editor.html'), 'utf8');
+  const tpl0 = fs.readFileSync(path.join(ROOT, 'src/editor.html'), 'utf8');
+  /* Mẫu khung CTA trong khu viết bài: câu giờ vàng chỉ giữ khi promo.confirmed */
+  const tpl = PROMO_ON ? tpl0 : tpl0.split('Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%.').join('Gọi tổng đài giữ bàn 24/7, không cần cọc.');
   const data = { repo: CFG.repo, branch: CFG.branch, site: SITE, base: BASE,
     posts: POSTS.map(p => ({ slug: p.slug, title: p.title, file: p.file, keyword: p.keyword, updated: p.updated })),
     bars: BARS.map(b => ({ slug: b.slug, name: b.name, city: cityOf(b.city).name, path: b.path })),
