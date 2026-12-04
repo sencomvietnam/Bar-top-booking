@@ -80,7 +80,7 @@ let APP = fs.readFileSync(path.join(ROOT, 'src/app.html'), 'utf8');
   APP = APP.split('__PROMO_MAX__').join(String(PROMO.max)).split('__PROMO_GOLDEN__').join(PROMO.golden).split('__PROMO_ADV__').join(PROMO.advance);
   APP = APP.split('__TEL__').join(CFG.hotline.replace(/\s/g, '')).split('__HOTLINE__').join(CFG.hotline);
   APP = APP.replace(/const CONTACT=\{[^}]*\};/, 'const CONTACT=' + JSON.stringify({ tel: CFG.hotline.replace(/\s/g, ''), show: CFG.hotline, zalo: CFG.zalo || CFG.hotline.replace(/\s/g, ''), tg: CFG.telegram || '', tgUser: (CFG.telegramUser || '').replace(/^@/, '') }) + ';');
-  APP = APP.replace('const TICKER=[];', 'const TICKER=' + JSON.stringify(DATA.ticker || []).replace(/</g, '\\u003c') + ';'); }
+  APP = APP.replace('const TICKER=[];', 'const TICKER=' + JSON.stringify((DATA.ticker || []).filter(t => PROMO_ON || !/đối tác|giảm|tặng rượu/i.test(t))).replace(/</g, '\\u003c') + ';'); }
 function grab(start, end) {
   const a = APP.indexOf(start); const b = APP.indexOf(end, a);
   if (a < 0 || b < 0) throw new Error('Không tìm thấy dữ liệu: ' + start);
