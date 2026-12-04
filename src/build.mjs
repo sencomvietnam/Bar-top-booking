@@ -15,6 +15,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_DIR ? path.resolve(ROOT, process.env.OUT_DIR) : ROOT;
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/config.json'), 'utf8'));
 const PROMO = CFG.promo || { max: 15, golden: '19:00–21:00', advance: 'trước 24h' };
+/* Câu chung "Giảm đến N% bill" / giờ vàng chung chưa ai xác nhận (S12): ẩn mặc định.
+   Bật lại bằng "promo": { "confirmed": true } trong config.json. Bar có trong dealsConfirmed vẫn hiện ưu đãi riêng. */
+const PROMO_ON = PROMO.confirmed === true;
 const SITE = CFG.siteUrl.replace(/\/$/, '');
 const BASE = CFG.basePath.endsWith('/') ? CFG.basePath : CFG.basePath + '/';
 const INDEX = !!CFG.allowIndexing;
@@ -71,6 +74,9 @@ let APP = fs.readFileSync(path.join(ROOT, 'src/app.html'), 'utf8');
       : CFG.bookingEndpoint ? { kind: 'url', url: CFG.bookingEndpoint }
       : CFG.bookingEmail ? { kind: 'fs', url: 'https://formsubmit.co/ajax/' + CFG.bookingEmail } : null;
     APP = APP.replace("const BOOKING=null;", 'const BOOKING=' + JSON.stringify(BK) + ';'); }
+  APP = PROMO_ON ? APP.replace(/<!--\/?promo-->|<!--nopromo-->[\s\S]*?<!--\/nopromo-->/g, '')
+    : APP.replace(/<!--promo-->[\s\S]*?<!--\/promo-->|<!--\/?nopromo-->/g, '');
+  APP = APP.split('__PROMO_ON__').join(PROMO_ON ? '1' : '0');
   APP = APP.split('__PROMO_MAX__').join(String(PROMO.max)).split('__PROMO_GOLDEN__').join(PROMO.golden).split('__PROMO_ADV__').join(PROMO.advance);
   APP = APP.split('__TEL__').join(CFG.hotline.replace(/\s/g, '')).split('__HOTLINE__').join(CFG.hotline);
   APP = APP.replace(/const CONTACT=\{[^}]*\};/, 'const CONTACT=' + JSON.stringify({ tel: CFG.hotline.replace(/\s/g, ''), show: CFG.hotline, zalo: CFG.zalo || CFG.hotline.replace(/\s/g, ''), tg: CFG.telegram || '', tgUser: (CFG.telegramUser || '').replace(/^@/, '') }) + ';');
@@ -426,7 +432,7 @@ ${headTags(opts)}
 <body>
 ${header(opts.active)}
 <main>
-${promo ? promoStrip() : ''}
+${promo && PROMO_ON ? promoStrip() : ''}
 ${body}
 </main>
 ${footer()}
@@ -444,7 +450,7 @@ function postCard(p) {
 }
 function barCardSmall(b) {
   const c = cityOf(b.city);
-  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`)}</div><div class="card-b"><span class="meta">${tcBadge(b)}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%, không cần cọc`}</p></div></a>`;
+  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`)}</div><div class="card-b"><span class="meta">${tcBadge(b)}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : (PROMO_ON ? `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%, không cần cọc` : '📞 Gọi tổng đài giữ bàn, không cần cọc')}</p></div></a>`;
 }
 
 /* ---------- 6. Trang thành phố ---------- */
@@ -922,16 +928,16 @@ function bitems(bars, c) {
 /* Flash sale: top 5 bar của thành phố + đếm ngược giờ vàng thật (theo giờ máy khách). */
 const FS_JS = `<script>(function(){var g=${JSON.stringify(PROMO.golden)}.match(/(\\d{1,2}):\\d{2}\\D+(\\d{1,2}):\\d{2}/)||[0,19,21],a=+g[1],z=+g[2];function p(v){return(v<10?'0':'')+v}function t(){var n=new Date(),h=n.getHours(),x=new Date(n),l,live=0;if(h<a){x.setHours(a,0,0,0);l='Giờ vàng bắt đầu sau'}else if(h<z){x.setHours(z,0,0,0);l='Giờ vàng kết thúc sau';live=1}else{x.setDate(x.getDate()+1);x.setHours(a,0,0,0);l='Giờ vàng tối mai bắt đầu sau'}var s=Math.max(0,Math.floor((x-n)/1000));document.querySelectorAll('[data-fscd]').forEach(function(e){e.querySelector('[data-fslbl]').innerHTML=(live?'<span class="fs-live">ĐANG DIỄN RA</span> ':'')+l;e.querySelector('[data-fsclk]').innerHTML='<i>'+p(Math.floor(s/3600))+'</i><i>'+p(Math.floor(s%3600/60))+'</i><i>'+p(s%60)+'</i>'})}t();setInterval(t,1000)})();</script>`;
 function flashBlock(c, bars) {
-  const top = bars.slice(0, 5); if (!top.length) return '';
-  const cards = top.map((b, i) => `<article class="fs-card"><a class="fs-ph" href="${href(b.path)}">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`, { ratio: [16, 10] })}<span class="fs-no">#${i + 1}</span><span class="fs-off">${P(b) && b.deal ? `<small>GIẢM</small>${b.deal + (b.gpct || 0)}%` : `<small>GIẢM ĐẾN</small>${PROMO.max}%`}</span><span class="fs-gv">⚡ Giờ vàng ${esc(PROMO.golden)}</span></a>
+  const top = (PROMO_ON ? bars : bars.filter(b => P(b) && b.deal > 0)).slice(0, 5); if (!top.length) return '';
+  const cards = top.map((b, i) => `<article class="fs-card"><a class="fs-ph" href="${href(b.path)}">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`, { ratio: [16, 10] })}<span class="fs-no">#${i + 1}</span><span class="fs-off">${P(b) && b.deal ? `<small>GIẢM</small>${b.deal + (b.gpct || 0)}%` : `<small>GIẢM ĐẾN</small>${PROMO.max}%`}</span>${PROMO_ON ? `<span class="fs-gv">⚡ Giờ vàng ${esc(PROMO.golden)}</span>` : ''}</a>
   <div class="fs-b"><h3><a href="${href(b.path)}">${esc(b.name)}</a></h3><div class="fs-ad">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area].filter(Boolean).join(', '))}</div>
   <a class="fs-call" href="tel:${TELN}">📞 GỌI GIỮ ƯU ĐÃI</a><a class="fs-bk" href="${bookHref(b)}">hoặc đặt bàn online</a></div></article>`).join('');
   return `<section class="flash" aria-label="Flash sale bar ${esc(c.name)}"><div class="wrap">
-  <div class="fs-head"><span class="fs-bolt" aria-hidden="true">⚡</span><div class="fs-ttl"><h2>FLASH SALE BAR ${esc(c.name.toUpperCase())}</h2><p>Top 5 tối nay · giảm đến <b>${PROMO.max}% bill</b> khi đặt ${esc(PROMO.advance)} hoặc giờ vàng ${esc(PROMO.golden)}</p></div>
-  <div class="fs-cd" data-fscd><small><span data-fslbl>Giờ vàng bắt đầu sau</span></small><div class="fs-clock" data-fsclk><i>00</i><i>00</i><i>00</i></div></div></div>
+  <div class="fs-head"><span class="fs-bolt" aria-hidden="true">⚡</span><div class="fs-ttl"><h2>FLASH SALE BAR ${esc(c.name.toUpperCase())}</h2>${PROMO_ON ? `<p>Top 5 tối nay · giảm đến <b>${PROMO.max}% bill</b> khi đặt ${esc(PROMO.advance)} hoặc giờ vàng ${esc(PROMO.golden)}</p>` : '<p>Ưu đãi riêng đã xác nhận với bar</p>'}</div>
+  ${PROMO_ON ? `<div class="fs-cd" data-fscd><small><span data-fslbl>Giờ vàng bắt đầu sau</span></small><div class="fs-clock" data-fsclk><i>00</i><i>00</i><i>00</i></div></div>` : ''}</div>
   <div class="fs-row">${cards}</div>
-  <p class="fs-note">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</p>
-</div></section>${FS_JS}`;
+  ${PROMO_ON ? `<p class="fs-note">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</p>` : ''}
+</div></section>${PROMO_ON ? FS_JS : ''}`;
 }
 function cityPage(c) {
   const bars = ranked(BARS.filter(b => b.city === c.id));
@@ -1009,7 +1015,7 @@ function barPage(b) {
       ${b.bonus ? `<div class="perk"><b class="v">🎁</b><div><b>${esc(b.bonus)}</b><small>${esc(b.bonusNote || 'Tặng tại bàn theo điều kiện của bar.')}${b.promoUntil ? ' · Hạn đến ' + fmtDate(b.promoUntil) : ''}</small></div></div>` : ''}
       <div class="perk"><b class="v">-10%</b><div><b>Giảm thêm theo hạng thành viên</b><small>Silver 5%, Vàng 8%, Platinum 10% bill. Newbie: hỗ trợ 24/7, không cần cọc.</small></div></div>
     </div>` : `<h2>Đặt bàn qua TopChill</h2>
-    <div class="perkbox"><div class="perk"><b class="v">📞</b><div><b>Tổng đài giữ bàn giúp bạn</b><small>Giảm đến ${PROMO.max}% bill khi đặt ${esc(PROMO.advance)} hoặc đến giờ vàng ${esc(PROMO.golden)}, mức giảm tuỳ bar. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để tổng đài báo ưu đãi và giữ bàn.</small></div></div></div>`;
+    <div class="perkbox"><div class="perk"><b class="v">📞</b><div><b>Tổng đài giữ bàn giúp bạn</b><small>${PROMO_ON ? `Giảm đến ${PROMO.max}% bill khi đặt ${esc(PROMO.advance)} hoặc đến giờ vàng ${esc(PROMO.golden)}, mức giảm tuỳ bar. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để tổng đài báo ưu đãi và giữ bàn.` : `Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để tổng đài kiểm tra bàn trống và giữ bàn cho bạn.`}</small></div></div></div>`;
   const heroImageMeta = imageSeo(b, 0, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`);
   const body = `
 <div class="wrap${(b.images || []).length ? ' bhead' : ''}">${crumbsHtml(crumbs)}
@@ -1347,7 +1353,7 @@ function misc(pages) {
   // llms.txt: bản tóm tắt cho ChatGPT, Gemini, Perplexity, Claude đọc và trích dẫn
   if (INDEX) {
     const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}, không cần đặt cọc. Mỗi trang quán có địa chỉ, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp.`, '',
-      `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn không cọc, tổng đài gọi lại xác nhận', `- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`, ''];
+      `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn không cọc, tổng đài gọi lại xác nhận', ...(PROMO_ON ? [`- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`] : []), ''];
     for (const c of CITIES) {
       const list = ranked(BARS.filter(b => b.city === c.id)).slice(0, 25); if (!list.length) continue;
       L.push(`## Bar ${c.name}`, '', `- [Tất cả bar ${c.name}](${url(c.path)})`);
@@ -1421,7 +1427,7 @@ fs.writeFileSync(path.join(OUT, 'assets/booksheet.js'), fs.readFileSync(path.joi
 GENERATED.push('assets/site.css', 'assets/chat.css', 'assets/chat.js', 'assets/ghep.js', 'assets/hscroll.js', 'assets/music.js', 'assets/install.js', 'assets/booksheet.js');
 {
   const order = ranked(BARS);
-  const data = { base: BASE, nt: CFG.ntfyTopic || '', ap: DATA.ghepAdmin || null, promoMax: PROMO.max, w3f: CFG.web3formsKey || '', hotline: CFG.hotline, demo: !!CFG.chatDemo && !(CFG.tawkPropertyId && CFG.tawkWidgetId), zalo: CFG.zalo || '', messenger: CFG.messenger || '', telegram: CFG.telegram || '',
+  const data = { base: BASE, nt: CFG.ntfyTopic || '', ap: DATA.ghepAdmin || null, promoMax: PROMO_ON ? PROMO.max : 0, w3f: CFG.web3formsKey || '', hotline: CFG.hotline, demo: !!CFG.chatDemo && !(CFG.tawkPropertyId && CFG.tawkWidgetId), zalo: CFG.zalo || '', messenger: CFG.messenger || '', telegram: CFG.telegram || '',
     tawkPropertyId: CFG.tawkPropertyId || '', tawkWidgetId: CFG.tawkWidgetId || '',
     cities: CITIES.map(c => ({ id: c.id, name: c.name })),
     bars: BARS.map(b => ({ id: b.id, name: b.name, slug: b.slug, city: b.city, cityName: cityOf(b.city).name, type: b.type, rating: b.rating, partner: P(b), price: b.price, priceKnown: b.priceKnown !== false, hoursKnown: b.hoursKnown !== false, deal: b.deal, gpct: b.gpct, gLabel: b.gLabel, hours: b.hours, bonus: b.bonus, rank: order.indexOf(b) })) };

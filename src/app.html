@@ -1192,7 +1192,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
             <button type="button" data-chat="1"><i>💬</i>Chat tổng đài</button>
           </div>
         </div>
-        <div class="nw-perks"><span>Giảm đến __PROMO_MAX__% bill</span><span>Hỗ trợ 24/7</span><span>0đ tiền cọc</span><span>Huỷ miễn phí trước 18:00</span></div>
+        <div class="nw-perks"><!--promo--><span>Giảm đến __PROMO_MAX__% bill</span><!--/promo--><span>Hỗ trợ 24/7</span><span>0đ tiền cọc</span><span>Huỷ miễn phí trước 18:00</span></div>
       </div>
       <div class="nw-side" aria-hidden="true">
         <div class="nw-open">OPEN</div>
@@ -1205,11 +1205,11 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   </section>
 
   <section class="flash" id="flashSec" aria-label="Flash sale đặt bàn"><div class="wrap">
-    <div class="fs-head"><span class="fs-bolt" aria-hidden="true">⚡</span><div class="fs-ttl"><h2>FLASH SALE TỐI NAY</h2><p>Giảm đến <b>__PROMO_MAX__% bill</b> · đặt __PROMO_ADV__ hoặc giờ vàng __PROMO_GOLDEN__</p></div>
-      <div class="fs-cd" data-fscd><small><span data-fslbl>Giờ vàng bắt đầu sau</span></small><div class="fs-clock" data-fsclk><i>00</i><i>00</i><i>00</i></div></div></div>
+    <div class="fs-head"><span class="fs-bolt" aria-hidden="true">⚡</span><div class="fs-ttl"><h2>FLASH SALE TỐI NAY</h2><!--promo--><p>Giảm đến <b>__PROMO_MAX__% bill</b> · đặt __PROMO_ADV__ hoặc giờ vàng __PROMO_GOLDEN__</p><!--/promo--><!--nopromo--><p>Ưu đãi riêng đã xác nhận với bar</p><!--/nopromo--></div>
+      <!--promo--><div class="fs-cd" data-fscd><small><span data-fslbl>Giờ vàng bắt đầu sau</span></small><div class="fs-clock" data-fsclk><i>00</i><i>00</i><i>00</i></div></div><!--/promo--></div>
     <div class="fs-tabs" id="fsTabs"></div>
     <div class="fs-row" id="fsRow"></div>
-    <p class="fs-note">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</p>
+    <!--promo--><p class="fs-note">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</p><!--/promo-->
   </div></section>
 
   <section class="kvs" id="kvStrip" hidden><div class="wrap">
@@ -1487,7 +1487,7 @@ const BARS=[
 ];
 const pad=n=>String(n).padStart(2,'0');
 /* Khung giờ: mở cửa → đóng cửa, 2 giờ đầu là giờ vàng */
-const isP=b=>b.partner!==false;const tcB=b=>b.tc?`<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>`:'';const addrTxt=b=>[b.addr,b.addr&&b.addr.includes(b.area)?'':b.area,cityName(b.city)].filter(Boolean).join(', ');const addrHTML=b=>`<div class="addr"><span class="ico">📍</span>${escH(addrTxt(b))}</div>`;const hrs=b=>b.hoursKnown===false?'Liên hệ tổng đài':b.hours;const priceTxt=b=>b.priceKnown===false?'Giá: liên hệ tổng đài':`Từ <b>${b.price[0]}k</b> – ${b.price[1]}k / người`;
+const isP=b=>b.partner!==false;const PROMO_ON='__PROMO_ON__'==='1';const tcB=b=>b.tc?`<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>`:'';const addrTxt=b=>[b.addr,b.addr&&b.addr.includes(b.area)?'':b.area,cityName(b.city)].filter(Boolean).join(', ');const addrHTML=b=>`<div class="addr"><span class="ico">📍</span>${escH(addrTxt(b))}</div>`;const hrs=b=>b.hoursKnown===false?'Liên hệ tổng đài':b.hours;const priceTxt=b=>b.priceKnown===false?'Giá: liên hệ tổng đài':`Từ <b>${b.price[0]}k</b> – ${b.price[1]}k / người`;
 CITIES.forEach(c=>{c.n=BARS.filter(b=>b.city===c.id).length});
 BARS.forEach(b=>{if(!isP(b)){b.deal=0;b.gpct=0;b.bonus='';b.rating=null;b.reviews=0}const o=+b.hours.slice(0,2);let c=+b.hours.slice(8,10);if(c<=o)c+=24;b.open=o;b.close=c;b.slots=[];for(let t=o;t<c;t++)b.slots.push(pad(t%24)+':00');b.golden=b.gpct?b.slots.slice(0,2):[];b.gLabel=`${b.golden[0]}–${pad((o+2)%24)}:00`});
 
@@ -1588,18 +1588,20 @@ const hereNote=b=>isHere(b)?'<div class="here-note">📍 Bar tại khu vực b�
 let FS=null;
 function renderFlash(){
   const row=document.getElementById('fsRow');if(!row)return;
-  const have=CITIES.filter(c=>BARS.some(b=>b.city===c.id));
-  const cur=FS||HERE||'hn';
-  let tabs=have.map(c=>[c.id,c.name]);if(HERE)tabs=[[HERE,'📍 '+cityName(HERE)]].concat(tabs.filter(t=>t[0]!==HERE));
+  const fsOk=b=>PROMO_ON||(isP(b)&&b.deal>0);
+  const have=CITIES.filter(c=>BARS.some(b=>b.city===c.id&&fsOk(b)));
+  const sec=document.getElementById('flashSec');if(sec)sec.style.display=have.length?'':'none';if(!have.length)return;
+  let cur=FS||HERE||'hn';if(!PROMO_ON&&!have.some(c=>c.id===cur))cur=have[0].id;
+  let tabs=have.map(c=>[c.id,c.name]);if(HERE&&(PROMO_ON||have.some(c=>c.id===HERE)))tabs=[[HERE,'📍 '+cityName(HERE)]].concat(tabs.filter(t=>t[0]!==HERE));
   const tb=document.getElementById('fsTabs');
   tb.innerHTML=tabs.map(([id,n])=>`<button type="button" class="${id===cur?'on':''}" data-fs="${id}">${n}</button>`).join('');
   tb.onclick=e=>{const b=e.target.closest('[data-fs]');if(b){FS=b.dataset.fs;renderFlash()}};
   const rank={top:0,hot:1,null:2};
-  const list=BARS.filter(b=>b.city===cur).sort((a,b)=>((a.pin||999)-(b.pin||999))||(rank[a.boost]-rank[b.boost])||(isP(b)-isP(a))||(b.rating||0)-(a.rating||0)||((b.tc?.s||0)-(a.tc?.s||0))).slice(0,5);
+  const list=BARS.filter(b=>b.city===cur&&fsOk(b)).sort((a,b)=>((a.pin||999)-(b.pin||999))||(rank[a.boost]-rank[b.boost])||(isP(b)-isP(a))||(b.rating||0)-(a.rating||0)||((b.tc?.s||0)-(a.tc?.s||0))).slice(0,5);
   row.innerHTML=list.map((b,i)=>{
     const ph=barImg(b,600);
-    const off=isP(b)&&b.deal?`<small>GIẢM</small>${b.deal+(b.gpct||0)}%`:`<small>GIẢM ĐẾN</small>__PROMO_MAX__%`;
-    return `<article class="fs-card"><a class="fs-ph" href="/bar/${slugOf(b)}/">${ph}<span class="fs-no">#${i+1}</span><span class="fs-off">${off}</span><span class="fs-gv">⚡ Giờ vàng __PROMO_GOLDEN__</span></a>
+    const off=isP(b)&&b.deal?`<small>GIẢM</small>${b.deal+(b.gpct||0)}%`:`<!--promo--><small>GIẢM ĐẾN</small>__PROMO_MAX__%<!--/promo-->`;
+    return `<article class="fs-card"><a class="fs-ph" href="/bar/${slugOf(b)}/">${ph}<span class="fs-no">#${i+1}</span><span class="fs-off">${off}</span><!--promo--><span class="fs-gv">⚡ Giờ vàng __PROMO_GOLDEN__</span><!--/promo--></a>
       <div class="fs-b"><h3><a href="/bar/${slugOf(b)}/">${escH(b.name)}</a></h3><div class="fs-ad">📍 ${escH(addrTxt(b))}</div>
       <a class="fs-call" href="tel:${CONTACT.tel}">📞 GỌI GIỮ ƯU ĐÃI</a><button type="button" class="fs-bk" data-book="${b.id}">hoặc đặt bàn online</button></div></article>`}).join('');
 }
@@ -1633,7 +1635,7 @@ function renderRank(){
         <h3>${f.name}</h3>
         ${addrHTML(f)}
         <div class="rk-rate">${tcB(f)}<span class="muted">${f.tc?' · ':''}${escH(f.music||f.type)}</span></div>
-        <div class="rk-perks">${isP(f)?`<span class="pk gold">Giảm ${f.deal}% bill</span>${f.gpct?`<span class="pk neon">⚡ Giờ vàng ${f.gLabel} -${f.gpct}%</span>`:''}${f.bonus?`<span class="pk">🎁 ${escH(f.bonus)}</span>`:''}`:'<span class="pk gold">📞 Gọi nhận ưu đãi đến __PROMO_MAX__%</span>'}</div>
+        <div class="rk-perks">${isP(f)?`<span class="pk gold">Giảm ${f.deal}% bill</span>${f.gpct?`<span class="pk neon">⚡ Giờ vàng ${f.gLabel} -${f.gpct}%</span>`:''}${f.bonus?`<span class="pk">🎁 ${escH(f.bonus)}</span>`:''}`:'<!--promo--><span class="pk gold">📞 Gọi nhận ưu đãi đến __PROMO_MAX__%</span><!--/promo--><!--nopromo--><span class="pk">📞 Gọi tổng đài giữ bàn</span><!--/nopromo-->'}</div>
         <div class="rk-cta"><span class="price num">${f.priceKnown===false?'Giá: liên hệ':`Từ <b>${f.price[0]}k</b> / người`}</span><button class="btn btn-gold" data-book="${f.id}">Đặt Bàn Ngay</button></div>
       </div>
     </article>
@@ -1664,7 +1666,7 @@ function cardHTML(b){
     <div class="card-body">
       ${hereNote(b)}<h3>${b.name}</h3>
       <div class="meta"><span>${cityName(b.city)}</span><span>${b.area}</span><span>${b.music}</span></div>
-      ${isP(b)?`<div class="deal"><span class="ico">%</span>Giảm ${b.deal}% bill khi đặt qua TopChill</div>`:'<div class="deal"><span class="ico">%</span>Giảm đến __PROMO_MAX__% khi đặt __PROMO_ADV__ hoặc giờ vàng __PROMO_GOLDEN__. Gọi tổng đài để giữ ưu đãi</div>'}
+      ${isP(b)?`<div class="deal"><span class="ico">%</span>Giảm ${b.deal}% bill khi đặt qua TopChill</div>`:'<!--promo--><div class="deal"><span class="ico">%</span>Giảm đến __PROMO_MAX__% khi đặt __PROMO_ADV__ hoặc giờ vàng __PROMO_GOLDEN__. Gọi tổng đài để giữ ưu đãi</div><!--/promo-->'}
       ${b.gpct?`<div class="ghline"><span class="ico">⚡</span>Giờ vàng ${b.gLabel} · giảm thêm ${b.gpct}%</div>`:''}
       ${addrHTML(b)}
       ${b.bonus?`<div class="bonus">🎁 ${escH(b.bonus)}</div>`:''}
@@ -1782,7 +1784,7 @@ function openBar(id,time,fromRoute){
           ${cur.gpct?`<div class="deal-row neon"><div class="big">⚡ -${cur.gpct}%</div><div><b>Khung giờ vàng ${cur.gLabel}</b><small>Đến trong 2 giờ đầu mở cửa, giảm thêm ${cur.gpct}%. Cộng dồn với deal bar.</small></div></div>`:''}
           ${cur.bonus?`<div class="deal-row neon"><div class="big">🎁</div><div><b>${escH(cur.bonus)}</b><small>${escH(cur.bonusNote||'Tặng tại bàn, không cộng dồn với voucher khác.')}${cur.promoUntil?' · Hạn đến '+cur.promoUntil.split('-').reverse().join('/'):''}</small></div></div>`:''}
           ${USER.guest?`<div class="deal-row plain"><div class="big" style="color:var(--gold)">24/7</div><div><b>Đăng ký miễn phí: hỗ trợ 24/7, không cần cọc</b><small>Chi tiêu từ 20 triệu lên Silver giảm 5%, cao nhất Platinum giảm 10% bill. <button type="button" class="lnk-btn" data-auth="register">Đăng ký ngay</button></small></div></div>`:USER.tierPct?`<div class="deal-row plain"><div class="big" style="color:var(--gold)">-${USER.tierPct}%</div><div><b>Hạng ${USER.tier==='Gold'?'Vàng':USER.tier} của bạn giảm thêm ${USER.tierPct}%</b><small>Áp dụng tại bar đối tác khi đặt qua TopChill.</small></div></div>`:`<div class="deal-row plain"><div class="big" style="color:var(--gold)">24/7</div><div><b>Hạng Newbie: hỗ trợ 24/7, không cần cọc</b><small>Chi tiêu từ 20 triệu lên Silver, giảm 5% bill.</small></div></div>`}
-        </div>`:`<div class="h4">Đặt bàn qua TopChill</div><div class="deal-list"><div class="deal-row plain"><div class="big">📞</div><div><b>Tổng đài giữ bàn giúp bạn</b><small>Giảm đến __PROMO_MAX__% bill khi đặt __PROMO_ADV__ hoặc đến giờ vàng __PROMO_GOLDEN__, mức giảm tuỳ bar. Gọi tổng đài để được báo ưu đãi và giữ bàn.</small></div></div></div>`}
+        </div>`:`<div class="h4">Đặt bàn qua TopChill</div><div class="deal-list"><div class="deal-row plain"><div class="big">📞</div><div><b>Tổng đài giữ bàn giúp bạn</b><small><!--promo-->Giảm đến __PROMO_MAX__% bill khi đặt __PROMO_ADV__ hoặc đến giờ vàng __PROMO_GOLDEN__, mức giảm tuỳ bar. Gọi tổng đài để được báo ưu đãi và giữ bàn.<!--/promo--><!--nopromo-->Gọi tổng đài để kiểm tra bàn trống và giữ bàn cho bạn.<!--/nopromo--></small></div></div></div>`}
         
       </div>
       <aside class="book" id="bookBox"></aside>
