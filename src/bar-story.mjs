@@ -116,7 +116,8 @@ export const COMMON_TIPS = [
 const sentences = t => String(t || '').replace(/\s+/g, ' ').split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
 
 export function barStory(b, ctx) {
-  const { esc, fmt, land, areas, c, href, hotline, bars, P, pk, hk, mapUrl } = ctx;
+  const { esc, fmt, land, areas, c, href, hotline, bars, P, pk, hk, thin, mapUrl } = ctx;
+  /* K17: trang mỏng (thin: chưa có giờ lẫn giá) bỏ các đoạn văn chung lặp ở mọi trang; mục giờ/giá chỉ hiện khi có dữ liệu. */
   const T = TYPE[b.type] || TYPE['Lounge'];
   const seed = b.id;
   const where = [b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', ');
@@ -133,33 +134,33 @@ export function barStory(b, ctx) {
     : `<p>TopChill chưa có bảng giá chính thức của ${esc(b.name)}. Bạn gọi <a href="tel:${hotline.replace(/\s/g, '')}">${esc(hotline)}</a>, tổng đài sẽ hỏi quán và báo lại mức chi cùng chỗ ngồi còn trống.</p>`;
 
   const html = `
-    <h2 style="margin-top:32px">${esc(b.name)} có gì đáng chú ý?</h2>
+    ${thin && !b.music ? '' : `<h2 style="margin-top:32px">${esc(b.name)} có gì đáng chú ý?</h2>
     <div class="prose">
-      <p>${esc(pick(T.space, seed))}</p>
-      <p>${esc(b.name)} thuộc nhóm ${esc(T.label)} tại ${esc(b.area)}, ${esc(c.name)}${b.music ? `, với âm nhạc ${esc(b.music.replace(/\.$/, ''))}` : ''}. ${fit ? `Theo mô tả tổng hợp từ các nguồn công khai, ${esc(fit.charAt(0).toLowerCase() + fit.slice(1))}` : ''}</p>
-    </div>
-    <h2 style="margin-top:28px">${esc(b.name)} phù hợp với ai?</h2>
-    <div class="prose"><p>Kiểu ${esc(T.label)} như ${esc(b.name)} thường hợp với ${esc(T.who)}. Nếu bạn đi nhóm đông hoặc có dịp đặc biệt như sinh nhật, hãy báo trước số người khi đặt bàn để tổng đài sắp xếp chỗ ngồi phù hợp.</p></div>
-    <h2 style="margin-top:28px">Thời điểm nên đến</h2>
-    <div class="prose"><p>Với ${esc(T.label)}, thời điểm thường được chọn là ${esc(T.best)}. ${hk ? `${esc(b.name)} mở cửa ${esc(b.hours)}, tuy nhiên giờ có thể thay đổi theo mùa hoặc sự kiện nên bạn vẫn nên xác nhận trước.` : `Giờ mở cửa của ${esc(b.name)} chưa được xác nhận, bạn gọi ${esc(hotline)} để biết chính xác.`}</p></div>
-    <h2 style="margin-top:28px">Mức chi tại ${esc(b.name)}</h2>
-    <div class="prose">${priceNote}</div>
-    <h2 style="margin-top:28px">Lưu ý khi đi</h2>
-    <ul class="story-tips">${tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+      ${thin ? '' : `<p>${esc(pick(T.space, seed))}</p>`}
+      <p>${esc(b.name)} thuộc nhóm ${esc(T.label)} tại ${esc(b.area)}, ${esc(c.name)}${b.music ? `, với âm nhạc ${esc(b.music.replace(/\.$/, ''))}` : ''}. ${fit && !thin ? `Theo mô tả tổng hợp từ các nguồn công khai, ${esc(fit.charAt(0).toLowerCase() + fit.slice(1))}` : ''}</p>
+    </div>`}
+    ${thin ? '' : `<h2 style="margin-top:28px">${esc(b.name)} phù hợp với ai?</h2>
+    <div class="prose"><p>Kiểu ${esc(T.label)} như ${esc(b.name)} thường hợp với ${esc(T.who)}. Nếu bạn đi nhóm đông hoặc có dịp đặc biệt như sinh nhật, hãy báo trước số người khi đặt bàn để tổng đài sắp xếp chỗ ngồi phù hợp.</p></div>`}
+    ${hk ? `<h2 style="margin-top:28px">Thời điểm nên đến</h2>
+    <div class="prose"><p>Với ${esc(T.label)}, thời điểm thường được chọn là ${esc(T.best)}. ${hk ? `${esc(b.name)} mở cửa ${esc(b.hours)}, tuy nhiên giờ có thể thay đổi theo mùa hoặc sự kiện nên bạn vẫn nên xác nhận trước.` : `Giờ mở cửa của ${esc(b.name)} chưa được xác nhận, bạn gọi ${esc(hotline)} để biết chính xác.`}</p></div>` : ''}
+    ${pk ? `<h2 style="margin-top:28px">Mức chi tại ${esc(b.name)}</h2>
+    <div class="prose">${priceNote}</div>` : ''}
+    ${thin ? '' : `<h2 style="margin-top:28px">Lưu ý khi đi</h2>
+    <ul class="story-tips">${tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`}
     <h2 style="margin-top:28px">Địa chỉ và đường đi</h2>
-    <div class="prose"><p>${esc(b.name)} ${b.addr ? `ở ${esc(where)}` : `nằm ở khu vực ${esc(b.area)}, ${esc(c.name)}`}. Bạn có thể <a href="${esc(mapUrl)}" target="_blank" rel="noopener">xem đường đi trên Google Maps</a> hoặc báo tổng đài, nhân viên sẽ chỉ đường khi gọi xác nhận bàn.</p>
+    <div class="prose"><p>${esc(b.name)} ${b.addr ? `ở ${esc(where)}` : `nằm ở khu vực ${esc(b.area)}, ${esc(c.name)}`}. ${thin ? `<a href="${esc(mapUrl)}" target="_blank" rel="noopener">Xem đường đi trên Google Maps</a>.` : `Bạn có thể <a href="${esc(mapUrl)}" target="_blank" rel="noopener">xem đường đi trên Google Maps</a> hoặc báo tổng đài, nhân viên sẽ chỉ đường khi gọi xác nhận bàn.`}</p>
     ${sameArea.length ? `<p><b>Bar cùng khu vực ${esc(b.area)}:</b> ${sameArea.map(link).join(', ')}.</p>` : ''}
     ${sameType.length ? `<p><b>${esc(b.type)} khác ở ${esc(c.name)}:</b> ${sameType.map(link).join(', ')}.</p>` : ''}
     ${land ? `<p><a href="${href(land.path)}">Xem tất cả ${esc(land.name)} →</a></p>` : ''}
     ${(areas || []).length ? `<p>Xem thêm: ${areas.map(A => `<a href="${href(A.path)}">bar ${esc(A.name)}</a>`).join(', ')}.</p>` : ''}</div>
-    <h2 style="margin-top:28px">Đặt bàn ${esc(b.name)} qua TopChill</h2>
+    ${thin ? '' : `<h2 style="margin-top:28px">Đặt bàn ${esc(b.name)} qua TopChill</h2>
     <div class="prose"><ol>
       <li>Bấm <b>Đặt bàn</b>, chọn ngày, giờ, số khách và loại bàn.</li>
       <li>Gọi <a href="tel:${hotline.replace(/\s/g, '')}">${esc(hotline)}</a>, nhắn Zalo hoặc Telegram, hoặc để lại số điện thoại.</li>
       <li>Tổng đài xác nhận với quán và giữ bàn cho bạn. Đặt bàn qua TopChill không cần cọc.</li>
-    </ol></div>`;
+    </ol></div>`}`;
 
-  const extraFaq = [
+  const extraFaq = thin ? [] : [
     { q: `Có cần đặt bàn trước khi đến ${b.name} không?`, a: `Nên đặt trước, nhất là tối thứ 6, thứ 7 và dịp lễ, khi chỗ ngồi đẹp hết nhanh. Bạn gọi ${hotline}, nhắn Zalo hoặc để lại số trên TopChill, tổng đài sẽ giữ bàn và gọi xác nhận, không cần đặt cọc.` },
     { q: `${b.name} phù hợp đi cùng ai?`, a: `Kiểu ${T.label} như ${b.name} thường hợp với ${T.who}.` },
     { q: `Nên đến ${b.name} vào lúc nào?`, a: `Thời điểm thường được chọn là ${T.best}. ${hk ? `Quán mở cửa ${b.hours}, bạn nên xác nhận lại trước khi đi.` : `Gọi ${hotline} để xác nhận giờ mở cửa.`}` },
