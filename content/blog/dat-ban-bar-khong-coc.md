@@ -88,9 +88,9 @@ Uống có trách nhiệm, không lái xe sau khi uống và sắp xếp phươn
 
 ## Câu hỏi thường gặp
 
-### Không cọc áp dụng cho tất cả quán hay chỉ quán đối tác?
+### Quán nào đặt được mà không cần cọc?
 
-Áp dụng cho toàn bộ quán trên nền tảng khi bạn đặt qua TopChill. Bạn vẫn cần nhận xác nhận còn bàn và hỏi rõ chi phí cho lựa chọn của mình.
+Điều kiện cọc có thể khác nhau theo quán, ngày và hạng bàn. Khi bạn gọi 0838 000 222 hoặc để lại số, tổng đài sẽ báo quán bạn chọn có cần cọc hay không trước khi giữ bàn. Bạn chỉ chốt khi đã nhận xác nhận còn bàn và hỏi rõ chi phí.
 
 ### Không cọc có nghĩa là miễn phí đặt bàn không?
 

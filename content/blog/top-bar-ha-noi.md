@@ -36,11 +36,10 @@ Mức chi là giá tham khảo cho 2–3 đồ uống, giá thực tế tuỳ đ
 - Nhạc: EDM, Trance, Techno
 - Phù hợp: nhóm bạn muốn quẩy hết mình trên sàn nhảy
 - Mức chi tham khảo: từ 300.000đ/người
-- **Ưu đãi qua TopChill:** giảm 5% bill, đến trong khung 19:00–21:00 giảm thêm 5%
 
 ![Sàn nhảy APLUS HANOI, 78 Yên Phụ, Ba Đình](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-03-topchill.webp)
 
-APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổng đài sẽ nhận ưu đãi trên. Đây cũng là lý do APLUS đứng đầu danh sách.
+Gọi 0838 000 222 để tổng đài giữ bàn và báo mức chi theo hạng bàn, không cần cọc.
 
 ## 2. 1900 Le Théâtre
 
@@ -134,4 +133,4 @@ Cosmos Club (21 Tràng Tiền), Maxx Bar & Lounge (25 Ngô Văn Sở) và 1900 L
 
 ### Đặt bàn qua TopChill có cần cọc không?
 
-Không. Bạn gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn. Đặt APLUS HANOI qua TopChill còn được giảm 5% bill.
+Không. Bạn gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.
