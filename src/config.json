@@ -32,6 +32,15 @@
     "golden": "19:00–21:00",
     "advance": "trước 24h"
   },
+  "seoThin": {
+    "_ghiChu": "Trang mỏng để noindex, follow và gỡ khỏi sitemap: trang /bar/ hoặc /karaoke/ có số từ riêng dưới ngưỡng; trang danh sách (thành phố, loại hình, khu vực, nhu cầu) có số quán dưới listMinBars. Viết thêm nội dung riêng vượt ngưỡng thì lần build sau tự index lại. forceIndex, forceNoindex: đường dẫn dạng bar/ten-quan/ để chỉnh tay.",
+    "barMinUniqueWords": 30,
+    "karaokeMinUniqueWords": 100,
+    "listMinBars": 4,
+    "boilerplateMinPages": 3,
+    "forceIndex": [],
+    "forceNoindex": []
+  },
   "firebase": {
     "apiKey": "",
     "projectId": ""
