@@ -73,13 +73,14 @@ function saveLastmod() {
 /* ---------- K3: trang mỏng -> "noindex, follow" và gỡ khỏi sitemap ----------
    Ngưỡng nằm ở "seoThin" trong src/config.json. Trang được viết thêm nội dung riêng vượt ngưỡng thì lần build sau tự mở index lại.
    "Từ riêng" = số từ trong các câu chỉ có ở dưới boilerplateMinPages trang cùng loại, sau khi đổi tên quán, địa chỉ, khu vực,
-   thành phố và chữ số thành ký hiệu chung (câu mẫu chỉ thay tên quán không được tính). Chữ trong link (thẻ quán khác) không tính. */
+   thành phố và chữ số thành ký hiệu chung (câu mẫu chỉ thay tên quán không được tính). Chữ trong link (thẻ quán khác) không tính.
+   Trang danh sách (thành phố, loại hình, nhu cầu, khu vực) mỏng khi có dưới listMinBars quán ĐANG ĐƯỢC INDEX (chấm sau trang quán).
+   Thiếu giờ mở cửa hay giá không phải điều kiện noindex. forceIndex / forceNoindex ghi đè mọi điều kiện. */
 const THIN = { boilerplateMinPages: 3, barMinUniqueWords: 30, karaokeMinUniqueWords: 30, listMinBars: 5, forceIndex: [], forceNoindex: [], ...(CFG.seoThin || {}) };
 const ROBOTS_ON = '<meta name="robots" content="index, follow, max-image-preview:large">';
 const ROBOTS_THIN = '<meta name="robots" content="noindex, follow">';
-const THIN_CAND = []; // trang /bar/ và /karaoke/ chờ chấm: { kind, rel, path, body, names, html }
+const THIN_CAND = []; // trang chờ chấm: { kind: 'bar'|'karaoke', rel, path, body, names, html } hoặc { kind: 'list', rel, path, bars, html }
 const forcedThin = p => THIN.forceNoindex.includes(p) ? true : THIN.forceIndex.includes(p) ? false : null;
-const listThin = (p, n) => forcedThin(p) ?? n < THIN.listMinBars;
 const decodeEnt = s => s.replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 function pageSentences(body, names) {
   let t = body.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<a\b[\s\S]*?<\/a>/gi, '\n').replace(/<[^>]+>/g, '\n');
@@ -90,6 +91,11 @@ function pageSentences(body, names) {
   return [...new Set(t.split(/\n|[.!?…;:](?=\s|$)/).map(s => s.replace(/\s+/g, ' ').trim()).filter(s => /\p{L}{2}/u.test(s)))];
 }
 function markThinPages() {
+  const setThin = x => {
+    if (!x.thin) return;
+    if (!x.html.includes(ROBOTS_ON)) throw new Error('Không tìm thấy thẻ robots để đặt noindex: ' + x.rel);
+    fs.writeFileSync(path.join(OUT, x.rel), x.html.replace(ROBOTS_ON, ROBOTS_THIN));
+  };
   for (const kind of ['bar', 'karaoke']) {
     const list = THIN_CAND.filter(x => x.kind === kind), freq = new Map();
     for (const x of list) { x.sents = pageSentences(x.body, x.names); for (const s of x.sents) freq.set(s, (freq.get(s) || 0) + 1); }
@@ -97,13 +103,19 @@ function markThinPages() {
     for (const x of list) {
       x.unique = x.sents.filter(s => freq.get(s) < THIN.boilerplateMinPages).reduce((n, s) => n + s.split(' ').filter(w => /\p{L}/u.test(w)).length, 0);
       x.thin = INDEX && (forcedThin(x.path) ?? x.unique < min);
-      if (!x.thin) continue;
-      if (!x.html.includes(ROBOTS_ON)) throw new Error('Không tìm thấy thẻ robots để đặt noindex: ' + x.rel);
-      fs.writeFileSync(path.join(OUT, x.rel), x.html.replace(ROBOTS_ON, ROBOTS_THIN));
+      setThin(x);
     }
   }
+  const thinBars = new Set(THIN_CAND.filter(x => x.kind === 'bar' && x.thin).map(x => x.path));
+  for (const x of THIN_CAND.filter(x => x.kind === 'list')) {
+    x.unique = x.bars.filter(p => !thinBars.has(p)).length; // số quán trong danh sách đang được index
+    x.thin = INDEX && (forcedThin(x.path) ?? x.unique < THIN.listMinBars);
+    setThin(x);
+  }
+  for (const p of [...THIN.forceIndex, ...THIN.forceNoindex]) if (!THIN_CAND.some(x => x.path === p)) console.warn(`seoThin: không có trang "${p}" (kiểm lại forceIndex/forceNoindex trong src/config.json)`);
   return new Set(THIN_CAND.filter(x => x.thin).map(x => x.path));
 }
+const listCand = (p, bars, html) => THIN_CAND.push({ kind: 'list', rel: p + 'index.html', path: p, bars: bars.map(b => b.path), html });
 
 /* ---------- 1. Dữ liệu từ app ---------- */
 /* Dữ liệu bar, khuyến mãi, dải tin: content/data.json (sửa bằng trang /quan-ly/) */
@@ -417,9 +429,8 @@ if(location.protocol!=='file:'&&H.indexOf(h)<0&&!/(^|\.)topchill\.pages\.dev$/.t
 const HEAD_SCRIPT = `<script>var t='dark';try{t=localStorage.getItem('topchill-theme')||'dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);
 document.addEventListener('error',function(e){var el=e.target;if(!el||el.tagName!=='IMG'||!el.dataset||el.dataset.c===undefined||el.classList.contains('ph'))return;var r=el.dataset.c.split('|').filter(Boolean);if(r.length){el.dataset.c=r.slice(1).join('|');el.src=/^https?:/.test(r[0])?r[0]:'https://images.unsplash.com/photo-'+r[0]+'?auto=format&fit=crop&w='+el.dataset.w+'&q=70'}else{el.style.visibility='hidden'}},true);</script>`;
 
-function headTags({ title, desc, pathRel, image, type = 'website', noindex = false, thin = false, ld = [] }) {
-  // thin (K3): trang mỏng để "noindex, follow", vẫn giữ GA4/Ads vì khách vẫn vào từ link nội bộ
-  const robots = (!INDEX || noindex) ? 'noindex, nofollow' : thin ? 'noindex, follow' : 'index, follow, max-image-preview:large';
+function headTags({ title, desc, pathRel, image, type = 'website', noindex = false, ld = [] }) {
+  const robots = (!INDEX || noindex) ? 'noindex, nofollow' : 'index, follow, max-image-preview:large';
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
@@ -585,7 +596,7 @@ function landingPage(L) {
   const ld = [breadcrumbLd(crumbs),
     { '@context': 'https://schema.org', '@type': 'ItemList', name: L.name, itemListElement: bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: url(b.path), name: b.name })) },
     faqLd(faq)];
-  write(L.path + 'index.html', page({ title, desc, pathRel: L.path, image: cityImgs(c)[0], ld, active: c.path, thin: listThin(L.path, n) }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
+  listCand(L.path, bars, write(L.path + 'index.html', page({ title, desc, pathRel: L.path, image: cityImgs(c)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) })));
 }
 
 
@@ -675,7 +686,7 @@ function needPage(N) {
   const ld = [breadcrumbLd(crumbs),
     { '@context': 'https://schema.org', '@type': 'ItemList', name: N.name, itemListElement: bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: url(b.path), name: b.name })) },
     faqLd(faq)];
-  write(N.path + 'index.html', page({ title, desc, pathRel: N.path, image: barImgs(top)[0], ld, active: c.path, thin: listThin(N.path, n) }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
+  listCand(N.path, bars, write(N.path + 'index.html', page({ title, desc, pathRel: N.path, image: barImgs(top)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) })));
 }
 
 /* ---------- 7c. Trang khu vực ---------- */
@@ -737,7 +748,7 @@ ${evs.length ? `<section class="sec"><div class="wrap narrow"><h2>Sự kiện s�
   const ld = [breadcrumbLd(crumbs),
     { '@context': 'https://schema.org', '@type': 'ItemList', name: `Bar ${A.name}`, itemListElement: bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: url(b.path), name: b.name })) },
     faqLd(faq), ...evs.map(eventLd)];
-  write(A.path + 'index.html', page({ title, desc, pathRel: A.path, image: barImgs(bars[0])[0], ld, active: c.path, thin: listThin(A.path, n) }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
+  listCand(A.path, bars, write(A.path + 'index.html', page({ title, desc, pathRel: A.path, image: barImgs(bars[0])[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) })));
 }
 
 /* ---------- 7d. Sự kiện & lịch DJ ---------- */
@@ -1037,8 +1048,9 @@ ${Object.values(LAND).filter(x => x.city === c.id).length ? `<section class="sec
     bars.length ? { '@context': 'https://schema.org', '@type': 'ItemList', name: `Top bar ${c.name}`, itemListElement: bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: url(b.path), name: b.name })) } : null,
     faqLd(faq),
   ];
-  write(c.path + 'index.html', page({ title, desc, pathRel: c.path, image: cityImgs(c)[0], ld, active: c.path, noindex: !bars.length, thin: listThin(c.path, bars.length) }, body, { mcta: bars.length ? mctaBar('Đặt Bàn Ngay', href('') + '#tp-' + c.id) : '' }));
-  return { path: c.path, noindex: !bars.length || listThin(c.path, bars.length) };
+  const html = write(c.path + 'index.html', page({ title, desc, pathRel: c.path, image: cityImgs(c)[0], ld, active: c.path, noindex: !bars.length }, body, { mcta: bars.length ? mctaBar('Đặt Bàn Ngay', href('') + '#tp-' + c.id) : '' }));
+  if (bars.length) listCand(c.path, bars, html);
+  return { path: c.path, noindex: !bars.length };
 }
 
 /* ---------- 7. Trang bar ---------- */
@@ -1263,13 +1275,14 @@ function aboutPage() {
 /* ---------- 9. Huy hiệu đối tác (backlink) ---------- */
 function badgePage() {
   const crumbs = [['Trang chủ', ''], ['Huy hiệu đối tác', 'huy-hieu/']];
+  // K16: link trong mã nhúng có rel="nofollow" (huy hiệu gắn với ưu đãi, không được chuyển thứ hạng); trang không hứa cộng điểm xếp hạng.
   const opts = ranked(BARS).map(b => `<option value="${b.slug}" data-name="${esc(b.name)}" data-city="${esc(cityOf(b.city).name)}">${esc(b.name)} – ${esc(cityOf(b.city).name)}</option>`).join('');
   const body = `
 <div class="wrap narrow">${crumbsHtml(crumbs)}
   <header class="post-head">
     <span class="eyebrow">Dành cho chủ bar</span>
     <h1>Huy hiệu “Top bar trên TopChill”</h1>
-    <p class="lead">Gắn huy hiệu lên website, fanpage hoặc menu QR của bar để khách biết bar đang có ưu đãi khi đặt qua TopChill. Bar gắn huy hiệu được cộng điểm xếp hạng.</p>
+    <p class="lead">Gắn huy hiệu lên website, fanpage hoặc menu QR của bar để khách biết bar đang có ưu đãi khi đặt qua TopChill.</p>
   </header>
   <div class="prose">
     <p><img src="${href('assets/badge.svg')}" alt="Huy hiệu Top bar trên TopChill" width="220" height="72" style="position:static"></p>
@@ -1284,11 +1297,11 @@ function badgePage() {
 </div>
 <script>
 (function(){var s=document.getElementById('bsel'),c=document.getElementById('bcode');
-function upd(){var o=s.options[s.selectedIndex];c.value='<a href="${SITE}/bar/'+o.value+'/" title="Đặt bàn '+o.dataset.name+' trên TopChill"><img src="${SITE}/assets/badge.svg" alt="'+o.dataset.name+' – Top bar '+o.dataset.city+' trên TopChill" width="220" height="72"></a>'}
+function upd(){var o=s.options[s.selectedIndex];c.value='<a href="${SITE}/bar/'+o.value+'/" rel="nofollow" title="Đặt bàn '+o.dataset.name+' trên TopChill"><img src="${SITE}/assets/badge.svg" alt="'+o.dataset.name+' – Top bar '+o.dataset.city+' trên TopChill" width="220" height="72"></a>'}
 s.onchange=upd;upd();
 document.getElementById('bcopy').onclick=function(){var m=document.getElementById('bmsg');(navigator.clipboard?navigator.clipboard.writeText(c.value):Promise.reject()).then(function(){m.textContent='Đã sao chép.'}).catch(function(){c.select();m.textContent='Đã chọn mã, nhấn Ctrl+C để sao chép.'})};})();
 </script>`;
-  write('huy-hieu/index.html', page({ title: 'Huy hiệu đối tác Top bar trên TopChill – mã nhúng cho chủ bar', desc: 'Lấy mã nhúng huy hiệu Top bar trên TopChill cho website, fanpage và menu QR của bar. Bar gắn huy hiệu được cộng điểm xếp hạng và tăng lượt đặt bàn.', pathRel: 'huy-hieu/', ld: [breadcrumbLd(crumbs)] }, body));
+  write('huy-hieu/index.html', page({ title: 'Huy hiệu đối tác Top bar trên TopChill – mã nhúng cho chủ bar', desc: 'Lấy mã nhúng huy hiệu Top bar trên TopChill cho website, fanpage và menu QR của bar, dẫn khách tới trang đặt bàn của bar.', pathRel: 'huy-hieu/', ld: [breadcrumbLd(crumbs)] }, body));
   write('assets/badge.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="72" viewBox="0 0 220 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset=".6" stop-color="#f0b545"/><stop offset="1" stop-color="#c47d12"/></linearGradient></defs><rect width="220" height="72" rx="14" fill="#0a0912"/><rect x="1" y="1" width="218" height="70" rx="13" fill="none" stroke="url(#g)" stroke-width="2"/><rect x="12" y="14" width="44" height="44" rx="10" fill="url(#g)"/><text x="34" y="47" text-anchor="middle" font-family="Impact,Arial Narrow,sans-serif" font-size="32" font-weight="700" fill="#1a1206">T</text><text x="68" y="33" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#ffd98a">TOP BAR TRÊN</text><text x="68" y="55" font-family="Impact,Arial Narrow,sans-serif" font-size="22" letter-spacing="1" fill="#ffffff">TOPCHILL.VN</text></svg>`);
 }
 
@@ -1493,10 +1506,10 @@ GENERATED.push('assets/site.css', 'assets/chat.css', 'assets/chat.js', 'assets/g
 
 const pages = [{ path: '', priority: '1.0' }, { path: 'kham-pha/', priority: '0.9' }, { path: 'thanh-vien/', priority: '0.4' }, { path: 'hoi-nhom/', priority: '0.5' }, { path: 'chu-bar/', priority: '0.3' }];
 homePage();
-for (const c of CITIES) { const r = cityPage(c); pages.push({ path: r.path, noindex: r.noindex, priority: '0.9', list: c.n }); }
-for (const L of Object.values(LAND)) { landingPage(L); pages.push({ path: L.path, priority: '0.8', noindex: listThin(L.path, L.bars.length), list: L.bars.length }); }
-for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8', noindex: listThin(N.path, N.bars.length), list: N.bars.length }); }
-for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8', noindex: listThin(A.path, A.bars.length), list: A.bars.length }); }
+for (const c of CITIES) { const r = cityPage(c); pages.push({ path: r.path, noindex: r.noindex, priority: '0.9' }); }
+for (const L of Object.values(LAND)) { landingPage(L); pages.push({ path: L.path, priority: '0.8' }); }
+for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8' }); }
+for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8' }); }
 { const ni = eventsPage(); pages.push({ path: 'su-kien/', priority: '0.7', noindex: ni }); }
 ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
 sitemapPage(); pages.push({ path: 'so-do-web/', priority: '0.5' });
@@ -1519,18 +1532,18 @@ adminPage();
   const i = src.indexOf('</style>') + 8;
   write('mau-bia/index.html', '<!doctype html>\n<html lang="vi">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<link rel="icon" href="' + href('icon.svg') + '" type="image/svg+xml">\n' + src.slice(0, i) + '\n</head>\n<body>\n' + src.slice(i) + '\n</body>\n</html>\n');
 }
-{ // K3: chấm trang /bar/, /karaoke/ mỏng rồi gỡ khỏi sitemap
+{ // K3: chấm trang /bar/, /karaoke/, trang danh sách mỏng rồi gỡ khỏi sitemap
   const thin = markThinPages();
   for (const p of pages) if (thin.has(p.path)) p.noindex = true;
   const by = k => THIN_CAND.filter(x => x.kind === k);
-  // SEO_THIN_REPORT=tệp.csv: xuất số từ riêng của từng trang để đội SEO biết trang nào cần viết thêm
+  const MIN = { bar: THIN.barMinUniqueWords, karaoke: THIN.karaokeMinUniqueWords, list: THIN.listMinBars };
+  // SEO_THIN_REPORT=tệp.csv: xuất số từ riêng (trang quán, karaoke) hoặc số quán đang index (trang danh sách) của từng trang
   if (process.env.SEO_THIN_REPORT) {
-    const rows = [['url', 'loai', 'tu_rieng_hoac_so_quan', 'nguong', 'noindex'],
-      ...THIN_CAND.map(x => [url(x.path), x.kind, x.unique, x.kind === 'bar' ? THIN.barMinUniqueWords : THIN.karaokeMinUniqueWords, x.thin ? 1 : 0]),
-      ...pages.filter(p => p.list > 0).map(p => [url(p.path), 'danh-sach', p.list, THIN.listMinBars, p.noindex ? 1 : 0])];
+    const rows = [['url', 'loai', 'tu_rieng_hoac_so_quan_index', 'nguong', 'chinh_tay', 'noindex'],
+      ...THIN_CAND.map(x => [url(x.path), x.kind, x.unique, MIN[x.kind], forcedThin(x.path) === null ? '' : forcedThin(x.path) ? 'forceNoindex' : 'forceIndex', x.thin ? 1 : 0])];
     fs.writeFileSync(process.env.SEO_THIN_REPORT, rows.map(r => r.join(',')).join('\n') + '\n');
   }
-  console.log(`Trang mỏng (noindex, follow): ${by('bar').filter(x => x.thin).length}/${by('bar').length} trang quán, ${by('karaoke').filter(x => x.thin).length}/${by('karaoke').length} trang karaoke, ${pages.filter(p => p.noindex && p.list && p.list > 0).length}/${pages.filter(p => p.list > 0).length} trang danh sách có quán.`);
+  console.log('Trang mỏng (noindex, follow): ' + ['bar', 'karaoke', 'list'].map(k => `${by(k).filter(x => x.thin).length}/${by(k).length} ${{ bar: 'trang quán', karaoke: 'trang karaoke', list: 'trang danh sách' }[k]}`).join(', '));
 }
 misc(pages);
 saveLastmod();

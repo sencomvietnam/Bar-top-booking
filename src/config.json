@@ -33,12 +33,29 @@
     "advance": "trước 24h"
   },
   "seoThin": {
-    "_ghiChu": "Trang mỏng để noindex, follow và gỡ khỏi sitemap: trang /bar/ hoặc /karaoke/ có số từ riêng dưới ngưỡng; trang danh sách (thành phố, loại hình, khu vực, nhu cầu) có số quán dưới listMinBars. Viết thêm nội dung riêng vượt ngưỡng thì lần build sau tự index lại. forceIndex, forceNoindex: đường dẫn dạng bar/ten-quan/ để chỉnh tay.",
+    "_ghiChu": "Trang mỏng để noindex, follow và gỡ khỏi sitemap: trang /bar/ hoặc /karaoke/ có số từ riêng dưới ngưỡng; trang danh sách (thành phố, loại hình, khu vực, nhu cầu) có dưới listMinBars quán đang được index. Thiếu giờ hay giá không phải điều kiện. Viết thêm nội dung riêng vượt ngưỡng thì lần build sau tự index lại. forceIndex (luôn index) và forceNoindex (luôn noindex) ghi đè mọi điều kiện, ghi đường dẫn dạng bar/ten-quan/. forceIndex hiện có 15 club/lounge đang nhận đặt bàn thật (quyết định kiểm chéo 04/12/2026) và /rooftop-bar-ha-noi/.",
     "barMinUniqueWords": 30,
     "karaokeMinUniqueWords": 100,
-    "listMinBars": 4,
+    "listMinBars": 5,
     "boilerplateMinPages": 3,
-    "forceIndex": [],
+    "forceIndex": [
+      "bar/zion-sky-lounge-va-dining/",
+      "bar/aplus-saigon/",
+      "bar/bam-bam/",
+      "bar/qui-cuisine-mixology/",
+      "bar/bodega-saigon/",
+      "bar/loco-complex/",
+      "bar/pocpoc-garden/",
+      "bar/si-cuisine-va-mixology/",
+      "bar/xu-restaurant-va-lounge/",
+      "bar/weeknd-hanoi/",
+      "bar/house-of-barbaard-hanoi/",
+      "bar/the-player-cocktail-bar/",
+      "bar/karma-night-club-da-nang/",
+      "bar/for-you-club/",
+      "bar/bistro-fou-beach-club/",
+      "rooftop-bar-ha-noi/"
+    ],
     "forceNoindex": []
   },
   "firebase": {
