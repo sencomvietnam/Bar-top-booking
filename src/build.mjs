@@ -48,8 +48,15 @@ const TODAY_ISO = new Date().toISOString().slice(0, 10);
 const PARTNER_OK = new Set(CFG.partnersConfirmed || []);
 const no9 = t => !/9\s*life/i.test(t);
 const ktvSeg = k => k.segment === 'Đối tác' && !PARTNER_OK.has(k.slug) && !PARTNER_OK.has(k.id) ? '' : (k.segment || '');
+/* K17: "giảm X% bill", giờ vàng, quà tặng chỉ hiện cho bar Sếp xác nhận chương trình là thật (S12):
+   src/config.json > dealsConfirmed (id hoặc slug). Bar chưa xác nhận coi như không có ưu đãi riêng (partner=false),
+   kể cả trong app; mặc định gỡ (S12 chưa trả lời). */
+const DEAL_OK = new Set(CFG.dealsConfirmed || []);
+/* Tháng 12/2026 không đổi mẫu title hàng loạt: bar từng là đối tác giữ đúng chữ title cũ, chỉ bỏ cụm "giảm X%". */
+const PARTNER_TITLE = new Set(DATA.bars.filter(b => b.partner !== false).map(b => b.id));
 const LIVE_BARS = DATA.bars.filter(b => !b.hidden).map(b => {
   const x = { ...b };
+  if (x.partner !== false && !DEAL_OK.has(x.id) && !DEAL_OK.has(slugify(x.name))) x.partner = false;
   if (x.promoUntil && x.promoUntil < TODAY_ISO) { x.bonus = 'Ưu đãi mới đang cập nhật, chat tổng đài để hỏi'; x.bonusNote = ''; }
   x.images = (x.images || []).map(p => p.startsWith('/') ? (CFG.basePath.replace(/\/$/, '') + p) : p);
   x.tc = tcScore(x);
@@ -118,7 +125,7 @@ function quickFacts(b, c) {
   const g = GROUP_EST[b.type];
   if (g && !f.capacity) L.push(`Nhóm phù hợp: khoảng ${g[0]}–${g[1]} người <em class="muted">(ước tính theo loại hình)</em>.`);
   if (FIT_EST[b.type]) L.push(`Hợp với: ${FIT_EST[b.type]} <em class="muted">(ước tính)</em>.`);
-  L.push(`Đặt bàn: gọi tổng đài TopChill ${esc(CFG.hotline)}, không cần cọc${P(b) ? `, giảm ${b.deal}% bill` : ''}.`);
+  L.push(`Đặt bàn: gọi tổng đài TopChill ${esc(CFG.hotline)}, không cần cọc${P(b) && b.deal ? `, giảm ${b.deal}% bill` : ''}.`);
   return `<h2 style="margin-top:28px">Thông tin nhanh về ${esc(b.name)}</h2>
     <ul class="qfacts">${L.map(x => `<li>${x}</li>`).join('')}</ul>
     <p class="muted" style="font-size:12px">Mục ghi "ước tính" là TopChill ước lượng, không phải quán công bố. Thông tin có thể thay đổi, gọi ${esc(CFG.hotline)} để xác nhận.</p>`;
@@ -979,8 +986,8 @@ ${Object.values(LAND).filter(x => x.city === c.id).length ? `<section class="sec
 
 /* ---------- 7. Trang bar ---------- */
 function barPage(b) {
-  const c = cityOf(b.city), p = P(b), hk = b.hoursKnown !== false, pk = b.priceKnown !== false;
-  const title = clip(p ? `${b.name} ${c.name}: giá, menu, đặt bàn giảm ${b.deal}%` : (`${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn`.length <= 65 ? `${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn` : `${b.name} ${c.name}: giá, địa chỉ, đặt bàn`), 65);
+  const c = cityOf(b.city), p = P(b) && b.deal > 0, hk = b.hoursKnown !== false, pk = b.priceKnown !== false;
+  const title = clip(p ? `${b.name} ${c.name}: giá, menu, đặt bàn giảm ${b.deal}%` : PARTNER_TITLE.has(b.id) ? `${b.name} ${c.name}: giá, menu, đặt bàn` : (`${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn`.length <= 65 ? `${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn` : `${b.name} ${c.name}: giá, địa chỉ, đặt bàn`), 65);
   const desc = clip(`${b.name}, ${b.type.toLowerCase()} ở ${b.area}, ${c.name}.${hk ? ` Mở ${b.hours}.` : ''}${pk ? ` ${b.price[0]}k–${b.price[1]}k/người.` : ''} ${p ? `Đặt qua TopChill giảm ${b.deal}%${b.gpct ? `, giờ vàng giảm thêm ${b.gpct}%` : ''}${b.bonus ? ', ' + b.bonus.toLowerCase() : ''}.` : `${b.desc} Đặt bàn nhanh qua tổng đài TopChill.`}`, 160);
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [b.name, b.path]];
   const menu = [];
