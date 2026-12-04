@@ -30,7 +30,8 @@
   "promo": {
     "max": 15,
     "golden": "19:00–21:00",
-    "advance": "trước 24h"
+    "advance": "trước 24h",
+    "confirmed": false
   },
   "firebase": {
     "apiKey": "",
