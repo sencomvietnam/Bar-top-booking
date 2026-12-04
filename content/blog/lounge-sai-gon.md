@@ -66,7 +66,6 @@ Hợp tiếp khách, hẹn hò hoặc người mới tập uống whisky. Xem th
 - Giờ mở cửa: 20:00 – 02:00
 - Mức chi: 400.000đ – 1.000.000đ/người; bàn Sofa V và Sofa SVIP tính mức chi tối thiểu, ngày thường thấp hơn cuối tuần
 - Dress code: smart casual, không dép lê, đồ thể thao; chỉ nhận khách 18+
-- Đặt qua TopChill: giảm 5% bill
 
 Chi tiết từng hạng bàn có trong bài [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/).
 
