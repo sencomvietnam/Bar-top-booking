@@ -1184,7 +1184,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
         <div class="m-quick">
           <div class="mq-label">Chạm vào thành phố để xem bar</div>
           <div class="mq-cities" id="mqCities"></div>
-          <a class="mq-call" href="tel:__TEL__">📞 Gọi giữ ưu đãi <b>__HOTLINE__</b></a>
+          <a class="mq-call" href="tel:__TEL__">📞 <!--promo-->Gọi giữ ưu đãi<!--/promo--><!--nopromo-->Gọi giữ bàn<!--/nopromo--> <b>__HOTLINE__</b></a>
           <div class="mq-acts">
             <button type="button" data-jump="rankSec"><i>🔥</i>Top bar</button>
             <a href="/ghep-ban/"><i>👥</i>Ghép bàn</a>
@@ -1653,7 +1653,7 @@ function renderPerks(){
 }
 function renderCityTiles(){
   const el=document.getElementById('cityTiles');
-  el.innerHTML=CITIES.slice(0,8).map((c,i)=>`<button class="ctile" data-c="${c.id}">${imgTag((CITY_IMG[c.id]||[]).concat([POOL.club[i%7]]),600,i+40,(i*47)%360,c.name)}<span class="ct-txt"><b>${c.name}</b><small>${c.n} bar đối tác</small></span></button>`).join('');
+  el.innerHTML=CITIES.slice(0,8).map((c,i)=>`<button class="ctile" data-c="${c.id}">${imgTag((CITY_IMG[c.id]||[]).concat([POOL.club[i%7]]),600,i+40,(i*47)%360,c.name)}<span class="ct-txt"><b>${c.name}</b><small>${c.n} bar</small></span></button>`).join('');
   el.onclick=e=>{const b=e.target.closest('.ctile');if(b)setCity(b.dataset.c)};
 }
 
@@ -1789,7 +1789,7 @@ function openBar(id,time,fromRoute){
       </div>
       <aside class="book" id="bookBox"></aside>
     </div>
-    <div class="mob-cta" id="mobCta"><a class="btn mob-call" href="tel:${CONTACT.tel}" aria-label="Gọi đặt bàn ${CONTACT.show}">📞 Gọi nhận ưu đãi</a><button class="btn btn-gold" id="mobGo" style="flex:1">Đặt Bàn Ngay</button></div>`;
+    <div class="mob-cta" id="mobCta"><a class="btn mob-call" href="tel:${CONTACT.tel}" aria-label="Gọi đặt bàn ${CONTACT.show}">📞 <!--promo-->Gọi nhận ưu đãi<!--/promo--><!--nopromo-->Gọi giữ bàn<!--/nopromo--></a><button class="btn btn-gold" id="mobGo" style="flex:1">Đặt Bàn Ngay</button></div>`;
   paintCanvases(document.getElementById('sheet'));
   renderBook();
   const m=document.getElementById('modal');m.hidden=false;document.body.style.overflow='hidden';
