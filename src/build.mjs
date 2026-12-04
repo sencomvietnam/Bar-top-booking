@@ -111,6 +111,10 @@ function venueTitle(name, addr, area, tail) {
   const opts = [st && dd ? `${name} – ${st}, ${dd}: ${tail}` : '', st ? `${name} – ${st}: ${tail}` : '', dd ? `${name} – ${dd}: ${tail}` : '', `${name}: ${tail}`, `${name}: ${short}`];
   return opts.find(t => t && t.length <= TITLE_MAX) || `${clip(name, TITLE_MAX - short.length - 2)}: ${short}`;
 }
+/* K22: title hub theo mẫu 3A.3: "[Loại] [Khu vực]: [N] quán, đặt bàn" (karaoke: "đặt phòng"), ≤ 60 ký tự.
+   Chưa thêm "không cọc" (chờ S11). */
+const hubTitle = (what, n, verb = 'đặt bàn') => { const tail = `: ${n} quán, ${verb}`;
+  return (what + tail).length <= TITLE_MAX ? what + tail : clip(what, TITLE_MAX - tail.length) + tail; };
 /* Điểm TopChill: điểm biên tập (src/score.mjs), không phải đánh giá của khách */
 const tcBadge = b => b.tc ? `<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>` : '';
 const priceTxtS = b => b.priceKnown === false ? 'Giá: liên hệ' : `${b.price[0]}k–${b.price[1]}k/người`;
@@ -479,7 +483,7 @@ function landingPage(L) {
   const lo = priced.length ? Math.min(...priced.map(b => b.price[0])) : 0, hi = priced.length ? Math.max(...priced.map(b => b.price[1])) : 0;
   const areas = [...new Set(bars.map(b => b.area))];
   const names = bars.slice(0, 3).map(b => b.name);
-  const title = clip(`${L.name}: ${n} quán nổi bật, địa chỉ, giá tham khảo`, 65);
+  const title = hubTitle(L.name, n);
   const desc = clip(`${L.name}: ${n} quán ở ${areas.slice(0, 3).join(', ')}. Xem địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''} và đặt bàn không cần cọc qua TopChill.`, 158);
   const intro = `${n} ${T.label} ở ${c.name} được TopChill tổng hợp, nằm ở ${areas.slice(0, 3).join(', ')}${areas.length > 3 ? ' và các khu khác' : ''}.${lo ? ` Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người.` : ''} Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn, không cần cọc.`;
   const rowTable = `<div class="tbl"><table><thead><tr><th>Quán</th><th>Khu vực</th><th>Âm nhạc</th><th>Mức chi tham khảo</th></tr></thead><tbody>${bars.map(b => `<tr><td><a href="${href(b.path)}">${esc(b.name)}</a></td><td>${esc(b.area)}</td><td>${esc(b.music || '–')}</td><td>${b.priceKnown !== false && b.price[1] > 0 ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td></tr>`).join('')}</tbody></table></div>`;
@@ -574,7 +578,7 @@ function needPage(N) {
   const priced = bars.filter(b => b.priceKnown !== false && b.price && b.price[1] > 0);
   const lo = priced.length ? Math.min(...priced.map(b => b.price[0])) : 0, hi = priced.length ? Math.max(...priced.map(b => b.price[1])) : 0;
   const withFacts = bars.filter(b => b.facts);
-  const title = clip(`${N.name}: ${n} quán, giá bàn, sức chứa`, 60);
+  const title = hubTitle(N.name, n);
   const desc = clip(`${N.name}: ${bars.slice(0, 3).map(b => b.name).join(', ')}… So sánh sức chứa, khu VIP, giá bàn, giờ mở cửa. Đặt bàn không cọc.`, 145);
   const cap = b => b.facts?.capacity ? `~${fmt(b.facts.capacity)} khách` : (GROUP_EST[b.type] ? `${GROUP_EST[b.type][0]}–${GROUP_EST[b.type][1]} người/nhóm*` : '–');
   const vipTxt = b => b.facts?.minSpend ? esc(b.facts.minSpend) : b.facts?.vip ? 'Có khu VIP' : 'Hỏi tổng đài';
@@ -635,7 +639,7 @@ function areaPage(A) {
   const lo = priced.length ? Math.min(...priced.map(b => b.price[0])) : 0, hi = priced.length ? Math.max(...priced.map(b => b.price[1])) : 0;
   const types = [...new Set(bars.map(b => b.type))];
   const cityTag = A.name.includes(c.name) ? '' : `, ${c.name}`;
-  const title = clip(`Bar ${A.name}${cityTag}: ${n} quán, địa chỉ, giá tham khảo`, 65);
+  const title = hubTitle(`Bar ${A.name}${cityTag.replace(',', '')}`, n);
   const desc = clip(`Bar ${A.name}${cityTag}: ${n} quán ${types.slice(0, 3).map(t => t.toLowerCase()).join(', ')}. Địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''}, đặt bàn không cần cọc qua TopChill.`, 158);
   const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`bar ${A.name}, ${c.name}`);
   const early = bars.filter(b => /Rooftop|Cocktail bar|Lounge|Whisky bar|Jazz bar|Garden bar|Beach club/.test(b.type)).slice(0, 2);
@@ -839,7 +843,7 @@ function ktvListPage() {
 function on(box,b){[].forEach.call(box.children,function(x){x.classList.toggle('on',x===b)})}
 document.getElementById('kvSeg').onclick=function(e){var b=e.target.closest('button');if(!b)return;s=b.dataset.s;on(this,b);f()};
 document.getElementById('kvArea').onclick=function(e){var b=e.target.closest('button');if(!b)return;a=b.dataset.a;on(this,b);f()}})();</script>`;
-  write('karaoke-ha-noi/index.html', page({ title: `Karaoke Hà Nội: ${KTV.length} quán KTV, phòng VIP, giá phòng (${new Date().getFullYear()})`, desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng karaoke', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
+  write('karaoke-ha-noi/index.html', page({ title: hubTitle('Karaoke Hà Nội', KTV.length, 'đặt phòng'), desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng karaoke', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
 }
 function ktvPage(k) {
   const crumbs = [['Trang chủ', ''], ['Karaoke Hà Nội', 'karaoke-ha-noi/'], [k.name, k.path]];
@@ -945,7 +949,7 @@ function flashBlock(c, bars) {
 function cityPage(c) {
   const bars = ranked(BARS.filter(b => b.city === c.id));
   const S = c.seo;
-  const title = bars.length ? clip(`Bar ${c.name}: ${bars.length} bar, lounge, club nổi bật, đặt bàn nhanh (${new Date().getFullYear()})`, 65) : `Bar ${c.name}: đặt bàn bar, lounge, club giảm giá`;
+  const title = bars.length ? hubTitle(`Bar ${c.name}`, bars.length) : `Bar ${c.name}: bar, lounge, club, đặt bàn`;
   const desc = S.description || `Danh sách bar ${c.name} nổi bật: rooftop, lounge, club. Xem giá, giờ mở cửa, giá tham khảo và đặt bàn không cần cọc qua TopChill.`;
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path]];
   const faq = cityFaq(c, bars);
