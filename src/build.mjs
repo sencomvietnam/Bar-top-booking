@@ -15,6 +15,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_DIR ? path.resolve(ROOT, process.env.OUT_DIR) : ROOT;
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/config.json'), 'utf8'));
 const PROMO = CFG.promo || { max: 15, golden: '19:00–21:00', advance: 'trước 24h' };
+/* Câu chung "Giảm đến N% bill" / giờ vàng chung chưa ai xác nhận (S12): ẩn mặc định.
+   Bật lại bằng "promo": { "confirmed": true } trong config.json. Bar có trong dealsConfirmed vẫn hiện ưu đãi riêng. */
+const PROMO_ON = PROMO.confirmed === true;
 const SITE = CFG.siteUrl.replace(/\/$/, '');
 const BASE = CFG.basePath.endsWith('/') ? CFG.basePath : CFG.basePath + '/';
 const INDEX = !!CFG.allowIndexing;
@@ -1315,7 +1318,7 @@ function misc(pages) {
   // llms.txt: bản tóm tắt cho ChatGPT, Gemini, Perplexity, Claude đọc và trích dẫn
   if (INDEX) {
     const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}, không cần đặt cọc. Mỗi trang quán có địa chỉ, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp.`, '',
-      `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn không cọc, tổng đài gọi lại xác nhận', `- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`, ''];
+      `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn không cọc, tổng đài gọi lại xác nhận', ...(PROMO_ON ? [`- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`] : []), ''];
     for (const c of CITIES) {
       const list = ranked(BARS.filter(b => b.city === c.id)).slice(0, 25); if (!list.length) continue;
       L.push(`## Bar ${c.name}`, '', `- [Tất cả bar ${c.name}](${url(c.path)})`);
