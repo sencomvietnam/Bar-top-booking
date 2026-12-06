@@ -1,6 +1,6 @@
 /* TopChill – khung chat tổng đài trên web.
  * Dữ liệu: window.TC_CHAT (do build sinh ở assets/chat-data.js).
- * Tự trả lời theo dữ liệu bar (thành phố, giá, giờ vàng, điểm, cọc, dress code, tên bar).
+ * Tự trả lời theo dữ liệu bar (thành phố, giá, khung giờ ưu đãi, điểm, cọc, dress code, tên bar).
  * Chuyển nhân viên: nếu cấu hình Tawk.to → mở Tawk; nếu không → chế độ demo mô phỏng nhân viên.
  * Gọi từ ngoài: TCChat.open(), TCChat.close(). */
 (function () {
@@ -103,7 +103,7 @@
   }
 
   /* ---------- hiểu câu hỏi ---------- */
-  var DEF_CHIPS = ['Hà Nội', 'Sài Gòn', 'Đà Nẵng', 'Giá bàn VIP', 'Giờ vàng là gì?', 'Gặp nhân viên'];
+  var DEF_CHIPS = ['Hà Nội', 'Sài Gòn', 'Đà Nẵng', 'Giá bàn VIP', 'Cách đặt bàn', 'Gặp nhân viên'];
   var ALIAS = { hn: ['ha noi', 'hanoi', 'hn', 'tay ho', 'pho co'], sg: ['sai gon', 'saigon', 'sg', 'hcm', 'ho chi minh', 'quan 1', 'bui vien', 'thao dien'], dn: ['da nang', 'danang', 'my khe'], nt: ['nha trang'], pq: ['phu quoc'], dl: ['da lat', 'dalat'], hp: ['hai phong'], vt: ['vung tau', 'bai sau'], ql: ['ha long', 'bai chay', 'quang ninh'], ct: ['can tho'], hue: ['hue'], bd: ['binh duong'] };
   function findCity(t) {
     for (var id in ALIAS) for (var i = 0; i < ALIAS[id].length; i++) {
@@ -122,7 +122,7 @@
     var t = norm(raw), out = [], nx = DEF_CHIPS;
     var phone = raw.replace(/[\s.]/g, '').match(/(\+84|0)\d{9}/);
     if (phone) {
-      return { m: [{ t: st.agent ? 'agent' : 'bot', x: 'Đã ghi nhận số ' + phone[0] + '. Nhân viên tổng đài sẽ gọi lại cho bạn trong 5 phút để chốt bàn nhé.' }], c: ['Gợi ý bar tối nay', 'Giờ vàng là gì?'] };
+      return { m: [{ t: st.agent ? 'agent' : 'bot', x: 'Đã ghi nhận số ' + phone[0] + '. Nhân viên tổng đài sẽ gọi lại cho bạn trong 5 phút để chốt bàn nhé.' }], c: ['Gợi ý bar tối nay', 'Cách đặt bàn'] };
     }
     var bar = findBar(t), city = findCity(t);
     if (/nhan vien|nguoi that|tu van|goi lai|tong dai|gap (ai|nguoi|nv)|ho tro|admin/.test(t)) return { agent: true };
@@ -132,22 +132,26 @@
       return { m: out, c: ['Bàn VIP bao nhiêu?', 'Có cần cọc không?', 'Bar khác ở ' + bar.cityName] };
     }
     if (/gio vang|happy hour/.test(t)) {
-      var g = C.bars.filter(function (b) { return b.gpct > 0; }).sort(function (a, b) { return b.gpct - a.gpct; }).slice(0, 2);
-      out.push({ t: 'bot', x: 'Giờ vàng là 2 giờ đầu sau khi bar mở cửa. Đặt bàn và đến trong khung này được giảm thêm 10–20%, cộng dồn với ưu đãi của bar và hạng thành viên.\nĐang giảm sâu nhất:' });
+      var g = C.bars.filter(function (b) { return b.partner !== false && b.gpct > 0; }).sort(function (a, b) { return b.gpct - a.gpct; }).slice(0, 2);
+      if (!g.length) {
+        out.push({ t: 'bot', x: 'Khung giờ ưu đãi tuỳ từng quán. Bạn gọi hoặc để lại số, tổng đài báo cụ thể ưu đãi đang có khi xác nhận bàn.' });
+        return { m: out, c: ['Hà Nội', 'Sài Gòn', 'Gặp nhân viên'] };
+      }
+      out.push({ t: 'bot', x: 'Khung giờ ưu đãi là 2 giờ đầu sau khi bar mở cửa, chỉ áp dụng ở bar đã xác nhận với TopChill:' });
       out.push({ t: 'cards', ids: g.map(function (b) { return b.id; }) });
       return { m: out, c: ['Hà Nội', 'Sài Gòn', 'Đặt bàn giúp mình'] };
     }
     if (/gia|bao nhieu|vip|sofa|toi thieu|tien|chi phi|bang gia/.test(t) && !/doi tien|diem/.test(t)) {
-      out.push({ t: 'bot', x: 'Bảng giá bàn tham khảo:\n• Bàn thường: không yêu cầu chi tối thiểu\n• Bàn VIP: chi tối thiểu 5.000.000đ, thường được tặng rượu\n• Sofa nhóm 8–12 người: từ 8.000.000đ\n\nĐặt qua TopChill được giảm 10–25% bill, giờ vàng giảm thêm đến 20%.' });
+      out.push({ t: 'bot', x: 'Bảng giá bàn tham khảo:\n• Bàn thường: không yêu cầu chi tối thiểu\n• Bàn VIP: chi tối thiểu 5.000.000đ, thường được tặng rượu\n• Sofa nhóm 8–12 người: từ 8.000.000đ\n\nMức chi thực tế tuỳ quán, tổng đài báo cụ thể khi bạn gọi.' });
       return { m: out, c: ['Gợi ý bar tối nay', 'Có cần cọc không?', 'Gặp nhân viên'] };
     }
     if (/coc|huy|hoan tien/.test(t)) {
-      out.push({ t: 'bot', x: 'Đặt bàn qua TopChill không cần cọc, áp dụng cho mọi hạng thành viên. Tổng đài hỗ trợ 24/7.\nHuỷ miễn phí trước 18:00 ngày đặt.' });
+      out.push({ t: 'bot', x: 'Chính sách cọc tuỳ quán và tuỳ ngày (lễ, cuối tuần). Gọi hoặc để lại số, tổng đài báo cụ thể khi xác nhận bàn. Tổng đài hỗ trợ 24/7.' });
       return { m: out, c: ['Gợi ý bar tối nay', 'Gặp nhân viên'] };
     }
     if (/diem|doi tien|thanh vien|hang|gold|vang|platinum|silver|newbie/.test(t)) {
-      out.push({ t: 'bot', x: 'Hạng thành viên TopChill (theo tổng chi tiêu khi đặt qua TopChill):\n• Newbie: hỗ trợ 24/7, đặt bàn không cần cọc.\n• Silver (20 triệu): giảm 5% bill.\n• Vàng (80 triệu): giảm 8% bill + rượu quà sinh nhật.\n• Platinum (150 triệu): giảm 10% bill, tích điểm hàng tháng, chương trình tặng rượu tại bar.' });
-      return { m: out, c: ['Gợi ý bar tối nay', 'Giờ vàng là gì?'] };
+      out.push({ t: 'bot', x: 'Hạng thành viên TopChill (theo tổng chi tiêu khi đặt qua TopChill): Newbie, Silver (20 triệu), Vàng (80 triệu), Platinum (150 triệu). Tổng đài báo quyền lợi từng hạng khi bạn gọi.' });
+      return { m: out, c: ['Gợi ý bar tối nay', 'Cách đặt bàn'] };
     }
     if (/mac gi|dress|trang phuc|dep le/.test(t)) {
       out.push({ t: 'bot', x: 'Đa số bar yêu cầu smart casual: nam áo có cổ, quần dài, giày kín. Không mặc quần đùi, dép lê. Beach club cho mặc đồ đi biển.' });
@@ -158,7 +162,7 @@
       if (!tb.length) return { m: [{ t: 'bot', x: 'TopChill đang cập nhật bar ở ' + cityName(city) + '. Bạn để lại số điện thoại, nhân viên sẽ tư vấn chỗ đi tối nay.' }], c: ['Gặp nhân viên'] };
       out.push({ t: 'bot', x: 'Bar nổi bật ở ' + cityName(city) + '. Bấm “Đặt bàn” là chọn giờ và gửi yêu cầu luôn:' });
       out.push({ t: 'cards', ids: tb.map(function (b) { return b.id; }) });
-      return { m: out, c: ['Giá bàn VIP', 'Giờ vàng là gì?', 'Đặt giúp mình'] };
+      return { m: out, c: ['Giá bàn VIP', 'Cách đặt bàn', 'Đặt giúp mình'] };
     }
     if (/^(hi|hello|chao|alo|xin chao|hey|e oi|ad oi)/.test(t)) {
       return { m: [{ t: 'bot', x: 'Chào bạn 👋 Tối nay bạn muốn đi bar ở thành phố nào?' }], c: DEF_CHIPS };

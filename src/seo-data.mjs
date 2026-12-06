@@ -3,7 +3,7 @@
 // intro: đoạn mở đầu dưới H1 · areas: [tên khu vực, mô tả] · tips: kinh nghiệm
 export const CITY_SEO = {
   hn: {
-    description: 'Bar Hà Nội: rooftop phố cổ, sky bar Hồ Tây, club Tạ Hiện, jazz bar. Xem địa chỉ, giá tham khảo và đặt bàn không cần cọc qua TopChill.',
+    description: 'Bar Hà Nội: rooftop phố cổ, sky bar Hồ Tây, club Tạ Hiện, jazz bar. Xem địa chỉ, giá tham khảo và đặt bàn qua TopChill.',
     intro: 'Từ sky bar nhìn xuống phố cổ, lounge ven Hồ Tây đến club Tạ Hiện và jazz bar trong khách sạn cổ, bar Hà Nội có đủ phong cách cho hẹn hò, tụ tập bạn bè hay quẩy tới khuya.',
     areas: [
       ['Tây Hồ', 'Khu của rooftop và lounge ven hồ. Không khí sang, nhạc deep house và R&B, hợp ngắm hoàng hôn rồi ngồi tới khuya. Nên đặt bàn sát kính trước 19h vào cuối tuần.'],
@@ -18,7 +18,7 @@ export const CITY_SEO = {
     ],
   },
   sg: {
-    description: 'Bar Sài Gòn: rooftop Quận 1, club Bùi Viện, speakeasy, garden bar Thảo Điền. Xem địa chỉ, giá tham khảo và đặt bàn không cần cọc qua TopChill.',
+    description: 'Bar Sài Gòn: rooftop Quận 1, club Bùi Viện, speakeasy, garden bar Thảo Điền. Xem địa chỉ, giá tham khảo và đặt bàn qua TopChill.',
     intro: 'Sài Gòn có nhiều bar bậc nhất cả nước, từ rooftop nhìn sông Sài Gòn, speakeasy giấu trong hẻm đến club phố Tây mở khuya.',
     areas: [
       ['Quận 1 – Nguyễn Huệ, Lê Lợi', 'Trung tâm của rooftop và lounge cao cấp. Dress code smart casual, không dép lê. Giá cao hơn mặt bằng chung nhưng view đẹp nhất thành phố.'],
@@ -33,7 +33,7 @@ export const CITY_SEO = {
     ],
   },
   dn: {
-    description: 'Bar Đà Nẵng: beach bar biển Mỹ Khê, rooftop ngắm cầu Rồng, pub An Thượng. Giá tham khảo, kinh nghiệm và đặt bàn không cần cọc qua TopChill.',
+    description: 'Bar Đà Nẵng: beach bar biển Mỹ Khê, rooftop ngắm cầu Rồng, pub An Thượng. Giá tham khảo, kinh nghiệm và đặt bàn qua TopChill.',
     intro: 'Bar Đà Nẵng gắn với biển: beach club Mỹ Khê có pool party cuối tuần, rooftop bên sông Hàn nhìn thẳng cầu Rồng phun lửa. Giá dễ chịu hơn Hà Nội và Sài Gòn.',
     areas: [
       ['Biển Mỹ Khê, Sơn Trà', 'Beach club, hồ bơi vô cực, DJ từ 20h. Hợp đi từ chiều để tắm biển rồi ở lại tiệc tối.'],
@@ -46,13 +46,13 @@ export const CITY_SEO = {
     ],
   },
   nt: {
-    description: 'Bar Nha Trang: lounge, sky bar, beach club dọc đường Trần Phú. Xem địa chỉ, giá tham khảo và đặt bàn bar Nha Trang không cần cọc qua TopChill.',
+    description: 'Bar Nha Trang: lounge, sky bar, beach club dọc đường Trần Phú. Xem địa chỉ, giá tham khảo và đặt bàn bar Nha Trang qua TopChill.',
     intro: 'Bar Nha Trang tập trung dọc đường Trần Phú, nhìn ra biển, nhiều nơi có live band từ 21h. Phù hợp cho nhóm du lịch muốn ngồi chill sau bữa tối.',
     areas: [['Đường Trần Phú, Lộc Thọ', 'Lounge và beach bar sát biển, gió mát cả đêm, nhiều quán phục vụ hải sản nướng kèm đồ uống.']],
     tips: ['Đặt bàn ngoài trời vào mùa khô (tháng 1–8) để ngắm biển đêm.', 'Hỏi lịch live band khi đặt bàn, thường từ 21h.'],
   },
   pq: {
-    description: 'Bar Phú Quốc: beach bar ngắm hoàng hôn, sky bar, club khu Dương Đông. Xem địa chỉ, giá tham khảo và đặt bàn bar Phú Quốc không cần cọc.',
+    description: 'Bar Phú Quốc: beach bar ngắm hoàng hôn, sky bar, club khu Dương Đông. Xem địa chỉ, giá tham khảo và đặt bàn bar Phú Quốc qua TopChill.',
     intro: 'Đi bar ở Phú Quốc là đi ngắm hoàng hôn. Các beach bar Bãi Trường, Dương Đông có sunset session từ 17h30 và fire show cuối tuần.',
     areas: [['Bãi Trường, Dương Đông', 'Beach bar trên cát, ghế lười, DJ chơi nhạc house từ lúc mặt trời lặn. Đẹp nhất từ 17h đến 19h.']],
     tips: ['Đến trước 17h để có ghế đầu hàng ngắm hoàng hôn.', 'Mùa khô tháng 11–4 là thời điểm hoàng hôn đẹp và ít mưa nhất.'],
@@ -64,25 +64,25 @@ export const CITY_SEO = {
     tips: ['Đà Lạt về đêm 14–17 độ, mang áo ấm.', 'Bar ở đây thường đóng cửa sớm, khoảng 23h–0h.'],
   },
   hp: {
-    description: 'Bar Hải Phòng: pub, beer club, lounge khu Lê Lợi, Ngô Quyền. Xem địa chỉ, giá tham khảo và đặt bàn bar Hải Phòng không cần cọc qua TopChill.',
+    description: 'Bar Hải Phòng: pub, beer club, lounge khu Lê Lợi, Ngô Quyền. Xem địa chỉ, giá tham khảo và đặt bàn bar Hải Phòng qua TopChill.',
     intro: 'Bar Hải Phòng mang chất phố cảng: pub chiếu bóng đá màn hình lớn, bia tươi, đồ nướng, hợp hội anh em tụ tập.',
     areas: [['Ngô Quyền, Lê Hồng Phong', 'Pub, beer club và bar thể thao tập trung dọc trục Lê Hồng Phong.']],
     tips: ['Đặt bàn sớm vào tối có trận bóng lớn.', 'Nhiều pub có combo bia và đồ nướng cho nhóm 4–6 người.'],
   },
   vt: {
-    description: 'Bar Vũng Tàu: beach bar Bãi Sau, sky bar, beer club. Xem địa chỉ, giá tham khảo và đặt bàn bar Vũng Tàu không cần cọc qua tổng đài TopChill.',
+    description: 'Bar Vũng Tàu: beach bar Bãi Sau, sky bar, beer club. Xem địa chỉ, giá tham khảo và đặt bàn bar Vũng Tàu qua tổng đài TopChill.',
     intro: 'Bar Vũng Tàu giá mềm, ngồi sát biển Bãi Sau, nhiều nơi có acoustic cuối tuần. Hợp nhóm bạn đi biển cuối tuần từ Sài Gòn.',
     areas: [['Bãi Sau – đường Thuỳ Vân', 'Pub và beach bar ngoài trời nhìn ra biển, đông nhất tối thứ 7.']],
     tips: ['Cuối tuần khách Sài Gòn đổ về đông, đặt bàn trước.', 'Kết hợp thuê villa gần biển để đi bộ ra bar, không phải lái xe.'],
   },
   ql: {
-    description: 'Bar Hạ Long: club, beach bar, sky bar khu Bãi Cháy. Xem địa chỉ, giá tham khảo và đặt bàn bar Hạ Long không cần cọc qua tổng đài TopChill.',
+    description: 'Bar Hạ Long: club, beach bar, sky bar khu Bãi Cháy. Xem địa chỉ, giá tham khảo và đặt bàn bar Hạ Long qua tổng đài TopChill.',
     intro: 'Bar Hạ Long tập trung ở Bãi Cháy, gần bến du thuyền và khu khách sạn, hợp nhóm du lịch muốn quẩy sau ngày đi vịnh.',
     areas: [['Bãi Cháy', 'Club và bar lớn quanh bến du thuyền và Sun World, nhạc EDM và Vinahouse.']],
     tips: ['Hỏi khách sạn về xe đưa đón về sau 0h.'],
   },
   ct: {
-    description: 'Bar Cần Thơ: lounge, pub, club gần bến Ninh Kiều. Xem địa chỉ, giá tham khảo và đặt bàn bar Cần Thơ không cần cọc qua tổng đài TopChill.',
+    description: 'Bar Cần Thơ: lounge, pub, club gần bến Ninh Kiều. Xem địa chỉ, giá tham khảo và đặt bàn bar Cần Thơ qua tổng đài TopChill.',
     intro: 'Bar Cần Thơ nằm dọc bến Ninh Kiều, ngồi ngắm sông Hậu về đêm, nhạc R&B và chill.',
     areas: [['Bến Ninh Kiều', 'Lounge và rooftop nhìn ra sông Hậu, cầu đi bộ Ninh Kiều lên đèn đẹp nhất từ 19h.']],
     tips: ['Đặt bàn trước để có chỗ ngồi gần sông vào tối cuối tuần.'],

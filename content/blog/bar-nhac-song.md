@@ -123,7 +123,7 @@ Lịch nhạc theo thông tin quán công bố, có thể thay đổi. Gọi t�
 
 :::cta
 Giữ bàn gần sân khấu tối nay
-Gọi 0838 000 222, tổng đài TopChill hỏi lịch ban nhạc và giữ bàn gần sân khấu giúp bạn, không cần cọc.
+Gọi 0838 000 222, tổng đài TopChill hỏi lịch ban nhạc và giữ bàn gần sân khấu giúp bạn.
 :::
 
 ## Kinh nghiệm đi bar nhạc sống

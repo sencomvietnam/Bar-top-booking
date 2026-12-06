@@ -37,13 +37,13 @@ Chủ bàn thấy yêu cầu kèm số điện thoại của nhóm xin vào, b�
 
 ### 4. Hẹn gặp và giữ bàn
 
-Sau khi được duyệt, hai bên mới thấy số của nhau và có **khung chat riêng trong thẻ bàn** để hẹn giờ, chỗ gặp. Tổng đài TopChill giữ bàn tại quán, không cần cọc.
+Sau khi được duyệt, hai bên mới thấy số của nhau và có **khung chat riêng trong thẻ bàn** để hẹn giờ, chỗ gặp. Tổng đài TopChill giữ bàn tại quán.
 
 ![Sàn nhảy và ánh sáng tại APLUS HANOI, phố Yên Phụ](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
 
 :::cta
 Ghép bàn tối nay
-Đăng bàn miễn phí tại topchill.vn/ghep-ban, hoặc gọi 0838 000 222 để tổng đài ghép và giữ bàn giúp bạn, không cần cọc.
+Đăng bàn miễn phí tại topchill.vn/ghep-ban, hoặc gọi 0838 000 222 để tổng đài ghép và giữ bàn giúp bạn.
 :::
 
 ## Club hợp ghép bàn đi nhóm đông
@@ -93,7 +93,7 @@ Là khi hai nhóm đi bar ít người ngồi chung một bàn, ví dụ bàn na
 
 ### Ghép bàn trên TopChill có mất phí không?
 
-Không. Đăng bàn, xin vào bàn và giữ bàn qua tổng đài TopChill đều miễn phí, không cần cọc. Bạn chỉ trả tiền đồ uống tại quán.
+Không. Đăng bàn, xin vào bàn và giữ bàn qua tổng đài TopChill đều miễn phí. Bạn chỉ trả tiền đồ uống tại quán.
 
 ### Số điện thoại của tôi có bị lộ không?
 

@@ -111,7 +111,7 @@ Giờ mở cửa theo thông tin quán công bố, mức chi là giá tham khả
 
 :::cta
 Đi khuya tối nay? Hỏi quán nào còn mở
-Gọi 0838 000 222, tổng đài TopChill kiểm tra quán còn mở đến mấy giờ và giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222, tổng đài TopChill kiểm tra quán còn mở đến mấy giờ và giữ bàn giúp bạn.
 :::
 
 ## Kinh nghiệm đi bar khuya

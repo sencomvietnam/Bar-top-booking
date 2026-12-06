@@ -1,6 +1,6 @@
 ---
 title: "Bar Sài Gòn: 15 rooftop, speakeasy, jazz bar nên đi"
-description: "Bar Sài Gòn nào đáng đi? 15 rooftop, lounge Landmark 81, speakeasy, jazz bar và club Quận 1 kèm địa chỉ, mức chi, đặt bàn không cần cọc."
+description: "Bar Sài Gòn nào đáng đi? 15 rooftop, lounge Landmark 81, speakeasy, jazz bar và club Quận 1 kèm địa chỉ, mức chi, cách đặt bàn."
 keyword: "bar sài gòn"
 date: 2026-11-14
 updated: 2026-11-14
@@ -147,7 +147,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Đặt bàn bar Sài Gòn tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Kinh nghiệm đi bar ở Sài Gòn

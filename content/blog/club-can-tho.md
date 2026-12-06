@@ -30,7 +30,6 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 - Cocktail signature từ 150.000đ, có combo rượu ngoại và gói VIP
 - Giờ mở cửa: 17:00 – 02:00
 - Mức chi tham khảo: 400.000đ – 1.100.000đ/người
-- Đặt qua TopChill: giảm 5% bill
 
 ## Golf Club – club lớn trên Lê Lợi
 
@@ -89,7 +88,7 @@ Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đ�
 
 :::cta
 Giữ bàn club Cần Thơ tối nay
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn trống, lịch ca sĩ và giữ chỗ giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn trống, lịch ca sĩ và giữ chỗ giúp bạn.
 :::
 
 ## Kinh nghiệm đi club Cần Thơ
@@ -118,4 +117,4 @@ Mức chi tham khảo khoảng 400.000đ – 1.100.000đ mỗi người tuỳ qu
 
 ### Đặt bàn club Cần Thơ qua TopChill có cần cọc không?
 
-Không. Gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn. 777 Club giảm 5% bill khi đặt qua TopChill.
+Không. Gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.

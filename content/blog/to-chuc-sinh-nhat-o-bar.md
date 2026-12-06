@@ -29,7 +29,7 @@ author: "Ban biên tập TopChill"
 4. **Hỏi mức chi tối thiểu** cho bàn VIP, sofa hoặc khu riêng.
 5. **Thống nhất cách chia bill** trong nhóm trước khi đi.
 
-Gọi tổng đài TopChill **0838 000 222**: tổng đài hỏi giúp chính sách bánh, trang trí và giữ bàn, không cần cọc.
+Gọi tổng đài TopChill **0838 000 222**: tổng đài hỏi giúp chính sách bánh, trang trí và giữ bàn.
 
 ## 10 quán hợp tổ chức sinh nhật
 
@@ -100,7 +100,7 @@ Mức chi là giá tham khảo, thay đổi theo quán, ngày trong tuần và �
 
 :::cta
 Đặt bàn sinh nhật ở bar
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ bàn đẹp, hỏi giúp chính sách mang bánh, trang trí và báo ưu đãi, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ bàn đẹp, hỏi giúp chính sách mang bánh, trang trí và báo ưu đãi.
 :::
 
 ## Mẹo cho buổi sinh nhật trọn vẹn
@@ -111,7 +111,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ bàn đ�
 4. **Nhân vật chính và bạn bè mang CCCD,** club có thể kiểm tra tuổi.
 5. **Cử người không uống lo đường về,** hoặc gọi taxi, xe công nghệ. Không lái xe sau khi uống rượu bia.
 
-Xem thêm [đặt bàn bar không cần cọc](/blog/dat-ban-bar-khong-coc/) và [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/).
+Xem thêm [cách đặt bàn bar qua tổng đài](/blog/dat-ban-bar-khong-coc/) và [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/).
 
 ## Câu hỏi thường gặp
 

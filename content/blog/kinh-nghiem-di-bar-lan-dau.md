@@ -73,7 +73,7 @@ Nếu ghép buổi đi bar vào lịch du lịch, kiểm tra địa chỉ từ n
 
 Chuẩn bị tên quán, ngày giờ, số người và loại bàn mong muốn. Bạn có thể [gọi TopChill qua 0838 000 222](tel:0838000222) để hỏi tình trạng bàn và điều kiện áp dụng.
 
-Khi đặt qua TopChill, chính sách không cọc áp dụng cho toàn bộ quán trên nền tảng. Hãy hỏi rõ khoản cọc, mức chi tối thiểu và các khoản phí riêng khi tổng đài gọi lại xác nhận.
+Điều kiện cọc tuỳ quán, ngày và hạng bàn. Hãy hỏi rõ khoản cọc, mức chi tối thiểu và các khoản phí riêng khi tổng đài gọi lại xác nhận.
 
 Sau khi liên hệ, nhận xác nhận rõ tên quán, địa chỉ, giờ đến, số khách và loại bàn. Nếu có thay đổi, báo lại bên tiếp nhận; đừng xem việc vừa gửi yêu cầu là đã có bàn.
 
@@ -88,7 +88,7 @@ Sau khi liên hệ, nhận xác nhận rõ tên quán, địa chỉ, giờ đế
 
 :::cta
 Đặt bàn lần đầu qua TopChill
-Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn.
 :::
 
 ## Câu hỏi thường gặp

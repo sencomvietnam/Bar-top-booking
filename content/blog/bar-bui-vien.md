@@ -44,7 +44,6 @@ Muốn xem thêm rooftop khác ở trung tâm, mở [rooftop bar Sài Gòn](/roo
 - Giờ mở cửa: 21:00 – 03:00
 - Mức chi: 400.000đ – 1.000.000đ/người
 - Dress code: phong cách, năng động; không dép lê, đồ thể thao; chỉ nhận khách 18+
-- Đặt qua TopChill: giảm 5% bill
 
 Giá từng hạng bàn có trong bài [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/).
 
@@ -65,7 +64,7 @@ Hợp với ai muốn trải nghiệm đời sống về đêm cởi mở của 
 
 ## Các quán ngay mặt phố Bùi Viện
 
-TopChill có thêm các quán dưới đây ngay trên phố Bùi Viện và khu lân cận. Chưa có giờ mở cửa và giá công bố rõ, **gọi 0838 000 222 để tổng đài xác nhận** trước khi đi. Các quán này giảm 5% bill khi đặt qua TopChill.
+TopChill có thêm các quán dưới đây ngay trên phố Bùi Viện và khu lân cận. Chưa có giờ mở cửa và giá công bố rõ, **gọi 0838 000 222 để tổng đài xác nhận** trước khi đi.
 
 - [CABANA CLUB](/bar/cabana-club/): 136 Bùi Viện
 - [Hair Of The Dog Club Saigon](/bar/hair-of-the-dog-club-saigon/): 194 Bùi Viện
@@ -86,7 +85,7 @@ TopChill có thêm các quán dưới đây ngay trên phố Bùi Viện và khu
 
 :::cta
 Giữ bàn ở Bùi Viện tối nay
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn trống và giữ chỗ giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn trống và giữ chỗ giúp bạn.
 :::
 
 ## Mẹo đi bar Bùi Viện an toàn

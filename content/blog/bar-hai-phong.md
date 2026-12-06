@@ -1,6 +1,6 @@
 ---
 title: "Bar Hải Phòng: 11 quán cocktail, pub, club, rooftop nên đi"
-description: "Bar Hải Phòng nào đáng đi? 11 quán cocktail, pub bia thủ công, club, rooftop ở Hồng Bàng, Lê Chân, Ngô Quyền kèm địa chỉ, mức chi, đặt bàn không cọc."
+description: "Bar Hải Phòng nào đáng đi? 11 quán cocktail, pub bia thủ công, club, rooftop ở Hồng Bàng, Lê Chân, Ngô Quyền kèm địa chỉ, mức chi, cách đặt bàn."
 keyword: "bar hải phòng"
 date: 2026-11-10
 updated: 2026-11-10
@@ -124,7 +124,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Đặt bàn bar Hải Phòng tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Kinh nghiệm đi bar ở Hải Phòng

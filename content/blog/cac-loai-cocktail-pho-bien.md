@@ -62,7 +62,7 @@ Xem toàn bộ danh sách: [cocktail bar Hà Nội](/cocktail-bar-ha-noi/), [coc
 
 :::cta
 Đặt bàn cocktail bar tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Mẹo gọi cocktail

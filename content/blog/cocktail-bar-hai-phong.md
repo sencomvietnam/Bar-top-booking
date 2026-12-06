@@ -66,7 +66,7 @@ Hợp ăn tối rồi ngồi luôn đến khuya.
 
 ## Sixsense Saloon – Trần Nguyên Hãn
 
-[Sixsense Saloon](/bar/sixsense-saloon/) ở 100B Trần Nguyên Hãn, Lê Chân, cùng con đường với Atelier. Hợp nhóm bạn hoặc cặp đôi thưởng thức cocktail thư giãn. Giờ mở cửa và mức chi: gọi tổng đài để xác nhận. Đặt qua TopChill: giảm 5% bill.
+[Sixsense Saloon](/bar/sixsense-saloon/) ở 100B Trần Nguyên Hãn, Lê Chân, cùng con đường với Atelier. Hợp nhóm bạn hoặc cặp đôi thưởng thức cocktail thư giãn. Giờ mở cửa và mức chi: gọi tổng đài để xác nhận.
 
 ## So sánh nhanh 6 cocktail bar Hải Phòng
 
@@ -83,7 +83,7 @@ Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đ�
 
 :::cta
 Giữ bàn cocktail bar Hải Phòng tối nay
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ngồi và giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ngồi và giữ bàn giúp bạn.
 :::
 
 ## Gọi gì ở cocktail bar?

@@ -109,7 +109,7 @@ Lịch nhạc lấy theo thông tin quán đã công bố và có thể thay đ�
 
 :::cta
 Giữ bàn nghe jazz tối nay
-Gọi 0838 000 222, tổng đài TopChill hỏi lịch ban nhạc và giữ bàn gần sân khấu giúp bạn, không cần cọc.
+Gọi 0838 000 222, tổng đài TopChill hỏi lịch ban nhạc và giữ bàn gần sân khấu giúp bạn.
 :::
 
 ## Kinh nghiệm đi jazz bar
@@ -138,4 +138,4 @@ Mức chi tham khảo khoảng 300.000đ–450.000đ mỗi người trở lên c
 
 ### Có cần đặt bàn trước khi đi jazz bar không?
 
-Nên đặt, nhất là cuối tuần và khi muốn ngồi gần sân khấu. Gọi 0838 000 222, tổng đài TopChill giữ bàn không cần cọc.
+Nên đặt, nhất là cuối tuần và khi muốn ngồi gần sân khấu. Gọi 0838 000 222, tổng đài TopChill giữ bàn.

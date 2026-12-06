@@ -62,7 +62,7 @@ Smart casual nằm giữa đồ đi làm và đồ đi chơi:
 
 :::cta
 Không chắc quán có dress code gì?
-Gọi 0838 000 222, tổng đài TopChill hỏi giúp quy định trang phục và giữ bàn cho bạn, không cần cọc.
+Gọi 0838 000 222, tổng đài TopChill hỏi giúp quy định trang phục và giữ bàn cho bạn.
 :::
 
 ## Lưu ý trước khi đi
@@ -90,4 +90,4 @@ Váy, đầm, áo kiểu với quần jeans, kèm giày cao gót, sandal có qua
 
 ### Đặt bàn qua TopChill có được báo trước dress code không?
 
-Có. Gọi 0838 000 222, tổng đài sẽ báo quy định trang phục của quán khi xác nhận bàn, không cần cọc.
+Có. Gọi 0838 000 222, tổng đài sẽ báo quy định trang phục của quán khi xác nhận bàn.

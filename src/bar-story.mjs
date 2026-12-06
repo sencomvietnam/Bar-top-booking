@@ -156,11 +156,11 @@ export function barStory(b, ctx) {
     <div class="prose"><ol>
       <li>Bấm <b>Đặt bàn</b>, chọn ngày, giờ, số khách và loại bàn.</li>
       <li>Gọi <a href="tel:${hotline.replace(/\s/g, '')}">${esc(hotline)}</a>, nhắn Zalo hoặc Telegram, hoặc để lại số điện thoại.</li>
-      <li>Tổng đài xác nhận với quán và giữ bàn cho bạn. Đặt bàn qua TopChill không cần cọc.</li>
+      <li>Tổng đài xác nhận với quán và giữ bàn cho bạn.</li>
     </ol></div>`;
 
   const extraFaq = [
-    { q: `Có cần đặt bàn trước khi đến ${b.name} không?`, a: `Nên đặt trước, nhất là tối thứ 6, thứ 7 và dịp lễ, khi chỗ ngồi đẹp hết nhanh. Bạn gọi ${hotline}, nhắn Zalo hoặc để lại số trên TopChill, tổng đài sẽ giữ bàn và gọi xác nhận, không cần đặt cọc.` },
+    { q: `Có cần đặt bàn trước khi đến ${b.name} không?`, a: `Nên đặt trước, nhất là tối thứ 6, thứ 7 và dịp lễ, khi chỗ ngồi đẹp hết nhanh. Bạn gọi ${hotline}, nhắn Zalo hoặc để lại số trên TopChill, tổng đài sẽ giữ bàn và gọi xác nhận.` },
     { q: `${b.name} phù hợp đi cùng ai?`, a: `Kiểu ${T.label} như ${b.name} thường hợp với ${T.who}.` },
     { q: `Nên đến ${b.name} vào lúc nào?`, a: `Thời điểm thường được chọn là ${T.best}. ${hk ? `Quán mở cửa ${b.hours}, bạn nên xác nhận lại trước khi đi.` : `Gọi ${hotline} để xác nhận giờ mở cửa.`}` },
   ];

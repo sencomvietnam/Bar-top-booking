@@ -93,7 +93,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Giữ chỗ cocktail bar Đà Lạt tối nay
-Quán cocktail Đà Lạt thường nhỏ, cuối tuần dễ hết chỗ. Gọi 0838 000 222, tổng đài TopChill giữ chỗ giúp bạn, không cần cọc.
+Quán cocktail Đà Lạt thường nhỏ, cuối tuần dễ hết chỗ. Gọi 0838 000 222, tổng đài TopChill giữ chỗ giúp bạn.
 :::
 
 ## Kinh nghiệm đi cocktail bar Đà Lạt

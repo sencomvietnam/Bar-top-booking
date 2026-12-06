@@ -1,11 +1,11 @@
 ---
-title: "Đặt bàn bar không cọc: cách gửi yêu cầu qua TopChill"
-description: "Đặt bàn bar không cọc qua TopChill: chọn quán, gửi yêu cầu trong app và nhận xác nhận bàn. Tìm hiểu mức chi, phụ phí và điều kiện đổi hoặc hủy trước khi đến."
-keyword: "đặt bàn bar không cọc"
+title: "Đặt bàn bar: cách gửi yêu cầu qua TopChill"
+description: "Đặt bàn bar qua TopChill: chọn quán, gửi yêu cầu trong app và nhận xác nhận bàn. Tìm hiểu mức chi, phụ phí và điều kiện đổi hoặc hủy trước khi đến."
+keyword: "đặt bàn bar qua tổng đài"
 date: 2026-11-12
 updated: 2026-11-12
 cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Không gian APLUS HANOI ở Yên Phụ, minh họa đặt bàn bar không cọc"
+coverAlt: "Không gian APLUS HANOI ở Yên Phụ, minh họa đặt bàn bar qua TopChill"
 tags: [Đặt bàn, Kinh nghiệm]
 bars: [aplus-hanoi, hero-club]
 author: "Ban biên tập TopChill"

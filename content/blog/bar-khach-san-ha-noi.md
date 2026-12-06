@@ -87,7 +87,7 @@ Mức chi là **giá tham khảo** do TopChill tổng hợp, chưa gồm phí d�
 
 :::cta
 Giữ chỗ bar khách sạn tối nay
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ngồi đẹp, giờ mở cửa và giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ngồi đẹp, giờ mở cửa và giữ bàn giúp bạn.
 :::
 
 ## Mẹo đi bar khách sạn
@@ -113,4 +113,4 @@ Mức chi tham khảo khoảng 350.000đ – 1.150.000đ mỗi người tuỳ qu
 
 ### Có thể đặt bàn bar khách sạn qua TopChill không?
 
-Có. Gọi 0838 000 222 hoặc để lại số trên web, tổng đài sẽ hỏi chỗ và gọi lại xác nhận, không cần cọc.
+Có. Gọi 0838 000 222 hoặc để lại số trên web, tổng đài sẽ hỏi chỗ và gọi lại xác nhận.
