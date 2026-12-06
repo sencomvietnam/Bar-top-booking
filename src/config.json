@@ -27,6 +27,10 @@
     "stay30s": "MEwDCL7Bs7UdEMid4pBF"
   },
   "ga4Id": "G-7XB5ELC2YX",
+  "blogFreeze": {
+    "after": "2026-12-06",
+    "allow": []
+  },
   "promo": {
     "max": 15,
     "golden": "19:00–21:00",

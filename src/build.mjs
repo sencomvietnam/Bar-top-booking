@@ -264,7 +264,7 @@ function md(src) {
 }
 
 /* ---------- 3. Bài viết ---------- */
-const POSTS = fs.readdirSync(path.join(ROOT, 'content/blog')).filter(f => f.endsWith('.md')).map(f => {
+const ALL_POSTS = fs.readdirSync(path.join(ROOT, 'content/blog')).filter(f => f.endsWith('.md')).map(f => {
   const { meta, body } = parseFront(fs.readFileSync(path.join(ROOT, 'content/blog', f), 'utf8'));
   const r = md(body);
   const slug = meta.slug || f.replace(/\.md$/, '');
@@ -275,7 +275,22 @@ const POSTS = fs.readdirSync(path.join(ROOT, 'content/blog')).filter(f => f.ends
     bars: [].concat(meta.bars || []), city: meta.city || '', author: meta.author || CFG.defaultAuthor,
     draft: meta.draft === 'true', ...r, minutes: Math.max(2, Math.round(r.words / 220)),
   };
-}).filter(p => !p.draft).sort((a, b) => b.date.localeCompare(a.date));
+});
+const POSTS = ALL_POSTS.filter(p => !p.draft && !postHeld(p)).sort((a, b) => b.date.localeCompare(a.date));
+// Bài có trong content/blog/ nhưng chưa lên web (không có trang, không vào sitemap):
+// - date sau hôm nay (giờ Việt Nam): hẹn ngày, bản build 0h05 hằng ngày sẽ đăng đúng ngày;
+// - date sau blogFreeze.after mà slug không có trong blogFreeze.allow: đang tạm dừng đăng bài mới (K29, từ 07/12/2026).
+function postHeld(p) {
+  const F = CFG.blogFreeze || {};
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date)) return `date "${p.date}" không đúng dạng YYYY-MM-DD`;
+  if (p.date > TODAY_VN) return `hẹn đăng ngày ${p.date}`;
+  if (F.after && p.date > F.after && !(F.allow || []).includes(p.slug)) return `tạm dừng đăng bài mới sau ${F.after} (thêm slug vào blogFreeze.allow để đăng)`;
+  return '';
+}
+{
+  const held = ALL_POSTS.filter(p => !p.draft && postHeld(p)).map(p => `  - ${p.file}: ${postHeld(p)}`);
+  if (held.length) console.log(`Bài chưa đăng (${held.length}):\n${held.join('\n')}`);
+}
 
 /* ---------- 4. Khung trang ---------- */
 const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: CFG.siteName, alternateName: ['TopChill.vn', 'Top Chill'], url: SITE + '/', logo: { '@type': 'ImageObject', url: url('icon-512.png'), width: 512, height: 512 }, image: url('logo-topchill.jpg'), description: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam: tổng đài giữ bàn 24/7, không cần cọc, thông tin bar có nguồn rõ ràng.', telephone: CFG.hotline, areaServed: 'VN' };
