@@ -588,7 +588,7 @@ function needPage(N) {
     ...(withFacts.some(b => b.facts.minSpend) ? [{ q: `Giá bàn VIP ở ${c.name} bao nhiêu?`, a: withFacts.filter(b => b.facts.minSpend).slice(0, 3).map(b => `${b.name}: ${b.facts.minSpend}`).join('. ') + '. Giá theo công bố của quán, có thể thay đổi.' }] : []),
     ...(withFacts.some(b => b.facts.capacity) ? [{ q: `Bar nào ở ${c.name} có sức chứa lớn?`, a: withFacts.filter(b => b.facts.capacity).sort((a, b) => b.facts.capacity - a.facts.capacity).slice(0, 4).map(b => `${b.name} khoảng ${fmt(b.facts.capacity)} khách`).join(', ') + ' (theo nguồn công khai).' }] : []),
     ...(lo ? [{ q: `Đi ${N.label.toLowerCase()} ở ${c.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người, chưa tính bàn VIP có mức chi tối thiểu riêng.` }] : []),
-    { q: `Đặt ${N.label.toLowerCase()} qua TopChill có cần cọc không?`, a: `Không. Gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số trên web, tổng đài gọi lại xác nhận bàn, số khách và giờ đến.` },
+    { q: `Đặt ${N.label.toLowerCase()} qua TopChill có cần cọc không?`, a: 'Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.' },
   ];
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
