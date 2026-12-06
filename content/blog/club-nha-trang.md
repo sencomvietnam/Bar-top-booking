@@ -69,7 +69,7 @@ Giờ mở cửa và mức chi là thông tin tham khảo, có thể thay đổi
 
 :::cta
 Giữ bàn club Nha Trang tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Kinh nghiệm đi club Nha Trang

@@ -54,7 +54,6 @@ Hợp nhóm bạn yêu bia thủ công muốn ngồi chill bên hồ.
 [Havana Pub](/bar/havana-pub/) ở 1B Mã Mây, Hàng Buồm, Hoàn Kiếm, ngay khu phố cổ. Hợp nhóm bạn muốn uống bia, trò chuyện, nghe nhạc rồi đi dạo phố đi bộ.
 
 - Giờ mở cửa và mức chi: gọi tổng đài để xác nhận
-- Đặt qua TopChill: giảm 5% bill
 
 Phố cổ còn nhiều lựa chọn khác trong bài [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/).
 
@@ -66,7 +65,6 @@ Phố cổ còn nhiều lựa chọn khác trong bài [bar phố cổ Hà Nội]
 
 - Hợp nhóm bạn uống bia, nghe nhạc buổi tối
 - Giờ mở cửa và mức chi: gọi tổng đài để xác nhận
-- Đặt qua TopChill: giảm 5% bill
 
 ![Không gian Ben's Pub ở ngõ Thi Sách, quận Hai Bà Trưng, Hà Nội](/img/bars/hn/241-ben-s-pub/ben-s-pub-pub-ha-noi-khong-gian-06-topchill.webp)
 
@@ -75,7 +73,6 @@ Phố cổ còn nhiều lựa chọn khác trong bài [bar phố cổ Hà Nội]
 [Memories Pub](/bar/memories-pub/) ở 28 Nguyễn Thị Định, Trung Hoà, Cầu Giấy, tiện cho dân văn phòng khu Trung Hoà – Nhân Chính sau giờ làm.
 
 - Giờ mở cửa và mức chi: gọi tổng đài để xác nhận
-- Đặt qua TopChill: giảm 5% bill
 
 ## So sánh nhanh 5 pub Hà Nội
 
@@ -91,7 +88,7 @@ Mức chi của Standing Bar và Turtle Lake là **giá tham khảo**, có thể
 
 :::cta
 Giữ bàn pub Hà Nội tối nay
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn trống và giữ chỗ giúp nhóm bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn trống và giữ chỗ giúp nhóm bạn.
 :::
 
 ## Kinh nghiệm đi pub Hà Nội

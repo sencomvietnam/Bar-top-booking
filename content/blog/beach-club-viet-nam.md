@@ -147,7 +147,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Đặt chỗ beach club cuối tuần này
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ chỗ giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ chỗ giúp bạn.
 :::
 
 ## Kinh nghiệm đi beach club

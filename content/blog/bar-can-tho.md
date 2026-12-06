@@ -1,6 +1,6 @@
 ---
 title: "Bar Cần Thơ: 11 club, sky bar, cocktail bar Ninh Kiều nên đi"
-description: "Bar Cần Thơ nào đáng đi? 11 beer club, club, sky bar và cocktail bar ở Ninh Kiều, Bình Thủy kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
+description: "Bar Cần Thơ nào đáng đi? 11 beer club, club, sky bar và cocktail bar ở Ninh Kiều, Bình Thủy kèm địa chỉ, mức chi tham khảo và cách đặt bàn."
 keyword: "bar cần thơ"
 date: 2026-11-12
 updated: 2026-11-12
@@ -123,7 +123,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Đặt bàn bar Cần Thơ tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Kinh nghiệm đi bar ở Cần Thơ

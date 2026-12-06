@@ -66,7 +66,7 @@ Xem toàn bộ: [whisky bar Sài Gòn](/whisky-bar-sai-gon/), [cocktail bar Hà 
 
 :::cta
 Đặt bàn whisky bar tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Uống whisky an toàn

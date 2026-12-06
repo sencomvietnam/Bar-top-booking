@@ -93,7 +93,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Giữ chỗ ngắm hoàng hôn hôm nay
-Gọi 0838 000 222, tổng đài TopChill giữ ghế, bàn sát biển hoặc sát lan can giúp bạn, không cần cọc.
+Gọi 0838 000 222, tổng đài TopChill giữ ghế, bàn sát biển hoặc sát lan can giúp bạn.
 :::
 
 ## Mẹo ngắm hoàng hôn Phú Quốc

@@ -80,7 +80,7 @@ Hợp nhóm tổ chức sinh nhật, tiệc công ty vì có khu game bi-a, bón
 
 :::cta
 Hỏi giá bàn VIP tối nay
-Gọi 0838 000 222, tổng đài TopChill hỏi giá bàn, bàn trống và giữ chỗ giúp bạn, không cần cọc.
+Gọi 0838 000 222, tổng đài TopChill hỏi giá bàn, bàn trống và giữ chỗ giúp bạn.
 :::
 
 ## Kinh nghiệm đặt bàn VIP club

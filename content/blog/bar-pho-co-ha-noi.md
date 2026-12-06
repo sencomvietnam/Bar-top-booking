@@ -117,7 +117,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Đặt bàn bar phố cổ tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn và báo ưu đãi giúp bạn, không cần cọc. Đi ít người? Thử ghép bàn tại topchill.vn/ghep-ban.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn và báo ưu đãi giúp bạn. Đi ít người? Thử ghép bàn tại topchill.vn/ghep-ban.
 :::
 
 ## Kinh nghiệm đi bar phố cổ

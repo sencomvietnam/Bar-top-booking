@@ -109,7 +109,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Giữ bàn đẹp cho buổi hẹn
-Gọi 0838 000 222, tổng đài TopChill giữ bàn sát cửa kính hoặc góc riêng tư giúp bạn, không cần cọc.
+Gọi 0838 000 222, tổng đài TopChill giữ bàn sát cửa kính hoặc góc riêng tư giúp bạn.
 :::
 
 ## Mẹo cho buổi hẹn ở bar

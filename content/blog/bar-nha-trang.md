@@ -1,6 +1,6 @@
 ---
 title: "Bar Nha Trang: 12 quán rooftop, beach club, phố Tây nên đi"
-description: "Bar Nha Trang nào đáng đi? 12 rooftop ngắm vịnh, beach club Trần Phú, club, cocktail bar phố Tây kèm địa chỉ, mức chi tham khảo, đặt bàn không cần cọc."
+description: "Bar Nha Trang nào đáng đi? 12 rooftop ngắm vịnh, beach club Trần Phú, club, cocktail bar phố Tây kèm địa chỉ, mức chi tham khảo, cách đặt bàn."
 keyword: "bar nha trang"
 date: 2026-11-07
 updated: 2026-11-07
@@ -136,7 +136,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Đặt bàn bar Nha Trang tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Kinh nghiệm đi bar ở Nha Trang

@@ -97,7 +97,7 @@ Kiểu quán lý tưởng cho khách lẻ vì cuộc trò chuyện với bartend
 
 :::cta
 Muốn giữ một chỗ ngồi quầy tối nay?
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi quán còn chỗ và giữ giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi quán còn chỗ và giữ giúp bạn.
 :::
 
 ## Giữ an toàn khi đi bar một mình
@@ -124,4 +124,4 @@ Ngồi quầy bar: không cần đặt cả bàn, dễ trò chuyện với barte
 
 ### Có cần đặt chỗ khi đi một mình không?
 
-Ngày thường thường không cần. Cuối tuần nên gọi 0838 000 222 để tổng đài TopChill hỏi chỗ và giữ giúp, không cần cọc.
+Ngày thường thường không cần. Cuối tuần nên gọi 0838 000 222 để tổng đài TopChill hỏi chỗ và giữ giúp.

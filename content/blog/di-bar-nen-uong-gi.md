@@ -1,6 +1,6 @@
 ---
 title: "Đi bar nên uống gì? Gợi ý đồ uống cho người mới đi bar"
-description: "Đi bar nên uống gì? Gợi ý cocktail, bia, whisky và đồ uống nhẹ theo khẩu vị và loại bar, kèm mẹo gọi đồ và uống an toàn. Đặt bàn bar không cần cọc."
+description: "Đi bar nên uống gì? Gợi ý cocktail, bia, whisky và đồ uống nhẹ theo khẩu vị và loại bar, kèm mẹo gọi đồ và uống an toàn."
 keyword: "đi bar nên uống gì"
 date: 2026-11-07
 updated: 2026-11-07
@@ -56,11 +56,11 @@ Ví dụ: "Mình thích vị chua ngọt, uống nhẹ, không thích rượu qu
 1. Hỏi trước phí phục vụ và VAT.
 2. Ở club, hỏi mức chi tối thiểu của bàn VIP, sofa trước khi ngồi.
 3. Xem thực đơn có ghi giá không, và gọi ly nhỏ nếu muốn thử nhiều loại.
-4. Đặt bàn trước để chọn được chỗ ngồi và biết trước mức chi. Đặt qua TopChill không cần cọc.
+4. Đặt bàn trước để chọn được chỗ ngồi và biết trước mức chi. Đặt qua TopChill, tổng đài gọi lại xác nhận.
 
 :::cta
 Chọn bar, đặt bàn trong 30 giây
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 Chưa biết đi quán nào? Xem [top bar Hà Nội](/blog/top-bar-ha-noi/) hoặc danh sách [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/).

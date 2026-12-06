@@ -65,7 +65,7 @@ Xem thêm các pub: [pub Hà Nội](/pub-ha-noi/), [bar Hải Phòng](/bar-hai-p
 
 :::cta
 Đặt bàn quán bia thủ công tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Mẹo uống bia thủ công

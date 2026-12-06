@@ -1,6 +1,6 @@
 ---
 title: "Club Sài Gòn: 9 club, lounge quẩy đêm Quận 1 nên đi"
-description: "Club Sài Gòn nào đáng đi? 9 club, lounge Quận 1, Quận 3: Canalis, Khu 13, CINÉ, D-Rave, Weeknd… kèm địa chỉ, giờ mở cửa, thể loại nhạc, đặt bàn không cọc."
+description: "Club Sài Gòn nào đáng đi? 9 club, lounge Quận 1, Quận 3: Canalis, Khu 13, CINÉ, D-Rave, Weeknd… kèm địa chỉ, giờ mở cửa, thể loại nhạc, cách đặt bàn."
 keyword: "club sài gòn"
 date: 2026-11-17
 updated: 2026-11-17
@@ -117,7 +117,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống và loại bàn. G
 
 :::cta
 Đặt bàn club Sài Gòn tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn và báo ưu đãi giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn và báo ưu đãi giúp bạn.
 :::
 
 ## Kinh nghiệm đi club ở Sài Gòn

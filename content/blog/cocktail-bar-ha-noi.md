@@ -108,7 +108,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Giữ chỗ cocktail bar tối nay
-Nhiều quán cocktail ở Hà Nội ít chỗ. Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ chỗ và báo ưu đãi giúp bạn, không cần cọc.
+Nhiều quán cocktail ở Hà Nội ít chỗ. Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ chỗ và báo ưu đãi giúp bạn.
 :::
 
 ## Kinh nghiệm đi cocktail bar ở Hà Nội

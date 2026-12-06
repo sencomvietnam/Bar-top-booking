@@ -82,7 +82,7 @@ Mức chi là **giá tham khảo** do TopChill tổng hợp, chưa phải giá q
 
 :::cta
 Giữ bàn club Hạ Long tối nay
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn trống, giá bàn và giữ chỗ giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn trống, giá bàn và giữ chỗ giúp bạn.
 :::
 
 ## Kinh nghiệm đi club Hạ Long

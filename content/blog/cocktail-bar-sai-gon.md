@@ -97,7 +97,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Giữ chỗ cocktail bar Sài Gòn tối nay
-Nhiều quán cocktail ít chỗ. Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ chỗ quầy bar giúp bạn, không cần cọc.
+Nhiều quán cocktail ít chỗ. Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ chỗ quầy bar giúp bạn.
 :::
 
 ## Kinh nghiệm đi cocktail bar Sài Gòn

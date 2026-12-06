@@ -14,7 +14,7 @@
   var box, pending;
   function mk() {
     box = document.createElement('div'); box.className = 'bks'; box.setAttribute('role', 'dialog');
-    box.innerHTML = '<div class="bks-in"><p class="bks-t"></p><p class="bks-s">Gọi để giữ bàn ngay trong 1 phút, hoặc gửi yêu cầu, tổng đài gọi lại xác nhận. Không cần cọc.</p>' +
+    box.innerHTML = '<div class="bks-in"><p class="bks-t"></p><p class="bks-s">Gọi để giữ bàn ngay trong 1 phút, hoặc gửi yêu cầu, tổng đài gọi lại xác nhận.</p>' +
       '<a class="bks-call" href="tel:' + TELN + '">📞 Gọi đặt ngay ' + TEL + '</a>' +
       '<button type="button" class="bks-b bks-req">📝 Gửi yêu cầu đặt bàn</button><button type="button" class="bks-x">Để sau</button></div>';
     document.body.appendChild(box);

@@ -1,6 +1,6 @@
 ---
 title: "Bar Hạ Long: 12 quán beach club, rooftop, phố cổ Bãi Cháy"
-description: "Bar Hạ Long nào đáng đi? 12 quán beach club, rooftop ngắm vịnh, club và pub phố cổ Bãi Cháy kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
+description: "Bar Hạ Long nào đáng đi? 12 quán beach club, rooftop ngắm vịnh, club và pub phố cổ Bãi Cháy kèm địa chỉ, mức chi tham khảo và cách đặt bàn."
 keyword: "bar hạ long"
 date: 2026-11-06
 updated: 2026-11-06
@@ -127,7 +127,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Đặt bàn bar Hạ Long tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Kinh nghiệm đi bar ở Hạ Long

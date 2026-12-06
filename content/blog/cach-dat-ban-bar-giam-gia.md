@@ -39,7 +39,7 @@ Giờ vàng là 2 giờ đầu sau khi bar mở cửa, lúc bar còn vắng. Tro
 
 ## Bước 3: lên hạng thành viên
 
-Mỗi 10.000đ chi tiêu qua TopChill được 1 điểm. Chi đủ 20 triệu trong năm lên hạng Gold: giảm thêm 10% mọi bill, không cần cọc, được ưu tiên bàn view.
+Mỗi 10.000đ chi tiêu qua TopChill được 1 điểm. Chi đủ 20 triệu trong năm lên hạng Gold: giảm thêm 10% mọi bill, được ưu tiên bàn view.
 
 ## Bước 4: dùng điểm trừ bill
 

@@ -1,6 +1,6 @@
 ---
 title: "Club Hà Nội: 6 club, lounge quẩy đêm Yên Phụ, phố cổ"
-description: "Club Hà Nội nào đáng đi? APLUS, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos kèm địa chỉ Yên Phụ, phố cổ, gu nhạc, giờ mở cửa, đặt bàn không cọc."
+description: "Club Hà Nội nào đáng đi? APLUS, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos kèm địa chỉ Yên Phụ, phố cổ, gu nhạc, giờ mở cửa, cách đặt bàn."
 keyword: "club hà nội"
 date: 2026-11-18
 updated: 2026-11-18
@@ -87,7 +87,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống và loại bàn. G
 
 :::cta
 Đặt bàn club Hà Nội tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn và báo ưu đãi giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn và báo ưu đãi giúp bạn.
 :::
 
 ## Kinh nghiệm đi club ở Hà Nội

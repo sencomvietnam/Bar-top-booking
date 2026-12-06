@@ -1,6 +1,6 @@
 ---
 title: "Rooftop bar Hà Nội: 5 sky bar ngắm phố cổ, Hồ Tây về đêm"
-description: "Rooftop bar Hà Nội nào view đẹp? 5 sky bar ở phố cổ, Hồ Tây, Liễu Giai kèm địa chỉ, không gian, mức chi tham khảo và cách đặt bàn không cần cọc."
+description: "Rooftop bar Hà Nội nào view đẹp? 5 sky bar ở phố cổ, Hồ Tây, Liễu Giai kèm địa chỉ, không gian, mức chi tham khảo và cách đặt bàn."
 keyword: "rooftop bar hà nội"
 date: 2026-11-04
 updated: 2026-11-04
@@ -86,7 +86,7 @@ Mức chi là giá tham khảo, có thể thay đổi theo thực đơn và th�
 
 :::cta
 Đặt bàn rooftop Hà Nội tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Mẹo đi rooftop bar ở Hà Nội

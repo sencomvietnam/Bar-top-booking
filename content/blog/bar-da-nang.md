@@ -1,6 +1,6 @@
 ---
 title: "Bar Đà Nẵng: 14 rooftop sông Hàn, beach bar Mỹ Khê, cocktail"
-description: "Bar Đà Nẵng nào đáng đi? 14 rooftop nhìn sông Hàn, beach bar biển Mỹ Khê, cocktail bar và quán nhạc sống Hải Châu kèm địa chỉ, mức chi, đặt bàn không cọc."
+description: "Bar Đà Nẵng nào đáng đi? 14 rooftop nhìn sông Hàn, beach bar biển Mỹ Khê, cocktail bar và quán nhạc sống Hải Châu kèm địa chỉ, mức chi, cách đặt bàn."
 keyword: "bar đà nẵng"
 date: 2026-11-13
 updated: 2026-11-13
@@ -133,7 +133,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Đặt bàn bar Đà Nẵng tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Kinh nghiệm đi bar ở Đà Nẵng

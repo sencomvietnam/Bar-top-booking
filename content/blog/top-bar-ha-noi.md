@@ -1,6 +1,6 @@
 ---
 title: "Top 6 bar Hà Nội: club, lounge quẩy đêm nên thử (2026)"
-description: "Top bar Hà Nội: APLUS HANOI, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos Club. Địa chỉ rõ ràng, mức chi tham khảo, đặt bàn không cần cọc."
+description: "Top bar Hà Nội: APLUS HANOI, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos Club. Địa chỉ rõ ràng, mức chi tham khảo, cách đặt bàn."
 keyword: "top bar hà nội"
 date: 2026-11-07
 updated: 2026-11-07
@@ -39,7 +39,7 @@ Mức chi là giá tham khảo cho 2–3 đồ uống, giá thực tế tuỳ đ
 
 ![Sàn nhảy APLUS HANOI, 78 Yên Phụ, Ba Đình](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-03-topchill.webp)
 
-Gọi 0838 000 222 để tổng đài giữ bàn và báo mức chi theo hạng bàn, không cần cọc.
+Gọi 0838 000 222 để tổng đài giữ bàn và báo mức chi theo hạng bàn.
 
 ## 2. 1900 Le Théâtre
 
@@ -101,7 +101,7 @@ Nếu bạn thích không gian yên tĩnh hơn, xem thêm [rooftop bar Hà Nội
 
 :::cta
 Đặt bàn top bar Hà Nội tối nay
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn.
 :::
 
 ## Kinh nghiệm đi bar Hà Nội

@@ -63,7 +63,7 @@ Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Gi�
 
 :::cta
 Đặt bàn rooftop Hạ Long view vịnh
-Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn sát lan can nhìn vịnh giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn sát lan can nhìn vịnh giúp bạn.
 :::
 
 ## Kinh nghiệm đi rooftop Hạ Long

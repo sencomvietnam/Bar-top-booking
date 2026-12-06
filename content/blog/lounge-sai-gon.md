@@ -88,7 +88,7 @@ Nếu muốn chỗ nhỏ hơn, có thể hỏi tổng đài về [AMBER Lounge](
 
 :::cta
 Giữ bàn lounge Sài Gòn tối nay
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ngồi đẹp, giờ hoàng hôn và giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ngồi đẹp, giờ hoàng hôn và giữ bàn giúp bạn.
 :::
 
 ## Mẹo đi lounge Sài Gòn

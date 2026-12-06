@@ -83,7 +83,7 @@ Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đ�
 
 :::cta
 Giữ chỗ cocktail bar Đà Nẵng tối nay
-Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ngồi và giữ bàn giúp bạn, không cần cọc.
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ngồi và giữ bàn giúp bạn.
 :::
 
 ## Mẹo đi cocktail bar Đà Nẵng

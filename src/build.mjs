@@ -66,7 +66,11 @@ const LIVE_BARS = DATA.bars.filter(b => !b.hidden).map(b => {
 let APP = fs.readFileSync(path.join(ROOT, 'src/app.html'), 'utf8');
 { const a = APP.indexOf('const BARS=['), marker = APP.indexOf('const pad=', a), z = APP.lastIndexOf('];', marker);
   if (a < 0 || z < 0) throw new Error('Không tìm thấy BARS trong app.html');
-  APP = APP.slice(0, a) + 'const BARS=' + JSON.stringify(LIVE_BARS) + ';' + APP.slice(z + 2);
+  /* K30: dữ liệu nhúng trong /, /kham-pha/, /hoi-nhom/ bỏ trường nguồn nội bộ (source9lifeId, sources, photoSources, priceEst)
+     và imageSeo (app không dùng). Trường bản quyền ảnh trên trang quán (creditText/acquireLicensePage) giữ tới S15. */
+  const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'priceEst', 'imageSeo'];
+  const appBar = b => Object.fromEntries(Object.entries(b).filter(([k]) => !APP_DROP.includes(k)));
+  APP = APP.slice(0, a) + 'const BARS=' + JSON.stringify(LIVE_BARS.map(appBar)) + ';' + APP.slice(z + 2);
   APP = APP.replace('const KTV=[];', 'const KTV=' + JSON.stringify((DATA.ktv || []).filter(k => !k.hidden).sort((a, b) => (a.pin || 999) - (b.pin || 999)).slice(0, 8).map(k => ({ n: k.name, s: k.slug, a: String(k.area || '').replace(/^(Quận|Huyện|Thị xã)\s*/i, ''), ad: String(k.addr || '').split(', Phường')[0], g: ktvSeg(k), p: k.price || [], h: k.hours || '', i: (k.images || [])[0] || '' }))).replace(/</g, '\\u003c') + ';');
   { const BK = CFG.web3formsKey ? { kind: 'w3f', url: 'https://api.web3forms.com/submit', key: CFG.web3formsKey }
       : CFG.bookingEndpoint ? { kind: 'url', url: CFG.bookingEndpoint }
@@ -153,7 +157,7 @@ function quickFacts(b, c) {
   const g = GROUP_EST[b.type];
   if (!thin && g && !f.capacity) { L.push(`Nhóm phù hợp: khoảng ${g[0]}–${g[1]} người <em class="muted">(ước tính theo loại hình)</em>.`); est = true; }
   if (!thin && FIT_EST[b.type]) { L.push(`Hợp với: ${FIT_EST[b.type]} <em class="muted">(ước tính)</em>.`); est = true; }
-  L.push(`Đặt bàn: gọi tổng đài TopChill ${esc(CFG.hotline)}, không cần cọc${P(b) && b.deal ? `, giảm ${b.deal}% bill` : ''}.`);
+  L.push(`Đặt bàn: gọi tổng đài TopChill ${esc(CFG.hotline)}${P(b) && b.deal ? `, giảm ${b.deal}% bill` : ''}.`);
   return `<h2 style="margin-top:28px">Thông tin nhanh về ${esc(b.name)}</h2>
     <ul class="qfacts">${L.map(x => `<li>${x}</li>`).join('')}</ul>
     <p class="muted" style="font-size:12px">${est ? 'Mục ghi "ước tính" là TopChill ước lượng, không phải quán công bố. ' : ''}Thông tin có thể thay đổi, gọi ${esc(CFG.hotline)} để xác nhận.</p>`;
@@ -334,7 +338,7 @@ function postHeld(p) {
 }
 
 /* ---------- 4. Khung trang ---------- */
-const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: CFG.siteName, alternateName: ['TopChill.vn', 'Top Chill'], url: SITE + '/', logo: { '@type': 'ImageObject', url: url('icon-512.png'), width: 512, height: 512 }, image: url('logo-topchill.jpg'), description: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam: tổng đài giữ bàn 24/7, không cần cọc, thông tin bar có nguồn rõ ràng.', telephone: CFG.hotline, areaServed: 'VN' };
+const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: CFG.siteName, alternateName: ['TopChill.vn', 'Top Chill'], url: SITE + '/', logo: { '@type': 'ImageObject', url: url('icon-512.png'), width: 512, height: 512 }, image: url('logo-topchill.jpg'), description: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam: gọi hoặc để lại số, tổng đài TopChill gọi lại xác nhận bàn.', telephone: CFG.hotline, areaServed: 'VN' };
 function breadcrumbLd(items) {
   return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: url(it[1]) })) };
 }
@@ -433,7 +437,7 @@ function footer() {
   const postLinks = POSTS.slice(0, 5).map(p => `<a href="${href(p.path)}">${esc(p.title.split(':')[0])}</a>`).join('');
   return `<footer class="foot"><div class="wrap foot-grid">
   <div><a class="logo" href="${href('')}">${LOGO('')}</a>
-    <p style="margin-top:10px">Đặt bàn bar, lounge, club khắp Việt Nam. Đặt bàn không cần cọc, hỗ trợ 24/7, hạng thành viên giảm đến 10% bill.</p>
+    <p style="margin-top:10px">Đặt bàn bar, lounge, club khắp Việt Nam. Gọi hoặc để lại số, tổng đài gọi lại xác nhận, hỗ trợ 24/7.${PROMO_ON ? ' Hạng thành viên giảm đến 10% bill.' : ''}</p>
     <p class="note">© ${new Date().getFullYear()} TopChill.vn. Bảo lưu mọi quyền. Nghiêm cấm sao chép giao diện, nội dung và mã nguồn.</p>
     <p class="note">Thông tin bar tổng hợp từ nguồn công khai, có thể thay đổi; gọi ${esc(CFG.hotline)} để xác nhận trước khi đi. Uống có trách nhiệm, không lái xe sau khi uống rượu bia.</p></div>
   <div><h4>Bar theo thành phố</h4>${cityLinks}</div>
@@ -444,7 +448,7 @@ function footer() {
 
 const TELN = CFG.hotline.replace(/\s/g, '');
 /* Dải khuyến mãi kéo khách gọi điện: % to + điều kiện đặt trước / giờ vàng. */
-const promoStrip = () => `<aside class="promo" aria-label="Ưu đãi đặt bàn"><div class="wrap promo-in"><div class="promo-t"><b class="promo-pct">GIẢM ĐẾN ${PROMO.max}% BILL</b><span>Đặt bàn ${esc(PROMO.advance)} hoặc đến <b>giờ vàng ${esc(PROMO.golden)}</b></span></div><a class="promo-call" href="tel:${TELN}">📞 Gọi giữ ưu đãi ${esc(CFG.hotline)}</a><small class="promo-n">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</small></div></aside>`;
+const promoStrip = () => `<aside class="promo" aria-label="Ưu đãi đặt bàn"><div class="wrap promo-in"><div class="promo-t"><b class="promo-pct">GIẢM ĐẾN ${PROMO.max}% BILL</b><span>Đặt bàn ${esc(PROMO.advance)} hoặc đến <b>giờ vàng ${esc(PROMO.golden)}</b></span></div><a class="promo-call" href="tel:${TELN}">📞 Gọi giữ ưu đãi ${esc(CFG.hotline)}</a><small class="promo-n">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Hỗ trợ 24/7.</small></div></aside>`;
 function page(opts, body, { mcta = '', promo = true } = {}) {
   return `<!doctype html>
 <html lang="vi">
@@ -472,7 +476,7 @@ function postCard(p) {
 }
 function barCardSmall(b) {
   const c = cityOf(b.city);
-  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`)}</div><div class="card-b"><span class="meta">${tcBadge(b)}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : (PROMO_ON ? `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%, không cần cọc` : '📞 Gọi tổng đài giữ bàn, không cần cọc')}</p></div></a>`;
+  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`)}</div><div class="card-b"><span class="meta">${tcBadge(b)}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : (PROMO_ON ? `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%` : '📞 Gọi tổng đài giữ bàn')}</p></div></a>`;
 }
 
 /* ---------- 6. Trang thành phố ---------- */
@@ -499,8 +503,8 @@ function landingPage(L) {
   const areas = [...new Set(bars.map(b => b.area))];
   const names = bars.slice(0, 3).map(b => b.name);
   const title = hubTitle(L.name, n);
-  const desc = clip(`${L.name}: ${n} quán ở ${areas.slice(0, 3).join(', ')}. Xem địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''} và đặt bàn không cần cọc qua TopChill.`, 158);
-  const intro = `${n} ${T.label} ở ${c.name} được TopChill tổng hợp, nằm ở ${areas.slice(0, 3).join(', ')}${areas.length > 3 ? ' và các khu khác' : ''}.${lo ? ` Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người.` : ''} Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn, không cần cọc.`;
+  const desc = clip(`${L.name}: ${n} quán ở ${areas.slice(0, 3).join(', ')}. Xem địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''} và đặt bàn qua TopChill.`, 158);
+  const intro = `${n} ${T.label} ở ${c.name} được TopChill tổng hợp, nằm ở ${areas.slice(0, 3).join(', ')}${areas.length > 3 ? ' và các khu khác' : ''}.${lo ? ` Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người.` : ''} Gọi ${CFG.hotline} hoặc để lại số, tổng đài gọi lại xác nhận.`;
   const rowTable = `<div class="tbl"><table><thead><tr><th>Quán</th><th>Khu vực</th><th>Âm nhạc</th><th>Mức chi tham khảo</th></tr></thead><tbody>${bars.map(b => `<tr><td><a href="${href(b.path)}">${esc(b.name)}</a></td><td>${esc(b.area)}</td><td>${esc(b.music || '–')}</td><td>${b.priceKnown !== false && b.price[1] > 0 ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td></tr>`).join('')}</tbody></table></div>`;
   const byArea = areas.map(a => { const xs = bars.filter(b => b.area === a); return `<li><b>${esc(a)}:</b> ${xs.map(b => `<a href="${href(b.path)}">${esc(b.name)}</a>`).join(', ')}</li>`; }).join('');
   const others = Object.values(LAND).filter(x => x.city === L.city && x !== L);
@@ -509,7 +513,7 @@ function landingPage(L) {
   const faq = [
     { q: `${L.name} nào đáng đi?`, a: `${names.join(', ')} là những quán đang nằm đầu danh sách ${L.name} trên TopChill. Bạn chọn theo khu vực và mức chi, rồi gọi ${CFG.hotline} để tổng đài giữ bàn.` },
     ...(lo ? [{ q: `Đi ${T.label} ở ${c.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người cho 2–3 đồ uống. Đây là giá tham khảo, giá thực tế tuỳ đồ uống và ngày đi.` }] : []),
-    { q: `Có cần đặt bàn trước khi đi ${T.label} ở ${c.name} không?`, a: `Nên đặt trước vào tối thứ 6, thứ 7 và dịp lễ. Đặt qua TopChill không cần cọc: bạn gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số, tổng đài gọi lại xác nhận.` },
+    { q: `Có cần đặt bàn trước khi đi ${T.label} ở ${c.name} không?`, a: `Nên đặt trước vào tối thứ 6, thứ 7 và dịp lễ. Đặt qua TopChill: bạn gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số, tổng đài gọi lại xác nhận.` },
     { q: `Nên đi ${T.label} ở ${c.name} vào lúc nào?`, a: `Thời điểm thường được chọn là ${T.best}.` },
   ];
   const body = `
@@ -542,7 +546,7 @@ function landingPage(L) {
     <h3>Lưu ý khi đi</h3>
     <ul>${tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
   </div>
-  <aside class="ctabox"><b>Đặt bàn ${esc(L.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
+  <aside class="ctabox"><b>Đặt bàn ${esc(L.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số điện thoại, tổng đài TopChill gọi lại xác nhận.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
 </div></section>
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về ${esc(L.name)}</h2>${faqHtml(faq)}</div></section>
 <section class="sec"><div class="wrap">
@@ -594,7 +598,7 @@ function needPage(N) {
   const lo = priced.length ? Math.min(...priced.map(b => b.price[0])) : 0, hi = priced.length ? Math.max(...priced.map(b => b.price[1])) : 0;
   const withFacts = bars.filter(b => b.facts);
   const title = hubTitle(N.name, n);
-  const desc = clip(`${N.name}: ${bars.slice(0, 3).map(b => b.name).join(', ')}… So sánh sức chứa, khu VIP, giá bàn, giờ mở cửa. Đặt bàn không cọc.`, 145);
+  const desc = clip(`${N.name}: ${bars.slice(0, 3).map(b => b.name).join(', ')}… So sánh sức chứa, khu VIP, giá bàn, giờ mở cửa. Đặt bàn qua tổng đài TopChill.`, 145);
   const cap = b => b.facts?.capacity ? `~${fmt(b.facts.capacity)} khách` : (GROUP_EST[b.type] ? `${GROUP_EST[b.type][0]}–${GROUP_EST[b.type][1]} người/nhóm*` : '–');
   const vipTxt = b => b.facts?.minSpend ? esc(b.facts.minSpend) : b.facts?.vip ? 'Có khu VIP' : 'Hỏi tổng đài';
   const table = `<div class="tbl"><table><thead><tr><th>Quán</th><th>Khu vực</th><th>Sức chứa</th><th>VIP / giá bàn</th><th>Mức chi tham khảo</th><th>Giờ mở cửa</th></tr></thead><tbody>${bars.map(b => `<tr><td><a href="${href(b.path)}">${esc(b.name)}</a></td><td>${esc(b.area)}</td><td>${cap(b)}</td><td>${vipTxt(b)}</td><td>${b.priceKnown !== false ? `${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td><td>${esc(hoursTxt(b))}</td></tr>`).join('')}</tbody></table></div>
@@ -632,7 +636,7 @@ function needPage(N) {
   <h2>Kinh nghiệm đặt ${esc(N.label.toLowerCase())}</h2>
   <div class="prose"><ul>${N.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
   ${N.key === 'sinh-nhat' ? `<p>Xem thêm <a href="${href('blog/to-chuc-sinh-nhat-o-bar/')}">kinh nghiệm tổ chức sinh nhật ở bar</a>.</p>` : ''}</div>
-  <aside class="ctabox"><b>Giữ bàn ${esc(N.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số, tổng đài TopChill hỏi bàn trống, giá bàn và giữ chỗ giúp bạn, không cần cọc.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
+  <aside class="ctabox"><b>Giữ bàn ${esc(N.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số, tổng đài TopChill hỏi bàn trống, giá bàn và giữ chỗ giúp bạn.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
 </div></section>
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp</h2>${faqHtml(faq)}</div></section>
 <section class="sec"><div class="wrap">
@@ -655,7 +659,7 @@ function areaPage(A) {
   const types = [...new Set(bars.map(b => b.type))];
   const cityTag = A.name.includes(c.name) ? '' : `, ${c.name}`;
   const title = hubTitle(`Bar ${A.name}${cityTag.replace(',', '')}`, n);
-  const desc = clip(`Bar ${A.name}${cityTag}: ${n} quán ${types.slice(0, 3).map(t => t.toLowerCase()).join(', ')}. Địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''}, đặt bàn không cần cọc qua TopChill.`, 158);
+  const desc = clip(`Bar ${A.name}${cityTag}: ${n} quán ${types.slice(0, 3).map(t => t.toLowerCase()).join(', ')}. Địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''}, đặt bàn qua TopChill.`, 158);
   const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`bar ${A.name}, ${c.name}`);
   const early = bars.filter(b => /Rooftop|Cocktail bar|Lounge|Whisky bar|Jazz bar|Garden bar|Beach club/.test(b.type)).slice(0, 2);
   const late = bars.filter(b => /Club|Pub/.test(b.type)).slice(0, 2);
@@ -669,7 +673,7 @@ function areaPage(A) {
   const faq = [
     { q: `Bar ${A.name} nào đáng đi?`, a: `${bars.slice(0, 3).map(b => b.name).join(', ')} là những quán đang ở đầu danh sách bar ${A.name} trên TopChill. Gọi ${CFG.hotline} để tổng đài tư vấn và giữ bàn.` },
     ...(lo ? [{ q: `Đi bar ở ${A.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người cho 2–3 đồ uống, tuỳ quán và đồ uống bạn chọn.` }] : []),
-    { q: `Có cần đặt bàn trước khi đi bar ở ${A.name} không?`, a: `Nên đặt trước vào tối thứ 6, thứ 7 và dịp lễ. Đặt qua TopChill không cần cọc: gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số, tổng đài gọi lại xác nhận.` },
+    { q: `Có cần đặt bàn trước khi đi bar ở ${A.name} không?`, a: `Nên đặt trước vào tối thứ 6, thứ 7 và dịp lễ. Đặt qua TopChill: gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số, tổng đài gọi lại xác nhận.` },
   ];
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
@@ -695,7 +699,7 @@ ${evs.length ? `<section class="sec"><div class="wrap narrow"><h2>Sự kiện s�
     <h3>Lưu ý khi đi</h3>
     <ul>${[COMMON_TIPS[0], COMMON_TIPS[1], 'Các quán trong khu khá gần nhau, nên đi bộ hoặc gọi xe thay vì tự lái.', COMMON_TIPS[3], COMMON_TIPS[4]].map(x => `<li>${esc(x)}</li>`).join('')}</ul>
   </div>
-  <aside class="ctabox"><b>Đặt bàn bar ${esc(A.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
+  <aside class="ctabox"><b>Đặt bàn bar ${esc(A.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số điện thoại, tổng đài TopChill gọi lại xác nhận.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
 </div></section>
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về bar ${esc(A.name)}</h2>${faqHtml(faq)}</div></section>
 <section class="sec"><div class="wrap">
@@ -756,7 +760,7 @@ function ghepPage() {
   <header class="post-head gb-head">
     <span class="eyebrow">Mới · Ghép bàn online</span>
     <h1>Ghép bàn đi bar: bàn nam tìm nữ, bàn nữ tìm nam</h1>
-    <p class="lead">Đi ít người mà muốn bàn vui hơn? Đăng bàn của bạn, người khác bấm <b>Xin vào bàn</b>, bạn <b>tự duyệt</b>. Bàn đủ người, tổng đài TopChill gọi chốt và giữ bàn, không cần cọc. Số điện thoại không hiện công khai.</p>
+    <p class="lead">Đi ít người mà muốn bàn vui hơn? Đăng bàn của bạn, người khác bấm <b>Xin vào bàn</b>, bạn <b>tự duyệt</b>. Bàn đủ người, tổng đài TopChill gọi chốt và giữ bàn. Số điện thoại không hiện công khai.</p>
     <div class="gb-cta"><a class="btn btn-gold btn-lg" href="#dang-tin">✍️ Đăng bàn của bạn</a><a class="gb-call" href="tel:${TELN}">📞 Gọi ${esc(CFG.hotline)}</a></div>
   </header>
 </div>
@@ -788,14 +792,14 @@ function ghepPage() {
   </form>
   <div class="prose" style="margin-top:22px">
     <h2>Ghép bàn trên TopChill hoạt động thế nào?</h2>
-    <ol><li><b>Đăng yêu cầu:</b> chọn thành phố, quán, giờ đến, bàn bạn có bao nhiêu nam, nữ và cần ghép thêm ai.</li><li><b>${LIVE ? 'Hiện ngay:' : 'Tổng đài duyệt:'}</b> ${LIVE ? 'tin lên bảng ngay với mã ghép bàn, tự ẩn sau 12 tiếng hoặc khi qua ngày.' : 'gọi lại xác nhận, sau đó tin hiện trên bảng với mã ghép bàn.'}</li><li><b>Xin vào bàn:</b> người khác bấm "Xin vào bàn", chọn nhóm mấy nam mấy nữ.</li><li><b>Chủ bàn duyệt:</b> bạn bấm Duyệt hoặc Từ chối ngay trên thẻ bàn (dùng đúng máy đã đăng). Bàn đủ người tự hiện ở mục "Bàn đã ghép thành công".</li><li><b>Hẹn nhau:</b> sau khi duyệt, hai bên thấy số điện thoại của nhau và chat riêng trong thẻ bàn để hẹn giờ, chỗ gặp. Tổng đài giữ bàn, không cần cọc.</li></ol>
+    <ol><li><b>Đăng yêu cầu:</b> chọn thành phố, quán, giờ đến, bàn bạn có bao nhiêu nam, nữ và cần ghép thêm ai.</li><li><b>${LIVE ? 'Hiện ngay:' : 'Tổng đài duyệt:'}</b> ${LIVE ? 'tin lên bảng ngay với mã ghép bàn, tự ẩn sau 12 tiếng hoặc khi qua ngày.' : 'gọi lại xác nhận, sau đó tin hiện trên bảng với mã ghép bàn.'}</li><li><b>Xin vào bàn:</b> người khác bấm "Xin vào bàn", chọn nhóm mấy nam mấy nữ.</li><li><b>Chủ bàn duyệt:</b> bạn bấm Duyệt hoặc Từ chối ngay trên thẻ bàn (dùng đúng máy đã đăng). Bàn đủ người tự hiện ở mục "Bàn đã ghép thành công".</li><li><b>Hẹn nhau:</b> sau khi duyệt, hai bên thấy số điện thoại của nhau và chat riêng trong thẻ bàn để hẹn giờ, chỗ gặp. Tổng đài gọi lại xác nhận bàn.</li></ol>
     <h2>Quy định an toàn</h2>
     <ul><li>Chỉ dành cho người từ 18 tuổi, quán có thể kiểm tra CCCD.</li><li>Số điện thoại và tin nhắn trong bàn được mã hoá, chỉ người trong bàn và tổng đài TopChill đọc được. Không đăng số điện thoại, link, mạng xã hội trong ghi chú công khai.</li><li>Nghiêm cấm môi giới, mua bán dâm, gạ gẫm, quấy rối. TopChill xoá tin và chặn số vi phạm.</li><li>Gặp mặt ở nơi công cộng, tự giữ đồ uống của mình, về bằng taxi hoặc xe công nghệ.</li><li>Gặp sự cố, gọi ngay tổng đài ${esc(CFG.hotline)}.</li></ul>
   </div>
 </div></section>
 <script>window.GB_CFG=${JSON.stringify(cfg).replace(/</g, '\\u003c')};</script><script src="${href('assets/ghep.js')}?v=${STAMP}" defer></script>`;
   const ld = [breadcrumbLd(crumbs)];
-  write('ghep-ban/index.html', page({ title: 'Ghép bàn đi bar: bàn nam tìm nữ, bàn nữ tìm nam | TopChill', desc: 'Ghép bàn đi bar, club online: bàn nam cần thêm nữ, bàn nữ cần thêm nam. Xin vào bàn, chủ bàn tự duyệt, tổng đài TopChill giữ bàn, không cần cọc.', pathRel: 'ghep-ban/', ld, active: 'ghep-ban/' }, body, { mcta: mctaBar('Đăng bàn ghép', '#dang-tin') }));
+  write('ghep-ban/index.html', page({ title: 'Ghép bàn đi bar: bàn nam tìm nữ, bàn nữ tìm nam | TopChill', desc: 'Ghép bàn đi bar, club online: bàn nam cần thêm nữ, bàn nữ cần thêm nam. Xin vào bàn, chủ bàn tự duyệt, tổng đài TopChill gọi chốt bàn.', pathRel: 'ghep-ban/', ld, active: 'ghep-ban/' }, body, { mcta: mctaBar('Đăng bàn ghép', '#dang-tin') }));
 }
 
 /* ================= KARAOKE / KTV (tách riêng khỏi bar) ================= */
@@ -839,7 +843,7 @@ function ktvListPage() {
 <div class="kv-hero"><div class="wrap">${crumbsHtml(crumbs)}
   <div class="kv-switch"><a href="${href('bar-ha-noi/')}">🍸 Đi Bar</a><a class="on" href="${href('karaoke-ha-noi/')}" aria-current="page">🎤 Hát Karaoke</a></div>
   <h1>Karaoke Hà Nội <span>– đặt phòng KTV nhanh</span></h1>
-  <p class="lead">${KTV.length} quán karaoke, KTV ở Hà Nội từ phòng VIP sang trọng đến quán bình dân cho nhóm bạn. Gọi tổng đài giữ phòng, không cần cọc.</p>
+  <p class="lead">${KTV.length} quán karaoke, KTV ở Hà Nội từ phòng VIP sang trọng đến quán bình dân cho nhóm bạn. Gọi tổng đài giữ phòng.</p>
   <div class="kv-cta"><a class="kv-call big" href="tel:${TELN}">📞 Gọi giữ phòng ${esc(CFG.hotline)}</a></div>
 </div></div>
 <section class="sec"><div class="wrap">
@@ -858,7 +862,7 @@ function ktvListPage() {
 function on(box,b){[].forEach.call(box.children,function(x){x.classList.toggle('on',x===b)})}
 document.getElementById('kvSeg').onclick=function(e){var b=e.target.closest('button');if(!b)return;s=b.dataset.s;on(this,b);f()};
 document.getElementById('kvArea').onclick=function(e){var b=e.target.closest('button');if(!b)return;a=b.dataset.a;on(this,b);f()}})();</script>`;
-  write('karaoke-ha-noi/index.html', page({ title: hubTitle('Karaoke Hà Nội', KTV.length, 'đặt phòng'), desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng karaoke', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
+  write('karaoke-ha-noi/index.html', page({ title: hubTitle('Karaoke Hà Nội', KTV.length, 'đặt phòng'), desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng qua tổng đài.', pathRel: 'karaoke-ha-noi/', ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng karaoke', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
 }
 function ktvPage(k) {
   const crumbs = [['Trang chủ', ''], ['Karaoke Hà Nội', 'karaoke-ha-noi/'], [k.name, k.path]];
@@ -896,7 +900,7 @@ f.onsubmit=function(e){e.preventDefault();if(f.botcheck.checked)return;var ph=f.
 m.textContent='Đang gửi…';m.className='gb-msg';var d=f.date.value.split('-').reverse().join('/');try{window.TCLive&&TCLive.book({kind:'Đặt phòng karaoke',bar:${JSON.stringify(k.name)},date:d,time:f.time.value,guests:f.n.value,table:f.room.value,phone:ph})}catch(e){}
 fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:${JSON.stringify(CFG.web3formsKey || '')},subject:'Đặt phòng karaoke: '+${JSON.stringify(k.name)}+' · '+f.time.value+' '+d+' · '+f.n.value+' người · '+ph,from_name:'TopChill karaoke','Quán':${JSON.stringify(k.name + ' – ' + k.addr + ', ' + k.area)},'Ngày':d,'Giờ':f.time.value,'Số người':f.n.value,'Loại phòng':f.room.value,'SĐT':ph})}).then(function(r){return r.json()}).then(function(j){if(j.success===false)throw 0;m.innerHTML='✅ Đã gửi! Tổng đài sẽ gọi lại xác nhận phòng trong vài phút.';m.className='gb-msg ok';try{window.tcConv&&tcConv('form');gtag('event','generate_lead',{method:'karaoke'})}catch(e){}})
 .catch(function(){m.innerHTML='Chưa gửi được. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để giữ phòng.';m.className='gb-msg bad'})}})();</script>`;
-  write(k.path + 'index.html', page({ title: venueTitle(k.name, k.addr, k.area, k.price && k.price.length === 2 ? 'Giá phòng & Đặt phòng' : 'Địa chỉ & Đặt phòng'), desc: clip(`${k.name} ở ${k.addr}, ${k.area}, Hà Nội. ${k.segment ? `${k.segment}, ` : ''}${ktvPrice(k)}. Xem giờ mở cửa và đặt phòng karaoke không cần cọc qua TopChill.`, 160), pathRel: k.path, ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#dat-phong', 'Gọi giữ phòng'), promo: false }));
+  write(k.path + 'index.html', page({ title: venueTitle(k.name, k.addr, k.area, k.price && k.price.length === 2 ? 'Giá phòng & Đặt phòng' : 'Địa chỉ & Đặt phòng'), desc: clip(`${k.name} ở ${k.addr}, ${k.area}, Hà Nội. ${k.segment ? `${k.segment}, ` : ''}${ktvPrice(k)}. Xem giờ mở cửa và đặt phòng karaoke qua TopChill.`, 160), pathRel: k.path, ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#dat-phong', 'Gọi giữ phòng'), promo: false }));
 }
 
 /* Sơ đồ web dạng HTML: mọi trang bar, karaoke, bài viết đều có liên kết nội bộ từ một trang được thu thập thường xuyên. */
@@ -923,14 +927,14 @@ function eventsPage() {
   <header class="post-head">
     <span class="eyebrow">Cập nhật ${fmtDate(TODAY)}</span>
     <h1>Sự kiện bar, club &amp; lịch DJ sắp tới</h1>
-    <p class="lead">Lịch sự kiện, đêm nhạc và DJ tại các bar, club trên TopChill. Thông tin được tổng đài xác nhận với quán, sự kiện đã qua tự ẩn. Gọi ${esc(CFG.hotline)} để giữ bàn, không cần cọc.</p>
+    <p class="lead">Lịch sự kiện, đêm nhạc và DJ tại các bar, club trên TopChill. Thông tin được tổng đài xác nhận với quán, sự kiện đã qua tự ẩn. Gọi ${esc(CFG.hotline)} để giữ bàn.</p>
   </header>
   ${byCity.length ? `<div class="citylinks" style="margin-bottom:18px">${byCity.map(x => `<a href="#tp-${x.c.id}">${esc(x.c.name)} <small>${x.evs.length}</small></a>`).join('')}</div>` + byCity.map(x => `<section id="tp-${x.c.id}" style="margin-top:28px"><h2>Sự kiện ở ${esc(x.c.name)}</h2>${eventList(x.evs)}</section>`).join('')
     : `<div class="prose"><p>TopChill đang cập nhật lịch sự kiện tuần này. Bạn muốn biết tối nay quán nào có DJ hay nhạc sống, gọi <a href="tel:${CFG.hotline.replace(/\s/g, '')}">${esc(CFG.hotline)}</a> để tổng đài tư vấn.</p><p>Xem trước các quán: <a href="${href('club-ha-noi/')}">club Hà Nội</a>, <a href="${href('blog/top-bar-ha-noi/')}">top bar Hà Nội</a>, <a href="${href('bar-sai-gon/')}">bar Sài Gòn</a>.</p></div>`}
   <aside class="ctabox"><b>Chủ bar muốn đăng sự kiện?</b><p>Gửi lịch DJ, đêm nhạc, khuyến mãi theo dịp cho tổng đài ${esc(CFG.hotline)}, TopChill đăng miễn phí.</p><a class="btn btn-gold" href="${href('chu-bar/')}">Dành cho chủ bar</a></aside>
 </div>`;
   const ld = [breadcrumbLd(crumbs), ...EVENTS.map(eventLd)];
-  write('su-kien/index.html', page({ title: 'Sự kiện bar, club & lịch DJ sắp tới | TopChill', desc: 'Lịch sự kiện, đêm nhạc, DJ tại bar, club Hà Nội, Sài Gòn, Đà Nẵng và các thành phố. Xem lịch và giữ bàn không cần cọc qua TopChill.', pathRel: 'su-kien/', ld, noindex: !EVENTS.length }, body));
+  write('su-kien/index.html', page({ title: 'Sự kiện bar, club & lịch DJ sắp tới | TopChill', desc: 'Lịch sự kiện, đêm nhạc, DJ tại bar, club Hà Nội, Sài Gòn, Đà Nẵng và các thành phố. Xem lịch và giữ bàn qua TopChill.', pathRel: 'su-kien/', ld, noindex: !EVENTS.length }, body));
   return !EVENTS.length;
 }
 
@@ -954,18 +958,18 @@ function flashBlock(c, bars) {
   const cards = top.map((b, i) => `<article class="fs-card"><a class="fs-ph" href="${href(b.path)}">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`, { ratio: [16, 10] })}<span class="fs-no">#${i + 1}</span><span class="fs-off">${P(b) && b.deal ? `<small>GIẢM</small>${b.deal + (b.gpct || 0)}%` : `<small>GIẢM ĐẾN</small>${PROMO.max}%`}</span>${PROMO_ON ? `<span class="fs-gv">⚡ Giờ vàng ${esc(PROMO.golden)}</span>` : ''}</a>
   <div class="fs-b"><h3><a href="${href(b.path)}">${esc(b.name)}</a></h3><div class="fs-ad">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area].filter(Boolean).join(', '))}</div>
   <a class="fs-call" href="tel:${TELN}">📞 GỌI GIỮ ƯU ĐÃI</a><a class="fs-bk" href="${bookHref(b)}">hoặc đặt bàn online</a></div></article>`).join('');
-  return `<section class="flash" aria-label="Flash sale bar ${esc(c.name)}"><div class="wrap">
-  <div class="fs-head"><span class="fs-bolt" aria-hidden="true">⚡</span><div class="fs-ttl"><h2>FLASH SALE BAR ${esc(c.name.toUpperCase())}</h2>${PROMO_ON ? `<p>Top 5 tối nay · giảm đến <b>${PROMO.max}% bill</b> khi đặt ${esc(PROMO.advance)} hoặc giờ vàng ${esc(PROMO.golden)}</p>` : '<p>Ưu đãi riêng đã xác nhận với bar</p>'}</div>
+  return `<section class="flash" aria-label="${PROMO_ON ? 'Flash sale' : 'Top'} bar ${esc(c.name)}"><div class="wrap">
+  <div class="fs-head"><span class="fs-bolt" aria-hidden="true">⚡</span><div class="fs-ttl"><h2>${PROMO_ON ? 'FLASH SALE' : 'TOP'} BAR ${esc(c.name.toUpperCase())}</h2>${PROMO_ON ? `<p>Top 5 tối nay · giảm đến <b>${PROMO.max}% bill</b> khi đặt ${esc(PROMO.advance)} hoặc giờ vàng ${esc(PROMO.golden)}</p>` : '<p>Ưu đãi riêng đã xác nhận với bar</p>'}</div>
   ${PROMO_ON ? `<div class="fs-cd" data-fscd><small><span data-fslbl>Giờ vàng bắt đầu sau</span></small><div class="fs-clock" data-fsclk><i>00</i><i>00</i><i>00</i></div></div>` : ''}</div>
   <div class="fs-row">${cards}</div>
-  ${PROMO_ON ? `<p class="fs-note">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</p>` : ''}
+  ${PROMO_ON ? `<p class="fs-note">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Hỗ trợ 24/7.</p>` : ''}
 </div></section>${PROMO_ON ? FS_JS : ''}`;
 }
 function cityPage(c) {
   const bars = ranked(BARS.filter(b => b.city === c.id));
   const S = c.seo;
   const title = bars.length ? hubTitle(`Bar ${c.name}`, bars.length) : `Bar ${c.name}: bar, lounge, club, đặt bàn`;
-  const desc = S.description || `Danh sách bar ${c.name} nổi bật: rooftop, lounge, club. Xem giá, giờ mở cửa, giá tham khảo và đặt bàn không cần cọc qua TopChill.`;
+  const desc = S.description || `Danh sách bar ${c.name} nổi bật: rooftop, lounge, club. Xem giá, giờ mở cửa, giá tham khảo và đặt bàn qua TopChill.`;
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path]];
   const faq = cityFaq(c, bars);
   const related = POSTS.filter(p => p.city === c.id || p.tags.some(t => slugify(t).includes(slugify(c.name)))).concat(POSTS).filter((p, i, a) => a.indexOf(p) === i).slice(0, 3);
@@ -1035,7 +1039,7 @@ function barPage(b) {
       <div class="perk"><b class="v">-${b.deal}%</b><div><b>Giảm thẳng vào bill</b><small>Quét mã QR tại quầy khi thanh toán.</small></div></div>
       ${b.gpct ? `<div class="perk n"><b class="v">-${b.gpct}%</b><div><b>Giờ vàng ${b.gLabel}</b><small>Đến trong khung này, giảm thêm, cộng dồn.</small></div></div>` : ''}
       ${b.bonus ? `<div class="perk"><b class="v">🎁</b><div><b>${esc(b.bonus)}</b><small>${esc(b.bonusNote || 'Tặng tại bàn theo điều kiện của bar.')}${b.promoUntil ? ' · Hạn đến ' + fmtDate(b.promoUntil) : ''}</small></div></div>` : ''}
-      <div class="perk"><b class="v">-10%</b><div><b>Giảm thêm theo hạng thành viên</b><small>Silver 5%, Vàng 8%, Platinum 10% bill. Newbie: hỗ trợ 24/7, không cần cọc.</small></div></div>
+      ${PROMO_ON ? '<div class="perk"><b class="v">-10%</b><div><b>Giảm thêm theo hạng thành viên</b><small>Silver 5%, Vàng 8%, Platinum 10% bill. Newbie: hỗ trợ 24/7.</small></div></div>' : ''}
     </div>` : `<h2>Đặt bàn qua TopChill</h2>
     <div class="perkbox"><div class="perk"><b class="v">📞</b><div><b>Tổng đài giữ bàn giúp bạn</b><small>${PROMO_ON ? `Giảm đến ${PROMO.max}% bill khi đặt ${esc(PROMO.advance)} hoặc đến giờ vàng ${esc(PROMO.golden)}, mức giảm tuỳ bar. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để tổng đài báo ưu đãi và giữ bàn.` : `Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để tổng đài kiểm tra bàn trống và giữ bàn cho bạn.`}</small></div></div></div>`;
   const heroImageMeta = imageSeo(b, 0, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`);
@@ -1112,7 +1116,7 @@ function postPage(p, idx) {
   <div class="cover">${img([p.cover, POOL.cocktail[0]], 1400, p.coverAlt, { eager: true, ratio: [16, 8] })}</div>
   <div class="post-grid">
     <div class="prose">${p.html}
-      <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>${PROMO_ON ? 'Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, đặt bàn không cần cọc, hạng thành viên giảm đến 10% bill.' : `Giữ bàn qua tổng đài 24/7, không cần cọc. Gọi ${esc(CFG.hotline)} hoặc để lại số, tổng đài gọi lại xác nhận.`}</p><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></aside>
+      <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>${PROMO_ON ? 'Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, hạng thành viên giảm đến 10% bill.' : `Giữ bàn qua tổng đài 24/7. Gọi ${esc(CFG.hotline)} hoặc để lại số, tổng đài gọi lại xác nhận.`}</p><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></aside>
       ${p.tags.length ? `<div class="tags">${p.tags.map(t => `<a href="${href('blog/')}#${slugify(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
       <div class="share">Chia sẻ:
         <a class="btn btn-ghost" href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener">Facebook</a>
@@ -1142,7 +1146,7 @@ function blogIndex() {
   <header class="post-head narrow">
     <span class="eyebrow">Cẩm nang đi bar</span>
     <h1>Cẩm nang đi bar: kinh nghiệm, bảng giá, review bar</h1>
-    <p class="lead">Kinh nghiệm đi bar lần đầu, bảng giá đặt bàn, gợi ý bar Hà Nội, Sài Gòn, Đà Nẵng và cách đặt bàn không cần cọc.</p>
+    <p class="lead">Kinh nghiệm đi bar lần đầu, bảng giá đặt bàn, gợi ý bar Hà Nội, Sài Gòn, Đà Nẵng và cách đặt bàn qua tổng đài.</p>
   </header>
   ${tags.length ? `<div class="tags" style="margin-bottom:20px">${tags.map(t => `<a id="${slugify(t)}" href="#${slugify(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
   <div class="cards">${POSTS.length ? POSTS.map(postCard).join('') : '<p class="muted">Bài viết đang được cập nhật với thông tin bar thật. Quay lại sau nhé.</p>'}</div>
@@ -1150,7 +1154,7 @@ function blogIndex() {
 <section class="sec"><div class="wrap"><h2>Tìm bar theo thành phố</h2><div class="citylinks">${CITIES.filter(x => BARS.some(b => b.city === x.id)).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)}</a>`).join('')}</div></div></section>`;
   const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'Blog', name: 'Cẩm nang đi bar TopChill', url: url('blog/'), publisher: ORG,
     blogPost: POSTS.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: url(p.path), datePublished: p.date })) }];
-  write('blog/index.html', page({ title: 'Cẩm nang đi bar: kinh nghiệm, bảng giá, review bar | TopChill', desc: 'Kinh nghiệm đi bar lần đầu, giá đặt bàn bar, top bar Hà Nội, Sài Gòn, Đà Nẵng, kinh nghiệm chọn bar và cách đặt bàn không cần cọc.', pathRel: 'blog/', ld, active: 'blog/' }, body));
+  write('blog/index.html', page({ title: 'Cẩm nang đi bar: kinh nghiệm, bảng giá, review bar | TopChill', desc: 'Kinh nghiệm đi bar lần đầu, giá đặt bàn bar, top bar Hà Nội, Sài Gòn, Đà Nẵng, kinh nghiệm chọn bar và cách đặt bàn qua tổng đài.', pathRel: 'blog/', ld, active: 'blog/' }, body));
 }
 
 /* ---------- 9b. Giới thiệu ---------- */
@@ -1190,7 +1194,7 @@ function aboutPage() {
   <header class="post-head">
     <span class="eyebrow">Về chúng tôi</span>
     <h1>TopChill – đặt bàn bar, club, lounge khắp Việt Nam</h1>
-    <p class="lead">TopChill giúp bạn tìm đúng chỗ đi chơi tối nay và giữ bàn chỉ bằng một cuộc gọi. Không cần cọc, không mất phí, có người thật hỗ trợ 24/7.</p>
+    <p class="lead">TopChill giúp bạn tìm đúng chỗ đi chơi tối nay và giữ bàn chỉ bằng một cuộc gọi. Không mất phí, có người thật hỗ trợ 24/7.</p>
   </header>
   <div class="prose">
     <p><img src="${href('logo-topchill.jpg')}" alt="Logo TopChill" width="220" height="220" style="position:static;border-radius:24px"></p>
@@ -1211,7 +1215,7 @@ function aboutPage() {
       <li><b>Uống có trách nhiệm:</b> khuyến khích khách không lái xe sau khi uống rượu bia; TopChill không phục vụ người dưới 18 tuổi.</li>
     </ul>
     <h2 id="hang-thanh-vien">Ưu đãi thành viên</h2>
-    <p>Đăng ký miễn phí là hạng <b>Newbie</b>: hỗ trợ 24/7, đặt bàn không cần cọc. Chi tiêu qua TopChill từ 20 triệu lên <b>Silver</b> giảm 5% bill, từ 80 triệu lên <b>Vàng</b> giảm 8% kèm rượu quà sinh nhật, từ 150 triệu lên <b>Platinum</b> giảm 10%, tích điểm hàng tháng và các chương trình tặng rượu tại bar đối tác.</p>
+    <p>Đăng ký miễn phí là hạng <b>Newbie</b>: hỗ trợ 24/7. ${PROMO_ON ? 'Chi tiêu qua TopChill từ 20 triệu lên <b>Silver</b> giảm 5% bill, từ 80 triệu lên <b>Vàng</b> giảm 8% kèm rượu quà sinh nhật, từ 150 triệu lên <b>Platinum</b> giảm 10%, tích điểm hàng tháng và các chương trình tặng rượu tại bar đối tác.' : 'Chi tiêu qua TopChill từ 20 triệu lên <b>Silver</b>, từ 80 triệu lên <b>Vàng</b>, từ 150 triệu lên <b>Platinum</b>. Quyền lợi từng hạng, tổng đài báo cụ thể khi bạn gọi.'}</p>
     <h2 id="chu-bar">Dành cho chủ bar</h2>
     <p>Chủ bar muốn cập nhật thông tin, ảnh, khuyến mãi hoặc trở thành đối tác, vui lòng liên hệ hotline hoặc xem trang <a href="${href('chu-bar/')}">Dành cho chủ bar</a>. Nếu bạn là chủ ảnh hoặc chủ quán và muốn sửa, gỡ nội dung, chúng tôi xử lý trong 24 giờ.</p>
     <h2 id="lien-he">Liên hệ</h2>
@@ -1221,12 +1225,12 @@ function aboutPage() {
       ${CFG.telegram ? `<li>Telegram: <a href="https://t.me/${CFG.telegram}" target="_blank" rel="noopener">${esc(CFG.telegram)}</a></li>` : ''}
       <li>Website: <a href="${SITE}/">topchill.vn</a></li>
     </ul>
-    <aside class="ctabox"><b>Tối nay đi đâu?</b><p>Xem ${BARS.length} bar, club, lounge và giữ bàn miễn phí, không cần cọc.</p><a class="btn btn-gold" href="${href('kham-pha/')}">Khám phá bar</a></aside>
+    <aside class="ctabox"><b>Tối nay đi đâu?</b><p>Xem ${BARS.length} bar, club, lounge và giữ bàn miễn phí qua tổng đài.</p><a class="btn btn-gold" href="${href('kham-pha/')}">Khám phá bar</a></aside>
   </div>
 </div>`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Giới thiệu TopChill', url: url('gioi-thieu/'), mainEntity: { '@id': SITE + '/#org' }, inLanguage: 'vi-VN' },
     { '@context': 'https://schema.org', ...ORG, contactPoint: { '@type': 'ContactPoint', telephone: CFG.hotline, contactType: 'customer service', areaServed: 'VN', availableLanguage: 'Vietnamese', hoursAvailable: 'Mo-Su 00:00-23:59' } }, breadcrumbLd(crumbs)];
-  write('gioi-thieu/index.html', page({ title: 'Giới thiệu TopChill – nền tảng đặt bàn bar, club không cần cọc', desc: `TopChill giúp bạn tìm và đặt bàn ${BARS.length} bar, club, lounge tại ${nCity} thành phố. Miễn phí, không cần cọc, tổng đài ${CFG.hotline} hỗ trợ 24/7.`, pathRel: 'gioi-thieu/', image: '/logo-topchill.jpg', ld }, body));
+  write('gioi-thieu/index.html', page({ title: 'Giới thiệu TopChill – nền tảng đặt bàn bar, club, lounge', desc: `TopChill giúp bạn tìm và đặt bàn ${BARS.length} bar, club, lounge tại ${nCity} thành phố. Miễn phí, tổng đài ${CFG.hotline} hỗ trợ 24/7.`, pathRel: 'gioi-thieu/', image: '/logo-topchill.jpg', ld }, body));
 }
 
 /* ---------- 9. Huy hiệu đối tác (backlink) ---------- */
@@ -1265,7 +1269,7 @@ document.getElementById('bcopy').onclick=function(){var m=document.getElementByI
 function editorPage() {
   const tpl0 = fs.readFileSync(path.join(ROOT, 'src/editor.html'), 'utf8');
   /* Mẫu khung CTA trong khu viết bài: câu giờ vàng chỉ giữ khi promo.confirmed */
-  const tpl = PROMO_ON ? tpl0 : tpl0.split('Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%.').join('Gọi tổng đài giữ bàn 24/7, không cần cọc.');
+  const tpl = PROMO_ON ? tpl0 : tpl0.split('Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%.').join('Gọi tổng đài giữ bàn 24/7.');
   const data = { repo: CFG.repo, branch: CFG.branch, site: SITE, base: BASE,
     posts: POSTS.map(p => ({ slug: p.slug, title: p.title, file: p.file, keyword: p.keyword, updated: p.updated })),
     bars: BARS.map(b => ({ slug: b.slug, name: b.name, city: cityOf(b.city).name, path: b.path })),
@@ -1313,7 +1317,7 @@ function homePage() {
   </div></section>` : '') + `
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Đặt bàn bar toàn quốc</div><h2>Bar Hà Nội, Sài Gòn và 12 thành phố</h2></div></div>
-    <p class="muted" style="max-width:75ch;margin-bottom:16px">TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam. Bạn xem danh sách bar theo thành phố, địa chỉ, giá tham khảo, giờ mở cửa, rồi gọi, nhắn Zalo hoặc để lại số để tổng đài giữ bàn, không cần cọc. Thành viên được giảm đến 10% bill tại bar đối tác theo hạng.</p>
+    <p class="muted" style="max-width:75ch;margin-bottom:16px">TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam. Bạn xem danh sách bar theo thành phố, địa chỉ, giá tham khảo, giờ mở cửa, rồi gọi, nhắn Zalo hoặc để lại số để tổng đài gọi lại xác nhận bàn.${PROMO_ON ? ' Thành viên được giảm đến 10% bill tại bar đối tác theo hạng.' : ''}</p>
     <div class="rail" style="flex-wrap:wrap">${citiesWithBars.map(c => `<a class="chip" href="${href(c.path)}">Bar ${esc(c.name)} <small>${c.n}</small></a>`).join('')}</div>
     <h3 style="margin:22px 0 10px;font-size:17px">Theo khu vực</h3>
     <div class="rail" style="flex-wrap:wrap">${AREAS.slice().sort((x, y) => y.bars.length - x.bars.length).map(x => `<a class="chip" href="${href(x.path)}">Bar ${esc(x.name)} <small>${x.bars.length}</small></a>`).join('')}</div>
@@ -1322,8 +1326,8 @@ function homePage() {
   </div></section>`;
   body = body.replace('<!--SEO_HOME-->', seoBlock);
   const i = body.indexOf('</style>') + 8;
-  const title = 'TopChill – Đặt bàn bar, club, lounge toàn quốc, không cần cọc';
-  const desc = `${BARS.length} bar, club, lounge tại 12 thành phố, ảnh thật, giá tham khảo. Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn 24/7, không cần cọc.`;
+  const title = 'TopChill – Đặt bàn bar, club, lounge toàn quốc qua tổng đài';
+  const desc = `${BARS.length} bar, club, lounge tại 12 thành phố, ảnh thật, giá tham khảo. Gọi ${CFG.hotline} hoặc để lại số, tổng đài gọi lại xác nhận.`;
   const ld = [
     { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + '/#website', name: CFG.siteName, alternateName: 'TopChill.vn', url: SITE + '/', inLanguage: 'vi-VN', publisher: { '@id': SITE + '/#org' } },
     { '@context': 'https://schema.org', ...ORG, contactPoint: { '@type': 'ContactPoint', telephone: CFG.hotline, contactType: 'customer service', areaServed: 'VN', availableLanguage: 'Vietnamese' } },
@@ -1360,8 +1364,8 @@ ${CHAT_TAGS()}
   }
 }
 const APP_ROUTES = [
-  ['kham-pha/', 'Khám phá bar, club, lounge 12 thành phố – TopChill', 'Lọc bar theo thành phố, loại hình, xem ảnh thật, giá tham khảo và đặt bàn không cần cọc qua tổng đài TopChill 24/7.'],
-  ['thanh-vien/', 'Hạng thành viên TopChill – ưu đãi đến 15% bill', 'Newbie hỗ trợ 24/7, không cần cọc. Silver giảm 5%, Vàng giảm 8% + rượu sinh nhật, Platinum giảm 10% bill tại bar đối tác.'],
+  ['kham-pha/', 'Khám phá bar, club, lounge 12 thành phố – TopChill', 'Lọc bar theo thành phố, loại hình, xem ảnh thật, giá tham khảo và đặt bàn qua tổng đài TopChill 24/7.'],
+  ['thanh-vien/', PROMO_ON ? 'Hạng thành viên TopChill – ưu đãi đến 15% bill' : 'Hạng thành viên TopChill – Newbie, Silver, Vàng, Platinum', PROMO_ON ? 'Newbie hỗ trợ 24/7. Silver giảm 5%, Vàng giảm 8% + rượu sinh nhật, Platinum giảm 10% bill tại bar đối tác.' : 'Hạng thành viên TopChill xét theo tổng chi tiêu khi đặt bàn qua TopChill: Newbie, Silver, Vàng, Platinum. Tổng đài báo quyền lợi từng hạng khi bạn gọi.'],
   ['hoi-nhom/', 'Hội nhóm đi bar – TopChill', 'Rủ bạn đi bar, chia sẻ kinh nghiệm và hỏi đáp về bar, club, lounge cùng cộng đồng TopChill.'],
   ['chu-bar/', 'Dành cho chủ bar – đưa bar lên TopChill', 'Đăng bar lên TopChill, cập nhật ảnh, khuyến mãi và nhận khách đặt bàn qua tổng đài 24/7.'],
 ];
@@ -1376,8 +1380,8 @@ function misc(pages) {
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`);
   // llms.txt: bản tóm tắt cho ChatGPT, Gemini, Perplexity, Claude đọc và trích dẫn
   if (INDEX) {
-    const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}, không cần đặt cọc. Mỗi trang quán có địa chỉ, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp.`, '',
-      `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn không cọc, tổng đài gọi lại xác nhận', ...(PROMO_ON ? [`- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`] : []), ''];
+    const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}: gọi hoặc để lại số, tổng đài gọi lại xác nhận. Mỗi trang quán có địa chỉ, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp.`, '',
+      `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn: gọi hoặc để lại số, tổng đài gọi lại xác nhận', ...(PROMO_ON ? [`- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`] : []), ''];
     for (const c of CITIES) {
       const list = ranked(BARS.filter(b => b.city === c.id)).slice(0, 25); if (!list.length) continue;
       L.push(`## Bar ${c.name}`, '', `- [Tất cả bar ${c.name}](${url(c.path)})`);
@@ -1390,7 +1394,7 @@ function misc(pages) {
     L.push('', '## Khác', '', `- [Ghép bàn đi bar](${url('ghep-ban/')})`, `- [Sơ đồ web](${url('so-do-web/')})`, `- [Giới thiệu](${url('gioi-thieu/')})`, '');
     write('llms.txt', L.join('\n'));
   }
-  const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'Google-Extended', 'PerplexityBot', 'ClaudeBot', 'Claude-SearchBot', 'Applebot-Extended', 'Bingbot'];
+  const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'Google-Extended', 'PerplexityBot', 'Perplexity-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'Applebot-Extended', 'Bingbot'];
   const DIS = `Disallow: ${BASE}viet-bai/\nDisallow: ${BASE}quan-ly/\nDisallow: ${BASE}src/\nDisallow: ${BASE}content/\nDisallow: ${BASE}*?dat=\nDisallow: ${BASE}*?tp=\n`;
   write('robots.txt', INDEX
     ? `${AI_BOTS.map(b => `User-agent: ${b}`).join('\n')}\nAllow: /\n${DIS}\nUser-agent: *\nAllow: /\nDisallow: ${BASE}viet-bai/\nDisallow: ${BASE}quan-ly/\nDisallow: ${BASE}src/\nDisallow: ${BASE}content/\nDisallow: ${BASE}*?dat=\nDisallow: ${BASE}*?tp=\n\nSitemap: ${url('sitemap.xml')}\n`

@@ -61,7 +61,7 @@ Muốn nghe EDM, hip-hop và nhảy tới 3–4h sáng thì xuống phố cổ. 
 
 :::cta
 Đặt bàn bar Hà Nội tối nay
-Giảm thẳng vào bill, không cần cọc với hạng Gold, giờ vàng giảm thêm đến 20%.
+Giảm thẳng vào bill với hạng Gold, giờ vàng giảm thêm đến 20%.
 :::
 
 ## Kinh nghiệm đi bar Hà Nội
