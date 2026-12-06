@@ -30,7 +30,6 @@ Nếu ở Bãi Cháy, bạn có thể ngồi [rooftop bar Hạ Long](/blog/rooft
 - Hệ thống âm thanh nhập khẩu từ London
 - Giờ mở cửa: 20:00 – 02:00
 - Mức chi tham khảo: 500.000đ – 1.100.000đ/người
-- Đặt qua TopChill: giảm 5% bill
 
 Quen thuộc với khách doanh nhân và nhóm tổ chức tiệc, nên cuối tuần bàn VIP thường kín sớm.
 
@@ -43,7 +42,6 @@ Quen thuộc với khách doanh nhân và nhóm tổ chức tiệc, nên cuối 
 - **Khu VIP riêng ở tầng 3** cho khách cần không gian riêng tư
 - Giờ mở cửa: 19:00 – 04:00, muộn nhất trong danh sách
 - Mức chi tham khảo: 600.000đ – 1.500.000đ/người
-- Đặt qua TopChill: giảm 5% bill
 
 ![Không gian New Hạ Long Club ở phường Yết Kiêu, thành phố Hạ Long](/img/bars/ql/162-new-ha-long-club/new-ha-long-club-club-ha-long-khong-gian-02-topchill.webp)
 
@@ -113,4 +111,4 @@ Mức chi tham khảo khoảng 500.000đ – 1.500.000đ mỗi người tuỳ cl
 
 ### Đặt bàn club Hạ Long qua TopChill có cần cọc không?
 
-Không. Gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn. H Club và New Hạ Long Club giảm 5% bill khi đặt qua TopChill.
+Không. Gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.

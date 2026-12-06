@@ -40,7 +40,6 @@ Không nên đi một mình vào club lớn đêm cuối tuần nếu bạn chư
 - Cocktail, mocktail, bia tươi, đồ ăn nhanh
 - Giờ mở cửa: 15:00 – 02:00
 - Mức chi tham khảo: 300.000đ – 600.000đ/người
-- Đặt qua TopChill: giảm 5% bill
 
 ### The Fog Bar – cocktail và DJ ở trung tâm Đà Lạt
 
