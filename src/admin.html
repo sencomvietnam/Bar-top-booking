@@ -61,7 +61,7 @@
 
   <div class="ad" id="app" hidden>
     <aside class="box">
-      <div class="tabs" role="tablist"><button type="button" data-tab="tc">💬 Tổng đài <b id="tcBadge" class="tc-badge" hidden></b></button><button type="button" class="on" data-tab="bars">Bar</button><button type="button" data-tab="events">Sự kiện</button><button type="button" data-tab="ghep">Ghép bàn</button><button type="button" data-tab="ticker">Dải tin</button></div>
+      <div class="tabs" role="tablist"><button type="button" data-tab="tc">💬 Tổng đài <b id="tcBadge" class="tc-badge" hidden></b></button><button type="button" class="on" data-tab="bars">Bar</button><button type="button" data-tab="events">Sự kiện</button><button type="button" data-tab="ghep">Ghép bàn</button><button type="button" data-tab="ticker">Dải tin</button><button type="button" data-tab="stats">📊 Thống kê</button></div>
       <div id="tabBars" style="display:flex;flex-direction:column;gap:10px">
         <button class="btn btn-gold" id="newBar" type="button">+ Thêm bar mới</button>
         <div class="fld"><label for="q">Tìm bar</label><input id="q" placeholder="Tên, khu vực…"></div>
@@ -137,6 +137,12 @@
           <form id="tcForm" class="tc-form" hidden><input id="tcIn" maxlength="500" placeholder="Trả lời khách…" autocomplete="off"><button class="btn btn-gold" type="submit">Gửi</button></form>
           <div class="tc-quick" id="tcQuick" hidden><button type="button">Dạ TopChill chào bạn, bạn đi mấy người, mấy giờ ạ?</button><button type="button">Bạn để lại số điện thoại, tổng đài gọi lại giữ bàn ngay nhé.</button><button type="button">Dạ bàn đã giữ cho bạn rồi ạ, không cần cọc.</button></div></div>
       </div>
+    </section>
+
+    <section id="paneStats" class="box" hidden>
+      <h2>📊 Thống kê truy cập</h2>
+      <p class="help" style="margin:0 0 10px">Số liệu từ Google Analytics. Chọn ngày ở ô phạm vi ngày trong báo cáo (Hôm nay, Hôm qua, 7 ngày qua…). Số "Hôm nay" thường chậm vài giờ. <a href="https://lookerstudio.google.com/reporting/9845ee2c-6ac0-4577-b20a-cec7198f4b2c/page/TlJ0C" target="_blank" rel="noopener">Mở toàn màn hình ↗</a></p>
+      <iframe id="statsFrame" title="Thống kê truy cập TopChill" style="width:100%;height:80vh;min-height:600px;border:0;border-radius:10px;background:#fff" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
     </section>
 
     <section id="paneTicker" class="box" hidden>
@@ -337,7 +343,7 @@ $('del').onclick=function(){if(!cur||!cur.id)return;
 
 /* ---------- dải tin ---------- */
 document.querySelector('.tabs').onclick=function(e){var b=e.target.closest('[data-tab]');if(!b)return;document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
-  var t=b.dataset.tab;$('tabBars').style.display=t==='bars'?'flex':'none';$('form').hidden=t!=='bars';$('paneTicker').hidden=t!=='ticker';$('paneEvents').hidden=t!=='events';$('paneGhep').hidden=t!=='ghep';$('paneTc').hidden=t!=='tc';if(t==='tc')tcOpen();if(t==='events')renderEvents();if(t==='ghep')renderGhep()};
+  var t=b.dataset.tab;$('tabBars').style.display=t==='bars'?'flex':'none';$('form').hidden=t!=='bars';$('paneTicker').hidden=t!=='ticker';$('paneEvents').hidden=t!=='events';$('paneGhep').hidden=t!=='ghep';$('paneTc').hidden=t!=='tc';$('paneStats').hidden=t!=='stats';if(t==='stats'&&!$('statsFrame').src)$('statsFrame').src='https://lookerstudio.google.com/embed/reporting/9845ee2c-6ac0-4577-b20a-cec7198f4b2c/page/TlJ0C';if(t==='tc')tcOpen();if(t==='events')renderEvents();if(t==='ghep')renderGhep()};
 
 /* ---------- sự kiện ---------- */
 var evId=null;
