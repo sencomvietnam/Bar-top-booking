@@ -363,13 +363,13 @@ ${HEAD_SCRIPT}`;
 }
 const STAMP = Date.now().toString(36);
 const CHAT_TAGS = () => `<link rel="stylesheet" href="${href('assets/chat.css')}?v=${STAMP}">\n<script src="${href('assets/chat-data.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/chat.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/music.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/install.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/hscroll.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/booksheet.js')}?v=${STAMP}" defer></script>`;
-const NAV = [['bar-ha-noi/', 'Bar Hà Nội'], ['bar-sai-gon/', 'Bar Sài Gòn'], ['bar-da-nang/', 'Bar Đà Nẵng'], ['ghep-ban/', '🔥 Ghép bàn'], ['karaoke-ha-noi/', '🎤 Karaoke'], ['blog/', 'Cẩm nang']];
+const NAV = [['bar-ha-noi/', 'Bar Hà Nội'], ['bar-sai-gon/', 'Bar Sài Gòn'], ['bar-da-nang/', 'Bar Đà Nẵng'], ['karaoke-ha-noi/', '🎤 Karaoke'], ['blog/', 'Cẩm nang']];
 function header(active) {
   const links = NAV.map(([p, t]) => `<a href="${href(p)}"${active === p ? ' aria-current="page"' : ''}>${t}</a>`).join('');
   return `<header class="hdr"><div class="wrap hdr-in">
   <a class="logo" href="${href('')}" aria-label="TopChill trang chủ">${LOGO('')}</a>
   <nav class="nav" aria-label="Chính">${links}</nav>
-  <div class="hdr-cta"><a class="gb-pill" href="${href('ghep-ban/')}">🔥 Ghép bàn</a><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></div>
+  <div class="hdr-cta"><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></div>
 </div><div class="wrap subnav">${links}</div></header>`;
 }
 function footer() {
@@ -382,7 +382,7 @@ function footer() {
     <p class="note">Thông tin bar tổng hợp từ nguồn công khai, có thể thay đổi; gọi ${esc(CFG.hotline)} để xác nhận trước khi đi. Uống có trách nhiệm, không lái xe sau khi uống rượu bia.</p></div>
   <div><h4>Bar theo thành phố</h4>${cityLinks}</div>
   <div><h4>Cẩm nang</h4>${postLinks}<a href="${href('blog/')}">Tất cả bài viết</a></div>
-  <div><h4>TopChill</h4><a href="${href('gioi-thieu/')}">Giới thiệu TopChill</a><a href="${href('ghep-ban/')}">Ghép bàn online</a><a href="${href('so-do-web/')}">Sơ đồ web</a><a href="${href('su-kien/')}">Sự kiện &amp; lịch DJ</a><a href="${href('thanh-vien/')}">Hạng thành viên</a><a href="${href('chu-bar/')}">Dành cho chủ bar</a><a href="${href('huy-hieu/')}">Huy hiệu đối tác</a><a href="${href('diem-topchill/')}">Điểm TopChill</a><a href="tel:${CFG.hotline.replace(/\s/g, '')}">Hotline ${esc(CFG.hotline)}</a><a href="https://zalo.me/${CFG.zalo}" target="_blank" rel="noopener">Zalo ${esc(CFG.hotline)}</a><a href="https://t.me/${CFG.telegram}" target="_blank" rel="noopener">Telegram ${esc(CFG.hotline)}</a></div>
+  <div><h4>TopChill</h4><a href="${href('gioi-thieu/')}">Giới thiệu TopChill</a><a href="${href('so-do-web/')}">Sơ đồ web</a><a href="${href('su-kien/')}">Sự kiện &amp; lịch DJ</a><a href="${href('thanh-vien/')}">Hạng thành viên</a><a href="${href('chu-bar/')}">Dành cho chủ bar</a><a href="${href('huy-hieu/')}">Huy hiệu đối tác</a><a href="${href('diem-topchill/')}">Điểm TopChill</a><a href="tel:${CFG.hotline.replace(/\s/g, '')}">Hotline ${esc(CFG.hotline)}</a><a href="https://zalo.me/${CFG.zalo}" target="_blank" rel="noopener">Zalo ${esc(CFG.hotline)}</a><a href="https://t.me/${CFG.telegram}" target="_blank" rel="noopener">Telegram ${esc(CFG.hotline)}</a></div>
 </div></footer>`;
 }
 
@@ -762,7 +762,7 @@ function ktvCard(k, i) {
   <div class="kv-b"><h3><a href="${href(k.path)}">${esc(k.name)}</a></h3>
   <p class="kv-ad">📍 ${esc(ktvAddr(k))}</p>
   <p class="kv-meta"><span>💰 ${esc(ktvPrice(k))}</span>${k.hours ? `<span>🕘 ${esc(k.hours)}</span>` : ''}</p>
-  <div class="kv-acts"><a class="kv-call" href="tel:${TELN}">📞 Gọi giữ phòng</a><a class="kv-book" href="${href(k.path)}#dat-phong">Đặt phòng</a></div></div></article>`;
+  <div class="kv-acts"><a class="kv-call" href="tel:${TELN}">📞 Gọi ngay</a><a class="kv-book" href="${href(k.path)}#dat-phong">Đặt phòng</a></div></div></article>`;
 }
 function ktvListPage() {
   if (!KTV.length) return;
@@ -779,8 +779,8 @@ function ktvListPage() {
 <div class="kv-hero"><div class="wrap">${crumbsHtml(crumbs)}
   <div class="kv-switch"><a href="${href('bar-ha-noi/')}">🍸 Đi Bar</a><a class="on" href="${href('karaoke-ha-noi/')}" aria-current="page">🎤 Hát Karaoke</a></div>
   <h1>Karaoke Hà Nội <span>– đặt phòng KTV nhanh</span></h1>
-  <p class="lead">${KTV.length} quán karaoke, KTV ở Hà Nội từ phòng VIP sang trọng đến quán bình dân cho nhóm bạn. Gọi tổng đài giữ phòng, không cần cọc.</p>
-  <div class="kv-cta"><a class="kv-call big" href="tel:${TELN}">📞 Gọi giữ phòng ${esc(CFG.hotline)}</a></div>
+  <p class="lead kv-lead">${KTV.length} quán karaoke, KTV ở Hà Nội từ phòng VIP sang trọng đến quán bình dân cho nhóm bạn. Gọi tổng đài giữ phòng, không cần cọc.</p>
+  <div class="kv-cta kv-cta-l"><a class="kv-call big" href="tel:${TELN}">📞 Gọi giữ phòng ${esc(CFG.hotline)}</a></div>
 </div></div>
 <section class="sec"><div class="wrap">
   <div class="kv-filter" id="kvSeg"><button type="button" class="on" data-s="">Tất cả</button>${KTV_SEG.filter(sg => KTV.some(k => k.segment === sg)).map(sg => `<button type="button" data-s="${sg}">${sg === 'VIP' ? '👑 ' : sg === 'Đối tác' ? '⭐ ' : ''}${sg === 'Đối tác' ? 'Top đối tác' : sg}</button>`).join('')}</div>
@@ -792,13 +792,13 @@ function ktvListPage() {
   <h2>Chọn quán karaoke Hà Nội thế nào?</h2>
   <ul><li><b>Đi nhóm đông, tổ chức sinh nhật, tiếp khách:</b> chọn quán VIP có phòng lớn, âm thanh tốt, phục vụ đồ ăn.</li><li><b>Nhóm bạn, sinh viên:</b> quán bình dân, tầm trung ở Cầu Giấy, Đống Đa giá mềm, nhiều phòng.</li><li><b>Hát xuyên đêm:</b> ưu tiên quán mở 24/7 hoặc đến 2–4 giờ sáng.</li></ul>
   <h2>Câu hỏi thường gặp</h2>${faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}
-  <p>Muốn đi bar sau khi hát? Xem <a href="${href('bar-ha-noi/')}">bar Hà Nội</a>, <a href="${href('blog/club-ha-noi/')}">club Hà Nội</a> hoặc <a href="${href('ghep-ban/')}">ghép bàn</a>.</p>
+  <p>Muốn đi bar sau khi hát? Xem <a href="${href('bar-ha-noi/')}">bar Hà Nội</a> hoặc <a href="${href('blog/club-ha-noi/')}">club Hà Nội</a>.</p>
 </div></section>
 <script>(function(){var s='',a='';function f(){[].forEach.call(document.querySelectorAll('#kvGrid .kv-card'),function(c){c.hidden=(s&&c.dataset.seg!==s)||(a&&c.dataset.area!==a)})}
 function on(box,b){[].forEach.call(box.children,function(x){x.classList.toggle('on',x===b)})}
 document.getElementById('kvSeg').onclick=function(e){var b=e.target.closest('button');if(!b)return;s=b.dataset.s;on(this,b);f()};
 document.getElementById('kvArea').onclick=function(e){var b=e.target.closest('button');if(!b)return;a=b.dataset.a;on(this,b);f()}})();</script>`;
-  write('karaoke-ha-noi/index.html', page({ title: `Karaoke Hà Nội: ${KTV.length} quán KTV, phòng VIP, giá phòng (${new Date().getFullYear()})`, desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng karaoke', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
+  write('karaoke-ha-noi/index.html', page({ title: `Karaoke Hà Nội: ${KTV.length} quán KTV, phòng VIP, giá phòng (${new Date().getFullYear()})`, desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
 }
 function ktvPage(k) {
   const crumbs = [['Trang chủ', ''], ['Karaoke Hà Nội', 'karaoke-ha-noi/'], [k.name, k.path]];
@@ -807,13 +807,16 @@ function ktvPage(k) {
   const ldImages = (k.imageSeo || []).map((m, i) => ({ '@type': 'ImageObject', contentUrl: absImg(k.images[i]), name: m.title, caption: m.caption, ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) }));
   const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', name: k.name, url: url(k.path), image: ldImages, address: { '@type': 'PostalAddress', streetAddress: k.addr, addressLocality: k.area, addressRegion: 'Hà Nội', addressCountry: 'VN' }, ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }];
   const body = `
-<div class="kv-hero"><div class="wrap">${crumbsHtml(crumbs)}
-  <div class="kv-head"><div class="kv-img big">${ktvPh(k, 1200)}<span class="kv-seg">${k.segment === 'Đối tác' ? '⭐ TOP ĐỐI TÁC' : esc(k.segment)}</span></div>
-  <div><span class="eyebrow">🎤 Karaoke · ${esc(k.area)}, Hà Nội</span><h1>${esc(k.name)}</h1>
-  <p class="kv-ad">📍 ${esc(ktvAddr(k))}, Hà Nội · <a href="${maps}" target="_blank" rel="noopener">Chỉ đường</a></p>
-  <p class="kv-meta"><span>💰 ${esc(ktvPrice(k))}</span>${k.hours ? `<span>🕘 ${esc(k.hours)}</span>` : ''}<span>⭐ ${esc(k.segment)}</span></p>
-  <div class="kv-cta"><a class="kv-call big" href="tel:${TELN}">📞 Gọi giữ phòng</a><a class="kv-book big" href="#dat-phong">Đặt phòng online</a></div></div></div>
+<div class="kv-hero kv-dt"><div class="wrap">${crumbsHtml(crumbs)}
+  <div class="kv-head"><div class="kv-img big">${ktvPh(k, 1200)}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a><span class="kv-seg">${k.segment === 'Đối tác' ? '⭐ TOP ĐỐI TÁC' : esc(k.segment)}</span>
+    <div class="kv-ov"><span class="kv-eb">🎤 Karaoke · ${esc(k.area)}</span><h1>${esc(k.name)}</h1><p class="kv-ad">📍 ${esc(ktvAddr(k))}, Hà Nội · <a href="${maps}" target="_blank" rel="noopener">Chỉ đường</a></p></div></div>
+  <div class="kv-side">
+  <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi')}</b></div><div><small>Phân khúc</small><b>${esc(k.segment)}</b></div></div>
+  ${k.features && k.features.length ? `<div class="kv-feat">${k.features.slice(0, 4).map(f => `<span>✓ ${esc(f)}</span>`).join('')}</div>` : ''}
+  <div class="kv-cta"><a class="kv-call big" href="tel:${TELN}">📞 Gọi giữ phòng</a><a class="kv-book big" href="#dat-phong">📝 Đặt online</a></div>
+  <p class="kv-free">Không cần cọc · tổng đài xác nhận phòng trong vài phút</p></div></div>
 </div></div>
+<script>(function(){var a=document.querySelector('.kv-back');if(!a)return;a.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(x){}})})();</script>
 ${k.images && k.images.length > 1 ? galleryHtml(k.images, i => imageSeo(k, i, `${k.name} – ảnh ${i + 1}`), k.name) : ''}
 <section class="sec"><div class="wrap narrow prose">
   <h2>Giới thiệu ${esc(k.name)}</h2><p>${esc(k.desc)}</p>

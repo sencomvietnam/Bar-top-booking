@@ -102,3 +102,11 @@ body.tcc-open .tcw,body:has(.modal:not([hidden])) .tcw{display:none}
 
 /* Khi menu Tư vấn mở, ẩn nút nhạc để không đè */
 body:has(.tcw.open) .tcm{opacity:0;pointer-events:none;transition:opacity .2s}
+
+/* Điện thoại: nút nổi nhỏ gọn, không che nội dung */
+@media (max-width:720px){
+  .tcw{bottom:calc(72px + env(safe-area-inset-bottom,0px));right:max(10px,env(safe-area-inset-right,0px))}
+  .tcc-fab{height:46px;padding:0 4px}
+  .tcc-fab .av{width:38px;height:38px}
+  .tcq .ic{width:46px;height:46px;font-size:19px}
+}

@@ -73,7 +73,7 @@
     '.tcm.on .bars,.tcm.on .nx{display:flex}' +
     'html.music-on .tc-eq i{animation-duration:var(--tc-beat,.47s)!important}' +
     '@media (max-width:1100px){.tcm{bottom:calc(88px + env(safe-area-inset-bottom,0px))}}' +
-    '@media (max-width:720px){.tcm{height:46px}.tcm button{height:46px}.tcm .tx{display:none}.tcm .tg{padding:0 6px}.tcm.on .tg{padding-right:10px}}' +
+    '@media (max-width:720px){.tcm{height:38px;bottom:calc(74px + env(safe-area-inset-bottom,0px));left:max(10px,env(safe-area-inset-left,0px))}.tcm button{height:38px}.tcm .tx{display:none}.tcm .tg{padding:0 6px}.tcm.on .tg{padding-right:10px}}' +
     'body.tcc-open .tcm,body:has(.modal:not([hidden])) .tcm{display:none}' +
     '@media (prefers-reduced-motion:reduce){.tcm .bars i{animation:none;height:10px}}';
   document.head.appendChild(css);

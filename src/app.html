@@ -1079,6 +1079,15 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 @media (max-width:560px){.hdr-r .gb-pill{display:none}}
 @media (max-width:380px){.bnav a{font-size:10px;padding:6px 0}.mob-cta{gap:6px;padding-inline:10px}.mob-cta .btn{font-size:14.5px;padding-inline:10px;white-space:nowrap}}
 
+/* Điện thoại: danh sách top gọn – tên + địa chỉ 1 dòng, nút đặt nằm dưới thông tin */
+@media (max-width:720px){
+  .rk-row{grid-template-columns:22px 72px 1fr;align-items:center;gap:4px 10px}
+  .rk-row .rk-th{grid-row:1 / span 2;width:72px;height:72px}
+  .rk-row .rk-n{grid-row:1 / span 2}
+  .rk-row .rk-info b{font-size:15px;-webkit-line-clamp:1}
+  .rk-row .rk-addr{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;color:var(--muted);opacity:1;margin:0}
+  .rk-row .btn{grid-column:3;justify-self:start;min-height:30px;font-size:12px;padding:4px 12px}
+}
 /* ===== KARAOKE (tông tím – xanh, tách biệt bar) ===== */
 .kv-switch{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;margin:14px 0 4px;border-radius:18px;background:rgba(10,6,16,.55);border:1px solid rgba(255,255,255,.14);max-width:560px}
 .kv-switch a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;font-weight:900;font-size:16px;color:#e9dcff;text-decoration:none}
@@ -1148,7 +1157,6 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
     <a href="/blog/">Cẩm nang</a>
   </nav>
   <div class="hdr-r">
-    <a class="gb-pill" href="/ghep-ban/">🔥 Ghép bàn</a>
     <div class="theme-sw" id="themeSw" role="group" aria-label="Giao diện">
       <button type="button" data-t="light" title="Giao diện sáng" aria-label="Giao diện sáng">☀</button>
       <button type="button" data-t="brown" title="Giao diện nâu" aria-label="Giao diện nâu">◐</button>
@@ -1181,14 +1189,13 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
           <button class="btn btn-gold" type="submit">Đặt Bàn Ngay</button>
         </form>
         <div class="kv-switch home"><a class="on" href="/kham-pha/">🍸 Đi Bar</a><a href="/karaoke-ha-noi/">🎤 Hát Karaoke</a></div>
-        <a class="gb-hero" href="/ghep-ban/"><span class="gbh-ic" aria-hidden="true">👥</span><span class="gbh-t"><b>GHÉP BÀN NGAY</b><small>Nam tìm nữ · nữ tìm nam · miễn phí</small></span><span class="gbh-go" aria-hidden="true">→</span></a>
         <div class="m-quick">
           <div class="mq-label">Chạm vào thành phố để xem bar</div>
           <div class="mq-cities" id="mqCities"></div>
           <a class="mq-call" href="tel:__TEL__">📞 Gọi giữ ưu đãi <b>__HOTLINE__</b></a>
           <div class="mq-acts">
             <button type="button" data-jump="rankSec"><i>🔥</i>Top bar</button>
-            <a href="/ghep-ban/"><i>👥</i>Ghép bàn</a>
+            <a href="/karaoke-ha-noi/"><i>🎤</i>Karaoke</a>
             <button type="button" data-jump="perksSec"><i>🎁</i>Ưu đãi</button>
             <button type="button" data-chat="1"><i>💬</i>Chat tổng đài</button>
           </div>
@@ -1402,7 +1409,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
     <div><div class="logo"><span class="tc-logo ft"><span class="tc-eq" aria-hidden="true"><i style="--h:0.34;--c:#b146ff;--d:0.9s;--dl:-0.00s"></i><i style="--h:0.58;--c:#c84bff;--d:0.7s;--dl:-0.13s"></i><i style="--h:0.26;--c:#d64cf5;--d:1.1s;--dl:-0.26s"></i><i style="--h:0.82;--c:#e04de8;--d:0.8s;--dl:-0.39s"></i><i style="--h:0.64;--c:#ef46c9;--d:0.65s;--dl:-0.52s"></i><i style="--h:1;--c:#ff3fae;--d:0.75s;--dl:-0.65s"></i><i style="--h:0.62;--c:#ff3f95;--d:0.95s;--dl:-0.78s"></i><i style="--h:0.8;--c:#ff4f86;--d:0.7s;--dl:-0.91s"></i><i style="--h:0.36;--c:#ff6a74;--d:1.05s;--dl:-1.04s"></i><i style="--h:0.52;--c:#ff8a63;--d:0.8s;--dl:-1.17s"></i><i style="--h:0.3;--c:#ffa45a;--d:0.9s;--dl:-1.30s"></i></span><span class="tc-word">Top<em>Chill</em></span><svg class="tc-sw" viewBox="0 0 200 16" aria-hidden="true"><defs><linearGradient id="tcswft" x1="0" x2="1"><stop offset="0" stop-color="#c84bff" stop-opacity=".2"/><stop offset=".5" stop-color="#ff7ad1"/><stop offset="1" stop-color="#ff3fae" stop-opacity=".5"/></linearGradient></defs><path d="M2 15 Q96 -3 198 9 Q96 3 2 15Z" fill="url(#tcswft)"/></svg></span></div><p style="margin-top:10px;max-width:38ch">Đặt bàn bar, lounge, club khắp Việt Nam. Giờ vàng giảm sâu, tặng rượu, tích điểm đổi tiền.</p><p class="note">© 2026 TopChill.vn. Bảo lưu mọi quyền. Nghiêm cấm sao chép giao diện, nội dung và mã nguồn.</p><p class="note">Thông tin bar tổng hợp từ nguồn công khai, có thể thay đổi; gọi 0838 000 222 để xác nhận trước khi đi. Uống có trách nhiệm, không lái xe sau khi uống.</p></div>
     <div><h4>Thành phố</h4><a href="/bar-ha-noi/">Bar Hà Nội</a><a href="/bar-sai-gon/">Bar Sài Gòn</a><a href="/bar-da-nang/">Bar Đà Nẵng</a><a href="/bar-nha-trang/">Bar Nha Trang</a><a href="/bar-phu-quoc/">Bar Phú Quốc</a></div>
     <div><h4>Khám phá</h4><a href="/kham-pha/">Rooftop bar</a><a href="/kham-pha/">Club &amp; EDM</a><a href="/kham-pha/">Cocktail bar</a><a href="/kham-pha/">Beach club</a><a href="/hoi-nhom/">Hội nhóm review</a><a href="/blog/">Cẩm nang đi bar</a></div>
-    <div><h4>TopChill</h4><a href="/gioi-thieu/">Giới thiệu TopChill</a><a href="/ghep-ban/">Ghép bàn online</a><a href="/su-kien/">Sự kiện &amp; lịch DJ</a><a href="/thanh-vien/">Hạng thành viên</a><a href="/chu-bar/">Dành cho chủ bar</a><a href="/huy-hieu/">Huy hiệu đối tác</a><a href="tel:0838000222">Hotline: 0838 000 222</a><a href="https://zalo.me/0838000222" target="_blank" rel="noopener">Zalo: 0838 000 222</a><a href="https://t.me/+84838000222" target="_blank" rel="noopener">Telegram: 0838 000 222</a></div>
+    <div><h4>TopChill</h4><a href="/gioi-thieu/">Giới thiệu TopChill</a><a href="/su-kien/">Sự kiện &amp; lịch DJ</a><a href="/thanh-vien/">Hạng thành viên</a><a href="/chu-bar/">Dành cho chủ bar</a><a href="/huy-hieu/">Huy hiệu đối tác</a><a href="tel:0838000222">Hotline: 0838 000 222</a><a href="https://zalo.me/0838000222" target="_blank" rel="noopener">Zalo: 0838 000 222</a><a href="https://t.me/+84838000222" target="_blank" rel="noopener">Telegram: 0838 000 222</a></div>
   </div>
 </div></footer>
 
@@ -1410,7 +1417,6 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   <a href="/" data-v="home"><i>⌂</i>Trang chủ</a>
   <a href="/kham-pha/" data-v="bars"><i>◎</i>Khám phá</a>
   <a href="/karaoke-ha-noi/" class="bn-kv"><i>🎤</i>Karaoke</a>
-  <a href="/ghep-ban/" class="bn-gb"><i>👥</i>Ghép bàn</a>
   <a href="/thanh-vien/" data-v="member"><i>★</i>Hạng</a>
   <a href="/chu-bar/" data-v="partner"><i>▲</i>Chủ bar</a>
 </nav>
