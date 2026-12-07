@@ -96,4 +96,4 @@ Không nhất thiết. Số năm ghi trên nhãn chỉ cho biết thời gian �
 
 ### Đặt bàn whisky bar qua TopChill có cần cọc không?
 
-Không. Bạn gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài gọi lại xác nhận bàn.
+Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.

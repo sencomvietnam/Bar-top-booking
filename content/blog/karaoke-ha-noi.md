@@ -126,4 +126,4 @@ Tham khảo khoảng 100.000–300.000đ/giờ ở quán bình dân Cầu Giấy
 
 ### Đặt phòng karaoke qua TopChill có cần cọc không?
 
-Không. Gọi 0838 000 222, nhắn Zalo hoặc bấm đặt trên trang quán, tổng đài sẽ gọi lại xác nhận phòng.
+Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.

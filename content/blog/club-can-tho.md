@@ -117,4 +117,4 @@ Mức chi tham khảo khoảng 400.000đ – 1.100.000đ mỗi người tuỳ qu
 
 ### Đặt bàn club Cần Thơ qua TopChill có cần cọc không?
 
-Không. Gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.
+Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.

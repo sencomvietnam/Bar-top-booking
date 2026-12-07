@@ -147,4 +147,4 @@ Blank Lounge trên tầng 75–76 Landmark 81 nhìn gần như toàn cảnh thà
 
 ### Đặt bàn lounge qua TopChill có cần cọc không?
 
-Không. Gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.
+Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.

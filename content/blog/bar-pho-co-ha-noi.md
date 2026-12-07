@@ -147,4 +147,4 @@ Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên c
 
 ### Đặt bàn bar phố cổ qua TopChill có cần cọc không?
 
-Không. Gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.
+Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.

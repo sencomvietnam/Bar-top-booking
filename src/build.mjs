@@ -813,7 +813,7 @@ function ktvListPage() {
   const areas = Object.keys(areaCount).sort((a, b) => areaCount[b] - areaCount[a]);
   const faq = [
     { q: 'Karaoke ở Hà Nội giá bao nhiêu một giờ?', a: 'Tuỳ phân khúc. Quán bình dân thường khoảng 100.000–200.000đ/giờ, tầm trung 100.000–300.000đ/giờ, phòng VIP từ khoảng 350.000đ/giờ trở lên. Giá thay đổi theo giờ và ngày, gọi tổng đài để được báo giá chính xác.' },
-    { q: 'Đặt phòng karaoke qua TopChill có cần cọc không?', a: `Không. Gọi ${CFG.hotline} hoặc để lại số trên trang quán, tổng đài giữ phòng và gọi lại xác nhận.` },
+    { q: 'Đặt phòng karaoke qua TopChill có cần cọc không?', a: 'Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.' },
     { q: 'Karaoke Hà Nội nào mở xuyên đêm?', a: 'Một số quán mở 24/7 hoặc đến 2–4 giờ sáng. Xem giờ mở cửa trên từng thẻ quán và gọi tổng đài để xác nhận.' }];
   const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Karaoke Hà Nội', itemListElement: KTV.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: url(k.path), name: k.name })) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
@@ -1109,7 +1109,7 @@ ${barsIn.length ? `<section class="sec"><div class="wrap"><h2>Bar được nhắ
 ${related.length ? `<section class="sec"><div class="wrap"><h2>Bài viết liên quan</h2><div class="cards">${related.map(postCard).join('')}</div></div></section>` : ''}`;
   const ld = [
     breadcrumbLd(crumbs),
-    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, image: [UNS(p.cover, 1200)],
+    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, image: [absImg(p.cover)],
       datePublished: p.date, dateModified: p.updated, author: { '@type': 'Organization', name: p.author, url: SITE + '/' }, publisher: ORG,
       mainEntityOfPage: url(p.path), keywords: [p.keyword, ...p.tags].filter(Boolean).join(', '), wordCount: p.words, inLanguage: 'vi-VN' },
     faqLd(p.faq.filter(f => f.a)),

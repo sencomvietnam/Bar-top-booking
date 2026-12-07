@@ -161,4 +161,4 @@ Có. Rain Night Club ở 1 Lê Hồng Phong là điểm quẩy nhạc dance, ngo
 
 ### Đặt bàn bar Đà Lạt qua TopChill có cần cọc không?
 
-Không. Bạn gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.
+Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.

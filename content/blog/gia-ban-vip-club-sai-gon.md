@@ -109,4 +109,4 @@ Là mức chi tối thiểu cho cả bàn. Bạn gọi đồ uống, đồ ăn �
 
 ### Đặt bàn VIP club qua TopChill có cần cọc không?
 
-Không. Gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn và giá.
+Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.

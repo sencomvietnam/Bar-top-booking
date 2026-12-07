@@ -166,4 +166,4 @@ Có. The 1920's Lounge có jazz sống mỗi tối, On The Radio Bar có ban nh�
 
 ### Đặt bàn bar Đà Nẵng qua TopChill có cần cọc không?
 
-Không. Bạn gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.
+Tuỳ từng quán và từng đêm; tổng đài báo điều kiện cụ thể khi bạn gửi yêu cầu.
