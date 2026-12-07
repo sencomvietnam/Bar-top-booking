@@ -124,7 +124,8 @@
     ];
     var reqs2 = [
       { dateRanges: [{ startDate: R.cur[0], endDate: R.cur[1] }], dimensions: [{ name: 'deviceCategory' }], metrics: [{ name: 'activeUsers' }], orderBys: [{ metric: { metricName: 'activeUsers' }, desc: true }], limit: 5 },
-      { dateRanges: [{ startDate: R.cur[0], endDate: R.cur[1] }], dimensions: [{ name: 'city' }], metrics: [{ name: 'activeUsers' }], orderBys: [{ metric: { metricName: 'activeUsers' }, desc: true }], limit: 8 }
+      { dateRanges: [{ startDate: R.cur[0], endDate: R.cur[1] }], dimensions: [{ name: 'city' }], metrics: [{ name: 'activeUsers' }], orderBys: [{ metric: { metricName: 'activeUsers' }, desc: true }], limit: 8 },
+      { dateRanges: [{ startDate: R.cur[0], endDate: R.cur[1] }], dimensions: [{ name: 'deviceCategory' }], metrics: [{ name: 'eventCount' }], dimensionFilter: { filter: { fieldName: 'eventName', stringFilter: { value: 'click_call' } } } }
     ];
     Promise.all([api(':batchRunReports', { requests: reqs }), api(':batchRunReports', { requests: reqs2 })]).then(function (res) {
       busy = false; if (range !== thisRange) return;
@@ -164,7 +165,7 @@
       { ic: '⏱', l: 'Thời gian ở lại TB', v: avg('cur'), p: avg('prev'), f: dur },
       { ic: '👆', l: 'Tỷ lệ có tương tác', v: m('cur', 4), p: m('prev', 4), f: function (x) { return (x * 100).toFixed(1).replace('.', ',') + '%'; } },
       { ic: '✨', l: 'Khách mới', v: m('cur', 5), p: m('prev', 5) },
-      { ic: '📞', l: 'Bấm gọi', v: e('cur', ['click_call', 'call_click']), p: e('prev', ['click_call', 'call_click']), hot: 1 },
+      { ic: '📞', l: 'Bấm gọi', v: e('cur', ['click_call']), p: e('prev', ['click_call']), hot: 1 },
       { ic: '💬', l: 'Bấm Zalo / Telegram', v: e('cur', ['click_zalo', 'click_telegram']), p: e('prev', ['click_zalo', 'click_telegram']), hot: 1 },
       { ic: '📝', l: 'Gửi yêu cầu đặt bàn', v: e('cur', ['generate_lead']), p: e('prev', ['generate_lead']), hot: 1 }
     ];
@@ -172,6 +173,9 @@
     html += '<div class="st-kpis">' + cards.map(function (c) {
       return '<div class="st-kpi' + (c.hot ? ' hot' : '') + (c.big ? ' big' : '') + '"><span class="st-l">' + c.ic + ' ' + esc(c.l) + '</span><b>' + (c.f ? c.f(c.v) : nf(c.v)) + '</b>' + delta(c.v, c.p) + '</div>';
     }).join('') + '</div>';
+    var cd = {}; rows(B[2]).forEach(function (r) { cd[dv(r, 0)] = mv(r, 0); });
+    var cMob = (cd.mobile || 0) + (cd.tablet || 0), cDesk = cd.desktop || 0;
+    if (cMob || cDesk) html += '<p class="st-note">📞 Bấm gọi trên <b>điện thoại: ' + nf(cMob) + '</b> · trên máy tính: ' + nf(cDesk) + ' (máy tính không gọi được). Bấm gọi chỉ là mở màn hình quay số, khách có thể không bấm gọi thật. Số cuộc gọi thật xem trong nhật ký cuộc gọi của máy tổng đài.</p>';
 
     /* biểu đồ */
     var pts = [];

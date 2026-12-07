@@ -23,7 +23,7 @@
       var p = pending; close(); if (!p) return;
       if (p.tagName === 'A') location.href = p.href; else { p.dataset.bksOk = '1'; p.click(); }
     });
-    box.querySelector('.bks-call').addEventListener('click', function () { try { window.gtag && gtag('event', 'call_click', { from: 'book_sheet' }); } catch (e) {} setTimeout(close, 300); });
+    box.querySelector('.bks-call').addEventListener('click', function () { setTimeout(close, 300); }); /* sự kiện click_call do bộ đếm chung (tel:) ghi, không ghi thêm để tránh đếm đôi */
   }
   function close() { if (box) box.classList.remove('on'); pending = null; }
   function nameOf(el) {
