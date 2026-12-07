@@ -298,7 +298,7 @@ const ADS_TAG = (CFG.googleAdsId || CFG.ga4Id) ? `<script async src="https://www
 function conv(label){if(label)try{gtag('event','conversion',{send_to:ID+label})}catch(e){}}
 var GA={call:'click_call',zalo:'click_zalo',telegram:'click_telegram',form:'generate_lead'};
 var last=0;window.tcConv=function(kind){var now=Date.now();if(now-last<1500)return;last=now;conv(L[kind]);if(GA[kind])try{gtag('event',GA[kind],{method:kind,page_path:location.pathname})}catch(e){}};
-document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var a=t.closest('a[href^="tel:"],a[href*="zalo.me"],a[href*="t.me/"],#bkZalo,#bkTg,[data-fbzalo]');if(!a)return;var h=a.getAttribute('href')||'';
+document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;var a=t.closest('a[href^="tel:"],a[href*="zalo.me"],a[href*="t.me/"],#bkZalo,#bkTg,[data-fbzalo]');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('tel:')===0&&!(window.matchMedia&&matchMedia('(pointer:coarse)').matches)&&!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent))return;
 tcConv(h.indexOf('tel:')===0?'call':(h.indexOf('zalo.me')>-1||a.id==='bkZalo'||a.hasAttribute('data-fbzalo'))?'zalo':(h.indexOf('t.me/')>-1||a.id==='bkTg')?'telegram':'')},true);
 var sc=false;addEventListener('scroll',function(){if(sc)return;var d=document.documentElement;if((scrollY+innerHeight)/d.scrollHeight>=0.75){sc=true;conv(L.scroll75)}},{passive:true});
 var sec=0,tm=setInterval(function(){if(document.visibilityState!=='visible')return;if(++sec>=30){conv(L.stay30s);clearInterval(tm)}},1000)})();</script>
@@ -408,7 +408,7 @@ ${CHAT_TAGS()}
 </html>
 `;
 }
-const mctaBar = (label, link, callLabel = 'Gọi nhận ưu đãi') => `<div class="mcta"><a class="btn call" href="tel:${CFG.hotline.replace(/\s/g, '')}" aria-label="Gọi tổng đài ${esc(CFG.hotline)}">📞 ${callLabel}</a><a class="btn btn-gold" href="${link}">${esc(label)}</a></div>`;
+const mctaBar = (label, link, callLabel = 'Gọi nhận ưu đãi') => `<div class="mcta"><a class="btn call" href="tel:${CFG.hotline.replace(/\s/g, '')}" aria-label="${esc(callLabel)}: gọi tổng đài ${esc(CFG.hotline)}">📞 Gọi ngay</a><a class="btn zalo" href="https://zalo.me/${CFG.zalo || CFG.hotline.replace(/\s/g, '')}" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài">💬 Zalo</a><a class="btn btn-gold" href="${link}">${esc(label)}</a></div>`;
 
 /* ---------- 5. Thẻ dùng chung ---------- */
 function postCard(p) {
@@ -1379,7 +1379,7 @@ fs.copyFileSync(path.join(ROOT, 'src/hscroll.js'), path.join(OUT, 'assets/hscrol
 fs.copyFileSync(path.join(ROOT, 'src/music.js'), path.join(OUT, 'assets/music.js'));
 fs.copyFileSync(path.join(ROOT, 'src/install.js'), path.join(OUT, 'assets/install.js'));
 fs.copyFileSync(path.join(ROOT, 'src/stats.js'), path.join(OUT, 'assets/stats.js'));
-fs.writeFileSync(path.join(OUT, 'assets/booksheet.js'), fs.readFileSync(path.join(ROOT, 'src/booksheet.js'), 'utf8').replace('__HOTLINE__', CFG.hotline));
+fs.writeFileSync(path.join(OUT, 'assets/booksheet.js'), fs.readFileSync(path.join(ROOT, 'src/booksheet.js'), 'utf8').replace('__HOTLINE__', CFG.hotline).replace('__ZALO__', CFG.zalo || CFG.hotline.replace(/\s/g, '')).replace('__W3F__', CFG.web3formsKey || ''));
 // ảnh bar đã up
 { const src = path.join(ROOT, 'content/img/bars'), dst = path.join(OUT, 'img/bars');
   const cp = (a, b) => { fs.mkdirSync(b, { recursive: true }); for (const f of fs.readdirSync(a, { withFileTypes: true })) { if (f.isDirectory()) cp(path.join(a, f.name), path.join(b, f.name)); else if (/\.(webp|jpe?g|png)$/i.test(f.name)) fs.copyFileSync(path.join(a, f.name), path.join(b, f.name)); } };
