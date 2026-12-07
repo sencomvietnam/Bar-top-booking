@@ -313,7 +313,7 @@ const CSP = [
   "img-src 'self' data: blob: https://images.unsplash.com https://*.tawk.to https://*.googleusercontent.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://*.google.com.vn https://*.google-analytics.com https://*.analytics.google.com",
   "connect-src 'self' https://www.googletagmanager.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://*.google.com.vn https://*.google-analytics.com https://*.analytics.google.com https://api.web3forms.com https://ntfy.sh https://formsubmit.co https://api.github.com https://raw.githubusercontent.com https://*.tawk.to wss://*.tawk.to https://*.googleapis.com https://*.firebaseio.com",
   "media-src 'self' data: blob:",
-  "frame-src https://td.doubleclick.net https://*.doubleclick.net https://www.googletagmanager.com https://*.tawk.to https://*.firebaseapp.com https://accounts.google.com https://lookerstudio.google.com",
+  "frame-src https://td.doubleclick.net https://*.doubleclick.net https://www.googletagmanager.com https://*.tawk.to https://*.firebaseapp.com https://accounts.google.com https://lookerstudio.google.com https://datastudio.google.com",
   "worker-src 'self' blob:",
   "manifest-src 'self'",
   "object-src 'none'",
@@ -1234,6 +1234,7 @@ ${headTags({ title: 'Quản lý bar – TopChill', desc: 'Trang quản lý nội
 <body>
 ${header('')}
 ${tpl.replace('/*__ADMIN_DATA__*/null', JSON.stringify(data))}
+<script>window.TC_STATS=${JSON.stringify(CFG.gaStats || {}).replace(/</g, '\\u003c')};</script><script src="${href('assets/stats.js')}?v=${STAMP}" defer></script>
 <script>window.GB_CFG=${JSON.stringify(ghepCfg({ admin: true })).replace(/</g, '\\u003c')};</script><script src="${href('assets/ghep.js')}?v=${STAMP}" defer></script>
 </body>
 </html>
@@ -1377,6 +1378,7 @@ fs.copyFileSync(path.join(ROOT, 'src/ghep.js'), path.join(OUT, 'assets/ghep.js')
 fs.copyFileSync(path.join(ROOT, 'src/hscroll.js'), path.join(OUT, 'assets/hscroll.js'));
 fs.copyFileSync(path.join(ROOT, 'src/music.js'), path.join(OUT, 'assets/music.js'));
 fs.copyFileSync(path.join(ROOT, 'src/install.js'), path.join(OUT, 'assets/install.js'));
+fs.copyFileSync(path.join(ROOT, 'src/stats.js'), path.join(OUT, 'assets/stats.js'));
 fs.writeFileSync(path.join(OUT, 'assets/booksheet.js'), fs.readFileSync(path.join(ROOT, 'src/booksheet.js'), 'utf8').replace('__HOTLINE__', CFG.hotline));
 // ảnh bar đã up
 { const src = path.join(ROOT, 'content/img/bars'), dst = path.join(OUT, 'img/bars');
@@ -1386,7 +1388,7 @@ fs.writeFileSync(path.join(OUT, 'assets/booksheet.js'), fs.readFileSync(path.joi
   const ks = path.join(ROOT, 'content/img/ktv'), kd = path.join(OUT, 'img/ktv');
   if (fs.existsSync(kd)) fs.rmSync(kd, { recursive: true, force: true });
   if (fs.existsSync(ks)) cp(ks, kd); }
-GENERATED.push('assets/site.css', 'assets/chat.css', 'assets/chat.js', 'assets/ghep.js', 'assets/hscroll.js', 'assets/music.js', 'assets/install.js', 'assets/booksheet.js');
+GENERATED.push('assets/site.css', 'assets/chat.css', 'assets/chat.js', 'assets/ghep.js', 'assets/hscroll.js', 'assets/music.js', 'assets/install.js', 'assets/booksheet.js', 'assets/stats.js');
 {
   const order = ranked(BARS);
   const data = { base: BASE, nt: CFG.ntfyTopic || '', ap: DATA.ghepAdmin || null, promoMax: PROMO.max, w3f: CFG.web3formsKey || '', hotline: CFG.hotline, demo: !!CFG.chatDemo && !(CFG.tawkPropertyId && CFG.tawkWidgetId), zalo: CFG.zalo || '', messenger: CFG.messenger || '', telegram: CFG.telegram || '',
