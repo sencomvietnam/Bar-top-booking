@@ -749,7 +749,8 @@ const ktvSlug = k => k.slug || slugify(k.name + (k.addr ? '-' + k.addr.split(','
 const KTV = (DATA.ktv || []).filter(k => !k.hidden).map(k => ({ ...k, area: ktvArea(k.area), addr: String(k.addr || '').replace(/,?\s*(TP\.?|Thành phố)\s*Hà Nội\s*$/i, ''), slug: ktvSlug(k), path: `karaoke/${ktvSlug(k)}/`, images: (k.images || []).map(p => p.startsWith('/') ? (CFG.basePath.replace(/\/$/, '') + p) : p) }))
   .sort((a, b) => ((a.pin || 999) - (b.pin || 999)) || (KTV_SEG.indexOf(a.segment) - KTV_SEG.indexOf(b.segment)));
 const ktvAddr = k => (k.addr && k.addr.toLowerCase().includes(k.area.toLowerCase())) ? k.addr : [k.addr, k.area].filter(Boolean).join(', ');
-const ktvPrice = k => k.price && k.price.length === 2 ? `${k.price[0]}k–${k.price[1]}k/giờ` : 'Gọi để báo giá';
+const ktvPrice = k => k.price && k.price.length === 2 ? `${k.price[0]}k–${k.price[1]}k/giờ` : 'Gọi để lấy bàn ngay';
+const MEMBER_BN = () => `<a class="mbn" href="${href('thanh-vien/')}"><span>🎁</span><span class="mbn-t"><b>Thành viên<i class="mbn-x"> TopChill</i></b> · ưu đãi mỗi tháng<i class="mbn-x">, giảm đến 10% bill</i></span><span class="mbn-go">Đăng ký ›</span></a>`;
 const imageSeo = (entity, i, fallback) => (entity.imageSeo || [])[i] || { src: (entity.images || [])[i], alt: fallback, title: fallback, caption: fallback };
 const ktvPh = (k, w = 640) => {
   if (!k.images || !k.images.length) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span><i>${esc(k.segment)}</i></div>`;
@@ -814,7 +815,7 @@ function ktvPage(k) {
   <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi')}</b></div><div><small>Phân khúc</small><b>${esc(k.segment)}</b></div></div>
   ${k.features && k.features.length ? `<div class="kv-feat">${k.features.slice(0, 4).map(f => `<span>✓ ${esc(f)}</span>`).join('')}</div>` : ''}
   <div class="kv-cta"><a class="kv-call big" href="tel:${TELN}">📞 Gọi giữ phòng</a><a class="kv-book big" href="#dat-phong">📝 Đặt online</a></div>
-  <p class="kv-free">Không cần cọc · tổng đài xác nhận phòng trong vài phút</p></div></div>
+  <p class="kv-free">Không cần cọc · tổng đài xác nhận phòng trong vài phút</p>${MEMBER_BN()}</div></div>
 </div></div>
 <script>(function(){var a=document.querySelector('.kv-back');if(!a)return;a.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(x){}})})();</script>
 ${k.images && k.images.length > 1 ? galleryHtml(k.images, i => imageSeo(k, i, `${k.name} – ảnh ${i + 1}`), k.name) : ''}
@@ -990,7 +991,7 @@ function barPage(b) {
       <h1>${esc(b.name)}</h1>
       <p class="lead">${b.tc ? `<a class="tcsc" href="#diem-topchill"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</a> · ` : ''}${b.rating ? `<span class="rate">★ ${b.rating.toFixed(1)}</span> · ${fmt(b.reviews)} đánh giá · ` : ''}${esc(b.music || b.type)}</p>
       ${p ? `<div class="chips"><span class="chip gold">Giảm ${b.deal}% bill</span>${b.gpct ? `<span class="chip neon">⚡ Giờ vàng ${b.gLabel} -${b.gpct}%</span>` : ''}${b.bonus ? `<span class="chip">🎁 ${esc(b.bonus)}</span>` : ''}</div>` : ''}
-      <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${bookHref(b)}">Đặt Bàn Ngay</a></div>
+      <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${bookHref(b)}">Đặt Bàn Ngay</a></div>${MEMBER_BN()}
       ${b.stockImage ? `<span class="muted" style="font-size:12px;color:#cfc6dd">${esc(b.stockImage.notice)}</span>` : ''}
     </div>
   </section>

@@ -1088,6 +1088,11 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .rk-row .rk-addr{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;color:var(--muted);opacity:1;margin:0}
   .rk-row .btn{grid-column:3;justify-self:start;min-height:30px;font-size:12px;padding:4px 12px}
 }
+.mbn{display:flex;align-items:center;gap:8px;min-width:0;max-width:min(520px,100%);box-sizing:border-box;margin:10px 0;padding:7px 8px 7px 12px;border-radius:999px;background:linear-gradient(90deg,rgba(240,181,69,.16),rgba(255,63,142,.12));border:1px solid rgba(240,181,69,.4);color:var(--fg);text-decoration:none;font-size:13px;line-height:1.3}
+.mbn:hover{border-color:var(--gold)}.mbn-x{font-style:normal}
+.mbn-t{flex:1 1 0;width:0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mbn-t b{color:var(--gold2,#ffd98a)}
+.mbn-go{flex:none;padding:4px 10px;border-radius:999px;background:var(--gold,#f0b545);color:#1a1206;font-weight:800;font-size:12px}
+@media (max-width:720px){.mbn-x{display:none}.mbn{font-size:12px;padding:6px 6px 6px 10px;gap:6px}.mbn-go{font-size:11.5px;padding:3px 9px}}
 /* ===== KARAOKE (tông tím – xanh, tách biệt bar) ===== */
 .kv-switch{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;margin:14px 0 4px;border-radius:18px;background:rgba(10,6,16,.55);border:1px solid rgba(255,255,255,.14);max-width:560px}
 .kv-switch a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;font-weight:900;font-size:16px;color:#e9dcff;text-decoration:none}
@@ -1619,7 +1624,7 @@ fsTick();setInterval(fsTick,1000);
 
 /* ---------- KARAOKE: dải quán trên trang chủ ---------- */
 function renderKtv(){const box=document.getElementById('kvRow');if(!box||!KTV.length)return;document.getElementById('kvStrip').hidden=false;
-  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}" alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i></span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${escH(k.ad)}, ${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để báo giá'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
+  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}" alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i></span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${escH(k.ad)}, ${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
 /* ---------- TRANG CHỦ: XẾP HẠNG, QUYỀN LỢI, THÀNH PHỐ ---------- */
 let RK=null;
 function renderRank(){
@@ -1774,6 +1779,7 @@ function openBar(id,time,fromRoute){
       <div class="meta" style="margin-top:6px;font-size:14px">${cur.tc?`<span>${tcB(cur)}</span>`:''}<span>${cur.area}, ${cityName(cur.city)}</span><span>${cur.addr}</span></div></div></div>
     <div class="sheet-body">
       <div style="min-width:0">
+        <a class="mbn" href="/thanh-vien/"><span>🎁</span><span class="mbn-t"><b>Thành viên<i class="mbn-x"> TopChill</i></b> · ưu đãi mỗi tháng<i class="mbn-x">, giảm đến 10% bill</i></span><span class="mbn-go">Đăng ký ›</span></a>
         <p style="font-size:15.5px">${cur.desc}</p>
         ${cur.images&&cur.images.length>1?`<div class="gal" id="gal">${cur.images.map((u,i)=>`<button type="button" class="gal-i ${i?'':'on'}" data-g="${i}" aria-label="Ảnh ${i+1}"><img src="${u}" alt="${escH(cur.name)} ảnh ${i+1}" loading="lazy" decoding="async"></button>`).join('')}</div>`:''}
         ${cur.photoSources&&cur.photoSources.length?`<p class="gal-src">Ảnh sưu tầm từ ${cur.photoSources.slice(0,4).map((u,i)=>`<a href="${escH(u)}" target="_blank" rel="nofollow noopener">[${i+1}]</a>`).join(' ')}</p>`:''}

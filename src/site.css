@@ -595,3 +595,9 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .kv-dt .kv-cta .big{min-height:46px;font-size:14.5px;padding:0 8px}
   .kv-tb th,.kv-tb td{padding:7px 8px}
 }
+/* Banner thành viên nhỏ */
+.mbn{display:flex;align-items:center;gap:8px;min-width:0;max-width:min(520px,100%);box-sizing:border-box;margin:10px 0;padding:7px 8px 7px 12px;border-radius:999px;background:linear-gradient(90deg,rgba(240,181,69,.16),rgba(255,63,142,.12));border:1px solid rgba(240,181,69,.4);color:var(--fg);text-decoration:none;font-size:13px;line-height:1.3}
+.mbn:hover{border-color:var(--gold)}.mbn-x{font-style:normal}
+.mbn-t{flex:1 1 0;width:0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mbn-t b{color:var(--gold2,#ffd98a)}
+.mbn-go{flex:none;padding:4px 10px;border-radius:999px;background:var(--gold,#f0b545);color:#1a1206;font-weight:800;font-size:12px}
+@media (max-width:720px){.mbn-x{display:none}.mbn{font-size:12px;padding:6px 6px 6px 10px;gap:6px}.mbn-go{font-size:11.5px;padding:3px 9px}}
