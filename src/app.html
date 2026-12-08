@@ -1906,6 +1906,8 @@ function renderBook(){
 }
 /* Gửi yêu cầu đặt bàn về email tổng đài. BOOKING=null: bản demo (chỉ lưu trên máy). Build điền từ config.json. */
 const BOOKING=null;const BOOKING_DEMO=!BOOKING;
+/* Key Web3Forms phụ (config.json → web3formsKeyExtra): gửi thêm 1 bản email tới từng key. Lỗi thì bỏ qua, kết quả cho khách lấy từ lần gửi chính. */
+const BOOKING_EXTRA=[];
 function sendBooking(req){
   try{window.TCLive&&TCLive.book(Object.assign({kind:'Đặt bàn bar'},req))}catch(e){}
   try{const L=JSON.parse(localStorage.getItem('topchill-requests')||'[]');L.unshift(req);localStorage.setItem('topchill-requests',JSON.stringify(L.slice(0,20)))}catch(e){}
@@ -1917,6 +1919,7 @@ function sendBooking(req){
   let opt;
   if(BOOKING.kind==='w3f')opt={headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({access_key:BOOKING.key,subject,from_name:'TopChill đặt bàn',botcheck:false},f))};
   else{const q=new URLSearchParams(Object.assign({_subject:subject,_template:'table',_captcha:'false'},f));opt={headers:{Accept:'application/json'},body:q}}
+  BOOKING_EXTRA.forEach(k=>{try{fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({access_key:k,subject,from_name:'TopChill đặt bàn',botcheck:false},f))}).catch(()=>{})}catch(e){}});
   return fetch(BOOKING.url,Object.assign({method:'POST',signal:ctl.signal},opt))
     .then(r=>r.ok?r.json().then(j=>j.success!==false&&j.success!=='false',()=>true):false).catch(()=>false).finally(()=>clearTimeout(t));
 }

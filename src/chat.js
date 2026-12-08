@@ -230,6 +230,8 @@
       'Khách đã nhắn': mine.map(function (m) { return m.x; }).join(' | '), 'Toàn bộ cuộc chat': transcript(), 'Trang': location.href, 'Lúc': new Date().toLocaleString('vi-VN') });
     st.sent = mine.length; save();
     try { fetch('https://api.web3forms.com/submit', { method: 'POST', keepalive: !!beacon, headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: body }).catch(function () {}); } catch (e) {}
+    /* key Web3Forms phụ (config.json → web3formsKeyExtra): mỗi key nhận thêm 1 bản */
+    (C.w3fx || []).forEach(function (k) { try { var b = JSON.parse(body); b.access_key = k; fetch('https://api.web3forms.com/submit', { method: 'POST', keepalive: !!beacon, headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(b) }).catch(function () {}); } catch (e) {} });
   }
   function flush() {
     if (LIVE) return;

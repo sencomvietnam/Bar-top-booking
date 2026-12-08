@@ -237,6 +237,16 @@
 
   /* ---------- đăng bàn ---------- */
   if (!f) return;
+  /* Key Web3Forms phụ (config.json → web3formsKeyExtra): mỗi bàn đăng mới gửi thêm 1 bản email tới từng key. Lỗi thì bỏ qua. */
+  function mailX(code, p, ph) {
+    var X = C.w3fx || []; if (!X.length) return;
+    var b = B.filter(function (x) { return x[0] === p.barId; })[0], el = f.elements.namedItem('name'), nm = el ? el.value.trim() : '';
+    var o = { subject: 'Ghép bàn ' + code + ': ' + W(p.haveNam, p.haveNu) + ' cần ' + W(p.needNam, p.needNu) + ' · ' + p.time + ' ' + p.date.split('-').reverse().join('/') + ' · ' + (CN[p.city] || '') + ' · ' + ph,
+      from_name: 'TopChill ghép bàn', botcheck: false, 'Mã bàn': code, 'Tên khách': nm || '(không để tên)', 'SĐT': ph, 'Thành phố': CN[p.city] || p.city,
+      'Quán': b ? b[2] + ' – ' + location.origin + b[3] : 'Chưa chọn, nhờ tổng đài gợi ý', 'Ngày': p.date.split('-').reverse().join('/'), 'Giờ': p.time,
+      'Số người': 'Đang có ' + W(p.haveNam, p.haveNu) + ', cần thêm ' + W(p.needNam, p.needNu), 'Độ tuổi': p.age, 'Ghi chú': p.note, 'Trang': location.href, 'Lúc': new Date().toLocaleString('vi-VN') };
+    X.forEach(function (k) { try { fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(Object.assign({ access_key: k }, o)) }).catch(function () {}); } catch (e) {} });
+  }
   var cs = f.city, bs = f.bar, t0 = vn();
   function fill() { bs.innerHTML = '<option value="">Chưa chọn, nhờ tổng đài gợi ý</option>' + B.filter(function (x) { return x[1] === cs.value; }).map(function (x) { return '<option value="' + x[0] + '">' + E(x[2]) + '</option>'; }).join(''); }
   fill(); cs.onchange = fill; f.date.value = t0; f.date.min = t0;
@@ -254,6 +264,7 @@
     var code = 'GB-' + rnd(4), tk = b64(crypto.getRandomValues(new Uint8Array(32)));
     var p = { t: 'post', code: code, city: cs.value, barId: +bs.value || 0, date: f.date.value, time: f.time.value, age: f.age.value.trim().slice(0, 20), haveNam: n20(f.haveNam.value), haveNu: n20(f.haveNu.value), needNam: n20(f.needNam.value), needNu: n20(f.needNu.value), note: f.note.value.trim().slice(0, 140) };
     m.textContent = 'Đang đăng…'; m.className = 'gb-msg';
+    mailX(code, p, ph);
     Promise.all([gen(EC, ['sign', 'verify']), gen(DH, ['deriveKey'])]).then(function (k) {
       p.pk = pubOf(k[0][0]); p.dh = pubOf(k[1][0]);
       return (AP ? shared(k[1][1], AP.d).then(function (key) { return enc(key, { phone: ph, k: tk }); }) : Promise.resolve(null)).then(function (box) {

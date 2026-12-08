@@ -3,7 +3,7 @@
    - Trên MÁY TÍNH bấm số điện thoại (không gọi được): hiện số to, nút chép số, Zalo, Gọi lại cho tôi. */
 (function () {
   if (window.__bks) return; window.__bks = 1;
-  var TEL = '__HOTLINE__', TELN = TEL.replace(/\s/g, ''), ZALO = '__ZALO__', W3F = '__W3F__';
+  var TEL = '__HOTLINE__', TELN = TEL.replace(/\s/g, ''), ZALO = '__ZALO__', W3F = '__W3F__', W3FX = /*W3F_EXTRA*/[]; /* W3FX: key Web3Forms phụ, mỗi key nhận thêm 1 bản email */
   var DESK = !(window.matchMedia && matchMedia('(pointer:coarse)').matches) && !/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
   var st = document.createElement('style');
   st.textContent = '.bks{position:fixed;inset:0;z-index:300;background:rgba(5,4,10,.6);display:none;align-items:flex-end;justify-content:center}.bks.on{display:flex}' +
@@ -54,10 +54,10 @@
       btn.disabled = true; m.textContent = 'Đang gửi…'; m.className = 'bks-m';
       var where = barName ? barName : document.title.split(' – ')[0];
       try { window.TCLive && TCLive.book({ kind: 'Gọi lại cho tôi', bar: barName || '', phone: ph, page: location.pathname }); } catch (x) {}
-      fetch('https://api.web3forms.com/submit', {
-        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ access_key: W3F, subject: '📲 Khách xin GỌI LẠI: ' + ph + (barName ? ' · ' + barName : ''), from_name: 'TopChill gọi lại', 'SĐT khách': ph, 'Quan tâm': where, 'Trang': location.href, 'Lúc': new Date().toLocaleString('vi-VN') })
-      }).then(function (r) { return r.json(); }).then(function (j) {
+      var cb = { subject: '📲 Khách xin GỌI LẠI: ' + ph + (barName ? ' · ' + barName : ''), from_name: 'TopChill gọi lại', 'SĐT khách': ph, 'Quan tâm': where, 'Trang': location.href, 'Lúc': new Date().toLocaleString('vi-VN') };
+      var w3 = function (k) { return fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(Object.assign({ access_key: k }, cb)) }); };
+      W3FX.forEach(function (k) { try { w3(k).catch(function () {}); } catch (x) {} });
+      w3(W3F).then(function (r) { return r.json(); }).then(function (j) {
         if (j.success === false) throw 0;
         m.innerHTML = '✅ Đã nhận số ' + ph + '. Tổng đài sẽ gọi lại cho bạn trong vài phút.'; m.className = 'bks-m ok'; f.reset();
         try { window.tcConv && tcConv('form'); } catch (x) {}

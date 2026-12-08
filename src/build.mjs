@@ -15,6 +15,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_DIR ? path.resolve(ROOT, process.env.OUT_DIR) : ROOT;
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/config.json'), 'utf8'));
 const PROMO = CFG.promo || { max: 15, golden: '19:00–21:00', advance: 'trước 24h' };
+// Key Web3Forms phụ: mỗi form đặt bàn/đặt phòng gửi thêm 1 bản email tới từng key (key nào thì về email đã đăng ký key đó). Rỗng = như cũ.
+const W3FX = (Array.isArray(CFG.web3formsKeyExtra) ? CFG.web3formsKeyExtra : []).map(k => String(k || '').trim()).filter(k => k && k !== CFG.web3formsKey);
 const SITE = CFG.siteUrl.replace(/\/$/, '');
 const BASE = CFG.basePath.endsWith('/') ? CFG.basePath : CFG.basePath + '/';
 const INDEX = !!CFG.allowIndexing;
@@ -57,7 +59,7 @@ let APP = fs.readFileSync(path.join(ROOT, 'src/app.html'), 'utf8');
   { const BK = CFG.web3formsKey ? { kind: 'w3f', url: 'https://api.web3forms.com/submit', key: CFG.web3formsKey }
       : CFG.bookingEndpoint ? { kind: 'url', url: CFG.bookingEndpoint }
       : CFG.bookingEmail ? { kind: 'fs', url: 'https://formsubmit.co/ajax/' + CFG.bookingEmail } : null;
-    APP = APP.replace("const BOOKING=null;", 'const BOOKING=' + JSON.stringify(BK) + ';'); }
+    APP = APP.replace("const BOOKING=null;", 'const BOOKING=' + JSON.stringify(BK) + ';').replace('const BOOKING_EXTRA=[];', 'const BOOKING_EXTRA=' + JSON.stringify(W3FX) + ';'); }
   APP = APP.split('__PROMO_MAX__').join(String(PROMO.max)).split('__PROMO_GOLDEN__').join(PROMO.golden).split('__PROMO_ADV__').join(PROMO.advance);
   APP = APP.split('__TEL__').join(CFG.hotline.replace(/\s/g, '')).split('__HOTLINE__').join(CFG.hotline);
   APP = APP.replace(/const CONTACT=\{[^}]*\};/, 'const CONTACT=' + JSON.stringify({ tel: CFG.hotline.replace(/\s/g, ''), show: CFG.hotline, zalo: CFG.zalo || CFG.hotline.replace(/\s/g, ''), tg: CFG.telegram || '', tgUser: (CFG.telegramUser || '').replace(/^@/, '') }) + ';');
@@ -685,7 +687,7 @@ const ghepWho = (nam, nu) => [nam ? `${nam} nam` : '', nu ? `${nu} nữ` : ''].f
 function ghepCfg(extra) {
   return Object.assign({ nt: CFG.ntfyTopic || '', tel: TELN, hotline: CFG.hotline,
     cities: Object.fromEntries(CITIES.map(c => [c.id, c.name])), bars: BARS.map(b => [b.id, b.city, b.name, href(b.path)]),
-    adminPub: DATA.ghepAdmin || null,
+    adminPub: DATA.ghepAdmin || null, ...(W3FX.length ? { w3fx: W3FX } : {}),
     static: GHEP.map(g => ({ t: 'post', code: g.code, city: g.city || (g.bar && g.bar.city), barId: g.barId || 0, date: g.date, time: g.time || '21:00', age: g.age || '', haveNam: g.haveNam || 0, haveNu: g.haveNu || 0, needNam: g.needNam || 0, needNu: g.needNu || 0, note: g.note || '' })),
     okList: GHEP_OK.slice(0, 12).map(g => ({ summary: g.summary || '', place: g.bar ? g.bar.name : ((cityOf(g.city) || {}).name || ''), date: g.date })) }, extra || {});
 }
@@ -831,6 +833,7 @@ ${k.images && k.images.length > 1 ? galleryHtml(k.images, i => imageSeo(k, i, `$
     <div class="gb-g2"><label>Ngày<input type="date" name="date"></label><label>Giờ đến<input type="time" name="time" value="20:00"></label></div>
     <div class="gb-g2"><label>Số người<input type="number" name="n" min="1" max="50" value="6"></label><label>Loại phòng<select name="room"><option>Phòng thường</option><option>Phòng VIP</option><option>Phòng tiệc lớn</option></select></label></div>
     <label>Số điện thoại<input name="phone" type="tel" inputmode="tel" maxlength="15" placeholder="09xx xxx xxx"></label>
+    <div class="gb-g2"><label>Tên của bạn<input name="ten" maxlength="40" autocomplete="name" placeholder="Không bắt buộc"></label><label>Ghi chú<input name="note" maxlength="200" placeholder="Không bắt buộc"></label></div>
     <input type="checkbox" name="botcheck" class="gb-hp" tabindex="-1" autocomplete="off">
     <button class="btn btn-gold btn-lg" type="submit">Gửi yêu cầu giữ phòng</button><p class="gb-msg" id="kvMsg" role="status"></p></form>
 </div></section>
@@ -838,7 +841,9 @@ ${near.length ? `<section class="sec"><div class="wrap"><h2>Karaoke gần đây<
 <script>(function(){var f=document.getElementById('kvForm'),m=document.getElementById('kvMsg'),t=new Date(Date.now()+7*3600e3).toISOString().slice(0,10);f.date.value=t;f.date.min=t;
 f.onsubmit=function(e){e.preventDefault();if(f.botcheck.checked)return;var ph=f.phone.value.replace(/\\D/g,'');if(!/^(0|84)\\d{9}$/.test(ph)){m.textContent='Nhập số điện thoại hợp lệ để tổng đài gọi lại.';m.className='gb-msg bad';return}
 m.textContent='Đang gửi…';m.className='gb-msg';var d=f.date.value.split('-').reverse().join('/');try{window.TCLive&&TCLive.book({kind:'Đặt phòng karaoke',bar:${JSON.stringify(k.name)},date:d,time:f.time.value,guests:f.n.value,table:f.room.value,phone:ph})}catch(e){}
-fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:${JSON.stringify(CFG.web3formsKey || '')},subject:'Đặt phòng karaoke: '+${JSON.stringify(k.name)}+' · '+f.time.value+' '+d+' · '+f.n.value+' người · '+ph,from_name:'TopChill karaoke','Quán':${JSON.stringify(k.name + ' – ' + k.addr + ', ' + k.area)},'Ngày':d,'Giờ':f.time.value,'Số người':f.n.value,'Loại phòng':f.room.value,'SĐT':ph})}).then(function(r){return r.json()}).then(function(j){if(j.success===false)throw 0;m.innerHTML='✅ Đã gửi! Tổng đài sẽ gọi lại xác nhận phòng trong vài phút.';m.className='gb-msg ok';try{window.tcConv&&tcConv('form');gtag('event','generate_lead',{method:'karaoke'})}catch(e){}})
+var p={subject:'Đặt phòng karaoke: '+${JSON.stringify(k.name)}+' · '+f.time.value+' '+d+' · '+f.n.value+' người · '+ph,from_name:'TopChill karaoke','Quán':${JSON.stringify(k.name + ' – ' + k.addr + ', ' + k.area)},'Ngày':d,'Giờ':f.time.value,'Số người':f.n.value,'Loại phòng':f.room.value,'Tên khách':f.ten.value.trim()||'(không để tên)','SĐT':ph,'Ghi chú':f.note.value.trim(),'Trang':location.href},w=function(k){return fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({access_key:k},p))})};
+${W3FX.length ? `${JSON.stringify(W3FX)}.forEach(function(k){try{w(k).catch(function(){})}catch(x){}});
+` : ''}w(${JSON.stringify(CFG.web3formsKey || '')}).then(function(r){return r.json()}).then(function(j){if(j.success===false)throw 0;m.innerHTML='✅ Đã gửi! Tổng đài sẽ gọi lại xác nhận phòng trong vài phút.';m.className='gb-msg ok';try{window.tcConv&&tcConv('form');gtag('event','generate_lead',{method:'karaoke'})}catch(e){}})
 .catch(function(){m.innerHTML='Chưa gửi được. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để giữ phòng.';m.className='gb-msg bad'})}})();</script>`;
   write(k.path + 'index.html', page({ title: clip(`${k.name} – karaoke ${k.area}, Hà Nội: giá phòng, đặt phòng`, 65), desc: clip(`${k.name} ở ${k.addr}, ${k.area}, Hà Nội. ${k.segment}, ${ktvPrice(k)}. Xem giờ mở cửa và đặt phòng karaoke không cần cọc qua TopChill.`, 160), pathRel: k.path, ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#dat-phong', 'Gọi giữ phòng'), promo: false }));
 }
@@ -1383,7 +1388,7 @@ fs.copyFileSync(path.join(ROOT, 'src/hscroll.js'), path.join(OUT, 'assets/hscrol
 fs.copyFileSync(path.join(ROOT, 'src/music.js'), path.join(OUT, 'assets/music.js'));
 fs.copyFileSync(path.join(ROOT, 'src/install.js'), path.join(OUT, 'assets/install.js'));
 fs.copyFileSync(path.join(ROOT, 'src/stats.js'), path.join(OUT, 'assets/stats.js'));
-fs.writeFileSync(path.join(OUT, 'assets/booksheet.js'), fs.readFileSync(path.join(ROOT, 'src/booksheet.js'), 'utf8').replace('__HOTLINE__', CFG.hotline).replace('__ZALO__', CFG.zalo || CFG.hotline.replace(/\s/g, '')).replace('__W3F__', CFG.web3formsKey || ''));
+fs.writeFileSync(path.join(OUT, 'assets/booksheet.js'), fs.readFileSync(path.join(ROOT, 'src/booksheet.js'), 'utf8').replace('__HOTLINE__', CFG.hotline).replace('__ZALO__', CFG.zalo || CFG.hotline.replace(/\s/g, '')).replace('__W3F__', CFG.web3formsKey || '').replace('/*W3F_EXTRA*/[]', JSON.stringify(W3FX)));
 // ảnh bar đã up
 { const src = path.join(ROOT, 'content/img/bars'), dst = path.join(OUT, 'img/bars');
   const cp = (a, b) => { fs.mkdirSync(b, { recursive: true }); for (const f of fs.readdirSync(a, { withFileTypes: true })) { if (f.isDirectory()) cp(path.join(a, f.name), path.join(b, f.name)); else if (/\.(webp|jpe?g|png)$/i.test(f.name)) fs.copyFileSync(path.join(a, f.name), path.join(b, f.name)); } };
@@ -1395,7 +1400,7 @@ fs.writeFileSync(path.join(OUT, 'assets/booksheet.js'), fs.readFileSync(path.joi
 GENERATED.push('assets/site.css', 'assets/chat.css', 'assets/chat.js', 'assets/ghep.js', 'assets/hscroll.js', 'assets/music.js', 'assets/install.js', 'assets/booksheet.js', 'assets/stats.js');
 {
   const order = ranked(BARS);
-  const data = { base: BASE, nt: CFG.ntfyTopic || '', ap: DATA.ghepAdmin || null, promoMax: PROMO.max, w3f: CFG.web3formsKey || '', hotline: CFG.hotline, demo: !!CFG.chatDemo && !(CFG.tawkPropertyId && CFG.tawkWidgetId), zalo: CFG.zalo || '', messenger: CFG.messenger || '', telegram: CFG.telegram || '',
+  const data = { base: BASE, nt: CFG.ntfyTopic || '', ap: DATA.ghepAdmin || null, promoMax: PROMO.max, w3f: CFG.web3formsKey || '', ...(W3FX.length ? { w3fx: W3FX } : {}), hotline: CFG.hotline, demo: !!CFG.chatDemo && !(CFG.tawkPropertyId && CFG.tawkWidgetId), zalo: CFG.zalo || '', messenger: CFG.messenger || '', telegram: CFG.telegram || '',
     tawkPropertyId: CFG.tawkPropertyId || '', tawkWidgetId: CFG.tawkWidgetId || '',
     cities: CITIES.map(c => ({ id: c.id, name: c.name })),
     bars: BARS.map(b => ({ id: b.id, name: b.name, slug: b.slug, city: b.city, cityName: cityOf(b.city).name, type: b.type, rating: b.rating, partner: P(b), price: b.price, priceKnown: b.priceKnown !== false, hoursKnown: b.hoursKnown !== false, deal: b.deal, gpct: b.gpct, gLabel: b.gLabel, hours: b.hours, bonus: b.bonus, rank: order.indexOf(b) })) };
