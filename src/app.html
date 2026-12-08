@@ -1148,6 +1148,22 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .rk-cta .btn{min-height:42px;font-size:14.5px}
 }
 .tcsc{display:inline-flex;align-items:center;gap:4px;color:var(--gold);font-weight:700;white-space:nowrap}.tcsc b{background:var(--gold);color:#1a1206;border-radius:5px;padding:0 5px;line-height:1.45}
+
+/* Thanh Gọi + Zalo luôn hiện trên điện thoại */
+.bnav{flex-wrap:wrap}
+.bn-cta{flex:1 1 100%;display:flex;gap:8px;padding:2px 0 6px}
+.bn-cta a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:14px;color:#fff;font-weight:900;font-size:18px;text-decoration:none;white-space:nowrap}
+.bn-call{background:#22c55e;box-shadow:0 0 16px rgba(34,197,94,.45)}
+.bn-zalo{background:#0068ff;box-shadow:0 0 16px rgba(0,104,255,.4)}
+@media (max-width:1100px){
+  .bnav a:not(.bn-call):not(.bn-zalo){min-height:40px;padding:2px;font-size:10.5px;gap:0}
+  .bnav a:not(.bn-call):not(.bn-zalo) i{font-size:16px}
+  .view{padding-bottom:170px}footer{padding-bottom:160px}
+  .fab{display:none!important}
+  .tcw,.tcc-fab{bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
+  .tcm{bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
+  body:has(.modal:not([hidden])) .bnav{display:none}
+}
 </style>
 
 <header class="hdr"><div class="wrap hdr-in">
@@ -1219,7 +1235,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 
   <section class="flash" id="flashSec" aria-label="Flash sale đặt bàn"><div class="wrap">
     <div class="fs-head"><span class="fs-bolt" aria-hidden="true">⚡</span><div class="fs-ttl"><h2>FLASH SALE TỐI NAY</h2><p>Giảm đến <b>__PROMO_MAX__% bill</b> · đặt __PROMO_ADV__ hoặc giờ vàng __PROMO_GOLDEN__</p></div>
-      <div class="fs-cd" data-fscd><small><span data-fslbl>Giờ vàng bắt đầu sau</span></small><div class="fs-clock" data-fsclk><i>00</i><i>00</i><i>00</i></div></div></div>
+      <div class="fs-cd" data-fscd><small><span data-fslbl>Giờ vàng mỗi tối</span></small><div class="fs-clock" data-fsclk><i>__PROMO_GOLDEN__</i></div></div></div>
     <div class="fs-tabs" id="fsTabs"></div>
     <div class="fs-row" id="fsRow"></div>
     <p class="fs-note">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</p>
@@ -1419,6 +1435,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 </div></footer>
 
 <nav class="bnav" id="bnav">
+  <div class="bn-cta"><a class="bn-call" href="tel:0838000222" aria-label="Gọi tổng đài TopChill 0838 000 222">📞 Gọi</a><a class="bn-zalo" href="https://zalo.me/0838000222" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài TopChill">💬 Zalo</a></div>
   <a href="/" data-v="home"><i>⌂</i>Trang chủ</a>
   <a href="/kham-pha/" data-v="bars"><i>◎</i>Khám phá</a>
   <a href="/karaoke-ha-noi/" class="bn-kv"><i>🎤</i>Karaoke</a>
@@ -1499,7 +1516,7 @@ const BARS=[
 ];
 const pad=n=>String(n).padStart(2,'0');
 /* Khung giờ: mở cửa → đóng cửa, 2 giờ đầu là giờ vàng */
-const isP=b=>b.partner!==false;const tcB=b=>b.tc?`<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>`:'';const addrTxt=b=>[b.addr,b.addr&&b.addr.includes(b.area)?'':b.area,cityName(b.city)].filter(Boolean).join(', ');const addrHTML=b=>`<div class="addr"><span class="ico">📍</span>${escH(addrTxt(b))}</div>`;const hrs=b=>b.hoursKnown===false?'Liên hệ tổng đài':b.hours;const priceTxt=b=>b.priceKnown===false?'Giá: liên hệ tổng đài':`Từ <b>${b.price[0]}k</b> – ${b.price[1]}k / người`;
+const isP=b=>b.partner!==false;const tcB=b=>b.tc?`<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>`:'';const addrTxt=b=>[b.addr,b.addr&&b.addr.includes(b.area)?'':b.area,cityName(b.city)].filter(Boolean).join(', ');const addrHTML=b=>`<div class="addr"><span class="ico">📍</span>${escH(addrTxt(b))}</div>`;const hrs=b=>b.hoursKnown===false?'Mở tối đến khuya, gọi xác nhận':b.hours;const priceTxt=b=>b.priceKnown===false?'Gọi để giữ bàn':`Từ <b>${b.price[0]}k</b> – ${b.price[1]}k / người${b.priceEst?' <small>(tham khảo)</small>':''}`;
 CITIES.forEach(c=>{c.n=BARS.filter(b=>b.city===c.id).length});
 BARS.forEach(b=>{if(!isP(b)){b.deal=0;b.gpct=0;b.bonus='';b.rating=null;b.reviews=0}const o=+b.hours.slice(0,2);let c=+b.hours.slice(8,10);if(c<=o)c+=24;b.open=o;b.close=c;b.slots=[];for(let t=o;t<c;t++)b.slots.push(pad(t%24)+':00');b.golden=b.gpct?b.slots.slice(0,2):[];b.gLabel=`${b.golden[0]}–${pad((o+2)%24)}:00`});
 
@@ -1615,9 +1632,10 @@ function renderFlash(){
       <div class="fs-b"><h3><a href="/bar/${slugOf(b)}/">${escH(b.name)}</a></h3><div class="fs-ad">📍 ${escH(addrTxt(b))}</div>
       <a class="fs-call" href="tel:${CONTACT.tel}">📞 GỌI GIỮ ƯU ĐÃI</a><button type="button" class="fs-bk" data-book="${b.id}">hoặc đặt bàn online</button></div></article>`}).join('');
 }
-function fsTick(){const g='__PROMO_GOLDEN__'.match(/(\d{1,2}):\d{2}\D+(\d{1,2}):\d{2}/)||[0,19,21];const a=+g[1],z=+g[2];const n=new Date(),h=n.getHours(),t=new Date(n);let l,live=false;
-  if(h<a){t.setHours(a,0,0,0);l='Giờ vàng bắt đầu sau'}else if(h<z){t.setHours(z,0,0,0);l='Giờ vàng kết thúc sau';live=true}else{t.setDate(t.getDate()+1);t.setHours(a,0,0,0);l='Giờ vàng tối mai bắt đầu sau'}
-  const s=Math.max(0,Math.floor((t-n)/1000)),p=v=>String(v).padStart(2,'0');
+function fsTick(){const g='__PROMO_GOLDEN__'.match(/(\d{1,2}):\d{2}\D+(\d{1,2}):\d{2}/)||[0,19,21];const a=+g[1]*3600,z=+g[2]*3600;const d=Math.floor((Date.now()/1000+25200)%86400);let s,l,live=false;
+  /* giờ Việt Nam (UTC+7), không phụ thuộc múi giờ máy khách */
+  if(d<a){s=a-d;l='Giờ vàng bắt đầu sau'}else if(d<z){s=z-d;l='Giờ vàng kết thúc sau';live=true}else{s=86400-d+a;l='Giờ vàng tối mai bắt đầu sau'}
+  const p=v=>String(v).padStart(2,'0');
   document.querySelectorAll('[data-fscd]').forEach(el=>{el.querySelector('[data-fslbl]').innerHTML=(live?'<span class="fs-live">ĐANG DIỄN RA</span> ':'')+l;el.querySelector('[data-fsclk]').innerHTML=`<i>${p(Math.floor(s/3600))}</i><i>${p(Math.floor(s%3600/60))}</i><i>${p(s%60)}</i>`})}
 fsTick();setInterval(fsTick,1000);
 
@@ -1776,7 +1794,7 @@ function openBar(id,time,fromRoute){
   document.getElementById('sheet').innerHTML=`
     <div class="sheet-art${cur.images&&cur.images.length?' has-real':''}">${cur.images&&cur.images.length?heroStage(cur.images[0],cur.name):barImg(cur,1400)}<button class="close" id="closeM" aria-label="Đóng">✕</button><button type="button" class="share-bar" id="shareBar" aria-label="Gửi link bar này">🔗 Gửi link</button>
       <div class="sheet-title"><div class="badges" style="position:static;margin-bottom:8px">${cur.boost==='top'?'<span class="badge top">★ Top '+cityName(cur.city)+'</span>':''}${cur.boost==='hot'?'<span class="badge hot">Hot</span>':''}<span class="badge type">${cur.type}</span></div><h2>${cur.name}</h2>
-      <div class="meta" style="margin-top:6px;font-size:14px">${cur.tc?`<span>${tcB(cur)}</span>`:''}<span>${cur.area}, ${cityName(cur.city)}</span><span>${cur.addr}</span></div></div></div>
+      <div class="meta" style="margin-top:6px;font-size:14px">${cur.tc?`<span>${tcB(cur)}</span>`:''}<span>${cur.area}, ${cityName(cur.city)}</span><span>${cur.addr?escH(cur.addr):'<a href="https://zalo.me/0838000222" target="_blank" rel="noopener">📍 Nhắn Zalo nhận địa chỉ</a>'}</span></div></div></div>
     <div class="sheet-body">
       <div style="min-width:0">
         <a class="mbn" href="/thanh-vien/"><span>🎁</span><span class="mbn-t"><b>Thành viên<i class="mbn-x"> TopChill</i></b> · ưu đãi mỗi tháng<i class="mbn-x">, giảm đến 10% bill</i></span><span class="mbn-go">Đăng ký ›</span></a>

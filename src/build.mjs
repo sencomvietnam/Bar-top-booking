@@ -48,6 +48,36 @@ const fmtDate = d => { const [y, m, dd] = String(d).split('-'); return `${dd}/${
 /* Dữ liệu bar, khuyến mãi, dải tin: content/data.json (sửa bằng trang /quan-ly/) */
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/data.json'), 'utf8'));
 const TODAY_ISO = new Date().toISOString().slice(0, 10);
+/* Ẩn địa chỉ chi tiết: chỉ hiện khu vực, khách nhắn/gọi tổng đài để nhận địa chỉ.
+   Chỉ xử lý lúc build, không sửa data.json (admin vẫn giữ địa chỉ gốc). */
+const HIDE_ADDR = CFG.hideAddress !== false;
+if (HIDE_ADDR) {
+  const SKIP = new Set(['images', 'imageSeo', 'stockImage', 'sources', 'photoSources', 'addr', 'name', 'slug', 'id']);
+  const esc_re = t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const scrub = (v, pats, area) => typeof v === 'string' ? pats.reduce((t, re) => t.replace(re, area), v)
+    : Array.isArray(v) ? v.map(x => scrub(x, pats, area))
+    : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, SKIP.has(k) ? x : scrub(x, pats, area)])) : v;
+  for (const list of [DATA.bars || [], DATA.ktv || []]) for (const b of list) {
+    const a = String(b.addr || '').trim(); if (!a) continue;
+    const parts = [a, a.split(',').slice(0, 2).join(',').trim(), a.split(',')[0].trim()].filter((x, i, arr) => x.length >= 6 && arr.indexOf(x) === i && /\d|đường|phố|ngõ|hẻm|lô|số/i.test(x));
+    const pats = parts.map(x => new RegExp('(?:số\\s+)?' + esc_re(x), 'gi'));
+    for (const k of Object.keys(b)) if (!SKIP.has(k)) b[k] = scrub(b[k], pats, b.area || '');
+    b.addr = '';
+  }
+}
+/* Giá tham khảo cho quán chưa có giá: trung vị các quán cùng thành phố + loại hình (đánh dấu priceEst = ước tính) */
+{
+  const known = DATA.bars.filter(b => !b.hidden && b.priceKnown !== false && b.price && b.price[0] > 0);
+  const med = a => { const s = [...a].sort((x, y) => x - y); return s.length ? s[Math.floor((s.length - 1) / 2)] : 0; };
+  const r50 = v => Math.max(100, Math.round(v / 50) * 50);
+  const est = (b) => {
+    for (const f of [x => x.city === b.city && x.type === b.type, x => x.type === b.type, () => true]) {
+      const g = known.filter(f); if (g.length >= 3) return [r50(med(g.map(x => x.price[0]))), r50(med(g.map(x => x.price[1])))];
+    }
+    return [300, 700];
+  };
+  for (const b of DATA.bars) if (!b.hidden && (b.priceKnown === false || !b.price || !b.price[0])) { b.price = est(b); b.priceKnown = true; b.priceEst = true; }
+}
 /* K18: nhãn "đối tác" chỉ gắn cho quán có trong src/config.json > partnersConfirmed (danh sách Sếp xác nhận, S6).
    Quán còn lại không hiện nhãn/phân khúc "Đối tác". Bỏ mọi câu, mục nhắc 9Life trong mô tả và "Điểm nổi bật".
    Trường bản quyền ảnh (creditText/acquireLicensePage) giữ nguyên tới khi có S15. */
@@ -88,20 +118,20 @@ vm.runInContext(
   grab('const POOL={', 'function imgTag') +
   ';this.out={CITIES,BARS,MENU,POOL,TYPE_POOL,CITY_IMG};', ctx);
 const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
-/* K30: dữ liệu nhúng trong /, /kham-pha/, /hoi-nhom/ bỏ trường nguồn nội bộ (source9lifeId, sources, photoSources, priceEst)
-   và imageSeo (app không dùng). Chỉ lọc bản nhúng vào app, sau khi build đã đọc BARS đầy đủ ở trên:
+/* K30: dữ liệu nhúng trong /, /kham-pha/, /hoi-nhom/ bỏ trường nguồn nội bộ (source9lifeId, sources, photoSources)
+   và imageSeo (app không dùng). Giữ priceEst: app dùng để hiện "(tham khảo)" cạnh giá ước tính. Chỉ lọc bản nhúng vào app, sau khi build đã đọc BARS đầy đủ ở trên:
    trang quán, JSON-LD ảnh và sitemap ảnh vẫn dùng imageSeo như cũ. */
-{ const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'priceEst', 'imageSeo'];
+{ const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'imageSeo'];
   const appBar = b => Object.fromEntries(Object.entries(b).filter(([k]) => !APP_DROP.includes(k)));
   const full = 'const BARS=' + JSON.stringify(LIVE_BARS) + ';', i = APP.indexOf(full);
   if (i < 0) throw new Error('K30: không tìm thấy BARS đã nhúng trong app.html');
   APP = APP.slice(0, i) + 'const BARS=' + JSON.stringify(LIVE_BARS.map(appBar)) + ';' + APP.slice(i + full.length); }
 const pad = n => String(n).padStart(2, '0');
 const P = b => b.partner !== false;
-const hoursTxt = b => b.hoursKnown === false ? 'Liên hệ tổng đài' : b.hours;
+const hoursTxt = b => b.hoursKnown === false ? 'Mở tối đến khuya, gọi xác nhận' : b.hours;
 /* Điểm TopChill: điểm biên tập (src/score.mjs), không phải đánh giá của khách */
 const tcBadge = b => b.tc ? `<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>` : '';
-const priceTxtS = b => b.priceKnown === false ? 'Giá: liên hệ' : `${b.price[0]}k–${b.price[1]}k/người`;
+const priceTxtS = b => b.priceKnown === false ? 'Gọi để giữ bàn' : `${b.priceEst ? 'Khoảng ' : ''}${b.price[0]}k–${b.price[1]}k/người`;
 // Gallery ảnh: vuốt ngang trên điện thoại, lưới trên máy tính, bấm để phóng to (lightbox).
 const galSrc = u => /^https?:/.test(u) ? u : (BASE + String(u).replace(/^\//, ''));
 function galleryHtml(list, metaOf, name, bare = false) {
@@ -423,8 +453,8 @@ function footer() {
 
 const TELN = CFG.hotline.replace(/\s/g, '');
 /* Dải khuyến mãi kéo khách gọi điện: % to + điều kiện đặt trước / giờ vàng. */
-const promoStrip = () => `<aside class="promo" aria-label="Ưu đãi đặt bàn"><div class="wrap promo-in"><div class="promo-t"><b class="promo-pct">GIẢM ĐẾN ${PROMO.max}% BILL</b><span>Đặt bàn ${esc(PROMO.advance)} hoặc đến <b>giờ vàng ${esc(PROMO.golden)}</b></span></div><a class="promo-call" href="tel:${TELN}">📞 Gọi giữ ưu đãi ${esc(CFG.hotline)}</a><small class="promo-n">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</small></div></aside>`;
-function page(opts, body, { mcta = '', promo = true } = {}) {
+const promoStrip = () => `<aside class="promo" aria-label="Ưu đãi đặt bàn"><div class="wrap promo-in"><div class="promo-t"><b class="promo-pct">GIẢM ĐẾN ${PROMO.max}% BILL</b><span>Đặt bàn ${esc(PROMO.advance)} hoặc đến <b>giờ vàng ${esc(PROMO.golden)}</b></span></div><div class="promo-acts"><a class="promo-call" href="tel:${TELN}">📞 Gọi giữ ưu đãi</a><a class="promo-zalo" href="${ZALO_URL}" target="_blank" rel="noopener">💬 Nhắn Zalo</a></div><small class="promo-n">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</small></div></aside>`;
+function page(opts, body, { promo = true } = {}) {
   return `<!doctype html>
 <html lang="vi">
 <head>
@@ -437,13 +467,15 @@ ${promo ? promoStrip() : ''}
 ${body}
 </main>
 ${footer()}
-${mcta}
+${mctaBar()}
 ${CHAT_TAGS()}
 </body>
 </html>
 `;
 }
-const mctaBar = (label, link, callLabel = 'Gọi nhận ưu đãi') => `<div class="mcta"><a class="btn call" href="tel:${CFG.hotline.replace(/\s/g, '')}" aria-label="${esc(callLabel)}: gọi tổng đài ${esc(CFG.hotline)}">📞 Gọi ngay</a><a class="btn zalo" href="https://zalo.me/${CFG.zalo || CFG.hotline.replace(/\s/g, '')}" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài">💬 Zalo</a><a class="btn btn-gold" href="${link}">${esc(label)}</a></div>`;
+const ZALO_URL = `https://zalo.me/${CFG.zalo || CFG.hotline.replace(/\s/g, '')}`;
+const ADDR_ASK = `<br><small><a href="tel:${CFG.hotline.replace(/\s/g, '')}">Gọi</a> hoặc <a href="${ZALO_URL}" target="_blank" rel="noopener">nhắn Zalo</a> để nhận địa chỉ chính xác</small>`;
+const mctaBar = () => `<div class="mcta mcta2"><a class="btn call" href="tel:${CFG.hotline.replace(/\s/g, '')}" aria-label="Gọi tổng đài TopChill ${esc(CFG.hotline)}">📞 Gọi</a><a class="btn zalo" href="${ZALO_URL}" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài TopChill">💬 Zalo</a></div>`;
 
 /* ---------- 5. Thẻ dùng chung ---------- */
 function postCard(p) {
@@ -670,7 +702,7 @@ ${evs.length ? `<section class="sec"><div class="wrap narrow"><h2>Sự kiện s�
 <section class="sec"><div class="wrap narrow">
   <h2>Đi bar ở ${esc(A.name)}: gợi ý cho một tối</h2>
   <div class="prose">${route}
-    <div class="tbl"><table><thead><tr><th>Quán</th><th>Loại hình</th><th>Địa chỉ</th><th>Mức chi tham khảo</th></tr></thead><tbody>${bars.map(b => `<tr><td>${link(b)}</td><td>${esc(b.type)}</td><td>${esc(b.addr || b.area)}</td><td>${b.priceKnown !== false && b.price[1] > 0 ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td></tr>`).join('')}</tbody></table></div>
+    <div class="tbl"><table><thead><tr><th>Quán</th><th>Loại hình</th><th>${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><th>Mức chi tham khảo</th></tr></thead><tbody>${bars.map(b => `<tr><td>${link(b)}</td><td>${esc(b.type)}</td><td>${esc(b.addr || b.area)}</td><td>${b.priceKnown !== false && b.price[1] > 0 ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td></tr>`).join('')}</tbody></table></div>
     <h3>Lưu ý khi đi</h3>
     <ul>${[COMMON_TIPS[0], COMMON_TIPS[1], 'Các quán trong khu khá gần nhau, nên đi bộ hoặc gọi xe thay vì tự lái.', COMMON_TIPS[3], COMMON_TIPS[4]].map(x => `<li>${esc(x)}</li>`).join('')}</ul>
   </div>
@@ -849,7 +881,7 @@ function ktvPage(k) {
   const body = `
 <div class="kv-hero kv-dt"><div class="wrap">${crumbsHtml(crumbs)}
   <div class="kv-head"><div class="kv-img big">${ktvPh(k, 1200)}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a>${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}
-    <div class="kv-ov"><span class="kv-eb">🎤 Karaoke · ${esc(k.area)}</span><h1>${esc(k.name)}</h1><p class="kv-ad">📍 ${esc(ktvAddr(k))}, Hà Nội · <a href="${maps}" target="_blank" rel="noopener">Chỉ đường</a></p></div></div>
+    <div class="kv-ov"><span class="kv-eb">🎤 Karaoke · ${esc(k.area)}</span><h1>${esc(k.name)}</h1><p class="kv-ad">📍 ${esc(ktvAddr(k))}, Hà Nội · ${HIDE_ADDR ? `<a href="${ZALO_URL}" target="_blank" rel="noopener">Nhắn lấy địa chỉ</a>` : `<a href="${maps}" target="_blank" rel="noopener">Chỉ đường</a>`}</p></div></div>
   <div class="kv-side">
   <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi')}</b></div>${k.segment ? `<div><small>Phân khúc</small><b>${esc(k.segment)}</b></div>` : ''}</div>
   ${k.features && k.features.length ? `<div class="kv-feat">${k.features.slice(0, 4).map(f => `<span>✓ ${esc(f)}</span>`).join('')}</div>` : ''}
@@ -862,7 +894,7 @@ ${k.images && k.images.length > 1 ? galleryHtml(k.images, i => imageSeo(k, i, `$
   <h2>Giới thiệu ${esc(k.name)}</h2>${k.desc ? `<p>${esc(k.desc)}</p>` : ''}
   ${k.stockImage ? `<p class="kv-note">${esc(k.stockImage.notice)} · <a href="${esc(k.stockImage.source)}" target="_blank" rel="nofollow noopener">${esc(k.stockImage.credit)}</a></p>` : ''}
   ${k.features && k.features.length ? `<h3>Điểm nổi bật</h3><ul>${k.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
-  <table class="kv-tb"><tr><th>Địa chỉ</th><td>${esc(ktvAddr(k))}, Hà Nội</td></tr>${k.segment ? `<tr><th>Phân khúc</th><td>${esc(k.segment)}</td></tr>` : ''}<tr><th>Giá phòng tham khảo</th><td>${esc(ktvPrice(k))}</td></tr><tr><th>Giờ mở cửa</th><td>${esc(k.hours || 'Gọi tổng đài để xác nhận')}</td></tr></table>
+  <table class="kv-tb"><tr><th>${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><td>${esc(ktvAddr(k))}, Hà Nội${HIDE_ADDR ? ADDR_ASK : ''}</td></tr>${k.segment ? `<tr><th>Phân khúc</th><td>${esc(k.segment)}</td></tr>` : ''}<tr><th>Giá phòng tham khảo</th><td>${esc(ktvPrice(k))}</td></tr><tr><th>Giờ mở cửa</th><td>${esc(k.hours || 'Gọi tổng đài để xác nhận')}</td></tr></table>
   <p class="kv-note">Thông tin tổng hợp từ nguồn công khai, giá và giờ có thể thay đổi. Gọi ${esc(CFG.hotline)} để xác nhận trước khi đến.</p>
 </div></section>
 <section class="sec" id="dat-phong"><div class="wrap narrow">
@@ -931,7 +963,7 @@ function bitems(bars, c) {
 }
 
 /* Flash sale: top 5 bar của thành phố + đếm ngược giờ vàng thật (theo giờ máy khách). */
-const FS_JS = `<script>(function(){var g=${JSON.stringify(PROMO.golden)}.match(/(\\d{1,2}):\\d{2}\\D+(\\d{1,2}):\\d{2}/)||[0,19,21],a=+g[1],z=+g[2];function p(v){return(v<10?'0':'')+v}function t(){var n=new Date(),h=n.getHours(),x=new Date(n),l,live=0;if(h<a){x.setHours(a,0,0,0);l='Giờ vàng bắt đầu sau'}else if(h<z){x.setHours(z,0,0,0);l='Giờ vàng kết thúc sau';live=1}else{x.setDate(x.getDate()+1);x.setHours(a,0,0,0);l='Giờ vàng tối mai bắt đầu sau'}var s=Math.max(0,Math.floor((x-n)/1000));document.querySelectorAll('[data-fscd]').forEach(function(e){e.querySelector('[data-fslbl]').innerHTML=(live?'<span class="fs-live">ĐANG DIỄN RA</span> ':'')+l;e.querySelector('[data-fsclk]').innerHTML='<i>'+p(Math.floor(s/3600))+'</i><i>'+p(Math.floor(s%3600/60))+'</i><i>'+p(s%60)+'</i>'})}t();setInterval(t,1000)})();</script>`;
+const FS_JS = `<script>(function(){var g=${JSON.stringify(PROMO.golden)}.match(/(\\d{1,2}):\\d{2}\\D+(\\d{1,2}):\\d{2}/)||[0,19,21],a=+g[1]*3600,z=+g[2]*3600;function p(v){return(v<10?'0':'')+v}function t(){var d=Math.floor((Date.now()/1000+25200)%86400),s,l,live=0;if(d<a){s=a-d;l='Giờ vàng bắt đầu sau'}else if(d<z){s=z-d;l='Giờ vàng kết thúc sau';live=1}else{s=86400-d+a;l='Giờ vàng tối mai bắt đầu sau'}document.querySelectorAll('[data-fscd]').forEach(function(e){e.querySelector('[data-fslbl]').innerHTML=(live?'<span class="fs-live">ĐANG DIỄN RA</span> ':'')+l;e.querySelector('[data-fsclk]').innerHTML='<i>'+p(Math.floor(s/3600))+'</i><i>'+p(Math.floor(s%3600/60))+'</i><i>'+p(s%60)+'</i>'})}t();setInterval(t,1000)})();</script>`;
 function flashBlock(c, bars) {
   const top = bars.slice(0, 5); if (!top.length) return '';
   const cards = top.map((b, i) => `<article class="fs-card"><a class="fs-ph" href="${href(b.path)}">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`, { ratio: [16, 10] })}<span class="fs-no">#${i + 1}</span><span class="fs-off">${P(b) && b.deal ? `<small>GIẢM</small>${b.deal + (b.gpct || 0)}%` : `<small>GIẢM ĐẾN</small>${PROMO.max}%`}</span><span class="fs-gv">⚡ Giờ vàng ${esc(PROMO.golden)}</span></a>
@@ -939,7 +971,7 @@ function flashBlock(c, bars) {
   <a class="fs-call" href="tel:${TELN}">📞 GỌI GIỮ ƯU ĐÃI</a><a class="fs-bk" href="${bookHref(b)}">hoặc đặt bàn online</a></div></article>`).join('');
   return `<section class="flash" aria-label="Flash sale bar ${esc(c.name)}"><div class="wrap">
   <div class="fs-head"><span class="fs-bolt" aria-hidden="true">⚡</span><div class="fs-ttl"><h2>FLASH SALE BAR ${esc(c.name.toUpperCase())}</h2><p>Top 5 tối nay · giảm đến <b>${PROMO.max}% bill</b> khi đặt ${esc(PROMO.advance)} hoặc giờ vàng ${esc(PROMO.golden)}</p></div>
-  <div class="fs-cd" data-fscd><small><span data-fslbl>Giờ vàng bắt đầu sau</span></small><div class="fs-clock" data-fsclk><i>00</i><i>00</i><i>00</i></div></div></div>
+  <div class="fs-cd" data-fscd><small><span data-fslbl>Giờ vàng mỗi tối</span></small><div class="fs-clock" data-fsclk><i>${esc(PROMO.golden)}</i></div></div></div>
   <div class="fs-row">${cards}</div>
   <p class="fs-note">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</p>
 </div></section>${FS_JS}`;
@@ -1002,13 +1034,13 @@ function barPage(b) {
   const desc = clip(`${b.name}, ${b.type.toLowerCase()} ở ${b.area}, ${c.name}.${hk ? ` Mở ${b.hours}.` : ''}${pk ? ` ${b.price[0]}k–${b.price[1]}k/người.` : ''} ${p ? `Đặt qua TopChill giảm ${b.deal}%${b.gpct ? `, giờ vàng giảm thêm ${b.gpct}%` : ''}${b.bonus ? ', ' + b.bonus.toLowerCase() : ''}.` : `${b.desc} Đặt bàn nhanh qua tổng đài TopChill.`}`, 160);
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [b.name, b.path]];
   const menu = [];
-  const where = [b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', ');
+  const where = [b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, b.area && b.area.includes(c.name) ? '' : c.name].filter(Boolean).join(', ');
   const faq = [];
   if (hk) faq.push({ q: `${b.name} mở cửa mấy giờ?`, a: `${b.name} mở cửa từ ${b.hours}.${b.gpct ? ` Giờ vàng ${b.gLabel} được giảm thêm ${b.gpct}% khi đặt bàn qua TopChill.` : ''} Giờ có thể thay đổi vào dịp lễ, nên gọi ${CFG.hotline} để xác nhận.` });
   if (pk || menu.length) faq.push({ q: `Đi ${b.name} hết bao nhiêu tiền?`, a: `${pk ? `Mức chi tham khảo ${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ mỗi người.` : ''} ${menu.length ? `Đồ uống nổi bật: ${menu.map(m => `${m[0]} ${fmt(m[1])}.000đ`).join(', ')}.` : ''}${p ? ` Đặt qua TopChill được giảm ${b.deal}% tổng bill.` : ''}`.trim() });
   if (b.dress || b.music) faq.push({ q: `${b.name} có dress code không?`, a: `${b.dress ? `Dress code: ${b.dress}.` : 'Nên mặc lịch sự, smart casual.'}${b.music ? ` Nhạc: ${b.music}.` : ''}` });
-  faq.push({ q: `${b.name} ở đâu?`, a: `${b.name} nằm tại ${where}.` });
-  const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([b.name, b.addr, b.area, c.name].filter(Boolean).join(', '));
+  faq.push({ q: `${b.name} ở đâu?`, a: HIDE_ADDR ? `${b.name} nằm ở khu vực ${where}. Gọi ${CFG.hotline} hoặc nhắn Zalo để nhận địa chỉ chính xác và giữ bàn.` : `${b.name} nằm tại ${where}.` });
+  const mapUrl = HIDE_ADDR ? '' : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([b.name, b.addr, b.area, c.name].filter(Boolean).join(', '));
   const story = barStory(b, { esc, fmt, land: LAND[b.city + '|' + b.type], areas: areasOf(b), c, href, hotline: CFG.hotline, bars: ranked(BARS), P, pk, hk, mapUrl });
   faq.push(...story.extraFaq);
   const others = ranked(BARS.filter(x => x.city === b.city && x.id !== b.id)).slice(0, 3);
@@ -1044,10 +1076,10 @@ function barPage(b) {
     ${tcBlock(b)}
     <h2 style="margin-top:28px">Thông tin cần biết</h2>
     <table class="info"><tbody>
-      <tr><th scope="row">Địa chỉ</th><td>${esc(where)}</td></tr>
+      <tr><th scope="row">${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><td>${esc(where)}${HIDE_ADDR ? ADDR_ASK : ''}</td></tr>
       <tr><th scope="row">Giờ mở cửa</th><td>${esc(hoursTxt(b))}</td></tr>
       ${b.gpct ? `<tr><th scope="row">Giờ vàng</th><td>${b.gLabel}, giảm thêm ${b.gpct}%</td></tr>` : ''}
-      <tr><th scope="row">Mức chi</th><td>${pk ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ / người` : 'Liên hệ tổng đài'}</td></tr>
+      <tr><th scope="row">Mức chi</th><td>${pk ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ / người${b.priceEst ? ' <small>(tham khảo)</small>' : ''}` : 'Gọi để giữ bàn'}<br><small><a href="tel:${TELN}">📞 Gọi để giữ bàn</a></small></td></tr>
       ${b.music ? `<tr><th scope="row">Nhạc</th><td>${esc(b.music)}</td></tr>` : ''}
       ${b.dress ? `<tr><th scope="row">Dress code</th><td>${esc(b.dress)}</td></tr>` : ''}
     </tbody></table>
