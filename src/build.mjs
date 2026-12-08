@@ -27,6 +27,12 @@ const slugify = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(
   .toLowerCase().replace(/&/g, ' va ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const fmt = n => Number(n).toLocaleString('vi-VN');
 const url = p => SITE + '/' + p.replace(/^\//, '');          // URL tuyệt đối
+/* Danh sách SEO (src/seo/*.txt): mỗi dòng một đường dẫn, phần sau dấu # là ghi chú.
+   - noindex-s3.txt: trang S3 tuần 1, đặt meta robots "noindex, follow" và bỏ khỏi sitemap.xml; trang và link nội bộ giữ nguyên.
+   - sitemap-anh-bo.txt: ảnh không đưa vào image:image của sitemap.xml; file ảnh và ảnh trên trang giữ nguyên. */
+const seoList = f => { const p = path.join(ROOT, 'src/seo', f); return fs.existsSync(p) ? fs.readFileSync(p, 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : []; };
+const NOINDEX_FOLLOW = new Set(seoList('noindex-s3.txt').map(x => x.replace(/^https?:\/\/[^/]+/, '').replace(/^\//, '')));
+const SITEMAP_IMG_SKIP = new Set(seoList('sitemap-anh-bo.txt').map(x => x.replace(/^https?:\/\/[^/]+/, '')));
 const href = p => BASE + p.replace(/^\//, '');              // đường dẫn trong site
 const UNS = (id, w) => /^(https?:|\/)/.test(id) ? id : `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w || 800}&q=70`;
 function write(rel, html) {
@@ -360,7 +366,7 @@ const HEAD_SCRIPT = `<script>var t='dark';try{t=localStorage.getItem('topchill-t
 document.addEventListener('error',function(e){var el=e.target;if(!el||el.tagName!=='IMG'||!el.dataset||el.dataset.c===undefined||el.classList.contains('ph'))return;var r=el.dataset.c.split('|').filter(Boolean);if(r.length){el.dataset.c=r.slice(1).join('|');el.src=/^https?:/.test(r[0])?r[0]:'https://images.unsplash.com/photo-'+r[0]+'?auto=format&fit=crop&w='+el.dataset.w+'&q=70'}else{el.style.visibility='hidden'}},true);</script>`;
 
 function headTags({ title, desc, pathRel, image, type = 'website', noindex = false, ld = [] }) {
-  const robots = (!INDEX || noindex) ? 'noindex, nofollow' : 'index, follow, max-image-preview:large';
+  const robots = (!INDEX || noindex) ? 'noindex, nofollow' : NOINDEX_FOLLOW.has(pathRel) ? 'noindex, follow' : 'index, follow, max-image-preview:large';
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
@@ -1345,10 +1351,15 @@ const APP_ROUTES = [
 /* ---------- 12. 404, sitemap, robots ---------- */
 function misc(pages) {
   write('404.html', page({ title: 'Không tìm thấy trang – TopChill', desc: 'Trang bạn tìm không tồn tại.', pathRel: '404.html', noindex: true }, `<div class="wrap narrow" style="padding-block:60px"><h1 style="font-size:44px;text-transform:uppercase">Không tìm thấy trang</h1><p class="muted" style="margin-top:12px">Đường dẫn có thể đã đổi. Chọn thành phố để tìm bar tối nay:</p><div class="citylinks" style="margin-top:16px">${CITIES.filter(x => BARS.some(b => b.city === x.id)).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)}</a>`).join('')}</div><p style="margin-top:20px"><a class="btn btn-gold" href="${href('')}">Về trang chủ</a></p></div>`));
-  const urls = pages.filter(p => !p.noindex).map(p => {
-    const imageTags = (p.images || []).map(m => `<image:image><image:loc>${esc(absImg(m.src))}</image:loc><image:title>${esc(m.title || m.alt || '')}</image:title>${m.caption ? `<image:caption>${esc(m.caption)}</image:caption>` : ''}</image:image>`).join('');
+  { const known = new Set(pages.map(p => p.path)), miss = [...NOINDEX_FOLLOW].filter(x => !known.has(x));
+    console.log(`Noindex,follow (src/seo/noindex-s3.txt): ${NOINDEX_FOLLOW.size - miss.length}/${NOINDEX_FOLLOW.size} trang khớp${miss.length ? '. Không có trang: ' + miss.join(', ') : ''}.`); }
+  let imgSkipped = 0;
+  const urls = pages.filter(p => !p.noindex && !NOINDEX_FOLLOW.has(p.path)).map(p => {
+    const imgs = (p.images || []).filter(m => { const u = absImg(m.src); if (SITEMAP_IMG_SKIP.has(u.startsWith(SITE) ? u.slice(SITE.length) : u)) { imgSkipped++; return false; } return true; });
+    const imageTags = imgs.map(m => `<image:image><image:loc>${esc(absImg(m.src))}</image:loc><image:title>${esc(m.title || m.alt || '')}</image:title>${m.caption ? `<image:caption>${esc(m.caption)}</image:caption>` : ''}</image:image>`).join('');
     return `  <url><loc>${url(p.path)}</loc><lastmod>${p.lastmod || TODAY}</lastmod>${p.priority ? `<priority>${p.priority}</priority>` : ''}${imageTags}</url>`;
   }).join('\n');
+  if (SITEMAP_IMG_SKIP.size) console.log(`Sitemap ảnh: bỏ ${imgSkipped} thẻ ảnh theo src/seo/sitemap-anh-bo.txt.`);
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`);
   // llms.txt: bản tóm tắt cho ChatGPT, Gemini, Perplexity, Claude đọc và trích dẫn
   if (INDEX) {
