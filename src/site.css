@@ -601,3 +601,19 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 .mbn-t{flex:1 1 0;width:0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mbn-t b{color:var(--gold2,#ffd98a)}
 .mbn-go{flex:none;padding:4px 10px;border-radius:999px;background:var(--gold,#f0b545);color:#1a1206;font-weight:800;font-size:12px}
 @media (max-width:720px){.mbn-x{display:none}.mbn{font-size:12px;padding:6px 6px 6px 10px;gap:6px}.mbn-go{font-size:11.5px;padding:3px 9px}}
+/* Thanh liên hệ dính đáy: 2 nút to Gọi + Zalo */
+.promo-acts{display:flex;gap:10px;flex:1 1 300px}
+.promo-acts .promo-call{flex:1 1 0}
+.promo-zalo{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 16px;border-radius:14px;background:#0068ff;color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 0 18px rgba(0,104,255,.4);white-space:nowrap}
+@media (max-width:900px),(pointer:coarse){
+  .mcta.mcta2{display:flex}
+  .mcta.mcta2 .btn,.mcta.mcta2 .call,.mcta.mcta2 .zalo{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;min-height:52px;font-size:18px;font-weight:900;border-radius:14px;padding:0 8px;white-space:nowrap}
+  body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+}
+@media (max-width:720px){
+  .promo-in{flex-wrap:nowrap;align-items:center;gap:8px}
+  .promo-t{flex:1 1 auto;min-width:0}
+  .promo-acts{flex:0 0 auto;display:flex}
+  .promo-acts .promo-call{display:none}
+  .promo-zalo{min-height:34px;padding:0 12px;font-size:13.5px;border-radius:999px;box-shadow:none}
+}

@@ -119,7 +119,7 @@ export function barStory(b, ctx) {
   const { esc, fmt, land, areas, c, href, hotline, bars, P, pk, hk, mapUrl } = ctx;
   const T = TYPE[b.type] || TYPE['Lounge'];
   const seed = b.id;
-  const where = [b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', ');
+  const where = [b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, b.area && b.area.includes(c.name) ? '' : c.name].filter(Boolean).join(', ');
   const fit = sentences(b.desc).find(s => /hợp|phù hợp|dành cho/i.test(s));
   const sameArea = bars.filter(x => x.city === b.city && x.id !== b.id && x.area === b.area).slice(0, 4);
   const sameType = bars.filter(x => x.city === b.city && x.id !== b.id && x.type === b.type && !sameArea.includes(x)).slice(0, 4);
@@ -147,7 +147,7 @@ export function barStory(b, ctx) {
     <h2 style="margin-top:28px">Lưu ý khi đi</h2>
     <ul class="story-tips">${tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
     <h2 style="margin-top:28px">Địa chỉ và đường đi</h2>
-    <div class="prose"><p>${esc(b.name)} ${b.addr ? `ở ${esc(where)}` : `nằm ở khu vực ${esc(b.area)}, ${esc(c.name)}`}. Bạn có thể <a href="${esc(mapUrl)}" target="_blank" rel="noopener">xem đường đi trên Google Maps</a> hoặc báo tổng đài, nhân viên sẽ chỉ đường khi gọi xác nhận bàn.</p>
+    <div class="prose"><p>${esc(b.name)} ${b.addr ? `ở ${esc(where)}` : `nằm ở khu vực ${esc(b.area)}, ${esc(c.name)}`}. ${mapUrl ? `Bạn có thể <a href="${esc(mapUrl)}" target="_blank" rel="noopener">xem đường đi trên Google Maps</a> hoặc báo tổng đài, nhân viên sẽ chỉ đường khi gọi xác nhận bàn.` : `<b>Gọi ${esc(hotline)} hoặc nhắn Zalo để nhận địa chỉ chính xác</b>, tổng đài giữ bàn và chỉ đường cho bạn.`}</p>
     ${sameArea.length ? `<p><b>Bar cùng khu vực ${esc(b.area)}:</b> ${sameArea.map(link).join(', ')}.</p>` : ''}
     ${sameType.length ? `<p><b>${esc(b.type)} khác ở ${esc(c.name)}:</b> ${sameType.map(link).join(', ')}.</p>` : ''}
     ${land ? `<p><a href="${href(land.path)}">Xem tất cả ${esc(land.name)} →</a></p>` : ''}
