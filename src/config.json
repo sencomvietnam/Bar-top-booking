@@ -29,7 +29,7 @@
   "ga4Id": "G-7XB5ELC2YX",
   "blogFreeze": {
     "after": "2026-12-06",
-    "allow": []
+    "allow": ["club-hue", "beach-club-phu-quoc", "cocktail-bar-vung-tau", "club-da-nang", "club-hai-phong", "club-da-lat"]
   },
   "promo": {
     "max": 15,
