@@ -58,11 +58,7 @@ const LIVE_BARS = DATA.bars.filter(b => !b.hidden).map(b => {
 let APP = fs.readFileSync(path.join(ROOT, 'src/app.html'), 'utf8');
 { const a = APP.indexOf('const BARS=['), marker = APP.indexOf('const pad=', a), z = APP.lastIndexOf('];', marker);
   if (a < 0 || z < 0) throw new Error('Không tìm thấy BARS trong app.html');
-  /* K30: dữ liệu nhúng trong /, /kham-pha/, /hoi-nhom/ bỏ trường nguồn nội bộ (source9lifeId, sources, photoSources, priceEst)
-     và imageSeo (app không dùng). Trường bản quyền ảnh trên trang quán (creditText/acquireLicensePage) giữ tới S15. */
-  const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'priceEst', 'imageSeo'];
-  const appBar = b => Object.fromEntries(Object.entries(b).filter(([k]) => !APP_DROP.includes(k)));
-  APP = APP.slice(0, a) + 'const BARS=' + JSON.stringify(LIVE_BARS.map(appBar)) + ';' + APP.slice(z + 2);
+  APP = APP.slice(0, a) + 'const BARS=' + JSON.stringify(LIVE_BARS) + ';' + APP.slice(z + 2);
   APP = APP.replace('const KTV=[];', 'const KTV=' + JSON.stringify((DATA.ktv || []).filter(k => !k.hidden).sort((a, b) => (a.pin || 999) - (b.pin || 999)).slice(0, 8).map(k => ({ n: k.name, s: k.slug, a: String(k.area || '').replace(/^(Quận|Huyện|Thị xã)\s*/i, ''), ad: String(k.addr || '').split(', Phường')[0], g: ktvSeg(k), p: k.price || [], h: k.hours || '', i: (k.images || [])[0] || '' }))).replace(/</g, '\\u003c') + ';');
   { const BK = CFG.web3formsKey ? { kind: 'w3f', url: 'https://api.web3forms.com/submit', key: CFG.web3formsKey }
       : CFG.bookingEndpoint ? { kind: 'url', url: CFG.bookingEndpoint }
@@ -86,6 +82,14 @@ vm.runInContext(
   grab('const POOL={', 'function imgTag') +
   ';this.out={CITIES,BARS,MENU,POOL,TYPE_POOL,CITY_IMG};', ctx);
 const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
+/* K30: dữ liệu nhúng trong /, /kham-pha/, /hoi-nhom/ bỏ trường nguồn nội bộ (source9lifeId, sources, photoSources, priceEst)
+   và imageSeo (app không dùng). Chỉ lọc bản nhúng vào app, sau khi build đã đọc BARS đầy đủ ở trên:
+   trang quán, JSON-LD ảnh và sitemap ảnh vẫn dùng imageSeo như cũ. */
+{ const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'priceEst', 'imageSeo'];
+  const appBar = b => Object.fromEntries(Object.entries(b).filter(([k]) => !APP_DROP.includes(k)));
+  const full = 'const BARS=' + JSON.stringify(LIVE_BARS) + ';', i = APP.indexOf(full);
+  if (i < 0) throw new Error('K30: không tìm thấy BARS đã nhúng trong app.html');
+  APP = APP.slice(0, i) + 'const BARS=' + JSON.stringify(LIVE_BARS.map(appBar)) + ';' + APP.slice(i + full.length); }
 const pad = n => String(n).padStart(2, '0');
 const P = b => b.partner !== false;
 const hoursTxt = b => b.hoursKnown === false ? 'Liên hệ tổng đài' : b.hours;
