@@ -18,7 +18,7 @@ Chọn lounge ở Đà Nẵng thì nên chọn khu gần chỗ ở trước, r�
 - **Vừa ăn tối vừa uống, có nhạc sống:** [Pavo Cuisine & Mixology](/bar/pavo-cuisine-va-mixology/) ở Hải Châu, mở 17:00 – 03:00. Thích nghe nhạc sống, đọc thêm [bar nhạc sống](/blog/bar-nhac-song/).
 - **Gặp bạn, sinh nhật, tụ tập nhóm:** các lounge ở Hải Châu, Sơn Trà và Ngũ Hành Sơn trong bài, đa số có mức chi tham khảo 400.000đ – 1.000.000đ/người.
 - **Thích quán "giấu mình":** [Kong72 Speakeasy](/bar/kong72-speakeasy/) ở Ngũ Hành Sơn. Tò mò về kiểu quán này, đọc [speakeasy là gì](/blog/speakeasy-viet-nam/).
-- **Quẩy nhạc sàn thay vì ngồi chill:** xem [club Đà Nẵng](/blog/club-da-nang/).
+- **Quẩy nhạc sàn thay vì ngồi chill:** xem [club Đà Nẵng](/club-da-nang/).
 - **Ngắm thành phố từ trên cao:** xem [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/).
 
 ## Lounge Đà Nẵng theo khu vực
