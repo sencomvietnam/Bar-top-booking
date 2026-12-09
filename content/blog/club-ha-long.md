@@ -20,7 +20,7 @@ Muốn xem đủ danh sách, mở trang [club Hạ Long](/club-ha-long/) hoặc 
 - **Bãi Cháy:** khu du lịch chính, nhiều khách sạn, gần phố cổ Sun World. H Club, FOM Club và New Square Bar đều ở đây, đi taxi vài phút từ khách sạn.
 - **Yết Kiêu (phía Hòn Gai):** có New Hạ Long Club, vũ trường quy mô lớn nhất trong danh sách.
 
-Nếu ở Bãi Cháy, bạn có thể ngồi [rooftop bar Hạ Long](/blog/rooftop-bar-ha-long/) hoặc dạo [phố cổ Bãi Cháy](/blog/bar-pho-co-bai-chay/) trước, rồi vào club sau 22h khi không khí lên cao.
+Nếu ở Bãi Cháy, bạn có thể ngồi [rooftop bar Hạ Long](/rooftop-bar-ha-long/) hoặc dạo [phố cổ Bãi Cháy](/bar-bai-chay/) trước, rồi vào club sau 22h khi không khí lên cao.
 
 ## H Club – club lớn ở Bãi Cháy
 
@@ -95,7 +95,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn tr�
 4. **Ăn mặc gọn gàng,** tránh dép tông, đồ bơi dù đang ở thành phố biển. Xem [dress code đi bar](/blog/dress-code-di-bar/).
 5. **Về bằng taxi,** không lái xe máy hay ô tô sau khi uống rượu bia. Uống có trách nhiệm để giữ an toàn cho mình và người khác.
 
-Lần đầu vào club? Đọc [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/) và bài tổng hợp [bar Hạ Long](/blog/bar-ha-long/).
+Lần đầu vào club? Đọc [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/) và bài tổng hợp [bar Hạ Long](/bar-ha-long/).
 
 ## Câu hỏi thường gặp
 

@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Club Nha Trang** tập trung dọc **đường Trần Phú ven biển**, đi bộ được từ các khách sạn trung tâm, nên rất tiện cho khách du lịch muốn quẩy sau bữa tối hải sản. Bài này gom 4 club có thật, kèm địa chỉ, giờ mở cửa và mức chi tham khảo, thông tin kiểm tra từ nguồn công khai ngày 03/12/2026.
 
-Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/blog/bar-nha-trang/).
+Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/).
 
 ## Paradise Club – club lớn ven biển
 
@@ -75,7 +75,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 ## Kinh nghiệm đi club Nha Trang
 
 1. **Ở khách sạn Trần Phú** thì đi bộ được tới Paradise và HK Club.
-2. **Đến sau 22h30** club mới đông, trước đó có thể ngồi [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/).
+2. **Đến sau 22h30** club mới đông, trước đó có thể ngồi [rooftop bar Nha Trang](/rooftop-bar-nha-trang/).
 3. **Mang CCCD hoặc hộ chiếu,** club kiểm tra tuổi, chỉ nhận khách từ 18 tuổi.
 4. **Không mặc đồ bơi, dép tông** vào club dù ở thành phố biển.
 5. **Về bằng taxi,** không lái xe máy sau khi uống rượu bia.

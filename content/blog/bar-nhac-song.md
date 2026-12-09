@@ -12,6 +12,8 @@ author: "Ban biên tập TopChill"
 ---
 **Bar nhạc sống** là nơi bạn vừa uống vừa nghe ban nhạc chơi ngay trước mặt: rock, ballad, nhạc xưa, acoustic hay country, khác hẳn không khí DJ ở club. Bài này gom 12 quán có nhạc sống theo thông tin quán công bố, từ rooftop khách sạn ở Sài Gòn đến pub phố Tây Nha Trang, Phú Quốc, Vũng Tàu, kèm địa chỉ và mức chi tham khảo. Muốn nghe jazz thì xem riêng bài [jazz bar](/blog/jazz-bar/).
 
+Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-sai-gon/), [bar Đà Nẵng](/bar-da-nang/) hoặc [bar Đà Lạt](/bar-da-lat/).
+
 ## Sài Gòn
 
 ### Saigon Saigon Rooftop Bar

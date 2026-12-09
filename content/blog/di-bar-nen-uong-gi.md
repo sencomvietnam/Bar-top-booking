@@ -63,7 +63,7 @@ Chọn bar, đặt bàn trong 30 giây
 Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
 :::
 
-Chưa biết đi quán nào? Xem [top bar Hà Nội](/blog/top-bar-ha-noi/) hoặc danh sách [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/).
+Chưa biết đi quán nào? Xem [top bar Hà Nội](/bar-ha-noi/) hoặc danh sách [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/).
 
 ## An toàn khi đi bar
 

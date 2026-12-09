@@ -20,7 +20,7 @@ Xem đủ danh sách tại [club Cần Thơ](/club-can-tho/), [bar Ninh Kiều](
 - **Club:** nhạc sàn, DJ, ca sĩ, vũ đoàn biểu diễn, hợp nhóm muốn quẩy.
 - **Beer club:** ngồi bàn uống bia, nhạc mạnh nhưng vẫn trò chuyện được, giá thường mềm hơn. Xem thêm [beer club là gì](/blog/beer-club/).
 
-Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cần Thơ](/blog/cocktail-bar-can-tho/) trước rồi mới vào club.
+Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cần Thơ](/cocktail-bar-can-tho/) trước rồi mới vào club.
 
 ## 777 Club – ca sĩ, DJ, vũ đoàn mỗi tối
 

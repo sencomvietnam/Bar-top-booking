@@ -12,6 +12,8 @@ author: "Ban biên tập TopChill"
 ---
 **Tổ chức sinh nhật ở bar** ngày càng phổ biến: không phải dọn dẹp, có sẵn nhạc, đồ uống, không gian đẹp để chụp ảnh, và nhiều quán hỗ trợ mang bánh, trang trí bàn. Bài này hướng dẫn chọn quán, đặt bàn, ước tính chi phí và gợi ý 10 bar, lounge, club có thật thường được chọn để tổ chức sinh nhật.
 
+Nếu đã biết thành phố, bạn xem luôn danh sách quán hợp tổ chức sinh nhật ở [Hà Nội](/bar-sinh-nhat-ha-noi/), [Sài Gòn](/bar-sinh-nhat-sai-gon/) và [Đà Nẵng](/bar-sinh-nhat-da-nang/).
+
 ## Chọn kiểu quán theo nhóm của bạn
 
 | Kiểu quán | Hợp với | Không khí |

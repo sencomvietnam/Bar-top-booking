@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Rooftop bar Hạ Long** là cách ngắm vịnh về chiều và về đêm mà không cần lên du thuyền: lên tầng cao khách sạn ở Hồng Gai hoặc Bãi Cháy, gọi một ly cocktail và nhìn vịnh Hạ Long, cầu Bãi Cháy lên đèn. Bài này gom 4 rooftop có thật, kèm tầng cao, khu vực và mức chi tham khảo.
 
-Xem thêm [rooftop bar Hạ Long](/rooftop-bar-ha-long/) và bài [bar Hạ Long](/blog/bar-ha-long/).
+Xem thêm [rooftop bar Hạ Long](/rooftop-bar-ha-long/) và bài [bar Hạ Long](/bar-ha-long/).
 
 ## Hồng Gai
 
@@ -74,7 +74,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 4. **Muốn xuống hồ bơi ở pool bar** thì hỏi trước quy định với khách ngoài.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
-Xem thêm [rooftop bar Vũng Tàu](/blog/rooftop-bar-vung-tau/) và [rooftop bar Đà Nẵng](/blog/rooftop-bar-da-nang/).
+Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/).
 
 ## Câu hỏi thường gặp
 

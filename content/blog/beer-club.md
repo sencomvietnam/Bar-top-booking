@@ -34,7 +34,7 @@ Beer club hợp khi bạn **đi nhóm 6–15 người**, muốn nghe nhạc sôi
 
 ![Sân khấu neon tại District K, beer club Quận 1, Sài Gòn](/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-03-topchill.webp)
 
-Xem thêm bài [club Sài Gòn](/blog/club-sai-gon/).
+Xem thêm bài [club Sài Gòn](/club-sai-gon/).
 
 ## Beer club ở Cần Thơ
 
@@ -61,7 +61,7 @@ Muốn quán bia nhẹ nhàng hơn? [Tiệm Bia Nhà An](/bar/tiem-bia-nha-an/) 
 
 - Mức chi tham khảo: từ 300.000–400.000đ/người
 
-Xem thêm bài [bar Cần Thơ](/blog/bar-can-tho/).
+Xem thêm bài [bar Cần Thơ](/bar-can-tho/).
 
 ## Quán bia sôi động ở Huế, Phú Quốc, Bình Dương
 

@@ -93,7 +93,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ng
 3. **Đi một mình:** ngồi quầy để trò chuyện với bartender. Xem [đi bar một mình](/blog/di-bar-mot-minh/).
 4. **Uống có trách nhiệm,** về bằng taxi, không tự lái xe sau khi uống rượu bia.
 
-Thích bia hơn? Xem [pub Hải Phòng](/blog/pub-hai-phong/).
+Thích bia hơn? Xem [pub Hải Phòng](/pub-hai-phong/).
 
 ## Câu hỏi thường gặp
 

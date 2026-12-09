@@ -136,7 +136,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 5. **Mang CCCD,** club có thể kiểm tra giấy tờ ở cửa.
 6. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.
 
-Đi tiếp Hạ Long? Xem thêm [bar Hạ Long](/blog/bar-ha-long/). Ở Hà Nội thì xem [top bar Hà Nội](/blog/top-bar-ha-noi/).
+Đi tiếp Hạ Long? Xem thêm [bar Hạ Long](/bar-ha-long/). Ở Hà Nội thì xem [top bar Hà Nội](/bar-ha-noi/).
 
 ## Câu hỏi thường gặp
 

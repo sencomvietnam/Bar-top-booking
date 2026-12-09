@@ -14,6 +14,8 @@ author: "Ban biên tập TopChill"
 ---
 **Rooftop bar Sài Gòn** là nơi đẹp nhất để ngắm thành phố lên đèn. Nhưng chọn sai giờ hoặc sai bàn, bạn có thể ngồi sau cột, mất view và trả nhiều hơn cần thiết. Bài này chỉ cách chọn rooftop, chọn bàn và chọn giờ để có trải nghiệm đáng tiền nhất.
 
+Danh sách rooftop đầy đủ, kèm giá tham khảo, có ở trang [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
+
 ## Rooftop bar Sài Gòn nào view đẹp nhất?
 
 Phần lớn rooftop đẹp tập trung ở Quận 1, quanh phố đi bộ Nguyễn Huệ và bờ sông Sài Gòn. Từ trên cao bạn thấy được Landmark 81, cầu Thủ Thiêm và dòng sông.

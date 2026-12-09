@@ -97,7 +97,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn tr�
 4. **Mang CCCD:** club như Khu 13 chỉ nhận khách 18+.
 5. **Về bằng taxi hoặc xe công nghệ,** không tự lái xe sau khi uống rượu bia.
 
-Muốn đi tiếp sau 2h sáng, xem [bar mở xuyên đêm](/blog/bar-mo-xuyen-dem/) hoặc [club Sài Gòn](/blog/club-sai-gon/).
+Muốn đi tiếp sau 2h sáng, xem [bar mở xuyên đêm](/blog/bar-mo-xuyen-dem/) hoặc [club Sài Gòn](/club-sai-gon/).
 
 ## Câu hỏi thường gặp
 

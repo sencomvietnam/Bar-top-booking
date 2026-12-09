@@ -128,7 +128,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 4. **Mang CCCD,** club có thể kiểm tra giấy tờ ở cửa. Nam nên mặc áo có cổ, giày kín.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.
 
-Muốn ngồi rooftop trước khi vào club? Đọc [bar Sài Gòn](/blog/bar-sai-gon/). Chưa biết gọi gì, xem [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
+Muốn ngồi rooftop trước khi vào club? Đọc [bar Sài Gòn](/bar-sai-gon/). Chưa biết gọi gì, xem [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
 
 ## Câu hỏi thường gặp
 
