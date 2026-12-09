@@ -20,7 +20,7 @@ author: "Ban biên tập TopChill"
 - **Trấn Vũ (Trúc Bạch):** quán bia thủ công có ban công nhìn hồ.
 - **Phố Yên Phụ:** club lớn nằm sát nhau, đi bộ đổi quán được.
 
-Xem thêm [bar Ba Đình](/bar-ba-dinh/), [bar Yên Phụ](/bar-yen-phu/) và [bar Hà Nội](/bar-ha-noi/).
+Xem thêm [bar Ba Đình](/bar-ba-dinh/) và [bar Hà Nội](/bar-ha-noi/).
 
 ## Ngắm hồ từ trên cao
 
