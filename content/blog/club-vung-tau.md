@@ -77,7 +77,7 @@ Xem thêm các [beach club ở Việt Nam](/blog/beach-club-viet-nam/).
 - **U.S Bar - The Art Of Mixology:** bar phong cách lounge phương Tây, tông đen đỏ, nằm ở trung tâm thành phố. Cuối tuần thường có ban nhạc acoustic hoặc DJ. Mức chi tham khảo 350.000đ – 1.050.000đ/người.
 - **Anora Cocktail Bar:** hidden bar, **DJ các tối thứ Sáu đến Chủ nhật**, hợp cặp đôi hoặc nhóm nhỏ. Mức chi tham khảo 300.000đ – 1.200.000đ/người.
 
-Cả hai hợp khởi động trước khi vào club. Xem thêm [cocktail bar Vũng Tàu](/blog/cocktail-bar-vung-tau/).
+Cả hai hợp khởi động trước khi vào club. Xem thêm [cocktail bar Vũng Tàu](/cocktail-bar-vung-tau/).
 
 ### Lounge cho nhóm: UNIC, Venus
 
