@@ -91,7 +91,10 @@ let APP = fs.readFileSync(path.join(ROOT, 'src/app.html'), 'utf8');
   APP = APP.split('__PROMO_MAX__').join(String(PROMO.max)).split('__PROMO_GOLDEN__').join(PROMO.golden).split('__PROMO_ADV__').join(PROMO.advance);
   APP = APP.split('__TEL__').join(CFG.hotline.replace(/\s/g, '')).split('__HOTLINE__').join(CFG.hotline);
   APP = APP.replace(/const CONTACT=\{[^}]*\};/, 'const CONTACT=' + JSON.stringify({ tel: CFG.hotline.replace(/\s/g, ''), show: CFG.hotline, zalo: CFG.zalo || CFG.hotline.replace(/\s/g, ''), tg: CFG.telegram || '', tgUser: (CFG.telegramUser || '').replace(/^@/, '') }) + ';');
-  APP = APP.replace('const TICKER=[];', 'const TICKER=' + JSON.stringify(DATA.ticker || []).replace(/</g, '\\u003c') + ';'); }
+  APP = APP.replace('const TICKER=[];', 'const TICKER=' + JSON.stringify(DATA.ticker || []).replace(/</g, '\\u003c') + ';');
+  // font tự host: chèn @font-face (src/fonts.css) vào đầu <style> của trang chủ, đường dẫn font tính từ gốc site
+  if (!APP.includes('/*TC_FONTS*/')) throw new Error('Không thấy /*TC_FONTS*/ trong app.html');
+  APP = APP.replace('/*TC_FONTS*/', () => fs.readFileSync(path.join(ROOT, 'src/fonts.css'), 'utf8').replace(/url\(fonts\//g, `url(${BASE}assets/fonts/`)); }
 function grab(start, end) {
   const a = APP.indexOf(start); const b = APP.indexOf(end, a);
   if (a < 0 || b < 0) throw new Error('Không tìm thấy dữ liệu: ' + start);
@@ -384,15 +387,18 @@ ${SECURITY_TAGS}
 <link rel="icon" href="${href('favicon-192.png')}" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="${href('icon-192.png')}">
 <link rel="manifest" href="${href('manifest.webmanifest')}">
-${noindex ? '' : ADS_TAG}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+${noindex ? '' : ADS_TAG}${FONT_PRELOAD()}
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fredoka:wght@600;700&display=swap">
 <link rel="stylesheet" href="${href('assets/site.css')}?v=${STAMP}">
 ${ld.filter(Boolean).map(x => `<script type="application/ld+json">${JSON.stringify(x)}</script>`).join('\n')}
 ${HEAD_SCRIPT}`;
 }
 const STAMP = Date.now().toString(36);
-const CHAT_TAGS = () => `<link rel="stylesheet" href="${href('assets/chat.css')}?v=${STAMP}">\n<script src="${href('assets/chat-data.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/chat.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/music.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/install.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/hscroll.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/booksheet.js')}?v=${STAMP}" defer></script>`;
+// Font tự host: src/fonts/*.woff2, khai báo trong src/fonts.css (ghép vào đầu assets/site.css và vào <style> trang chủ).
+// Preload 2 file dùng ngay ở màn hình đầu: chữ thường (Be Vietnam Pro 400) và tiêu đề (Oswald, 1 file biến thiên cho 400–700).
+const FONT_PRELOAD = () => ['be-vietnam-pro-400.woff2', 'oswald-400-700.woff2'].map(f => `<link rel="preload" href="${href('assets/fonts/' + f)}" as="font" type="font/woff2" crossorigin>`).join('');
+// chat.css chỉ dùng cho nút/khung chat do chat.js (defer) chèn vào, nên nạp không chặn hiển thị trang.
+const CHAT_TAGS = () => `<link rel="stylesheet" href="${href('assets/chat.css')}?v=${STAMP}" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="${href('assets/chat.css')}?v=${STAMP}"></noscript>\n<script src="${href('assets/chat-data.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/chat.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/music.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/install.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/hscroll.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/booksheet.js')}?v=${STAMP}" defer></script>`;
 const NAV = [['bar-ha-noi/', 'Bar Hà Nội'], ['bar-sai-gon/', 'Bar Sài Gòn'], ['bar-da-nang/', 'Bar Đà Nẵng'], ['karaoke-ha-noi/', '🎤 Karaoke'], ['blog/', 'Cẩm nang']];
 function header(active) {
   const links = NAV.map(([p, t]) => `<a href="${href(p)}"${active === p ? ' aria-current="page"' : ''}>${t}</a>`).join('');
@@ -1304,8 +1310,7 @@ function homePage() {
     { '@context': 'https://schema.org', ...ORG, contactPoint: { '@type': 'ContactPoint', telephone: CFG.hotline, contactType: 'customer service', areaServed: 'VN', availableLanguage: 'Vietnamese' } },
   ];
   const head = headTags({ title, desc, pathRel: '', image: '/logo-topchill.jpg', ld })
-    .replace(/<link rel="stylesheet" href="[^"]*site\.css[^"]*">\n/, '')
-    .replace(/<link rel="preconnect" href="https:\/\/fonts[^\n]*\n/, '').replace(/<link rel="stylesheet" href="https:\/\/fonts[^\n]*\n/, '');
+    .replace(/<link rel="stylesheet" href="[^"]*site\.css[^"]*">\n/, '');
   write('index.html', `<!doctype html>
 <html lang="vi">
 <head>
@@ -1407,7 +1412,10 @@ fs.mkdirSync(OUT, { recursive: true });
 for (const d of [...Object.values(LAND).map(x => x.path.replace(/\/$/, '')), ...AREAS.map(x => x.path.replace(/\/$/, '')), 'su-kien', 'bar', 'blog', 'viet-bai', 'huy-hieu', 'gioi-thieu', 'diem-topchill', 'kham-pha', 'thanh-vien', 'hoi-nhom', 'chu-bar', 'assets', 'mau-bia', 'img', 'quan-ly', ...CITIES.map(c => c.slug)]) fs.rmSync(path.join(OUT, d), { recursive: true, force: true });
 for (const f of fs.readdirSync(path.join(ROOT, 'public'))) { fs.copyFileSync(path.join(ROOT, 'public', f), path.join(OUT, f)); GENERATED.push(f); }
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
-fs.copyFileSync(path.join(ROOT, 'src/site.css'), path.join(OUT, 'assets/site.css'));
+// assets/site.css = @font-face (src/fonts.css, đường dẫn tương đối fonts/…) + src/site.css; file font chép sang assets/fonts/
+fs.writeFileSync(path.join(OUT, 'assets/site.css'), fs.readFileSync(path.join(ROOT, 'src/fonts.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/site.css'), 'utf8'));
+fs.mkdirSync(path.join(OUT, 'assets/fonts'), { recursive: true });
+for (const f of fs.readdirSync(path.join(ROOT, 'src/fonts'))) { fs.copyFileSync(path.join(ROOT, 'src/fonts', f), path.join(OUT, 'assets/fonts', f)); GENERATED.push('assets/fonts/' + f); }
 fs.copyFileSync(path.join(ROOT, 'src/chat.css'), path.join(OUT, 'assets/chat.css'));
 fs.copyFileSync(path.join(ROOT, 'src/chat.js'), path.join(OUT, 'assets/chat.js'));
 fs.copyFileSync(path.join(ROOT, 'src/ghep.js'), path.join(OUT, 'assets/ghep.js'));
