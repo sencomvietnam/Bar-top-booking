@@ -51,7 +51,7 @@ Chương trình, vé và giá đêm 24/12 của các quán dưới đây chưa c
 **Quẩy club**
 - [Canalis Club](/bar/canalis-club/), Quận 3: nhạc Vinahouse, sân khấu trung tâm có DJ và vũ công, có dịch vụ chai. Mở 20:30–03:30, mức chi 500.000–1.200.000đ/người.
 - [CINÉ Saigon](/bar/cine-saigon/), Quận 1: sức chứa 800 chỗ, nhạc EDM, House, Techno, Vinahouse. Mở 21:00–03:00, mức chi 500.000–1.200.000đ/người.
-- [Fetti Social Club](/bar/fetti-social-club/), Quận 1: DJ resident mỗi tối, nhạc EDM, Hip-hop, House, Vinahouse. Trang phục dự tiệc, nam không mang dép lê. Mở 20:00–02:00, mức chi 400.000–1.000.000đ/người.
+- [Fetti Social Club](/bar/fetti-social-club/), Quận 1 (lounge có DJ): DJ resident mỗi tối, nhạc EDM, Hip-hop, House, Vinahouse. Trang phục dự tiệc, nam không mang dép lê. Mở 20:00–02:00, mức chi 400.000–1.000.000đ/người.
 - [District K](/bar/district-k/), Quận 1: có khu game bi-a, bóng bàn, arcade. Mở 16:00–02:00, smart casual, mức chi 300.000–800.000đ/người.
 
 **Lounge, rooftop ngồi chill**
@@ -125,8 +125,6 @@ Mỗi quán có điều kiện giữ bàn đêm lễ khác nhau, nên bạn hãy
 ### Nên đặt bàn đêm Noel trước mấy ngày?
 
 Chúng tôi không có số liệu, nên không thể nói chắc cần đặt trước bao nhiêu ngày. Đêm 24/12 thường đông, nên bạn liên hệ càng sớm càng có nhiều lựa chọn, nhất là nhóm đông người. Khi đặt, bạn hãy chốt ngày đi, giờ đến, số khách và điều kiện giữ bàn.
-
-
 
 ### Giá chương trình Noel của Sofitel Legend Metropole đã gồm phí chưa?
 
