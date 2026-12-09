@@ -49,7 +49,7 @@ function write(rel, html) {
 /* lastmod thật cho sitemap.xml. src/seo/lastmod.json lưu mỗi trang: [ngày đổi nội dung gần nhất (giờ VN), mã băm nội dung].
    - Trang quán (bar/…, karaoke/…): băm dữ liệu của quán sau khi build xử lý (bỏ trường nội bộ, chữ ảnh SEO, thứ tự ghim) cùng hotline, khuyến mãi chung.
    - Trang khác: băm HTML, bỏ phần đổi theo ngày build (mã ?v=, "cập nhật dd/mm/yyyy") và phần chỉ là giao diện
-     (thẻ <link> preload/preconnect/stylesheet, khối <style>, <noscript> rỗng sau khi bỏ link). Đổi font/CSS không làm đổi lastmod;
+     (thẻ <link> preload/preconnect/stylesheet, khối <style>, <noscript> rỗng sau khi bỏ link; gộp khoảng trắng). Đổi font/CSS không làm đổi lastmod;
      title, meta, JSON-LD và nội dung trang vẫn được băm.
    Mã băm khác lần trước thì ngày = hôm nay. Bài blog vẫn dùng `updated`. Build trên GitHub commit lại tệp này.
    Sửa giao diện trang quán mà muốn báo Google đọc lại: tăng LASTMOD_REV. Mốc ban đầu: scripts/lastmod-seed.mjs. */
@@ -59,7 +59,7 @@ const LM_SIG = new Map(), LM_VKEY = new Map(), LM_HASH = new Map(), LM_INFO = pr
 const h12 = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12);
 const LM_SKIP = ['imageSeo', 'hue', 'pin', 'sources', 'photoSources', 'source9lifeId', 'verify', 'wardFrom', 'segRank'];
 const lmSig = (kind, v, extra) => h12(JSON.stringify([LASTMOD_REV, kind, CFG.hotline, PROMO, Object.fromEntries(Object.entries(v).filter(([k]) => !LM_SKIP.includes(k))), extra || null]));
-const lmStrip = html => html.replace(/<link rel="(?:preload|preconnect|dns-prefetch|stylesheet)"[^>]*>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<noscript>\s*<\/noscript>/g, '');
+const lmStrip = html => html.replace(/<link rel="(?:preload|preconnect|dns-prefetch|stylesheet)"[^>]*>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<noscript>\s*<\/noscript>/g, '').replace(/\s+/g, ' ');
 function lmNote(p, html) {
   const sig = LM_SIG.get(p);
   LM_HASH.set(p, sig || h12(lmStrip(html).split(`?v=${STAMP}`).join('?v=').split(fmtDate(TODAY)).join('').split(fmtDate(TODAY_VN)).join('').split(TODAY).join('').split(TODAY_VN).join('')));
