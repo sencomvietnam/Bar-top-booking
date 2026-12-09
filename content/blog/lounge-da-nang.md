@@ -11,7 +11,7 @@ city: dn
 bars: [pavo-cuisine-va-mixology, carol-lounge-da-nang, bunny-bar-va-lounge-1, home-lounge-va-bar, tiara-bar-va-lounge, s-counter-va-lounge, takara-lounge, tiffany-lounge, blank-lounge-and-bar, dan-lounge, nep-bar, rumor-lounge, kong72-speakeasy, top-beach-club]
 author: "Ban biên tập TopChill"
 ---
-Chọn lounge ở Đà Nẵng thì nên chọn khu gần chỗ ở trước, rồi mới chọn quán theo dịp. Hải Châu có nhiều lựa chọn nhất, Sơn Trà có 5 quán, Ngũ Hành Sơn có 3 quán, và mức chi tham khảo hầu hết từ 400.000đ đến 1.000.000đ mỗi người. Nếu bạn cần danh sách đầy đủ để đặt bàn, xem trang [lounge Đà Nẵng](/lounge-da-nang/); bài này giúp bạn chọn.
+Chọn lounge ở Đà Nẵng thì nên chọn khu gần chỗ ở trước, rồi mới chọn quán theo dịp. Trong 14 quán bài này điểm qua, Hải Châu có nhiều lựa chọn nhất, Sơn Trà có 5 quán, Ngũ Hành Sơn có 3 quán, và mức chi tham khảo hầu hết từ 400.000đ đến 1.000.000đ mỗi người. Nếu bạn cần danh sách đầy đủ để đặt bàn, xem trang [lounge Đà Nẵng](/lounge-da-nang/); bài này giúp bạn chọn.
 
 ## Chọn lounge Đà Nẵng theo nhu cầu
 
@@ -102,7 +102,7 @@ Lần đầu đi? Đọc [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-
 
 ### Lounge Đà Nẵng tập trung ở khu nào?
 
-Hải Châu có 6 quán, Sơn Trà có 5 quán và Ngũ Hành Sơn có 3 quán trong danh sách của TopChill.
+Trong 14 quán bài này điểm qua, Hải Châu có 6 quán, Sơn Trà có 5 quán và Ngũ Hành Sơn có 3 quán. Danh sách đầy đủ 20 lounge nằm ở trang [lounge Đà Nẵng](/lounge-da-nang/).
 
 ### Lounge nào ở Đà Nẵng có nhạc sống?
 
