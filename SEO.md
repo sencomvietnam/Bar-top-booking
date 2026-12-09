@@ -55,6 +55,8 @@ Mỗi bài: một từ khóa chính, 800+ từ, ít nhất 3 link nội bộ t�
 
 Bài lưu tại `content/blog/*.md`. Thêm `draft: true` vào phần đầu file để ẩn bài.
 
+**Từ 07/12/2026 (K29):** bài có `date` sau `blogFreeze.after` trong `src/config.json` chỉ lên web khi slug có trong `blogFreeze.allow`. Bài có `date` sau hôm nay (giờ Việt Nam) chờ tới đúng ngày; bản build 0h05 hằng ngày sẽ đăng. Bài chưa đăng được liệt kê trong log build ("Bài chưa đăng").
+
 ## 5. Kế hoạch backlink
 
 Backlink không tạo được bằng code. Đây là các nguồn nên làm theo thứ tự hiệu quả.

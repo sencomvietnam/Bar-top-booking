@@ -27,6 +27,10 @@
     "stay30s": "MEwDCL7Bs7UdEMid4pBF"
   },
   "ga4Id": "G-7XB5ELC2YX",
+  "blogFreeze": {
+    "after": "2026-12-06",
+    "allow": ["club-hue", "beach-club-phu-quoc", "cocktail-bar-vung-tau", "club-da-nang", "club-hai-phong", "club-da-lat"]
+  },
   "promo": {
     "max": 15,
     "golden": "19:00–21:00",
@@ -41,5 +45,6 @@
     "propertyId": "",
     "clientId": "",
     "looker": "https://lookerstudio.google.com/reporting/9845ee2c-6ac0-4577-b20a-cec7198f4b2c/page/TlJ0C"
-  }
+  },
+  "partnersConfirmed": []
 }
