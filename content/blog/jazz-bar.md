@@ -148,7 +148,7 @@ Nên đặt, nhất là cuối tuần và khi muốn ngồi gần sân khấu. G
 
 ### Nên đến jazz bar lúc mấy giờ?
 
-Đến trước giờ nhạc 20–30 phút để có bàn gần sân khấu. Phần lớn quán trong bài bắt đầu nhạc sống từ khoảng 20:00–21:00.
+Đến trước giờ nhạc 20–30 phút để có bàn gần sân khấu. Các quán có công bố giờ nhạc trong bài đều bắt đầu từ khoảng 20:00–21:00.
 
 ### Jazz bar có tính phụ thu nhạc sống không?
 
