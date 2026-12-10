@@ -1,9 +1,10 @@
 ---
 title: "Speakeasy Việt Nam: 14 bar ẩn mình Hà Nội, Sài Gòn nên thử"
-description: "Speakeasy là gì, ở đâu? 14 bar ẩn mình sau kệ sách, bốt điện thoại, cửa hàng sô-cô-la ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc kèm địa chỉ, mức chi tham khảo."
+seoTitle: "Speakeasy là gì? 14 bar speakeasy ẩn mình ở Hà Nội, Sài Gòn"
+description: "Speakeasy là bar ẩn mình sau kệ sách, bốt điện thoại hay cửa hàng sô-cô-la. 14 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc kèm khu vực, mức chi tham khảo."
 keyword: "speakeasy"
 date: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-10
 cover: /img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Quán bar speakeasy ánh đèn mờ, ẩn mình trong thành phố"
 tags: [Speakeasy, Cocktail bar, Hà Nội, Sài Gòn]
