@@ -14,6 +14,8 @@ author: "Ban biên tập TopChill"
 
 Giờ đóng cửa thực tế có thể sớm hơn tuỳ ngày và quy định địa phương. **Gọi tổng đài 0838 000 222 để xác nhận tối nay quán mở đến mấy giờ** trước khi đi.
 
+Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai-gon/), [bar Hà Nội](/bar-ha-noi/) và [bar Đà Nẵng](/bar-da-nang/).
+
 ## Sài Gòn
 
 ### Weeknd SGN – đến 5h sáng
@@ -122,7 +124,7 @@ Gọi 0838 000 222, tổng đài TopChill kiểm tra quán còn mở đến mấ
 4. **Ăn nhẹ trước khi uống khuya,** uống xen nước lọc.
 5. **Về bằng taxi hoặc xe công nghệ,** không lái xe sau khi uống rượu bia.
 
-Xem thêm [club Sài Gòn](/blog/club-sai-gon/), [club Hà Nội](/blog/club-ha-noi/) và [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/).
+Xem thêm [club Sài Gòn](/club-sai-gon/), [club Hà Nội](/club-ha-noi/) và [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/).
 
 ## Câu hỏi thường gặp
 

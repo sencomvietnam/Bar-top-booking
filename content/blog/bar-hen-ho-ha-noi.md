@@ -13,6 +13,8 @@ author: "Ban biên tập TopChill"
 ---
 **Bar hẹn hò Hà Nội** cần đủ ba thứ: không gian đẹp, nhạc vừa đủ để trò chuyện và đồ uống ngon. Hà Nội có sky bar nhìn xuống phố cổ, lounge trên cao ngắm Hồ Tây lúc hoàng hôn, jazz bar trong khách sạn cổ và những speakeasy nhỏ ánh nến. Bài này gom 9 quán hợp cho cặp đôi, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
 
+Muốn xem thêm quán theo khu vực, bạn mở trang [bar Hà Nội](/bar-ha-noi/) hoặc [lounge Hà Nội](/lounge-ha-noi/).
+
 ## Chọn kiểu quán cho buổi hẹn
 
 - **Buổi hẹn đầu, muốn ấn tượng:** sky bar hoặc lounge trên cao, view đẹp tự tạo chủ đề trò chuyện.
@@ -120,7 +122,7 @@ Gọi 0838 000 222, tổng đài TopChill giữ bàn sát cửa kính hoặc gó
 4. **Gọi mocktail nếu một người không uống rượu.** Xem [mocktail không cồn](/blog/mocktail-do-uong-khong-con-o-bar/).
 5. **Về bằng taxi hoặc xe công nghệ,** không lái xe sau khi uống rượu bia.
 
-Xem thêm [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/), [bar Hồ Tây](/blog/bar-ho-tay/) và [jazz bar](/blog/jazz-bar/).
+Xem thêm [bar phố cổ Hà Nội](/bar-hoan-kiem/), [bar Hồ Tây](/blog/bar-ho-tay/) và [jazz bar](/blog/jazz-bar/).
 
 ## Câu hỏi thường gặp
 

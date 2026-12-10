@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Pub Hải Phòng** hợp với những tối muốn ngồi lâu, uống bia, nói chuyện mà không cần quẩy club: có pub bia thủ công nhìn ra quảng trường, pub kiểu Ireland quầy gỗ dài, và quán ăn uống nhạc to cho nhóm bạn. Bài này gom 5 quán có thật, cả một quán ngoài đảo Cát Bà, kèm địa chỉ và mức chi tham khảo.
 
-Xem thêm [pub Hải Phòng](/pub-hai-phong/) và bài [bar Hải Phòng](/blog/bar-hai-phong/).
+Xem thêm [pub Hải Phòng](/pub-hai-phong/) và bài [bar Hải Phòng](/bar-hai-phong/).
 
 ## Buzz Pub – kiểu Ireland (Hải An)
 

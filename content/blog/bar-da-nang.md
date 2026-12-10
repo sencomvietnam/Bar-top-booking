@@ -144,7 +144,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 4. **Mùa hè và dịp lễ rất đông khách du lịch,** nên đặt bàn trước.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.
 
-Đi tiếp Huế hay Hội An? Xem thêm [bar Huế](/blog/bar-hue/). Muốn biết gọi gì, đọc [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
+Đi tiếp Huế hay Hội An? Xem thêm [bar Huế](/bar-hue/). Muốn biết gọi gì, đọc [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
 
 ## Câu hỏi thường gặp
 

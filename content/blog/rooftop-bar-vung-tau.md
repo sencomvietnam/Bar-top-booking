@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Rooftop bar Vũng Tàu** là cách đẹp nhất để ngắm hoàng hôn trên biển mà không cần ra bãi: lên tầng cao khách sạn ở Bãi Sau, Bãi Trước, gọi một ly cocktail và nhìn cả thành phố biển lên đèn. Bài này gom 4 rooftop có thật, kèm tầng cao, giờ mở cửa và mức chi tham khảo.
 
-Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và bài [bar Vũng Tàu](/blog/bar-vung-tau/).
+Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-tau/).
 
 ## OASKY Restaurant & Lounge – cao nhất
 
@@ -73,7 +73,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 4. **Gió biển về tối khá mạnh,** mang áo khoác mỏng.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
-Xem thêm [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/) và [beach club Việt Nam](/blog/beach-club-viet-nam/).
+Xem thêm [rooftop bar Nha Trang](/rooftop-bar-nha-trang/) và [beach club Việt Nam](/blog/beach-club-viet-nam/).
 
 ## Câu hỏi thường gặp
 

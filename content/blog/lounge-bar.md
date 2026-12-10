@@ -12,6 +12,8 @@ author: "Ban biên tập TopChill"
 ---
 **Lounge bar** là kiểu quán ở giữa bar và club: ghế sofa êm, bàn thấp, ánh sáng ấm, nhạc vừa đủ để vẫn trò chuyện được, có quán thêm DJ hoặc ca sĩ về khuya. Lounge hợp hẹn hò, tiếp khách, sinh nhật nhóm nhỏ hay đơn giản là ngồi lâu với bạn bè. Bài này giải thích lounge khác bar, club thế nào và gợi ý 12 lounge có thật từ Hà Nội, Sài Gòn đến Đà Nẵng, Cần Thơ, Bình Dương, Vũng Tàu, Đà Lạt.
 
+Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội](/lounge-ha-noi/), [lounge Sài Gòn](/lounge-sai-gon/) và [lounge Đà Nẵng](/lounge-da-nang/).
+
 ## Lounge khác bar và club thế nào?
 
 | Kiểu quán | Chỗ ngồi | Âm nhạc | Hợp với |
@@ -129,7 +131,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 4. **Hỏi trước mức chi tối thiểu** cho bàn VIP hoặc khu riêng.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
-Xem thêm [bar Sài Gòn](/blog/bar-sai-gon/), [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/) và [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/).
+Xem thêm [bar Sài Gòn](/bar-sai-gon/), [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
 
 ## Câu hỏi thường gặp
 

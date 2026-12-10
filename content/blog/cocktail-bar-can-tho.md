@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Cocktail bar Cần Thơ** không nhiều như Sài Gòn nhưng có những quán rất đáng ghé: speakeasy ánh nến gần bến Ninh Kiều, quán vang yên tĩnh bên hồ, nhà hàng cocktail phong cách châu Âu, và sky bar nhìn thành phố về đêm. Bài này gom 5 quán có thật, kèm địa chỉ và mức chi tham khảo.
 
-Xem thêm [cocktail bar Cần Thơ](/cocktail-bar-can-tho/) và bài [bar Cần Thơ](/blog/bar-can-tho/).
+Xem thêm [cocktail bar Cần Thơ](/cocktail-bar-can-tho/) và bài [bar Cần Thơ](/bar-can-tho/).
 
 ## Quán cocktail
 
@@ -79,7 +79,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 1. **Hẹn hò yên tĩnh:** Déjà Vu hoặc Hiraeth.
 2. **Ăn tối kèm cocktail:** LEGI mở từ 19h, nên đặt trước.
 3. **Ngắm thành phố về đêm:** Iris Sky Bar hoặc Holiday One Sky Bar.
-4. **Muốn đi tiếp club** sau cocktail thì xem [bar Cần Thơ](/blog/bar-can-tho/).
+4. **Muốn đi tiếp club** sau cocktail thì xem [club Cần Thơ](/club-can-tho/).
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
 Xem thêm [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/) và [mocktail](/blog/mocktail-do-uong-khong-con-o-bar/).

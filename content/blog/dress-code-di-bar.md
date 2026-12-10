@@ -72,7 +72,7 @@ Gọi 0838 000 222, tổng đài TopChill hỏi giúp quy định trang phục v
 3. **Đi nhóm** nên thống nhất trang phục, một người mặc sai cả nhóm phải chờ.
 4. **Đặt bàn VIP** không miễn dress code, bảo vệ vẫn kiểm tra.
 
-Xem thêm [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/), [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/) và [club Hà Nội](/blog/club-ha-noi/).
+Xem thêm [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/), [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/) và [club Hà Nội](/club-ha-noi/).
 
 ## Câu hỏi thường gặp
 

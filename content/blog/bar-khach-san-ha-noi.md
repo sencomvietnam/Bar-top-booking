@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Bar khách sạn Hà Nội** là lựa chọn an toàn khi bạn cần một nơi lịch sự để tiếp khách, hẹn hò hay ngồi một mình: phục vụ chuyên nghiệp, đồ uống ổn định, không ồn ào như club. Bài này chọn 4 quầy bar trong các khách sạn lớn ở Ba Đình và Hoàn Kiếm, có view cao, có whisky hiếm, có jazz sống, kèm mức chi tham khảo.
 
-Xem thêm danh sách đầy đủ tại [bar Hà Nội](/bar-ha-noi/) hoặc [bar tiếp khách Hà Nội](/bar-tiep-khach-ha-noi/).
+Xem thêm danh sách đầy đủ tại [bar Hà Nội](/bar-ha-noi/), [lounge Hà Nội](/lounge-ha-noi/) hoặc [bar tiếp khách Hà Nội](/bar-tiep-khach-ha-noi/).
 
 ## Vì sao chọn bar trong khách sạn?
 

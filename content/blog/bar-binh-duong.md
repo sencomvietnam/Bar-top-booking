@@ -118,7 +118,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 4. **Muốn xem bóng đá** thì chọn pub có màn hình lớn và đặt bàn sớm vào tối có trận.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.
 
-Đi Sài Gòn chơi tiếp? Xem [bar Sài Gòn](/blog/bar-sai-gon/). Muốn biết gọi gì, đọc [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
+Đi Sài Gòn chơi tiếp? Xem [bar Sài Gòn](/bar-sai-gon/). Muốn biết gọi gì, đọc [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
 
 ## Câu hỏi thường gặp
 

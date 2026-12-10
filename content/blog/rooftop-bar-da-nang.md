@@ -18,7 +18,7 @@ author: "Ban biên tập TopChill"
 - **View sông Hàn:** đẹp nhất buổi tối khi cầu Rồng, cầu Sông Hàn lên đèn. Sky36, Brilliant Top Bar, Endless Summer.
 - **View biển Mỹ Khê:** đẹp lúc hoàng hôn và chiều mát, nhiều quán có hồ bơi vô cực. Horizon Bar, Sky 21, The Top Bar.
 
-Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà Nẵng](/blog/bar-da-nang/).
+Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà Nẵng](/bar-da-nang/).
 
 ## Rooftop view sông Hàn
 

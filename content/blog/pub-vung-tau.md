@@ -11,9 +11,9 @@ city: vt
 bars: [fang-pub, anchor-bar-thuy-van, la-sirena-bar-va-grill, summer-wine-corner-bar, no-21-eatery-va-bar, anora-cocktail-bar, pineapple-beach-bar]
 author: "Ban biên tập TopChill"
 ---
-**Pub Vũng Tàu** tập trung ở hai khu: **Bãi Sau** dọc đường Thùy Vân, tiện ghé sau khi tắm biển, và **khu phường 1 gần Bãi Trước** (Lý Tự Trọng, Quang Trung) với nhiều quán bar nhỏ kiểu phương Tây. Bài này gom 7 quán pub, bar nhỏ có thật, kèm địa chỉ và mức chi tham khảo, khác với các rooftop khách sạn trong bài [rooftop bar Vũng Tàu](/blog/rooftop-bar-vung-tau/).
+**Pub Vũng Tàu** tập trung ở hai khu: **Bãi Sau** dọc đường Thùy Vân, tiện ghé sau khi tắm biển, và **khu phường 1 gần Bãi Trước** (Lý Tự Trọng, Quang Trung) với nhiều quán bar nhỏ kiểu phương Tây. Bài này gom 7 quán pub, bar nhỏ có thật, kèm địa chỉ và mức chi tham khảo, khác với các rooftop khách sạn trong bài [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/).
 
-Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/blog/bar-vung-tau/).
+Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-tau/).
 
 ## Khu Bãi Sau (Thùy Vân)
 

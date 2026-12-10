@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Ngắm hoàng hôn Phú Quốc** là trải nghiệm đáng giá nhất trên đảo: bờ Tây quay thẳng ra biển, mặt trời lặn xuống nước mỗi chiều. Bạn có thể ngồi sky bar trên tầng 19 nhìn toàn cảnh Bãi Trường, lên đồi Sao Mai nhìn xuống Dương Đông, hay ngả lưng trên ghế lười sát mép sóng ở beach club. Bài này gom 9 quán có thật, chia theo khu vực, kèm địa chỉ và mức chi tham khảo.
 
-Xem thêm bài [bar Phú Quốc](/blog/bar-phu-quoc/) và [beach club Phú Quốc](/beach-club-phu-quoc/).
+Xem thêm danh sách [bar Phú Quốc](/bar-phu-quoc/) và [beach club Phú Quốc](/beach-club-phu-quoc/).
 
 ## Ngắm từ trên cao
 

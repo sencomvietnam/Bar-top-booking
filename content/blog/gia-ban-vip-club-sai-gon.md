@@ -91,7 +91,7 @@ Gọi 0838 000 222, tổng đài TopChill hỏi giá bàn, bàn trống và gi�
 4. **Mang CCCD:** các club trên đều chỉ nhận khách từ 18 tuổi.
 5. **Xem dress code trước,** đa số không cho mang dép lê, đồ thể thao. Xem [dress code đi bar](/blog/dress-code-di-bar/).
 
-Xem thêm [bar có bàn VIP Sài Gòn](/bar-vip-sai-gon/), [club Sài Gòn](/blog/club-sai-gon/) và [bar mở xuyên đêm](/blog/bar-mo-xuyen-dem/).
+Xem thêm [bar có bàn VIP Sài Gòn](/bar-vip-sai-gon/), [club Sài Gòn](/club-sai-gon/) và [bar mở xuyên đêm](/blog/bar-mo-xuyen-dem/).
 
 ## Câu hỏi thường gặp
 

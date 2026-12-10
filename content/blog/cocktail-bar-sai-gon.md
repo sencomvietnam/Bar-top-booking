@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Cocktail bar Sài Gòn** đang có tiếng trong khu vực: hai quán ở Quận 1 có mặt trong danh sách **Asia's 50 Best Bars 51–100 năm 2025**, hai quán khác lọt **Tatler Best 20 Bars Việt Nam 2025**. Nhiều nơi đưa hương vị Việt như nước mía, thảo mộc vào ly cocktail cổ điển. Bài này gom 9 quán theo phong cách, kèm địa chỉ và mức chi tham khảo.
 
-Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài Gòn](/blog/bar-sai-gon/).
+Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài Gòn](/bar-sai-gon/).
 
 ## Quán được giới chuyên môn ghi nhận
 
