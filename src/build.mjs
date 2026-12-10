@@ -38,7 +38,7 @@ const NOINDEX_FOLLOW = new Set(seoList('noindex-s3.txt').map(x => x.replace(/^ht
 const SITEMAP_IMG_SKIP = new Set(seoList('sitemap-anh-bo.txt').map(x => x.replace(/^https?:\/\/[^/]+/, '')));
 /* Title/meta viết tay cho trang quán (src/seo/bar-title-meta.json, khoá = slug): thay title/meta tự sinh ở <title>, og:title,
    meta description, og:description; không cắt bớt, chỉ cảnh báo khi title > 65 hoặc meta > 160 ký tự. H1, slug, tên quán trong JSON-LD giữ nguyên.
-   intro: đoạn chèn đầu mục "Giới thiệu". descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên trang đó (data.json, thẻ quán ở trang khác giữ nguyên). */
+   afterDesc: đoạn thêm ngay sau đoạn mô tả đầu tiên của mục "Giới thiệu". descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên trang đó (data.json, thẻ quán ở trang khác giữ nguyên). */
 const BAR_SEO = (() => { const p = path.join(ROOT, 'src/seo/bar-title-meta.json'); if (!fs.existsSync(p)) return {};
   return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(([k]) => !k.startsWith('_'))); })();
 const href = p => BASE + p.replace(/^\//, '');              // đường dẫn trong site
@@ -338,7 +338,8 @@ function md(src) {
   const lines = src.replace(/\r/g, '').split('\n');
   const out = []; const toc = []; const faq = []; let inFaq = false; let curQ = null;
   let i = 0;
-  const pushFaqText = t => { if (inFaq && curQ) curQ.a += (curQ.a ? ' ' : '') + t.replace(/<[^>]+>/g, ''); };
+  /* Câu trả lời FAQ dùng cho JSON-LD: bỏ thẻ và trả lại ký tự mà inline() đã mã hoá (&amp; → &), để FAQPage ghi đúng chữ. */
+  const pushFaqText = t => { if (inFaq && curQ) curQ.a += (curQ.a ? ' ' : '') + t.replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&'); };
   while (i < lines.length) {
     let l = lines[i];
     if (!l.trim()) { i++; continue; }
@@ -1153,7 +1154,7 @@ function barPage(b) {
 <section class="sec"><div class="wrap grid2">
   <div>
     <h2>Giới thiệu ${esc(b.name)}</h2>
-    <div class="prose">${ov && ov.intro ? `<p>${esc(ov.intro)}</p>` : ''}<p>${esc(ov && ov.descReplace ? b.desc.replace(ov.descReplace[0], ov.descReplace[1]) : b.desc)}</p></div>
+    <div class="prose"><p>${esc(ov && ov.descReplace ? b.desc.replace(ov.descReplace[0], ov.descReplace[1]) : b.desc)}</p>${ov && ov.afterDesc ? `<p>${esc(ov.afterDesc)}</p>` : ''}</div>
     ${quickFacts(b, c)}
     ${tcBlock(b)}
     <h2 style="margin-top:28px">Thông tin cần biết</h2>

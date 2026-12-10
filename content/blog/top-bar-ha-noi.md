@@ -11,7 +11,7 @@ city: hn
 bars: [aplus-hanoi, 1900-le-theatre, hero-club, track-42, maxx-bar-va-lounge, cosmos-club]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** 6 bar Hà Nội để quẩy đêm TopChill chọn là APLUS HANOI, Track 42, Hero Club (Ba Đình) và 1900 Le Théâtre, Maxx Bar & Lounge, Cosmos Club (Hoàn Kiếm). Mức chi tham khảo từ 300.000đ đến 600.000đ mỗi người cho 2–3 đồ uống, tuỳ quán. Quán đông nhất sau 22h tối thứ 6, thứ 7, nên đặt bàn trước và mang CCCD.
+> **Trả lời nhanh:** 6 bar Hà Nội để quẩy đêm TopChill chọn là APLUS HANOI, Track 42, Hero Club (Ba Đình) và 1900 Le Théâtre, Maxx Bar & Lounge, Cosmos Club (Hoàn Kiếm). Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên cho 2–3 đồ uống, tuỳ quán. Quán đông nhất sau 22h tối thứ 6, thứ 7, nên đặt bàn trước và mang CCCD.
 
 Nếu bạn đang tìm **top bar Hà Nội** để quẩy tối nay, đây là 6 địa điểm TopChill đang đặt lên đầu danh sách: **APLUS HANOI, 1900 Le Théâtre, Hero Club, Track 42, Maxx Bar & Lounge và Cosmos Club**. Quán nào cũng có địa chỉ rõ ràng, nằm ở Yên Phụ hoặc khu phố cổ Hoàn Kiếm, nên bạn dễ đến và dễ ghé nhiều nơi trong một tối. Bài này nói rõ từng quán có gì, hợp ai, mức chi tham khảo và cách đặt bàn.
 
