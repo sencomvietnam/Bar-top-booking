@@ -41,6 +41,10 @@ const SITEMAP_IMG_SKIP = new Set(seoList('sitemap-anh-bo.txt').map(x => x.replac
    afterDesc: đoạn thêm ngay sau đoạn mô tả đầu tiên của mục "Giới thiệu". descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên trang đó (data.json, thẻ quán ở trang khác giữ nguyên). */
 const BAR_SEO = (() => { const p = path.join(ROOT, 'src/seo/bar-title-meta.json'); if (!fs.existsSync(p)) return {};
   return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(([k]) => !k.startsWith('_'))); })();
+/* Cụm khu vực viết tay cho trang loại hình × thành phố (src/seo/landing-areas.json, khoá = đường dẫn trang, vd "lounge-ha-noi/"):
+   thay cụm khu vực tự sinh ở meta description và đoạn mở đầu khi danh sách khu bị lặp (vd "Hoàn Kiếm, Quận Hoàn Kiếm"). */
+const LAND_AREAS = (() => { const p = path.join(ROOT, 'src/seo/landing-areas.json'); if (!fs.existsSync(p)) return {};
+  return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(([k]) => !k.startsWith('_'))); })();
 const href = p => BASE + p.replace(/^\//, '');              // đường dẫn trong site
 const UNS = (id, w) => /^(https?:|\/)/.test(id) ? id : `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w || 800}&q=70`;
 function write(rel, html) {
@@ -392,7 +396,7 @@ const ALL_POSTS = fs.readdirSync(path.join(ROOT, 'content/blog')).filter(f => f.
   const r = md(body);
   const slug = meta.slug || f.replace(/\.md$/, '');
   return {
-    file: f, slug, path: `blog/${slug}/`, title: meta.title || slug, description: meta.description || '',
+    file: f, slug, path: `blog/${slug}/`, title: meta.title || slug, seoTitle: meta.seoTitle || '', description: meta.description || '',
     keyword: meta.keyword || '', date: meta.date || TODAY, updated: meta.updated || meta.date || TODAY,
     cover: meta.cover || POOL.cocktail[0], coverAlt: meta.coverAlt || meta.title, tags: [].concat(meta.tags || []),
     bars: [].concat(meta.bars || []), city: meta.city || '', author: meta.author || CFG.defaultAuthor,
@@ -585,9 +589,10 @@ function landingPage(L) {
   const lo = priced.length ? Math.min(...priced.map(b => b.price[0])) : 0, hi = priced.length ? Math.max(...priced.map(b => b.price[1])) : 0;
   const areas = [...new Set(bars.map(b => b.area))];
   const names = bars.slice(0, 3).map(b => b.name);
+  const areaTxt = LAND_AREAS[L.path];
   const title = clip(`${L.name}: ${n} quán nổi bật, địa chỉ, giá tham khảo`, 65);
-  const desc = clip(`${L.name}: ${n} quán ở ${areas.slice(0, 3).join(', ')}. Xem địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''} và đặt bàn không cần cọc qua TopChill.`, 158);
-  const intro = `${n} ${T.label} ở ${c.name} được TopChill tổng hợp, nằm ở ${areas.slice(0, 3).join(', ')}${areas.length > 3 ? ' và các khu khác' : ''}.${lo ? ` Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người.` : ''} Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn, không cần cọc.`;
+  const desc = clip(`${L.name}: ${n} quán ở ${areaTxt || areas.slice(0, 3).join(', ')}. Xem địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''} và đặt bàn không cần cọc qua TopChill.`, 158);
+  const intro = `${n} ${T.label} ở ${c.name} được TopChill tổng hợp, nằm ở ${areaTxt || areas.slice(0, 3).join(', ') + (areas.length > 3 ? ' và các khu khác' : '')}.${lo ? ` Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người.` : ''} Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn, không cần cọc.`;
   const rowTable = `<div class="tbl"><table><thead><tr><th>Quán</th><th>Khu vực</th><th>Âm nhạc</th><th>Mức chi tham khảo</th></tr></thead><tbody>${bars.map(b => `<tr><td><a href="${href(b.path)}">${esc(b.name)}</a></td><td>${esc(b.area)}</td><td>${esc(b.music || '–')}</td><td>${b.priceKnown !== false && b.price[1] > 0 ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td></tr>`).join('')}</tbody></table></div>`;
   const byArea = areas.map(a => { const xs = bars.filter(b => b.area === a); return `<li><b>${esc(a)}:</b> ${xs.map(b => `<a href="${href(b.path)}">${esc(b.name)}</a>`).join(', ')}</li>`; }).join('');
   const others = Object.values(LAND).filter(x => x.city === L.city && x !== L);
@@ -1234,7 +1239,7 @@ ${related.length ? `<section class="sec"><div class="wrap"><h2>Bài viết liên
       mainEntityOfPage: url(p.path), keywords: [p.keyword, ...p.tags].filter(Boolean).join(', '), wordCount: p.words, inLanguage: 'vi-VN' },
     faqLd(p.faq.filter(f => f.a)),
   ];
-  write(p.path + 'index.html', page({ title: p.title, desc: p.description, pathRel: p.path, image: p.cover, type: 'article', ld, active: 'blog/' }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('')) }));
+  write(p.path + 'index.html', page({ title: p.seoTitle || p.title, desc: p.description, pathRel: p.path, image: p.cover, type: 'article', ld, active: 'blog/' }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('')) }));
 }
 function blogIndex() {
   const crumbs = [['Trang chủ', ''], ['Cẩm nang', 'blog/']];
