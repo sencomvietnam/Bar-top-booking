@@ -3,13 +3,15 @@ title: "Jazz bar Hà Nội, Sài Gòn: 10 quán nghe nhạc jazz sống"
 description: "Jazz bar nào có nhạc sống? 10 quán jazz ở Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt: Binh Minh Jazz Club, Sax n' Art, Le Club Bar, Rabbit Hole kèm lịch nhạc, địa chỉ."
 keyword: "jazz bar"
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-10
 cover: /img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Ban nhạc jazz biểu diễn trong quán bar ánh đèn ấm"
 tags: [Jazz bar, Nhạc sống, Hà Nội, Sài Gòn]
 bars: [binh-minh-jazz-club, le-club-bar-sofitel-legend-metropole, bee-znees, tadioto, sax-n-art-jazz-club, the-rabbit-hole, snuffbox-speakeasy, rooftop-garden-bar-rex-hotel, the-1920-s-lounge, woody-classic-bar]
 author: "Ban biên tập TopChill"
 ---
+> **Trả lời nhanh:** Jazz bar có nhạc sống đều đặn: Hà Nội có Binh Minh Jazz Club (mỗi tối từ khoảng 21:00) và Le Club Bar trong Sofitel Legend Metropole (thứ Ba đến Chủ nhật, từ 20:00); Sài Gòn có Sax n' Art Jazz Club (mỗi tối, từ khoảng 20–21h); Đà Nẵng có The 1920's Lounge (mỗi tối). Mức chi tham khảo khoảng 300.000đ–450.000đ mỗi người trở lên cho 2 đồ uống. Lịch nhạc có thể thay đổi, nên gọi xác nhận trước và đến sớm 20–30 phút để có bàn gần sân khấu.
+
 **Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội và Sài Gòn đều có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng các quầy bar khách sạn cổ có jazz và swing mỗi tối. Bài này gom 10 quán có nhạc jazz, kèm lịch nhạc đã được công bố, địa chỉ và mức chi tham khảo.
 
 ## Jazz bar Hà Nội
@@ -139,3 +141,15 @@ Mức chi tham khảo khoảng 300.000đ–450.000đ mỗi người trở lên c
 ### Có cần đặt bàn trước khi đi jazz bar không?
 
 Nên đặt, nhất là cuối tuần và khi muốn ngồi gần sân khấu. Gọi 0838 000 222, tổng đài TopChill giữ bàn không cần cọc.
+
+### Jazz bar ở Đà Nẵng, Đà Lạt có quán nào?
+
+Đà Nẵng có The 1920's Lounge ở Hải Châu, nhạc jazz sống mỗi tối xen acoustic và ballad, mở 18:30 – 01:30. Đà Lạt có Woody Classic Bar gần hồ Xuân Hương, phong cách cổ điển, nhạc jazz hoặc acoustic.
+
+### Nên đến jazz bar lúc mấy giờ?
+
+Đến trước giờ nhạc 20–30 phút để có bàn gần sân khấu. Các quán có công bố giờ nhạc trong bài đều bắt đầu từ khoảng 20:00–21:00.
+
+### Jazz bar có tính phụ thu nhạc sống không?
+
+Một số quán tính thêm phụ thu nhạc sống vào bill, nên hỏi trước khi gọi đồ hoặc hỏi tổng đài khi đặt bàn.
