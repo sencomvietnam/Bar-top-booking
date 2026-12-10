@@ -74,7 +74,7 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 3. Chờ xác nhận cụ thể, vì yêu cầu vừa gửi chưa phải là bàn đã xác nhận.
 4. Ngay khi được xác nhận, bạn hãy hỏi chi phí, thời gian giữ bàn và điều kiện đổi hoặc huỷ.
 
-Đi Hà Nội dịp này, xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/). Về trang phục, bạn có thể xem bài [dress code đi bar, club](/blog/dress-code-di-bar/).
+Đi Hà Nội dịp này, xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/). Đi chơi đêm 24/12 thì xem bài [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Về trang phục, bạn có thể xem bài [dress code đi bar, club](/blog/dress-code-di-bar/).
 
 - Nhóm nên chọn một người làm đầu mối liên hệ với quán, và hẹn trước một điểm gặp phòng khi lạc nhau ở khu đông.
 - Bạn nên đặt xe hoặc thống nhất cách về trước khi uống. Các nguồn chúng tôi đã đọc chưa nêu phương án phân luồng giao thông cụ thể, nên bạn hãy theo dõi thông báo chính thức.

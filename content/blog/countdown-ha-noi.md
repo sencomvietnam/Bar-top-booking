@@ -82,7 +82,7 @@ Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/).
 - **Nhóm bạn:** bạn nên hỏi Cloud Sky Bar về bàn nhóm và mức chi tối thiểu nếu có. Nếu muốn nhảy qua nửa đêm, bạn xem APLUS HANOI, Cosmos Club hoặc 1900 Le Théâtre.
 - **Công ty, họp lớp:** cả nhóm nên chọn một người làm đầu mối, và người đó nên hỏi phí phục vụ, điều kiện đổi hoặc huỷ.
 
-Đi Sài Gòn dịp này, xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/). Bạn có thể xem thêm [bar Hà Nội](/bar-ha-noi/), [bar Hoàn Kiếm](/bar-hoan-kiem/) và [dress code đi bar, club](/blog/dress-code-di-bar/).
+Đi Sài Gòn dịp này, xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/). Đi chơi sớm hơn, đêm 24/12, có bài [bar Noel Hà Nội, Sài Gòn, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Bạn có thể xem thêm [bar Hà Nội](/bar-ha-noi/), [bar Hoàn Kiếm](/bar-hoan-kiem/) và [dress code đi bar, club](/blog/dress-code-di-bar/).
 
 ## Đặt bàn đêm 31/12 và về nhà an toàn
 

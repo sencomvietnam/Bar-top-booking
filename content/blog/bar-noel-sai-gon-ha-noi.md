@@ -7,7 +7,6 @@ updated: 2026-12-10
 cover: /img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Le Club Bar (Sofitel Legend Metropole Hà Nội), quán đã công bố chương trình Noel 24/12"
 tags: [Noel, Giáng sinh, Sài Gòn, Hà Nội, Đà Nẵng]
-city: sg
 bars: [le-club-bar-sofitel-legend-metropole, angelina-sofitel-legend-metropole, cloud-sky-bar, social-club-rooftop-bar, canalis-club, cine-saigon, fetti-social-club, district-k, chill-skybar, saigon-saigon-rooftop-bar, eon-heli-bar, aplus-hanoi, 1900-le-theatre, hero-club, track-42, top-of-hanoi, the-summit-pan-pacific-hanoi, new-phuong-dong, adm-club-da-nang, sky36, horizon-bar, the-top-bar-a-la-carte-da-nang-beach, on-the-radio-bar]
 author: "Ban biên tập TopChill"
 ---

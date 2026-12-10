@@ -25,7 +25,7 @@ author: "Ban biên tập TopChill"
 ## Khu vực nên ở khi đi club Vũng Tàu
 
 - **Bãi Trước:** TGT Disco Club, Black Pearl Bar. Hợp khách ở khách sạn gần biển.
-- **Bãi Sau:** Habana Colorful Beach Bar, beach bar ngoài trời ngay bờ biển Thùy Vân.
+- **Bãi Sau:** Habana Colorful Beach Bar, beach bar ngoài trời ngay trên bãi biển.
 - **Trong thành phố:** LOX Vũng Tàu, U.S Bar, Anora Cocktail Bar, UNIC Lounge, Venus Lounge. Bạn gọi tổng đài nếu cần biết quán cách chỗ ở bao xa.
 
 ## Các quán để so sánh
@@ -62,7 +62,7 @@ LOX là club hợp nhóm bạn muốn trải nghiệm âm nhạc, không khí s�
 
 ### Habana Colorful Beach Bar – tiệc bên biển Bãi Sau
 
-Habana là beach bar ngoài trời ngay bờ biển Thùy Vân, khu Bãi Sau. Phong cách nhiệt đới, ghế nằm, ô dù nhiều màu. Quán **thường tổ chức tiệc cùng các chương trình acoustic, DJ, biểu diễn**.
+Habana là beach bar ngoài trời ngay trên bãi biển, khu Bãi Sau. Phong cách nhiệt đới, ghế nằm, ô dù nhiều màu. Quán **thường tổ chức tiệc cùng các chương trình acoustic, DJ, biểu diễn**.
 
 - Hợp nhóm bạn trẻ thích không khí vui nhộn bên biển
 - Mức chi tham khảo: 500.000đ – 1.400.000đ/người
