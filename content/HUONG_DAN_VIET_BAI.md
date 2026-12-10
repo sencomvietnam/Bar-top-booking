@@ -1,5 +1,7 @@
 # Hướng dẫn viết bài Cẩm nang TopChill (dùng cho phiên viết bài tự động hằng ngày)
 
+> **TẠM DỪNG từ 07/12/2026 (K29, chiến lược SEO TopChill):** phiên viết bài tự động hằng ngày **không viết bài mới**, không commit vào `content/blog/`. Xem `CLAUDE.md` ở thư mục gốc. Bản build cũng không đăng bài có `date` sau `blogFreeze.after` (trong `src/config.json`) nếu slug chưa có trong `blogFreeze.allow`.
+
 Mỗi ngày viết **1 bài** tiếng Việt, chuẩn SEO, đăng vào `content/blog/<slug>.md`. GitHub Actions sẽ tự build và đăng lên https://topchill.vn/blog/<slug>/.
 
 ## 1. Chọn chủ đề
