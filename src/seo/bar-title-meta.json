@@ -1,0 +1,38 @@
+{
+  "_ghiChu": "Title/meta viết tay cho trang quán, theo slug (bar/<slug>/). title thay <title> và og:title; desc thay meta description và og:description. Không đổi H1, slug, tên quán trong JSON-LD. intro: đoạn chèn đầu mục 'Giới thiệu'. descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên chính trang đó, data.json giữ nguyên. Nguồn: spec title/meta + GEO TopChill 10/12/2026.",
+  "aplus-hanoi": {
+    "title": "APLUS Club Hà Nội (Ba Đình): giá, menu, đặt bàn giảm 5%",
+    "desc": "APLUS Club (APLUS HANOI), club EDM ở Ba Đình, Hà Nội. Mở 21:00 – 03:00. 300k–1000k/người. Đặt qua TopChill giảm 5%, giờ vàng giảm thêm 5%.",
+    "descReplace": ["APLUS HANOI (APLUS CLUB) là", "APLUS HANOI, còn gọi là APLUS Club, là"]
+  },
+  "dram-bar": {
+    "title": "Dram Bar Thảo Điền: cocktail speakeasy, giá, đặt bàn",
+    "desc": "Dram Bar, cocktail bar phong cách speakeasy ở Thảo Điền (TP. Thủ Đức), Sài Gòn. Cocktail cổ điển và signature riêng. 300k–1200k/người. Gọi 0838 000 222 giữ bàn."
+  },
+  "anora-cocktail-bar": {
+    "title": "Anora Cocktail Bar Vũng Tàu: menu cocktail, giá, đặt bàn",
+    "desc": "Anora Cocktail Bar, hidden bar ở TP. Vũng Tàu. Thực đơn cocktail đa dạng, DJ tối thứ Sáu – Chủ nhật. 300k–1200k/người. Gọi 0838 000 222 giữ bàn."
+  },
+  "no-21-eatery-va-bar": {
+    "title": "No 21 Eatery & Bar Vũng Tàu: quán cocktail Phường 1, giá, đặt bàn",
+    "desc": "No 21 Eatery & Bar, quán cocktail nhỏ, ấm cúng ở Phường 1, Vũng Tàu. Mức chi 300k–600k/người. Gọi 0838 000 222 hỏi giờ mở cửa và giữ bàn.",
+    "intro": "No 21 Eatery & Bar là quán cocktail nhỏ, ấm cúng ở Phường 1, Vũng Tàu. Mức chi tham khảo 300.000đ–600.000đ mỗi người. Giờ mở cửa chưa có nguồn xác nhận, gọi 0838 000 222 để hỏi và giữ bàn."
+  },
+  "turtle-lake-brewing-company": {
+    "title": "Turtle Lake Brewing Tây Hồ, Hà Nội: bia thủ công, giá, đặt bàn",
+    "desc": "Turtle Lake Brewing Company, xưởng bia thủ công kiêm brewpub ở Tây Hồ, gần Hồ Tây, Hà Nội. Mức chi 350k–650k/người. Gọi 0838 000 222 hỏi giờ mở và giữ bàn.",
+    "intro": "Turtle Lake Brewing Company là xưởng bia thủ công kiêm brewpub ở Tây Hồ, gần Hồ Tây, Hà Nội. Mức chi tham khảo 350.000đ–650.000đ mỗi người. Giờ mở cửa chưa có nguồn xác nhận, gọi 0838 000 222 để hỏi và giữ bàn."
+  },
+  "drinking-va-healing": {
+    "title": "Drinking & Healing Quận 1: cocktail speakeasy, giá, đặt bàn",
+    "desc": "Drinking & Healing, cocktail bar phong cách speakeasy ở Quận 1, Sài Gòn. Mở 18:00 – 01:00. 300k–1000k/người. Gọi 0838 000 222 giữ bàn."
+  },
+  "the-view-rooftop-bar": {
+    "title": "The View Rooftop Bar Quận 1 (Phạm Ngũ Lão): giá, đặt bàn",
+    "desc": "The View Rooftop Bar trên tầng 8–9 khách sạn Đức Vượng, Quận 1 (P. Phạm Ngũ Lão), Sài Gòn. 500k–900k/người. Gọi 0838 000 222 giữ bàn."
+  },
+  "brown-eyes-bar": {
+    "title": "Brown Eyes Bar Huế (phố Tây): giá, giờ mở cửa, đặt bàn",
+    "desc": "Brown Eyes Bar, quán bar lâu năm ở Thuận Hóa (khu phố Tây), Huế. Mở 17:00 – 03:00. 500k–800k/người. Gọi 0838 000 222 giữ bàn."
+  }
+}
