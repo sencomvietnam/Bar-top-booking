@@ -4,12 +4,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { barStory, TYPE, COMMON_TIPS } from './bar-story.mjs';
 import { CITY_SEO } from './seo-data.mjs';
 import { LOGO } from './logo.mjs';
 import { tcScore, TC_CRITERIA } from './score.mjs';
 import { scrubVenue, makeAnSoNha } from './an-so-nha.mjs';
+import { buildImageSeo } from './anh-chu-thich.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Thư mục đầu ra: mặc định gốc repo (GitHub Pages). Cloudflare Pages dùng OUT_DIR=dist để chỉ đưa bản build lên, không kèm mã nguồn.
@@ -40,8 +42,29 @@ function write(rel, html) {
   const f = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
   if (HIDE_ADDR && /\.(html|xml|txt|json)$/.test(rel)) html = anSoNha(html, rel);
+  if (/(^|\/)index\.html$/.test(rel)) lmNote(rel.replace(/index\.html$/, ''), html);
   fs.writeFileSync(f, html);
   GENERATED.push(rel);
+}
+/* lastmod thật cho sitemap.xml. src/seo/lastmod.json lưu mỗi trang: [ngày đổi nội dung gần nhất (giờ VN), mã băm nội dung].
+   - Trang quán (bar/…, karaoke/…): băm dữ liệu của quán sau khi build xử lý (bỏ trường nội bộ, chữ ảnh SEO, thứ tự ghim) cùng hotline, khuyến mãi chung.
+   - Trang khác: băm HTML, bỏ phần đổi theo ngày build (mã ?v=, "cập nhật dd/mm/yyyy") và phần chỉ là giao diện
+     (thẻ <link> preload/preconnect/stylesheet, khối <style>, <noscript> rỗng sau khi bỏ link; gộp khoảng trắng). Đổi font/CSS không làm đổi lastmod;
+     title, meta, JSON-LD và nội dung trang vẫn được băm.
+   Mã băm khác lần trước thì ngày = hôm nay. Bài blog vẫn dùng `updated`. Build trên GitHub commit lại tệp này.
+   Sửa giao diện trang quán mà muốn báo Google đọc lại: tăng LASTMOD_REV. Mốc ban đầu: scripts/lastmod-seed.mjs. */
+const LASTMOD_FILE = path.join(ROOT, 'src/seo/lastmod.json');
+const LASTMOD_REV = 1;
+const LM_SIG = new Map(), LM_VKEY = new Map(), LM_HASH = new Map(), LM_INFO = process.env.LASTMOD_INFO ? {} : null;
+const h12 = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12);
+const LM_SKIP = ['imageSeo', 'hue', 'pin', 'sources', 'photoSources', 'source9lifeId', 'verify', 'wardFrom', 'segRank'];
+const lmSig = (kind, v, extra) => h12(JSON.stringify([LASTMOD_REV, kind, CFG.hotline, PROMO, Object.fromEntries(Object.entries(v).filter(([k]) => !LM_SKIP.includes(k))), extra || null]));
+const lmStrip = html => html.replace(/<link rel="(?:preload|preconnect|dns-prefetch|stylesheet)"[^>]*>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<noscript>\s*<\/noscript>/g, '').replace(/\s+/g, ' ');
+function lmNote(p, html) {
+  const sig = LM_SIG.get(p);
+  LM_HASH.set(p, sig || h12(lmStrip(html).split(`?v=${STAMP}`).join('?v=').split(fmtDate(TODAY)).join('').split(fmtDate(TODAY_VN)).join('').split(TODAY).join('').split(TODAY_VN).join('')));
+  if (LM_INFO) { const main = (html.match(/<main[\s\S]*?<\/main>/) || [html])[0];
+    LM_INFO[p] = { venue: LM_VKEY.get(p) || null, links: [...new Set([...main.matchAll(/href="(?:https?:\/\/[^/"]+)?\/((?:bar|karaoke|blog)\/[a-z0-9-]+\/)"/g)].map(m => m[1]))] }; }
 }
 const clip = (s, n) => { s = String(s).replace(/\s+/g, ' ').trim(); if (s.length <= n) return s; const c = s.slice(0, n - 1); return c.slice(0, c.lastIndexOf(' ')).replace(/[,.;:–-]+$/, '') + '…'; };
 const fmtDate = d => { const [y, m, dd] = String(d).split('-'); return `${dd}/${m}/${y}`; };
@@ -150,13 +173,38 @@ const tcBadge = b => b.tc ? `<span class="tcsc" title="Điểm TopChill: điểm
 const priceTxtS = b => b.priceKnown === false ? 'Gọi để giữ bàn' : `${b.priceEst ? 'Khoảng ' : ''}${b.price[0]}k–${b.price[1]}k/người`;
 // Gallery ảnh: vuốt ngang trên điện thoại, lưới trên máy tính, bấm để phóng to (lightbox).
 const galSrc = u => /^https?:/.test(u) ? u : (BASE + String(u).replace(/^\//, ''));
+/* Kích thước thật của ảnh WebP trong content/ (đọc 30 byte đầu tệp, không cần thư viện). Ảnh ngoài hoặc không đọc được: null. */
+const DIM = new Map();
+function imgDim(u) {
+  if (!u || /^https?:/.test(u)) return null;
+  if (DIM.has(u)) return DIM.get(u);
+  let d = null;
+  try {
+    const rel = String(u).startsWith(BASE) ? String(u).slice(BASE.length) : String(u).replace(/^\/+/, '');
+    const fd = fs.openSync(path.join(ROOT, 'content', rel), 'r'), b = Buffer.alloc(30);
+    fs.readSync(fd, b, 0, 30, 0); fs.closeSync(fd);
+    if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const t = b.toString('ascii', 12, 16);
+      if (t === 'VP8X') d = [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+      else if (t === 'VP8 ') d = [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+      else if (t === 'VP8L') { const x = b.readUInt32LE(21); d = [1 + (x & 0x3fff), 1 + ((x >>> 14) & 0x3fff)]; }
+    }
+  } catch { d = null; }
+  if (d && !(d[0] > 0 && d[1] > 0)) d = null;
+  DIM.set(u, d);
+  return d;
+}
+const dimAttr = u => { const d = imgDim(u); return d ? ` width="${d[0]}" height="${d[1]}"` : ''; };
+/* Ảnh dạng ImageObject cho JSON-LD trang quán: đủ contentUrl, caption, width, height. */
+const ldImage = (src, m) => { const d = imgDim(src); return { '@type': 'ImageObject', contentUrl: absImg(src), name: m.title, caption: m.caption, ...(d ? { width: d[0], height: d[1] } : {}), ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) }; };
+/* Chú thích hiện dưới mỗi ảnh (figcaption, chữ nhỏ đè lên đáy ảnh, không đổi kích thước ô). Ảnh đầu tải ngay, các ảnh sau lazy. */
 function galleryHtml(list, metaOf, name, bare = false) {
   if (!list || !list.length) return '';
-  const items = list.map((u, i) => { const m = metaOf(i); return `<a class="gal-it"${i === 4 && list.length > 5 ? ` data-more="+${list.length - 5}"` : ''} href="${esc(galSrc(u))}" data-cap="${esc(m.caption || m.alt)}"><img src="${esc(galSrc(u))}" alt="${esc(m.alt)}" title="${esc(m.title || m.alt)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"></a>`; }).join('');
+  const items = list.map((u, i) => { const m = metaOf(i), cap = m.caption || m.alt; return `<a class="gal-it"${i === 4 && list.length > 5 ? ` data-more="+${list.length - 5}"` : ''} href="${esc(galSrc(u))}"><figure class="gal-fig"><img src="${esc(galSrc(u))}" alt="${esc(m.alt)}" title="${esc(m.title || m.alt)}"${dimAttr(u)} ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"><figcaption class="gal-cap">${esc(cap)}</figcaption></figure></a>`; }).join('');
   const inner = `<div class="gal${list.length === 1 ? ' one' : ''}" data-gal aria-label="Ảnh ${esc(name)}">${items}</div>${list.length > 1 ? `<p class="gal-hint">📷 ${list.length} ảnh · vuốt để xem, chạm để phóng to</p>` : ''}`;
   return (bare ? `<div class="gal-sec">${inner}</div>` : `<section class="gal-sec"><div class="wrap">${inner}</div></section>`) + GAL_JS;
 }
-const GAL_JS = `<script>(function(){if(window.__gal)return;window.__gal=1;var L,I,C,N,list=[],k=0,x0=null;function mk(){L=document.createElement('div');L.className='lb';L.innerHTML='<button class="lb-x" aria-label="Đóng">✕</button><button class="lb-p" aria-label="Ảnh trước">‹</button><img alt=""><button class="lb-n" aria-label="Ảnh sau">›</button><div class="lb-c"></div>';document.body.appendChild(L);I=L.querySelector('img');C=L.querySelector('.lb-c');L.querySelector('.lb-x').onclick=cl;L.querySelector('.lb-p').onclick=function(e){e.stopPropagation();go(-1)};L.querySelector('.lb-n').onclick=function(e){e.stopPropagation();go(1)};L.onclick=function(e){if(e.target===L)cl()};L.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});L.addEventListener('touchend',function(e){if(x0==null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(d<0?1:-1);x0=null})}function sh(){var a=list[k];I.src=a.href;I.alt=a.querySelector('img').alt;C.textContent=(k+1)+'/'+list.length+' · '+(a.dataset.cap||'')}function go(d){k=(k+d+list.length)%list.length;sh()}function cl(){L.classList.remove('on');document.documentElement.style.overflow=''}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-gal] a');if(!a)return;e.preventDefault();if(!L)mk();list=[].slice.call(a.parentNode.querySelectorAll('a'));k=list.indexOf(a);sh();L.classList.add('on');document.documentElement.style.overflow='hidden'});document.addEventListener('keydown',function(e){if(!L||!L.classList.contains('on'))return;if(e.key==='Escape')cl();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)})})();</script>`;
+const GAL_JS = `<script>(function(){if(window.__gal)return;window.__gal=1;var L,I,C,N,list=[],k=0,x0=null;function mk(){L=document.createElement('div');L.className='lb';L.innerHTML='<button class="lb-x" aria-label="Đóng">✕</button><button class="lb-p" aria-label="Ảnh trước">‹</button><img alt=""><button class="lb-n" aria-label="Ảnh sau">›</button><div class="lb-c"></div>';document.body.appendChild(L);I=L.querySelector('img');C=L.querySelector('.lb-c');L.querySelector('.lb-x').onclick=cl;L.querySelector('.lb-p').onclick=function(e){e.stopPropagation();go(-1)};L.querySelector('.lb-n').onclick=function(e){e.stopPropagation();go(1)};L.onclick=function(e){if(e.target===L)cl()};L.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});L.addEventListener('touchend',function(e){if(x0==null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(d<0?1:-1);x0=null})}function sh(){var a=list[k];I.src=a.href;I.alt=a.querySelector('img').alt;var f=a.querySelector('figcaption'),c=f?f.textContent:(a.dataset.cap||'');C.textContent=/\\d\\/\\d+\\)?$/.test(c)?c:(k+1)+'/'+list.length+(c?' · '+c:'')}function go(d){k=(k+d+list.length)%list.length;sh()}function cl(){L.classList.remove('on');document.documentElement.style.overflow=''}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-gal] a');if(!a)return;e.preventDefault();if(!L)mk();list=[].slice.call(a.parentNode.querySelectorAll('a'));k=list.indexOf(a);sh();L.classList.add('on');document.documentElement.style.overflow='hidden'});document.addEventListener('keydown',function(e){if(!L||!L.classList.contains('on'))return;if(e.key==='Escape')cl();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)})})();</script>`;
 // Nhóm khách phù hợp theo loại hình — luôn ghi rõ là ƯỚC TÍNH, không phải số liệu quán công bố.
 const GROUP_EST = { Club: [4, 20], Lounge: [2, 12], Rooftop: [2, 10], 'Cocktail bar': [2, 6], Pub: [2, 12], 'Beach club': [2, 15], 'Jazz bar': [2, 6], 'Whisky bar': [2, 6], 'Garden bar': [2, 10] };
 const FIT_EST = { Club: 'nhóm bạn quẩy, sinh nhật, tiệc cuối năm', Lounge: 'tiếp khách, sinh nhật, nhóm bạn trò chuyện', Rooftop: 'hẹn hò, ngắm thành phố, tiếp khách', 'Cocktail bar': 'hẹn hò, nhóm nhỏ thưởng thức cocktail', Pub: 'nhóm bạn uống bia, xem bóng đá, liên hoan', 'Beach club': 'nhóm bạn, du lịch, ngắm hoàng hôn', 'Jazz bar': 'hẹn hò, nghe nhạc sống', 'Whisky bar': 'tiếp khách, nhâm nhi whisky', 'Garden bar': 'nhóm bạn, ngồi ngoài trời' };
@@ -835,6 +883,11 @@ const ktvArea = a => String(a || '').replace(/^(Quận|Huyện|Thị xã|Q\.|H\.
 const ktvSlug = k => k.slug || slugify(k.name + (k.addr ? '-' + k.addr.split(',')[0] : ''));
 const KTV = (DATA.ktv || []).filter(k => !k.hidden).map(k => ktvClean({ ...k, area: ktvArea(k.area), addr: String(k.addr || '').replace(/,?\s*(TP\.?|Thành phố)\s*Hà Nội\s*$/i, ''), slug: ktvSlug(k), path: `karaoke/${ktvSlug(k)}/`, images: (k.images || []).map(p => p.startsWith('/') ? (CFG.basePath.replace(/\/$/, '') + p) : p) }))
   .sort((a, b) => ((a.pin || 999) - (b.pin || 999)) || (a.segRank - b.segRank));
+/* alt, title, chú thích riêng cho từng ảnh (src/anh-chu-thich.mjs). content/data.json đã có sẵn (scripts/seo-image-captions.mjs);
+   đây là lưới an toàn khi quán mới hoặc ảnh mới thêm từ /quan-ly/ chưa có imageSeo khớp với images. */
+const seoReady = v => (v.imageSeo || []).length === (v.images || []).length && v.imageSeo.every((m, j) => m && m.src === v.images[j] && m.alt);
+for (const b of BARS) if (!seoReady(b)) b.imageSeo = buildImageSeo(b, { kind: 'bar', city: cityOf(b.city).name });
+for (const k of KTV) if (!seoReady(k)) k.imageSeo = buildImageSeo(k, { kind: 'ktv', city: 'Hà Nội' });
 const ktvAddr = k => HIDE_ADDR ? [k.ward, k.area].filter(Boolean).join(', ') : (k.addr && k.addr.toLowerCase().includes(k.area.toLowerCase())) ? k.addr : [k.addr, k.area].filter(Boolean).join(', ');
 const ktvPrice = k => k.price && k.price.length === 2 ? `${k.price[0]}k–${k.price[1]}k/giờ` : 'Gọi để lấy bàn ngay';
 const MEMBER_BN = () => `<a class="mbn" href="${href('thanh-vien/')}"><span>🎁</span><span class="mbn-t"><b>Thành viên<i class="mbn-x"> TopChill</i></b> · ưu đãi mỗi tháng<i class="mbn-x">, giảm đến 10% bill</i></span><span class="mbn-go">Đăng ký ›</span></a>`;
@@ -892,7 +945,7 @@ function ktvPage(k) {
   const crumbs = [['Trang chủ', ''], ['Karaoke Hà Nội', 'karaoke-ha-noi/'], [k.name, k.path]];
   const near = KTV.filter(x => x !== k && (x.area === k.area || (k.segment && x.segment === k.segment))).slice(0, 3);
   const maps = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(k.name + ', ' + k.addr + ', ' + k.area + ', Hà Nội');
-  const ldImages = (k.imageSeo || []).map((m, i) => ({ '@type': 'ImageObject', contentUrl: absImg(k.images[i]), name: m.title, caption: m.caption, ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) }));
+  const ldImages = (k.imageSeo || []).map((m, i) => ldImage(k.images[i], m));
   const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', name: k.name, url: url(k.path), image: ldImages, address: { '@type': 'PostalAddress', streetAddress: (HIDE_ADDR ? k.ward : k.addr) || undefined, addressLocality: k.area, addressRegion: 'Hà Nội', addressCountry: 'VN' }, ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }];
   const body = `
 <div class="kv-hero kv-dt"><div class="wrap">${crumbsHtml(crumbs)}
@@ -927,6 +980,7 @@ f.onsubmit=function(e){e.preventDefault();if(f.botcheck.checked)return;var ph=f.
 m.textContent='Đang gửi…';m.className='gb-msg';var d=f.date.value.split('-').reverse().join('/');try{window.TCLive&&TCLive.book({kind:'Đặt phòng karaoke',bar:${JSON.stringify(k.name)},date:d,time:f.time.value,guests:f.n.value,table:f.room.value,phone:ph})}catch(e){}
 fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:${JSON.stringify(CFG.web3formsKey || '')},subject:'Đặt phòng karaoke: '+${JSON.stringify(k.name)}+' · '+f.time.value+' '+d+' · '+f.n.value+' người · '+ph,from_name:'TopChill karaoke','Quán':${JSON.stringify(k.name + ' – ' + k.addr + ', ' + k.area)},'Ngày':d,'Giờ':f.time.value,'Số người':f.n.value,'Loại phòng':f.room.value,'SĐT':ph})}).then(function(r){return r.json()}).then(function(j){if(j.success===false)throw 0;m.innerHTML='✅ Đã gửi! Tổng đài sẽ gọi lại xác nhận phòng trong vài phút.';m.className='gb-msg ok';try{window.tcConv&&tcConv('form');gtag('event','generate_lead',{method:'karaoke'})}catch(e){}})
 .catch(function(){m.innerHTML='Chưa gửi được. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để giữ phòng.';m.className='gb-msg bad'})}})();</script>`;
+  LM_SIG.set(k.path, lmSig('ktv', k)); LM_VKEY.set(k.path, 'ktv:' + k.id);
   write(k.path + 'index.html', page({ title: clip(`${k.name} – karaoke ${k.area}, Hà Nội: giá phòng, đặt phòng`, 65), desc: clip(`${k.name} ở ${ktvAddr(k)}, Hà Nội. ${k.segment ? `${k.segment}, ` : ''}${ktvPrice(k)}. Xem giờ mở cửa và đặt phòng karaoke không cần cọc qua TopChill.`, 160), pathRel: k.path, ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#dat-phong', 'Gọi giữ phòng'), promo: false }));
 }
 
@@ -1111,7 +1165,7 @@ function barPage(b) {
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về ${esc(b.name)}</h2>${faqHtml(faq)}</div></section>
 ${others.length ? `<section class="sec"><div class="wrap"><h2>Bar khác ở ${esc(c.name)}</h2><div class="cards">${others.map(barCardSmall).join('')}</div><p style="margin-top:16px"><a class="btn btn-ghost" href="${href(c.path)}">Xem tất cả bar ${esc(c.name)}</a></p></div></section>` : ''}
 ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi bar</h2><div class="cards">${morePosts.map(postCard).join('')}</div></div></section>` : ''}`;
-  const bizImages = (b.imageSeo || []).map((m, i) => ({ '@type': 'ImageObject', contentUrl: absImg(b.images[i]), name: m.title, caption: m.caption, ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) }));
+  const bizImages = (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m));
   const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', name: b.name, url: url(b.path), image: bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200),
     telephone: CFG.hotline,
     address: { '@type': 'PostalAddress', streetAddress: b.addr || b.ward || b.area, addressLocality: `${b.area}, ${c.name}`, addressCountry: 'VN' } };
@@ -1122,6 +1176,7 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
     const am = [f.vip && 'Khu VIP', f.privateRoom === true && 'Phòng riêng'].filter(Boolean);
     if (am.length) biz.amenityFeature = am.map(n => ({ '@type': 'LocationFeatureSpecification', name: n, value: true }));  }
   const ld = [breadcrumbLd(crumbs), biz, faqLd(faq), ...EVENTS.filter(e => e.bar === b).map(eventLd)];
+  LM_SIG.set(b.path, lmSig('bar', b, EVENTS.filter(e => e.bar === b).map(({ bar, ...e }) => e))); LM_VKEY.set(b.path, 'bar:' + b.id);
   write(b.path + 'index.html', page({ title, desc, pathRel: b.path, image: barImgs(b)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', bookHref(b)) }));
 }
 
@@ -1397,17 +1452,40 @@ const APP_ROUTES = [
 ];
 
 /* ---------- 12. 404, sitemap, robots ---------- */
+/* Ngày lastmod của từng trang (trừ bài blog đã có `updated`): giữ ngày cũ khi mã băm nội dung không đổi, ghi lại src/seo/lastmod.json. */
+function lastmodMap(pages) {
+  let old = {};
+  try { old = JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')); } catch { old = {}; }
+  const next = {};
+  let kept = 0, fresh = 0;
+  for (const p of pages) {
+    if (p.lastmod || !LM_HASH.has(p.path)) continue;
+    const h = LM_HASH.get(p.path), o = old[p.path];
+    const d = Array.isArray(o) && o[1] === h && /^\d{4}-\d{2}-\d{2}$/.test(o[0]) && o[0] <= TODAY_VN ? o[0] : TODAY_VN;
+    if (d === TODAY_VN) fresh++; else kept++;
+    next[p.path] = [d, h];
+  }
+  const txt = '{\n' + Object.keys(next).sort().map(k => `  ${JSON.stringify(k)}: ${JSON.stringify(next[k])}`).join(',\n') + '\n}\n';
+  if (!fs.existsSync(LASTMOD_FILE) || fs.readFileSync(LASTMOD_FILE, 'utf8') !== txt) { fs.mkdirSync(path.dirname(LASTMOD_FILE), { recursive: true }); fs.writeFileSync(LASTMOD_FILE, txt); }
+  console.log(`lastmod (src/seo/lastmod.json): ${kept} trang giữ ngày đổi nội dung cũ, ${fresh} trang ngày ${TODAY_VN}.`);
+  if (LM_INFO) fs.writeFileSync(process.env.LASTMOD_INFO, JSON.stringify({ today: TODAY_VN, pages: LM_INFO, lastmod: Object.fromEntries(pages.map(p => [p.path, p.lastmod || null])) }));
+  return Object.fromEntries(Object.entries(next).map(([k, v]) => [k, v[0]]));
+}
 function misc(pages) {
   write('404.html', page({ title: 'Không tìm thấy trang – TopChill', desc: 'Trang bạn tìm không tồn tại.', pathRel: '404.html', noindex: true }, `<div class="wrap narrow" style="padding-block:60px"><h1 style="font-size:44px;text-transform:uppercase">Không tìm thấy trang</h1><p class="muted" style="margin-top:12px">Đường dẫn có thể đã đổi. Chọn thành phố để tìm bar tối nay:</p><div class="citylinks" style="margin-top:16px">${CITIES.filter(x => BARS.some(b => b.city === x.id)).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)}</a>`).join('')}</div><p style="margin-top:20px"><a class="btn btn-gold" href="${href('')}">Về trang chủ</a></p></div>`));
   { const known = new Set(pages.map(p => p.path)), miss = [...NOINDEX_FOLLOW].filter(x => !known.has(x));
     console.log(`Noindex,follow (src/seo/noindex-s3.txt): ${NOINDEX_FOLLOW.size - miss.length}/${NOINDEX_FOLLOW.size} trang khớp${miss.length ? '. Không có trang: ' + miss.join(', ') : ''}.`); }
   let imgSkipped = 0;
-  const urls = pages.filter(p => !p.noindex && !NOINDEX_FOLLOW.has(p.path)).map(p => {
+  const LM = lastmodMap(pages);
+  const isNoindex = p => p.noindex || NOINDEX_FOLLOW.has(p.path);
+  const urls = pages.filter(p => !isNoindex(p)).map(p => {
     const imgs = (p.images || []).filter(m => { const u = absImg(m.src); if (SITEMAP_IMG_SKIP.has(u.startsWith(SITE) ? u.slice(SITE.length) : u)) { imgSkipped++; return false; } return true; });
     const imageTags = imgs.map(m => `<image:image><image:loc>${esc(absImg(m.src))}</image:loc><image:title>${esc(m.title || m.alt || '')}</image:title>${m.caption ? `<image:caption>${esc(m.caption)}</image:caption>` : ''}</image:image>`).join('');
-    return `  <url><loc>${url(p.path)}</loc><lastmod>${p.lastmod || TODAY}</lastmod>${p.priority ? `<priority>${p.priority}</priority>` : ''}${imageTags}</url>`;
+    return `  <url><loc>${url(p.path)}</loc><lastmod>${p.lastmod || LM[p.path] || TODAY_VN}</lastmod>${p.priority ? `<priority>${p.priority}</priority>` : ''}${imageTags}</url>`;
   }).join('\n');
   if (SITEMAP_IMG_SKIP.size) console.log(`Sitemap ảnh: bỏ ${imgSkipped} thẻ ảnh theo src/seo/sitemap-anh-bo.txt.`);
+  { const ni = pages.filter(p => isNoindex(p) && (p.images || []).length);
+    console.log(`Sitemap ảnh: không đưa ${ni.reduce((s, p) => s + p.images.length, 0)} ảnh của ${ni.length} trang noindex.`); }
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`);
   // llms.txt: bản tóm tắt cho ChatGPT, Gemini, Perplexity, Claude đọc và trích dẫn
   if (INDEX) {

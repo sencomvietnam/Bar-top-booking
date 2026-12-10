@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildImageSeo } from '../src/anh-chu-thich.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataFile = path.join(ROOT, 'content/data.json');
@@ -32,6 +33,8 @@ let stockIndex = 0;
 for (const b of data.bars || []) {
   const oldImages = Array.isArray(b.images) ? b.images : [];
   const images = [];
+  const prevSeo = new Map((b.imageSeo || []).map(m => [m.src, m]));
+  const carried = []; // giữ alt/caption viết tay khi đổi tên file
   for (let i = 0; i < oldImages.length; i++) {
     const oldUrl = oldImages[i];
     const dirUrl = oldUrl.slice(0, oldUrl.lastIndexOf('/'));
@@ -42,6 +45,7 @@ for (const b of data.bars || []) {
     const newFile = path.join(ROOT, 'content', newUrl.replace(/^\//, ''));
     if (oldFile !== newFile && fs.existsSync(oldFile) && !fs.existsSync(newFile)) fs.renameSync(oldFile, newFile);
     images.push(newUrl);
+    carried.push({ ...(prevSeo.get(oldUrl) || {}), src: newUrl });
     if (oldUrl !== newUrl) renamed++;
   }
 
@@ -62,17 +66,12 @@ for (const b of data.bars || []) {
 
   if (b.stockImage) b.stockImage.sourceId = stockIds[stockIndex++ % stockIds.length];
   b.images = images;
-  b.imageSeo = images.map((src, i) => ({
-    src,
-    alt: b.stockImage && i === 0
-      ? `${b.type} về đêm – ảnh minh họa cho ${b.name} tại ${cityName[b.city]}`
-      : `${b.name} – ${b.type} tại ${b.area}, ${cityName[b.city]}`,
-    title: `${b.name} – ${b.type} ${cityName[b.city]} | TopChill`,
-    caption: b.stockImage && i === 0
-      ? b.stockImage.notice
-      : `Không gian ${b.name} tại ${b.area}, ${cityName[b.city]}`,
-    ...(b.stockImage && i === 0 ? { credit: b.stockImage.credit, source: b.stockImage.source } : {})
-  }));
+  // alt, title, caption riêng cho từng ảnh: xem src/anh-chu-thich.mjs (ảnh minh họa giữ chữ "minh họa").
+  const seed = images.map((src, i) => b.stockImage && i === 0
+    ? { src, alt: `${b.type} về đêm – ảnh minh họa cho ${b.name} tại ${cityName[b.city]}`, title: `${b.name} – ${b.type} ${cityName[b.city]} | TopChill`,
+        caption: b.stockImage.notice, credit: b.stockImage.credit, source: b.stockImage.source }
+    : (carried[i] || { src }));
+  b.imageSeo = buildImageSeo({ ...b, images, imageSeo: seed }, { kind: 'bar', city: cityName[b.city] });
 }
 
 fs.writeFileSync(dataFile, JSON.stringify(data, null, 2) + '\n');

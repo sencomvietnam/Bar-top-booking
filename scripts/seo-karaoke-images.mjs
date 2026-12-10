@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildImageSeo } from '../src/anh-chu-thich.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataFile = path.join(ROOT, 'content/data.json');
@@ -50,6 +51,8 @@ let filled = 0;
 for (const [index, k] of (data.ktv || []).entries()) {
   const oldImages = Array.isArray(k.images) ? k.images : [];
   const images = [];
+  const prevSeo = new Map((k.imageSeo || []).map(m => [m.src, m]));
+  const carried = []; // giữ alt/caption viết tay khi đổi tên file
 
   for (let i = 0; i < oldImages.length; i++) {
     const oldUrl = oldImages[i];
@@ -66,6 +69,7 @@ for (const [index, k] of (data.ktv || []).entries()) {
     if (oldFile !== newFile && fs.existsSync(oldFile) && !fs.existsSync(newFile)) fs.renameSync(oldFile, newFile);
     if (oldUrl !== newUrl) renamed++;
     images.push(newUrl);
+    carried.push({ ...(prevSeo.get(oldUrl) || {}), src: newUrl });
   }
 
   if (k.slug === 'karaoke-5-sao-34') {
@@ -94,17 +98,15 @@ for (const [index, k] of (data.ktv || []).entries()) {
   }
 
   k.images = images;
-  k.imageSeo = images.map((src, i) => {
+  // alt, title, caption riêng cho từng ảnh: xem src/anh-chu-thich.mjs (ảnh minh họa giữ chữ "minh họa").
+  const seed = images.map((src, i) => {
     const isStock = i === 0 && k.stockImage;
     const sourceStock = isStock ? stock.find(s => s.id === k.stockImage.sourceId) : null;
-    return {
-      src,
-      alt: isStock ? `${sourceStock.alt} – minh họa cho ${k.name}` : `${k.name} – không gian karaoke tại ${k.addr}, ${k.area}, Hà Nội`,
-      title: `${k.name} – karaoke ${k.area}, Hà Nội`,
-      caption: isStock ? k.stockImage.notice : `Hình ảnh tham khảo ${k.name} tại ${k.addr}, ${k.area}, Hà Nội`,
-      ...(isStock ? { credit: k.stockImage.credit, source: k.stockImage.source } : {})
-    };
+    return isStock
+      ? { src, alt: `${sourceStock.alt} – minh họa cho ${k.name}`, title: `${k.name} – karaoke ${k.area}, Hà Nội`, caption: k.stockImage.notice, credit: k.stockImage.credit, source: k.stockImage.source }
+      : (carried[i] && carried[i].src === src ? carried[i] : { src });
   });
+  k.imageSeo = buildImageSeo({ ...k, images, imageSeo: seed }, { kind: 'ktv', city: 'Hà Nội' });
 }
 
 fs.writeFileSync(dataFile, JSON.stringify(data, null, 2) + '\n');
