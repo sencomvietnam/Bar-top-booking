@@ -1,6 +1,6 @@
 ---
 title: "Speakeasy Việt Nam: 14 bar ẩn mình Hà Nội, Sài Gòn nên thử"
-seoTitle: "Speakeasy là gì? 14 bar speakeasy ẩn mình ở Hà Nội, Sài Gòn"
+seoTitle: "Speakeasy là gì? 14 speakeasy bar ẩn mình ở Hà Nội, Sài Gòn"
 description: "Speakeasy là bar ẩn mình sau kệ sách, bốt điện thoại hay cửa hàng sô-cô-la. 14 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc kèm khu vực, mức chi tham khảo."
 keyword: "speakeasy"
 date: 2026-11-19
