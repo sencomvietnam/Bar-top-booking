@@ -98,7 +98,7 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 - **Ở trung tâm, đi bộ từ hồ Hoàn Kiếm:** Cosmos Club (Tràng Tiền), Maxx Bar & Lounge (Ngô Văn Sở), 1900 Le Théâtre (Tạ Hiện).
 - **Muốn ghé nhiều quán trong một tối:** phố Yên Phụ có APLUS, Track 42 và Hero Club cùng một tuyến, đi bộ được giữa các quán.
 
-Nếu bạn thích không gian yên tĩnh hơn, xem thêm [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/), [lounge Hà Nội](/lounge-ha-noi/) hoặc [pub Hà Nội](/pub-ha-noi/). Danh sách đầy đủ ở trang [bar Hà Nội](/bar-ha-noi/) và [club Hà Nội](/club-ha-noi/).
+Nếu bạn thích không gian yên tĩnh hơn, xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/), [lounge Hà Nội](/lounge-ha-noi/) hoặc [pub Hà Nội](/pub-ha-noi/). Danh sách đầy đủ ở trang [bar Hà Nội](/bar-ha-noi/) và [club Hà Nội](/club-ha-noi/).
 
 :::cta
 Đặt bàn top bar Hà Nội tối nay

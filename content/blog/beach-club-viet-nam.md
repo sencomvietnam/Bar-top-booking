@@ -21,7 +21,7 @@ author: "Ban biên tập TopChill"
 
 ## Beach club Phú Quốc
 
-Phú Quốc có nhiều beach club nhất, phần lớn nằm dọc Bãi Trường và đường Trần Hưng Đạo, nơi ngắm hoàng hôn trên biển đẹp nhất đảo. Xem thêm [beach club Phú Quốc](/beach-club-phu-quoc/) và bài [bar Phú Quốc](/blog/bar-phu-quoc/).
+Phú Quốc có nhiều beach club nhất, phần lớn nằm dọc Bãi Trường và đường Trần Hưng Đạo, nơi ngắm hoàng hôn trên biển đẹp nhất đảo. Xem thêm [beach club Phú Quốc](/beach-club-phu-quoc/) và bài [bar Phú Quốc](/bar-phu-quoc/).
 
 ### Sailing Club Phu Quoc
 
@@ -62,7 +62,7 @@ Phú Quốc có nhiều beach club nhất, phần lớn nằm dọc Bãi Trườ
 
 ## Beach club Đà Nẵng
 
-Beach club Đà Nẵng trải dọc trục Võ Nguyên Giáp và Trường Sa, nhìn ra biển Mỹ Khê và Non Nước. Xem thêm [beach club Đà Nẵng](/beach-club-da-nang/) và bài [bar Đà Nẵng](/blog/bar-da-nang/).
+Beach club Đà Nẵng trải dọc trục Võ Nguyên Giáp và Trường Sa, nhìn ra biển Mỹ Khê và Non Nước. Xem thêm [beach club Đà Nẵng](/beach-club-da-nang/) và bài [bar Đà Nẵng](/bar-da-nang/).
 
 ### Maia Beach Bar
 
@@ -97,7 +97,7 @@ Beach club Đà Nẵng trải dọc trục Võ Nguyên Giáp và Trường Sa, n
 
 ![Sailing Club Nha Trang trên bãi biển Trần Phú](/img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-01-topchill.webp)
 
-Xem thêm [beach club Nha Trang](/beach-club-nha-trang/) và bài [bar Nha Trang](/blog/bar-nha-trang/).
+Xem thêm [beach club Nha Trang](/beach-club-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/).
 
 ## Beach club Hạ Long
 
@@ -116,7 +116,7 @@ Xem thêm [beach club Nha Trang](/beach-club-nha-trang/) và bài [bar Nha Trang
 
 - Mức chi tham khảo: từ 500.000đ/người
 
-Xem thêm [beach club Hạ Long](/beach-club-ha-long/) và bài [bar Hạ Long](/blog/bar-ha-long/).
+Xem thêm [beach club Hạ Long](/beach-club-ha-long/) và bài [bar Hạ Long](/bar-ha-long/).
 
 ## Beach bar Vũng Tàu
 
@@ -126,7 +126,7 @@ Xem thêm [beach club Hạ Long](/beach-club-ha-long/) và bài [bar Hạ Long](
 
 - Mức chi tham khảo: từ 500.000đ/người
 
-Xem thêm bài [bar Vũng Tàu](/blog/bar-vung-tau/).
+Xem thêm bài [bar Vũng Tàu](/bar-vung-tau/).
 
 ## So sánh nhanh beach club Việt Nam
 

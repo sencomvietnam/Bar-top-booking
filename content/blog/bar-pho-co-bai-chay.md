@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Bar phố cổ Bãi Cháy** là cụm quán đêm trong khu phố đi bộ thuộc **Sun World Halong Park**: dãy kiot cà phê, pub, lounge sát nhau, tối nào cũng đông khách du lịch. Dạo phố xong là có thể ghé ngồi ngay. Bài này gom 4 quán có thật trong và gần phố cổ, kèm kiot, địa chỉ và mức chi tham khảo.
 
-Xem thêm [bar Bãi Cháy](/bar-bai-chay/) và bài [bar Hạ Long](/blog/bar-ha-long/).
+Xem thêm [bar Bãi Cháy](/bar-bai-chay/) và bài [bar Hạ Long](/bar-ha-long/).
 
 ## Trong phố cổ Bãi Cháy (Sun World Halong Park)
 
@@ -69,7 +69,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 ## Kinh nghiệm đi bar phố cổ Bãi Cháy
 
 1. **Đi bộ một vòng phố cổ trước,** các quán nằm theo dãy kiot A, B, C nên dễ tìm theo số kiot.
-2. **Muốn ngắm vịnh từ trên cao** trước khi xuống phố thì lên một rooftop, xem [rooftop bar Hạ Long](/blog/rooftop-bar-ha-long/).
+2. **Muốn ngắm vịnh từ trên cao** trước khi xuống phố thì lên một rooftop, xem [rooftop bar Hạ Long](/rooftop-bar-ha-long/).
 3. **Cuối tuần, dịp lễ** phố cổ rất đông, đi nhóm nên giữ bàn trước.
 4. **Mùa đông Hạ Long lạnh và ẩm,** mang áo khoác khi ngồi ngoài.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.

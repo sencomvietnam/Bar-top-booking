@@ -49,7 +49,7 @@ Không nên đi một mình vào club lớn đêm cuối tuần nếu bạn chư
 - Giờ mở cửa: 19:30 – 00:00
 - Mức chi tham khảo: 400.000đ – 800.000đ/người
 
-Hợp người đi một mình muốn có chút không khí sôi động. Xem thêm [cocktail bar Đà Lạt](/blog/cocktail-bar-da-lat/).
+Hợp người đi một mình muốn có chút không khí sôi động. Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/).
 
 ![Không gian The Fog Bar trên phố Trương Công Định, trung tâm Đà Lạt](/img/bars/dl/42-the-fog-bar/the-fog-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
 

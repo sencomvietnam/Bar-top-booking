@@ -47,7 +47,7 @@ Xem toàn bộ danh sách tại trang [bar Hoàn Kiếm](/bar-hoan-kiem/) và [b
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-Xem thêm [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/).
+Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 ## Chặng 2: cocktail bar và speakeasy
 
@@ -71,7 +71,7 @@ Xem thêm [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/).
 
 - Mức chi tham khảo: từ 300.000đ (Haflington), 400.000đ (Polite & Co) mỗi người
 
-Xem thêm [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) và [speakeasy Việt Nam](/blog/speakeasy-viet-nam/).
+Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [speakeasy Việt Nam](/blog/speakeasy-viet-nam/).
 
 ## Chặng 3: jazz và club quẩy khuya
 
@@ -96,7 +96,7 @@ Xem thêm [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) và [speakeasy Vi
 - Giờ mở cửa: 21:00 – 04:00
 - Mức chi tham khảo: từ 500.000đ/người
 
-Xem thêm [club Hà Nội](/blog/club-ha-noi/) và [jazz bar](/blog/jazz-bar/).
+Xem thêm [club Hà Nội](/club-ha-noi/) và [jazz bar](/blog/jazz-bar/).
 
 ## So sánh nhanh bar phố cổ Hà Nội
 

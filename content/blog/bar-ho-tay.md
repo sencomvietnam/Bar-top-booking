@@ -41,7 +41,7 @@ Xem thêm [bar Ba Đình](/bar-ba-dinh/) và [bar Hà Nội](/bar-ha-noi/).
 
 ![Top of Hanoi trên tầng thượng Lotte Center, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
-Xem thêm [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/).
+Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 ## Cocktail và bia thủ công bên hồ
 
@@ -66,7 +66,7 @@ Xem thêm [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/).
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-Xem thêm [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) và [bia thủ công](/blog/bia-thu-cong-craft-beer/).
+Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [bia thủ công](/blog/bia-thu-cong-craft-beer/).
 
 ## Club phố Yên Phụ
 
@@ -78,7 +78,7 @@ Sau khi ngắm hồ, nhiều nhóm chuyển sang phố Yên Phụ ven hồ, nơi
 
 ![Sân khấu APLUS HANOI trên phố Yên Phụ](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
 
-Xem thêm [club Hà Nội](/blog/club-ha-noi/).
+Xem thêm [club Hà Nội](/club-ha-noi/).
 
 ## So sánh nhanh bar Hồ Tây, Trúc Bạch
 

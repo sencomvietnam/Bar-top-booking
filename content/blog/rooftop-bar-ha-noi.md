@@ -13,6 +13,8 @@ author: "Ban biên tập TopChill"
 ---
 **Rooftop bar Hà Nội** là lựa chọn quen thuộc khi bạn muốn vừa nhâm nhi một ly cocktail vừa ngắm thành phố lên đèn. Bài này tổng hợp 5 sky bar ở phố cổ, Ba Đình và ven Hồ Tây, kèm địa chỉ, không gian và mức chi tham khảo để bạn chọn nhanh trước khi đặt bàn.
 
+Danh sách rooftop đầy đủ, kèm giá tham khảo, có ở trang [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
+
 ## Rooftop bar Hà Nội tập trung ở đâu?
 
 Phần lớn rooftop ở Hà Nội nằm trên tầng cao của khách sạn. Có hai cụm chính:

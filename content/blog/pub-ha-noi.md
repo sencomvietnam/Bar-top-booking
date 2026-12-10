@@ -18,8 +18,8 @@ Xem đủ danh sách tại [pub Hà Nội](/pub-ha-noi/) và [bar Hà Nội](/ba
 ## Pub khác bar và club thế nào?
 
 - **Pub:** bia là chính (bia tươi, bia thủ công), đồ ăn kèm, nhạc nền vừa phải, hợp nhóm bạn trò chuyện.
-- **Cocktail bar:** tập trung đồ uống pha chế. Xem [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/).
-- **Club:** nhạc to, DJ, bàn VIP. Xem [club Hà Nội](/blog/club-ha-noi/).
+- **Cocktail bar:** tập trung đồ uống pha chế. Xem [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
+- **Club:** nhạc to, DJ, bàn VIP. Xem [club Hà Nội](/club-ha-noi/).
 
 Muốn hiểu thêm các dòng IPA, stout, pale ale trước khi đi, đọc [bia thủ công](/blog/bia-thu-cong-craft-beer/).
 
@@ -56,7 +56,7 @@ Hợp nhóm bạn yêu bia thủ công muốn ngồi chill bên hồ.
 - Giờ mở cửa và mức chi: gọi tổng đài để xác nhận
 - Đặt qua TopChill: giảm 5% bill
 
-Phố cổ còn nhiều lựa chọn khác trong bài [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/).
+Phố cổ còn nhiều lựa chọn khác trong bài [bar phố cổ Hà Nội](/bar-hoan-kiem/).
 
 ![Không gian Havana Pub ở số 1B Mã Mây, phố cổ Hoàn Kiếm, Hà Nội](/img/bars/hn/280-havana-pub/havana-pub-pub-ha-noi-khong-gian-08-topchill.webp)
 

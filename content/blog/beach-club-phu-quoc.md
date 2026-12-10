@@ -105,7 +105,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ng
 3. **Hỏi trước vé vào cửa,** như Sunset Sanato thu 100.000đ/người.
 4. **Không bơi sau khi uống rượu,** và về bằng taxi, không tự lái xe máy. Uống có trách nhiệm.
 
-Xem thêm [beach club Việt Nam](/blog/beach-club-viet-nam/) và [bar Phú Quốc](/blog/bar-phu-quoc/).
+Xem thêm [beach club Việt Nam](/blog/beach-club-viet-nam/) và [bar Phú Quốc](/bar-phu-quoc/).
 
 ## Câu hỏi thường gặp
 

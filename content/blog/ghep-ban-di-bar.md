@@ -66,7 +66,7 @@ Ghép bàn hợp nhất ở club có sàn nhảy rộng, bàn VIP và DJ, nơi n
 
 ![Sân khấu ánh sáng tại Canalis Club, Sài Gòn](/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-02-topchill.webp)
 
-Xem thêm [club Hà Nội](/blog/club-ha-noi/) và [club Sài Gòn](/blog/club-sai-gon/).
+Xem thêm [club Hà Nội](/club-ha-noi/) và [club Sài Gòn](/club-sai-gon/).
 
 ## Quy tắc ghép bàn an toàn
 

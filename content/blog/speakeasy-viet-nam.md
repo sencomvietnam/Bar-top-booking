@@ -55,7 +55,7 @@ Phần lớn nằm trong phố cổ Hoàn Kiếm. Xem thêm [cocktail bar Hà N�
 
 ## Speakeasy Sài Gòn
 
-Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài Gòn](/blog/bar-sai-gon/).
+Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài Gòn](/bar-sai-gon/).
 
 ### The Rabbit Hole
 

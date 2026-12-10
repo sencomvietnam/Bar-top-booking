@@ -20,7 +20,7 @@ Xem đủ danh sách tại [club Huế](/club-hue/), [bar phố Tây Huế](/bar
 - **Khu phố Tây (Thuận Hóa):** Phạm Ngũ Lão, Chu Văn An, Lê Lợi, đông du khách, quán sát nhau.
 - **Trục Hùng Vương, Nguyễn Tri Phương:** cách phố Tây một đoạn ngắn, quán rộng hơn.
 
-Muốn ngồi nhẹ trước khi vào club, xem bài tổng hợp [bar Huế](/blog/bar-hue/).
+Muốn ngồi nhẹ trước khi vào club, chọn một quán trong danh sách bar Huế ở trên.
 
 ## Đông Bar – DJ EDM, house, tech-house
 

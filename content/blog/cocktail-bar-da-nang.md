@@ -91,7 +91,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ng
 1. **Quán nhỏ, ít chỗ:** cuối tuần nên đặt trước, nhất là The Craftsman và United Bar.
 2. **Tìm lối vào:** quán trên tầng 3 hoặc ẩn sau mặt tiền khác thường khó thấy, có thể gọi tổng đài hỏi đường.
 3. **Chưa biết gọi gì:** nói với bartender bạn thích vị chua, ngọt hay đắng. Xem [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
-4. **Muốn view cao** thì chuyển sang [rooftop bar Đà Nẵng](/blog/rooftop-bar-da-nang/).
+4. **Muốn view cao** thì chuyển sang [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/).
 5. **Uống có trách nhiệm,** về bằng taxi hoặc xe công nghệ, không tự lái xe sau khi uống.
 
 ## Câu hỏi thường gặp

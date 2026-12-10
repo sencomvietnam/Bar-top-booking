@@ -21,7 +21,7 @@ Xem đủ danh sách tại [cocktail bar Vũng Tàu](/cocktail-bar-vung-tau/), [
 - **Gần trung tâm:** phường 1, Bãi Trước, đi bộ từ khách sạn được.
 - **Có view:** vài quán có ban công hoặc tầng thượng nhìn biển.
 
-Thích không khí sôi động hơn, xem [pub Vũng Tàu](/blog/pub-vung-tau/). Muốn view cao, xem [rooftop bar Vũng Tàu](/blog/rooftop-bar-vung-tau/).
+Thích không khí sôi động hơn, xem [pub Vũng Tàu](/pub-vung-tau/). Muốn view cao, xem [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/).
 
 ## Déjà Vu Cocktail Bar – sang mà ấm, mở đến 2h
 
@@ -88,7 +88,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ng
 3. **Không uống cồn** thì hỏi mocktail. Xem [mocktail](/blog/mocktail-do-uong-khong-con-o-bar/).
 4. **Khách từ Sài Gòn đi xe về trong đêm:** chỉ người không uống mới lái xe. Uống có trách nhiệm, gọi taxi nếu đã uống.
 
-Xem thêm bài tổng hợp [bar Vũng Tàu](/blog/bar-vung-tau/).
+Xem thêm bài tổng hợp [bar Vũng Tàu](/bar-vung-tau/).
 
 ## Câu hỏi thường gặp
 

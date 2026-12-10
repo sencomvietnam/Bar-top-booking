@@ -18,8 +18,8 @@ Xem đủ danh sách tại [lounge Sài Gòn](/lounge-sai-gon/) hoặc [bar Qu�
 ## Lounge khác club và cocktail bar thế nào?
 
 - **Lounge:** chỗ ngồi sofa, ánh sáng dịu, nhạc nền hoặc nhạc sống, hợp hẹn hò, tiếp khách. Nhiều lounge về khuya mới chuyển sang DJ.
-- **Club:** nhạc to, sàn nhảy, bàn đứng hoặc bàn VIP. Xem [club Sài Gòn](/blog/club-sai-gon/).
-- **Cocktail bar:** tập trung vào ly cocktail, thường ngồi quầy. Xem [cocktail bar Sài Gòn](/blog/cocktail-bar-sai-gon/).
+- **Club:** nhạc to, sàn nhảy, bàn đứng hoặc bàn VIP. Xem [club Sài Gòn](/club-sai-gon/).
+- **Cocktail bar:** tập trung vào ly cocktail, thường ngồi quầy. Xem [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/).
 
 Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/lounge-bar/).
 

@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Cocktail bar Đà Lạt** hợp nhất với tiết trời se lạnh: ly cocktail ấm, nhạc nhẹ, quầy bar nhỏ để trò chuyện. Nhiều quán đưa **nông sản Đà Lạt** vào ly, nhiều quán ẩn dưới hầm hoặc sau một quán cà phê. Bài này gom 8 quán cocktail ở trung tâm, phần lớn quanh đường Trương Công Định, chia theo phong cách, kèm địa chỉ và mức chi tham khảo.
 
-Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà Lạt](/blog/bar-da-lat/).
+Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà Lạt](/bar-da-lat/).
 
 ## Cocktail sáng tạo, vị Đà Lạt
 

@@ -108,7 +108,7 @@ Gọi 0838 000 222, tổng đài TopChill giữ phòng đúng số người, bá
 4. **Hỏi rõ đồ uống, trái cây** tính riêng hay kèm phòng.
 5. **Không lái xe sau khi uống rượu bia,** gọi taxi hoặc xe công nghệ.
 
-Đi tiếp sau khi hát? Xem [top bar Hà Nội](/blog/top-bar-ha-noi/) và [club Hà Nội](/blog/club-ha-noi/).
+Đi tiếp sau khi hát? Xem [top bar Hà Nội](/bar-ha-noi/) và [club Hà Nội](/club-ha-noi/).
 
 ## Câu hỏi thường gặp
 
