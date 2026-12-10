@@ -29,7 +29,7 @@
   "ga4Id": "G-7XB5ELC2YX",
   "blogFreeze": {
     "after": "2026-12-06",
-    "allow": ["club-hue", "beach-club-phu-quoc", "cocktail-bar-vung-tau", "club-da-nang", "club-hai-phong", "club-da-lat", "bar-noel-sai-gon-ha-noi", "countdown-ha-noi", "countdown-sai-gon", "lounge-ha-noi", "lounge-da-nang", "club-vung-tau"]
+    "allow": ["club-hue", "beach-club-phu-quoc", "cocktail-bar-vung-tau", "club-da-nang", "club-hai-phong", "club-da-lat", "bar-noel-sai-gon-ha-noi", "countdown-ha-noi", "countdown-sai-gon", "lounge-ha-noi", "lounge-da-nang", "club-vung-tau", "countdown-da-nang", "countdown-nha-trang", "countdown-phu-quoc", "countdown-vung-tau"]
   },
   "promo": {
     "max": 15,
