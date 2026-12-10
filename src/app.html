@@ -1,9 +1,7 @@
 <title>TOPCHILL Việt Nam</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Pacifico&family=Fredoka:wght@600;700&family=Josefin+Sans:wght@600;700&display=swap">
 <style>
+/*TC_FONTS*/
 /* Layout: sticky glass header · hero + search · giờ vàng rail · city rail · boosted rail · card grid · detail sheet with booking (sticky CTA on mobile) · member / community / partner views. Three themes: Tối (dark, default), Nâu (whisky/leather), Sáng (ivory). */
 :root{
   color-scheme:dark;
@@ -13,8 +11,8 @@
   --gold-solid:#f0b545; --gold-ink:#1a1206; --btn-grad:linear-gradient(135deg,#ff6fb5,#ff3f8e 55%,#d42a7a); --btn-ink:#fff; --btn-glow:rgba(255,63,142,.45);
   --hdr-bg:rgba(10,9,18,.74); --glass:rgba(255,255,255,.04); --strip:linear-gradient(135deg,#1c1530,#0f0c1a 60%,#1a0f1c);
   --shadow:0 20px 60px rgba(0,0,0,.45); --glow-neon:rgba(255,63,142,.6);
-  --font-display:'Oswald','Arial Narrow',Impact,sans-serif;
-  --font-body:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-display:'Oswald','Oswald Fallback','Oswald Fallback R','Arial Narrow',Impact,sans-serif;
+  --font-body:'Be Vietnam Pro','BVP Fallback','BVP Fallback R',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
   --r:18px; --r-sm:12px;
 }
 :root[data-theme="light"]{
@@ -605,7 +603,8 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
   .trust{display:none}
   .m-quick{display:flex;flex-direction:column;gap:12px;margin-top:18px}
   .mq-label{font-size:15px;font-weight:700;color:#ffd98a}
-  .mq-cities{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  /* giữ sẵn chỗ cho 6 ô thành phố do JS chèn sau (2 hàng x 64px + khe 8px), để nút Gọi bên dưới không bị đẩy xuống (CLS) */
+  .mq-cities{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;min-height:136px}
   .mq-cities button{min-height:64px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;backdrop-filter:blur(6px)}
   .mq-cities button b{font-size:16px}
   .mq-cities button small{font-size:11.5px;color:#d9d0e6}
@@ -759,7 +758,8 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
 .nw-wall::after{content:"";position:absolute;inset:0;background:radial-gradient(560px 380px at 24% 42%,rgba(255,60,160,.38),transparent 70%),radial-gradient(460px 320px at 80% 40%,rgba(60,220,255,.24),transparent 70%);animation:beat .5s ease-in-out infinite alternate}
 @keyframes beat{from{opacity:.75}to{opacity:1}}
 .nw-fx{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.nw-dots{position:absolute;left:50%;top:-40%;width:180%;height:180%;margin-left:-90%;background:
+/* Kích thước px cố định, không theo % chiều cao hero: trước đây khi font tải xong, hero đổi chiều cao làm lớp chấm này đổi vị trí và cỡ (CLS trang chủ). */
+.nw-dots{position:absolute;left:50%;top:-400px;width:1800px;height:1800px;margin-left:-900px;background:
   radial-gradient(circle,rgba(255,255,255,.9) 0 1.6px,transparent 2.5px) 0 0/90px 90px,
   radial-gradient(circle,rgba(255,79,163,.85) 0 2px,transparent 3px) 45px 30px/130px 110px,
   radial-gradient(circle,rgba(79,227,255,.85) 0 2px,transparent 3px) 20px 70px/120px 140px;
@@ -774,7 +774,7 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
   linear-gradient(90deg,#8f8aa0,#e9e6f2 30%,#b9b4c8 55%,#ffffff 70%,#77728a);
   background-size:auto,auto,auto,200% 100%;box-shadow:0 0 40px rgba(255,255,255,.35),0 0 90px rgba(255,79,163,.35);animation:ball 3s linear infinite}
 @keyframes ball{to{background-position:0 0,18px 0,0 0,-200% 0}}
-.laser{position:absolute;top:-5%;width:3px;height:140%;transform-origin:50% 0;border-radius:3px;filter:blur(.5px);opacity:.75;mix-blend-mode:screen}
+.laser{position:absolute;top:-40px;width:3px;height:1300px;transform-origin:50% 0;border-radius:3px;filter:blur(.5px);opacity:.75;mix-blend-mode:screen}
 .laser.l1{left:6%;background:linear-gradient(rgba(255,79,163,1),rgba(255,79,163,0) 80%);box-shadow:0 0 14px #ff4fa3;animation:sweepL 4.5s ease-in-out infinite}
 .laser.l2{left:9%;background:linear-gradient(rgba(79,227,255,1),rgba(79,227,255,0) 80%);box-shadow:0 0 14px #4fe3ff;animation:sweepL 6s ease-in-out -2s infinite}
 .laser.l3{right:6%;background:linear-gradient(rgba(79,227,255,1),rgba(79,227,255,0) 80%);box-shadow:0 0 14px #4fe3ff;animation:sweepR 5s ease-in-out infinite}
@@ -800,9 +800,9 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
 .nw-perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .nw-perks span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,79,163,.6);color:#ffc6e2;background:rgba(255,79,163,.1);box-shadow:0 0 12px rgba(255,79,163,.18)}
 .nw-side{display:flex;flex-direction:column;align-items:center;gap:14px}
-.nw-open{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:clamp(44px,5.4vw,74px);letter-spacing:.2em;padding:16px 26px 8px 40px;border:4px solid #4fe3ff;border-radius:18px;color:#d9fbff;
+.nw-open{font-family:'Fredoka','Fredoka Fallback','Fredoka Fallback R',sans-serif;font-weight:700;font-size:clamp(44px,5.4vw,74px);letter-spacing:.2em;padding:16px 26px 8px 40px;border:4px solid #4fe3ff;border-radius:18px;color:#d9fbff;
   text-shadow:0 0 8px #4fe3ff,0 0 22px #4fe3ff;box-shadow:0 0 16px #4fe3ff,0 0 40px rgba(79,227,255,.4),inset 0 0 16px rgba(79,227,255,.6);animation:powerOn 1.6s .6s ease-out both,flick 8s 3s infinite}
-.nw-hours{font-family:'Josefin Sans',sans-serif;font-size:20px;letter-spacing:.24em;color:#ffd98a;text-shadow:0 0 10px #ffb347}
+.nw-hours{font-family:var(--font-body);font-size:20px;letter-spacing:.24em;color:#ffd98a;text-shadow:0 0 10px #ffb347}
 .nw-glass{width:120px;height:150px;margin-top:6px;overflow:visible}
 .nw-glass path,.nw-glass circle{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:400;stroke-dashoffset:400;animation:draw 2s .8s ease-out forwards}
 .nw-glass .g1{stroke:#ff8cc6;filter:drop-shadow(0 0 6px #ff4fa3) drop-shadow(0 0 14px #ff4fa3)}
@@ -869,7 +869,7 @@ html.on-hero{background:#0b0710}
 .tc-eq i{display:block;width:.17em;height:100%;border-radius:.1em;background:linear-gradient(180deg,#fff 0%,var(--c) 38%,var(--c) 100%);box-shadow:0 0 .22em var(--c),0 0 .5em var(--c);transform-origin:50% 100%;transform:scaleY(var(--h));animation:tcEq var(--d) ease-in-out var(--dl) infinite alternate}
 .tc-eq i:nth-child(3n){width:.1em}
 @keyframes tcEq{0%{transform:scaleY(var(--h))}35%{transform:scaleY(calc(var(--h) * .45))}70%{transform:scaleY(calc(var(--h) * 1.15))}100%{transform:scaleY(calc(var(--h) * .7))}}
-.tc-word{font-family:'Fredoka','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:1em;letter-spacing:-.01em;color:#fff;transform:skewX(-7deg);white-space:nowrap;text-shadow:0 0 .2em rgba(255,255,255,.35)}
+.tc-word{font-family:'Fredoka','Fredoka Fallback','Fredoka Fallback R','Be Vietnam Pro','BVP Fallback','BVP Fallback R',system-ui,sans-serif;font-weight:700;font-size:1em;letter-spacing:-.01em;color:#fff;transform:skewX(-7deg);white-space:nowrap;text-shadow:0 0 .2em rgba(255,255,255,.35)}
 .tc-word em{font-style:normal;background:linear-gradient(90deg,#ff9bd6,#ff4fb0 45%,#ff2d8f);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 .15em rgba(255,63,174,.8))}
 .tc-sw{width:5.2em;height:.42em;margin-top:-.05em;animation:tcSw 2.4s ease-in-out infinite alternate}
 @keyframes tcSw{from{opacity:.65}to{opacity:1}}

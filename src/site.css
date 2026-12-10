@@ -6,8 +6,8 @@
   --gold:#f0b545;--gold2:#ffd98a;--neon:#ff3f8e;--ok:#4ade80;--link:#ffd98a;
   --gold-solid:#f0b545;--gold-ink:#1a1206;--btn-grad:linear-gradient(135deg,#ff6fb5,#ff3f8e 55%,#d42a7a);--btn-ink:#fff;--btn-glow:rgba(255,63,142,.4);
   --hdr-bg:rgba(10,9,18,.82);--shadow:0 18px 50px rgba(0,0,0,.4);
-  --font-display:'Oswald','Arial Narrow',Impact,sans-serif;
-  --font-body:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-display:'Oswald','Oswald Fallback','Oswald Fallback R','Arial Narrow',Impact,sans-serif;
+  --font-body:'Be Vietnam Pro','BVP Fallback','BVP Fallback R',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 }
 :root[data-theme="light"]{
   color-scheme:light;--bg:#f6f1ea;--bg2:#fbf8f3;--surface:#fff;--surface2:#f1e9dd;--surface3:#e6dccb;
@@ -229,7 +229,7 @@ p{margin:0}
 .tc-eq i{display:block;width:.17em;height:100%;border-radius:.1em;background:linear-gradient(180deg,#fff 0%,var(--c) 38%,var(--c) 100%);box-shadow:0 0 .22em var(--c),0 0 .5em var(--c);transform-origin:50% 100%;transform:scaleY(var(--h));animation:tcEq var(--d) ease-in-out var(--dl) infinite alternate}
 .tc-eq i:nth-child(3n){width:.1em}
 @keyframes tcEq{0%{transform:scaleY(var(--h))}35%{transform:scaleY(calc(var(--h) * .45))}70%{transform:scaleY(calc(var(--h) * 1.15))}100%{transform:scaleY(calc(var(--h) * .7))}}
-.tc-word{font-family:'Fredoka','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:1em;letter-spacing:-.01em;color:#fff;transform:skewX(-7deg);white-space:nowrap;text-shadow:0 0 .2em rgba(255,255,255,.35)}
+.tc-word{font-family:'Fredoka','Fredoka Fallback','Fredoka Fallback R','Be Vietnam Pro','BVP Fallback','BVP Fallback R',system-ui,sans-serif;font-weight:700;font-size:1em;letter-spacing:-.01em;color:#fff;transform:skewX(-7deg);white-space:nowrap;text-shadow:0 0 .2em rgba(255,255,255,.35)}
 .tc-word em{font-style:normal;background:linear-gradient(90deg,#ff9bd6,#ff4fb0 45%,#ff2d8f);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 .15em rgba(255,63,174,.8))}
 .tc-sw{width:5.2em;height:.42em;margin-top:-.05em;animation:tcSw 2.4s ease-in-out infinite alternate}
 @keyframes tcSw{from{opacity:.65}to{opacity:1}}

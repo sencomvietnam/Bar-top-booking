@@ -1,0 +1,23 @@
+/* TopChill – font tự host (trước đây tải từ fonts.googleapis.com, chặn hiển thị ~0,8–0,9 s trên mobile).
+   File woff2 ở src/fonts/, build chép sang assets/fonts/. Cắt từ bản gốc Google Fonts (giấy phép OFL, xem src/fonts/OFL-*.txt),
+   chỉ giữ chữ latin + tiếng Việt, mỗi độ đậm 1 file. Be Vietnam Pro còn 3 độ đậm (400, 600, 700); Oswald là font biến thiên 400–700.
+   Josefin Sans đã bỏ. Pacifico chỉ dùng cho chữ trang trí "Top" ở trang chủ nên để display optional (không đổi font giữa chừng).
+   Font dự phòng (... Fallback) là Arial/Roboto có sẵn trên máy, được chỉnh size-adjust và ascent/descent-override theo số đo của font thật,
+   để chữ chiếm gần đúng chỗ như font thật: khi font thật tải xong, dòng chữ không xuống hàng khác, trang không bị đẩy (giảm CLS).
+   Số đo tính bằng fontTools trên chữ thật của web (trang thành phố, quán, cẩm nang, trang chủ). */
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/be-vietnam-pro-400.woff2) format('woff2')}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/be-vietnam-pro-600.woff2) format('woff2')}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/be-vietnam-pro-700.woff2) format('woff2')}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/oswald-400-700.woff2) format('woff2')}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/fredoka-700.woff2) format('woff2')}
+@font-face{font-family:'Pacifico';font-style:normal;font-weight:400;font-display:optional;src:url(fonts/pacifico-400.woff2) format('woff2')}
+@font-face{font-family:'BVP Fallback';font-weight:400;src:local('Arial'),local('ArialMT'),local('Helvetica'),local('Liberation Sans'),local('Arimo');size-adjust:107.25%;ascent-override:93.24%;descent-override:24.71%;line-gap-override:0%}
+@font-face{font-family:'BVP Fallback';font-weight:700;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Liberation Sans Bold'),local('Arimo Bold');size-adjust:104.15%;ascent-override:96.02%;descent-override:25.44%;line-gap-override:0%}
+@font-face{font-family:'BVP Fallback R';font-weight:400;src:local('Roboto'),local('Roboto-Regular'),local('Roboto Regular');size-adjust:109.37%;ascent-override:91.43%;descent-override:24.23%;line-gap-override:0%}
+@font-face{font-family:'BVP Fallback R';font-weight:700;src:local('Roboto Bold'),local('Roboto-Bold');size-adjust:111.42%;ascent-override:89.75%;descent-override:23.78%;line-gap-override:0%}
+@font-face{font-family:'Oswald Fallback';font-weight:400;src:local('Arial'),local('ArialMT'),local('Helvetica'),local('Liberation Sans'),local('Arimo');size-adjust:79.72%;ascent-override:149.64%;descent-override:36.25%;line-gap-override:0%}
+@font-face{font-family:'Oswald Fallback';font-weight:700;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Liberation Sans Bold'),local('Arimo Bold');size-adjust:80.66%;ascent-override:147.9%;descent-override:35.83%;line-gap-override:0%}
+@font-face{font-family:'Oswald Fallback R';font-weight:400;src:local('Roboto'),local('Roboto-Regular'),local('Roboto Regular');size-adjust:81.3%;ascent-override:146.74%;descent-override:35.55%;line-gap-override:0%}
+@font-face{font-family:'Oswald Fallback R';font-weight:700;src:local('Roboto Bold'),local('Roboto-Bold');size-adjust:86.63%;ascent-override:137.71%;descent-override:33.36%;line-gap-override:0%}
+@font-face{font-family:'Fredoka Fallback';font-weight:700;src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Liberation Sans Bold'),local('Arimo Bold');size-adjust:92.65%;ascent-override:105.13%;descent-override:25.47%;line-gap-override:0%}
+@font-face{font-family:'Fredoka Fallback R';font-weight:700;src:local('Roboto Bold'),local('Roboto-Bold');size-adjust:96.04%;ascent-override:101.41%;descent-override:24.57%;line-gap-override:0%}
