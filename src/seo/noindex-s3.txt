@@ -1,0 +1,164 @@
+# S3 tuần 1 (K3): trang quán đặt noindex,follow và bỏ khỏi sitemap.xml.
+# Trang vẫn còn, link nội bộ (danh sách, sơ đồ web, llms.txt) giữ nguyên.
+# Nguồn: topchill_S3_noindex_tuan1.csv (Phòng SEO TopChill, 06/12/2026), 158 URL.
+# Mở lại một trang: xoá dòng của trang đó rồi build lại.
+# Mỗi dòng: đường dẫn trang (không có tên miền). Sau dấu # là ghi chú.
+
+bar/dat-cang-club/  # Đất Cảng Club, Hải Phòng
+bar/dragon-club/  # Dragon Club, Bình Dương
+bar/amg-lounge-va-bar/  # AMG Lounge & Bar, Hạ Long
+bar/79-club/  # 79 CLUB, Hà Nội
+bar/f0-lounge-and-club/  # F0 Lounge and CLUB, Hà Nội
+bar/everest-club/  # Everest Club, Hạ Long
+bar/shanghai-bar/  # Shanghai Bar, Đà Nẵng
+bar/bistro-fou-beach-club/  # Bistro Fou Beach Club, Hạ Long
+bar/yachy-du-thuyen-happy-yacht/  # YACHY - Du Thuyền Happy Yacht, Đà Nẵng
+bar/gemination-eatery-va-bar-sun-world-ba-na-hills/  # Gemination Eatery & Bar - Sun World Bà Nà Hills, Đà Nẵng
+karaoke/sing-ktv-thai-thinh/  # Sing KTV, Hà Nội
+karaoke/sing-ktv-to-huu/  # Sing KTV, Hà Nội
+karaoke/karaoke-level-ha-dong/  # Karaoke Level Hà Đông, Hà Nội
+karaoke/karaoke-london-phu-luong/  # Karaoke London Phú Lương, Hà Nội
+karaoke/karaoke-132/  # Karaoke 132, Hà Nội
+karaoke/karaoke-156/  # Karaoke 156, Hà Nội
+karaoke/karaoke-16/  # Karaoke 16, Hà Nội
+karaoke/karaoke-2b/  # Karaoke 2B, Hà Nội
+karaoke/karaoke-36/  # Karaoke 36, Hà Nội
+karaoke/karaoke-36-26/  # Karaoke 36, Hà Nội
+karaoke/karaoke-39/  # Karaoke 39, Hà Nội
+karaoke/karaoke-5-sao/  # Karaoke 5 Sao, Hà Nội
+karaoke/karaoke-5-sao-29/  # Karaoke 5 Sao, Hà Nội
+karaoke/karaoke-5-sao-30/  # Karaoke 5 Sao, Hà Nội
+karaoke/karaoke-5-sao-31/  # Karaoke 5 Sao, Hà Nội
+karaoke/karaoke-5-sao-32/  # Karaoke 5 Sao, Hà Nội
+karaoke/karaoke-5-sao-33/  # Karaoke 5 Sao, Hà Nội
+karaoke/karaoke-5-sao-34/  # Karaoke 5 Sao, Hà Nội
+karaoke/karaoke-5-sao-35/  # Karaoke 5 Sao, Hà Nội
+karaoke/karaoke-68/  # Karaoke 68, Hà Nội
+karaoke/karaoke-a99/  # Karaoke A99, Hà Nội
+karaoke/karaoke-a999/  # Karaoke A999, Hà Nội
+karaoke/karaoke-amigo/  # Karaoke Amigo, Hà Nội
+karaoke/karaoke-amigo-ktv/  # Karaoke Amigo KTV, Hà Nội
+karaoke/karaoke-apollo/  # Karaoke Apollo, Hà Nội
+karaoke/karaoke-athena/  # Karaoke Athena, Hà Nội
+karaoke/karaoke-avatar/  # Karaoke Avatar, Hà Nội
+karaoke/karaoke-avenue/  # Karaoke Avenue, Hà Nội
+karaoke/karaoke-bali/  # Karaoke Bali, Hà Nội
+karaoke/karaoke-begin/  # Karaoke Begin, Hà Nội
+karaoke/karaoke-big-sky/  # Karaoke Big Sky, Hà Nội
+karaoke/karaoke-binbo-ngo-81-lang-ha/  # Karaoke BinBo - Ngõ 81 Láng Hạ, Hà Nội
+karaoke/karaoke-bingo/  # Karaoke Bingo, Hà Nội
+karaoke/karaoke-blue-lo-g4-khu-dau-gia/  # Karaoke Blue - Lô G4 Khu Đấu Giá, Hà Nội
+karaoke/karaoke-blue-flash-yen-xa/  # Karaoke Blue Flash - Yên Xá, Hà Nội
+karaoke/karaoke-bom-club-3/  # Karaoke Bom Club 3, Hà Nội
+karaoke/karaoke-chachacha/  # Karaoke Chachacha, Hà Nội
+karaoke/karaoke-chachacha-54/  # Karaoke Chachacha, Hà Nội
+karaoke/karaoke-chot-nho/  # Karaoke Chợt Nhớ, Hà Nội
+karaoke/karaoke-dubai/  # Karaoke Dubai, Hà Nội
+karaoke/karaoke-dubai-57/  # Karaoke Dubai, Hà Nội
+karaoke/karaoke-dubai-club/  # Karaoke Dubai Club, Hà Nội
+karaoke/karaoke-eiffel/  # Karaoke Eiffel, Hà Nội
+karaoke/karaoke-elite/  # Karaoke Elite, Hà Nội
+karaoke/karaoke-f5-plus/  # Karaoke F5 Plus, Hà Nội
+karaoke/karaoke-f5-plus-62/  # Karaoke F5 Plus, Hà Nội
+karaoke/karaoke-flamenco-ktv/  # Karaoke Flamenco KTV, Hà Nội
+karaoke/karaoke-g7/  # Karaoke G7, Hà Nội
+karaoke/karaoke-grand/  # Karaoke Grand, Hà Nội
+karaoke/karaoke-han-gang/  # Karaoke Han Gang, Hà Nội
+karaoke/karaoke-heaven/  # Karaoke Heaven, Hà Nội
+karaoke/karaoke-hero/  # Karaoke Hero, Hà Nội
+karaoke/karaoke-hoa-co-may/  # Karaoke Hoa Cỏ May, Hà Nội
+karaoke/karaoke-hoa-sang-bt25-ngo-60-nguyen-thi-dinh/  # Karaoke Hoa Sang - BT25 Ngõ 60 Nguyễn Thị Định, Hà Nội
+karaoke/karaoke-hoang-gia/  # Karaoke Hoàng Gia, Hà Nội
+karaoke/karaoke-hoang-gia-03/  # Karaoke Hoàng Gia 03, Hà Nội
+karaoke/karaoke-huong-giang-club/  # Karaoke Hương Giang Club, Hà Nội
+karaoke/karaoke-idol/  # Karaoke Idol, Hà Nội
+karaoke/karaoke-idol-vip-club/  # Karaoke Idol Vip Club, Hà Nội
+karaoke/karaoke-ione/  # Karaoke IONE, Hà Nội
+karaoke/karaoke-joker-ktv/  # Karaoke JOKER KTV, Hà Nội
+karaoke/karaoke-ken-new-ktv/  # Karaoke Ken New KTV, Hà Nội
+karaoke/karaoke-kevin/  # Karaoke Kevin, Hà Nội
+karaoke/karaoke-king/  # Karaoke King, Hà Nội
+karaoke/karaoke-king-ktv/  # Karaoke King KTV, Hà Nội
+karaoke/karaoke-ktv/  # Karaoke KTV, Hà Nội
+karaoke/karaoke-ktv-enter/  # Karaoke KTV Enter, Hà Nội
+karaoke/karaoke-lan-que-phuong/  # Karaoke Lan Quế Phường, Hà Nội
+karaoke/karaoke-let-s-sing-ii/  # Karaoke Let‘s Sing II, Hà Nội
+karaoke/karaoke-level/  # Karaoke Level, Hà Nội
+karaoke/karaoke-london/  # Karaoke London, Hà Nội
+karaoke/karaoke-london-88/  # Karaoke London, Hà Nội
+karaoke/karaoke-london-89/  # Karaoke London, Hà Nội
+karaoke/karaoke-luc-giac/  # Karaoke Lục Giác, Hà Nội
+karaoke/karaoke-lucky/  # Karaoke Lucky, Hà Nội
+karaoke/karaoke-luxury/  # Karaoke Luxury, Hà Nội
+karaoke/karaoke-luxury-ha-thanh/  # Karaoke Luxury Hà Thành, Hà Nội
+karaoke/karaoke-lv/  # Karaoke LV, Hà Nội
+karaoke/karaoke-mai-phuong/  # Karaoke Mai Phương, Hà Nội
+karaoke/karaoke-mai-phuong-96/  # Karaoke Mai Phương, Hà Nội
+karaoke/karaoke-max-1987/  # Karaoke MAX 1987, Hà Nội
+karaoke/karaoke-max-bar/  # Karaoke Max Bar, Hà Nội
+karaoke/karaoke-max-bar-2-kcn-bac-thang-long/  # Karaoke Max Bar 2 - KCN Bắc Thăng Long, Hà Nội
+karaoke/karaoke-maxxx/  # Karaoke MAXXX, Hà Nội
+karaoke/karaoke-maxxx-101/  # Karaoke Maxxx, Hà Nội
+karaoke/karaoke-mcqueen/  # Karaoke McQueen, Hà Nội
+karaoke/karaoke-melia-ktv/  # Karaoke Melia KTV, Hà Nội
+karaoke/karaoke-melody/  # Karaoke Melody, Hà Nội
+karaoke/karaoke-mercury/  # Karaoke Mercury, Hà Nội
+karaoke/karaoke-miss-teen-ktv/  # Karaoke Miss Teen KTV, Hà Nội
+karaoke/karaoke-monaco/  # Karaoke Monaco, Hà Nội
+karaoke/karaoke-moonstar-club/  # Karaoke Moonstar Club, Hà Nội
+karaoke/karaoke-napoleon/  # Karaoke Napoleon, Hà Nội
+karaoke/karaoke-new-ising/  # Karaoke New Ising, Hà Nội
+karaoke/karaoke-new-king-club/  # Karaoke New King Club, Hà Nội
+karaoke/karaoke-new-life/  # Karaoke New Life, Hà Nội
+karaoke/karaoke-nhat-thong/  # Karaoke Nhất Thống, Hà Nội
+karaoke/karaoke-nobel/  # Karaoke Nobel, Hà Nội
+karaoke/karaoke-nobel-115/  # Karaoke Nobel, Hà Nội
+karaoke/karaoke-ocean/  # Karaoke Ocean, Hà Nội
+karaoke/karaoke-olala/  # Karaoke Olala, Hà Nội
+karaoke/karaoke-olala-118/  # Karaoke Olala, Hà Nội
+karaoke/karaoke-opera/  # Karaoke Opera, Hà Nội
+karaoke/karaoke-palace-ktv/  # Karaoke Palace KTV, Hà Nội
+karaoke/karaoke-paris/  # Karaoke Paris, Hà Nội
+karaoke/karaoke-paris-122/  # Karaoke Paris, Hà Nội
+karaoke/karaoke-pattaya/  # Karaoke Pattaya, Hà Nội
+karaoke/karaoke-phi-thuyen-club-cu-son/  # Karaoke Phi Thuyền Club - Cù Sơn, Hà Nội
+karaoke/karaoke-phu-huong/  # Karaoke Phú Hương, Hà Nội
+karaoke/karaoke-phuong-anh/  # Karaoke Phương Anh, Hà Nội
+karaoke/karaoke-q7/  # Karaoke Q7, Hà Nội
+karaoke/karaoke-raptor/  # Karaoke Raptor, Hà Nội
+karaoke/karaoke-rome/  # Karaoke Rome, Hà Nội
+karaoke/karaoke-royal-club/  # Karaoke Royal Club, Hà Nội
+karaoke/karaoke-ruby-club/  # Karaoke Ruby Club, Hà Nội
+karaoke/karaoke-s-ktv/  # Karaoke S KTV, Hà Nội
+karaoke/karaoke-santana/  # Karaoke Santana, Hà Nội
+karaoke/karaoke-sentosa/  # Karaoke Sentosa, Hà Nội
+karaoke/karaoke-seoul/  # Karaoke Seoul, Hà Nội
+karaoke/karaoke-sol/  # Karaoke Sol, Hà Nội
+karaoke/karaoke-star-ktv/  # Karaoke Star KTV, Hà Nội
+karaoke/karaoke-t-ktv/  # Karaoke T KTV, Hà Nội
+karaoke/karaoke-the-park/  # Karaoke The Park, Hà Nội
+karaoke/karaoke-the-voice/  # Karaoke The Voice, Hà Nội
+karaoke/karaoke-the-world/  # Karaoke The World, Hà Nội
+karaoke/karaoke-thuong-hai-ktv/  # Karaoke Thượng Hải KTV, Hà Nội
+karaoke/karaoke-tiptop/  # Karaoke Tiptop, Hà Nội
+karaoke/karaoke-titan/  # Karaoke Titan, Hà Nội
+karaoke/karaoke-titan-145/  # Karaoke Titan, Hà Nội
+karaoke/karaoke-titanic/  # Karaoke Titanic, Hà Nội
+karaoke/karaoke-titanic-147/  # Karaoke Titanic, Hà Nội
+karaoke/karaoke-titanic-148/  # Karaoke Titanic, Hà Nội
+karaoke/karaoke-titanic-ktv/  # Karaoke Titanic KTV, Hà Nội
+karaoke/karaoke-v-party/  # Karaoke V Party, Hà Nội
+karaoke/karaoke-v-max/  # Karaoke V-Max, Hà Nội
+karaoke/karaoke-vertu/  # Karaoke Vertu, Hà Nội
+karaoke/karaoke-victory/  # Karaoke Victory, Hà Nội
+karaoke/karaoke-vip-ktv/  # Karaoke Vip KTV, Hà Nội
+karaoke/karaoke-vol-1/  # Karaoke Vol 1, Hà Nội
+karaoke/karaoke-voll-2/  # Karaoke Voll 2, Hà Nội
+karaoke/karaoke-volume/  # Karaoke Volume, Hà Nội
+karaoke/karaoke-vpop/  # Karaoke VPop, Hà Nội
+karaoke/karaoke-vu-hai-ngo-143-quan-hoa/  # Karaoke Vũ Hải - Ngõ 143 Quan Hoa, Hà Nội
+karaoke/karaoke-x9-ngo-66b-trieu-khuc/  # Karaoke X9 - Ngõ 66B Triều Khúc, Hà Nội
+karaoke/karaoke-zenpearl-club/  # Karaoke Zenpearl Club, Hà Nội
+karaoke/karaoke-zone-9/  # Karaoke Zone 9, Hà Nội
+karaoke/karaoke-zozo/  # Karaoke Zozo, Hà Nội
+karaoke/karaoke-zozo-164/  # Karaoke Zozo, Hà Nội

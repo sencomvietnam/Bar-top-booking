@@ -1247,7 +1247,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   </div></section>
 
   <section class="block" id="rankSec"><div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Đối tác nổi bật &amp; bar hot</div><h2>Bar nổi bật</h2></div><a class="lnk" href="/kham-pha/">Xem tất cả bar →</a></div>
+    <div class="sec-head"><div><div class="eyebrow">Gợi ý nổi bật &amp; bar hot</div><h2>Bar nổi bật</h2></div><a class="lnk" href="/kham-pha/">Xem tất cả bar →</a></div>
     <div class="rail rk-tabs" id="rankTabs"></div>
     <div class="rank" id="rank"></div>
   </div></section>
@@ -1642,7 +1642,7 @@ fsTick();setInterval(fsTick,1000);
 
 /* ---------- KARAOKE: dải quán trên trang chủ ---------- */
 function renderKtv(){const box=document.getElementById('kvRow');if(!box||!KTV.length)return;document.getElementById('kvStrip').hidden=false;
-  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}" alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i></span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${escH(k.ad)}, ${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
+  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}" alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}${k.g?`<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i>`:''}</span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${k.ad?escH(k.ad)+", ":""}${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
 /* ---------- TRANG CHỦ: XẾP HẠNG, QUYỀN LỢI, THÀNH PHỐ ---------- */
 let RK=null;
 function renderRank(){
@@ -1681,7 +1681,7 @@ function renderPerks(){
 }
 function renderCityTiles(){
   const el=document.getElementById('cityTiles');
-  el.innerHTML=CITIES.slice(0,8).map((c,i)=>`<button class="ctile" data-c="${c.id}">${imgTag((CITY_IMG[c.id]||[]).concat([POOL.club[i%7]]),600,i+40,(i*47)%360,c.name)}<span class="ct-txt"><b>${c.name}</b><small>${c.n} bar đối tác</small></span></button>`).join('');
+  el.innerHTML=CITIES.slice(0,8).map((c,i)=>`<button class="ctile" data-c="${c.id}">${imgTag((CITY_IMG[c.id]||[]).concat([POOL.club[i%7]]),600,i+40,(i*47)%360,c.name)}<span class="ct-txt"><b>${c.name}</b><small>${c.n} bar</small></span></button>`).join('');
   el.onclick=e=>{const b=e.target.closest('.ctile');if(b)setCity(b.dataset.c)};
 }
 
