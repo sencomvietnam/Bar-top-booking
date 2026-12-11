@@ -5,7 +5,7 @@ keyword: "cocktail bar đà lạt"
 date: 2026-11-30
 updated: 2026-11-30
 cover: /img/bars/dl/50-leon-bar/leon-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar Léon Bar, cocktail bar Đà Lạt trên đường Hai Bà Trưng"
+coverAlt: "Quầy bar Léon Bar, cocktail bar ở trung tâm Đà Lạt"
 tags: [Đà Lạt, Cocktail bar, Speakeasy]
 city: dl
 bars: [leon-bar, gemination-eatery-va-bar, on-the-rocks-cocktail-bar, fox-s-den, the-balcony-speakeasy-bar, woody-classic-bar, heyla-cocktail-bar, the-fog-bar]

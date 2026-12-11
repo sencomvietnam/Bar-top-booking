@@ -1,11 +1,11 @@
 ---
 title: "Club Huế: 5 quán bar nhạc sàn khu phố Tây đi đêm"
-description: "Club Huế nào vui? Đông Bar DJ EDM, house, Brown Eyes mở đến 3h, Asta The Club Hùng Vương, Xà Bần Bar, New DTV Bar: địa chỉ, giờ mở cửa, mức chi."
+description: "Club Huế nào vui? Đông Bar DJ EDM, house, Brown Eyes mở đến 3h, Asta The Club, Xà Bần Bar, New DTV Bar: địa chỉ, giờ mở cửa, mức chi."
 keyword: "club huế"
 date: 2026-12-07
 updated: 2026-12-07
 cover: /img/bars/hue/111-dong-bar/dong-bar-club-hue-khong-gian-01-topchill.webp
-coverAlt: "Không gian Đông Bar ở Phạm Ngũ Lão, club Huế khu phố Tây"
+coverAlt: "Không gian Đông Bar, club Huế khu phố Tây"
 tags: [Huế, Club, Phố Tây]
 city: hue
 bars: [dong-bar, brown-eyes-bar, asta-the-club, xa-ban-bar, new-dtv-bar]

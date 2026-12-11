@@ -5,7 +5,7 @@ keyword: "cocktail bar cần thơ"
 date: 2026-12-01
 updated: 2026-12-01
 cover: /img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-kitchen-cocktail-bar-can-tho-khong-gian-01-topchill.webp
-coverAlt: "Không gian Hiraeth, cocktail bar Cần Thơ trên đường Nguyễn Thị Minh Khai"
+coverAlt: "Không gian Hiraeth, cocktail bar Cần Thơ ở quận Ninh Kiều"
 tags: [Cần Thơ, Cocktail bar, Sky bar]
 city: ct
 bars: [hiraeth-cocktail-bar-va-kitchen, deja-vu-cocktail-va-wine-bar, legi-cocktails-va-dining, iris-sky-bar, holiday-one-sky-bar]

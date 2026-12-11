@@ -65,7 +65,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Nẵng](/bar-da-nang/), [bar H�
 
 ### Maia Beach Bar
 
-[Maia Beach Bar](/bar/maia-beach-bar/) nằm trên bãi biển dọc trục Võ Nguyên Giáp, mở từ sáng đến khuya, có ghế tắm nắng trên cát, cocktail và DJ chơi nhạc buổi tối.
+[Maia Beach Bar](/bar/maia-beach-bar/) nằm ngay trên bãi biển Ngũ Hành Sơn, mở từ sáng đến khuya, có ghế tắm nắng trên cát, cocktail và DJ chơi nhạc buổi tối.
 
 - Giờ mở cửa: 08:00 – 01:00
 - Mức chi tham khảo: từ 500.000đ/người
