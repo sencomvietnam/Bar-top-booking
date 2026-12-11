@@ -3,15 +3,21 @@
   "aplus-hanoi": {
     "title": "APLUS Club Hà Nội (Ba Đình): giá, menu, đặt bàn giảm 5%",
     "desc": "APLUS Club (APLUS HANOI), club EDM ở Ba Đình, Hà Nội. Mở 21:00 – 03:00. 300k–1000k/người. Đặt qua TopChill giảm 5%, giờ vàng giảm thêm 5%.",
-    "descReplace": ["APLUS HANOI (APLUS CLUB) là", "APLUS HANOI, còn gọi là APLUS Club, là"]
+    "descReplace": [
+      "APLUS HANOI (APLUS CLUB) là",
+      "APLUS HANOI, còn gọi là APLUS Club, là"
+    ],
+    "afterDesc": "Club mở cửa 21:00 – 03:00, mức chi tham khảo 300.000đ–1.000.000đ mỗi người cho 2–3 đồ uống. Chỉ nhận khách 18+, nhớ mang CCCD."
   },
   "dram-bar": {
     "title": "Dram Bar Thảo Điền: cocktail speakeasy, giá, đặt bàn",
-    "desc": "Dram Bar, cocktail speakeasy ở Thảo Điền (TP. Thủ Đức), Sài Gòn. Chuyên whisky, cocktail cổ điển, mocktail. 300k–1200k/người. Gọi 0838 000 222 giữ bàn."
+    "desc": "Dram Bar, cocktail speakeasy ở Thảo Điền (TP. Thủ Đức), Sài Gòn. Chuyên whisky, cocktail cổ điển, mocktail. 300k–1200k/người. Gọi 0838 000 222 giữ bàn.",
+    "afterDesc": "Mức chi tham khảo 300.000đ–1.200.000đ mỗi người. Giờ mở cửa chưa có nguồn xác nhận, gọi 0838 000 222 để hỏi và giữ bàn."
   },
   "anora-cocktail-bar": {
     "title": "Anora Cocktail Bar Vũng Tàu: menu cocktail, giá, đặt bàn",
-    "desc": "Anora Cocktail Bar, hidden bar ở TP. Vũng Tàu. Thực đơn cocktail đa dạng, DJ tối thứ Sáu – Chủ nhật. 300k–1200k/người. Gọi 0838 000 222 giữ bàn."
+    "desc": "Anora Cocktail Bar, hidden bar ở TP. Vũng Tàu. Thực đơn cocktail đa dạng, DJ tối thứ Sáu – Chủ nhật. 300k–1200k/người. Gọi 0838 000 222 giữ bàn.",
+    "afterDesc": "Mức chi tham khảo 300.000đ–1.200.000đ mỗi người. Giờ mở cửa và thực đơn chưa có nguồn xác nhận, gọi 0838 000 222 để hỏi và giữ bàn."
   },
   "no-21-eatery-va-bar": {
     "title": "No 21 Eatery & Bar Phường 1, Vũng Tàu: cocktail, giá, đặt bàn",
