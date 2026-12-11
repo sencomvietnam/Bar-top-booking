@@ -11,7 +11,7 @@ city: vt
 bars: [deja-vu-cocktail-bar, no-21-eatery-va-bar, anora-cocktail-bar, pineapple-beach-bar]
 author: "Ban biên tập TopChill"
 ---
-**Cocktail bar Vũng Tàu** là lựa chọn cho buổi tối nhẹ nhàng sau ngày tắm biển: quán nhỏ, nhạc vừa phải, có chỗ ngồi ban công hoặc tầng thượng nhìn ra biển. Phần lớn nằm ở **phường 1, gần Bãi Trước**, tiện đi bộ từ các khách sạn trung tâm. Bài này giới thiệu 4 quán trong dữ liệu TopChill, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
+**Cocktail bar Vũng Tàu** là lựa chọn cho buổi tối nhẹ nhàng sau ngày tắm biển: quán nhỏ, nhạc vừa phải, có chỗ ngồi ban công hoặc tầng thượng nhìn ra biển. Phần lớn nằm ở **phường 1, gần Bãi Trước**, tiện đi bộ từ các khách sạn trung tâm. Bài này giới thiệu 4 quán trong dữ liệu TopChill, kèm khu vực, giờ mở cửa và mức chi tham khảo.
 
 Xem đủ danh sách tại [cocktail bar Vũng Tàu](/cocktail-bar-vung-tau/), [bar Bãi Trước](/bar-bai-truoc/) hoặc [bar Vũng Tàu](/bar-vung-tau/).
 
@@ -67,7 +67,7 @@ Thích kiểu quán ẩn mình, xem thêm [speakeasy Việt Nam](/blog/speakeasy
 
 ## So sánh nhanh 4 cocktail bar Vũng Tàu
 
-| Quán | Địa chỉ | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
+| Quán | Khu vực | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
 | Déjà Vu | Phường 1 | Sang, ấm, nhạc vừa phải | 18:30 – 02:00 | 350k–650k/người |
 | No 21 Eatery & Bar | Phường 1 | Ban công nhìn Bãi Trước | Liên hệ | 300k–600k/người |

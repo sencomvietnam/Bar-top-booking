@@ -5,7 +5,7 @@ keyword: "pub hải phòng"
 date: 2026-12-01
 updated: 2026-12-01
 cover: /img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar gỗ Buzz Pub, pub Hải Phòng phong cách Ireland trên đường Văn Cao"
+coverAlt: "Quầy bar gỗ Buzz Pub ở quận Hải An, pub Hải Phòng phong cách Ireland"
 tags: [Hải Phòng, Pub, Bia thủ công]
 city: hp
 bars: [buzz-pub, t-pub-craft-beer-station, chill-pub, guzzle-pub-va-cafe, oasis-bar-cat-ba]
