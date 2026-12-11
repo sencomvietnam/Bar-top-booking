@@ -1,6 +1,6 @@
 ---
 title: "Club Cần Thơ: 5 club, beer club Ninh Kiều đi đêm"
-description: "Club Cần Thơ nào vui? 777 Club có ca sĩ, vũ đoàn, Golf Club Lê Lợi, INU Beer Club, Knight Beer Club, nightclub The Grand ANAN: địa chỉ, giờ, mức chi."
+description: "Club Cần Thơ nào vui? 777 Club có ca sĩ, vũ đoàn, Golf Club, INU Beer Club, Knight Beer Club, nightclub The Grand ANAN: địa chỉ, giờ, mức chi."
 keyword: "club cần thơ"
 date: 2026-12-06
 updated: 2026-12-06

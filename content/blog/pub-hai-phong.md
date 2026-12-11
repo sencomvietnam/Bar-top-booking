@@ -1,6 +1,6 @@
 ---
 title: "Pub Hải Phòng: 5 quán pub bia thủ công, chill buổi tối"
-description: "Pub Hải Phòng nào chill? T-Pub bia thủ công Vinhomes Imperia, Buzz Pub kiểu Ireland, Chill Pub Minh Khai, Guzzle Waterfront, Oasis Cát Bà kèm địa chỉ, mức chi."
+description: "Pub Hải Phòng nào chill? T-Pub bia thủ công Vinhomes Imperia, Buzz Pub kiểu Ireland, Chill Pub, Guzzle Waterfront, Oasis Cát Bà kèm địa chỉ, mức chi."
 keyword: "pub hải phòng"
 date: 2026-12-01
 updated: 2026-12-01
