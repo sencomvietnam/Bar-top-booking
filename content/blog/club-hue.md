@@ -5,7 +5,7 @@ keyword: "club huế"
 date: 2026-12-07
 updated: 2026-12-07
 cover: /img/bars/hue/111-dong-bar/dong-bar-club-hue-khong-gian-01-topchill.webp
-coverAlt: "Không gian Đông Bar ở Phạm Ngũ Lão, club Huế khu phố Tây"
+coverAlt: "Không gian Đông Bar, club Huế khu phố Tây"
 tags: [Huế, Club, Phố Tây]
 city: hue
 bars: [dong-bar, brown-eyes-bar, asta-the-club, xa-ban-bar, new-dtv-bar]

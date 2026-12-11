@@ -5,7 +5,7 @@ keyword: "club nha trang"
 date: 2026-12-03
 updated: 2026-12-03
 cover: /img/bars/nt/131-paradise-club/paradise-club-club-nha-trang-khong-gian-01-topchill.webp
-coverAlt: "Không gian Paradise Club, club Nha Trang ven biển đường Trần Phú"
+coverAlt: "Không gian Paradise Club, club Nha Trang ven biển"
 tags: [Nha Trang, Club, Đi chơi khuya]
 city: nt
 bars: [paradise-club, hk-club-nha-trang, dom, yasaka-club, booze-cruise-sports-bar-va-grill]

@@ -5,7 +5,7 @@ keyword: "club cần thơ"
 date: 2026-12-06
 updated: 2026-12-06
 cover: /img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-01-topchill.webp
-coverAlt: "Không gian 777 Club trên Trần Văn Khéo, club Cần Thơ ở quận Ninh Kiều"
+coverAlt: "Không gian 777 Club, club Cần Thơ ở quận Ninh Kiều"
 tags: [Cần Thơ, Club, Beer club]
 city: ct
 bars: [777-club, golf-club, inu-beer-club-va-lounge, knight-beer-club, the-grand-anan-hotel-nightclub]

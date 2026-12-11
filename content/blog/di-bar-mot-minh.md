@@ -5,7 +5,7 @@ keyword: "đi bar một mình"
 date: 2026-12-04
 updated: 2026-12-04
 cover: /img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-01-topchill.webp
-coverAlt: "Không gian Buzz Pub ở Văn Cao, Hải Phòng, quán hợp đi bar một mình"
+coverAlt: "Không gian Buzz Pub ở quận Hải An, Hải Phòng, quán hợp đi bar một mình"
 tags: [Kinh nghiệm, Cocktail bar, Pub]
 bars: [buzz-pub, the-fog-bar, bittersweet-va-co, imperial-craft-bia-brewpub, secret-lounge-hue, 2-lam-son]
 author: "Ban biên tập TopChill"
