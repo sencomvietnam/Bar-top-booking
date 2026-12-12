@@ -46,8 +46,12 @@ jobs:
           # đợi GitHub Pages đăng xong rồi mới báo
           sleep 100
           MSG="$(git log -1 --format=%B HEAD~1 2>/dev/null; git log -1 --format=%B HEAD)"
+          # Gửi bù trang mà lần build trước chưa báo: ghi [indexnow-tu:<mã commit đủ 40 ký tự>] trong lời commit → báo mọi trang đổi nội dung từ commit đó.
+          TU="$(echo "$MSG" | grep -oE '\[indexnow-tu:[0-9a-f]{40}\]' | head -1 | sed -E 's/.*:([0-9a-f]+)\]/\1/')"
           if echo "$MSG" | grep -q '\[indexnow-all\]'; then
             node src/indexnow.mjs all
+          elif [ -n "$TU" ] && { git cat-file -e "$TU^{commit}" 2>/dev/null || git fetch -q --no-tags --depth=1 origin "$TU"; }; then
+            node src/indexnow.mjs --git "$TU" HEAD
           else
             # gửi đủ mọi trang đổi nội dung (trước đây bị cắt ở 150 file đầu), chia lô 10.000 URL
             node src/indexnow.mjs --git HEAD~1 HEAD
