@@ -45,5 +45,6 @@ jobs:
           if echo "$MSG" | grep -q '\[indexnow-all\]'; then
             node src/indexnow.mjs all
           else
-            node src/indexnow.mjs $(git diff --name-only HEAD~1 HEAD | grep -E '\.html$' | head -150)
+            # chỉ gửi trang đổi nội dung thật (bỏ qua file chỉ đổi mã ?v= hoặc ngày cập nhật)
+            node src/indexnow.mjs $(node src/changed-pages.mjs HEAD~1 HEAD)
           fi
