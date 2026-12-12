@@ -40,9 +40,9 @@ Hợp người mê nhạc điện tử.
 - Giờ mở cửa: 17:00 – 03:00, muộn nhất trong danh sách
 - Mức chi tham khảo: 500.000đ – 800.000đ/người
 
-![Không gian Brown Eyes Bar trên đường Chu Văn An, khu phố Tây Huế](/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp)
+![Nhóm khách quanh bàn cao trong Brown Eyes Bar, khu phố Tây Huế](/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp)
 
-## Asta The Club – club rộng trên Hùng Vương
+## Asta The Club – club rộng ở trung tâm Huế
 
 [Asta The Club](/bar/asta-the-club/) ở 9 Hùng Vương, trung tâm Huế, **không gian rộng có tầng trên**, thiết kế hơi hướng châu Âu.
 
@@ -53,7 +53,7 @@ Hợp người mê nhạc điện tử.
 
 Hợp nhóm bạn muốn xả stress cuối tuần.
 
-![Không gian Asta The Club ở số 9 Hùng Vương, trung tâm thành phố Huế](/img/bars/hue/118-asta-the-club/asta-the-club-club-hue-khong-gian-02-topchill.webp)
+![Không gian Asta The Club, club rộng ở trung tâm thành phố Huế](/img/bars/hue/118-asta-the-club/asta-the-club-club-hue-khong-gian-02-topchill.webp)
 
 ## Xà Bần Bar – DJ và vũ công
 
@@ -63,9 +63,9 @@ Hợp nhóm bạn muốn xả stress cuối tuần.
 - Giờ mở cửa: gọi tổng đài để xác nhận
 - Mức chi tham khảo: 450.000đ – 850.000đ/người
 
-![Không gian Xà Bần Bar trên đường Nguyễn Tri Phương, gần phố Tây Huế](/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-02-topchill.webp)
+![Không gian Xà Bần Bar, gần khu phố Tây Huế](/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-02-topchill.webp)
 
-## New DTV Bar – Lê Lợi, rượu nhập khẩu
+## New DTV Bar – rượu nhập khẩu, gần phố Tây
 
 [New DTV Bar](/bar/new-dtv-bar/) ở 102 Lê Lợi, gần khu phố Tây, có tên trong danh sách quán bar nổi bật của thành phố. Thiết kế hiện đại, âm thanh ánh sáng tốt, **rượu nhập khẩu và đồ ăn nhẹ**, bartender pha chế chuyên nghiệp. Giờ mở cửa: gọi tổng đài để xác nhận. Mức chi tham khảo: 600.000đ – 1.200.000đ/người.
 

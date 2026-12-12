@@ -31,14 +31,17 @@
   },
   "drinking-va-healing": {
     "title": "Drinking & Healing Quận 1: cocktail speakeasy, giá, đặt bàn",
-    "desc": "Drinking & Healing, cocktail bar phong cách speakeasy ở Quận 1, Sài Gòn. Mở 18:00 – 01:00. 300k–1000k/người. Gọi 0838 000 222 giữ bàn."
+    "desc": "Drinking & Healing, cocktail bar phong cách speakeasy ở Quận 1, Sài Gòn. Mở 18:00 – 01:00. 300k–1000k/người. Gọi 0838 000 222 giữ bàn.",
+    "afterDesc": "Quán mở 18:00 – 01:00, mức chi tham khảo 300.000đ–1.000.000đ mỗi người. Quán nhỏ nên tối cuối tuần dễ hết chỗ, gọi 0838 000 222 để giữ bàn trước."
   },
   "the-view-rooftop-bar": {
     "title": "The View Rooftop Bar Quận 1 (P. Phạm Ngũ Lão): giá, đặt bàn",
-    "desc": "The View Rooftop Bar trên tầng 8–9 khách sạn Đức Vượng, Quận 1 (P. Phạm Ngũ Lão), Sài Gòn. 500k–900k/người. Gọi 0838 000 222 giữ bàn."
+    "desc": "The View Rooftop Bar trên tầng 8–9 khách sạn Đức Vượng, Quận 1 (P. Phạm Ngũ Lão), Sài Gòn. 500k–900k/người. Gọi 0838 000 222 giữ bàn.",
+    "afterDesc": "Mức chi tham khảo 500.000đ–900.000đ mỗi người. Giờ mở cửa hiện chưa có nguồn xác nhận, bạn gọi 0838 000 222 để hỏi trước và giữ bàn."
   },
   "brown-eyes-bar": {
     "title": "Brown Eyes Bar Huế (phố Tây): giá, giờ mở cửa, đặt bàn",
-    "desc": "Brown Eyes Bar, quán bar lâu năm ở Thuận Hóa (khu phố Tây), Huế. Mở 17:00 – 03:00. 500k–800k/người. Gọi 0838 000 222 giữ bàn."
+    "desc": "Brown Eyes Bar, quán bar lâu năm ở Thuận Hóa (khu phố Tây), Huế. Mở 17:00 – 03:00. 500k–800k/người. Gọi 0838 000 222 giữ bàn.",
+    "afterDesc": "Quán mở 17:00 – 03:00, mức chi tham khảo 500.000đ–800.000đ mỗi người. Gọi 0838 000 222 để giữ bàn, nhất là tối cuối tuần."
   }
 }
