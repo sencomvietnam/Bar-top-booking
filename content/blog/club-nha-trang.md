@@ -48,7 +48,7 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 
 ![Không gian DOM, club phong cách industrial ở Nha Trang](/img/bars/nt/265-dom/dom-club-nha-trang-khong-gian-01-topchill.webp)
 
-## Yasaka Club – cùng dải ven biển
+## Yasaka Club – Lộc Thọ, gần biển
 
 [Yasaka Club](/bar/yasaka-club/) ở 18 Trần Phú, Lộc Thọ, cùng dải ven biển. Chưa có giờ mở cửa và giá công bố rõ, **gọi tổng đài để xác nhận** trước khi đi.
 
