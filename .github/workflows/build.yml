@@ -28,6 +28,7 @@ jobs:
       - name: Build
         run: node src/build.mjs
       - name: Commit trang đã build
+        id: commit
         run: |
           git config user.name "topchill-build"
           git config user.email "topchill-build@users.noreply.github.com"
@@ -35,8 +36,11 @@ jobs:
           if git diff --cached --quiet; then echo "Không có thay đổi"; exit 0; fi
           git commit -m "Build tự động: cập nhật trang"
           git push
+          echo "built=1" >> "$GITHUB_OUTPUT"
       - name: Báo Bing, Copilot, ChatGPT, DuckDuckGo (IndexNow)
-        if: github.event_name != 'schedule'
+        # Chỉ chạy khi build vừa tạo commit mới. Chạy cả bản build 0h05 (đăng bài hẹn ngày, gỡ khuyến mãi hết hạn):
+        # script chỉ gửi trang đổi nội dung, nên ngày không có gì đổi thì không gửi URL nào.
+        if: steps.commit.outputs.built == '1'
         continue-on-error: true
         run: |
           # đợi GitHub Pages đăng xong rồi mới báo
@@ -45,5 +49,6 @@ jobs:
           if echo "$MSG" | grep -q '\[indexnow-all\]'; then
             node src/indexnow.mjs all
           else
-            node src/indexnow.mjs $(git diff --name-only HEAD~1 HEAD | grep -E '\.html$' | head -150)
+            # gửi đủ mọi trang đổi nội dung (trước đây bị cắt ở 150 file đầu), chia lô 10.000 URL
+            node src/indexnow.mjs --git HEAD~1 HEAD
           fi
