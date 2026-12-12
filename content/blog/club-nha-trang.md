@@ -25,7 +25,7 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 - Giờ mở cửa: 20:00 – 02:00
 - Mức chi tham khảo: 500.000đ – 900.000đ/người
 
-![Không gian Paradise Club trong Công viên Bốn Mùa, đường Trần Phú, Nha Trang](/img/bars/nt/131-paradise-club/paradise-club-club-nha-trang-khong-gian-03-topchill.webp)
+![Không gian Paradise Club trong Công viên Bốn Mùa, ven biển Nha Trang](/img/bars/nt/131-paradise-club/paradise-club-club-nha-trang-khong-gian-03-topchill.webp)
 
 ## HK Club – dưới hầm khách sạn Havana
 
@@ -36,9 +36,9 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 - Giờ mở cửa: 21:00 – 02:00
 - Mức chi tham khảo: 450.000đ – 850.000đ/người
 
-![Không gian HK Club dưới tầng hầm khách sạn Havana, Trần Phú, Nha Trang](/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-02-topchill.webp)
+![Không gian HK Club dưới tầng hầm khách sạn Havana, Nha Trang](/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-02-topchill.webp)
 
-## DOM – phong cách industrial (Vân Đồn)
+## DOM – club phong cách industrial
 
 [DOM](/bar/dom/) ở 51A Vân Đồn, Phước Hòa, cách xa dải Trần Phú một chút. **Nội thất industrial**: quầy bar trung tâm, tường gạch thô, đèn neon.
 
@@ -46,9 +46,9 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 - Giờ mở cửa: 20:00 – 02:00
 - Mức chi: chưa có giá công bố, gọi tổng đài để hỏi
 
-![Không gian DOM club phong cách industrial ở 51A Vân Đồn, Nha Trang](/img/bars/nt/265-dom/dom-club-nha-trang-khong-gian-01-topchill.webp)
+![Không gian DOM, club phong cách industrial ở Nha Trang](/img/bars/nt/265-dom/dom-club-nha-trang-khong-gian-01-topchill.webp)
 
-## Yasaka Club (18 Trần Phú)
+## Yasaka Club – Lộc Thọ, gần biển
 
 [Yasaka Club](/bar/yasaka-club/) ở 18 Trần Phú, Lộc Thọ, cùng dải ven biển. Chưa có giờ mở cửa và giá công bố rõ, **gọi tổng đài để xác nhận** trước khi đi.
 

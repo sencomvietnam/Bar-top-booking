@@ -32,7 +32,7 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 - Mức chi tham khảo: 400.000đ – 1.100.000đ/người
 - Đặt qua TopChill: giảm 5% bill
 
-## Golf Club – club lớn trên Lê Lợi
+## Golf Club – club lớn ở Cái Khế
 
 [Golf Club](/bar/golf-club/) ở 16A Lê Lợi, Cái Khế, thường được nhắc trong nhóm club lớn của thành phố.
 
@@ -44,7 +44,7 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 
 Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
 
-![Không gian Golf Club trên đường Lê Lợi, phường Cái Khế, Cần Thơ](/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-02-topchill.webp)
+![Không gian Golf Club ở phường Cái Khế, Cần Thơ](/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-02-topchill.webp)
 
 ## INU Beer Club & Lounge – beer club có tầng lửng
 
@@ -56,7 +56,7 @@ Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
 - Giờ mở cửa: 16:00 – 01:00
 - Mức chi tham khảo: 600.000đ – 1.100.000đ/người
 
-![Không gian INU Beer Club & Lounge trên đường Trần Phú, Ninh Kiều, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-02-topchill.webp)
+![Không gian INU Beer Club & Lounge ở Ninh Kiều, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-02-topchill.webp)
 
 ## Knight Beer Club – bàn thoáng, có shisha
 
@@ -69,7 +69,7 @@ Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
 
 Hợp nhóm bạn muốn ngồi uống bia, nghe nhạc sôi động.
 
-![Không gian Knight Beer Club ở số 27 Lê Lợi, quận Ninh Kiều, Cần Thơ](/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-02-topchill.webp)
+![Không gian Knight Beer Club ở quận Ninh Kiều, Cần Thơ](/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-02-topchill.webp)
 
 ## The Grand ANAN Hotel Nightclub – trong khách sạn
 

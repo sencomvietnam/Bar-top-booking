@@ -1166,7 +1166,7 @@
       "city": "hn",
       "area": "Ba Đình",
       "addr": "78 Yên Phụ",
-      "dress": "Tự do",
+      "dress": "Tự do, không mang dép tông",
       "music": "EDM, Trance, Techno",
       "desc": "APLUS HANOI (APLUS CLUB) là super club tọa lạc tại 78 Yên Phụ, Ba Đình, Hà Nội, chuyên về nhạc điện tử với không gian quy mô lớn. Âm nhạc xoay quanh big-room EDM với những đoạn cao trào bùng nổ, trance có tiết tấu dồn dập, cuốn hút cùng techno nặng bass và hiện đại, thường đi kèm các đêm diễn của DJ. Đây là lựa chọn cho những ai muốn quẩy hết mình và hòa vào đám đông trên sàn nhảy.",
       "deal": 5,
@@ -7047,7 +7047,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Turtle Lake Brewing Company là xưởng bia thủ công kiêm brewpub tại 105 Quảng Khánh, Quảng An, Tây Hồ, gần Hồ Tây. Không gian mang tinh thần cộng đồng, thoải mái và có bàn shuffleboard, phù hợp cho nhóm bạn đông người. Quán phục vụ các dòng bia tự nấu như IPA, pale ale, stout và lager, và có thêm một cơ sở khác ở Tây Hồ.",
+      "desc": "Turtle Lake Brewing Company là xưởng bia thủ công kiêm brewpub ở phường Quảng An, Tây Hồ, gần Hồ Tây. Không gian mang tinh thần cộng đồng, thoải mái và có bàn shuffleboard, phù hợp cho nhóm bạn đông người. Quán phục vụ các dòng bia tự nấu như IPA, pale ale, stout và lager, và có thêm một cơ sở khác ở Tây Hồ.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -7081,33 +7081,33 @@
       "imageSeo": [
         {
           "src": "/img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "Turtle Lake Brewing Company – Pub Tây Hồ, Hà Nội: không gian ảnh 1/5",
+          "alt": "Chai bia thủ công Vietnam Pale Ale và ly bia của Turtle Lake Brewing Company, Tây Hồ",
           "title": "Turtle Lake Brewing Company – Pub Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Không gian Turtle Lake Brewing Company, pub ở Tây Hồ, Hà Nội – ảnh 1/5"
+          "caption": "Chai bia thủ công Vietnam Pale Ale và ly bia của Turtle Lake Brewing Company, Tây Hồ"
         },
         {
           "src": "/img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "Turtle Lake Brewing Company – Pub Tây Hồ, Hà Nội: không gian ảnh 2/5",
+          "alt": "Ly bia thủ công in logo Turtle Lake Brewing Company trên bàn gỗ",
           "title": "Turtle Lake Brewing Company – Pub Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian Turtle Lake Brewing Company, pub ở Tây Hồ, Hà Nội – ảnh 2/5"
+          "caption": "Ly bia thủ công in logo Turtle Lake Brewing Company trên bàn gỗ"
         },
         {
           "src": "/img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-03-topchill.webp",
-          "alt": "Turtle Lake Brewing Company – Pub Tây Hồ, Hà Nội: không gian ảnh 3/5",
+          "alt": "Khay bia thử bốn loại tại quầy Turtle Lake Brewing, Tây Hồ, Hà Nội",
           "title": "Turtle Lake Brewing Company – Pub Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian Turtle Lake Brewing Company, pub ở Tây Hồ, Hà Nội – ảnh 3/5"
+          "caption": "Khay bia thử bốn loại tại quầy Turtle Lake Brewing, Tây Hồ, Hà Nội"
         },
         {
           "src": "/img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "Turtle Lake Brewing Company – Pub Tây Hồ, Hà Nội: không gian ảnh 4/5",
+          "alt": "Khu nồi nấu bia inox trong xưởng Turtle Lake Brewing Company ở Tây Hồ",
           "title": "Turtle Lake Brewing Company – Pub Hà Nội – ảnh 4/5 | TopChill",
-          "caption": "Không gian Turtle Lake Brewing Company, pub ở Tây Hồ, Hà Nội – ảnh 4/5"
+          "caption": "Khu nồi nấu bia inox trong xưởng Turtle Lake Brewing Company ở Tây Hồ"
         },
         {
           "src": "/img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-05-topchill.webp",
-          "alt": "Turtle Lake Brewing Company – Pub Tây Hồ, Hà Nội: không gian ảnh 5/5",
+          "alt": "Biển hiệu đèn Turtle Lake Brewing Company về đêm, Tây Hồ, Hà Nội",
           "title": "Turtle Lake Brewing Company – Pub Hà Nội – ảnh 5/5 | TopChill",
-          "caption": "Không gian Turtle Lake Brewing Company, pub ở Tây Hồ, Hà Nội – ảnh 5/5"
+          "caption": "Biển hiệu đèn Turtle Lake Brewing Company về đêm, Tây Hồ, Hà Nội"
         }
       ]
     },
@@ -8239,7 +8239,7 @@
       "priceKnown": true,
       "music": "EDM",
       "dress": "",
-      "desc": "Brown Eyes Bar là quán bar lâu năm tại 56 Chu Văn An, khu phố Tây Huế, quen thuộc với dân du lịch ba lô và người nước ngoài. Quán có sàn nhảy, DJ chơi EDM, hip-hop, R&B và house đến khuya, đồ uống giá mềm, kèm khu sân vườn phía sau. Phù hợp với những ai muốn nhảy nhót, giao lưu sau một ngày tham quan cố đô.",
+      "desc": "Brown Eyes Bar là quán bar lâu năm ở khu phố Tây Huế, quen thuộc với dân du lịch ba lô và người nước ngoài. Quán có sàn nhảy, DJ chơi EDM, hip-hop, R&B và house đến khuya, đồ uống giá mềm, kèm khu sân vườn phía sau. Phù hợp với những ai muốn nhảy nhót, giao lưu sau một ngày tham quan cố đô.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -8269,21 +8269,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-01-topchill.webp",
-          "alt": "Brown Eyes Bar – Club Thuận Hóa, Huế: không gian ảnh 1/3",
+          "alt": "Mặt tiền Brown Eyes Bar về đêm với biển đèn neon tím, khu phố Tây Huế",
           "title": "Brown Eyes Bar – Club Huế – ảnh 1/3 | TopChill",
-          "caption": "Không gian Brown Eyes Bar, club ở Thuận Hóa, Huế – ảnh 1/3"
+          "caption": "Mặt tiền Brown Eyes Bar về đêm với biển đèn neon tím, khu phố Tây Huế"
         },
         {
           "src": "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp",
-          "alt": "Brown Eyes Bar – Club Thuận Hóa, Huế: không gian ảnh 2/3",
+          "alt": "Nhóm khách quanh bàn cao trong Brown Eyes Bar, tường vẽ hình mèo, Huế",
           "title": "Brown Eyes Bar – Club Huế – ảnh 2/3 | TopChill",
-          "caption": "Không gian Brown Eyes Bar, club ở Thuận Hóa, Huế – ảnh 2/3"
+          "caption": "Nhóm khách quanh bàn cao trong Brown Eyes Bar, tường vẽ hình mèo, Huế"
         },
         {
           "src": "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-03-topchill.webp",
-          "alt": "Brown Eyes Bar – Club Thuận Hóa, Huế: không gian ảnh 3/3",
+          "alt": "Lối vào Brown Eyes Bar Huế, đèn mây tre và cây xanh phủ phía trên",
           "title": "Brown Eyes Bar – Club Huế – ảnh 3/3 | TopChill",
-          "caption": "Không gian Brown Eyes Bar, club ở Thuận Hóa, Huế – ảnh 3/3",
+          "caption": "Lối vào Brown Eyes Bar Huế, đèn mây tre và cây xanh phủ phía trên",
           "credit": "vnguide.vn",
           "source": "https://vnguide.vn/restaurant/brown-eyes-bar"
         }
@@ -10701,7 +10701,7 @@
       "id": 144,
       "name": "Bittersweet & Co.",
       "city": "pq",
-      "area": "Dương Đông – Trần Hưng Đạo",
+      "area": "Dương Đông",
       "addr": "185 Trần Hưng Đạo",
       "type": "Cocktail bar",
       "hours": "18:00 – 01:00",
@@ -10712,7 +10712,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Bittersweet & Co. là quán cocktail ẩn mình tại số 185 Trần Hưng Đạo, đối diện Salinda Resort, mở cửa từ năm 2016 và được xem là quán speakeasy đầu tiên trên đảo Phú Quốc. Lối vào là một cánh cửa bí mật nằm trong một cửa hàng sô-cô-la, bên trong không có thực đơn cố định mà mỗi ly cocktail được pha riêng theo sở thích của khách. Phù hợp với những người thích khám phá và muốn trải nghiệm cocktail theo kiểu cá nhân hóa.",
+      "desc": "Bittersweet & Co. là quán cocktail ẩn mình ở trung tâm Dương Đông, đối diện Salinda Resort, mở cửa từ năm 2016 và được xem là quán speakeasy đầu tiên trên đảo Phú Quốc. Lối vào là một cánh cửa bí mật nằm trong một cửa hàng sô-cô-la, bên trong không có thực đơn cố định mà mỗi ly cocktail được pha riêng theo sở thích của khách. Phù hợp với những người thích khám phá và muốn trải nghiệm cocktail theo kiểu cá nhân hóa.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -10743,21 +10743,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-01-topchill.webp",
-          "alt": "Bittersweet & Co. – Cocktail bar Dương Đông – Trần Hưng Đạo, Phú Quốc: không gian ảnh 1/3",
+          "alt": "Bittersweet & Co. – Cocktail bar Dương Đông, Phú Quốc: không gian ảnh 1/3",
           "title": "Bittersweet & Co. – Cocktail bar Phú Quốc – ảnh 1/3 | TopChill",
-          "caption": "Không gian Bittersweet & Co., cocktail bar ở Dương Đông – Trần Hưng Đạo, Phú Quốc – ảnh 1/3"
+          "caption": "Không gian Bittersweet & Co., cocktail bar ở Dương Đông, Phú Quốc – ảnh 1/3"
         },
         {
           "src": "/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-02-topchill.webp",
-          "alt": "Bittersweet & Co. – Cocktail bar Dương Đông – Trần Hưng Đạo, Phú Quốc: không gian ảnh 2/3",
+          "alt": "Bittersweet & Co. – Cocktail bar Dương Đông, Phú Quốc: không gian ảnh 2/3",
           "title": "Bittersweet & Co. – Cocktail bar Phú Quốc – ảnh 2/3 | TopChill",
-          "caption": "Không gian Bittersweet & Co., cocktail bar ở Dương Đông – Trần Hưng Đạo, Phú Quốc – ảnh 2/3"
+          "caption": "Không gian Bittersweet & Co., cocktail bar ở Dương Đông, Phú Quốc – ảnh 2/3"
         },
         {
           "src": "/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-03-topchill.webp",
-          "alt": "Bittersweet & Co. – Cocktail bar Dương Đông – Trần Hưng Đạo, Phú Quốc: không gian ảnh 3/3",
+          "alt": "Bittersweet & Co. – Cocktail bar Dương Đông, Phú Quốc: không gian ảnh 3/3",
           "title": "Bittersweet & Co. – Cocktail bar Phú Quốc – ảnh 3/3 | TopChill",
-          "caption": "Không gian Bittersweet & Co., cocktail bar ở Dương Đông – Trần Hưng Đạo, Phú Quốc – ảnh 3/3"
+          "caption": "Không gian Bittersweet & Co., cocktail bar ở Dương Đông, Phú Quốc – ảnh 3/3"
         }
       ],
       "facts": {
@@ -11376,7 +11376,7 @@
       "id": 153,
       "name": "Shri Beach Club & Bar",
       "city": "pq",
-      "area": "Bãi Trường – Trần Hưng Đạo",
+      "area": "Bãi Trường – Dương Tơ",
       "addr": "Đường Trần Hưng Đạo",
       "type": "Beach club",
       "hours": "10:00 – 22:00",
@@ -11422,33 +11422,33 @@
       "imageSeo": [
         {
           "src": "/img/bars/pq/153-shri-beach-club-bar/shri-beach-club-bar-beach-club-phu-quoc-khong-gian-01-topchill.webp",
-          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Trần Hưng Đạo, Phú Quốc: không gian ảnh 1/5",
+          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Dương Tơ, Phú Quốc: không gian ảnh 1/5",
           "title": "Shri Beach Club & Bar – Beach club Phú Quốc – ảnh 1/5 | TopChill",
-          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Trần Hưng Đạo, Phú Quốc – ảnh 1/5"
+          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Dương Tơ, Phú Quốc – ảnh 1/5"
         },
         {
           "src": "/img/bars/pq/153-shri-beach-club-bar/shri-beach-club-bar-beach-club-phu-quoc-khong-gian-02-topchill.webp",
-          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Trần Hưng Đạo, Phú Quốc: không gian ảnh 2/5",
+          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Dương Tơ, Phú Quốc: không gian ảnh 2/5",
           "title": "Shri Beach Club & Bar – Beach club Phú Quốc – ảnh 2/5 | TopChill",
-          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Trần Hưng Đạo, Phú Quốc – ảnh 2/5"
+          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Dương Tơ, Phú Quốc – ảnh 2/5"
         },
         {
           "src": "/img/bars/pq/153-shri-beach-club-bar/shri-beach-club-bar-beach-club-phu-quoc-khong-gian-03-topchill.webp",
-          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Trần Hưng Đạo, Phú Quốc: không gian ảnh 3/5",
+          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Dương Tơ, Phú Quốc: không gian ảnh 3/5",
           "title": "Shri Beach Club & Bar – Beach club Phú Quốc – ảnh 3/5 | TopChill",
-          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Trần Hưng Đạo, Phú Quốc – ảnh 3/5"
+          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Dương Tơ, Phú Quốc – ảnh 3/5"
         },
         {
           "src": "/img/bars/pq/153-shri-beach-club-bar/shri-beach-club-bar-beach-club-phu-quoc-khong-gian-04-topchill.webp",
-          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Trần Hưng Đạo, Phú Quốc: không gian ảnh 4/5",
+          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Dương Tơ, Phú Quốc: không gian ảnh 4/5",
           "title": "Shri Beach Club & Bar – Beach club Phú Quốc – ảnh 4/5 | TopChill",
-          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Trần Hưng Đạo, Phú Quốc – ảnh 4/5"
+          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Dương Tơ, Phú Quốc – ảnh 4/5"
         },
         {
           "src": "/img/bars/pq/153-shri-beach-club-bar/shri-beach-club-bar-beach-club-phu-quoc-khong-gian-05-topchill.webp",
-          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Trần Hưng Đạo, Phú Quốc: không gian ảnh 5/5",
+          "alt": "Shri Beach Club & Bar – Beach club Bãi Trường – Dương Tơ, Phú Quốc: không gian ảnh 5/5",
           "title": "Shri Beach Club & Bar – Beach club Phú Quốc – ảnh 5/5 | TopChill",
-          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Trần Hưng Đạo, Phú Quốc – ảnh 5/5"
+          "caption": "Không gian Shri Beach Club & Bar, beach club ở Bãi Trường – Dương Tơ, Phú Quốc – ảnh 5/5"
         }
       ]
     },
@@ -13160,7 +13160,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "The View Rooftop Bar nằm trên tầng 8–9 khách sạn Đức Vượng, 195 Bùi Viện, ngay giữa phố Tây Quận 1. Rooftop hai tầng với không gian lấy cảm hứng từ Hội An, đèn neon và tầm nhìn toàn cảnh khu trung tâm, mang không khí thư thái. Đồ uống ở mức giá phổ thông, phù hợp khách du lịch và nhóm bạn muốn nghỉ chân trước khi hòa vào nhịp sống về đêm của Bùi Viện.",
+      "desc": "The View Rooftop Bar nằm trên tầng 8–9 khách sạn Đức Vượng, ngay giữa phố Tây Quận 1. Rooftop hai tầng với không gian lấy cảm hứng từ Hội An, đèn neon và tầm nhìn toàn cảnh khu trung tâm, mang không khí thư thái. Đồ uống ở mức giá phổ thông, phù hợp khách du lịch và nhóm bạn muốn nghỉ chân trước khi hòa vào nhịp sống về đêm của Bùi Viện.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -13194,33 +13194,33 @@
       "imageSeo": [
         {
           "src": "/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "The View Rooftop Bar – Rooftop bar Quận 1, Sài Gòn: không gian ảnh 1/5",
+          "alt": "Khách ngồi dưới đèn lồng trái tim ở The View Rooftop Bar, nhìn ra nhà cao tầng Quận 1",
           "title": "The View Rooftop Bar – Rooftop bar Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian The View Rooftop Bar, rooftop bar ở Quận 1, Sài Gòn – ảnh 1/5"
+          "caption": "Khách ngồi dưới đèn lồng trái tim ở The View Rooftop Bar, nhìn ra nhà cao tầng Quận 1"
         },
         {
           "src": "/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "The View Rooftop Bar – Rooftop bar Quận 1, Sài Gòn: không gian ảnh 2/5",
+          "alt": "Sân thượng The View Rooftop Bar với bàn đứng, chậu hoa và đèn lồng đỏ về đêm",
           "title": "The View Rooftop Bar – Rooftop bar Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian The View Rooftop Bar, rooftop bar ở Quận 1, Sài Gòn – ảnh 2/5"
+          "caption": "Sân thượng The View Rooftop Bar với bàn đứng, chậu hoa và đèn lồng đỏ về đêm"
         },
         {
           "src": "/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "The View Rooftop Bar – Rooftop bar Quận 1, Sài Gòn: không gian ảnh 3/5",
+          "alt": "Đèn lồng kiểu Hội An treo trên The View Rooftop Bar lúc chạng vạng, nhìn ra trung tâm Sài Gòn",
           "title": "The View Rooftop Bar – Rooftop bar Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian The View Rooftop Bar, rooftop bar ở Quận 1, Sài Gòn – ảnh 3/5"
+          "caption": "Đèn lồng kiểu Hội An treo trên The View Rooftop Bar lúc chạng vạng, nhìn ra trung tâm Sài Gòn"
         },
         {
           "src": "/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "The View Rooftop Bar – Rooftop bar Quận 1, Sài Gòn: không gian ảnh 4/5",
+          "alt": "Cây đèn lồng đỏ ở The View Rooftop Bar, phía xa là trung tâm Sài Gòn về đêm",
           "title": "The View Rooftop Bar – Rooftop bar Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian The View Rooftop Bar, rooftop bar ở Quận 1, Sài Gòn – ảnh 4/5"
+          "caption": "Cây đèn lồng đỏ ở The View Rooftop Bar, phía xa là trung tâm Sài Gòn về đêm"
         },
         {
           "src": "/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-05-topchill.webp",
-          "alt": "The View Rooftop Bar – Rooftop bar Quận 1, Sài Gòn: không gian ảnh 5/5",
+          "alt": "Quầy bar và bàn ngồi tầng trên của The View Rooftop Bar, trang trí đèn lồng kiểu Hội An",
           "title": "The View Rooftop Bar – Rooftop bar Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian The View Rooftop Bar, rooftop bar ở Quận 1, Sài Gòn – ảnh 5/5"
+          "caption": "Quầy bar và bàn ngồi tầng trên của The View Rooftop Bar, trang trí đèn lồng kiểu Hội An"
         }
       ]
     },
@@ -13634,7 +13634,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Drinking & Healing là quán cocktail nhỏ phong cách speakeasy trên tầng 2 một tòa nhà Pháp cổ tại 25 Hồ Tùng Mậu, Quận 1, lối lên là cầu thang hẹp không biển hiệu. Thực đơn nổi bật với nhiều biến tấu gin tonic, bên cạnh cocktail cổ điển và các dòng rum, whisky, tequila. Không gian ấm cúng, hợp với người thích tìm quán ẩn mình và nhâm nhi trò chuyện.",
+      "desc": "Drinking & Healing là quán cocktail nhỏ phong cách speakeasy trên tầng 2 một tòa nhà Pháp cổ ở Quận 1, lối lên là cầu thang hẹp không biển hiệu. Thực đơn nổi bật với nhiều biến tấu gin tonic, bên cạnh cocktail cổ điển và các dòng rum, whisky, tequila. Không gian ấm cúng, hợp với người thích tìm quán ẩn mình và nhâm nhi trò chuyện.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -13668,33 +13668,33 @@
       "imageSeo": [
         {
           "src": "/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Drinking & Healing – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 1/5",
+          "alt": "Quầy bar dài với kệ rượu sáng đèn và bàn đứng trong Drinking & Healing, Quận 1",
           "title": "Drinking & Healing – Cocktail bar Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Drinking & Healing, cocktail bar ở Quận 1, Sài Gòn – ảnh 1/5"
+          "caption": "Quầy bar dài với kệ rượu sáng đèn và bàn đứng trong Drinking & Healing, Quận 1"
         },
         {
           "src": "/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Drinking & Healing – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 2/5",
+          "alt": "Bàn ghế quanh quầy bar Drinking & Healing, tường gạch trần gỗ, Quận 1, Sài Gòn",
           "title": "Drinking & Healing – Cocktail bar Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Drinking & Healing, cocktail bar ở Quận 1, Sài Gòn – ảnh 2/5"
+          "caption": "Bàn ghế quanh quầy bar Drinking & Healing, tường gạch trần gỗ, Quận 1, Sài Gòn"
         },
         {
           "src": "/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Drinking & Healing – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 3/5",
+          "alt": "Ly cocktail màu hồng trên bàn gỗ ở Drinking & Healing, cocktail bar Quận 1",
           "title": "Drinking & Healing – Cocktail bar Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Drinking & Healing, cocktail bar ở Quận 1, Sài Gòn – ảnh 3/5"
+          "caption": "Ly cocktail màu hồng trên bàn gỗ ở Drinking & Healing, cocktail bar Quận 1"
         },
         {
           "src": "/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Drinking & Healing – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 4/5",
+          "alt": "Ba ly cocktail trên quầy in chữ Drinking & Healing, Sài Gòn",
           "title": "Drinking & Healing – Cocktail bar Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian Drinking & Healing, cocktail bar ở Quận 1, Sài Gòn – ảnh 4/5"
+          "caption": "Ba ly cocktail trên quầy in chữ Drinking & Healing, Sài Gòn"
         },
         {
           "src": "/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-05-topchill.webp",
-          "alt": "Drinking & Healing – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 5/5",
+          "alt": "Quầy bar ốp đá và kệ rượu nhiều tầng của Drinking & Healing, Quận 1",
           "title": "Drinking & Healing – Cocktail bar Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian Drinking & Healing, cocktail bar ở Quận 1, Sài Gòn – ảnh 5/5"
+          "caption": "Quầy bar ốp đá và kệ rượu nhiều tầng của Drinking & Healing, Quận 1"
         }
       ]
     },
@@ -15076,21 +15076,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-01-topchill.webp",
-          "alt": "No 21 Eatery & Bar – Cocktail bar Phường 1, Vũng Tàu: không gian ảnh 1/3",
+          "alt": "Hai ly cocktail trang trí lát cam và cherry trên quầy bar No 21 Eatery & Bar, Vũng Tàu",
           "title": "No 21 Eatery & Bar – Cocktail bar Vũng Tàu – ảnh 1/3 | TopChill",
-          "caption": "Không gian No 21 Eatery & Bar, cocktail bar ở Phường 1, Vũng Tàu – ảnh 1/3"
+          "caption": "Hai ly cocktail trang trí lát cam và cherry trên quầy bar No 21 Eatery & Bar, Vũng Tàu"
         },
         {
           "src": "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp",
-          "alt": "No 21 Eatery & Bar – Cocktail bar Phường 1, Vũng Tàu: không gian ảnh 2/3",
+          "alt": "Bartender pha chế sau quầy bar ấm cúng của No 21 Eatery & Bar, Phường 1, Vũng Tàu",
           "title": "No 21 Eatery & Bar – Cocktail bar Vũng Tàu – ảnh 2/3 | TopChill",
-          "caption": "Không gian No 21 Eatery & Bar, cocktail bar ở Phường 1, Vũng Tàu – ảnh 2/3"
+          "caption": "Bartender pha chế sau quầy bar ấm cúng của No 21 Eatery & Bar, Phường 1, Vũng Tàu"
         },
         {
           "src": "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-va-bar-cocktail-bar-vung-tau-khong-gian-03-topchill.webp",
-          "alt": "No 21 Eatery & Bar – Cocktail bar Phường 1, Vũng Tàu: không gian ảnh 3/3",
+          "alt": "Cocktail tại No 21 Eatery & Bar, phía sau là kệ rượu sáng đèn",
           "title": "No 21 Eatery & Bar – Cocktail bar Vũng Tàu – ảnh 3/3 | TopChill",
-          "caption": "Không gian No 21 Eatery & Bar, cocktail bar ở Phường 1, Vũng Tàu – ảnh 3/3",
+          "caption": "Cocktail tại No 21 Eatery & Bar, phía sau là kệ rượu sáng đèn",
           "credit": "mytour.vn",
           "source": "https://mytour.vn/en/blog/bai-viet/top-7-popular-cocktail-bars-in-vung-tau-mytour.html"
         }
@@ -18598,7 +18598,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Big3Ball là club tại Căn SH3, 17 Dự án Green Diamond, KS E1 KĐT mới Vựng Đâng, Phường Yết Kiêu, Thành phố Hạ Long, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Big3Ball là club tại Căn SH3, 17 Dự án Green Diamond, KS E1 KĐT mới Vựng Đâng, Phường Yết Kiêu, Thành phố Hạ Long, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -18683,7 +18683,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Bistro Fou Beach Club là club tại Phường Bãi Cháy, Thành phố Hạ Long, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Bistro Fou Beach Club là club tại Phường Bãi Cháy, Thành phố Hạ Long, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -19911,7 +19911,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Circle Social Club là club tại Lô LK 2, Số 4 Cặp Bè, Phường Hồng Gai, Thành phố Hạ Long, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Circle Social Club là club tại Lô LK 2, Số 4 Cặp Bè, Phường Hồng Gai, Thành phố Hạ Long, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -20332,7 +20332,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "DG Lounge là club tại 1 Lô B9 Phố Cột 5, Phường Hồng Hà, Thành phố Hạ Long, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "DG Lounge là club tại 1 Lô B9 Phố Cột 5, Phường Hồng Hà, Thành phố Hạ Long, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -20929,7 +20929,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Everest Club là club tại Khu 7 Phong Cốc, Phường Phong Cốc, Thị xã Quảng Yên, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Everest Club là club tại Khu 7 Phong Cốc, Phường Phong Cốc, Thị xã Quảng Yên, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -23276,7 +23276,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Level Club là club tại 99 Nguyễn Trường Tộ, Phường Ka Long, Thành phố Móng Cái, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Level Club là club tại 99 Nguyễn Trường Tộ, Phường Ka Long, Thành phố Móng Cái, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -23444,7 +23444,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Love Drunkery - Cocktail & More là cocktail bar tại 154 Tô Hiến Thành, Phường Trần Hưng Đạo, Thành phố Hạ Long, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn hoặc cặp đôi muốn thưởng thức cocktail trong không khí thư giãn. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Love Drunkery - Cocktail & More là cocktail bar tại 154 Tô Hiến Thành, Phường Trần Hưng Đạo, Thành phố Hạ Long, Quảng Ninh. Địa điểm phù hợp với nhóm bạn hoặc cặp đôi muốn thưởng thức cocktail trong không khí thư giãn. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -25890,7 +25890,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Pirates Club là club tại 138 Hạ Long, Phường Bãi Cháy, Thành phố Hạ Long, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Pirates Club là club tại 138 Hạ Long, Phường Bãi Cháy, Thành phố Hạ Long, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -27489,7 +27489,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Sixteen Saloon là cocktail bar tại 163 Tuệ Tĩnh, Phường Ka Long, Thành phố Móng Cái, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn hoặc cặp đôi muốn thưởng thức cocktail trong không khí thư giãn. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Sixteen Saloon là cocktail bar tại 163 Tuệ Tĩnh, Phường Ka Long, Thành phố Móng Cái, Quảng Ninh. Địa điểm phù hợp với nhóm bạn hoặc cặp đôi muốn thưởng thức cocktail trong không khí thư giãn. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -27573,7 +27573,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Sixteen Saloon là pub tại 62 Phan Đăng Lưu, Phường Hồng Hải, Thành phố Hạ Long, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn muốn uống bia, trò chuyện và nghe nhạc buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Sixteen Saloon là pub tại 62 Phan Đăng Lưu, Phường Hồng Hải, Thành phố Hạ Long, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn uống bia, trò chuyện và nghe nhạc buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -28413,7 +28413,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "The Room Mixology là club tại 87 Giếng Đồn, Phường Cao Thắng, Thành phố Hạ Long, Quảng Ninh, Hạ Long. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "The Room Mixology là club tại 87 Giếng Đồn, Phường Cao Thắng, Thành phố Hạ Long, Quảng Ninh. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
