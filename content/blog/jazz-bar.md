@@ -1,16 +1,16 @@
 ---
 title: "Jazz bar Hà Nội, Sài Gòn: 10 quán nghe nhạc jazz sống"
-description: "Jazz bar nào có nhạc sống? 10 quán jazz ở Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt: Binh Minh Jazz Club, Sax n' Art, Le Club Bar, Rabbit Hole kèm lịch nhạc, khu vực, mức chi."
+description: "Jazz bar nào có nhạc sống? 10 quán jazz Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt: Binh Minh, Sax n' Art, Le Club Bar, Rabbit Hole kèm lịch nhạc, khu vực, mức chi."
 keyword: "jazz bar"
 date: 2026-11-20
 updated: 2026-12-13
 cover: /img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Ban nhạc chơi saxophone, piano và contrabass trên sân khấu Binh Minh Jazz Club, Hà Nội"
+coverAlt: "Ban nhạc chơi saxophone, piano, contrabass trên sân khấu jazz bar Binh Minh, Hà Nội"
 tags: [Jazz bar, Nhạc sống, Hà Nội, Sài Gòn]
 bars: [binh-minh-jazz-club, le-club-bar-sofitel-legend-metropole, bee-znees, tadioto, sax-n-art-jazz-club, the-rabbit-hole, snuffbox-speakeasy, rooftop-garden-bar-rex-hotel, the-1920-s-lounge, woody-classic-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Ở Hà Nội, jazz bar tập trung quanh Nhà hát Lớn (Hoàn Kiếm): Binh Minh Jazz Club có nhạc sống mỗi tối từ khoảng 21:00, Le Club Bar trong Sofitel Legend Metropole từ 20:00, thứ Ba đến Chủ nhật. Ở Sài Gòn, Sax n' Art Jazz Club (Quận 1) có nhạc mỗi tối từ khoảng 20–21h; ở Đà Nẵng, The 1920's Lounge (Hải Châu) có jazz sống mỗi tối, mở 18:30 – 01:30. Mức chi tham khảo từ 300.000đ–450.000đ/người cho khoảng 2 đồ uống; gọi 0838 000 222 để hỏi lịch nhạc và giữ bàn, không cần cọc.
+> **Trả lời nhanh:** Ở Hà Nội, jazz bar tập trung quanh Nhà hát Lớn (Hoàn Kiếm): Binh Minh Jazz Club có nhạc sống mỗi tối từ khoảng 21:00, Le Club Bar trong Sofitel Legend Metropole từ 20:00, thứ Ba đến Chủ nhật. Ở Sài Gòn, Sax n' Art Jazz Club (Quận 1) có nhạc mỗi tối từ khoảng 20:00–21:00; ở Đà Nẵng, The 1920's Lounge (Hải Châu) có jazz sống mỗi tối, mở 18:30 – 01:30. Mức chi tham khảo từ 300.000đ–450.000đ/người trở lên (khoảng 2 đồ uống); gọi 0838 000 222 để hỏi lịch nhạc và giữ bàn, không cần cọc.
 
 **Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội và Sài Gòn đều có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng các quầy bar khách sạn cổ có jazz và swing mỗi tối. Bài này gom 10 quán có nhạc jazz, kèm lịch nhạc đã được công bố, khu vực và mức chi tham khảo.
 
@@ -25,7 +25,7 @@ Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm. Xem thêm 
 - Nhạc: jazz sống mỗi tối
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Nghệ sĩ saxophone và ban nhạc dưới bảng đèn neon Binh Minh Jazz Club, Hà Nội](/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-05-topchill.webp)
+![Nghệ sĩ saxophone và ban nhạc dưới đèn neon Binh Minh Jazz Club, Hà Nội](/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-05-topchill.webp)
 
 ### Le Club Bar – Sofitel Legend Metropole
 
@@ -33,7 +33,7 @@ Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm. Xem thêm 
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Quầy bar và ghế sofa da ở Le Club Bar, khách sạn Sofitel Legend Metropole Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-03-topchill.webp)
+![Quầy bar và sofa da tại Le Club Bar, khách sạn Metropole Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-03-topchill.webp)
 
 ### Bee'Znees
 
@@ -54,11 +54,11 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
 
 ### Sax n' Art Jazz Club
 
-[Sax n' Art Jazz Club](/bar/sax-n-art-jazz-club/) ở trung tâm Quận 1, do nghệ sĩ saxophone **Trần Mạnh Tuấn** làm chủ. Nhạc sống mỗi tối, các set thường bắt đầu khoảng 20–21 giờ và kéo dài qua nửa đêm.
+[Sax n' Art Jazz Club](/bar/sax-n-art-jazz-club/) ở trung tâm Quận 1, do nghệ sĩ saxophone **Trần Mạnh Tuấn** làm chủ. Nhạc sống mỗi tối, các set thường bắt đầu khoảng 20:00–21:00 và kéo dài qua nửa đêm.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Ca sĩ và ban nhạc trên sân khấu rèm đỏ của Sax n' Art Jazz Club, Quận 1, Sài Gòn](/img/bars/sg/190-sax-n-art-jazz-club/sax-n-art-jazz-club-jazz-bar-sai-gon-khong-gian-03-topchill.webp)
+![Ca sĩ và ban nhạc trên sân khấu rèm đỏ Sax n' Art, Quận 1](/img/bars/sg/190-sax-n-art-jazz-club/sax-n-art-jazz-club-jazz-bar-sai-gon-khong-gian-03-topchill.webp)
 
 ### The Rabbit Hole
 
@@ -83,12 +83,12 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
 
 ### The 1920's Lounge (Đà Nẵng)
 
-[The 1920's Lounge](/bar/the-1920-s-lounge/) ở quận Hải Châu, phong cách thập niên 1920, gắn với **đêm nhạc jazz biểu diễn trực tiếp mỗi tối**, xen acoustic và ballad.
+[The 1920's Lounge](/bar/the-1920-s-lounge/) ở Hải Châu, phong cách thập niên 1920, gắn với **đêm nhạc jazz biểu diễn trực tiếp mỗi tối**, xen acoustic và ballad.
 
 - Giờ mở cửa: 18:30 – 01:30
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Ban nhạc biểu diễn trực tiếp dưới ánh đèn vàng tại The 1920's Lounge, Hải Châu, Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/the-1920-s-lounge-jazz-bar-da-nang-khong-gian-04-topchill.webp)
+![Ban nhạc biểu diễn dưới ánh đèn vàng tại The 1920's Lounge, Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/the-1920-s-lounge-jazz-bar-da-nang-khong-gian-04-topchill.webp)
 
 ### Woody Classic Bar (Đà Lạt)
 
@@ -103,7 +103,7 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
 | Binh Minh Jazz Club | Hoàn Kiếm, Hà Nội | Mỗi tối từ ~21:00 | Từ 300k/người |
 | Le Club Bar (Metropole) | Hoàn Kiếm, Hà Nội | Thứ Ba – CN, từ 20:00 | Từ 350k/người |
 | Bee'Znees | Hoàn Kiếm, Hà Nội | Nhạc sống tối thứ Tư | Từ 300k/người |
-| Sax n' Art | Quận 1, Sài Gòn | Mỗi tối, từ ~20–21h | Từ 300k/người |
+| Sax n' Art | Quận 1, Sài Gòn | Mỗi tối, từ ~20:00–21:00 | Từ 300k/người |
 | The Rabbit Hole | Quận 1, Sài Gòn | Thứ Hai, Tư, CN 20:00–23:00 | Từ 400k/người |
 | The 1920's Lounge | Hải Châu, Đà Nẵng | Mỗi tối | Từ 300k/người |
 
@@ -128,7 +128,7 @@ Thích quán ẩn mình? Đọc thêm [speakeasy Việt Nam](/blog/speakeasy-vie
 
 ### Jazz bar nào ở Hà Nội có nhạc sống mỗi tối?
 
-Binh Minh Jazz Club ở Hoàn Kiếm, phía sau Nhà hát Lớn, có jazz sống mỗi tối từ khoảng 21:00. Le Club Bar trong Sofitel Legend Metropole có jazz và swing từ 20:00, thứ Ba đến Chủ nhật.
+Binh Minh Jazz Club ở Hoàn Kiếm, phía sau Nhà hát Lớn, có jazz sống mỗi tối từ khoảng 21:00. Còn Le Club Bar trong Sofitel Legend Metropole có jazz và swing từ 20:00, thứ Ba đến Chủ nhật.
 
 ### Jazz bar nào ở Sài Gòn nổi tiếng?
 
