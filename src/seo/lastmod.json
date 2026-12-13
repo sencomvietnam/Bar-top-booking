@@ -1,5 +1,5 @@
 {
-  "": ["2026-12-12","71fa549f5149"],
+  "": ["2026-12-13","32a4b9dcd442"],
   "bar-ba-dinh/": ["2026-12-11","3b697467f4c0"],
   "bar-bai-chay/": ["2026-12-11","cce73117ea5d"],
   "bar-bai-sau/": ["2026-12-11","c7a813fcc210"],
@@ -55,7 +55,7 @@
   "bar/anchor-bar-thuy-van/": ["2026-11-29","9bb44d579f39"],
   "bar/angelina-sofitel-legend-metropole/": ["2026-11-29","afab49a41727"],
   "bar/anora-cocktail-bar/": ["2026-12-11","c4a220609845"],
-  "bar/aplus-hanoi/": ["2026-12-12","3a99d3b32527"],
+  "bar/aplus-hanoi/": ["2026-12-13","4c64f0cc0955"],
   "bar/aplus-saigon/": ["2026-12-03","d53a1f45297a"],
   "bar/apocalypse-now/": ["2026-11-29","20d386e670b7"],
   "bar/aqualine-bar/": ["2026-12-03","998fbf00ede0"],
@@ -412,8 +412,8 @@
   "beach-club-ha-long/": ["2026-12-11","dda5db3b1594"],
   "beach-club-nha-trang/": ["2026-12-11","bc82f06f37f3"],
   "beach-club-phu-quoc/": ["2026-12-12","578377d07714"],
-  "blog/": ["2026-12-13","32eeb2f9ae7d"],
-  "chu-bar/": ["2026-12-12","ae4a7431c849"],
+  "blog/": ["2026-12-13","577f2a6ef33a"],
+  "chu-bar/": ["2026-12-13","bb5f0c816c96"],
   "club-binh-duong/": ["2026-12-11","c6eb4ffa8b13"],
   "club-can-tho/": ["2026-12-11","45d418faba5b"],
   "club-da-lat/": ["2026-12-11","0faffdbd05c0"],
@@ -605,7 +605,7 @@
   "karaoke/sing-ktv-thai-thinh/": ["2026-11-29","9259b73d71f8"],
   "karaoke/sing-ktv-to-huu/": ["2026-11-29","f462382f718c"],
   "karaoke/sunny-royal-karaoke-xa-dan/": ["2026-12-03","f7d5a8d22a16"],
-  "kham-pha/": ["2026-12-12","a76ffb983d08"],
+  "kham-pha/": ["2026-12-13","4814d670d2a8"],
   "lounge-binh-duong/": ["2026-12-11","918c6e474a27"],
   "lounge-da-nang/": ["2026-12-11","4ad7a0d9edf6"],
   "lounge-ha-noi/": ["2026-12-11","634b22b0bbd3"],
@@ -634,6 +634,6 @@
   "rooftop-bar-vung-tau/": ["2026-12-11","e2f01560cb2a"],
   "so-do-web/": ["2026-12-11","bd36ad7b6671"],
   "su-kien/": ["2026-12-11","acf7f5e17e95"],
-  "thanh-vien/": ["2026-12-12","f773d2f8387a"],
+  "thanh-vien/": ["2026-12-13","985260a552d4"],
   "whisky-bar-sai-gon/": ["2026-12-11","ba2e04deff6e"]
 }
