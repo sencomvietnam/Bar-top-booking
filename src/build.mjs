@@ -340,7 +340,7 @@ function inline(s) {
 }
 function md(src) {
   const lines = src.replace(/\r/g, '').split('\n');
-  const out = []; const toc = []; const faq = []; let inFaq = false; let curQ = null;
+  const out = []; const toc = []; const faq = []; const imgs = []; let inFaq = false; let curQ = null;
   let i = 0;
   /* Câu trả lời FAQ dùng cho JSON-LD: bỏ thẻ và trả lại ký tự mà inline() đã mã hoá (&amp; → &), để FAQPage ghi đúng chữ. */
   const pushFaqText = t => { if (inFaq && curQ) curQ.a += (curQ.a ? ' ' : '') + t.replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&'); };
@@ -356,6 +356,7 @@ function md(src) {
     }
     if ((m = l.match(/^!\[([^\]]*)\]\(([^)\s]+)\)/))) {
       const src = m[2].replace(/^unsplash:/, '');
+      imgs.push({ src, alt: m[1] });
       out.push(`<figure><div class="ph-box">${img([src].concat(POOL.cocktail.slice(0, 1)), 1200, m[1])}</div>${m[1] ? `<figcaption>${esc(m[1])}</figcaption>` : ''}</figure>`); i++; continue;
     }
     if (/^:::cta/.test(l)) {
@@ -387,7 +388,7 @@ function md(src) {
   }
   const text = src.replace(/[#>*|\-\[\]()!:]/g, ' ');
   const words = text.split(/\s+/).filter(Boolean).length;
-  return { html: out.join('\n'), toc, faq, words };
+  return { html: out.join('\n'), toc, faq, words, imgs };
 }
 
 /* ---------- 3. Bài viết ---------- */
@@ -1202,6 +1203,11 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
 }
 
 /* ---------- 8. Blog ---------- */
+/* Ảnh của bài cho JSON-LD BlogPosting: ảnh bìa (caption = coverAlt) rồi ảnh trong thân bài theo thứ tự (caption = alt), bỏ trùng theo URL.
+   Dùng lại ldImage như trang quán; ảnh trong content/ có width/height thật, ảnh ngoài (Unsplash) không đọc được kích thước nên không có hai trường này. */
+const postLdImages = p => { const seen = new Set();
+  return [{ src: p.cover, alt: p.coverAlt }, ...(p.imgs || [])].filter(m => { const u = absImg(m.src); if (seen.has(u)) return false; seen.add(u); return true; })
+    .map(m => { const o = ldImage(m.src, { caption: m.alt || undefined }); return { '@type': 'ImageObject', url: o.contentUrl, ...o }; }); };
 function postPage(p, idx) {
   const crumbs = [['Trang chủ', ''], ['Cẩm nang', 'blog/'], [p.title, p.path]];
   const barsIn = p.bars.map(s => BARS.find(b => b.slug === s)).filter(Boolean);
@@ -1234,7 +1240,7 @@ ${barsIn.length ? `<section class="sec"><div class="wrap"><h2>Bar được nhắ
 ${related.length ? `<section class="sec"><div class="wrap"><h2>Bài viết liên quan</h2><div class="cards">${related.map(postCard).join('')}</div></div></section>` : ''}`;
   const ld = [
     breadcrumbLd(crumbs),
-    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, image: [absImg(p.cover)],
+    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, image: postLdImages(p),
       datePublished: p.date, dateModified: p.updated, author: { '@type': 'Organization', name: p.author, url: SITE + '/' }, publisher: ORG,
       mainEntityOfPage: url(p.path), keywords: [p.keyword, ...p.tags].filter(Boolean).join(', '), wordCount: p.words, inLanguage: 'vi-VN' },
     faqLd(p.faq.filter(f => f.a)),
