@@ -162,3 +162,23 @@ karaoke/karaoke-zenpearl-club/  # Karaoke Zenpearl Club, Hà Nội
 karaoke/karaoke-zone-9/  # Karaoke Zone 9, Hà Nội
 karaoke/karaoke-zozo/  # Karaoke Zozo, Hà Nội
 karaoke/karaoke-zozo-164/  # Karaoke Zozo, Hà Nội
+# Ngày 5 (14/12/2026): trang trùng danh sách quán với trang chính (gộp về trang chính: noindex, follow; trang và link giữ nguyên)
+bar-sinh-nhat-ha-noi/  # 10/10 quán trùng bar-vip-ha-noi
+bar-nhom-dong-ha-noi/  # 10/10 quán trùng bar-vip-ha-noi
+bar-sinh-nhat-sai-gon/  # 10/10 quán trùng bar-vip-sai-gon
+bar-nhom-dong-sai-gon/  # 9/10 quán trùng bar-vip-sai-gon
+bar-sinh-nhat-da-nang/  # 10/10 quán trùng bar-vip-da-nang
+bar-nhom-dong-da-nang/  # 10/10 quán trùng bar-vip-da-nang
+bar-ninh-kieu/  # 15/15 quán trùng bar-can-tho
+# Ngày 5 (14/12/2026): trang loại hình/khu vực chỉ 2–3 quán, gộp về trang thành phố
+whisky-bar-sai-gon/  # 2 quán
+club-binh-duong/  # 2 quán
+rooftop-bar-hue/  # 2 quán
+lounge-binh-duong/  # 2 quán
+beach-club-ha-long/  # 2 quán
+beach-club-nha-trang/  # 2 quán
+cocktail-bar-nha-trang/  # 2 quán
+jazz-bar-ha-noi/  # 2 quán; trang chính chủ đề: blog/jazz-bar/
+rooftop-bar-can-tho/  # 2 quán
+rooftop-bar-hai-phong/  # 2 quán
+bar-hong-gai/  # 3 quán, nằm trong bar-ha-long
