@@ -34,7 +34,7 @@
 - [Zodiac - Mixology And Wine](https://topchill.vn/bar/zodiac-mixology-and-wine/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Quận Ba Đình. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [CICI Lounge](https://topchill.vn/bar/cici-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Hoàn Kiếm. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 450k–1150k/người
 - [Havana Pub](https://topchill.vn/bar/havana-pub/) (Điểm TopChill 8.2/10, điểm biên tập): Pub, Quận Hoàn Kiếm. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–800k/người
-- [HK Beer](https://topchill.vn/bar/hk-beer-ha-noi/) (Điểm TopChill 8.2/10, điểm biên tập): Club, Quận Cầu Giấy. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
+- [HK Beer Cầu Giấy](https://topchill.vn/bar/hk-beer-cau-giay/) (Điểm TopChill 8.2/10, điểm biên tập): Club, Quận Cầu Giấy. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [HYBRA On Top](https://topchill.vn/bar/hybra-on-top/) (Điểm TopChill 8.2/10, điểm biên tập): Club, Quận Đống Đa. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [Hybra Ultra Lounge](https://topchill.vn/bar/hybra-ultra-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Hoàn Kiếm. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 450k–1150k/người
 - [M5 + Beer](https://topchill.vn/bar/m5-beer/) (Điểm TopChill 8.2/10, điểm biên tập): Club, Quận Đống Đa. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
@@ -232,8 +232,8 @@
 - [Level Club](https://topchill.vn/bar/level-club/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thành phố Móng Cái. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
 - [Love Drunkery - Cocktail & More](https://topchill.vn/bar/love-drunkery-cocktail-va-more/) (Điểm TopChill 7.9/10, điểm biên tập): Cocktail bar, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
 - [Pirates Club](https://topchill.vn/bar/pirates-club/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
-- [Sixteen Saloon](https://topchill.vn/bar/sixteen-saloon-ha-long/) (Điểm TopChill 7.9/10, điểm biên tập): Cocktail bar, Thành phố Móng Cái. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
-- [Sixteen Saloon](https://topchill.vn/bar/sixteen-saloon-ha-long/) (Điểm TopChill 7.9/10, điểm biên tập): Pub, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–650k/người
+- [Sixteen Saloon Móng Cái](https://topchill.vn/bar/sixteen-saloon-mong-cai/) (Điểm TopChill 7.9/10, điểm biên tập): Cocktail bar, Thành phố Móng Cái. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
+- [Sixteen Saloon Hạ Long](https://topchill.vn/bar/sixteen-saloon-ha-long/) (Điểm TopChill 7.9/10, điểm biên tập): Pub, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–650k/người
 - [The Room Mixology](https://topchill.vn/bar/the-room-mixology/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
 - [AMG Lounge & Bar](https://topchill.vn/bar/amg-lounge-va-bar/): Lounge, Thành phố Uông Bí. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Big3Ball](https://topchill.vn/bar/big3ball/): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
@@ -365,7 +365,7 @@
 - [Pub Hải Phòng: 5 quán pub bia thủ công, chill buổi tối](https://topchill.vn/blog/pub-hai-phong/): Pub Hải Phòng nào chill? T-Pub bia thủ công Vinhomes Imperia, Buzz Pub kiểu Ireland, Chill Pub, Guzzle Waterfront, Oasis Cát Bà kèm địa chỉ, mức chi.
 - [Rooftop bar Hạ Long: 4 sky bar view vịnh, Bãi Cháy](https://topchill.vn/blog/rooftop-bar-ha-long/): Rooftop bar Hạ Long nào view vịnh đẹp? Sky21 tầng 21 FLC, Skylight tầng 22, Sky Bar Royal Lotus, On The Rocks Citadines Bãi Cháy kèm địa chỉ, mức chi tham khảo.
 - [Cocktail bar Đà Lạt: 8 quán cocktail chill, speakeasy ẩn](https://topchill.vn/blog/cocktail-bar-da-lat/): Cocktail bar Đà Lạt nào chill? Léon, Gemination, On The Rocks, Fox's Den, The Balcony, Woody, Heyla, The Fog Bar: cocktail nông sản Đà Lạt, speakeasy ẩn.
-- [Karaoke Hà Nội: 12 quán hát đẹp, phòng VIP, đặt không cọc](https://topchill.vn/blog/karaoke-ha-noi/): Karaoke Hà Nội nào đẹp? Sing KTV Thái Thịnh, Tố Hữu, Karaoke Level, London Hà Đông, Top One, Kenz, Golden Crown… phòng VIP, quán mở 24/7, đặt phòng không cọc.
+- [Karaoke Hà Nội: quán hát đẹp, phòng VIP, đặt không cọc](https://topchill.vn/blog/karaoke-ha-noi/): Karaoke Hà Nội nào đẹp? Sing KTV Thái Thịnh, Tố Hữu, Karaoke Level, London Hà Đông, Top One, Kenz, Golden Crown… phòng VIP, quán mở 24/7, đặt phòng không cọc.
 - [Rooftop bar Vũng Tàu: 4 sky bar view biển ngắm hoàng hôn](https://topchill.vn/blog/rooftop-bar-vung-tau/): Rooftop bar Vũng Tàu nào view đẹp? OASKY tầng 36, Breeze tầng 20 hồ bơi vô cực, On The Top Bar Bãi Sau, FINNO Messymood khách sạn Rex kèm giờ mở cửa, mức chi.
 - [Cocktail bar Sài Gòn: 9 quán cocktail ngon Quận 1](https://topchill.vn/blog/cocktail-bar-sai-gon/): Cocktail bar Sài Gòn nào ngon? STIR, The Enigma Mansion, Dot Bar, Madam Kew, Snuffbox, Firkin… 9 quán Quận 1, Thảo Điền kèm địa chỉ, mức chi tham khảo.
 - [Ngắm hoàng hôn Phú Quốc: 9 bar, beach club đẹp nhất](https://topchill.vn/blog/ngam-hoang-hon-phu-quoc/): Ngắm hoàng hôn Phú Quốc ở đâu đẹp? 9 sky bar, beach club Bãi Trường, Dương Đông, Sunset Town: INK 360, Chuồn Chuồn, Sunset Sanato, OCSEN kèm địa chỉ, mức chi.
