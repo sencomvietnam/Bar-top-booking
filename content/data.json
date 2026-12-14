@@ -6608,11 +6608,11 @@
       "hue": 26,
       "menu": [],
       "images": [
-        "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-01-topchill.webp",
         "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-03-topchill.webp",
         "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-04-topchill.webp",
-        "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-05-topchill.webp"
+        "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-05-topchill.webp",
+        "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-01-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -6626,31 +6626,31 @@
       ],
       "imageSeo": [
         {
-          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-01-topchill.webp",
+          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-02-topchill.webp",
           "alt": "Binh Minh Jazz Club – Jazz bar Hoàn Kiếm, Hà Nội: không gian ảnh 1/5",
           "title": "Binh Minh Jazz Club – Jazz bar Hà Nội – ảnh 1/5 | TopChill",
           "caption": "Không gian Binh Minh Jazz Club, jazz bar ở Hoàn Kiếm, Hà Nội – ảnh 1/5"
         },
         {
-          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-02-topchill.webp",
+          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-03-topchill.webp",
           "alt": "Binh Minh Jazz Club – Jazz bar Hoàn Kiếm, Hà Nội: không gian ảnh 2/5",
           "title": "Binh Minh Jazz Club – Jazz bar Hà Nội – ảnh 2/5 | TopChill",
           "caption": "Không gian Binh Minh Jazz Club, jazz bar ở Hoàn Kiếm, Hà Nội – ảnh 2/5"
         },
         {
-          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-03-topchill.webp",
+          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-04-topchill.webp",
           "alt": "Binh Minh Jazz Club – Jazz bar Hoàn Kiếm, Hà Nội: không gian ảnh 3/5",
           "title": "Binh Minh Jazz Club – Jazz bar Hà Nội – ảnh 3/5 | TopChill",
           "caption": "Không gian Binh Minh Jazz Club, jazz bar ở Hoàn Kiếm, Hà Nội – ảnh 3/5"
         },
         {
-          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-04-topchill.webp",
+          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-05-topchill.webp",
           "alt": "Binh Minh Jazz Club – Jazz bar Hoàn Kiếm, Hà Nội: không gian ảnh 4/5",
           "title": "Binh Minh Jazz Club – Jazz bar Hà Nội – ảnh 4/5 | TopChill",
           "caption": "Không gian Binh Minh Jazz Club, jazz bar ở Hoàn Kiếm, Hà Nội – ảnh 4/5"
         },
         {
-          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-05-topchill.webp",
+          "src": "/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-01-topchill.webp",
           "alt": "Binh Minh Jazz Club – Jazz bar Hoàn Kiếm, Hà Nội: không gian ảnh 5/5",
           "title": "Binh Minh Jazz Club – Jazz bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Binh Minh Jazz Club, jazz bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
@@ -21746,7 +21746,7 @@
     },
     {
       "id": 281,
-      "name": "HK Beer",
+      "name": "HK Beer Thanh Xuân",
       "city": "hn",
       "area": "Quận Thanh Xuân",
       "addr": "104 Ngụy Như Kon Tum, Phường Nhân Chính, Quận Thanh Xuân",
@@ -21830,7 +21830,7 @@
     },
     {
       "id": 282,
-      "name": "HK Beer",
+      "name": "HK Beer Cầu Giấy",
       "city": "hn",
       "area": "Quận Cầu Giấy",
       "addr": "19 Duy Tân, Phường Dịch Vọng Hậu, Quận Cầu Giấy",
@@ -27475,7 +27475,7 @@
     },
     {
       "id": 349,
-      "name": "Sixteen Saloon",
+      "name": "Sixteen Saloon Móng Cái",
       "city": "ql",
       "area": "Thành phố Móng Cái",
       "addr": "163 Tuệ Tĩnh, Phường Ka Long, Thành phố Móng Cái, Quảng Ninh",
@@ -27519,39 +27519,39 @@
       "imageSeo": [
         {
           "src": "/img/bars/ql/349-sixteen-saloon/sixteen-saloon-cocktail-bar-ha-long-khong-gian-01-topchill.webp",
-          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Hạ Long: không gian ảnh 1/5",
-          "title": "Sixteen Saloon – Cocktail bar Hạ Long – ảnh 1/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Hạ Long – ảnh 1/5"
+          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Quảng Ninh: không gian ảnh 1/5",
+          "title": "Sixteen Saloon – Cocktail bar Móng Cái – ảnh 1/5 | TopChill",
+          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Quảng Ninh – ảnh 1/5"
         },
         {
           "src": "/img/bars/ql/349-sixteen-saloon/sixteen-saloon-cocktail-bar-ha-long-khong-gian-02-topchill.webp",
-          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Hạ Long: không gian ảnh 2/5",
-          "title": "Sixteen Saloon – Cocktail bar Hạ Long – ảnh 2/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Hạ Long – ảnh 2/5",
+          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Quảng Ninh: không gian ảnh 2/5",
+          "title": "Sixteen Saloon – Cocktail bar Móng Cái – ảnh 2/5 | TopChill",
+          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Quảng Ninh – ảnh 2/5",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/sixteen-saloon-163-tue-tinh"
         },
         {
           "src": "/img/bars/ql/349-sixteen-saloon/sixteen-saloon-cocktail-bar-ha-long-khong-gian-04-topchill.webp",
-          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Hạ Long: không gian ảnh 3/5",
-          "title": "Sixteen Saloon – Cocktail bar Hạ Long – ảnh 3/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Hạ Long – ảnh 3/5",
+          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Quảng Ninh: không gian ảnh 3/5",
+          "title": "Sixteen Saloon – Cocktail bar Móng Cái – ảnh 3/5 | TopChill",
+          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Quảng Ninh – ảnh 3/5",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/sixteen-saloon-163-tue-tinh"
         },
         {
           "src": "/img/bars/ql/349-sixteen-saloon/sixteen-saloon-cocktail-bar-ha-long-khong-gian-06-topchill.webp",
-          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Hạ Long: không gian ảnh 4/5",
-          "title": "Sixteen Saloon – Cocktail bar Hạ Long – ảnh 4/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Hạ Long – ảnh 4/5",
+          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Quảng Ninh: không gian ảnh 4/5",
+          "title": "Sixteen Saloon – Cocktail bar Móng Cái – ảnh 4/5 | TopChill",
+          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Quảng Ninh – ảnh 4/5",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/sixteen-saloon-163-tue-tinh"
         },
         {
           "src": "/img/bars/ql/349-sixteen-saloon/sixteen-saloon-cocktail-bar-ha-long-khong-gian-08-topchill.webp",
-          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Hạ Long: không gian ảnh 5/5",
-          "title": "Sixteen Saloon – Cocktail bar Hạ Long – ảnh 5/5 | TopChill",
-          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Hạ Long – ảnh 5/5",
+          "alt": "Sixteen Saloon – Cocktail bar Móng Cái, Quảng Ninh: không gian ảnh 5/5",
+          "title": "Sixteen Saloon – Cocktail bar Móng Cái – ảnh 5/5 | TopChill",
+          "caption": "Không gian Sixteen Saloon, cocktail bar ở Móng Cái, Quảng Ninh – ảnh 5/5",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/sixteen-saloon-163-tue-tinh"
         }
@@ -27559,7 +27559,7 @@
     },
     {
       "id": 350,
-      "name": "Sixteen Saloon",
+      "name": "Sixteen Saloon Hạ Long",
       "city": "ql",
       "area": "Thành phố Hạ Long",
       "addr": "62 Phan Đăng Lưu, Phường Hồng Hải, Thành phố Hạ Long, Quảng Ninh",
