@@ -82,9 +82,7 @@ Bốn quán dưới đây là đối tác ưu tiên: gọi tổng đài là đư
 
 Nhóm ở phía tây thành phố còn mấy lựa chọn dưới đây. Giờ mở cửa lấy theo nguồn công khai, quán có thể đổi, nên gọi lại trước khi đi.
 
-- [iSing Karaoke](/karaoke/ising-karaoke-tran-duy-hung/): phường Trung Hòa, Cầu Giấy, mở 09:00–23:30, hợp nhóm muốn hát từ buổi chiều.
-- [Karaoke Babylon](/karaoke/karaoke-babylon/): cũng ở phường Trung Hòa, mở đến 2 giờ sáng.
-- [Karaoke Nàng Tiên Cá](/karaoke/karaoke-nang-tien-ca/): điểm hẹn quen của giới trẻ khu Trung Hòa.
+- [Karaoke Babylon](/karaoke/karaoke-babylon/): phường Trung Hòa, Cầu Giấy, mở đến 2 giờ sáng.
 - [Karaoke Hoàng Gia (Karaoke Royal)](/karaoke/karaoke-hoang-gia-karaoke-royal/): phường Trung Hòa, Cầu Giấy, 15 phòng kiểu minibar, phòng lớn nhất chứa đến 50 người, hợp tiệc công ty.
 - [Karaoke KTV Trung Kính](/karaoke/karaoke-ktv-trung-kinh/): phường Yên Hòa, Cầu Giấy, mở 11:00–02:00. Quán không công bố giá, cần gọi hỏi.
 - [Sunny Royal Karaoke](/karaoke/sunny-royal-karaoke-xa-dan/): Đống Đa, mở 10:00–23:30, có combo 2 giờ hát kèm trái cây và đồ ăn vặt.

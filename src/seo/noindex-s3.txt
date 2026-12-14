@@ -182,3 +182,5 @@ jazz-bar-ha-noi/  # 2 quán; trang chính chủ đề: blog/jazz-bar/
 rooftop-bar-can-tho/  # 2 quán
 rooftop-bar-hai-phong/  # 2 quán
 bar-hong-gai/  # 3 quán, nằm trong bar-ha-long
+karaoke/ising-karaoke-tran-duy-hung/  # 14/12: 9life ghi đổi tên rồi dừng hoạt động, chờ xác minh
+karaoke/karaoke-nang-tien-ca/  # 14/12: 9life ghi đổi địa chỉ, chờ xác minh

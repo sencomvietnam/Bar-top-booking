@@ -18094,7 +18094,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "B40 là club tại 12 Trần Hưng Đạo, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "B40 là điểm ăn uống kết hợp giải trí về đêm ở trung tâm Quận 1, TP.HCM. Quán có DJ chơi EDM, house và hip-hop với âm lượng vừa đủ để trò chuyện, xen kẽ các trò chơi tập thể như lô tô, bầu cua. Không gian mang phong cách chợ đêm Việt Nam trong nhà, với biển đèn LED đỏ lớn và dây đèn trang trí. Thực đơn thiên về món Việt, hải sản và món ăn chung để cả nhóm quây quần quanh bàn, có thể hỏi thêm phòng riêng. Phù hợp nhóm bạn, người trẻ và du khách muốn ăn tối rồi ở lại vui chơi.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -18115,7 +18115,10 @@
       "hidden": false,
       "partner": true,
       "sources": [
-        "https://www.9life.com.vn/products/b40-12-14-tran-hung-dao"
+        "https://www.9life.com.vn/products/b40-12-14-tran-hung-dao",
+        "https://nightclub.com.vn/en/dia-diem/bar-quan-1",
+        "https://vietnamnightlife.com/en/b40-tran-hung-dao-899-16.html",
+        "https://www.connectsaigon.com/b40"
       ],
       "photoSources": [
         "https://product.hstatic.net/1000268128/product/418472264_1122675855729588_1779596062781966246_n_9ecc93d77fcf4077a81d8266ccb52588.jpg"
@@ -19322,7 +19325,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "CABANA CLUB là club tại 136 Bùi Viện, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "CABANA CLUB là câu lạc bộ đêm quy mô lớn tại khu phố Tây ở phường Phạm Ngũ Lão, Quận 1, thường có mặt trong các tour bar đêm của khu này. Quán có chỗ ngồi ngoài trời, sàn nhảy, nhiều quầy bar và sân khấu cho các màn trình diễn nhảy đặc trưng của khu phố Tây. Không khí sôi động với MC dẫn chương trình và nhạc Top 40 quen tai, hợp với nhóm bạn trẻ và du khách muốn trải nghiệm một đêm náo nhiệt giữa phố Tây hơn là một nơi yên tĩnh để trò chuyện.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -19343,7 +19346,8 @@
       "hidden": false,
       "partner": true,
       "sources": [
-        "https://www.9life.com.vn/products/cabana-club-136-bui-vien"
+        "https://www.9life.com.vn/products/cabana-club-136-bui-vien",
+        "https://www.reformatt.com/saigon-nightlife-guide"
       ],
       "photoSources": [
         "https://product.hstatic.net/1000268128/product/426459101_746644677561940_1992742331382035710_n_de1ff6941009464facded0fd75f96785.jpg"
@@ -20845,7 +20849,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Empire Club là club tại 8 Nguyễn Văn Tráng, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Empire Club là club tại phường Bến Thành, Quận 1, dành cho những đêm nghe nhạc và quẩy cùng đám đông. Quán có sân khấu lớn đi cùng hệ thống đèn LED đổi màu, DJ biểu diễn và dàn dancer, chơi EDM, hip-hop, house cùng các bản remix. Quán bố trí nhiều khu, từ bàn đứng sát sàn, bàn gần DJ đến khu VIP trên cao nhìn ra sân khấu chính, kèm thực đơn cocktail signature như Empire Special cùng mocktail. Nhiều chương trình theo chủ đề được tổ chức trong tuần.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -20866,7 +20870,10 @@
       "hidden": false,
       "partner": true,
       "sources": [
-        "https://www.9life.com.vn/products/empire-club-8-nguyen-van-trang"
+        "https://www.9life.com.vn/products/empire-club-8-nguyen-van-trang",
+        "https://empireclub.vn/tin-tuc/5-ly-do-ban-khong-the-bo-lo-empire-club-khi-den-quan-1",
+        "https://empireclubquan1.com/empire-club-q1-de-che-giai-tri-ve-dem-sieu-hap-dan-giua-long-sai-gon",
+        "https://toplist.vn/top-list/bar-co-dj-choi-nhac-hay-an-tuong-o-tphcm-66958.htm"
       ],
       "photoSources": [
         "https://product.hstatic.net/1000268128/product/1574ff2ee165313b6874_563bfa49f50d417a93eb4bd7e8bb8c4f.jpg"
@@ -24369,7 +24376,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Ministry - Social Club là club tại 17 Lê Duẩn, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Ministry Social Club là cocktail bar nằm trên tầng 3 của một khách sạn ở Quận 1, trước đây mang tên Ministry of Men. Không gian gợi cảm giác một căn nhà phố Hà Lan xưa, dùng gỗ quý, da và nội thất đặt riêng dưới ánh đèn ấm. Điểm riêng là thực đơn: mỗi ly cocktail đặt theo một nhân vật nổi tiếng và gắn với một câu chuyện, như David Attenborough hay Marilyn Monroe. Khách có thể ngồi quầy để nghe bartender kể câu chuyện sau từng ly. Quán từng được Tatler Asia vinh danh trong danh sách Best Asia 100 Bars năm 2024.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -24390,7 +24397,8 @@
       "hidden": false,
       "partner": true,
       "sources": [
-        "https://www.9life.com.vn/products/ministry-social-club-17-le-duan"
+        "https://www.9life.com.vn/products/ministry-social-club-17-le-duan",
+        "https://www.tatlerasia.com/dining/ministry-social-club-vn"
       ],
       "photoSources": [
         "https://product.hstatic.net/1000268128/product/469978084_506547849100102_2038223474569878909_n_599ab5383d4f467abee2991aefae5657.jpg"
@@ -25722,7 +25730,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Papi là club tại 123 Lê Lợi, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Papi là điểm đến về đêm ở trung tâm Sài Gòn, được thiết kế như một đêm gồm nhiều chương: quầy bar, khu giao lưu, sofa cho nhóm muốn ngồi lâu rồi sàn nhảy sôi động dần về khuya. Âm nhạc không theo khuôn cố định, kết hợp DJ thường trú với DJ khách mời quốc tế, mỗi đêm một chủ đề riêng. Quán có menu cocktail signature, khu vực bar đủ rộng để ghé ngẫu hứng và nhiều hạng bàn cho nhóm nhỏ đến nhóm lớn. Papi phục vụ cả khách nightlife địa phương lẫn du khách, và từng được vinh danh Nightlife Spot of the Year tại Flavors Awards.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -25743,7 +25751,9 @@
       "hidden": false,
       "partner": true,
       "sources": [
-        "https://www.9life.com.vn/products/papi-123-le-loi"
+        "https://www.9life.com.vn/products/papi-123-le-loi",
+        "https://vietcetera.com/vn/papi-hanh-trinh-kien-tao-lop-song-moi-cho-doi-song-nightlife-sai-gon",
+        "https://www.reformatt.com/saigon-nightlife-guide"
       ],
       "photoSources": [
         "https://cdn.hstatic.net/products/1000268128/gen-h-papi-club-saigon_64c699bb1ac74dc8a871d91731be5d19.jpg"
@@ -26985,7 +26995,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Sạc Station là club tại 6 Trần Hưng Đạo, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Sạc Station là beer club mang phong cách quán nhậu Việt hiện đại tại phường Phạm Ngũ Lão, Quận 1, gần khu phố Tây. Không gian kiểu công nghiệp với gam đỏ cam, biển neon và tranh vẽ vui nhộn, có chỗ ngồi trong nhà lẫn ngoài trời, hợp với nhóm bạn và đồng nghiệp tụ họp sau giờ làm. Mỗi tối có DJ chơi nhạc pop, hip-hop và Vinahouse để không khí thêm sôi động. Thực đơn thiên về món chia sẻ như sườn nướng, lẩu và đồ nhắm, đi kèm nhiều lựa chọn đồ uống như cocktail.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -27006,7 +27016,9 @@
       "hidden": false,
       "partner": true,
       "sources": [
-        "https://www.9life.com.vn/products/sac-station-6-tran-hung-dao"
+        "https://www.9life.com.vn/products/sac-station-6-tran-hung-dao",
+        "https://pinguide.city/places/sac-nhau-station/",
+        "https://www.bsa.com.vn/thiet-ke-nha-hang-sac-station"
       ],
       "photoSources": [
         "https://product.hstatic.net/1000268128/product/422123185_122153514680025045_6715845959387442822_n_54b1497289034829aed4dc2740273a24.jpg"
@@ -31616,11 +31628,12 @@
         "Sức chứa khoảng 250 khách (Foody)",
         "Có combo 2 giờ hát kèm trái cây, đồ ăn vặt"
       ],
-      "desc": "Sunny Royal là hệ thống karaoke có hai cơ sở trên phố Xã Đàn, quận Đống Đa, trong đó cơ sở I mở trước và có quy mô lớn hơn. Quán được Mytour xếp vào nhóm karaoke VIP ở Hà Nội. Khách đánh giá phòng đẹp, âm thanh tốt, giá nhỉnh hơn mặt bằng chung.",
+      "desc": "Sunny Royal Karaoke là hệ thống karaoke theo hướng cao cấp tại Hà Nội, cơ sở này thuộc quận Đống Đa. Quán có nội thất sang trọng với nhiều hạng phòng, từ phòng hiện đại đến phòng VIP cao cấp. Hệ thống đèn trang trí kết hợp gương và đèn LED tạo chiều sâu cho không gian, còn phòng được cách âm kỹ để hạn chế vang và tạp âm. Quán có menu đồ ăn, thức uống đa dạng và kho bài hát được cập nhật thường xuyên. Nhân viên được giới thiệu là phục vụ chu đáo.",
       "sources": [
         "https://www.foody.vn/ha-noi/sunny-royal-karaoke-xa-dan",
-        "https://www.foody.vn/ha-noi/sunny-royal-karaoke-ii-xa-dan",
-        "https://mytour.vn/en/blog/bai-viet/discover-the-top-7-vip-karaoke-venues-in-hanoi.html"
+        "https://mytour.vn/en/blog/bai-viet/discover-the-top-7-vip-karaoke-venues-in-hanoi.html",
+        "https://karaokesunny.com/",
+        "https://karaokesunny.com/he-thong-karaoke-sunny-royal-tai-ha-noi/"
       ],
       "images": [
         "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-anh-minh-hoa-karaoke-ha-noi.webp",
@@ -31828,7 +31841,7 @@
         "Mở đến 2 giờ sáng",
         "Giá liên hệ hotline"
       ],
-      "desc": "Karaoke KTV Trung Kính nằm tại 190 Trung Kính, phường Yên Hòa, quận Cầu Giấy. Quán mở cửa từ 11:00 đến 02:00. Giá phòng không công bố, khách cần gọi hotline để được báo giá.",
+      "desc": "Karaoke KTV Trung Kính nằm ở khu vực Yên Hòa, quận Cầu Giấy, Hà Nội. Theo thông tin giới thiệu, phòng hát khá rộng rãi, có điều hòa, màn hình TV lớn, nội thất bọc da và bàn phủ kính. Tường được trang trí họa tiết cổ điển, còn đèn LED có thể nhấp nháy theo nhịp nhạc để tạo không khí sôi động. Quán được giới thiệu là đầu tư hệ thống âm thanh cao cấp. Nhân viên được nhận xét là nhiệt tình, sẵn sàng tư vấn phòng phù hợp với số lượng khách. Không gian hợp với nhóm bạn đông người muốn hát thoải mái.",
       "sources": [
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay"
       ],
@@ -31946,7 +31959,7 @@
       "hours": "",
       "price": [],
       "features": [],
-      "desc": "Karaoke Monaco nằm tại 235 Lê Đức Thọ, phường Mỹ Đình, quận Nam Từ Liêm. Đây là địa điểm karaoke ở khu vực Mỹ Đình, có trang giới thiệu riêng của quán.",
+      "desc": "Karaoke Monaco Mỹ Đình thuộc khu vực Mỹ Đình, quận Nam Từ Liêm, Hà Nội, với thiết kế hiện đại pha chút sang trọng. Theo giới thiệu của quán, mỗi phòng có hệ thống âm thanh, ánh sáng và ghế ngồi thoải mái. Quán có cả phòng lớn cho nhóm đông lẫn phòng riêng ánh sáng ấm cúng hợp với các cặp đôi. Điểm tiện lợi là nhà hàng ngay tầng hầm, khách có thể dùng bữa trước, trong hoặc sau khi hát, thực đơn gồm món Việt và món quốc tế; quán cũng nhận đặt tiệc. Phù hợp sinh nhật, liên hoan công ty, gắn kết đội nhóm hoặc tụ họp bạn bè cuối tuần.",
       "sources": [
         "https://sites.google.com/view/karaoke-monaco-my-dinh/home/",
         "https://karaokemonaco.blogspot.com/2025/06/discover-best-karaoke-my-inh-spots-for.html",
@@ -32093,10 +32106,11 @@
       "features": [
         "Mở đến 2 giờ sáng"
       ],
-      "desc": "Karaoke Babylon nằm tại 114 Trung Hòa, phường Trung Hòa, quận Cầu Giấy. Quán mở cửa từ 11:00 đến 02:00. Giá tham khảo khoảng 100.000–200.000 đồng/giờ.",
+      "desc": "Babylon là quán karaoke nằm ở phường Trung Hòa, quận Cầu Giấy, Hà Nội, được nhắc đến như một điểm hẹn quen thuộc của giới trẻ. Không gian quán theo phong cách hiện đại, trẻ trung, có các phòng từ phòng nhỏ ấm cúng cho nhóm bạn thân đến phòng VIP rộng rãi, sang trọng. Mỗi phòng có chủ đề trang trí riêng, có phòng thiên về nét cổ điển với tông vàng ánh kim, có phòng theo hướng hiện đại với ghế sofa da. Hệ thống âm thanh được đầu tư kỹ, phòng được cách âm để hạn chế tạp âm bên ngoài và có điều hòa giữ không khí dễ chịu. Nhân viên được mô tả là phục vụ tận tâm.",
       "sources": [
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay",
-        "https://www.9life.com.vn/products/karaoke-babylon-114-trung-hoa"
+        "https://www.9life.com.vn/products/karaoke-babylon-114-trung-hoa",
+        "https://giaitrikaraokehanoi.vn/karaoke-babylon-114-trung-hoa/"
       ],
       "images": [
         "/img/ktv/karaoke-babylon/karaoke-babylon-khong-gian-karaoke-ha-noi-topchill.webp",
