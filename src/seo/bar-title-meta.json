@@ -2,12 +2,12 @@
   "_ghiChu": "Title/meta viết tay cho trang quán, theo slug (bar/<slug>/). title thay <title> và og:title; desc thay meta description và og:description. Không đổi H1, slug, tên quán trong JSON-LD. afterDesc: đoạn thêm ngay sau đoạn mô tả đầu tiên của mục 'Giới thiệu'. descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên chính trang đó, data.json giữ nguyên. Nguồn: spec title/meta + GEO TopChill 10/12/2026.",
   "aplus-hanoi": {
     "title": "APLUS Club Hà Nội (Ba Đình): giá, menu, đặt bàn giảm 5%",
-    "desc": "APLUS Club (APLUS HANOI), club EDM ở Ba Đình, Hà Nội. Mở 21:00 – 03:00. 300k–1000k/người. Đặt qua TopChill giảm 5%, giờ vàng giảm thêm 5%.",
+    "desc": "APLUS Club (APLUS HANOI), club EDM ở Ba Đình, Hà Nội. 300k–1000k/người. Đặt qua TopChill giảm 5%, giờ vàng giảm thêm 5%.",
     "descReplace": [
       "APLUS HANOI (APLUS CLUB) là",
       "APLUS HANOI, còn gọi là APLUS Club, là"
     ],
-    "afterDesc": "Club mở cửa 21:00 – 03:00, mức chi tham khảo 300.000đ–1.000.000đ mỗi người cho 2–3 đồ uống. Chỉ nhận khách 18+, nhớ mang CCCD."
+    "afterDesc": "Mức chi tham khảo 300.000đ–1.000.000đ mỗi người cho 2–3 đồ uống. Chỉ nhận khách 18+, nhớ mang CCCD."
   },
   "dram-bar": {
     "title": "Dram Bar Thảo Điền: cocktail speakeasy, giá, đặt bàn",
@@ -31,8 +31,8 @@
   },
   "drinking-va-healing": {
     "title": "Drinking & Healing Quận 1: cocktail speakeasy, giá, đặt bàn",
-    "desc": "Drinking & Healing, cocktail bar phong cách speakeasy ở Quận 1, Sài Gòn. Mở 18:00 – 01:00. 300k–1000k/người. Gọi 0838 000 222 giữ bàn.",
-    "afterDesc": "Quán mở 18:00 – 01:00, mức chi tham khảo 300.000đ–1.000.000đ mỗi người. Quán nhỏ, đi tối cuối tuần nên gọi 0838 000 222 để giữ bàn trước."
+    "desc": "Drinking & Healing, cocktail bar phong cách speakeasy ở Quận 1, Sài Gòn. 300k–1000k/người. Gọi 0838 000 222 giữ bàn.",
+    "afterDesc": "Mức chi tham khảo 300.000đ–1.000.000đ mỗi người. Quán nhỏ, đi tối cuối tuần nên gọi 0838 000 222 để giữ bàn trước."
   },
   "the-view-rooftop-bar": {
     "title": "The View Rooftop Bar Quận 1 (P. Phạm Ngũ Lão): giá, đặt bàn",
@@ -41,8 +41,8 @@
   },
   "brown-eyes-bar": {
     "title": "Brown Eyes Bar Huế (phố Tây): giá, giờ mở cửa, đặt bàn",
-    "desc": "Brown Eyes Bar, quán bar lâu năm ở Thuận Hóa (khu phố Tây), Huế. Mở 17:00 – 03:00. 500k–800k/người. Gọi 0838 000 222 giữ bàn.",
-    "afterDesc": "Quán mở 17:00 – 03:00, mức chi tham khảo 500.000đ–800.000đ mỗi người. Gọi 0838 000 222 để giữ bàn, nhất là tối cuối tuần."
+    "desc": "Brown Eyes Bar, quán bar lâu năm ở Thuận Hóa (khu phố Tây), Huế. 500k–800k/người. Gọi 0838 000 222 giữ bàn.",
+    "afterDesc": "Mức chi tham khảo 500.000đ–800.000đ mỗi người. Gọi 0838 000 222 để giữ bàn, nhất là tối cuối tuần."
   },
   "sixteen-saloon-ha-long": {
     "title": "Sixteen Saloon Hạ Long (Hồng Hải): giá, menu, đặt bàn giảm 5%",
