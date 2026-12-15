@@ -8,7 +8,7 @@ cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong
 coverAlt: "Quầy cocktail bar ở phố cổ Hà Nội về đêm"
 tags: [Hà Nội, Cocktail bar, Phố cổ]
 city: hn
-bars: [ne-cocktail-bar, workshop14, the-black-sheep, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, bee-znees, the-alchemist-cocktail-bar, angelina-sofitel-legend-metropole]
+bars: [ne-cocktail-bar, workshop14, the-black-sheep, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, bee-znees, the-alchemist-cocktail-bar, angelina-sofitel-legend-metropole, turtle-lake-brewing-company]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Cocktail bar Hà Nội tập trung ở phố cổ Hoàn Kiếm, thêm một điểm nhỏ yên tĩnh ở Tây Hồ. Muốn thử cocktail vị Việt thì đến Nê Cocktail Bar (có cocktail Phở); muốn quán có xếp hạng quốc tế thì có Workshop14, hạng 83 danh sách mở rộng Asia's 50 Best Bars 2025; muốn được pha theo khẩu vị riêng thì có Gallery Bespoke. Mức chi tham khảo khoảng 300.000đ–400.000đ mỗi người trở lên cho 2 ly, gọi 0838 000 222 để giữ chỗ, không cần cọc.
@@ -120,6 +120,8 @@ Nhiều quán cocktail ở Hà Nội ít chỗ. Gọi 0838 000 222 hoặc để 
 3. **Nói khẩu vị với bartender** (chua, ngọt, đắng, mạnh, nhẹ) để được pha ly hợp ý.
 4. **Thử món vị Việt** như cocktail Phở ở Nê, hoặc cocktail thảo mộc ở The Alchemist.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
+
+Ghé Workshop14 ở Tây Hồ mà muốn đổi sang bia thủ công, cùng phường Quảng An có [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/), xưởng bia tự nấu với IPA, pale ale, stout, có bàn shuffleboard cho nhóm đông. Tối muốn quẩy thì xem [club Hà Nội](/blog/club-ha-noi/), muốn so thêm quán thì xem [top bar Hà Nội](/blog/top-bar-ha-noi/).
 
 Chưa quen gọi cocktail? Đọc [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/). Thích quán ẩn mình, xem [speakeasy Việt Nam](/blog/speakeasy-viet-nam/); muốn nghe nhạc sống, xem [jazz bar](/blog/jazz-bar/).
 

@@ -3,12 +3,12 @@ title: "Club Sài Gòn: 9 club, lounge quẩy đêm Quận 1 nên đi"
 description: "Club Sài Gòn nào đáng đi? 9 club, lounge Quận 1, Quận 3: Canalis, Khu 13, CINÉ, D-Rave, Weeknd… kèm địa chỉ, giờ mở cửa, thể loại nhạc, đặt bàn không cọc."
 keyword: "club sài gòn"
 date: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 cover: /img/bars/sg/220-cine-saigon/cine-saigon-club-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "Club Sài Gòn với sân khấu ánh sáng và đám đông trên sàn nhảy"
 tags: [Sài Gòn, Club, Quận 1]
 city: sg
-bars: [canalis-club, khu-13-sai-gon, cine-saigon, d-rave-club-sgn, weeknd-sgn, fetti-social-club, district-k, frolic-bar, apocalypse-now]
+bars: [canalis-club, khu-13-sai-gon, cine-saigon, d-rave-club-sgn, weeknd-sgn, fetti-social-club, district-k, frolic-bar, apocalypse-now, empire-club, volar-club, papi, sac-station, b40]
 author: "Ban biên tập TopChill"
 ---
 **Club Sài Gòn** tập trung gần như hết ở Quận 1, quanh Hàm Nghi, Phạm Ngũ Lão, Cống Quỳnh, Thủ Khoa Huân và Nguyễn Công Trứ, cộng thêm vài club lớn ở Quận 3. Mỗi club một gu nhạc: Vinahouse, EDM, techno underground, hip-hop và R&B. Bài này gom 9 club, lounge theo gu nhạc, kèm địa chỉ, giờ mở cửa và mức chi tham khảo để bạn chọn nhanh.
@@ -100,6 +100,40 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 - Mức chi tham khảo: từ 550.000đ/người
 
+## Thêm vài club Quận 1 có sân khấu, show diễn
+
+### Empire Club
+
+[Empire Club](/bar/empire-club/) ở phường Bến Thành, Quận 1, hợp nhóm thích quẩy cùng đám đông. Sân khấu lớn, đèn LED đổi màu, có DJ và dàn dancer, nhạc EDM, hip-hop, house xen remix. Muốn nhìn toàn cảnh sân khấu thì hỏi khu VIP trên cao, còn thích sát sàn thì lấy bàn đứng gần DJ.
+
+![Không gian Empire Club, club phường Bến Thành, Quận 1](/img/bars/sg/270-empire-club/empire-club-club-sai-gon-khong-gian-01-topchill.webp)
+
+### VOLAR CLUB
+
+[VOLAR CLUB](/bar/volar-club/) cũng ở phường Bến Thành, dễ nhận ra nhờ tông đỏ đô và trần vòm treo hàng trăm ống đèn. Sân khấu đặt giữa sàn, đêm có ca sĩ và DJ diễn giữa vòng khách. Lịch nghệ sĩ đổi theo đêm, nên hỏi trước khi giữ bàn.
+
+![Không gian VOLAR CLUB, club tông đỏ ở Quận 1, Sài Gòn](/img/bars/sg/375-volar-club/volar-club-club-sai-gon-khong-gian-01-topchill.webp)
+
+### Papi
+
+[Papi](/bar/papi/) ở phường Bến Thành, đi kiểu "một đêm nhiều chặng": ngồi quầy bar, qua sofa, khuya thì xuống sàn nhảy. DJ thường trú chơi xen DJ khách mời quốc tế, mỗi đêm một chủ đề. Papi từng nhận giải Nightlife Spot of the Year tại Flavors Awards.
+
+## Beer club kiểu quán nhậu Việt ở Quận 1
+
+Không muốn vào club đèn tối thì hai chỗ này vừa ăn vừa nghe DJ, hợp nhóm bạn, đồng nghiệp sau giờ làm.
+
+### Sạc Station
+
+[Sạc Station](/bar/sac-station/) ở phường Phạm Ngũ Lão, gần khu phố Tây. Không gian công nghiệp gam đỏ cam, có chỗ trong nhà và ngoài trời. Tối có DJ chơi pop, hip-hop, Vinahouse; đồ ăn thiên về món chia sẻ như sườn nướng, lẩu.
+
+![Không gian Sạc Station, beer club phường Phạm Ngũ Lão, Quận 1](/img/bars/sg/343-sac-station/sac-station-club-sai-gon-khong-gian-01-topchill.webp)
+
+### B40
+
+[B40](/bar/b40/) cũng ở phường Phạm Ngũ Lão, làm theo kiểu chợ đêm trong nhà với biển LED đỏ lớn. DJ chơi EDM, house, hip-hop vừa đủ to để còn nói chuyện, xen trò lô tô, bầu cua. Món Việt, hải sản, có thể hỏi phòng riêng cho nhóm đông.
+
+Giờ mở cửa và mức chi của 5 quán này chưa có số xác nhận, gọi 0838 000 222 để tổng đài báo lại trước khi đi.
+
 ## So sánh nhanh club Sài Gòn
 
 | Club | Nhạc chính | Địa chỉ | Mức chi tham khảo |
@@ -128,7 +162,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 4. **Mang CCCD,** club có thể kiểm tra giấy tờ ở cửa. Nam nên mặc áo có cổ, giày kín.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.
 
-Muốn ngồi rooftop trước khi vào club? Xem [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/). Chưa biết gọi gì, xem [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
+Muốn ngồi rooftop trước khi vào club? Xem [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/). Chưa biết gọi gì, xem [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/). Muốn mở màn nhẹ trước khi vào club thì ghé [cocktail bar Sài Gòn](/blog/cocktail-bar-sai-gon/); đi nhóm cần bàn VIP thì xem [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/).
 
 ## Câu hỏi thường gặp
 
