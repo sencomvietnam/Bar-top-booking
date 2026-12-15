@@ -11,7 +11,7 @@ city: ct
 bars: [inu-beer-club-va-lounge, golf-club, 777-club, xk-club, knight-beer-club, mode-dj-lounge, iris-sky-bar, hiraeth-cocktail-bar-va-kitchen, deja-vu-cocktail-va-wine-bar, legi-cocktails-va-dining, tiem-bia-nha-an]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Bar Cần Thơ gần như đều ở quận Ninh Kiều: club và beer club lớn tập trung ở phường Cái Khế, sky bar và lounge DJ ở phường Xuân Khánh, quán cocktail yên tĩnh nằm quanh hồ Xáng Thổi và quận Bình Thủy. Muốn quẩy có 777 Club, XK Club, INU Beer Club; muốn ngắm thành phố từ trên cao có Iris Sky Bar; muốn ngồi nói chuyện có Hiraeth, Déjà Vu. Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên, gọi 0838 000 222 để giữ bàn, không cần cọc.
+> **Trả lời nhanh:** Bar Cần Thơ gần như đều ở quận Ninh Kiều: club và beer club lớn tập trung ở phường Cái Khế, sky bar và lounge DJ ở phường Xuân Khánh, quán cocktail yên tĩnh nằm quanh hồ Xáng Thổi và quận Bình Thủy. Muốn quẩy có 777 Club, Golf Club, INU Beer Club; muốn ngắm thành phố từ trên cao có Iris Sky Bar; muốn ngồi nói chuyện có Hiraeth, Déjà Vu. Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên, gọi 0838 000 222 để giữ bàn, không cần cọc.
 
 **Bar Cần Thơ** tập trung gần như hết ở quận Ninh Kiều, quanh các trục Trần Văn Khéo, Lê Lợi, Trần Phú và đường 30 Tháng 4, gần bến Ninh Kiều. Thành phố miền Tây có nhiều beer club và club lớn với DJ, ca sĩ khách mời, bên cạnh vài sky bar và quán cocktail yên tĩnh cho buổi tối nhẹ nhàng. Bài này gom 11 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
 
