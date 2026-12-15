@@ -3,7 +3,7 @@ title: "Club Hà Nội: 6 club, lounge quẩy đêm Yên Phụ, phố cổ"
 description: "Club Hà Nội nào đáng đi? APLUS, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos kèm địa chỉ Yên Phụ, phố cổ, gu nhạc, giờ mở cửa, đặt bàn không cọc."
 keyword: "club hà nội"
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-15
 cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Club Hà Nội với sân khấu ánh sáng và đám đông trên sàn nhảy"
 tags: [Hà Nội, Club, Yên Phụ]
@@ -11,6 +11,8 @@ city: hn
 bars: [aplus-hanoi, 1900-le-theatre, hero-club, track-42, maxx-bar-va-lounge, cosmos-club]
 author: "Ban biên tập TopChill"
 ---
+> **Trả lời nhanh:** Club Hà Nội tập trung ở hai khu: ven hồ Trúc Bạch (Ba Đình) có APLUS HANOI, Hero Club, Track 42 nằm sát nhau, còn trung tâm và phố cổ Hoàn Kiếm có 1900 Le Théâtre, Cosmos Club, Maxx Bar & Lounge. APLUS HANOI mở 21:00–03:00, Cosmos Club 21:00–04:00, giờ có thể đổi theo ngày. Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên cho 2–3 đồ uống, bàn VIP cao hơn; gọi 0838 000 222 để giữ bàn, không cần cọc.
+
 **Club Hà Nội** tập trung ở hai khu: phố **Yên Phụ (Ba Đình)** ven hồ Trúc Bạch, nơi có nhiều club lớn nằm sát nhau, và **phố cổ Hoàn Kiếm** quanh Tạ Hiện, Tràng Tiền, Ngô Văn Sở. Gu nhạc đa dạng: EDM, trance, techno ở super club, deep house và hip-hop ở club cá tính, house và tech house ở club mái vòm LED. Bài này gom 6 club, lounge được đặt nhiều nhất, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
 
 ## Club Hà Nội tập trung ở đâu?
@@ -26,7 +28,7 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 
 [APLUS HANOI](/bar/aplus-hanoi/) (APLUS CLUB) là super club ở 78 Yên Phụ, Ba Đình, chuyên nhạc điện tử với không gian quy mô lớn. Âm nhạc xoay quanh big-room EDM, trance dồn dập và techno nặng bass, thường có đêm diễn của DJ. Hợp nhóm bạn muốn quẩy hết mình trên sàn nhảy đông người.
 
-- Giờ mở cửa: 19:00 – 04:00
+- Giờ mở cửa: 21:00 – 03:00
 - Nhạc: EDM, trance, techno
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -113,7 +115,7 @@ Chủ yếu ở phố Yên Phụ (Ba Đình), nơi có APLUS, Hero Club, Track 4
 
 ### Club nào ở Hà Nội mở khuya?
 
-APLUS HANOI mở từ 19:00 đến 04:00 và Cosmos Club mở từ 21:00 đến 04:00. Giờ có thể đổi theo ngày, gọi tổng đài để xác nhận.
+APLUS HANOI mở từ 21:00 đến 03:00 và Cosmos Club mở từ 21:00 đến 04:00. Giờ có thể đổi theo ngày, gọi tổng đài để xác nhận.
 
 ### Đi club ở Hà Nội hết bao nhiêu tiền?
 

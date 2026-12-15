@@ -1,17 +1,19 @@
 ---
 title: "Speakeasy Việt Nam: 14 bar ẩn mình Hà Nội, Sài Gòn nên thử"
 seoTitle: "Speakeasy là gì? 14 speakeasy bar ẩn mình ở Hà Nội, Sài Gòn"
-description: "Speakeasy là bar ẩn mình sau kệ sách, bốt điện thoại hay cửa hàng sô-cô-la. 14 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc kèm khu vực, mức chi tham khảo."
+description: "Speakeasy là bar giấu lối vào sau kệ sách, bốt điện thoại, xe bánh mì. 14 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc, mức chi từ 300k/người, giữ chỗ không cọc."
 keyword: "speakeasy"
 date: 2026-11-19
-updated: 2026-12-10
+updated: 2026-12-15
 cover: /img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Quán bar speakeasy ánh đèn mờ, ẩn mình trong thành phố"
 tags: [Speakeasy, Cocktail bar, Hà Nội, Sài Gòn]
 bars: [bee-znees, the-haflington, the-alchemist-cocktail-bar, polite-va-co, the-rabbit-hole, snuffbox-speakeasy, madam-kew, drinking-va-healing, dram-bar, united-bar-danang, the-craftsman-cocktail-bar, hybrid-nha-trang, bittersweet-va-co, the-balcony-speakeasy-bar]
 author: "Ban biên tập TopChill"
 ---
-**Speakeasy** là kiểu quán bar ẩn mình, lối vào giấu sau một kệ sách, một bốt điện thoại hay một cửa hàng nhỏ, bên trong ánh đèn mờ và cocktail pha chế kỹ. Tên gọi bắt nguồn từ các quán rượu lén lút ở Mỹ thời cấm rượu thập niên 1920. Ở Việt Nam, speakeasy nhiều nhất ở phố cổ Hà Nội và Quận 1 Sài Gòn, rải rác ở Đà Nẵng, Nha Trang, Phú Quốc, Đà Lạt. Bài này gom 14 quán kèm địa chỉ và mức chi tham khảo.
+> **Trả lời nhanh:** Speakeasy là quán bar giấu lối vào, sau kệ sách, bốt điện thoại hay một cửa hàng nhỏ; bên trong đèn mờ, nhạc nhẹ và cocktail là trọng tâm. Ở Hà Nội có Bee'Znees, The Haflington, The Alchemist trong phố cổ Hoàn Kiếm; ở Sài Gòn có The Rabbit Hole, Madam Kew, Drinking & Healing ở Quận 1 và Dram Bar ở Thảo Điền. Mức chi tham khảo từ khoảng 300.000đ mỗi người; quán thường nhỏ nên gọi 0838 000 222 giữ chỗ trước, không cần cọc.
+
+**Speakeasy** là cách gọi các quán bar ẩn mình. Tên gọi bắt nguồn từ các quán rượu lén lút ở Mỹ thời cấm rượu thập niên 1920. Ở Việt Nam, speakeasy nhiều nhất ở phố cổ Hà Nội và Quận 1 Sài Gòn, rải rác ở Đà Nẵng, Nha Trang, Phú Quốc, Đà Lạt. Bài này gom 14 quán kèm địa chỉ và mức chi tham khảo.
 
 ## Speakeasy khác cocktail bar thường thế nào?
 

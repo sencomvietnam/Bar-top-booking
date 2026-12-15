@@ -19,7 +19,7 @@ export const CITY_SEO = {
   },
   sg: {
     description: 'Bar Sài Gòn: rooftop Quận 1, club Bùi Viện, speakeasy, garden bar Thảo Điền. Xem địa chỉ, giá tham khảo và đặt bàn không cần cọc qua TopChill.',
-    intro: 'Sài Gòn có nhiều bar bậc nhất cả nước, từ rooftop nhìn sông Sài Gòn, speakeasy giấu trong hẻm đến club phố Tây mở khuya.',
+    intro: 'Bar Sài Gòn tập trung ở Quận 1: khoảng 3/4 số quán TopChill tổng hợp nằm ở đây, từ rooftop nhìn sông Sài Gòn, lounge khách sạn đến club phố Tây mở khuya. Quận 3, Bình Thạnh và Thảo Điền có thêm rooftop, lounge, whisky bar và cocktail bar yên hơn. Phần lớn là club và lounge; quán nào đã công bố giá thì mức chi tham khảo khoảng 300.000đ–1.350.000đ mỗi người.',
     areas: [
       ['Quận 1 – Nguyễn Huệ, Lê Lợi', 'Trung tâm của rooftop và lounge cao cấp. Dress code smart casual, không dép lê. Giá cao hơn mặt bằng chung nhưng view đẹp nhất thành phố.'],
       ['Bùi Viện – phố Tây', 'Club và pub nối nhau, nhạc EDM, Vinahouse, mở tới sáng. Hợp nhóm đông muốn quẩy.'],
