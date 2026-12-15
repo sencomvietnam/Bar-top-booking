@@ -71,7 +71,9 @@ const LM_SIG = new Map(), LM_VKEY = new Map(), LM_HASH = new Map(), LM_INFO = pr
 const h12 = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12);
 const LM_SKIP = ['imageSeo', 'hue', 'pin', 'sources', 'photoSources', 'source9lifeId', 'verify', 'wardFrom', 'segRank'];
 const lmSig = (kind, v, extra) => h12(JSON.stringify([LASTMOD_REV, kind, CFG.hotline, PROMO, Object.fromEntries(Object.entries(v).filter(([k]) => !LM_SKIP.includes(k))), extra || null]));
-const lmStrip = html => html.replace(/<link rel="(?:preload|preconnect|dns-prefetch|stylesheet)"[^>]*>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<noscript>\s*<\/noscript>/g, '').replace(/\s+/g, ' ');
+// srcset/sizes trên <img> và 2 lệnh gỡ chúng trong HEAD_SCRIPT chỉ là thuộc tính tải ảnh: bỏ khỏi chữ ký để thêm/sửa srcset không đổi lastmod (và không gửi IndexNow) cả loạt trang.
+const LM_SRCSET_JS = "el.removeAttribute('srcset');el.removeAttribute('sizes');";
+const lmStrip = html => html.replace(/<img\b[^>]*>/g, t => t.replace(/\s(?:srcset|sizes)="[^"]*"/g, '')).split(LM_SRCSET_JS).join('').replace(/<link rel="(?:preload|preconnect|dns-prefetch|stylesheet)"[^>]*>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<noscript>\s*<\/noscript>/g, '').replace(/\s+/g, ' ');
 function lmNote(p, html) {
   const sig = LM_SIG.get(p);
   LM_HASH.set(p, sig || h12(lmStrip(html).split(`?v=${STAMP}`).join('?v=').split(fmtDate(TODAY)).join('').split(fmtDate(TODAY_VN)).join('').split(TODAY).join('').split(TODAY_VN).join('')));
@@ -212,10 +214,10 @@ function imgDim(u) {
 const dimAttr = u => { const d = imgDim(u); return d ? ` width="${d[0]}" height="${d[1]}"` : ''; };
 /* Ảnh dạng ImageObject cho JSON-LD trang quán: đủ contentUrl, caption, width, height. */
 const ldImage = (src, m) => { const d = imgDim(src); return { '@type': 'ImageObject', contentUrl: absImg(src), name: m.title, caption: m.caption, ...(d ? { width: d[0], height: d[1] } : {}), ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) }; };
-/* Chú thích hiện dưới mỗi ảnh (figcaption, chữ nhỏ đè lên đáy ảnh, không đổi kích thước ô). Ảnh đầu tải ngay, các ảnh sau lazy. */
-function galleryHtml(list, metaOf, name, bare = false) {
+/* Chú thích hiện dưới mỗi ảnh (figcaption, chữ nhỏ đè lên đáy ảnh, không đổi kích thước ô). Ảnh đầu tải ngay, các ảnh sau lazy (lead: false thì ảnh đầu cũng lazy, dùng khi trang đã có ảnh LCP riêng như trang karaoke). */
+function galleryHtml(list, metaOf, name, bare = false, { set = 'bar', lead = true } = {}) {
   if (!list || !list.length) return '';
-  const items = list.map((u, i) => { const m = metaOf(i), cap = m.caption || m.alt, ss = i ? null : imgSet(galSrc(u), 'bar'); return `<a class="gal-it"${i === 4 && list.length > 5 ? ` data-more="+${list.length - 5}"` : ''} href="${esc(galSrc(u))}"><figure class="gal-fig"><img src="${esc(galSrc(u))}"${ss ? ` srcset="${esc(ss.srcset)}" sizes="${ss.sizes}"` : ''} alt="${esc(m.alt)}" title="${esc(m.title || m.alt)}"${dimAttr(u)} ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"><figcaption class="gal-cap">${esc(cap)}</figcaption></figure></a>`; }).join('');
+  const items = list.map((u, i) => { const m = metaOf(i), cap = m.caption || m.alt, ss = i ? null : imgSet(galSrc(u), set); return `<a class="gal-it"${i === 4 && list.length > 5 ? ` data-more="+${list.length - 5}"` : ''} href="${esc(galSrc(u))}"><figure class="gal-fig"><img src="${esc(galSrc(u))}"${ss ? ` srcset="${esc(ss.srcset)}" sizes="${ss.sizes}"` : ''} alt="${esc(m.alt)}" title="${esc(m.title || m.alt)}"${dimAttr(u)} ${i || !lead ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"><figcaption class="gal-cap">${esc(cap)}</figcaption></figure></a>`; }).join('');
   const inner = `<div class="gal${list.length === 1 ? ' one' : ''}" data-gal aria-label="Ảnh ${esc(name)}">${items}</div>${list.length > 1 ? `<p class="gal-hint">📷 ${list.length} ảnh · vuốt để xem, chạm để phóng to</p>` : ''}`;
   return (bare ? `<div class="gal-sec">${inner}</div>` : `<section class="gal-sec"><div class="wrap">${inner}</div></section>`) + GAL_JS;
 }
@@ -332,6 +334,9 @@ const IMGSET = {
   card: { widths: [400, 800], crop: [16, 9], sizes: '(max-width:720px) 100vw, (max-width:900px) 50vw, 360px' },
   fs: { widths: [400, 800], crop: [16, 10], sizes: '(max-width:720px) 228px, 290px' }, // điện thoại ~255px: lấy chung bản 400 với danh sách
   list: { widths: [400, 800], sizes: '(max-width:720px) 228px, 400px' },
+  // ảnh chính trang karaoke .kv-dt .kv-img.big: dưới 860px rộng hết màn hình, từ 860px là cột 1.1fr của .kv-head (~560px).
+  // Ảnh đầu gallery dùng chung bộ này nên trình duyệt lấy lại đúng tệp đã tải.
+  ktv: { widths: [480, 800, 1200], sizes: '(max-width:859px) 100vw, (max-width:1120px) 52vw, 560px' },
 };
 const LOCAL_W = [400, 800];
 const THUMBS = new Map(); // tệp ảnh nhỏ (tương đối OUT) -> { src: tệp gốc (tương đối content/), w, h, crop: [left, top, width, height] | null }
@@ -358,7 +363,7 @@ function imgSet(u, kind, maxW = 1400) {
   for (const w0 of LOCAL_W) {
     const w = Math.min(w0, cw);
     if (!crop && w >= W) continue;
-    const t = rel.replace(/\.webp$/i, `-${crop ? 'c' : 'w'}${w}.webp`);
+    const t = rel.replace(/\.webp$/i, crop ? `-c${S.crop[0]}x${S.crop[1]}w${w}.webp` : `-w${w}.webp`); // mỗi tỉ lệ cắt một tên riêng (card 16:9 → -c16x9w400, fs 16:10 → -c16x10w400)
     THUMBS.set(t, { src: rel, w, h: Math.round(w * ch / cw), crop });
     cand.set(w, pre + t);
   }
@@ -999,10 +1004,10 @@ const ktvAddr = k => HIDE_ADDR ? [k.ward, k.area].filter(Boolean).join(', ') : (
 const ktvPrice = k => k.price && k.price.length === 2 ? `${k.price[0]}k–${k.price[1]}k/giờ` : 'Gọi để lấy bàn ngay';
 const MEMBER_BN = () => `<a class="mbn" href="${href('thanh-vien/')}"><span>🎁</span><span class="mbn-t"><b>Thành viên<i class="mbn-x"> TopChill</i></b> · ưu đãi mỗi tháng<i class="mbn-x">, giảm đến 10% bill</i></span><span class="mbn-go">Đăng ký ›</span></a>`;
 const imageSeo = (entity, i, fallback) => (entity.imageSeo || [])[i] || { src: (entity.images || [])[i], alt: fallback, title: fallback, caption: fallback };
-const ktvPh = (k, w = 640) => {
+const ktvPh = (k, w = 640, opt = {}) => {
   if (!k.images || !k.images.length) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span>${k.segment ? `<i>${esc(k.segment)}</i>` : ''}</div>`;
   const meta = imageSeo(k, 0, `${k.name} – karaoke ${k.area}, Hà Nội`);
-  return img(k.images, w, meta.alt, { ratio: [16, 10], title: meta.title });
+  return img(k.images, w, meta.alt, { ratio: [16, 10], title: meta.title, ...opt });
 };
 function ktvCard(k, i) {
   return `<article class="kv-card" data-seg="${esc(k.segment)}" data-area="${esc(k.area)}">
@@ -1056,7 +1061,7 @@ function ktvPage(k) {
   const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', name: k.name, url: url(k.path), image: ldImages, address: { '@type': 'PostalAddress', streetAddress: (HIDE_ADDR ? k.ward : k.addr) || undefined, addressLocality: k.area, addressRegion: 'Hà Nội', addressCountry: 'VN' }, ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }];
   const body = `
 <div class="kv-hero kv-dt"><div class="wrap">${crumbsHtml(crumbs)}
-  <div class="kv-head"><div class="kv-img big">${ktvPh(k, 1200)}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a>${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}
+  <div class="kv-head"><div class="kv-img big">${ktvPh(k, 1200, { eager: true, set: 'ktv' })}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a>${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}
     <div class="kv-ov"><span class="kv-eb">🎤 Karaoke · ${esc(k.area)}</span><h1>${esc(k.name)}</h1><p class="kv-ad">📍 ${esc(ktvAddr(k))}, Hà Nội · ${HIDE_ADDR ? `<a href="${ZALO_URL}" target="_blank" rel="noopener">Nhắn lấy địa chỉ</a>` : `<a href="${maps}" target="_blank" rel="noopener">Chỉ đường</a>`}</p></div></div>
   <div class="kv-side">
   <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi')}</b></div>${k.segment ? `<div><small>Phân khúc</small><b>${esc(k.segment)}</b></div>` : ''}</div>
@@ -1065,7 +1070,7 @@ function ktvPage(k) {
   <p class="kv-free">Không cần cọc · tổng đài xác nhận phòng trong vài phút</p>${MEMBER_BN()}</div></div>
 </div></div>
 <script>(function(){var a=document.querySelector('.kv-back');if(!a)return;a.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(x){}})})();</script>
-${k.images && k.images.length > 1 ? galleryHtml(k.images, i => imageSeo(k, i, `${k.name} – ảnh ${i + 1}`), k.name) : ''}
+${k.images && k.images.length > 1 ? galleryHtml(k.images, i => imageSeo(k, i, `${k.name} – ảnh ${i + 1}`), k.name, false, { set: 'ktv', lead: false }) : ''}
 <section class="sec"><div class="wrap narrow prose">
   <h2>Giới thiệu ${esc(k.name)}</h2>${k.desc ? `<p>${esc(k.desc)}</p>` : ''}
   ${k.stockImage ? `<p class="kv-note">${esc(k.stockImage.notice)} · <a href="${esc(k.stockImage.source)}" target="_blank" rel="nofollow noopener">${esc(k.stockImage.credit)}</a></p>` : ''}
