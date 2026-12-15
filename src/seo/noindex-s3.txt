@@ -184,3 +184,12 @@ rooftop-bar-hai-phong/  # 2 quán
 bar-hong-gai/  # 3 quán, nằm trong bar-ha-long
 karaoke/ising-karaoke-tran-duy-hung/  # 14/12: 9life ghi đổi tên rồi dừng hoạt động, chờ xác minh
 karaoke/karaoke-nang-tien-ca/  # 14/12: 9life ghi đổi địa chỉ, chờ xác minh
+
+# Tạm bỏ lập chỉ mục 15/12/2026 (Chánh VP chốt). Không xoá trang. Mở lại khi xác minh được: xoá dòng rồi build lại.
+bar/t-va-v-lounge/  # T&V Lounge, Đà Nẵng — có đánh giá chưa kiểm chứng, chờ xác minh
+bar/qui-cuisine-mixology/  # Qui Cuisine Mixology, Sài Gòn — nghi đã đóng
+bar/maiden-cocktail-bar/  # Maiden Cocktail Bar, Sài Gòn — nghi đã đóng
+bar/twinkle-japanese-bar-va-lounge/  # Twinkle Japanese Bar & Lounge, Hà Nội — nghi đã đóng
+bar/xu-restaurant-va-lounge/  # XU Restaurant & Lounge, Sài Gòn — tạm đóng cải tạo từ 03/10/2026
+bar/aura-bar/  # Aura Bar, Sài Gòn — chưa xác minh quán có thật
+bar/den-haag-bar/  # Den Haag Bar, Sài Gòn — chưa xác minh quán có thật
