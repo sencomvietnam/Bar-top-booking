@@ -3,12 +3,12 @@ title: "Cocktail bar Sài Gòn: 9 quán cocktail ngon Quận 1"
 description: "Cocktail bar Sài Gòn nào ngon? STIR, The Enigma Mansion, Dot Bar, Madam Kew, Snuffbox, Firkin… 9 quán Quận 1, Thảo Điền kèm địa chỉ, mức chi tham khảo."
 keyword: "cocktail bar sài gòn"
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 cover: /img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Cocktail bar Sài Gòn với quầy bar và ánh đèn ấm"
 tags: [Sài Gòn, Cocktail bar, Quận 1]
 city: sg
-bars: [stir, the-enigma-mansion, dot-bar-drinkery-va-kitchen, madam-kew, snuffbox-speakeasy, drinking-va-healing, dram-bar, firkin-bar, coco-dining]
+bars: [stir, the-enigma-mansion, dot-bar-drinkery-va-kitchen, madam-kew, snuffbox-speakeasy, drinking-va-healing, dram-bar, firkin-bar, coco-dining, ministry-social-club]
 author: "Ban biên tập TopChill"
 ---
 **Cocktail bar Sài Gòn** đang có tiếng trong khu vực: hai quán ở Quận 1 có mặt trong danh sách **Asia's 50 Best Bars 51–100 năm 2025**, hai quán khác lọt **Tatler Best 20 Bars Việt Nam 2025**. Nhiều nơi đưa hương vị Việt như nước mía, thảo mộc vào ly cocktail cổ điển. Bài này gom 9 quán theo phong cách, kèm địa chỉ và mức chi tham khảo.
@@ -80,6 +80,16 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 - Mức chi tham khảo: từ 300.000đ/người
 
+## Thêm một cocktail bar kể chuyện ở Quận 1
+
+### Ministry Social Club
+
+[Ministry Social Club](/bar/ministry-social-club/) nằm trên tầng 3 một khách sạn ở Quận 1, trước đây tên Ministry of Men. Không gian gỗ, da, đèn ấm như căn nhà phố Hà Lan xưa. Mỗi ly trong menu đặt theo một nhân vật nổi tiếng kèm câu chuyện riêng, ngồi quầy để bartender kể. Quán có tên trong danh sách Best Asia 100 Bars 2024 của Tatler Asia.
+
+- Giờ mở cửa và mức chi: gọi tổng đài 0838 000 222 để xác nhận
+
+![Không gian Ministry Social Club, cocktail bar Quận 1, Sài Gòn](/img/bars/sg/312-ministry-social-club/ministry-social-club-club-sai-gon-khong-gian-01-topchill.webp)
+
 ## So sánh nhanh
 
 | Quán | Điểm nổi bật | Địa chỉ | Mức chi tham khảo |
@@ -108,7 +118,9 @@ Nhiều quán cocktail ít chỗ. Gọi 0838 000 222 hoặc để lại số, t�
 4. **Đi một tối nhiều quán:** STIR, Snuffbox, Drinking & Healing, Madam Kew đều ở Quận 1, cách nhau không xa.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
-Xem thêm [speakeasy Việt Nam](/blog/speakeasy-viet-nam/), [whisky cho người mới](/blog/whisky-cho-nguoi-moi/) và [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
+Uống xong còn sức quẩy thì xem tiếp [bài tổng hợp club quẩy đêm Sài Gòn](/blog/club-sai-gon/). Xem thêm [speakeasy Việt Nam](/blog/speakeasy-viet-nam/), [whisky cho người mới](/blog/whisky-cho-nguoi-moi/) và [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
+
+Đi nhiều thành phố thì xem [bản đồ cocktail bar 9 thành phố Việt Nam](/blog/cocktail-bar/).
 
 ## Câu hỏi thường gặp
 

@@ -94,6 +94,8 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ng
 4. **Muốn view cao** thì chuyển sang [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/).
 5. **Uống có trách nhiệm,** về bằng taxi hoặc xe công nghệ, không tự lái xe sau khi uống.
 
+Đi nhiều thành phố thì xem [bản đồ cocktail bar 9 thành phố Việt Nam](/blog/cocktail-bar/).
+
 ## Câu hỏi thường gặp
 
 ### Cocktail bar Đà Nẵng tập trung ở đâu?

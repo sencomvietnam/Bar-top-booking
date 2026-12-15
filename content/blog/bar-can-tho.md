@@ -136,7 +136,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 4. **Mang CCCD,** club có thể kiểm tra giấy tờ ở cửa.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.
 
-Đi Sài Gòn trước khi xuống miền Tây? Xem thêm [bar Sài Gòn](/bar-sai-gon/). Muốn biết gọi gì, đọc [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/).
+Đi Sài Gòn trước khi xuống miền Tây? Xem thêm [bar Sài Gòn](/bar-sai-gon/). Muốn biết gọi gì, đọc [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/). Tách riêng theo gu: [bài chọn club, beer club Cần Thơ](/blog/club-can-tho/) cho tối quẩy, [bài chọn quán cocktail Cần Thơ](/blog/cocktail-bar-can-tho/) cho tối ngồi chậm.
 
 ## Câu hỏi thường gặp
 
