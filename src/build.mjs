@@ -175,13 +175,22 @@ const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
    và imageSeo (app không dùng). Giữ priceEst: app dùng để hiện "(tham khảo)" cạnh giá ước tính. Chỉ lọc bản nhúng vào app, sau khi build đã đọc BARS đầy đủ ở trên:
    trang quán, JSON-LD ảnh và sitemap ảnh vẫn dùng imageSeo như cũ. */
 { const APP_DROP = ['source9lifeId', 'sources', 'photoSources', 'imageSeo', 'ward', 'wardFrom'];
-  const appBar = b => Object.fromEntries(Object.entries(b).filter(([k]) => !APP_DROP.includes(k)));
+  const appBar = b => {
+    const x = Object.fromEntries(Object.entries(b).filter(([k]) => !APP_DROP.includes(k)));
+    // facts.sources: URL nguồn, nhiều slug có số nhà, tên đường. App không dùng.
+    if (x.facts && 'sources' in x.facts) { const { sources, ...f } = x.facts; x.facts = f; }
+    // App chỉ in giờ khi đã xác minh, giống trang quán.
+    if (x.hoursKnown !== true) x.hoursKnown = false;
+    return x;
+  };
   const full = 'const BARS=' + JSON.stringify(LIVE_BARS) + ';', i = APP.indexOf(full);
   if (i < 0) throw new Error('K30: không tìm thấy BARS đã nhúng trong app.html');
   APP = APP.slice(0, i) + 'const BARS=' + JSON.stringify(LIVE_BARS.map(appBar)) + ';' + APP.slice(i + full.length); }
 const pad = n => String(n).padStart(2, '0');
 const P = b => b.partner !== false;
-const hoursTxt = b => b.hoursKnown === false ? 'Mở tối đến khuya, gọi xác nhận' : b.hours;
+/* Giờ mở cửa chỉ in khi đã xác minh (hoursKnown === true), giống JSON-LD. Quán chưa xác minh (false hoặc chưa có trường) hiện câu gọi xác nhận. */
+const hoursOk = b => b.hoursKnown === true;
+const hoursTxt = b => hoursOk(b) ? b.hours : 'Mở tối đến khuya, gọi xác nhận';
 /* Điểm TopChill: điểm biên tập (src/score.mjs), không phải đánh giá của khách */
 const tcBadge = b => b.tc ? `<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>` : '';
 const priceTxtS = b => b.priceKnown === false ? 'Gọi để giữ bàn' : `${b.priceEst ? 'Khoảng ' : ''}${b.price[0]}k–${b.price[1]}k/người`;
@@ -223,7 +232,7 @@ const GAL_JS = `<script>(function(){if(window.__gal)return;window.__gal=1;var L,
 const GROUP_EST = { Club: [4, 20], Lounge: [2, 12], Rooftop: [2, 10], 'Cocktail bar': [2, 6], Pub: [2, 12], 'Beach club': [2, 15], 'Jazz bar': [2, 6], 'Whisky bar': [2, 6], 'Garden bar': [2, 10] };
 const FIT_EST = { Club: 'nhóm bạn quẩy, sinh nhật, tiệc cuối năm', Lounge: 'tiếp khách, sinh nhật, nhóm bạn trò chuyện', Rooftop: 'hẹn hò, ngắm thành phố, tiếp khách', 'Cocktail bar': 'hẹn hò, nhóm nhỏ thưởng thức cocktail', Pub: 'nhóm bạn uống bia, xem bóng đá, liên hoan', 'Beach club': 'nhóm bạn, du lịch, ngắm hoàng hôn', 'Jazz bar': 'hẹn hò, nghe nhạc sống', 'Whisky bar': 'tiếp khách, nhâm nhi whisky', 'Garden bar': 'nhóm bạn, ngồi ngoài trời' };
 function quickFacts(b, c) {
-  const f = b.facts || {}, pk = b.priceKnown !== false, hk = b.hoursKnown !== false, L = [];
+  const f = b.facts || {}, pk = b.priceKnown !== false, hk = hoursOk(b), L = [];
   L.push(`<b>${esc(b.name)}</b> là ${esc(b.type.toLowerCase())} ở ${esc([b.ward, b.area].filter(Boolean).join(', '))}, ${esc(c.name)}${b.addr ? `, địa chỉ ${esc(b.addr)}` : ''}.`);
   if (hk) L.push(`Giờ mở cửa: ${esc(b.hours)}${f.openDays ? ` (${esc(f.openDays)})` : ''}${f.hoursNote ? ` <em class="muted">(có nguồn ghi ${esc(f.hoursNote)})</em>` : ''}.`);
   else if (f.hoursNote) L.push(`Giờ mở cửa: theo nguồn công khai khoảng ${esc(f.hoursNote)} <em class="muted">(các nguồn ghi khác nhau, gọi tổng đài xác nhận)</em>.`);
@@ -273,14 +282,14 @@ for (const c of CITIES) {
 const AREA_DEF = [
   ['hn', 'hoan-kiem', 'Hoàn Kiếm', 'Hoàn Kiếm', 'Khu phố cổ và quanh hồ Hoàn Kiếm là nơi tập trung nhiều sky bar, cocktail bar kín đáo và club của Hà Nội. Các quán nằm gần nhau nên bạn dễ đi bộ ghé vài nơi trong một tối.'],
   ['hn', 'ba-dinh', 'Ba Đình', 'Ba Đình|Trúc Bạch', 'Ba Đình có khu ven hồ Tây, khu Trúc Bạch và các khách sạn cao tầng, nơi có nhiều club lớn, rooftop và quán bia thủ công.'],
-  ['hn', 'yen-phu', 'Yên Phụ', 'Yên Phụ', 'Phố Yên Phụ thuộc quận Ba Đình, chạy dọc ven hồ, là nơi tập trung một số club lớn của Hà Nội. Các club nằm cùng một tuyến phố nên dễ di chuyển giữa các quán.'],
+  ['hn', 'yen-phu', 'Yên Phụ', 'Yên Phụ', 'Khu ven hồ Tây thuộc quận Ba Đình là nơi tập trung một số club lớn của Hà Nội. Các club nằm gần nhau nên dễ di chuyển giữa các quán.', false, 'ba-dinh'],
   ['sg', 'quan-1', 'Quận 1', 'Quận 1|Q1|Bến Nghé|Bến Thành', 'Quận 1 là trung tâm Sài Gòn, nơi tập trung rooftop khách sạn, cocktail bar và speakeasy, nhiều quán nằm gần phố đi bộ Nguyễn Huệ và chợ Bến Thành.'],
   ['dn', 'hai-chau', 'Hải Châu', 'Hải Châu', 'Hải Châu là quận trung tâm Đà Nẵng ven sông Hàn, có rooftop nhìn ra sông và cầu, cùng nhiều quán cocktail, pub trong phố.'],
   ['dn', 'my-khe', 'Mỹ Khê', 'Võ Nguyên Giáp|Mỹ Khê', 'Dọc biển Mỹ Khê có rooftop khách sạn cao tầng và beach bar nhìn thẳng ra biển.', true],
   ['dn', 'an-thuong', 'An Thượng', 'An Thượng', 'An Thượng là khu phố Tây gần biển Mỹ Khê, quận Ngũ Hành Sơn, có nhiều quán nhỏ, cocktail bar và beach club.'],
-  ['dl', 'truong-cong-dinh', 'Trương Công Định', 'Trương Công Định', 'Trương Công Định là con phố về đêm sôi động ở trung tâm Đà Lạt, gần chợ Đà Lạt, có nhiều quán cocktail và pub nằm sát nhau.'],
-  ['nt', 'tran-phu-nha-trang', 'Trần Phú (Nha Trang)', 'Trần Phú', 'Trần Phú là đường ven biển chính của Nha Trang, nơi tập trung rooftop khách sạn, beach club và club lớn.'],
-  ['nt', 'pho-tay-nha-trang', 'phố Tây Nha Trang', 'Nguyễn Thiện Thuật|Trần Quang Khải|Biệt Thự', 'Phố Tây Nha Trang quanh Nguyễn Thiện Thuật, Trần Quang Khải, gần biển Trần Phú, có nhiều pub và bar mở khuya.'],
+  ['dl', 'truong-cong-dinh', 'Trương Công Định', 'Trương Công Định', 'Khu trung tâm Đà Lạt gần chợ Đà Lạt sôi động về đêm, có nhiều quán cocktail và pub nằm sát nhau.', false, true],
+  ['nt', 'tran-phu-nha-trang', 'Trần Phú (Nha Trang)', 'Trần Phú', 'Dải ven biển trung tâm Nha Trang là nơi tập trung rooftop khách sạn, beach club và club lớn.', false, true],
+  ['nt', 'pho-tay-nha-trang', 'phố Tây Nha Trang', 'Nguyễn Thiện Thuật|Trần Quang Khải|Biệt Thự', 'Phố Tây Nha Trang gần biển trung tâm, có nhiều pub và bar mở khuya.', false, true],
   ['pq', 'duong-dong', 'Dương Đông', 'Dương Đông', 'Dương Đông là trung tâm đảo Phú Quốc, có pub, cocktail bar và beach bar.'],
   ['pq', 'bai-truong', 'Bãi Trường', 'Bãi Trường|Dương Tơ', 'Bãi Trường là bờ biển phía tây nam Phú Quốc, có nhiều resort, beach club và rooftop ngắm hoàng hôn.'],
   ['ql', 'bai-chay', 'Bãi Cháy', 'Bãi Cháy|Sun World', 'Bãi Cháy là khu du lịch chính của Hạ Long với bãi tắm, phố cổ Sun World và khách sạn ven vịnh, nơi tập trung club, pub và beach club.'],
@@ -292,11 +301,13 @@ const AREA_DEF = [
   ['ct', 'ninh-kieu', 'Ninh Kiều', 'Ninh Kiều', 'Ninh Kiều là quận trung tâm Cần Thơ gần bến Ninh Kiều, có nhiều club, beer club và lounge.'],
   ['bd', 'thu-dau-mot', 'Thủ Dầu Một', 'Thủ Dầu Một', 'Thủ Dầu Một là trung tâm tỉnh Bình Dương, có pub, beer bar và lounge.'],
 ];
-const AREAS = AREA_DEF.map(([city, key, name, pat, intro, byRaw]) => {
+// to: URL cũ của khu này từng có trang. Khi khu không đủ quán, URL cũ thành trang chuyển hướng về khu `to` (true: về trang thành phố).
+const AREA_ALL = AREA_DEF.map(([city, key, name, pat, intro, byRaw, to]) => {
   const re = new RegExp(pat, 'i');
   const bars = ranked(BARS.filter(b => b.city === city && re.test(`${b.area} ${b.addr}${byRaw ? ' ' + (RAW_ADDR.get(b.id) || '') : ''}`)));
-  return { city, key, name, intro, bars, path: `bar-${key}/` };
-}).filter(A => A.bars.length >= 3);
+  return { city, key, name, intro, bars, to, path: `bar-${key}/` };
+});
+const AREAS = AREA_ALL.filter(A => A.bars.length >= 3);
 const areasOf = b => AREAS.filter(A => A.bars.includes(b));
 
 // Sự kiện & lịch DJ: chỉ hiện sự kiện chưa qua ngày (giờ Việt Nam)
@@ -587,7 +598,7 @@ function barCardSmall(b) {
 /* ---------- 6. Trang thành phố ---------- */
 function cityFaq(c, bars) {
   if (!bars.length) return [];
-  const priced = bars.filter(b => b.priceKnown !== false), timed = bars.filter(b => b.hoursKnown !== false), partners = bars.filter(P), golds = partners.filter(b => b.gpct);
+  const priced = bars.filter(b => b.priceKnown !== false), timed = bars.filter(hoursOk), partners = bars.filter(P), golds = partners.filter(b => b.gpct);
   const close = b => +b.hours.slice(8, 10) + (+b.hours.slice(8, 10) < 12 ? 24 : 0);
   const out = [];
   if (priced.length) out.push({ q: `Giá đi bar ở ${c.name} khoảng bao nhiêu?`, a: `Mức chi phổ biến tại các bar trong danh sách ở ${c.name} từ ${fmt(Math.min(...priced.map(b => b.price[0])) * 1000)}đ đến ${fmt(Math.max(...priced.map(b => b.price[1])) * 1000)}đ mỗi người. Bàn VIP thường có mức chi tối thiểu cao hơn.${partners.length ? ` Đặt qua TopChill tại bar đối tác được giảm thẳng vào bill.` : ''}` });
@@ -757,6 +768,29 @@ function needPage(N) {
 }
 
 /* ---------- 7c. Trang khu vực ---------- */
+/* Khu trong AREA_DEF chưa đủ 3 quán: không có trang riêng (build vẫn dọn thư mục của mọi khu trong AREA_DEF).
+   Khu từng có trang (có `to`): URL cũ thành trang chuyển hướng về khu gần nhất hoặc trang thành phố:
+   meta refresh 0 + canonical + noindex, không ghi tên khu, không vào sitemap. */
+function areaRedirect(A) {
+  const to = AREAS.find(x => x.key === A.to), c = cityOf(A.city);
+  const dest = to ? to.path : BARS.some(b => b.city === A.city) ? c.path : '';
+  const name = to ? `Bar ${to.name}` : dest ? `Bar ${c.name}` : 'TopChill';
+  write(A.path + 'index.html', `<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>${esc(name)} – TopChill</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="${url(dest)}">
+<meta http-equiv="refresh" content="0; url=${href(dest)}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<p>Trang đã chuyển. <a href="${href(dest)}">Xem ${esc(name)}</a>.</p>
+</body>
+</html>
+`);
+}
 function areaPage(A) {
   const c = cityOf(A.city), bars = A.bars, n = bars.length;
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [`Bar ${A.name}`, A.path]];
@@ -1134,7 +1168,7 @@ ${Object.values(LAND).filter(x => x.city === c.id).length ? `<section class="sec
 
 /* ---------- 7. Trang bar ---------- */
 function barPage(b) {
-  const c = cityOf(b.city), p = P(b), hk = b.hoursKnown !== false, pk = b.priceKnown !== false;
+  const c = cityOf(b.city), p = P(b), hk = hoursOk(b), pk = b.priceKnown !== false;
   const ov = BAR_SEO[b.slug] || null;
   const title = ov && ov.title ? ov.title : clip(p ? `${b.name} ${c.name}: giá, menu, đặt bàn giảm ${b.deal}%` : (`${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn`.length <= 65 ? `${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn` : `${b.name} ${c.name}: giá, địa chỉ, đặt bàn`), 65);
   const desc = ov && ov.desc ? ov.desc : clip(`${b.name}, ${b.type.toLowerCase()} ở ${b.area}, ${c.name}.${hk ? ` Mở ${b.hours}.` : ''}${pk ? ` ${b.price[0]}k–${b.price[1]}k/người.` : ''} ${p ? `Đặt qua TopChill giảm ${b.deal}%${b.gpct ? `, giờ vàng giảm thêm ${b.gpct}%` : ''}${b.bonus ? ', ' + b.bonus.toLowerCase() : ''}.` : `${b.desc} Đặt bàn nhanh qua tổng đài TopChill.`}`, 160);
@@ -1143,6 +1177,8 @@ function barPage(b) {
   const where = [b.addr || b.ward, b.addr && b.addr.includes(b.area) ? '' : b.area, b.area && b.area.includes(c.name) ? '' : c.name].filter(Boolean).join(', ');
   const faq = [];
   if (hk) faq.push({ q: `${b.name} mở cửa mấy giờ?`, a: `${b.name} mở cửa từ ${b.hours}.${b.gpct ? ` Giờ vàng ${b.gLabel} được giảm thêm ${b.gpct}% khi đặt bàn qua TopChill.` : ''} Giờ có thể thay đổi vào dịp lễ, nên gọi ${CFG.hotline} để xác nhận.` });
+  // Quán chưa có trường hoursKnown: bỏ giờ mở cửa nhưng giữ nguyên câu giờ vàng đang có (không bỏ chữ khuyến mãi).
+  else if (b.hoursKnown === undefined && b.gpct) faq.push({ q: `${b.name} mở cửa mấy giờ?`, a: `Giờ mở cửa của ${b.name} chưa được xác minh, nên gọi ${CFG.hotline} để xác nhận trước khi đi. Giờ vàng ${b.gLabel} được giảm thêm ${b.gpct}% khi đặt bàn qua TopChill.` });
   if (pk || menu.length) faq.push({ q: `Đi ${b.name} hết bao nhiêu tiền?`, a: `${pk ? `Mức chi tham khảo ${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ mỗi người.` : ''} ${menu.length ? `Đồ uống nổi bật: ${menu.map(m => `${m[0]} ${fmt(m[1])}.000đ`).join(', ')}.` : ''}${p ? ` Đặt qua TopChill được giảm ${b.deal}% tổng bill.` : ''}`.trim() });
   if (b.dress || b.music) faq.push({ q: `${b.name} có dress code không?`, a: `${b.dress ? `Dress code: ${b.dress}.` : 'Nên mặc lịch sự, smart casual.'}${b.music ? ` Nhạc: ${b.music}.` : ''}` });
   faq.push({ q: `${b.name} ở đâu?`, a: HIDE_ADDR ? `${b.name} nằm ở khu vực ${where}. Gọi ${CFG.hotline} hoặc nhắn Zalo để nhận địa chỉ chính xác và giữ bàn.` : `${b.name} nằm tại ${where}.` });
@@ -1482,10 +1518,12 @@ ${CHAT_TAGS()}
 `);
   const home = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8');
   const HOME_H1 = /<h1><span class="h-a">[^<]*<\/span><span class="h-sr">[^<]*<\/span><\/h1>/;
+  // H1 riêng không còn chữ "không cần cọc" của H1 trang chủ: giữ câu đó thành dòng phụ ngay dưới H1, không bỏ chữ nào về cọc.
+  const routeTag = (m, h1) => { const sr = (m.match(/<span class="h-sr">([^<]*)<\/span>/) || [])[1] || ''; return /không cần cọc/i.test(sr) && !/không cần cọc/i.test(h1) ? `<p class="h1-tag">${sr}</p>` : ''; };
   for (const [dir, t, d, h1] of APP_ROUTES) {
     if (h1 && !HOME_H1.test(home)) throw new Error('Không tìm thấy H1 trang chủ để thay cho ' + dir);
     write(dir + 'index.html', home
-      .replace(HOME_H1, m => h1 ? `<h1 class="h1-route">${esc(h1)}</h1>` : m)
+      .replace(HOME_H1, m => h1 ? `<h1 class="h1-route">${esc(h1)}</h1>${routeTag(m, h1)}` : m)
       .replace(/<title>[^<]*<\/title>/, `<title>${esc(t)}</title>`)
       .replace(/(<meta name="description" content=")[^"]*/, `$1${esc(d)}`)
       .replace(/(<meta property="og:title" content=")[^"]*/, `$1${esc(t)}`)
@@ -1497,8 +1535,8 @@ ${CHAT_TAGS()}
 const APP_ROUTES = [
   ['kham-pha/', 'Khám phá bar, club, lounge 12 thành phố – TopChill', 'Lọc bar theo thành phố, loại hình, xem ảnh thật, giá tham khảo và đặt bàn không cần cọc qua tổng đài TopChill 24/7.', 'Khám phá bar, club, lounge theo thành phố – đặt bàn bar không cần cọc'],
   ['thanh-vien/', 'Hạng thành viên TopChill – ưu đãi đến 15% bill', 'Newbie hỗ trợ 24/7, không cần cọc. Silver giảm 5%, Vàng giảm 8% + rượu sinh nhật, Platinum giảm 10% bill tại bar đối tác.', 'Thành viên TopChill – đặt bàn bar không cần cọc'],
-  ['hoi-nhom/', 'Hội nhóm đi bar – TopChill', 'Rủ bạn đi bar, chia sẻ kinh nghiệm và hỏi đáp về bar, club, lounge cùng cộng đồng TopChill.'],
-  ['chu-bar/', 'Dành cho chủ bar – đưa bar lên TopChill', 'Đăng bar lên TopChill, cập nhật ảnh, khuyến mãi và nhận khách đặt bàn qua tổng đài 24/7.', 'Dành cho chủ bar: đưa quán lên TopChill'],
+  ['hoi-nhom/', 'Hội nhóm đi bar – TopChill', 'Rủ bạn đi bar, chia sẻ kinh nghiệm và hỏi đáp về bar, club, lounge cùng cộng đồng TopChill.', 'Hội nhóm đi bar cùng TopChill'],
+  ['chu-bar/', 'Dành cho chủ bar – đưa bar lên TopChill', 'Đăng bar lên TopChill, cập nhật ảnh, khuyến mãi và nhận khách đặt bàn qua tổng đài 24/7.', 'Dành cho chủ bar: đưa quán lên TopChill, khách đặt bàn không cần cọc'],
 ];
 
 /* ---------- 12. 404, sitemap, robots ---------- */
@@ -1532,6 +1570,7 @@ function misc(pages) {
       if (o.title && o.title.length > 65) warn.push(`${k}: title ${o.title.length} ký tự`);
       if (o.desc && o.desc.length > 160) warn.push(`${k}: meta ${o.desc.length} ký tự`);
       if (o.descReplace && !b.desc.includes(o.descReplace[0])) warn.push(`${k}: mô tả không còn chữ "${o.descReplace[0]}"`);
+      if (!hoursOk(b) && [o.title, o.desc, o.afterDesc].some(t => t && t.includes(b.hours))) warn.push(`${k}: có giờ mở cửa nhưng quán chưa xác minh giờ (hoursKnown)`);
     }
     if (keys.length) console.log(`Title/meta viết tay (src/seo/bar-title-meta.json): ${keys.length - new Set(warn.map(w => w.split(':')[0])).size}/${keys.length} trang ổn${warn.length ? '. Cần xem: ' + warn.join('; ') : ''}.`); }
   let imgSkipped = 0;
@@ -1601,7 +1640,7 @@ async function minifyAll() {
 // dọn đầu ra cũ (chỉ các thư mục do build quản lý)
 if (OUT !== ROOT) fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
-for (const d of [...Object.values(LAND).map(x => x.path.replace(/\/$/, '')), ...AREAS.map(x => x.path.replace(/\/$/, '')), 'su-kien', 'bar', 'blog', 'viet-bai', 'huy-hieu', 'gioi-thieu', 'diem-topchill', 'kham-pha', 'thanh-vien', 'hoi-nhom', 'chu-bar', 'assets', 'mau-bia', 'img', 'quan-ly', ...CITIES.map(c => c.slug)]) fs.rmSync(path.join(OUT, d), { recursive: true, force: true });
+for (const d of [...Object.values(LAND).map(x => x.path.replace(/\/$/, '')), ...AREA_ALL.map(x => x.path.replace(/\/$/, '')), 'su-kien', 'bar', 'blog', 'viet-bai', 'huy-hieu', 'gioi-thieu', 'diem-topchill', 'kham-pha', 'thanh-vien', 'hoi-nhom', 'chu-bar', 'assets', 'mau-bia', 'img', 'quan-ly', ...CITIES.map(c => c.slug)]) fs.rmSync(path.join(OUT, d), { recursive: true, force: true });
 for (const f of fs.readdirSync(path.join(ROOT, 'public'))) { fs.copyFileSync(path.join(ROOT, 'public', f), path.join(OUT, f)); GENERATED.push(f); }
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 // assets/site.css = @font-face (src/fonts.css, đường dẫn tương đối fonts/…) + src/site.css; file font chép sang assets/fonts/
@@ -1630,7 +1669,7 @@ GENERATED.push('assets/site.css', 'assets/chat.css', 'assets/chat.js', 'assets/g
   const data = { base: BASE, nt: CFG.ntfyTopic || '', ap: DATA.ghepAdmin || null, promoMax: PROMO.max, w3f: CFG.web3formsKey || '', hotline: CFG.hotline, demo: !!CFG.chatDemo && !(CFG.tawkPropertyId && CFG.tawkWidgetId), zalo: CFG.zalo || '', messenger: CFG.messenger || '', telegram: CFG.telegram || '',
     tawkPropertyId: CFG.tawkPropertyId || '', tawkWidgetId: CFG.tawkWidgetId || '',
     cities: CITIES.map(c => ({ id: c.id, name: c.name })),
-    bars: BARS.map(b => ({ id: b.id, name: b.name, slug: b.slug, city: b.city, cityName: cityOf(b.city).name, type: b.type, rating: b.rating, partner: P(b), price: b.price, priceKnown: b.priceKnown !== false, hoursKnown: b.hoursKnown !== false, deal: b.deal, gpct: b.gpct, gLabel: b.gLabel, hours: b.hours, bonus: b.bonus, rank: order.indexOf(b) })) };
+    bars: BARS.map(b => ({ id: b.id, name: b.name, slug: b.slug, city: b.city, cityName: cityOf(b.city).name, type: b.type, rating: b.rating, partner: P(b), price: b.price, priceKnown: b.priceKnown !== false, hoursKnown: hoursOk(b), deal: b.deal, gpct: b.gpct, gLabel: b.gLabel, hours: b.hours, bonus: b.bonus, rank: order.indexOf(b) })) };
   fs.writeFileSync(path.join(OUT, 'assets/chat-data.js'), 'window.TC_CHAT=' + JSON.stringify(data) + ';\n');
 }
 
@@ -1640,6 +1679,7 @@ for (const c of CITIES) { const r = cityPage(c); pages.push({ path: r.path, noin
 for (const L of Object.values(LAND)) { landingPage(L); pages.push({ path: L.path, priority: '0.8' }); }
 for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8' }); }
 for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8' }); }
+for (const A of AREA_ALL) if (A.to && !AREAS.includes(A)) areaRedirect(A);
 { const ni = eventsPage(); pages.push({ path: 'su-kien/', priority: '0.7', noindex: ni }); }
 ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
 sitemapPage(); pages.push({ path: 'so-do-web/', priority: '0.5' });
