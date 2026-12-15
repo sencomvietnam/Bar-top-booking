@@ -12,6 +12,9 @@ import { LOGO } from './logo.mjs';
 import { tcScore, TC_CRITERIA } from './score.mjs';
 import { scrubVenue, makeAnSoNha } from './an-so-nha.mjs';
 import { buildImageSeo } from './anh-chu-thich.mjs';
+/* sharp (optionalDependencies): sinh ảnh nhỏ cho srcset ảnh tự host. Không cài được hoặc NO_THUMBS=1 thì build vẫn chạy, ảnh giữ bản gốc, không srcset. */
+let sharp = null;
+if (process.env.NO_THUMBS !== '1') { try { sharp = (await import('sharp')).default; } catch { console.log('Không nạp được sharp: bỏ qua ảnh nhỏ (srcset ảnh tự host).'); } }
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Thư mục đầu ra: mặc định gốc repo (GitHub Pages). Cloudflare Pages dùng OUT_DIR=dist để chỉ đưa bản build lên, không kèm mã nguồn.
@@ -212,7 +215,7 @@ const ldImage = (src, m) => { const d = imgDim(src); return { '@type': 'ImageObj
 /* Chú thích hiện dưới mỗi ảnh (figcaption, chữ nhỏ đè lên đáy ảnh, không đổi kích thước ô). Ảnh đầu tải ngay, các ảnh sau lazy. */
 function galleryHtml(list, metaOf, name, bare = false) {
   if (!list || !list.length) return '';
-  const items = list.map((u, i) => { const m = metaOf(i), cap = m.caption || m.alt; return `<a class="gal-it"${i === 4 && list.length > 5 ? ` data-more="+${list.length - 5}"` : ''} href="${esc(galSrc(u))}"><figure class="gal-fig"><img src="${esc(galSrc(u))}" alt="${esc(m.alt)}" title="${esc(m.title || m.alt)}"${dimAttr(u)} ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"><figcaption class="gal-cap">${esc(cap)}</figcaption></figure></a>`; }).join('');
+  const items = list.map((u, i) => { const m = metaOf(i), cap = m.caption || m.alt, ss = i ? null : imgSet(galSrc(u), 'bar'); return `<a class="gal-it"${i === 4 && list.length > 5 ? ` data-more="+${list.length - 5}"` : ''} href="${esc(galSrc(u))}"><figure class="gal-fig"><img src="${esc(galSrc(u))}"${ss ? ` srcset="${esc(ss.srcset)}" sizes="${ss.sizes}"` : ''} alt="${esc(m.alt)}" title="${esc(m.title || m.alt)}"${dimAttr(u)} ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"><figcaption class="gal-cap">${esc(cap)}</figcaption></figure></a>`; }).join('');
   const inner = `<div class="gal${list.length === 1 ? ' one' : ''}" data-gal aria-label="Ảnh ${esc(name)}">${items}</div>${list.length > 1 ? `<p class="gal-hint">📷 ${list.length} ảnh · vuốt để xem, chạm để phóng to</p>` : ''}`;
   return (bare ? `<div class="gal-sec">${inner}</div>` : `<section class="gal-sec"><div class="wrap">${inner}</div></section>`) + GAL_JS;
 }
@@ -307,9 +310,85 @@ const cityImgs = c => (CITY_IMG[c.id] || []).concat(POOL.club.slice(0, 2));
 const bookHref = b => href('') + '?dat=' + b.id;
 
 /* ảnh có dự phòng: thử lần lượt các ảnh, hết thì ẩn để lộ nền gradient */
-function img(ids, w, alt, { eager = false, ratio = [16, 9], title = '' } = {}) {
+function img(ids, w, alt, { eager = false, ratio = [16, 9], title = '', set = '' } = {}) {
   ids = [].concat(ids).filter(Boolean);
-  return `<img src="${esc(UNS(ids[0], w))}" data-c="${esc(ids.slice(1).join('|'))}" data-w="${w}" alt="${esc(alt)}"${title ? ` title="${esc(title)}"` : ''} width="${w}" height="${Math.round(w * ratio[1] / ratio[0])}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  const s = imgSet(ids[0], set, w);
+  return `<img src="${esc(UNS(ids[0], w))}"${s ? ` srcset="${esc(s.srcset)}" sizes="${s.sizes}"` : ''} data-c="${esc(ids.slice(1).join('|'))}" data-w="${w}" alt="${esc(alt)}"${title ? ` title="${esc(title)}"` : ''} width="${w}" height="${Math.round(w * ratio[1] / ratio[0])}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+}
+
+/* ---------- Ảnh đáp ứng (srcset) ----------
+   Mỗi loại khung ảnh có bộ chiều rộng và sizes riêng, khớp CSS trong src/site.css:
+   hero  .phero toàn chiều ngang.
+   bar   ảnh đầu trang quán: hero và ảnh gallery đầu dùng chung một bộ srcset + sizes nên trình duyệt chỉ tải 1 tệp
+         (điện thoại ẩn hero, gallery rộng 84%).
+   card  .card-ph 16:9.   fs  .fs-ph 16:10.
+   list  .bitem-ph: máy tính rộng 300px; điện thoại rộng 104px, cao ~160px, ảnh phủ khung nên cần ~228px chiều ngang.
+   Ảnh Unsplash: lấy cỡ qua tham số w (widths). Ảnh tự host (content/img/bars|ktv, .webp): build sinh bằng sharp 2 bản rộng 400 và 800px
+   dùng chung cho mọi khung (LOCAL_W, để repo không phình), ảnh gốc là cỡ lớn nhất. Riêng ảnh dọc/gần vuông trong khung cố định tỉ lệ
+   (card, fs) thì cắt sẵn đúng tỉ lệ ở giữa ảnh, giống hệt object-fit:cover, để không tải phần bị che. Chỉ sinh bản nhỏ hơn ảnh gốc. */
+const IMGSET = {
+  hero: { widths: [480, 800, 1200], sizes: '100vw' },
+  bar: { widths: [480, 800, 1200], sizes: '(max-width:720px) 84vw, 100vw' },
+  card: { widths: [400, 800], crop: [16, 9], sizes: '(max-width:720px) 100vw, (max-width:900px) 50vw, 360px' },
+  fs: { widths: [400, 800], crop: [16, 10], sizes: '(max-width:720px) 228px, 290px' }, // điện thoại ~255px: lấy chung bản 400 với danh sách
+  list: { widths: [400, 800], sizes: '(max-width:720px) 228px, 400px' },
+};
+const LOCAL_W = [400, 800];
+const THUMBS = new Map(); // tệp ảnh nhỏ (tương đối OUT) -> { src: tệp gốc (tương đối content/), w, h, crop: [left, top, width, height] | null }
+function imgSet(u, kind, maxW = 1400) {
+  const S = kind && IMGSET[kind];
+  if (!S || !u) return null;
+  if (!/^(https?:|\/)/.test(u)) { // mã ảnh Unsplash
+    const ws = [...new Set(S.widths.filter(w => w < maxW).concat(maxW))];
+    return { srcset: ws.map(w => `${UNS(u, w)} ${w}w`).join(', '), sizes: S.sizes };
+  }
+  if (!sharp || /^https?:/.test(u) || /[\s,]/.test(u)) return null;
+  const s = String(u), rel = s.startsWith(BASE) ? s.slice(BASE.length) : s.replace(/^\/+/, '');
+  if (!/^img\/(bars|ktv)\/.+\.webp$/i.test(rel)) return null;
+  const d = imgDim(u);
+  if (!d) return null;
+  const [W, H] = d, pre = s.slice(0, s.length - rel.length);
+  let crop = null, cw = W, ch = H;
+  if (S.crop && W / H < 1.2) {
+    const r = S.crop[0] / S.crop[1];
+    if (W / H > r + 0.01) { cw = Math.round(H * r); crop = [Math.floor((W - cw) / 2), 0, cw, H]; }
+    else if (W / H < r - 0.01) { ch = Math.round(W / r); crop = [0, Math.floor((H - ch) / 2), W, ch]; }
+  }
+  const cand = new Map();
+  for (const w0 of LOCAL_W) {
+    const w = Math.min(w0, cw);
+    if (!crop && w >= W) continue;
+    const t = rel.replace(/\.webp$/i, `-${crop ? 'c' : 'w'}${w}.webp`);
+    THUMBS.set(t, { src: rel, w, h: Math.round(w * ch / cw), crop });
+    cand.set(w, pre + t);
+  }
+  if (!crop) cand.set(W, s); // không cắt: ảnh gốc là cỡ lớn nhất
+  if (!cand.size || (!crop && cand.size < 2)) return null;
+  return { srcset: [...cand].sort((a, b) => a[0] - b[0]).map(([w, x]) => `${x} ${w}w`).join(', '), sizes: S.sizes };
+}
+/* Sinh các ảnh nhỏ đã đăng ký trong THUMBS (sau khi đã chép ảnh gốc sang OUT/img). Ảnh nào lỗi thì chép ảnh gốc vào đúng tên đó để không có link 404. */
+async function makeThumbs() {
+  if (!sharp || !THUMBS.size) return;
+  const t0 = Date.now(), jobs = [...THUMBS];
+  let k = 0, made = 0, bad = 0, bytes = 0;
+  const run = async () => {
+    while (k < jobs.length) {
+      const [t, j] = jobs[k++], dst = path.join(OUT, t), src = path.join(ROOT, 'content', j.src);
+      try {
+        let p = sharp(src);
+        if (j.crop) p = p.extract({ left: j.crop[0], top: j.crop[1], width: j.crop[2], height: j.crop[3] });
+        const buf = await p.resize(j.w, j.h).keepMetadata().webp({ quality: 75, effort: 4 }).toBuffer();
+        fs.mkdirSync(path.dirname(dst), { recursive: true });
+        fs.writeFileSync(dst, buf); made++; bytes += buf.length;
+      } catch (e) {
+        bad++;
+        try { fs.mkdirSync(path.dirname(dst), { recursive: true }); fs.copyFileSync(src, dst); } catch { /* bỏ qua */ }
+        if (bad <= 5) console.log('Không tạo được ảnh nhỏ ' + t + ': ' + e.message);
+      }
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, run));
+  console.log(`Ảnh nhỏ (srcset): ${made} tệp, ${(bytes / 1048576).toFixed(1)} MB, ${bad} lỗi (đã chép ảnh gốc thay), ${Math.round((Date.now() - t0) / 1000)} giây.`);
 }
 
 /* ---------- 2. Markdown tối giản ---------- */
@@ -471,9 +550,9 @@ const SECURITY_TAGS = `<meta http-equiv="Content-Security-Policy" content="${CSP
 if(top!==self){try{top.location.replace(self.location.href)}catch(e){document.documentElement.style.display='none'}}
 if(location.protocol!=='file:'&&H.indexOf(h)<0&&!/(^|\.)topchill\.pages\.dev$/.test(h)){document.documentElement.style.display='none';addEventListener('DOMContentLoaded',function(){document.documentElement.style.display='';document.body.innerHTML='<div style="font:16px/1.6 system-ui,sans-serif;max-width:520px;margin:18vh auto;padding:24px;color:#fff;background:#140c1e;border-radius:18px;text-align:center">Đây là bản sao trái phép của TopChill.<br>Trang chính thức: <a style="color:#ff6fb5" href="https://topchill.vn">topchill.vn</a></div>';document.body.style.background='#0b0710'});setTimeout(function(){location.replace('https://topchill.vn'+location.pathname)},4000)}})();</script>`;
 const HEAD_SCRIPT = `<script>var t='dark';try{t=localStorage.getItem('topchill-theme')||'dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);
-document.addEventListener('error',function(e){var el=e.target;if(!el||el.tagName!=='IMG'||!el.dataset||el.dataset.c===undefined||el.classList.contains('ph'))return;var r=el.dataset.c.split('|').filter(Boolean);if(r.length){el.dataset.c=r.slice(1).join('|');el.src=/^https?:/.test(r[0])?r[0]:'https://images.unsplash.com/photo-'+r[0]+'?auto=format&fit=crop&w='+el.dataset.w+'&q=70'}else{el.style.visibility='hidden'}},true);</script>`;
+document.addEventListener('error',function(e){var el=e.target;if(!el||el.tagName!=='IMG'||!el.dataset||el.dataset.c===undefined||el.classList.contains('ph'))return;var r=el.dataset.c.split('|').filter(Boolean);if(r.length){el.dataset.c=r.slice(1).join('|');el.removeAttribute('srcset');el.removeAttribute('sizes');el.src=/^https?:/.test(r[0])?r[0]:'https://images.unsplash.com/photo-'+r[0]+'?auto=format&fit=crop&w='+el.dataset.w+'&q=70'}else{el.style.visibility='hidden'}},true);</script>`;
 
-function headTags({ title, desc, pathRel, image, type = 'website', noindex = false, ld = [] }) {
+function headTags({ title, desc, pathRel, image, type = 'website', noindex = false, ld = [], preload = '' }) {
   const robots = (!INDEX || noindex) ? 'noindex, nofollow' : NOINDEX_FOLLOW.has(pathRel) ? 'noindex, follow' : 'index, follow, max-image-preview:large';
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -497,7 +576,7 @@ ${SECURITY_TAGS}
 <link rel="icon" href="${href('favicon-192.png')}" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="${href('icon-192.png')}">
 <link rel="manifest" href="${href('manifest.webmanifest')}">
-${noindex ? '' : ADS_TAG}${FONT_PRELOAD()}
+${preload}${noindex ? '' : ADS_TAG}${FONT_PRELOAD()}
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="stylesheet" href="${href('assets/site.css')}?v=${STAMP}">
 ${ld.filter(Boolean).map(x => `<script type="application/ld+json">${JSON.stringify(x)}</script>`).join('\n')}
@@ -535,11 +614,21 @@ function footer() {
 const TELN = CFG.hotline.replace(/\s/g, '');
 /* Dải khuyến mãi kéo khách gọi điện: % to + điều kiện đặt trước / giờ vàng. */
 const promoStrip = () => `<aside class="promo" aria-label="Ưu đãi đặt bàn"><div class="wrap promo-in"><div class="promo-t"><b class="promo-pct">GIẢM ĐẾN ${PROMO.max}% BILL</b><span>Đặt bàn ${esc(PROMO.advance)} hoặc đến <b>giờ vàng ${esc(PROMO.golden)}</b></span></div><div class="promo-acts"><a class="promo-call" href="tel:${TELN}">📞 Gọi giữ ưu đãi</a><a class="promo-zalo" href="${ZALO_URL}" target="_blank" rel="noopener">💬 Nhắn Zalo</a></div><small class="promo-n">Mức giảm tuỳ bar, tổng đài báo cụ thể khi bạn gọi. Không cần cọc, hỗ trợ 24/7.</small></div></aside>`;
+/* Ảnh LCP: preload ảnh đầu tiên có fetchpriority="high" trong thân trang (kèm srcset/sizes nếu có), để trình duyệt tải ngay khi đọc <head>.
+   Có srcset thì không ghi href: trình duyệt không hiểu imagesrcset bỏ qua preload thay vì tải nhầm ảnh gốc. */
+function lcpPreload(body) {
+  const m = /<img\b[^>]*\bfetchpriority="high"[^>]*>/.exec(body);
+  if (!m) return '';
+  const at = n => { const r = new RegExp(`\\s${n}="([^"]*)"`).exec(m[0]); return r ? r[1] : ''; };
+  const src = at('src'), set = at('srcset'), sz = at('sizes');
+  if (set) return `<link rel="preload" as="image" imagesrcset="${set}" imagesizes="${sz}" fetchpriority="high">`;
+  return src ? `<link rel="preload" as="image" href="${src}" fetchpriority="high">` : '';
+}
 function page(opts, body, { promo = true } = {}) {
   return `<!doctype html>
 <html lang="vi">
 <head>
-${headTags(opts)}
+${headTags({ ...opts, preload: lcpPreload(body) })}
 </head>
 <body>
 ${header(opts.active)}
@@ -560,11 +649,11 @@ const mctaBar = () => `<div class="mcta mcta2"><a class="btn call" href="tel:${C
 
 /* ---------- 5. Thẻ dùng chung ---------- */
 function postCard(p) {
-  return `<a class="card" href="${href(p.path)}"><div class="card-ph">${img([p.cover, POOL.cocktail[1]], 640, p.coverAlt)}</div><div class="card-b"><span class="meta"><span>${fmtDate(p.updated)}</span><span>${p.minutes} phút đọc</span></span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;
+  return `<a class="card" href="${href(p.path)}"><div class="card-ph">${img([p.cover, POOL.cocktail[1]], 640, p.coverAlt, { set: 'card' })}</div><div class="card-b"><span class="meta"><span>${fmtDate(p.updated)}</span><span>${p.minutes} phút đọc</span></span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;
 }
 function barCardSmall(b) {
   const c = cityOf(b.city);
-  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`)}</div><div class="card-b"><span class="meta">${tcBadge(b)}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%, không cần cọc`}</p></div></a>`;
+  return `<a class="card" href="${href(b.path)}"><div class="card-ph">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`, { set: 'card' })}</div><div class="card-b"><span class="meta">${tcBadge(b)}<span>${esc(c.name)}</span><span>${esc(b.type)}</span></span><h3>${esc(b.name)}</h3><p class="muted" style="font-size:13px">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, c.name].filter(Boolean).join(', '))}</p><p>${P(b) ? `Giảm ${b.deal}% bill${b.gpct ? ` · giờ vàng ${b.gLabel} giảm thêm ${b.gpct}%` : ''}` : `📞 Gọi tổng đài nhận ưu đãi đến ${PROMO.max}%, không cần cọc`}</p></div></a>`;
 }
 
 /* ---------- 6. Trang thành phố ---------- */
@@ -607,7 +696,7 @@ function landingPage(L) {
   ];
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
-  <section class="phero">${img(cityImgs(c), 1400, `${L.name} về đêm`, { eager: true })}
+  <section class="phero">${img(cityImgs(c), 1400, `${L.name} về đêm`, { eager: true, set: 'hero' })}
     <div class="phero-in">
       <span class="eyebrow">${n} quán · cập nhật ${fmtDate(TODAY)}</span>
       <h1>${esc(L.name)}</h1>
@@ -703,7 +792,7 @@ function needPage(N) {
   ];
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
-  <section class="phero">${img(barImgs(top), 1400, `${N.name}: ${top.name}`, { eager: true })}
+  <section class="phero">${img(barImgs(top), 1400, `${N.name}: ${top.name}`, { eager: true, set: 'hero' })}
     <div class="phero-in">
       <span class="eyebrow">${n} quán · cập nhật ${fmtDate(TODAY)}</span>
       <h1>${esc(N.name)}</h1>
@@ -766,7 +855,7 @@ function areaPage(A) {
   ];
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
-  <section class="phero">${img(barImgs(bars[0]), 1400, `Bar ${A.name}, ${c.name} về đêm`, { eager: true })}
+  <section class="phero">${img(barImgs(bars[0]), 1400, `Bar ${A.name}, ${c.name} về đêm`, { eager: true, set: 'hero' })}
     <div class="phero-in">
       <span class="eyebrow">${n} quán · ${esc(c.name)} · cập nhật ${fmtDate(TODAY)}</span>
       <h1>Bar ${esc(A.name)}</h1>
@@ -1039,7 +1128,7 @@ function eventsPage() {
 
 function bitems(bars, c) {
   return bars.map((b, i) => `<li class="bitem ${b.boost === 'top' ? 'top' : ''}">
-    <div class="bitem-ph">${img(barImgs(b), 600, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`, { eager: i === 0 })}<span class="rk">#${i + 1}</span></div>
+    <div class="bitem-ph">${img(barImgs(b), 600, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`, { eager: i === 0, set: 'list' })}<span class="rk">#${i + 1}</span></div>
     <div class="bitem-b">
       <span class="meta">${tcBadge(b)}<span>${esc(b.area)}</span><span>${esc(b.type)}</span></span>
       <h3><a href="${href(b.path)}">${esc(b.name)}</a></h3>
@@ -1054,7 +1143,7 @@ function bitems(bars, c) {
 const FS_JS = `<script>(function(){var g=${JSON.stringify(PROMO.golden)}.match(/(\\d{1,2}):\\d{2}\\D+(\\d{1,2}):\\d{2}/)||[0,19,21],a=+g[1]*3600,z=+g[2]*3600;function p(v){return(v<10?'0':'')+v}function t(){var d=Math.floor((Date.now()/1000+25200)%86400),s,l,live=0;if(d<a){s=a-d;l='Giờ vàng bắt đầu sau'}else if(d<z){s=z-d;l='Giờ vàng kết thúc sau';live=1}else{s=86400-d+a;l='Giờ vàng tối mai bắt đầu sau'}document.querySelectorAll('[data-fscd]').forEach(function(e){e.querySelector('[data-fslbl]').innerHTML=(live?'<span class="fs-live">ĐANG DIỄN RA</span> ':'')+l;e.querySelector('[data-fsclk]').innerHTML='<i>'+p(Math.floor(s/3600))+'</i><i>'+p(Math.floor(s%3600/60))+'</i><i>'+p(s%60)+'</i>'})}t();setInterval(t,1000)})();</script>`;
 function flashBlock(c, bars) {
   const top = bars.slice(0, 5); if (!top.length) return '';
-  const cards = top.map((b, i) => `<article class="fs-card"><a class="fs-ph" href="${href(b.path)}">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`, { ratio: [16, 10] })}<span class="fs-no">#${i + 1}</span><span class="fs-off">${P(b) && b.deal ? `<small>GIẢM</small>${b.deal + (b.gpct || 0)}%` : `<small>GIẢM ĐẾN</small>${PROMO.max}%`}</span><span class="fs-gv">⚡ Giờ vàng ${esc(PROMO.golden)}</span></a>
+  const cards = top.map((b, i) => `<article class="fs-card"><a class="fs-ph" href="${href(b.path)}">${img(barImgs(b), 640, `${b.name} – ${b.type} ${c.name}`, { ratio: [16, 10], set: 'fs' })}<span class="fs-no">#${i + 1}</span><span class="fs-off">${P(b) && b.deal ? `<small>GIẢM</small>${b.deal + (b.gpct || 0)}%` : `<small>GIẢM ĐẾN</small>${PROMO.max}%`}</span><span class="fs-gv">⚡ Giờ vàng ${esc(PROMO.golden)}</span></a>
   <div class="fs-b"><h3><a href="${href(b.path)}">${esc(b.name)}</a></h3><div class="fs-ad">📍 ${esc([b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area].filter(Boolean).join(', '))}</div>
   <a class="fs-call" href="tel:${TELN}">📞 GỌI GIỮ ƯU ĐÃI</a><a class="fs-bk" href="${bookHref(b)}">hoặc đặt bàn online</a></div></article>`).join('');
   return `<section class="flash" aria-label="Flash sale bar ${esc(c.name)}"><div class="wrap">
@@ -1075,7 +1164,7 @@ function cityPage(c) {
   const list = bitems(bars, c);
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
-  <section class="phero">${img(cityImgs(c), 1400, `Bar ${c.name} về đêm`, { eager: true })}
+  <section class="phero">${img(cityImgs(c), 1400, `Bar ${c.name} về đêm`, { eager: true, set: 'hero' })}
     <div class="phero-in">
       <span class="eyebrow">${fmt(c.n)} bar · cập nhật ${fmtDate(TODAY)}</span>
       ${c.id === 'hn' && KTV.length ? `<div class="kv-switch"><a class="on bar" href="${href(c.path)}" aria-current="page">🍸 Đi Bar</a><a href="${href('karaoke-ha-noi/')}">🎤 Hát Karaoke</a></div>` : ''}
@@ -1145,7 +1234,7 @@ function barPage(b) {
   const heroImageMeta = imageSeo(b, 0, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`);
   const body = `
 <div class="wrap${(b.images || []).length ? ' bhead' : ''}">${crumbsHtml(crumbs)}
-  <section class="phero">${img(barImgs(b), 1400, heroImageMeta.alt, { eager: true, title: heroImageMeta.title })}
+  <section class="phero">${img(barImgs(b), 1400, heroImageMeta.alt, { eager: true, title: heroImageMeta.title, set: (b.images || []).length ? 'bar' : 'hero' })}
     <div class="phero-in">
       <span class="eyebrow">${esc(b.type)} · ${esc(b.area)}, ${esc(c.name)}${b.boost === 'top' ? ' · Top ' + esc(c.name) : ''}</span>
       <h1>${esc(b.name)}</h1>
@@ -1222,7 +1311,7 @@ function postPage(p, idx) {
     <p class="lead">${esc(p.description)}</p>
     <div class="byline"><span>${esc(p.author)}</span><span>Cập nhật <time datetime="${p.updated}">${fmtDate(p.updated)}</time></span><span>${p.minutes} phút đọc</span></div>
   </header>
-  <div class="cover">${img([p.cover, POOL.cocktail[0]], 1400, p.coverAlt, { eager: true, ratio: [16, 8] })}</div>
+  <div class="cover">${img([p.cover, POOL.cocktail[0]], 1400, p.coverAlt, { eager: true, ratio: [16, 8], set: 'hero' })}</div>
   <div class="post-grid">
     <div class="prose">${p.html}
       <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, đặt bàn không cần cọc, hạng thành viên giảm đến 10% bill.</p><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></aside>
@@ -1421,7 +1510,7 @@ function homePage() {
   const citiesWithBars = CITIES.filter(c => BARS.some(b => b.city === c.id));
   const seoBlock = (POSTS.length ? `<section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
-    <div class="grid">${POSTS.slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>
+    <div class="grid">${POSTS.slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>
   </div></section>` : '') + `
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Đặt bàn bar toàn quốc</div><h2>Bar Hà Nội, Sài Gòn và 12 thành phố</h2></div></div>
@@ -1661,6 +1750,7 @@ write('_headers', `/*
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store
 `);
+await makeThumbs();
 await minifyAll();
 console.log(`Đã build: ${CITIES.length} trang thành phố, ${BARS.length} trang bar, ${POSTS.length} bài viết. Lập chỉ mục: ${INDEX ? 'BẬT' : 'TẮT (demo)'}.`);
 if (AN_LOG) { fs.writeFileSync(process.env.AN_SO_NHA_LOG, JSON.stringify(AN_LOG, null, 1)); console.log(`Ẩn số nhà (lưới an toàn): bỏ ${AN_LOG.length} cụm, ghi ở ${process.env.AN_SO_NHA_LOG}.`); }
