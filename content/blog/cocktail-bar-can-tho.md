@@ -84,6 +84,8 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 Xem thêm [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/) và [mocktail](/blog/mocktail-do-uong-khong-con-o-bar/).
 
+Đi nhiều thành phố thì xem [bản đồ cocktail bar 9 thành phố Việt Nam](/blog/cocktail-bar/).
+
 ## Câu hỏi thường gặp
 
 ### Cocktail bar nào ở Cần Thơ yên tĩnh để hẹn hò?

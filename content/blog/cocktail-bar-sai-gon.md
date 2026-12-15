@@ -80,6 +80,8 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 - Mức chi tham khảo: từ 300.000đ/người
 
+## Thêm một cocktail bar kể chuyện ở Quận 1
+
 ### Ministry Social Club
 
 [Ministry Social Club](/bar/ministry-social-club/) nằm trên tầng 3 một khách sạn ở Quận 1, trước đây tên Ministry of Men. Không gian gỗ, da, đèn ấm như căn nhà phố Hà Lan xưa. Mỗi ly trong menu đặt theo một nhân vật nổi tiếng kèm câu chuyện riêng, ngồi quầy để bartender kể. Quán có tên trong danh sách Best Asia 100 Bars 2024 của Tatler Asia.
@@ -116,7 +118,9 @@ Nhiều quán cocktail ít chỗ. Gọi 0838 000 222 hoặc để lại số, t�
 4. **Đi một tối nhiều quán:** STIR, Snuffbox, Drinking & Healing, Madam Kew đều ở Quận 1, cách nhau không xa.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
-Uống xong còn sức quẩy thì xem tiếp [club Sài Gòn](/blog/club-sai-gon/). Xem thêm [speakeasy Việt Nam](/blog/speakeasy-viet-nam/), [whisky cho người mới](/blog/whisky-cho-nguoi-moi/) và [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
+Uống xong còn sức quẩy thì xem tiếp [bài tổng hợp club quẩy đêm Sài Gòn](/blog/club-sai-gon/). Xem thêm [speakeasy Việt Nam](/blog/speakeasy-viet-nam/), [whisky cho người mới](/blog/whisky-cho-nguoi-moi/) và [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
+
+Đi nhiều thành phố thì xem [bản đồ cocktail bar 9 thành phố Việt Nam](/blog/cocktail-bar/).
 
 ## Câu hỏi thường gặp
 

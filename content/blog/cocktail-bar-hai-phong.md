@@ -95,6 +95,8 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ng
 
 Thích bia hơn? Xem [pub Hải Phòng](/pub-hai-phong/).
 
+Đi nhiều thành phố thì xem [bản đồ cocktail bar 9 thành phố Việt Nam](/blog/cocktail-bar/).
+
 ## Câu hỏi thường gặp
 
 ### Cocktail bar Hải Phòng tập trung ở đâu?

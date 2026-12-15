@@ -121,9 +121,11 @@ Nhiều quán cocktail ở Hà Nội ít chỗ. Gọi 0838 000 222 hoặc để 
 4. **Thử món vị Việt** như cocktail Phở ở Nê, hoặc cocktail thảo mộc ở The Alchemist.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
-Ghé Workshop14 ở Tây Hồ mà muốn đổi sang bia thủ công, cùng phường Quảng An có [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/), xưởng bia tự nấu với IPA, pale ale, stout, có bàn shuffleboard cho nhóm đông. Tối muốn quẩy thì xem [club Hà Nội](/blog/club-ha-noi/), muốn so thêm quán thì xem [top bar Hà Nội](/blog/top-bar-ha-noi/).
+Ghé Workshop14 ở Tây Hồ mà muốn đổi sang bia thủ công, cùng phường Quảng An có [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/), xưởng bia tự nấu với IPA, pale ale, stout, có bàn shuffleboard cho nhóm đông. Tối muốn quẩy thì xem [bài gợi ý club quẩy đêm Hà Nội](/blog/club-ha-noi/), muốn so thêm quán thì xem [top 6 bar Hà Nội](/blog/top-bar-ha-noi/).
 
 Chưa quen gọi cocktail? Đọc [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/). Thích quán ẩn mình, xem [speakeasy Việt Nam](/blog/speakeasy-viet-nam/); muốn nghe nhạc sống, xem [jazz bar](/blog/jazz-bar/).
+
+Đi nhiều thành phố thì xem [bản đồ cocktail bar 9 thành phố Việt Nam](/blog/cocktail-bar/).
 
 ## Câu hỏi thường gặp
 

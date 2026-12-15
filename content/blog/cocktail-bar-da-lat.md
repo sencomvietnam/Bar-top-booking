@@ -106,6 +106,8 @@ Quán cocktail Đà Lạt thường nhỏ, cuối tuần dễ hết chỗ. Gọi
 
 Xem thêm [speakeasy Việt Nam](/blog/speakeasy-viet-nam/) và [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
 
+Đi nhiều thành phố thì xem [bản đồ cocktail bar 9 thành phố Việt Nam](/blog/cocktail-bar/).
+
 ## Câu hỏi thường gặp
 
 ### Cocktail bar nào ở Đà Lạt dùng nguyên liệu địa phương?

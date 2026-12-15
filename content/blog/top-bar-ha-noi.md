@@ -102,7 +102,7 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 
 Nếu bạn thích không gian yên tĩnh hơn, xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/), [lounge Hà Nội](/lounge-ha-noi/) hoặc [pub Hà Nội](/pub-ha-noi/). Danh sách đầy đủ ở trang [bar Hà Nội](/bar-ha-noi/) và [club Hà Nội](/club-ha-noi/).
 
-Đọc riêng từng kiểu quán: [club Hà Nội](/blog/club-ha-noi/) cho tối muốn quẩy, [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) cho tối ngồi nhâm nhi, [bar Hồ Tây](/blog/bar-ho-tay/) nếu muốn ngồi gần hồ.
+Đọc thêm bài gợi ý theo từng kiểu quán: [6 club, lounge quẩy đêm Hà Nội](/blog/club-ha-noi/) cho tối muốn quẩy, [cẩm nang cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) cho tối ngồi nhâm nhi, [quán bar quanh Hồ Tây](/blog/bar-ho-tay/) nếu muốn ngồi gần hồ.
 
 :::cta
 Đặt bàn top bar Hà Nội tối nay
