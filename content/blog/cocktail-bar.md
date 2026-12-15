@@ -176,7 +176,7 @@ Xem thêm [bài gợi ý quán cocktail Cần Thơ](/blog/cocktail-bar-can-tho/)
 
 - Mức chi tham khảo: từ 350k/người
 
-Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [cocktail bar Nha Trang](/cocktail-bar-nha-trang/).
+Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](/bar-nha-trang/).
 
 ## Bảng so sánh nhanh
 
