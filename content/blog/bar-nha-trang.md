@@ -3,7 +3,7 @@ title: "Bar Nha Trang: 12 quán rooftop, beach club, phố Tây nên đi"
 description: "Bar Nha Trang nào đáng đi? 12 rooftop ngắm vịnh, beach club Trần Phú, club, cocktail bar phố Tây kèm địa chỉ, mức chi tham khảo, đặt bàn không cần cọc."
 keyword: "bar nha trang"
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-15
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Bar Nha Trang trên cao nhìn ra vịnh về đêm"
 tags: [Nha Trang, Rooftop, Beach club]
@@ -11,6 +11,8 @@ city: nt
 bars: [skylight-nha-trang, altitude-rooftop-bar, lunar-rooftop-bar-va-grill, riviera-rooftop-bar-va-restaurant, sailing-club-nha-trang, hk-club-nha-trang, paradise-club, why-not-bar, louisiane-brewhouse, booze-cruise-sports-bar-va-grill, hybrid-nha-trang, wolpertinger-cocktail-vault]
 author: "Ban biên tập TopChill"
 ---
+> **Trả lời nhanh:** Bar Nha Trang phần lớn nằm dọc con đường ven biển, nhìn thẳng ra vịnh. Muốn ngồi sát bãi cát (beachfront bar) có Sailing Club, beach club trên bãi biển từ năm 1994; muốn ngắm biển từ trên cao (sea view bar) có Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton, Skylight trên nóc khách sạn Premier Havana và Lunar Rooftop có khu ngoài trời nhìn ra biển. Mức chi tham khảo từ khoảng 350.000đ–500.000đ mỗi người, gọi 0838 000 222 để giữ bàn, không cần cọc.
+
 **Bar Nha Trang** gắn với biển: phần lớn quán nằm dọc đường Trần Phú nhìn ra vịnh, cộng với khu phố Tây quanh Nguyễn Thiện Thuật và Trần Quang Khải. Bạn có thể ngắm hoàng hôn trên rooftop, ngồi beach club sát bãi biển hoặc đi tiếp sang club đến khuya. Bài này gom 12 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo để bạn chọn nhanh.
 
 ## Bar Nha Trang tập trung ở đâu?
@@ -156,9 +158,9 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 Phần lớn bar Nha Trang nằm dọc đường Trần Phú ven biển và khu phố Tây quanh Nguyễn Thiện Thuật, Trần Quang Khải. Các quán cocktail kín đáo nằm trong hẻm khu Lộc Thọ.
 
-### Rooftop nào ngắm vịnh Nha Trang đẹp?
+### Bar nào ở Nha Trang nhìn ra biển?
 
-Skylight Nha Trang (trên nóc khách sạn Premier Havana), Altitude Rooftop Bar (tầng 28 Sheraton) và Lunar Rooftop Bar & Grill (tầng 4 Nha Trang Center) đều nhìn ra biển và thành phố.
+Ngồi sát bãi biển thì có Sailing Club, beach club ngay trên bãi cát. Ngắm biển từ trên cao thì có Skylight Nha Trang (trên nóc khách sạn Premier Havana), Altitude Rooftop Bar (tầng 28 Sheraton) và Lunar Rooftop Bar & Grill (tầng 4 Nha Trang Center), cả ba đều nhìn ra vịnh và thành phố.
 
 ### Đi bar ở Nha Trang hết bao nhiêu tiền?
 
