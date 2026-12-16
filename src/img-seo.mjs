@@ -32,10 +32,12 @@ const info = new Map(); // '/img/...' → {owner, i}
 const owners = [];
 for (const b of BARS) {
   const city = CITY[b.city] || '', type = b.type || 'Bar';
+  // Tránh lặp "Thành phố Hạ Long, Hạ Long" khi khu vực đã chứa tên thành phố.
+  const where = b.area && city && b.area.toLowerCase().includes(city.toLowerCase()) ? b.area : [b.area, city].filter(Boolean).join(', ');
   owners.push({ e: b, kind: 'bar', name: b.name, url: `${SITE}/bar/${barSlug(b)}/`,
     prefix: `${slugify(b.name)}-${slugify(type)}-${slugify(city)}-khong-gian-`,
-    alt: i => `${b.name} – ${type} tại ${b.area ? b.area + ', ' : ''}${city}${i ? ' – ảnh ' + (i + 1) : ''}`,
-    desc: `${b.name}, ${type.toLowerCase()} ${b.area ? 'tại ' + b.area + ', ' : ''}${city}. Đặt bàn qua ${BRAND}, hotline ${HOT}.`,
+    alt: i => `${b.name} – ${type} tại ${where}${i ? ' – ảnh ' + (i + 1) : ''}`,
+    desc: `${b.name}, ${type.toLowerCase()} ${where ? 'tại ' + where : ''}. Đặt bàn qua ${BRAND}, hotline ${HOT}.`,
     keywords: [b.name, `${type.toLowerCase()} ${city.toLowerCase()}`, `bar ${city.toLowerCase()}`, 'đặt bàn bar', 'TopChill'] });
 }
 for (const k of KTV) {
