@@ -1,5 +1,5 @@
 ---
-title: "Club Nha Trang: 4 club đường Trần Phú, Vân Đồn đi đêm"
+title: "Club Nha Trang: 4 club ven biển, gần trung tâm đi đêm"
 description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana, Paradise Club hơn 1.000 m² ven biển, DOM industrial, Yasaka Club kèm giờ mở cửa, mức chi."
 keyword: "club nha trang"
 date: 2026-12-03
@@ -11,7 +11,7 @@ city: nt
 bars: [paradise-club, hk-club-nha-trang, dom, yasaka-club, booze-cruise-sports-bar-va-grill]
 author: "Ban biên tập TopChill"
 ---
-**Club Nha Trang** tập trung dọc **đường Trần Phú ven biển**, đi bộ được từ các khách sạn trung tâm, nên rất tiện cho khách du lịch muốn quẩy sau bữa tối hải sản. Bài này gom 4 club có thật, kèm địa chỉ, giờ mở cửa và mức chi tham khảo, thông tin kiểm tra từ nguồn công khai ngày 03/12/2026.
+**Club Nha Trang** tập trung ở **khu ven biển trung tâm**, đi bộ được từ các khách sạn trung tâm, nên rất tiện cho khách du lịch muốn quẩy sau bữa tối hải sản. Bài này gom 4 club có thật, kèm địa chỉ, giờ mở cửa và mức chi tham khảo, thông tin kiểm tra từ nguồn công khai ngày 03/12/2026.
 
 Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/).
 

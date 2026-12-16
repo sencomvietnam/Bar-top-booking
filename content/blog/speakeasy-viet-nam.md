@@ -120,7 +120,7 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 
 ### Bittersweet & Co. (Phú Quốc)
 
-[Bittersweet & Co.](/bar/bittersweet-va-co/) ở 185 Trần Hưng Đạo, mở từ năm 2016, được xem là speakeasy đầu tiên trên đảo. Lối vào là **cánh cửa bí mật trong một cửa hàng sô-cô-la**, không có thực đơn cố định, mỗi ly pha riêng theo sở thích.
+[Bittersweet & Co.](/bar/bittersweet-va-co/) ở trung tâm Dương Đông, mở từ năm 2016, được xem là speakeasy đầu tiên trên đảo. Lối vào là **cánh cửa bí mật trong một cửa hàng sô-cô-la**, không có thực đơn cố định, mỗi ly pha riêng theo sở thích.
 
 - Giờ mở cửa: 18:00 – 01:00
 - Mức chi tham khảo: từ 300.000đ/người

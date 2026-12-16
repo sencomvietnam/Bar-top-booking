@@ -55,7 +55,7 @@ Hợp người đi một mình muốn có chút không khí sôi động. Xem th
 
 ### Bittersweet & Co. – speakeasy pha theo yêu cầu (Phú Quốc)
 
-[Bittersweet & Co.](/bar/bittersweet-va-co/) ở 185 Trần Hưng Đạo, Dương Đông, đối diện Salinda Resort, mở từ năm 2016. Lối vào là **cánh cửa bí mật trong một cửa hàng sô-cô-la**, bên trong **không có menu cố định**: bartender hỏi sở thích rồi pha riêng cho bạn.
+[Bittersweet & Co.](/bar/bittersweet-va-co/) ở trung tâm Dương Đông, đối diện Salinda Resort, mở từ năm 2016. Lối vào là **cánh cửa bí mật trong một cửa hàng sô-cô-la**, bên trong **không có menu cố định**: bartender hỏi sở thích rồi pha riêng cho bạn.
 
 - Giờ mở cửa: 18:00 – 01:00
 - Mức chi tham khảo: 300.000đ – 700.000đ/người

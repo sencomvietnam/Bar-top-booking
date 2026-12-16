@@ -48,7 +48,7 @@ Phú Quốc có nhiều beach club nhất, phần lớn nằm dọc Bãi Trườ
 
 ### Shri Beach Club & Bar
 
-[Shri Beach Club & Bar](/bar/shri-beach-club-va-bar/) trên đường Trần Hưng Đạo, khu Dương Tơ, mở từ sáng đến tối, không gian mở ra biển và có nhạc sống, hợp ai muốn dành cả ngày trên bãi biển.
+[Shri Beach Club & Bar](/bar/shri-beach-club-va-bar/) ở khu Dương Tơ, mở từ sáng đến tối, không gian mở ra biển và có nhạc sống, hợp ai muốn dành cả ngày trên bãi biển.
 
 - Giờ mở cửa: 10:00 – 22:00
 - Mức chi tham khảo: từ 450.000đ/người
@@ -135,7 +135,7 @@ Xem thêm bài [bar Vũng Tàu](/bar-vung-tau/).
 | Sailing Club Phu Quoc | Phú Quốc | Phu Quoc Marina, Bãi Trường | Từ 400k/người |
 | OCSEN Beach Bar & Club | Phú Quốc | 124 Trần Hưng Đạo | Từ 350k/người |
 | Sunset Sanato | Phú Quốc | Đường Bào, Dương Tơ | Từ 500k/người |
-| Shri Beach Club | Phú Quốc | Trần Hưng Đạo, Dương Tơ | Từ 450k/người |
+| Shri Beach Club | Phú Quốc | Dương Tơ | Từ 450k/người |
 | Maia Beach Bar | Đà Nẵng | 290 Võ Nguyên Giáp | Từ 500k/người |
 | Vive Océane | Đà Nẵng | Hyatt Regency, 5 Trường Sa | Từ 350k/người |
 | Esco Beach | Đà Nẵng | Lô 12 Võ Nguyên Giáp | Từ 350k/người |

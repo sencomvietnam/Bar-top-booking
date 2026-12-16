@@ -4,6 +4,7 @@
 //  2. Ghi metadata EXIF + XMP vào từng file WebP (tiêu đề, mô tả, nơi đăng TopChill.vn, link trang quán)
 //     bằng cách chèn chunk, KHÔNG nén lại ảnh nên chất lượng giữ nguyên.
 //     Tiêu đề/mô tả lấy từ imageSeo trong data.json nếu có (cùng alt/title/caption hiển thị trên web).
+//     KHÔNG ghi địa chỉ/số nhà vào metadata (chỉ khu vực + thành phố) – quyết định 16/12/2026.
 //     Bản quyền ghi trung thực: ảnh TopChill tự có → © TopChill.vn; ảnh sưu tầm/ảnh minh hoạ → ghi rõ nguồn.
 // Dùng: node src/img-seo.mjs        (sửa thật)
 //       node src/img-seo.mjs --check (chỉ báo ảnh chưa chuẩn, exit 1 nếu có)
@@ -34,7 +35,7 @@ for (const b of BARS) {
   owners.push({ e: b, kind: 'bar', name: b.name, url: `${SITE}/bar/${barSlug(b)}/`,
     prefix: `${slugify(b.name)}-${slugify(type)}-${slugify(city)}-khong-gian-`,
     alt: i => `${b.name} – ${type} tại ${b.area ? b.area + ', ' : ''}${city}${i ? ' – ảnh ' + (i + 1) : ''}`,
-    desc: `${b.name}, ${type.toLowerCase()} ${b.area ? 'tại ' + b.area + ', ' : ''}${city}${b.addr ? '. Địa chỉ: ' + b.addr : ''}. Đặt bàn qua ${BRAND}, hotline ${HOT}.`,
+    desc: `${b.name}, ${type.toLowerCase()} ${b.area ? 'tại ' + b.area + ', ' : ''}${city}. Đặt bàn qua ${BRAND}, hotline ${HOT}.`,
     keywords: [b.name, `${type.toLowerCase()} ${city.toLowerCase()}`, `bar ${city.toLowerCase()}`, 'đặt bàn bar', 'TopChill'] });
 }
 for (const k of KTV) {
@@ -42,7 +43,7 @@ for (const k of KTV) {
   owners.push({ e: k, kind: 'ktv', name: k.name, url: `${SITE}/karaoke/${k.slug || slugify(k.name)}/`,
     prefix: `${k.slug || slugify(k.name)}-khong-gian-karaoke-ha-noi-`,
     alt: i => `${k.name} – karaoke ${area ? area + ', ' : ''}Hà Nội${i ? ' – ảnh ' + (i + 1) : ''}`,
-    desc: `${k.name}, quán karaoke ${area ? area + ', ' : ''}Hà Nội${k.addr ? '. Địa chỉ: ' + k.addr : ''}. Đặt phòng hát qua ${BRAND}, hotline ${HOT}.`,
+    desc: `${k.name}, quán karaoke ${area ? area + ', ' : ''}Hà Nội. Đặt phòng hát qua ${BRAND}, hotline ${HOT}.`,
     keywords: [k.name, `karaoke ${area.toLowerCase()}`.trim(), 'karaoke hà nội', 'TopChill'] });
 }
 for (const o of owners) (o.e.images || []).forEach((p, i) => { if (!info.has(p)) info.set(p, { o, i }); });

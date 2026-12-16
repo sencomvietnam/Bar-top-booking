@@ -91,7 +91,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 
 ### Bittersweet & Co.
 
-[Bittersweet & Co.](/bar/bittersweet-va-co/) ở số 185 Trần Hưng Đạo, mở từ năm 2016 và được xem là quán speakeasy đầu tiên trên đảo. Lối vào là một cánh cửa bí mật trong một cửa hàng sô-cô-la, không có thực đơn cố định mà mỗi ly cocktail được pha riêng theo sở thích của khách.
+[Bittersweet & Co.](/bar/bittersweet-va-co/) ở trung tâm Dương Đông, mở từ năm 2016 và được xem là quán speakeasy đầu tiên trên đảo. Lối vào là một cánh cửa bí mật trong một cửa hàng sô-cô-la, không có thực đơn cố định mà mỗi ly cocktail được pha riêng theo sở thích của khách.
 
 - Giờ mở cửa: 18:00 – 01:00
 - Phù hợp: người thích khám phá, cocktail cá nhân hoá
