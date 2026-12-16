@@ -60,7 +60,7 @@ Hợp gia đình, cặp đôi, nhóm bạn.
 
 ## Shri Beach Club & Bar – cả ngày bên biển
 
-[Shri Beach Club & Bar](/bar/shri-beach-club-va-bar/) trên đường Trần Hưng Đạo, khu Dương Tơ, mở từ sáng đến tối, **không gian mở ra biển**, có nhạc sống.
+[Shri Beach Club & Bar](/bar/shri-beach-club-va-bar/) ở khu Dương Tơ, mở từ sáng đến tối, **không gian mở ra biển**, có nhạc sống.
 
 - Giờ mở cửa: 10:00 – 22:00
 - Mức chi tham khảo: 450.000đ – 1.050.000đ/người

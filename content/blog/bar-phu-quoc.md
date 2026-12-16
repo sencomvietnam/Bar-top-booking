@@ -91,7 +91,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 
 ### Bittersweet & Co.
 
-[Bittersweet & Co.](/bar/bittersweet-va-co/) ở số 185 Trần Hưng Đạo, mở từ năm 2016 và được xem là quán speakeasy đầu tiên trên đảo. Lối vào là một cánh cửa bí mật trong một cửa hàng sô-cô-la, không có thực đơn cố định mà mỗi ly cocktail được pha riêng theo sở thích của khách.
+[Bittersweet & Co.](/bar/bittersweet-va-co/) ở khu Cửa Lấp, Dương Tơ, đối diện Salinda Resort, mở từ năm 2016 và được xem là quán speakeasy đầu tiên trên đảo. Lối vào là một cánh cửa bí mật trong một cửa hàng sô-cô-la, không có thực đơn cố định mà mỗi ly cocktail được pha riêng theo sở thích của khách.
 
 - Giờ mở cửa: 18:00 – 01:00
 - Phù hợp: người thích khám phá, cocktail cá nhân hoá
@@ -127,7 +127,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 | Chuồn Chuồn Skybar | Rooftop | Dương Đông | Từ 450k/người |
 | Times Corner Sky Bar | Rooftop | Sunset Town | Từ 500k/người |
 | Teatro Club | Club | Sunset Town | Từ 550k/người |
-| Bittersweet & Co. | Cocktail bar | Dương Đông | Từ 300k/người |
+| Bittersweet & Co. | Cocktail bar | Dương Tơ | Từ 300k/người |
 | Luna Bar | Pub | Dương Đông | Từ 400k/người |
 | Happy Bear Beer Bar | Pub bia thủ công | Dương Đông | Từ 350k/người |
 

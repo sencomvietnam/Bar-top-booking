@@ -58,7 +58,7 @@ Xem thêm danh sách [bar Phú Quốc](/bar-phu-quoc/) và [beach club Phú Qu�
 
 ### Sailing Club Phu Quoc và Shri Beach Club
 
-[Sailing Club](/bar/sailing-club-phu-quoc/) ở Phu Quoc Marina có **hồ bơi vô cực với quầy bar dưới nước**, tối có múa lửa và DJ. [Shri Beach Club](/bar/shri-beach-club-va-bar/) trên Trần Hưng Đạo, khu Dương Tơ, mở 10:00 – 22:00, có nhạc sống, hợp ngồi cả ngày đến chiều tà.
+[Sailing Club](/bar/sailing-club-phu-quoc/) ở Phu Quoc Marina có **hồ bơi vô cực với quầy bar dưới nước**, tối có múa lửa và DJ. [Shri Beach Club](/bar/shri-beach-club-va-bar/) ở khu Dương Tơ, mở 10:00 – 22:00, có nhạc sống, hợp ngồi cả ngày đến chiều tà.
 
 - Mức chi tham khảo: từ 400.000–450.000đ/người
 

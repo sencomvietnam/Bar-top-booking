@@ -55,14 +55,14 @@ Hợp người đi một mình muốn có chút không khí sôi động. Xem th
 
 ### Bittersweet & Co. – speakeasy pha theo yêu cầu (Phú Quốc)
 
-[Bittersweet & Co.](/bar/bittersweet-va-co/) ở 185 Trần Hưng Đạo, Dương Đông, đối diện Salinda Resort, mở từ năm 2016. Lối vào là **cánh cửa bí mật trong một cửa hàng sô-cô-la**, bên trong **không có menu cố định**: bartender hỏi sở thích rồi pha riêng cho bạn.
+[Bittersweet & Co.](/bar/bittersweet-va-co/) ở khu Cửa Lấp, Dương Tơ, đối diện Salinda Resort, mở từ năm 2016. Lối vào là **cánh cửa bí mật trong một cửa hàng sô-cô-la**, bên trong **không có menu cố định**: bartender hỏi sở thích rồi pha riêng cho bạn.
 
 - Giờ mở cửa: 18:00 – 01:00
 - Mức chi tham khảo: 300.000đ – 700.000đ/người
 
 Kiểu quán lý tưởng cho khách lẻ vì cuộc trò chuyện với bartender chính là trải nghiệm.
 
-![Không gian speakeasy Bittersweet & Co. ở Dương Đông, Phú Quốc](/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-02-topchill.webp)
+![Không gian speakeasy Bittersweet & Co. ở Dương Tơ, Phú Quốc](/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-02-topchill.webp)
 
 ### Imperial Craft Bia Brewpub – 14 vòi bia thủ công (Huế)
 
