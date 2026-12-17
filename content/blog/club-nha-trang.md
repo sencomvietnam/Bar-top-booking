@@ -3,7 +3,7 @@ title: "Club Nha Trang: 4 club ven biển và trung tâm đi đêm"
 description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana, Paradise Club hơn 1.000 m² ven biển, DOM industrial, Yasaka Club kèm giờ mở cửa, mức chi."
 keyword: "club nha trang"
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-17
 cover: /img/bars/nt/131-paradise-club/paradise-club-club-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Không gian Paradise Club, club Nha Trang ven biển"
 tags: [Nha Trang, Club, Đi chơi khuya]
@@ -17,7 +17,7 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 
 ## Paradise Club – club lớn ven biển
 
-[Paradise Club](/bar/paradise-club/) trong khu Công viên Bốn Mùa, 38 Trần Phú, một trong những club lâu năm của Nha Trang.
+[Paradise Club](/bar/paradise-club/) trong khu Công viên Bốn Mùa trên đường Trần Phú, một trong những club lâu năm của Nha Trang.
 
 - **Diện tích hơn 1.000 m²**, loa McCauley, laser, khói CO2, màn LED 3D trên sân khấu
 - Có **khu sofa VIP và Super VIP** cho nhóm
@@ -29,7 +29,7 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 
 ## HK Club – dưới hầm khách sạn Havana
 
-[HK Club](/bar/hk-club-nha-trang/) ở 38 Trần Phú, **tên cũ là Havana Club**, nằm dưới tầng hầm đối diện và nối với khách sạn Havana, hoạt động từ 2014.
+[HK Club](/bar/hk-club-nha-trang/) trên đường Trần Phú, **tên cũ là Havana Club**, nằm dưới tầng hầm đối diện khách sạn Havana, hoạt động từ 2014.
 
 - **Trần phủ đèn LED 3D**, DJ chơi đến khuya
 - **Miễn phí vé vào cửa** (theo nguồn công khai)
@@ -40,7 +40,7 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 
 ## DOM – club phong cách industrial
 
-[DOM](/bar/dom/) ở 51A Vân Đồn, Phước Hòa, cách xa dải Trần Phú một chút. **Nội thất industrial**: quầy bar trung tâm, tường gạch thô, đèn neon.
+[DOM](/bar/dom/) là club theo **phong cách industrial**: quầy bar trung tâm, tường gạch thô, đèn neon.
 
 - Nhạc: Vinahouse, EDM, deep house
 - Giờ mở cửa: 20:00 – 02:00
@@ -60,9 +60,9 @@ Các club trên thường đóng khoảng 2h. Muốn ngồi tiếp thì [Booze C
 
 | Club | Địa chỉ | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
-| Paradise Club | 38 Trần Phú | >1.000 m², VIP, Super VIP | 20:00 – 02:00 | 500k–900k/người |
-| HK Club | 38 Trần Phú (hầm) | Trần LED 3D, vào cửa miễn phí | 21:00 – 02:00 | 450k–850k/người |
-| DOM | 51A Vân Đồn | Industrial, Vinahouse | 20:00 – 02:00 | Liên hệ |
+| Paradise Club | Công viên Bốn Mùa, Trần Phú | >1.000 m², VIP, Super VIP | 20:00 – 02:00 | 500k–900k/người |
+| HK Club | Trần Phú (hầm, đối diện KS Havana) | Trần LED 3D, vào cửa miễn phí | 21:00 – 02:00 | 450k–850k/người |
+| DOM | Gọi tổng đài | Industrial, Vinahouse | 20:00 – 02:00 | Liên hệ |
 | Yasaka Club | 18 Trần Phú | Gần biển | Liên hệ | Liên hệ |
 
 Giờ mở cửa và mức chi là thông tin tham khảo, có thể thay đổi theo mùa du lịch.
@@ -86,7 +86,7 @@ Xem thêm [bar mở xuyên đêm](/blog/bar-mo-xuyen-dem/) và [kinh nghiệm đ
 
 ### Club nào ở Nha Trang lớn nhất?
 
-Paradise Club trong Công viên Bốn Mùa, 38 Trần Phú, diện tích hơn 1.000 m², có khu VIP và Super VIP.
+Paradise Club trong Công viên Bốn Mùa trên đường Trần Phú, diện tích hơn 1.000 m², có khu VIP và Super VIP.
 
 ### Club Nha Trang mở cửa đến mấy giờ?
 
