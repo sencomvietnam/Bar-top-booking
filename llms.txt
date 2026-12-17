@@ -225,14 +225,14 @@
 - [H Club](https://topchill.vn/bar/h-club/) (Điểm TopChill 8.6/10, điểm biên tập) (sức chứa ~1200 khách, có khu VIP): Club, Bãi Cháy. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [Chill Beach Bar](https://topchill.vn/bar/chill-beach-bar/) (Điểm TopChill 8.5/10, điểm biên tập): Beach club, Bãi Cháy. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–900k/người
 - [New Hạ Long Club](https://topchill.vn/bar/new-ha-long-club/) (Điểm TopChill 8.3/10, điểm biên tập) (sức chứa ~1500 khách): Club, Yết Kiêu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 600k–1500k/người. Nhạc: Nhạc dance sôi động
+- [Bistro Fou Beach Club](https://topchill.vn/bar/bistro-fou-beach-club/) (Điểm TopChill 8.1/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
+- [Circle Social Club](https://topchill.vn/bar/circle-social-club/) (Điểm TopChill 8.1/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
+- [Level Club](https://topchill.vn/bar/level-club/) (Điểm TopChill 8.1/10, điểm biên tập): Club, Thành phố Móng Cái. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
+- [Sixteen Saloon Móng Cái](https://topchill.vn/bar/sixteen-saloon-mong-cai/) (Điểm TopChill 8.1/10, điểm biên tập): Cocktail bar, Thành phố Móng Cái. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
+- [DG Lounge](https://topchill.vn/bar/dg-lounge/) (Điểm TopChill 8.0/10, điểm biên tập): Lounge, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
+- [Everest Club](https://topchill.vn/bar/everest-club/) (Điểm TopChill 8.0/10, điểm biên tập): Club, Thị xã Quảng Yên. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
 - [Pirates Club](https://topchill.vn/bar/pirates-club/) (Điểm TopChill 8.0/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
-- [Bistro Fou Beach Club](https://topchill.vn/bar/bistro-fou-beach-club/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
-- [Circle Social Club](https://topchill.vn/bar/circle-social-club/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
-- [DG Lounge](https://topchill.vn/bar/dg-lounge/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
-- [Everest Club](https://topchill.vn/bar/everest-club/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thị xã Quảng Yên. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
-- [Level Club](https://topchill.vn/bar/level-club/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thành phố Móng Cái. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
 - [Love Drunkery - Cocktail & More](https://topchill.vn/bar/love-drunkery-cocktail-va-more/) (Điểm TopChill 7.9/10, điểm biên tập): Cocktail bar, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
-- [Sixteen Saloon Móng Cái](https://topchill.vn/bar/sixteen-saloon-mong-cai/) (Điểm TopChill 7.9/10, điểm biên tập): Cocktail bar, Thành phố Móng Cái. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
 - [Sixteen Saloon Hạ Long](https://topchill.vn/bar/sixteen-saloon-ha-long/) (Điểm TopChill 7.9/10, điểm biên tập): Pub, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–650k/người
 - [The Room Mixology](https://topchill.vn/bar/the-room-mixology/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
 - [AMG Lounge & Bar](https://topchill.vn/bar/amg-lounge-va-bar/): Lounge, Thành phố Uông Bí. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
