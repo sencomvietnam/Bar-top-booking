@@ -141,6 +141,8 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 5. **Muốn thử cocktail nguyên liệu Đà Lạt,** hãy nói với bartender khẩu vị của bạn. Xem thêm bài [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
 6. **Đường đèo, dốc:** tuyệt đối không lái xe sau khi uống rượu bia, gọi taxi hoặc xe công nghệ.
 
+Tối nào muốn đổi không khí sang nhạc sàn, đọc bài [gợi ý chọn club Đà Lạt](/blog/club-da-lat/).
+
 ## Câu hỏi thường gặp
 
 ### Bar Đà Lạt tập trung ở đâu?

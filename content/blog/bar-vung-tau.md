@@ -136,6 +136,8 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 Đi Sài Gòn trước khi xuống biển? Xem thêm [bar Sài Gòn](/bar-sai-gon/).
 
+Đã chọn được kiểu quán thì đọc tiếp bài riêng: [lounge Vũng Tàu](/blog/lounge-vung-tau/) cho tối ngồi chill, [cocktail bar Vũng Tàu](/blog/cocktail-bar-vung-tau/) nếu thích nhâm nhi đồ pha chế, và [kinh nghiệm đi club Vũng Tàu](/blog/club-vung-tau/) cho tối muốn quẩy.
+
 ## Câu hỏi thường gặp
 
 ### Bar Vũng Tàu nào ngắm hoàng hôn đẹp?

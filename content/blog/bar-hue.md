@@ -102,6 +102,8 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 
 - Mức chi tham khảo: từ 300.000đ/người
 
+Trong khu phố Tây còn [Oasis Bar](/bar/oasis-bar/), một quán nhỏ quen với khách nước ngoài, không khí vui mà không quá ồn. Muốn tìm chỗ có nhạc sàn, đọc bài [club Huế](/blog/club-hue/).
+
 ## So sánh nhanh bar Huế
 
 | Bar | Loại hình | Địa chỉ | Mức chi tham khảo |

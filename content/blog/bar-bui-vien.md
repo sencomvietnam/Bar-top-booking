@@ -75,6 +75,8 @@ TopChill có thêm các quán dưới đây ngay trên phố Bùi Viện và khu
 
 ![Không gian CABANA CLUB ở số 136 phố Bùi Viện, Quận 1, Sài Gòn](/img/bars/sg/252-cabana-club/cabana-club-club-sai-gon-khong-gian-04-topchill.webp)
 
+Ngoài mấy quán trên, khu phố Tây phường Phạm Ngũ Lão còn [86 Phố Tây](/bar/86-pho-tay/) và [Viet Star Buffet Club](/bar/viet-star-buffet-club/), hợp đi theo nhóm, nhớ báo trước số người. Nếu nhóm có người muốn ăn tối trước khi uống, [Waikiki Bar & Restaurant](/bar/waikiki-bar-va-restaurant/) hoặc [Miss Saigon Restaurant & Bar](/bar/miss-saigon-restaurant-va-bar/) gom cả hai việc vào một chỗ.
+
 ## So sánh nhanh
 
 | Quán | Kiểu | Hợp với | Giờ mở cửa |

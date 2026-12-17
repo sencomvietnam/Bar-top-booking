@@ -109,6 +109,8 @@ Cả hai nằm trong phố cổ Bãi Cháy, Sun World Halong Park. [Brothers Pub
 
 - Mức chi tham khảo: từ 300.000đ/người
 
+Ở Bãi Cháy còn có [Pirates Club](/bar/pirates-club/), trang trí như một con tàu cướp biển, có đêm tiệc theo chủ đề và biểu diễn trực tiếp. Phía phường Cao Thắng thì có [The Room Mixology](/bar/the-room-mixology/). Muốn so sánh các club với nhau, đọc bài [club Hạ Long](/blog/club-ha-long/).
+
 ## So sánh nhanh bar Hạ Long
 
 | Bar | Loại hình | Khu vực | Mức chi tham khảo |

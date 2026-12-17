@@ -104,6 +104,8 @@ Nếu bạn thích không gian yên tĩnh hơn, xem thêm [rooftop bar Hà Nội
 
 Đọc thêm bài gợi ý theo từng kiểu quán: [6 club, lounge quẩy đêm Hà Nội](/blog/club-ha-noi/) cho tối muốn quẩy, [cẩm nang cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) cho tối ngồi nhâm nhi, [quán bar quanh Hồ Tây](/blog/bar-ho-tay/) nếu muốn ngồi gần hồ.
 
+Thích ở hẳn trong phố cổ thì còn [Bauhaus](/bar/bauhaus/), club nhạc điện tử ở phường Hàng Bạc, và [The Diners Club](/bar/the-diners-club/) bên Hàng Buồm. Xuống phía phường Hàng Bài có [Emoi Izakaya](/bar/emoi-izakaya/). Muốn chỗ ngồi nói chuyện được hơn, đọc bài [cách chọn lounge Hà Nội](/blog/lounge-ha-noi/).
+
 :::cta
 Đặt bàn top bar Hà Nội tối nay
 Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
