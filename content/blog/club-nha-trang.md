@@ -11,7 +11,7 @@ city: nt
 bars: [paradise-club, hk-club-nha-trang, dom, yasaka-club, booze-cruise-sports-bar-va-grill]
 author: "Ban biên tập TopChill"
 ---
-**Club Nha Trang** tập trung ở **khu ven biển trung tâm**, đi bộ được từ các khách sạn lân cận, nên rất tiện cho khách du lịch muốn quẩy sau bữa tối hải sản. Bài này gom 4 club có thật, kèm khu vực, giờ mở cửa và mức chi tham khảo, thông tin kiểm tra từ nguồn công khai ngày 03/12/2026.
+**Club Nha Trang** tập trung ở **khu ven biển trung tâm**, đi bộ được từ các khách sạn lân cận, nên rất tiện cho khách du lịch muốn quẩy sau bữa tối hải sản. Bài này gom 4 club có thật, kèm khu vực, giờ mở cửa và mức chi tham khảo, thông tin kiểm tra từ nguồn công khai, cập nhật ngày 17/12/2026.
 
 Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/).
 
@@ -29,7 +29,7 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 
 ## HK Club – dưới hầm khách sạn Havana
 
-[HK Club](/bar/hk-club-nha-trang/) trên đường Trần Phú, **tên cũ là Havana Club**, nằm dưới tầng hầm đối diện khách sạn Havana, hoạt động từ 2014.
+[HK Club](/bar/hk-club-nha-trang/) trên đường Trần Phú, **tên cũ là Havana Club**, nằm dưới tầng hầm đối diện và nối với khách sạn Havana, hoạt động từ 2014.
 
 - **Trần phủ đèn LED 3D**, DJ chơi đến khuya
 - **Miễn phí vé vào cửa** (theo nguồn công khai)
@@ -61,7 +61,7 @@ Các club trên thường đóng khoảng 2h. Muốn ngồi tiếp thì [Booze C
 | Club | Địa chỉ | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
 | Paradise Club | Công viên Bốn Mùa, Trần Phú | >1.000 m², VIP, Super VIP | 20:00 – 02:00 | 500k–900k/người |
-| HK Club | Trần Phú (hầm, đối diện KS Havana) | Trần LED 3D, vào cửa miễn phí | 21:00 – 02:00 | 450k–850k/người |
+| HK Club | Trần Phú (hầm, nối KS Havana) | Trần LED 3D, vào cửa miễn phí | 21:00 – 02:00 | 450k–850k/người |
 | DOM | Gọi tổng đài | Industrial, Vinahouse | 20:00 – 02:00 | Liên hệ |
 | Yasaka Club | 18 Trần Phú | Gần biển | Liên hệ | Liên hệ |
 

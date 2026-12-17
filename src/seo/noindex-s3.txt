@@ -175,6 +175,7 @@ whisky-bar-sai-gon/  # 2 quán
 club-binh-duong/  # 2 quán
 rooftop-bar-hue/  # 2 quán
 lounge-binh-duong/  # 2 quán
+lounge-ha-long/  # 2 quán (17/12: DG Lounge đổi Club → Lounge, AMG chờ nguồn)
 beach-club-ha-long/  # 2 quán
 beach-club-nha-trang/  # 2 quán
 cocktail-bar-nha-trang/  # 2 quán

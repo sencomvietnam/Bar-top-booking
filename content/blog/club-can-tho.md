@@ -11,7 +11,7 @@ city: ct
 bars: [777-club, golf-club, inu-beer-club-va-lounge, knight-beer-club, the-grand-anan-hotel-nightclub]
 author: "Ban biên tập TopChill"
 ---
-**Club Cần Thơ** phần lớn nằm ở **phường Cái Khế, quận Ninh Kiều**, quanh các trục Trần Văn Khéo, Lê Lợi và Trần Phú. Các club cách nhau vài phút taxi, tiện đi nhóm hoặc đổi quán trong đêm. Bài này gom 5 club và beer club có thông tin rõ trong dữ liệu TopChill, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
+**Club Cần Thơ** phần lớn nằm ở **phường Cái Khế, quận Ninh Kiều**, quanh các trục Trần Văn Khéo, Lê Lợi và Trần Phú. Các club cách nhau vài phút taxi, tiện đi nhóm hoặc đổi quán trong đêm. Bài này gom 5 club và beer club có thông tin rõ trong dữ liệu TopChill, kèm khu vực hoặc địa chỉ, giờ mở cửa và mức chi tham khảo.
 
 Xem đủ danh sách tại [club Cần Thơ](/club-can-tho/), [bar Ninh Kiều](/bar-ninh-kieu/) hoặc [bar Cần Thơ](/bar-can-tho/).
 
