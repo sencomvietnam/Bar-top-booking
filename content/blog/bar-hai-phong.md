@@ -138,7 +138,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 Đi tiếp Hạ Long? Xem thêm [bar Hạ Long](/bar-ha-long/). Ở Hà Nội thì xem [top bar Hà Nội](/bar-ha-noi/).
 
-Muốn quẩy đêm thì đọc thêm [kinh nghiệm đi club Hải Phòng](/blog/club-hai-phong/). Nếu ra Cát Bà, [Cat Ba Sky Bar](/bar/cat-ba-sky-bar/) là quầy bar trên tầng mái một khách sạn, nhìn thẳng ra vịnh Lan Hạ.
+Muốn quẩy đêm thì đọc thêm [cách chọn club Hải Phòng](/blog/club-hai-phong/). Nếu ra Cát Bà, [Cat Ba Sky Bar](/bar/cat-ba-sky-bar/) là quầy bar trên tầng mái một khách sạn, nhìn thẳng ra vịnh Lan Hạ.
 
 ## Câu hỏi thường gặp
 

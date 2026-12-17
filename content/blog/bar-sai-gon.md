@@ -130,7 +130,7 @@ Nếu muốn thêm vài lựa chọn khác ở Quận 1: [Zion Sky Lounge & Dini
 - Giờ mở cửa: 11:00 – 00:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-Muốn nghe nhạc sống ở Bến Nghé thì có [Mirage Bar & Lounge](/bar/mirage-bar-va-lounge/), tối nào cũng có biểu diễn, từ jazz nhẹ tới EDM. Đi nhóm bạn muốn quẩy thì hỏi tổng đài thêm về [Tintin Station](/bar/tintin-station/), một club cùng phường.
+Muốn xem biểu diễn trực tiếp ở Bến Nghé thì có [Mirage Bar & Lounge](/bar/mirage-bar-va-lounge/), quán được giới thiệu là đêm nào cũng có chương trình, từ jazz nhẹ tới EDM. Đi nhóm bạn muốn quẩy thì hỏi tổng đài thêm về [Tintin Station](/bar/tintin-station/), một club cùng phường.
 
 ## So sánh nhanh bar Sài Gòn
 

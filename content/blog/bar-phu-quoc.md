@@ -55,7 +55,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 
 - Mức chi tham khảo: từ 500.000đ/người
 
-Muốn xem hết các quán ven biển, đọc bài [beach club Phú Quốc](/blog/beach-club-phu-quoc/). Nếu ở khu Bãi Dài, [Scorpio Bar](/bar/scorpio-bar-vinholidays-fiesta/) là quầy bar trong khách sạn VinHolidays Fiesta, có khung cửa nhìn ra biển.
+Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Quốc](/blog/beach-club-phu-quoc/). Nếu ở khu Bãi Dài, [Scorpio Bar](/bar/scorpio-bar-vinholidays-fiesta/) là quầy bar trong khách sạn VinHolidays Fiesta, có khung cửa nhìn ra biển.
 
 ## Rooftop và sky bar ngắm đảo
 
