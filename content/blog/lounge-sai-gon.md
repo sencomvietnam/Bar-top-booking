@@ -87,6 +87,8 @@ Mức chi của EON Heli Bar, Blank Lounge và 2 Lam Son là **giá tham khảo*
 
 Nếu muốn chỗ nhỏ hơn, có thể hỏi tổng đài về [AMBER Lounge](/bar/amber-lounge/) ở 64 Tôn Thất Thiệp, [Elixir Lounge](/bar/elixir-lounge/) ở 28/1 Ngô Văn Năm và [Emero Lounge](/bar/emero-lounge/) ở 36 Huỳnh Thúc Kháng. Các quán này chưa có giờ mở cửa và giá công bố rõ, **gọi 0838 000 222 để xác nhận** trước khi đi.
 
+Thích shisha thì có [Monkee Lounge](/bar/monkee-lounge/), quán tự gọi mình là "healing lounge". [Astrix Saigon](/bar/astrix-saigon/) là lounge club ở tầng 14, quầy DJ đặt ngay giữa phòng. Ngoài ra có [Millionaire Club & Lounge](/bar/millionaire-club-va-lounge/) ở phường Bến Nghé.
+
 :::cta
 Giữ bàn lounge Sài Gòn tối nay
 Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ngồi đẹp, giờ hoàng hôn và giữ bàn giúp bạn, không cần cọc.

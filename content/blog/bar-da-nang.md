@@ -146,6 +146,8 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 Đi tiếp Huế hay Hội An? Xem thêm [bar Huế](/bar-hue/). Muốn biết gọi gì, đọc [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
 
+Tối nào muốn quẩy hẳn thì đọc [kinh nghiệm đi club Đà Nẵng](/blog/club-da-nang/), còn muốn ngồi yên tĩnh hơn thì xem [cách chọn lounge Đà Nẵng](/blog/lounge-da-nang/). Một chỗ dễ chịu cho buổi gặp bạn bè là [Bamboo 2 Bar](/bar/bamboo-2-bar/), pub ba tầng trang trí bằng tre ở Hải Châu, tầng trên nhìn ra sông Hàn và cầu Rồng.
+
 ## Câu hỏi thường gặp
 
 ### Bar Đà Nẵng tập trung ở đâu?

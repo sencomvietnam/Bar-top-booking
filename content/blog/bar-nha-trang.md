@@ -105,6 +105,8 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 - Giờ mở cửa: 18:00 – 03:00
 - Mức chi tham khảo: từ 350.000đ/người
 
+Nếu muốn vừa ăn tối vừa uống ở phố Tây, [Oasis Bar & Restaurant](/bar/oasis-bar-va-restaurant/) là bar kiêm nhà hàng gần biển. Ra đảo Hòn Tre thì có [The S Hookah](/bar/the-s-hookah/), lounge shisha ở Vinpearl Harbour. Danh sách club đi đêm có trong bài [club Nha Trang](/blog/club-nha-trang/).
+
 ## Cocktail bar kín đáo
 
 ### Hybrid Nha Trang

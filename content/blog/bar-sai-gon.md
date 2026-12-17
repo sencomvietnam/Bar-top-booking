@@ -107,6 +107,8 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 - Mức chi tham khảo: từ 350.000đ/người
 
+Nếu muốn thêm vài lựa chọn khác ở Quận 1: [Zion Sky Lounge & Dining](/bar/zion-sky-lounge-va-dining/) ở tầng 14, ngồi nhìn tháp Bitexco và sông Sài Gòn lúc hoàng hôn rất đẹp. [M Sphinx](/bar/m-sphinx/) là lounge chọn chủ đề Ai Cập, còn [Bodega Saigon](/bar/bodega-saigon/) nhìn từ ngoài giống một tiệm tạp hóa, đi sâu vào trong mới thấy chỗ tiệc tùng.
+
 ## Jazz, club và bia thủ công
 
 ### Sax n' Art Jazz Club
@@ -127,6 +129,8 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 - Giờ mở cửa: 11:00 – 00:00
 - Mức chi tham khảo: từ 300.000đ/người
+
+Muốn nghe nhạc sống ở Bến Nghé thì có [Mirage Bar & Lounge](/bar/mirage-bar-va-lounge/), tối nào cũng có biểu diễn, từ jazz nhẹ tới EDM. Đi nhóm bạn muốn quẩy thì hỏi tổng đài thêm về [Tintin Station](/bar/tintin-station/), một club cùng phường.
 
 ## So sánh nhanh bar Sài Gòn
 
