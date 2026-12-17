@@ -3,7 +3,7 @@ title: "Club Cần Thơ: 5 club, beer club Ninh Kiều đi đêm"
 description: "Club Cần Thơ nào vui? 777 Club có ca sĩ, vũ đoàn, Golf Club, INU Beer Club, Knight Beer Club, nightclub The Grand ANAN: địa chỉ, giờ, mức chi."
 keyword: "club cần thơ"
 date: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-17
 cover: /img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-01-topchill.webp
 coverAlt: "Không gian 777 Club, club Cần Thơ ở quận Ninh Kiều"
 tags: [Cần Thơ, Club, Beer club]
@@ -11,7 +11,7 @@ city: ct
 bars: [777-club, golf-club, inu-beer-club-va-lounge, knight-beer-club, the-grand-anan-hotel-nightclub]
 author: "Ban biên tập TopChill"
 ---
-**Club Cần Thơ** gần như dồn hết về **phường Cái Khế, quận Ninh Kiều**, quanh các trục Trần Văn Khéo, Lê Lợi và Trần Phú. Các club cách nhau vài phút taxi, tiện đi nhóm hoặc đổi quán trong đêm. Bài này gom 5 club và beer club có thông tin rõ trong dữ liệu TopChill, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
+**Club Cần Thơ** phần lớn nằm ở **phường Cái Khế, quận Ninh Kiều**, quanh các trục Trần Văn Khéo, Lê Lợi và Trần Phú. Các club cách nhau vài phút taxi, tiện đi nhóm hoặc đổi quán trong đêm. Bài này gom 5 club và beer club có thông tin rõ trong dữ liệu TopChill, kèm khu vực hoặc địa chỉ, giờ mở cửa và mức chi tham khảo.
 
 Xem đủ danh sách tại [club Cần Thơ](/club-can-tho/), [bar Ninh Kiều](/bar-ninh-kieu/) hoặc [bar Cần Thơ](/bar-can-tho/).
 
@@ -32,9 +32,9 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 - Mức chi tham khảo: 400.000đ – 1.100.000đ/người
 - Đặt qua TopChill: giảm 5% bill
 
-## Golf Club – club lớn ở Cái Khế
+## Golf Club – club lớn ở Ninh Kiều
 
-[Golf Club](/bar/golf-club/) ở 16A Lê Lợi, Cái Khế, thường được nhắc trong nhóm club lớn của thành phố.
+[Golf Club](/bar/golf-club/) ở quận Ninh Kiều, thường được nhắc trong nhóm club lớn của thành phố.
 
 - Hệ thống **âm thanh, ánh sáng nhập khẩu**, DJ chơi nhạc điện tử
 - Có **dàn dancer biểu diễn**
@@ -44,7 +44,7 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 
 Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
 
-![Không gian Golf Club ở phường Cái Khế, Cần Thơ](/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-02-topchill.webp)
+![Không gian Golf Club ở quận Ninh Kiều, Cần Thơ](/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-02-topchill.webp)
 
 ## INU Beer Club & Lounge – beer club có tầng lửng
 
@@ -60,7 +60,7 @@ Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
 
 ## Knight Beer Club – bàn thoáng, có shisha
 
-[Knight Beer Club](/bar/knight-beer-club/) ở 27 Lê Lợi, Cái Khế, gần trung tâm Ninh Kiều, chỉ cách Golf Club một đoạn ngắn.
+[Knight Beer Club](/bar/knight-beer-club/) ở 27 Lê Lợi, Cái Khế, gần trung tâm Ninh Kiều.
 
 - Không gian rộng, **bàn đặt thoáng**, nhạc mạnh
 - Có phục vụ shisha, nhân viên được khách khen nhiệt tình
@@ -73,17 +73,17 @@ Hợp nhóm bạn muốn ngồi uống bia, nghe nhạc sôi động.
 
 ## The Grand ANAN Hotel Nightclub – trong khách sạn
 
-[The Grand ANAN Hotel Nightclub](/bar/the-grand-anan-hotel-nightclub/) nằm trong khu phức hợp khách sạn The Grand ANAN, 139A Trần Văn Khéo, ngay gần 777 Club. Tiện cho khách lưu trú và người dân muốn chơi đêm ở trung tâm. Giờ mở cửa: gọi tổng đài để xác nhận. Mức chi tham khảo: 600.000đ – 1.000.000đ/người.
+[The Grand ANAN Hotel Nightclub](/bar/the-grand-anan-hotel-nightclub/) nằm trong khu phức hợp khách sạn The Grand ANAN trên đường Trần Văn Khéo, cùng tuyến với 777 Club. Tiện cho khách lưu trú và người dân muốn chơi đêm ở trung tâm. Giờ mở cửa: gọi tổng đài để xác nhận. Mức chi tham khảo: 600.000đ – 1.000.000đ/người.
 
 ## So sánh nhanh 5 club Cần Thơ
 
 | Quán | Địa chỉ | Kiểu | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
 | 777 Club | 127 Trần Văn Khéo | Club, ca sĩ, vũ đoàn | 17:00 – 02:00 | 400k–1.100k/người |
-| Golf Club | 16A Lê Lợi | Club nhạc điện tử | Liên hệ | 500k–1.100k/người |
+| Golf Club | Ninh Kiều | Club nhạc điện tử | Liên hệ | 500k–1.100k/người |
 | INU Beer Club & Lounge | 81A Trần Phú | Beer club, lounge | 16:00 – 01:00 | 600k–1.100k/người |
 | Knight Beer Club | 27 Lê Lợi | Beer club, shisha | Liên hệ | 450k–850k/người |
-| The Grand ANAN Nightclub | 139A Trần Văn Khéo | Nightclub khách sạn | Liên hệ | 600k–1.000k/người |
+| The Grand ANAN Nightclub | Trần Văn Khéo | Nightclub khách sạn | Liên hệ | 600k–1.000k/người |
 
 Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đổi theo đêm sự kiện.
 
