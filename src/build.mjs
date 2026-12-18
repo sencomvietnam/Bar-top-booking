@@ -1095,15 +1095,20 @@ function hubImages(pathRel, bars) {
   const BAR_FIRST = hubImages.first || (hubImages.first = new Set(BARS.map(x => (x.images || [])[0]).filter(Boolean)));
   for (const b of bars) { hero = realImgs(b).find(m => !HERO_USED.has(m.src) && !BAR_FIRST.has(m.src)) || null; if (hero) break; }
   if (hero) HERO_USED.add(hero.src);
+  // Alt/chú thích của trang quán ghi "không gian ảnh 2/5": trên trang tổng hợp đổi thành "không gian quán".
+  const tidy = m => m && ({ ...m, ...Object.fromEntries(['alt', 'title', 'caption'].filter(k => m[k]).map(k => [k, String(m[k]).replace(/:\s*không gian ảnh \d+\/\d+\s*$/i, ': không gian quán')])) });
+  hero = tidy(hero);
   const gal = [];
   const used = new Set([hero && hero.src]);
-  for (const b of bars) { if (gal.length >= 4) break; if (hero && b === hero.b) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
-  // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 4.
-  for (const b of bars) { if (gal.length >= 4) break; for (const m of realImgs(b, 800)) { if (gal.length >= 4) break; if (!used.has(m.src)) { gal.push(m); used.add(m.src); } } }
+  for (const b of bars) { if (gal.length >= 5) break; if (hero && b === hero.b) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
+  // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 5 (lưới .gal 5 ô).
+  for (const b of bars) { if (gal.length >= 5) break; for (const m of realImgs(b, 800)) { if (gal.length >= 5) break; if (!used.has(m.src)) { gal.push(m); used.add(m.src); } } }
+  gal.splice(0, gal.length, ...gal.map(tidy));
   const crops = hero && ANH_LON.has(pathRel) ? ratioCrops(hero.src) : [];
   HUB_IMGS.set(pathRel, [hero, ...gal].filter(Boolean).map(m => ({ src: m.src, alt: m.alt, title: m.title, caption: m.caption })));
   // Không có ảnh chính đạt chuẩn: og:image lấy ảnh tự host khác ảnh đầu của quán (ảnh đầu là og:image của trang quán).
-  const ogAlt = hero ? null : (bars.flatMap(x => (x.images || []).slice(1)).find(u => /^\/?img\//.test(u) && !HUB_OG_USED.has(u)) || null);
+  // Chỉ ảnh sạch: không thuộc sitemap-anh-bo.txt (9Life), không minh hoạ, chưa làm ảnh chính/og trang khác. Hết ảnh sạch thì giữ ảnh cũ.
+  const ogAlt = hero ? null : ((bars.flatMap(x => realImgs(x, 800, 1)).find(m => !BAR_FIRST.has(m.src) && !HERO_USED.has(m.src) && !HUB_OG_USED.has(m.src)) || {}).src || null);
   if (ogAlt) HUB_OG_USED.add(ogAlt);
   return { hero, gal, crops, og: crops.length ? crops[0].src : hero ? hero.src : ogAlt };
 }
@@ -1446,9 +1451,8 @@ const cropOk = src => !!src && /^\/?img\/(bars|ktv)\//.test(String(src).replace(
 const postCrops = p => {
   if (!ANH_LON.has(p.path)) return [];
   if (!POST_CROPS.has(p.path)) {
-    const first = hubImages.first || (hubImages.first = new Set(BARS.map(x => (x.images || [])[0]).filter(Boolean)));
-    const fromBars = p.bars.map(sl => BARS.find(b => b.slug === sl)).filter(Boolean).flatMap(b => realImgs(b)).filter(x => !first.has(x.src));
-    const m = [{ src: p.cover, alt: p.coverAlt }, ...(p.imgs || []), ...fromBars].find(x => cropOk(x.src) && !POST_CROP_USED.has(x.src));
+    // Chỉ cắt ảnh thật sự hiện trong bài (ảnh bìa, ảnh thân bài); không có ảnh sạch thì không cắt.
+    const m = [{ src: p.cover, alt: p.coverAlt }, ...(p.imgs || [])].find(x => cropOk(x.src) && !POST_CROP_USED.has(x.src));
     if (m) POST_CROP_USED.add(m.src);
     POST_CROPS.set(p.path, m ? ratioCrops(m.src).map(c => ({ ...c, alt: m.alt })) : []);
   }
