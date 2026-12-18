@@ -1597,7 +1597,7 @@ function homePage() {
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
     <div class="grid">${POSTS.slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Cẩm nang bar theo thành phố</h3>
-    <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}
+    <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}
   </div></section>` : '') + `
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Đặt bàn bar toàn quốc</div><h2>Bar Hà Nội, Sài Gòn và 12 thành phố</h2></div></div>
