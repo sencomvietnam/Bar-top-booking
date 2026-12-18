@@ -516,9 +516,24 @@ function postHeld(p) {
   const held = ALL_POSTS.filter(p => !p.draft && postHeld(p)).map(p => `  - ${p.file}: ${postHeld(p)}`);
   if (held.length) console.log(`Bài chưa đăng (${held.length}):\n${held.join('\n')}`);
 }
+/* Bài trụ cột của từng thành phố (khoá = id trong CITIES, giá trị = slug bài trong content/blog/). Sửa ở đây là đủ:
+   - trang thành phố ghim bài này lên đầu mục "Cẩm nang đi bar";
+   - trang chủ link tới các bài này ở khối "Cẩm nang bar theo thành phố", theo đúng thứ tự dưới đây. */
+const PILLAR = {
+  sg: 'bar-sai-gon', hn: 'top-bar-ha-noi', dn: 'bar-da-nang', ql: 'bar-ha-long', hue: 'bar-hue', hp: 'bar-hai-phong',
+  dl: 'bar-da-lat', vt: 'bar-vung-tau', nt: 'bar-nha-trang', pq: 'bar-phu-quoc', ct: 'bar-can-tho', bd: 'bar-binh-duong',
+};
+const postBySlug = slug => POSTS.find(p => p.slug === slug);
+/* Bài đang lên web và đang index: có trong POSTS (không nháp, không hẹn ngày, không bị tạm dừng) và không có trong src/seo/noindex-s3.txt. */
+const postIndexed = p => !!p && POSTS.includes(p) && !NOINDEX_FOLLOW.has(p.path);
+/* Ngày trong JSON-LD bài viết: ISO 8601 có múi giờ Việt Nam. Frontmatter chỉ có ngày thì lấy giờ cố định 08:00; ngày giữ nguyên. */
+const ldDate = d => { const m = String(d).match(/^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2})(:\d{2})?)?$/); return m ? `${m[1]}T${m[2] || '08:00'}${m[3] || ':00'}+07:00` : d; };
 
 /* ---------- 4. Khung trang ---------- */
-const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: CFG.siteName, alternateName: ['TopChill.vn', 'Top Chill'], url: SITE + '/', logo: { '@type': 'ImageObject', url: url('icon-512.png'), width: 512, height: 512 }, image: url('logo-topchill.jpg'), description: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam: tổng đài giữ bàn 24/7, không cần cọc, thông tin bar có nguồn rõ ràng.', telephone: CFG.hotline, areaServed: 'VN' };
+const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: CFG.siteName, alternateName: ['TopChill.vn', 'Top Chill'], url: SITE + '/', logo: { '@type': 'ImageObject', url: url('icon-512.png'), width: 512, height: 512 }, image: url('logo-topchill.jpg'), description: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam: tổng đài giữ bàn 24/7, không cần cọc, thông tin bar có nguồn rõ ràng.', areaServed: 'VN',
+  /* Hotline ghi trong contactPoint, không để telephone ở gốc: TopChill không có địa chỉ công khai, mà Rich Results Test báo thiếu address
+     khi Organization có telephone ở gốc (Phòng SEO TopChill, 18/12/2026). Trang chủ, /gioi-thieu/ ghi đè contactPoint bằng 'customer service'. */
+  contactPoint: { '@type': 'ContactPoint', telephone: CFG.hotline, contactType: 'reservations', areaServed: 'VN', availableLanguage: 'Vietnamese' } };
 function breadcrumbLd(items) {
   return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: url(it[1]) })) };
 }
@@ -1216,7 +1231,13 @@ function cityPage(c) {
   const desc = S.description || `Danh sách bar ${c.name} nổi bật: rooftop, lounge, club. Xem giá, giờ mở cửa, giá tham khảo và đặt bàn không cần cọc qua TopChill.`;
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path]];
   const faq = cityFaq(c, bars);
-  const related = POSTS.filter(p => p.city === c.id || p.tags.some(t => slugify(t).includes(slugify(c.name)))).concat(POSTS).filter((p, i, a) => a.indexOf(p) === i).slice(0, 3);
+  /* Cẩm nang đi bar: 6 bài đang index. Bài trụ cột (PILLAR) đứng đầu, rồi bài club-<thành phố> nếu có, rồi bài cùng thành phố mới nhất trước.
+     Chưa đủ 6 thì thêm bài chung (không gắn thành phố, không gắn tag thành phố khác), mới nhất trước. */
+  const tagCity = (p, x) => p.tags.some(t => slugify(t).includes(slugify(x.name)));
+  const related = [postBySlug(PILLAR[c.id]), postBySlug('club-' + slugify(c.name)),
+    ...POSTS.filter(p => p.city === c.id || tagCity(p, c)),
+    ...POSTS.filter(p => !p.city && !CITIES.some(x => x.id !== c.id && tagCity(p, x)))]
+    .filter((p, i, a) => postIndexed(p) && a.indexOf(p) === i).slice(0, 6);
   const list = bitems(bars, c);
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
@@ -1390,7 +1411,7 @@ ${related.length ? `<section class="sec"><div class="wrap"><h2>Bài viết liên
   const ld = [
     breadcrumbLd(crumbs),
     { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, image: postLdImages(p),
-      datePublished: p.date, dateModified: p.updated, author: { '@type': 'Organization', name: p.author, url: SITE + '/' }, publisher: ORG,
+      datePublished: ldDate(p.date), dateModified: ldDate(p.updated), author: { '@type': 'Organization', name: p.author, url: SITE + '/' }, publisher: ORG,
       mainEntityOfPage: url(p.path), keywords: [p.keyword, ...p.tags].filter(Boolean).join(', '), wordCount: p.words, inLanguage: 'vi-VN' },
     faqLd(p.faq.filter(f => f.a)),
   ];
@@ -1411,7 +1432,7 @@ function blogIndex() {
 </div>
 <section class="sec"><div class="wrap"><h2>Tìm bar theo thành phố</h2><div class="citylinks">${CITIES.filter(x => BARS.some(b => b.city === x.id)).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)}</a>`).join('')}</div></div></section>`;
   const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'Blog', name: 'Cẩm nang đi bar TopChill', url: url('blog/'), publisher: ORG,
-    blogPost: POSTS.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: url(p.path), datePublished: p.date })) }];
+    blogPost: POSTS.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: url(p.path), datePublished: ldDate(p.date) })) }];
   write('blog/index.html', page({ title: 'Cẩm nang đi bar: kinh nghiệm, bảng giá, review bar | TopChill', desc: 'Kinh nghiệm đi bar lần đầu, giá đặt bàn bar, top bar Hà Nội, Sài Gòn, Đà Nẵng, kinh nghiệm chọn bar và cách đặt bàn không cần cọc.', pathRel: 'blog/', ld, active: 'blog/' }, body));
 }
 
@@ -1570,9 +1591,13 @@ function homePage() {
   let body = APP.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '');
   body = body.replace(/<title>[^<]*<\/title>\n?/, '');
   const citiesWithBars = CITIES.filter(c => BARS.some(b => b.city === c.id));
+  // Bài trụ cột theo thành phố (bảng PILLAR): chỉ bài đang lên web và đang index.
+  const pillarLinks = Object.entries(PILLAR).map(([id, slug]) => ({ c: cityOf(id), p: postBySlug(slug) })).filter(x => x.c && postIndexed(x.p));
   const seoBlock = (POSTS.length ? `<section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
-    <div class="grid">${POSTS.slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>
+    <div class="grid">${POSTS.slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
+    <h3 style="margin:22px 0 10px;font-size:17px">Cẩm nang bar theo thành phố</h3>
+    <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}
   </div></section>` : '') + `
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Đặt bàn bar toàn quốc</div><h2>Bar Hà Nội, Sài Gòn và 12 thành phố</h2></div></div>
