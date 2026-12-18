@@ -1,0 +1,13 @@
+# Trang được thêm 3 bản cắt ảnh 16:9, 4:3, 1:1 cho JSON-LD và og:image 16:9 (Ảnh lớn trên Google, 18/12/2026).
+# Mỗi dòng một đường dẫn tương đối, giống đường dẫn trong sitemap (vd: bar-ha-noi/).
+# 18/12/2026: 10 trang nhiều lượt hiển thị nhất theo Search Console 28 ngày (bản ngày 10/12, báo cáo Chánh Văn phòng).
+bar/aplus-hanoi/
+bar/dram-bar/
+bar/anora-cocktail-bar/
+bar/no-21-eatery-va-bar/
+blog/bar-can-tho/
+blog/cocktail-bar-ha-noi/
+lounge-ha-noi/
+blog/club-ha-noi/
+blog/top-bar-ha-noi/
+blog/speakeasy-viet-nam/
