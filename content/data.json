@@ -7490,8 +7490,8 @@
       "hue": 219,
       "menu": [],
       "images": [
-        "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
         "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
+        "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
         "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
@@ -7508,20 +7508,20 @@
       },
       "imageSeo": [
         {
-          "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
-          "alt": "Cocktail bar về đêm – ảnh minh họa cho People Cocktail tại Hải Phòng",
-          "title": "People Cocktail – Cocktail bar Hải Phòng | TopChill",
-          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
-          "credit": "Unsplash",
-          "source": "https://unsplash.com/s/photos/cocktail%20bar"
-        },
-        {
           "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
           "alt": "Poster sự kiện 'Pitcher Lady' tại People Cocktail với không gian quán phía sau",
           "title": "People Cocktail – Cocktail bar Hải Phòng – ảnh 2/3 | TopChill",
           "caption": "Không khí sôi động bên trong People Cocktail vào tối thứ Tư hàng tuần",
           "credit": "Toplist.vn (poster sự kiện của People Cocktail)",
           "source": "https://www.toplist.vn/top-list/quan-cocktail-hai-phong-hot-trend-gioi-tre-khong-the-bo-lo-66768.htm"
+        },
+        {
+          "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
+          "alt": "Cocktail bar về đêm – ảnh minh họa cho People Cocktail tại Hải Phòng",
+          "title": "People Cocktail – Cocktail bar Hải Phòng | TopChill",
+          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
+          "credit": "Unsplash",
+          "source": "https://unsplash.com/s/photos/cocktail%20bar"
         },
         {
           "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-03-topchill.webp",
@@ -10300,8 +10300,8 @@
       "hue": 207,
       "menu": [],
       "images": [
-        "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-01-topchill.webp",
         "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-02-topchill.webp",
+        "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-01-topchill.webp",
         "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
@@ -10318,20 +10318,20 @@
       },
       "imageSeo": [
         {
-          "src": "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-01-topchill.webp",
-          "alt": "Lounge về đêm – ảnh minh họa cho The S Hookah tại Nha Trang",
-          "title": "The S Hookah – Lounge Nha Trang | TopChill",
-          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
-          "credit": "Unsplash",
-          "source": "https://unsplash.com/s/photos/lounge"
-        },
-        {
           "src": "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-02-topchill.webp",
           "alt": "Nội thất sang trọng với logo chữ S phát sáng và biển hiệu Hookah Lounge tại The S Hookah",
           "title": "The S Hookah – Lounge Nha Trang – ảnh 2/3 | TopChill",
           "caption": "Khu vực sofa và kệ rượu với logo 'S' phát sáng tại The S Hookah Lounge, Nha Trang",
           "credit": "The S Hookah (xác minh qua logo chữ S và biển hiệu \"HOOKAH LOUNGE\" trong ảnh)",
           "source": "https://web.archive.org/web/20250215210155/https://shookahlounge.thes.vn/"
+        },
+        {
+          "src": "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-01-topchill.webp",
+          "alt": "Lounge về đêm – ảnh minh họa cho The S Hookah tại Nha Trang",
+          "title": "The S Hookah – Lounge Nha Trang | TopChill",
+          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
+          "credit": "Unsplash",
+          "source": "https://unsplash.com/s/photos/lounge"
         },
         {
           "src": "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-03-topchill.webp",
@@ -16325,8 +16325,8 @@
       "hue": 151,
       "menu": [],
       "images": [
-        "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-02-topchill.webp",
+        "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
@@ -16349,20 +16349,20 @@
       },
       "imageSeo": [
         {
-          "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Jazz bar về đêm – ảnh minh họa cho Carmen Bar tại Sài Gòn",
-          "title": "Carmen Bar – Jazz bar Sài Gòn | TopChill",
-          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
-          "credit": "Unsplash",
-          "source": "https://unsplash.com/s/photos/jazz%20bar"
-        },
-        {
           "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-02-topchill.webp",
           "alt": "Không gian tầng trệt gạch mộc với đèn lồng và thùng rượu tại Carmen Bar Sài Gòn",
           "title": "Carmen Bar – Jazz bar Sài Gòn – ảnh 2/3 | TopChill",
           "caption": "Góc không gian ấm cúng với gạch mộc, đèn lồng và thùng gỗ trang trí tại Carmen Bar, Quận 1",
           "credit": "Google Maps (ảnh đại diện doanh nghiệp)",
           "source": "https://www.google.com/maps/search/Carmen+Bar+Qu%E1%BA%ADn+1+Saigon"
+        },
+        {
+          "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp",
+          "alt": "Jazz bar về đêm – ảnh minh họa cho Carmen Bar tại Sài Gòn",
+          "title": "Carmen Bar – Jazz bar Sài Gòn | TopChill",
+          "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
+          "credit": "Unsplash",
+          "source": "https://unsplash.com/s/photos/jazz%20bar"
         },
         {
           "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp",
