@@ -725,6 +725,7 @@ function landingPage(L) {
   const c = cityOf(L.city), t = L.type, T = TYPE[t], bars = L.bars, n = bars.length;
   const seed = c.n + t.length + n;
   const label = typeName(t);
+  const H = hubImages(L.path, bars);
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [L.name, L.path]];
   const priced = bars.filter(b => b.priceKnown !== false && b.price && b.price[1] > 0);
   const lo = priced.length ? Math.min(...priced.map(b => b.price[0])) : 0, hi = priced.length ? Math.max(...priced.map(b => b.price[1])) : 0;
@@ -747,7 +748,7 @@ function landingPage(L) {
   ];
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
-  <section class="phero">${img(cityImgs(c), 1400, `${L.name} về đêm`, { eager: true, set: 'hero' })}
+  <section class="phero">${heroImg(H, cityImgs(c), `${L.name} về đêm`)}
     <div class="phero-in">
       <span class="eyebrow">${n} quán · cập nhật ${fmtDate(TODAY)}</span>
       <h1>${esc(L.name)}</h1>
@@ -777,6 +778,7 @@ function landingPage(L) {
   </div>
   <aside class="ctabox"><b>Đặt bàn ${esc(L.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
 </div></section>
+${hubGallery(H, `Ảnh không gian ${L.name}`)}
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về ${esc(L.name)}</h2>${faqHtml(faq)}</div></section>
 <section class="sec"><div class="wrap">
   <h2>Loại hình khác ở ${esc(c.name)}</h2>
@@ -785,8 +787,8 @@ function landingPage(L) {
 </div></section>`;
   const ld = [breadcrumbLd(crumbs),
     { '@context': 'https://schema.org', '@type': 'ItemList', name: L.name, itemListElement: bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: url(b.path), name: b.name })) },
-    faqLd(faq)];
-  write(L.path + 'index.html', page({ title, desc, pathRel: L.path, image: cityImgs(c)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
+    faqLd(faq), hubPageLd(L.path, title, H)];
+  write(L.path + 'index.html', page({ title, desc, pathRel: L.path, image: H.og || cityImgs(c)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
 }
 
 
@@ -834,6 +836,7 @@ function needPage(N) {
   <p class="muted" style="font-size:12px;margin-top:8px">* Ước tính theo loại hình, không phải số quán công bố. Sức chứa, giá bàn có số cụ thể lấy từ nguồn công khai của quán, kiểm tra ${fmtDate(TODAY)}; có thể thay đổi.</p>`;
   const sib = NEEDS.filter(x => x.city === N.city && x !== N), same = NEEDS.filter(x => x.key === N.key && x !== N);
   const top = bars[0];
+  const H = hubImages(N.path, bars);
   const faq = [
     { q: `${N.name} nào nên đi?`, a: `${bars.slice(0, 4).map(b => b.name).join(', ')} đang đứng đầu danh sách ${N.name.toLowerCase()} trên TopChill. Gọi ${CFG.hotline} để tổng đài kiểm tra bàn trống tối nay.` },
     ...(withFacts.some(b => b.facts.minSpend) ? [{ q: `Giá bàn VIP ở ${c.name} bao nhiêu?`, a: withFacts.filter(b => b.facts.minSpend).slice(0, 3).map(b => `${b.name}: ${b.facts.minSpend}`).join('. ') + '. Giá theo công bố của quán, có thể thay đổi.' }] : []),
@@ -843,7 +846,7 @@ function needPage(N) {
   ];
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
-  <section class="phero">${img(barImgs(top), 1400, `${N.name}: ${top.name}`, { eager: true, set: 'hero' })}
+  <section class="phero">${heroImg(H, barImgs(top), `${N.name}: ${top.name}`)}
     <div class="phero-in">
       <span class="eyebrow">${n} quán · cập nhật ${fmtDate(TODAY)}</span>
       <h1>${esc(N.name)}</h1>
@@ -867,6 +870,7 @@ function needPage(N) {
   ${N.key === 'sinh-nhat' ? `<p>Xem thêm <a href="${href('blog/to-chuc-sinh-nhat-o-bar/')}">kinh nghiệm tổ chức sinh nhật ở bar</a>.</p>` : ''}</div>
   <aside class="ctabox"><b>Giữ bàn ${esc(N.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số, tổng đài TopChill hỏi bàn trống, giá bàn và giữ chỗ giúp bạn, không cần cọc.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
 </div></section>
+${hubGallery(H, `Ảnh không gian ${N.name}`)}
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp</h2>${faqHtml(faq)}</div></section>
 <section class="sec"><div class="wrap">
   <h2>Nhu cầu khác ở ${esc(c.name)}</h2>
@@ -875,8 +879,8 @@ function needPage(N) {
 </div></section>`;
   const ld = [breadcrumbLd(crumbs),
     { '@context': 'https://schema.org', '@type': 'ItemList', name: N.name, itemListElement: bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: url(b.path), name: b.name })) },
-    faqLd(faq)];
-  write(N.path + 'index.html', page({ title, desc, pathRel: N.path, image: barImgs(top)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
+    faqLd(faq), hubPageLd(N.path, title, H)];
+  write(N.path + 'index.html', page({ title, desc, pathRel: N.path, image: H.og || barImgs(top)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
 }
 
 /* ---------- 7c. Trang khu vực ---------- */
@@ -922,6 +926,7 @@ function areaPage(A) {
   const others = AREAS.filter(x => x.city === A.city && x !== A);
   const lands = Object.values(LAND).filter(x => x.city === A.city);
   const evs = EVENTS.filter(e => bars.includes(e.bar));
+  const H = hubImages(A.path, bars);
   const faq = [
     { q: `Bar ${A.name} nào đáng đi?`, a: `${bars.slice(0, 3).map(b => b.name).join(', ')} là những quán đang ở đầu danh sách bar ${A.name} trên TopChill. Gọi ${CFG.hotline} để tổng đài tư vấn và giữ bàn.` },
     ...(lo ? [{ q: `Đi bar ở ${A.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người cho 2–3 đồ uống, tuỳ quán và đồ uống bạn chọn.` }] : []),
@@ -929,7 +934,7 @@ function areaPage(A) {
   ];
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
-  <section class="phero">${img(barImgs(bars[0]), 1400, `Bar ${A.name}, ${c.name} về đêm`, { eager: true, set: 'hero' })}
+  <section class="phero">${heroImg(H, barImgs(bars[0]), `Bar ${A.name}, ${c.name} về đêm`)}
     <div class="phero-in">
       <span class="eyebrow">${n} quán · ${esc(c.name)} · cập nhật ${fmtDate(TODAY)}</span>
       <h1>Bar ${esc(A.name)}</h1>
@@ -953,6 +958,7 @@ ${evs.length ? `<section class="sec"><div class="wrap narrow"><h2>Sự kiện s�
   </div>
   <aside class="ctabox"><b>Đặt bàn bar ${esc(A.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
 </div></section>
+${hubGallery(H, `Ảnh không gian bar ${A.name}`)}
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về bar ${esc(A.name)}</h2>${faqHtml(faq)}</div></section>
 <section class="sec"><div class="wrap">
   <h2>Khu vực và loại hình khác ở ${esc(c.name)}</h2>
@@ -960,8 +966,8 @@ ${evs.length ? `<section class="sec"><div class="wrap narrow"><h2>Sự kiện s�
 </div></section>`;
   const ld = [breadcrumbLd(crumbs),
     { '@context': 'https://schema.org', '@type': 'ItemList', name: `Bar ${A.name}`, itemListElement: bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: url(b.path), name: b.name })) },
-    faqLd(faq), ...evs.map(eventLd)];
-  write(A.path + 'index.html', page({ title, desc, pathRel: A.path, image: barImgs(bars[0])[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
+    faqLd(faq), ...evs.map(eventLd), hubPageLd(A.path, title, H)];
+  write(A.path + 'index.html', page({ title, desc, pathRel: A.path, image: H.og || barImgs(bars[0])[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('kham-pha/') + '?tp=' + c.id) }));
 }
 
 /* ---------- 7d. Sự kiện & lịch DJ ---------- */
@@ -1073,6 +1079,59 @@ const ktvAddr = k => HIDE_ADDR ? [k.ward, k.area].filter(Boolean).join(', ') : (
 const ktvPrice = k => k.price && k.price.length === 2 ? `${k.price[0]}k–${k.price[1]}k/giờ` : 'Gọi để lấy bàn ngay';
 const MEMBER_BN = () => `<a class="mbn" href="${href('thanh-vien/')}"><span>🎁</span><span class="mbn-t"><b>Thành viên<i class="mbn-x"> TopChill</i></b> · ưu đãi mỗi tháng<i class="mbn-x">, giảm đến 10% bill</i></span><span class="mbn-go">Đăng ký ›</span></a>`;
 const imageSeo = (entity, i, fallback) => (entity.imageSeo || [])[i] || { src: (entity.images || [])[i], alt: fallback, title: fallback, caption: fallback };
+/* ---------- Ảnh lớn trên Google (18/12/2026) ----------
+   Trang tổng hợp (thành phố, loại hình, nhu cầu, khu vực): ảnh chính riêng từng trang là ảnh thật của quán (không phải ảnh minh hoạ/Unsplash),
+   ngang, rộng ≥1200px, của quán xếp đầu danh sách và chưa làm ảnh chính trang khác. Có srcset 400/800/gốc, og:image, JSON-LD image,
+   sitemap ảnh và 4 ảnh thân bài có alt + chú thích (lazy, không ảnh hưởng LCP).
+   Trang có trong src/seo/anh-lon.txt có thêm 3 bản cắt 16:9, 4:3, 1:1 (rộng tối đa 1200px) cho JSON-LD và og:image 16:9. */
+const ANH_LON = new Set(seoList('anh-lon.txt'));
+const HERO_USED = new Set(), HUB_IMGS = new Map(), HUB_OG_USED = new Set();
+const isIllus = m => /minh h[oọ]a/i.test(`${m.alt || ''} ${m.caption || ''}`) || /unsplash/i.test(m.credit || '');
+const realImgs = (b, minW = 1200, minR = 1.25) => (b.imageSeo || []).map((m, i) => ({ ...m, src: (b.images || [])[i] || m.src, b }))
+  .filter(m => m.src && /^\//.test(m.src) && !isIllus(m) && !SITEMAP_IMG_SKIP.has(m.src.replace(/^\/+/, '/')) && (d => !!d && d[0] >= minW && d[0] / d[1] >= minR)(imgDim(m.src)));
+function hubImages(pathRel, bars) {
+  let hero = null;
+  // Không lấy ảnh đầu của quán (đó là ảnh chính + og:image của trang quán) để og:image mỗi trang là riêng.
+  const BAR_FIRST = hubImages.first || (hubImages.first = new Set(BARS.map(x => (x.images || [])[0]).filter(Boolean)));
+  for (const b of bars) { hero = realImgs(b).find(m => !HERO_USED.has(m.src) && !BAR_FIRST.has(m.src)) || null; if (hero) break; }
+  if (hero) HERO_USED.add(hero.src);
+  // Alt/chú thích của trang quán ghi "không gian ảnh 2/5": trên trang tổng hợp đổi thành "không gian quán".
+  const tidy = m => m && ({ ...m, ...Object.fromEntries(['alt', 'title', 'caption'].filter(k => m[k]).map(k => [k, String(m[k]).replace(/:\s*không gian ảnh \d+\/\d+\s*$/i, ': không gian quán')])) });
+  hero = tidy(hero);
+  const gal = [];
+  const used = new Set([hero && hero.src]);
+  for (const b of bars) { if (gal.length >= 5) break; if (hero && b === hero.b) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
+  // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 5 (lưới .gal 5 ô).
+  for (const b of bars) { if (gal.length >= 5) break; for (const m of realImgs(b, 800)) { if (gal.length >= 5) break; if (!used.has(m.src)) { gal.push(m); used.add(m.src); } } }
+  gal.splice(0, gal.length, ...gal.map(tidy));
+  const crops = hero && ANH_LON.has(pathRel) ? ratioCrops(hero.src) : [];
+  HUB_IMGS.set(pathRel, [hero, ...gal].filter(Boolean).map(m => ({ src: m.src, alt: m.alt, title: m.title, caption: m.caption })));
+  // Không có ảnh chính đạt chuẩn: og:image lấy ảnh tự host khác ảnh đầu của quán (ảnh đầu là og:image của trang quán).
+  // Chỉ ảnh sạch: không thuộc sitemap-anh-bo.txt (9Life), không minh hoạ, chưa làm ảnh chính/og trang khác. Hết ảnh sạch thì giữ ảnh cũ.
+  const ogAlt = hero ? null : ((bars.flatMap(x => realImgs(x, 800, 1)).find(m => !BAR_FIRST.has(m.src) && !HERO_USED.has(m.src) && !HUB_OG_USED.has(m.src)) || {}).src || null);
+  if (ogAlt) HUB_OG_USED.add(ogAlt);
+  return { hero, gal, crops, og: crops.length ? crops[0].src : hero ? hero.src : ogAlt };
+}
+const RATIOS = [[16, 9], [4, 3], [1, 1]];
+/* 3 bản cắt giữa ảnh theo tỉ lệ 16:9, 4:3, 1:1 (không phóng to). Sinh bằng sharp cùng lúc với ảnh nhỏ srcset (makeThumbs). */
+function ratioCrops(src) {
+  const d = imgDim(src); if (!sharp || !d) return [];
+  const s = String(src), rel = s.startsWith(BASE) ? s.slice(BASE.length) : s.replace(/^\/+/, ''), pre = s.slice(0, s.length - rel.length);
+  if (!/^img\/(bars|ktv)\/.+\.webp$/i.test(rel)) return [];
+  const [W, H] = d;
+  return RATIOS.map(([a, b]) => {
+    const r = a / b, cw = W / H > r ? Math.round(H * r) : W, ch = W / H > r ? H : Math.round(W / r);
+    const w = Math.min(1200, cw), h = Math.round(w * b / a), t = rel.replace(/\.webp$/i, `-r${a}x${b}.webp`);
+    THUMBS.set(t, { src: rel, w, h, crop: [Math.floor((W - cw) / 2), Math.floor((H - ch) / 2), cw, ch] });
+    return { src: pre + t, w, h };
+  });
+}
+const cropLd = (c, m) => ({ '@type': 'ImageObject', contentUrl: absImg(c.src), url: absImg(c.src), width: c.w, height: c.h, ...(m.title ? { name: m.title } : {}), ...(m.caption ? { caption: m.caption } : {}), ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) });
+/* JSON-LD CollectionPage cho trang tổng hợp: primaryImageOfPage = ảnh chính; image = 3 bản cắt (nếu có) + ảnh chính + ảnh thân bài. */
+const hubPageLd = (pathRel, name, H) => !H.hero ? null : { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url(pathRel) + '#webpage', url: url(pathRel), name, inLanguage: 'vi-VN',
+  primaryImageOfPage: ldImage(H.hero.src, H.hero), image: [...H.crops.map(c => cropLd(c, H.hero)), ldImage(H.hero.src, H.hero), ...H.gal.map(m => ldImage(m.src, m))] };
+const heroImg = (H, fbIds, fbAlt) => H.hero ? img([H.hero.src, ...[].concat(fbIds)], 1400, H.hero.alt || fbAlt, { eager: true, title: H.hero.title || '', set: 'hero' }) : img(fbIds, 1400, fbAlt, { eager: true, set: 'hero' });
+const hubGallery = (H, heading) => H.gal.length < 3 ? '' : `<section class="sec"><div class="wrap"><h2>${esc(heading)}</h2>${galleryHtml(H.gal.map(m => m.src), i => ({ alt: H.gal[i].alt, title: H.gal[i].title, caption: H.gal[i].caption }), heading, true, { lead: false })}</div></section>`;
 const ktvPh = (k, w = 640, opt = {}) => {
   if (!k.images || !k.images.length) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span>${k.segment ? `<i>${esc(k.segment)}</i>` : ''}</div>`;
   const meta = imageSeo(k, 0, `${k.name} – karaoke ${k.area}, Hà Nội`);
@@ -1242,9 +1301,10 @@ function cityPage(c) {
     ...POSTS.filter(p => !p.city && !CITIES.some(x => x.id !== c.id && tagCity(p, x)))]
     .filter((p, i, a) => postIndexed(p) && a.indexOf(p) === i).slice(0, 6);
   const list = bitems(bars, c);
+  const H = hubImages(c.path, bars);
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
-  <section class="phero">${img(cityImgs(c), 1400, `Bar ${c.name} về đêm`, { eager: true, set: 'hero' })}
+  <section class="phero">${heroImg(H, cityImgs(c), `Bar ${c.name} về đêm`)}
     <div class="phero-in">
       <span class="eyebrow">${fmt(c.n)} bar · cập nhật ${fmtDate(TODAY)}</span>
       ${c.id === 'hn' && KTV.length ? `<div class="kv-switch"><a class="on bar" href="${href(c.path)}" aria-current="page">🍸 Đi Bar</a><a href="${href('karaoke-ha-noi/')}">🎤 Hát Karaoke</a></div>` : ''}
@@ -1268,6 +1328,7 @@ ${S.tips ? `<section class="sec"><div class="wrap narrow">
   <h2>Kinh nghiệm đi bar ${esc(c.name)}</h2>
   <div class="prose"><ul>${S.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>
 </div></section>` : ''}
+${bars.length ? hubGallery(H, `Ảnh không gian bar ${c.name}`) : ''}
 ${faq.length ? `<section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về bar ${esc(c.name)}</h2>${faqHtml(faq)}</div></section>` : ''}
 ${related.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi bar</h2><div class="cards">${related.map(postCard).join('')}</div></div></section>` : ''}
 ${AREAS.filter(x => x.city === c.id).length ? `<section class="sec"><div class="wrap"><h2>Bar ${esc(c.name)} theo khu vực</h2><div class="citylinks">${AREAS.filter(x => x.city === c.id).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)} <small>${x.bars.length}</small></a>`).join('')}</div></div></section>` : ''}
@@ -1279,8 +1340,9 @@ ${Object.values(LAND).filter(x => x.city === c.id).length ? `<section class="sec
     breadcrumbLd(crumbs),
     bars.length ? { '@context': 'https://schema.org', '@type': 'ItemList', name: `Top bar ${c.name}`, itemListElement: bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: url(b.path), name: b.name })) } : null,
     faqLd(faq),
+    bars.length ? hubPageLd(c.path, title, H) : null,
   ];
-  write(c.path + 'index.html', page({ title, desc, pathRel: c.path, image: cityImgs(c)[0], ld, active: c.path, noindex: !bars.length }, body, { mcta: bars.length ? mctaBar('Đặt Bàn Ngay', href('') + '#tp-' + c.id) : '' }));
+  write(c.path + 'index.html', page({ title, desc, pathRel: c.path, image: (bars.length && H.og) || cityImgs(c)[0], ld, active: c.path, noindex: !bars.length }, body, { mcta: bars.length ? mctaBar('Đặt Bàn Ngay', href('') + '#tp-' + c.id) : '' }));
   return { path: c.path, noindex: !bars.length };
 }
 
@@ -1355,7 +1417,8 @@ function barPage(b) {
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về ${esc(b.name)}</h2>${faqHtml(faq)}</div></section>
 ${others.length ? `<section class="sec"><div class="wrap"><h2>Bar khác ở ${esc(c.name)}</h2><div class="cards">${others.map(barCardSmall).join('')}</div><p style="margin-top:16px"><a class="btn btn-ghost" href="${href(c.path)}">Xem tất cả bar ${esc(c.name)}</a></p></div></section>` : ''}
 ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi bar</h2><div class="cards">${morePosts.map(postCard).join('')}</div></div></section>` : ''}`;
-  const bizImages = (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m));
+  const barHero = ANH_LON.has(b.path) ? (realImgs(b)[0] || realImgs(b, 1200, 0)[0] || null) : null, barCrops = barHero ? ratioCrops(barHero.src) : [];
+  const bizImages = [...barCrops.map(x => cropLd(x, barHero)), ...(b.imageSeo || []).map((m, i) => ldImage(b.images[i], m))];
   /* Không ghi hotline TopChill vào telephone của quán (số đó thuộc Organization); đặt bàn qua TopChill ghi bằng ReserveAction. */
   const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), image: bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200),
     address: placeAddr(b.ward, b.area, c.name),
@@ -1372,7 +1435,7 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
     // Trang có title/meta viết tay: đưa phần ghi đè vào mã băm để lastmod đổi khi sửa; trang khác giữ mã băm như cũ.
     LM_SIG.set(b.path, lmSig('bar', b, ov ? [ev, ov] : ev)); }
   LM_VKEY.set(b.path, 'bar:' + b.id);
-  write(b.path + 'index.html', page({ title, desc, pathRel: b.path, image: barImgs(b)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', bookHref(b)) }));
+  write(b.path + 'index.html', page({ title, desc, pathRel: b.path, image: barCrops.length ? barCrops[0].src : barImgs(b)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', bookHref(b)) }));
 }
 
 /* ---------- 8. Blog ---------- */
@@ -1381,6 +1444,20 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
 const postLdImages = p => { const seen = new Set();
   return [{ src: p.cover, alt: p.coverAlt }, ...(p.imgs || [])].filter(m => { const u = absImg(m.src); if (seen.has(u)) return false; seen.add(u); return true; })
     .map(m => { const o = ldImage(m.src, { caption: m.alt || undefined }); return { '@type': 'ImageObject', url: o.contentUrl, ...o }; }); };
+/* Bài trong src/seo/anh-lon.txt: 3 bản cắt 16:9, 4:3, 1:1 của ảnh bìa (ảnh tự host) đứng đầu JSON-LD image, og:image dùng bản 16:9. */
+/* Ảnh bìa nằm trong sitemap-anh-bo.txt (ảnh nguồn 9Life) hoặc hẹp hơn 1200px thì không cắt: lấy ảnh đầu tiên đạt chuẩn trong bài, chưa bài nào khác dùng. */
+const POST_CROPS = new Map(), POST_CROP_USED = new Set();
+const cropOk = src => !!src && /^\/?img\/(bars|ktv)\//.test(String(src).replace(BASE, '')) && !SITEMAP_IMG_SKIP.has('/' + String(src).replace(BASE, '').replace(/^\/+/, '')) && (d => !!d && d[0] >= 1200)(imgDim(src));
+const postCrops = p => {
+  if (!ANH_LON.has(p.path)) return [];
+  if (!POST_CROPS.has(p.path)) {
+    // Chỉ cắt ảnh thật sự hiện trong bài (ảnh bìa, ảnh thân bài); không có ảnh sạch thì không cắt.
+    const m = [{ src: p.cover, alt: p.coverAlt }, ...(p.imgs || [])].find(x => cropOk(x.src) && !POST_CROP_USED.has(x.src));
+    if (m) POST_CROP_USED.add(m.src);
+    POST_CROPS.set(p.path, m ? ratioCrops(m.src).map(c => ({ ...c, alt: m.alt })) : []);
+  }
+  return POST_CROPS.get(p.path);
+};
 function postPage(p, idx) {
   const crumbs = [['Trang chủ', ''], ['Cẩm nang', 'blog/'], [p.title, p.path]];
   const barsIn = p.bars.map(s => BARS.find(b => b.slug === s)).filter(Boolean);
@@ -1413,12 +1490,12 @@ ${barsIn.length ? `<section class="sec"><div class="wrap"><h2>Bar được nhắ
 ${related.length ? `<section class="sec"><div class="wrap"><h2>Bài viết liên quan</h2><div class="cards">${related.map(postCard).join('')}</div></div></section>` : ''}`;
   const ld = [
     breadcrumbLd(crumbs),
-    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, image: postLdImages(p),
+    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, image: [...postCrops(p).map(x => cropLd(x, { caption: x.alt })), ...postLdImages(p)],
       datePublished: ldDate(p.date), dateModified: ldDate(p.updated), author: { '@type': 'Organization', name: p.author, url: SITE + '/' }, publisher: ORG,
       mainEntityOfPage: url(p.path), keywords: [p.keyword, ...p.tags].filter(Boolean).join(', '), wordCount: p.words, inLanguage: 'vi-VN' },
     faqLd(p.faq.filter(f => f.a)),
   ];
-  write(p.path + 'index.html', page({ title: p.seoTitle || p.title, desc: p.description, pathRel: p.path, image: p.cover, type: 'article', ld, active: 'blog/' }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('')) }));
+  write(p.path + 'index.html', page({ title: p.seoTitle || p.title, desc: p.description, pathRel: p.path, image: (postCrops(p)[0] || {}).src || p.cover, type: 'article', ld, active: 'blog/' }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('')) }));
 }
 function blogIndex() {
   const crumbs = [['Trang chủ', ''], ['Cẩm nang', 'blog/']];
@@ -1797,10 +1874,10 @@ GENERATED.push('assets/site.css', 'assets/chat.css', 'assets/chat.js', 'assets/g
 
 const pages = [{ path: '', priority: '1.0' }, { path: 'kham-pha/', priority: '0.9' }, { path: 'thanh-vien/', priority: '0.4' }, { path: 'hoi-nhom/', priority: '0.4' }, { path: 'chu-bar/', priority: '0.3' }];
 homePage();
-for (const c of CITIES) { const r = cityPage(c); pages.push({ path: r.path, noindex: r.noindex, priority: '0.9' }); }
-for (const L of Object.values(LAND)) { landingPage(L); pages.push({ path: L.path, priority: '0.8' }); }
-for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8' }); }
-for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8' }); }
+for (const c of CITIES) { const r = cityPage(c); pages.push({ path: r.path, noindex: r.noindex, priority: '0.9', images: HUB_IMGS.get(r.path) }); }
+for (const L of Object.values(LAND)) { landingPage(L); pages.push({ path: L.path, priority: '0.8', images: HUB_IMGS.get(L.path) }); }
+for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8', images: HUB_IMGS.get(N.path) }); }
+for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8', images: HUB_IMGS.get(A.path) }); }
 for (const A of AREA_ALL) if (A.to && !AREAS.includes(A)) areaRedirect(A);
 { const ni = eventsPage(); pages.push({ path: 'su-kien/', priority: '0.7', noindex: ni }); }
 ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
