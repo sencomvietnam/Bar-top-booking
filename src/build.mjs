@@ -111,7 +111,10 @@ const cellLoc = row => {
   for (const c of row.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/g)) { const v = CELL_MAP.get(cellKey(c[1])); if (v) return v; }
   return '';
 };
-const anSoNha = HIDE_ADDR ? makeAnSoNha([...(DATA.bars || []), ...(DATA.ktv || [])].map(b => b.name).flatMap(n => [n, esc(n)]), AN_LOG, cellLoc) : (t => t);
+/* Giữ nguyên tên quán và tiêu đề bài blog (thẻ bài, link chân trang, JSON-LD headline); năm trước tên thành phố không phải số nhà.
+   Hai danh sách đọc ở lần ghi trang đầu tiên, lúc đã có POSTS và CITIES. */
+const anSoNha = HIDE_ADDR ? makeAnSoNha(() => [...[...(DATA.bars || []), ...(DATA.ktv || [])].map(b => b.name).flatMap(n => [n, esc(n)]),
+  ...POSTS.map(p => p.title).flatMap(t => [t, esc(t), JSON.stringify(t).slice(1, -1)])], AN_LOG, cellLoc, () => CITIES.map(c => c.name)) : (t => t);
 /* Địa chỉ gốc chỉ giữ trong bộ nhớ để xếp quán vào trang khu vực theo tuyến biển (Mỹ Khê); không in ra trang nào. */
 const RAW_ADDR = new Map((DATA.bars || []).map(b => [b.id, String(b.addr || '')]));
 if (HIDE_ADDR) {

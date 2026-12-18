@@ -134,16 +134,31 @@ export function scrubVenue(b, cityName = '') {
   return b;
 }
 
-/* Lưới an toàn cho chữ đầu ra. protect: tên quán có chữ số (giữ nguyên, ví dụ "Karaoke Point 33 Nguyễn Khang", "86 Phố Tây").
+/* Năm (1900–2099) đứng ngay trước địa danh là năm, không phải số nhà: "Countdown 2027 Sài Gòn", "Bar Noel 2026 Sài Gòn".
+   Địa danh = tên thành phố build truyền vào (places) cùng danh sách dưới. Trước 18/12/2026 lưới an toàn cắt mất
+   "2027 Đà Nẵng"… ở tiêu đề thẻ bài, link chân trang, mô tả (2.907 chỗ, 719 trang). Dữ liệu quán không có số nhà 19xx/20xx. */
+const DIA_DANH_THEM = ['Việt Nam', 'Hồ Chí Minh'];
+
+/* Lưới an toàn cho chữ đầu ra. protect: tên quán có chữ số (giữ nguyên, ví dụ "Karaoke Point 33 Nguyễn Khang", "86 Phố Tây")
+   và tiêu đề bài blog (lưới chỉ dành cho chữ địa chỉ, không sửa tiêu đề bài). places: tên thành phố.
+   protect, places nhận mảng hoặc hàm trả mảng (đọc ở lần gọi đầu, khi build đã có danh sách bài và thành phố).
    Không đụng <title>, <h1>, og:title. log: mảng nhận {before, after} để kiểm. */
-export function makeAnSoNha(protect = [], log = null, cellLoc = null) {
+export function makeAnSoNha(protect = [], log = null, cellLoc = null, places = []) {
   // "Karaoke Point 33 Nguyễn Khang" còn được gọi tắt "Point 33 Nguyễn Khang": giữ cả tên tắt
   const alias = n => { const v = n.replace(/^(?:Karaoke|KTV|Bar)\s+/i, ''); return v !== n && /^\p{L}+\s/u.test(v) && v.length >= 8 ? [n, v] : [n]; };
-  const names = [...new Set(protect.filter(n => n && /\d/.test(n)).flatMap(alias))].sort((a, b) => b.length - a.length);
-  const nameRe = names.length ? new RegExp(names.map(reEsc).join('|'), 'g') : null;
+  const list = v => (typeof v === 'function' ? v() : v) || [];
+  let nameRe = null, yearRe = null, ready = false;
+  const init = () => {
+    const names = [...new Set(list(protect).filter(n => n && /\d/.test(n)).flatMap(alias))].sort((a, b) => b.length - a.length);
+    nameRe = names.length ? new RegExp(names.map(reEsc).join('|'), 'g') : null;
+    const pl = [...new Set([...list(places), ...DIA_DANH_THEM].filter(Boolean))].sort((a, b) => b.length - a.length);
+    yearRe = new RegExp(`^(?:19|20)\\d{2}${SP}(?:${pl.map(p => reEsc(p).replace(/\s+/g, SP)).join('|')})(?![\\p{L}\\p{N}])`, 'u');
+    ready = true;
+  };
   const keepRe = /<title>[\s\S]*?<\/title>|<h1\b[^>]*>[\s\S]*?<\/h1>|<meta (?:property|name)="(?:og|twitter):title" content="[^"]*"/g;
   return function anSoNha(text, where = '') {
     if (!text || !/\d/.test(text)) return text;
+    if (!ready) init();
     const held = [];
     const hold = m => { held.push(m); return `${held.length - 1}`; };
     let s = text.replace(keepRe, hold);
@@ -153,6 +168,8 @@ export function makeAnSoNha(protect = [], log = null, cellLoc = null) {
     for (let m; (m = ADDR_RE.exec(s));) {
       let a = m.index, b = a + m[0].length;
       if (a < last) continue;
+      const ym = m[0].match(yearRe);                        // "2027 Sài Gòn": bỏ qua năm + địa danh, đọc tiếp phần sau
+      if (ym) { ADDR_RE.lastIndex = a + ym[0].length; continue; }
       let left = s.slice(Math.max(last, a - 40), a);
       const right = s.slice(b, b + 40);
       if (GUARD.test(left)) continue;
