@@ -16,16 +16,16 @@
 
   var css = document.createElement('style');
   css.textContent =
-    '.tci{position:fixed;left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 74px);z-index:95;display:flex;align-items:center;gap:10px;padding:10px 10px 10px 12px;border-radius:18px;background:rgba(18,10,26,.92);border:1px solid rgba(255,63,174,.5);box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 20px rgba(255,63,174,.25);color:#fff;font:14px/1.35 "Be Vietnam Pro",system-ui,sans-serif;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);animation:tciIn .35s ease-out;max-width:560px;margin:0 auto}' +
+    /* thanh gợi ý gọn 1 dòng, không che nội dung chính */
+    '.tci{position:fixed;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 64px);z-index:95;display:flex;flex-wrap:nowrap;align-items:center;gap:8px;padding:5px 5px 5px 7px;border-radius:999px;background:rgba(18,10,26,.94);border:1px solid rgba(255,63,174,.4);box-shadow:0 6px 18px rgba(0,0,0,.4);color:#fff;font:13px/1.25 "Be Vietnam Pro",system-ui,sans-serif;animation:tciIn .3s ease-out;max-width:420px;margin:0 auto}' +
     '.tci[hidden],.tci [hidden]{display:none!important}' +
-    '.tci{flex-wrap:wrap;row-gap:8px}.tci .t{flex:1 1 150px}' +
-    '@keyframes tciIn{from{opacity:0;transform:translateY(-10px)}}' +
-    '.tci img{width:42px;height:42px;border-radius:11px;flex:none}' +
-    '.tci .t{flex:1;min-width:0}.tci .t b{display:block;font-size:14.5px}.tci .t small{color:#cfc4e0;font-size:12.5px}' +
-    '.tci button{all:unset;cursor:pointer;flex:none;min-height:40px;padding:0 14px;border-radius:12px;font-weight:700;font-size:13.5px;display:grid;place-items:center;box-sizing:border-box}' +
-    '.tci .go{background:linear-gradient(135deg,#ff6fb5,#ff3f8e);color:#fff;box-shadow:0 0 14px rgba(255,63,142,.5)}' +
-    '.tci .fs{border:1px solid rgba(255,255,255,.25)}' +
-    '.tci .x{width:32px;min-height:32px;padding:0;color:#bdb2cf;font-size:18px}' +
+    '@keyframes tciIn{from{opacity:0;transform:translateY(-6px)}}' +
+    '.tci img{width:26px;height:26px;border-radius:7px;flex:none}' +
+    '.tci .t{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tci .t b{font-size:13px;font-weight:700}.tci .t small{display:none}' +
+    '.tci button{all:unset;cursor:pointer;flex:none;min-height:32px;padding:0 12px;border-radius:999px;font-weight:700;font-size:12.5px;display:grid;place-items:center;box-sizing:border-box;white-space:nowrap}' +
+    '.tci .go{background:linear-gradient(135deg,#ff6fb5,#ff3f8e);color:#fff}' +
+    '.tci .fs{width:32px;padding:0;border:1px solid rgba(255,255,255,.22);font-size:15px}' +
+    '.tci .x{width:28px;min-height:28px;padding:0;color:#bdb2cf;font-size:15px}' +
     '.tci button:focus-visible{outline:2px solid #45d5ff;outline-offset:2px}' +
     '.tcs{position:fixed;inset:0;z-index:130;background:rgba(5,3,10,.7);display:flex;align-items:flex-end;justify-content:center}' +
     '.tcs[hidden]{display:none}' +
@@ -36,8 +36,8 @@
   document.head.appendChild(css);
 
   var bar = document.createElement('div'); bar.className = 'tci'; bar.hidden = true; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Cài app TopChill');
-  bar.innerHTML = '<img src="/icon-192.png" alt=""><span class="t"><b>Mở TopChill toàn màn hình</b><small></small></span>' +
-    '<button type="button" class="fs" hidden>⛶ Toàn màn hình</button><button type="button" class="go">Cài app</button><button type="button" class="x" aria-label="Ẩn gợi ý">✕</button>';
+  bar.innerHTML = '<img src="/icon-192.png" alt=""><span class="t"><b>Dùng TopChill như app</b><small></small></span>' +
+    '<button type="button" class="fs" hidden aria-label="Toàn màn hình" title="Toàn màn hình">⛶</button><button type="button" class="go">Cài app</button><button type="button" class="x" aria-label="Ẩn gợi ý">✕</button>';
   var sheet = document.createElement('div'); sheet.className = 'tcs'; sheet.hidden = true;
   sheet.innerHTML = '<div role="dialog" aria-label="Cài TopChill trên iPhone"><h3>Cài TopChill lên màn hình chính</h3><ol>' +
     '<li>Bấm nút <b class="k">⬆︎</b> Chia sẻ ở thanh dưới của Safari.</li>' +
