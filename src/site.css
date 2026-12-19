@@ -620,3 +620,13 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .promo-acts .promo-call{display:none}
   .promo-zalo{min-height:34px;padding:0 12px;font-size:13.5px;border-radius:999px;box-shadow:none}
 }
+/* 3 nút Gọi · Zalo · Tele */
+.mcta .tele,.c3 .tele{background:#229ed9;color:#fff;box-shadow:0 0 16px rgba(34,158,217,.4)}
+.c3 .call{background:#22c55e;color:#fff;box-shadow:0 0 16px rgba(34,197,94,.4)}
+.c3 .zalo{background:#0068ff;color:#fff;box-shadow:0 0 16px rgba(0,104,255,.35)}
+.c3w{margin:14px 0 6px}.c3w>small{display:block;font-size:13px;color:var(--muted,#b9b0c9);margin-bottom:6px}
+.c3{display:flex;gap:8px}
+.c3 .btn{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:14px;font-weight:800;font-size:16px;padding:0 6px;white-space:nowrap;text-decoration:none}
+.mcta a,.c3 a{touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,255,255,.15);transition:transform .08s}
+.mcta a:active,.c3 a:active{transform:scale(.96);filter:brightness(1.15)}
+@media (max-width:900px),(pointer:coarse){.mcta.mcta2 .btn{font-size:16.5px}}

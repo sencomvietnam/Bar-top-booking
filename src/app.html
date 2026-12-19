@@ -1162,14 +1162,25 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 .bn-call{background:#22c55e;box-shadow:0 0 16px rgba(34,197,94,.45)}
 .bn-zalo{background:#0068ff;box-shadow:0 0 16px rgba(0,104,255,.4)}
 @media (max-width:1100px){
-  .bnav a:not(.bn-call):not(.bn-zalo){min-height:40px;padding:2px;font-size:10.5px;gap:0}
-  .bnav a:not(.bn-call):not(.bn-zalo) i{font-size:16px}
+  .bnav a:not(.bn-call):not(.bn-zalo):not(.bn-tele){min-height:40px;padding:2px;font-size:10.5px;gap:0}
+  .bnav a:not(.bn-call):not(.bn-zalo):not(.bn-tele) i{font-size:16px}
   .view{padding-bottom:170px}footer{padding-bottom:160px}
   .fab{display:none!important}
   .tcw,.tcc-fab{bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
   .tcm{bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
   body:has(.modal:not([hidden])) .bnav{display:none}
 }
+
+/* 3 nút Gọi · Zalo · Tele, bấm nhạy */
+.bn-tele{background:#229ed9;box-shadow:0 0 16px rgba(34,158,217,.4)}
+.bn-cta a{font-size:16.5px}
+.bn-cta a,.mob-cta a,.mob-cta .btn{touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,255,255,.15);transition:transform .08s}
+.bn-cta a:active,.mob-cta a:active{transform:scale(.96);filter:brightness(1.15)}
+.mob-cta .mob-call,.mob-cta .mob-zalo,.mob-cta .mob-tele{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;border-radius:16px;min-height:52px;padding:0 6px;font-size:16px;text-decoration:none;white-space:nowrap}
+.mob-cta .mob-tele{background:#229ed9;box-shadow:0 0 16px rgba(34,158,217,.4)}
+.mob-cta #mobGo[hidden]{display:none}
+#fxBg{will-change:auto}
+@media (max-width:720px),(pointer:coarse){#fxBg{display:none}}
 </style>
 
 <header class="hdr"><div class="wrap hdr-in">
@@ -1442,7 +1453,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 </div></footer>
 
 <nav class="bnav" id="bnav">
-  <div class="bn-cta"><a class="bn-call" href="tel:0838000222" aria-label="Gọi tổng đài TopChill 0838 000 222">📞 Gọi</a><a class="bn-zalo" href="https://zalo.me/0838000222" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài TopChill">💬 Zalo</a></div>
+  <div class="bn-cta"><a class="bn-call" href="tel:0838000222" aria-label="Gọi tổng đài TopChill 0838 000 222">📞 Gọi</a><a class="bn-zalo" href="https://zalo.me/0838000222" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài TopChill">💬 Zalo</a><a class="bn-tele" href="https://t.me/+84838000222" target="_blank" rel="noopener" aria-label="Nhắn Telegram tổng đài TopChill">✈️ Tele</a></div>
   <a href="/" data-v="home"><i>⌂</i>Trang chủ</a>
   <a href="/kham-pha/" data-v="bars"><i>◎</i>Khám phá</a>
   <a href="/karaoke-ha-noi/" class="bn-kv"><i>🎤</i>Karaoke</a>
@@ -1830,7 +1841,7 @@ function openBar(id,time,fromRoute){
       </div>
       <aside class="book" id="bookBox"></aside>
     </div>
-    <div class="mob-cta" id="mobCta"><a class="btn mob-call" href="tel:${CONTACT.tel}" aria-label="Gọi đặt bàn ${CONTACT.show}">📞 Gọi ngay</a><a class="btn mob-zalo" href="https://zalo.me/${CONTACT.zalo}" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài">💬 Zalo</a><button class="btn btn-gold" id="mobGo" style="flex:1;min-width:0">Đặt bàn</button></div>`;
+    <div class="mob-cta" id="mobCta"><a class="btn mob-call" href="tel:${CONTACT.tel}" aria-label="Gọi đặt bàn ${CONTACT.show}">📞 Gọi</a><a class="btn mob-zalo" href="https://zalo.me/${CONTACT.zalo}" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài">💬 Zalo</a><a class="btn mob-tele" href="https://t.me/${CONTACT.tg}" target="_blank" rel="noopener" aria-label="Nhắn Telegram tổng đài">✈️ Tele</a><button class="btn btn-gold" id="mobGo" hidden>Đặt bàn</button></div>`;
   paintCanvases(document.getElementById('sheet'));
   renderBook();
   const m=document.getElementById('modal');m.hidden=false;document.body.style.overflow='hidden';
@@ -2152,7 +2163,7 @@ const FX=(function(){
     g.globalAlpha=1;
   }
   function set(m){
-    if(reduce.matches){cancelAnimationFrame(raf);g.clearRect(0,0,W,H);return}
+    if(reduce.matches||LITE){cancelAnimationFrame(raf);g.clearRect(0,0,W,H);return}
     if(m===mode&&raf)return;mode=m;size();
     const n=Math.round(Math.max(m==='home'?18:28,Math.min(m==='partner'?60:48,W*H/(m==='home'?26000:17000)))*(LITE?.5:1));
     P=Array.from({length:n},()=>make(m,true));

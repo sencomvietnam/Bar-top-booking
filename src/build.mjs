@@ -721,7 +721,11 @@ ${CHAT_TAGS()}
 }
 const ZALO_URL = `https://zalo.me/${CFG.zalo || CFG.hotline.replace(/\s/g, '')}`;
 const ADDR_ASK = `<br><small><a href="tel:${CFG.hotline.replace(/\s/g, '')}">Gọi</a> hoặc <a href="${ZALO_URL}" target="_blank" rel="noopener">nhắn Zalo</a> để nhận địa chỉ chính xác</small>`;
-const mctaBar = () => `<div class="mcta mcta2"><a class="btn call" href="tel:${CFG.hotline.replace(/\s/g, '')}" aria-label="Gọi tổng đài TopChill ${esc(CFG.hotline)}">📞 Gọi</a><a class="btn zalo" href="${ZALO_URL}" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài TopChill">💬 Zalo</a></div>`;
+const TG_URL = `https://t.me/${CFG.telegram || ('+84' + CFG.hotline.replace(/\s/g, '').replace(/^0/, ''))}`;
+/* 3 nút liên hệ: Gọi · Zalo · Tele (dùng cho thanh dưới và trong từng quán) */
+const C3_LINKS = (n = '') => `<a class="btn call" href="tel:${TELN}" aria-label="Gọi tổng đài TopChill ${esc(CFG.hotline)}${n}">📞 Gọi</a><a class="btn zalo" href="${ZALO_URL}" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài TopChill${n}">💬 Zalo</a><a class="btn tele" href="${TG_URL}" target="_blank" rel="noopener" aria-label="Nhắn Telegram tổng đài TopChill${n}">✈️ Tele</a>`;
+const C3 = (label = 'Liên hệ giữ bàn ngay') => `<div class="c3w"><small>${esc(label)}</small><div class="c3">${C3_LINKS()}</div></div>`;
+const mctaBar = () => `<div class="mcta mcta2">${C3_LINKS()}</div>`;
 
 /* ---------- 5. Thẻ dùng chung ---------- */
 function postCard(p) {
@@ -1260,7 +1264,7 @@ function ktvPage(k) {
   <div class="kv-side">
   <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi')}</b></div>${k.segment ? `<div><small>Phân khúc</small><b>${esc(k.segment)}</b></div>` : ''}</div>
   ${k.features && k.features.length ? `<div class="kv-feat">${k.features.slice(0, 4).map(f => `<span>✓ ${esc(f)}</span>`).join('')}</div>` : ''}
-  <div class="kv-cta"><a class="kv-call big" href="tel:${TELN}">📞 Gọi giữ phòng</a><a class="kv-book big" href="#dat-phong">📝 Đặt online</a></div>
+  ${C3('Gọi, nhắn Zalo hoặc Telegram để giữ phòng')}<div class="kv-cta"><a class="kv-book big" href="#dat-phong">📝 Đặt phòng online</a></div>
   <p class="kv-free">Không cần cọc · tổng đài xác nhận phòng trong vài phút</p>${MEMBER_BN()}</div></div>
 </div></div>
 <script>(function(){var a=document.querySelector('.kv-back');if(!a)return;a.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(x){}})})();</script>
@@ -1452,7 +1456,7 @@ function barPage(b) {
       <h1>${esc(h1Name(b, c))}</h1>
       <p class="lead">${b.tc ? `<a class="tcsc" href="#diem-topchill"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</a> · ` : ''}${b.rating ? `<span class="rate">★ ${b.rating.toFixed(1)}</span> · ${fmt(b.reviews)} đánh giá · ` : ''}${esc(b.music || b.type)}</p>
       ${p ? `<div class="chips"><span class="chip gold">Giảm ${b.deal}% bill</span>${b.gpct ? `<span class="chip neon">⚡ Giờ vàng ${b.gLabel} -${b.gpct}%</span>` : ''}${b.bonus ? `<span class="chip">🎁 ${esc(b.bonus)}</span>` : ''}</div>` : ''}
-      <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${bookHref(b)}">Đặt Bàn Ngay</a></div>${MEMBER_BN()}
+      ${C3('Gọi, nhắn Zalo hoặc Telegram để giữ bàn')}<div class="hero-cta"><a class="btn btn-gold btn-lg" href="${bookHref(b)}">Đặt Bàn Ngay</a></div>${MEMBER_BN()}
       ${b.stockImage ? `<span class="muted" style="font-size:12px;color:#cfc6dd">${esc(b.stockImage.notice)}</span>` : ''}
     </div>
   </section>
