@@ -4,8 +4,8 @@ description: "Top bar Hà Nội: APLUS HANOI, 1900 Le Théâtre, Hero Club, Trac
 keyword: "top bar hà nội"
 date: 2026-11-07
 updated: 2026-12-15
-cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Top bar Hà Nội: sàn nhảy APLUS HANOI về đêm"
+cover: /img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
+coverAlt: "TopChill: không gian Moonlight Sky Bar, Hà Nội"
 tags: [Hà Nội, Club, Top bar]
 city: hn
 bars: [aplus-hanoi, 1900-le-theatre, hero-club, track-42, maxx-bar-va-lounge, cosmos-club]
@@ -40,8 +40,6 @@ Mức chi là giá tham khảo cho 2–3 đồ uống, giá thực tế tuỳ đ
 - Mức chi tham khảo: từ 300.000đ/người
 - **Ưu đãi qua TopChill:** giảm 5% bill, đến trong khung 19:00–21:00 giảm thêm 5%
 
-![Sàn nhảy APLUS HANOI về đêm, Ba Đình, Hà Nội](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-03-topchill.webp)
-
 APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổng đài sẽ nhận ưu đãi trên. Đây cũng là lý do APLUS đứng đầu danh sách.
 
 ## 2. 1900 Le Théâtre
@@ -53,8 +51,6 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 - Mức chi tham khảo: từ 600.000đ/người
 - Lưu ý: khách cần đủ 18 tuổi và mang theo giấy tờ tùy thân
 
-![Không gian 1900 Le Théâtre, club lớn ở phố cổ Hoàn Kiếm](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp)
-
 ## 3. Hero Club
 
 [Hero Club](/bar/hero-club/) ở **phường Trúc Bạch, Ba Đình**, nội thất phong cách công nghiệp với tranh tường siêu anh hùng và quầy DJ đặt trong một chiếc xe tải cũ. Âm nhạc chủ yếu là deep house, hip-hop và R&B, thường có DJ khách mời và sự kiện vào cuối tuần. Quán thu hút cả khách địa phương lẫn người nước ngoài.
@@ -62,8 +58,6 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 - Nhạc: Deep house, hip-hop, R&B
 - Phù hợp: ai thích không khí club gần gũi, cá tính
 - Mức chi tham khảo: từ 400.000đ/người
-
-![Không gian Hero Club ở Trúc Bạch, Ba Đình](/img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-02-topchill.webp)
 
 ## 4. Track 42
 
@@ -87,10 +81,16 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 
 [Cosmos Club](/bar/cosmos-club/) nằm ở **Hoàn Kiếm**, cách hồ Hoàn Kiếm vài phút đi bộ. Club tập trung vào house, tech house và EDM, nổi bật với mái vòm LED và màn hình LED cong 360 độ bao quanh sân khấu.
 
+![Không gian Cosmos Club, club ở Hoàn Kiếm, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-01-topchill.webp)
+
 - Giờ mở cửa: 21:00 – 04:00
 - Nhạc: House, tech house, EDM
 - Phù hợp: nhóm bạn muốn quẩy khuya ngay trung tâm phố cổ
 - Mức chi tham khảo: từ 500.000đ/người
+
+![Một góc khác tại Cosmos Club, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-02-topchill.webp)
+
+![Cosmos Club nhìn từ một góc khác, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-03-topchill.webp)
 
 ## Chọn bar Hà Nội theo nhu cầu
 

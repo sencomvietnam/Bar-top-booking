@@ -4,8 +4,8 @@ description: "Giá bàn VIP club Sài Gòn bao nhiêu? Weeknd SGN, Khu 13, Fetti
 keyword: "giá bàn vip club sài gòn"
 date: 2026-12-03
 updated: 2026-12-03
-cover: /img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-03-topchill.webp
-coverAlt: "Không gian Weeknd SGN, tham khảo giá bàn VIP club Sài Gòn Quận 1"
+cover: /img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp
+coverAlt: "TopChill: không gian Fetti Social Club, Sài Gòn"
 tags: [Sài Gòn, Club, Giá bàn VIP]
 city: sg
 bars: [weeknd-sgn, khu-13-sai-gon, fetti-social-club, district-k, cine-saigon, d-rave-club-sgn]
@@ -36,8 +36,6 @@ Giá theo website của từng club, **chưa gồm VAT và phí dịch vụ** (D
 - Premium: 10.990.000đ, 1–8 khách
 - VIP: 19.900.000đ, 1–10 khách, vị trí riêng tư nhìn trọn sàn nhảy
 
-![Không gian Weeknd SGN, club hip-hop trên Huỳnh Thúc Kháng, Quận 1](/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-02-topchill.webp)
-
 ## Khu 13 Sài Gòn – có vé đứng giá mềm
 
 [Khu 13](/bar/khu-13-sai-gon/) trong hẻm 175 Phạm Ngũ Lão, Quận 1, club **underground techno, house**, mở 21:00 – 03:00. Đây là club hiếm hoi có hạng đứng giá thấp cho người đi ít.
@@ -49,15 +47,17 @@ Giá theo website của từng club, **chưa gồm VAT và phí dịch vụ** (D
 
 Khu VIP ở đây là **bàn sofa, không phải phòng kín**.
 
-![Không gian Khu 13, club underground trong hẻm Phạm Ngũ Lão, Quận 1](/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-03-topchill.webp)
-
 ## Fetti Social Club – giá khác nhau theo ngày
 
 [Fetti](/bar/fetti-social-club/) ở 20 Nguyễn Công Trứ, Quận 1, không gian đỏ thẫm với cụm quả cầu gương, **giá bàn ngày thường chỉ bằng một nửa cuối tuần**:
 
+![Không gian Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
+
 - Zone C: 0đ (CN–T5) / 3 triệu (T6–T7)
 - Sofa V: 3 triệu / 6 triệu
 - Sofa SVIP sát sân khấu, DJ: 6 triệu / 12 triệu
+
+![Một góc khác tại Fetti Social Club, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-03-topchill.webp)
 
 Muốn tiết kiệm thì đi tối thứ Tư Ladies Night hoặc ngày trong tuần.
 
@@ -72,11 +72,13 @@ Muốn tiết kiệm thì đi tối thứ Tư Ladies Night hoặc ngày trong tu
 
 Hợp nhóm tổ chức sinh nhật, tiệc công ty vì có khu game bi-a, bóng bàn và fire show.
 
-![Không gian District K trên Thủ Khoa Huân, gần chợ Bến Thành, Quận 1](/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-02-topchill.webp)
-
 ## CINÉ Saigon và D-Rave – có VIP, hỏi giá qua tổng đài
 
 [CINÉ Saigon](/bar/cine-saigon/) ở 148 Cống Quỳnh, cải tạo từ rạp Thăng Long cũ, **sức chứa 800 khách**, có hạng bàn VIP Sofa. [D-Rave Club SGN](/bar/d-rave-club-sgn/) ở 11-21 Hàm Nghi, sức chứa khoảng 200 khách, có khu VIP Sofa cho nhóm lớn. Hai club này **không công bố giá bàn**, giá thay đổi theo DJ khách mời từng đêm.
+
+![Không gian D-Rave Club SGN, club ở Quận 1, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp)
+
+![Một góc khác tại D-Rave Club SGN, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-02-topchill.webp)
 
 :::cta
 Hỏi giá bàn VIP tối nay

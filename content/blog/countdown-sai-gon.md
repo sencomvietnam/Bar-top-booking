@@ -4,14 +4,16 @@ description: "Countdown 2027 Sài Gòn: phố đi bộ Nguyễn Huệ, pháo hoa
 keyword: "countdown 2027 sài gòn"
 date: 2026-12-10
 updated: 2026-12-10
-cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp
-coverAlt: "TopChill: không gian Social Club Rooftop Bar, Sài Gòn, quán đã công bố Countdown Party 31/12"
+cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian Social Club Rooftop Bar, Sài Gòn"
 tags: [Countdown, Giao thừa, Sài Gòn]
 city: sg
 bars: [social-club-rooftop-bar, chill-skybar, saigon-saigon-rooftop-bar, the-view-rooftop-bar, eon-heli-bar, cine-saigon, canalis-club, d-rave-club-sgn]
 author: "Ban biên tập TopChill"
 ---
 Countdown 2027 Sài Gòn, đêm 31/12/2026: [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) (tầng 24, Hôtel des Arts Saigon) đã công bố Countdown Party từ 21:00, vé từ 3.500.000 đồng nett/người lớn. Pháo hoa của thành phố dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027.
+
+![Không gian Social Club Rooftop Bar, rooftop bar ở Quận 3, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 
 Đêm cuối năm ở trung tâm Sài Gòn có sự kiện công cộng lớn ở phố đi bộ Nguyễn Huệ, nên bạn cần cân nhắc vị trí quán và đường về trước khi đặt. Giờ và giá chỉ được nêu khi có trang chính thức, kèm link nguồn ngay dưới bảng; ô nào chưa có nguồn, chúng tôi ghi "chưa xác minh". Phần chọn quán theo nhu cầu dùng dữ liệu tham khảo của TopChill. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -53,6 +55,10 @@ Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mứ
 - [The View Rooftop Bar](/bar/the-view-rooftop-bar/), Quận 1: giờ mở cửa gọi tổng đài xác nhận, mức chi 500.000–900.000đ/người. Chưa có dữ liệu về loại nhạc.
 - [EON Heli Bar](/bar/eon-heli-bar/), Quận 1: ban nhạc sống và acoustic đầu tối, DJ về khuya. Giờ mở cửa gọi tổng đài xác nhận, mức chi 400.000–800.000đ/người.
 
+![Không gian Saigon Saigon Rooftop Bar, rooftop bar ở Quận 1, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
+
+![Khách ngồi dưới đèn lồng trái tim ở The View Rooftop Bar, nhìn ra nhà cao tầng Quận 1, Sài Gòn](/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
+
 Social Club Rooftop (ở trên) theo dữ liệu TopChill mở 15:00–00:00 vào ngày thường, mức chi 450.000–1.350.000đ/người. Countdown Party chạy đến khuya nên là ngoại lệ so với giờ thường.
 
 ### Club có DJ
@@ -60,6 +66,8 @@ Social Club Rooftop (ở trên) theo dữ liệu TopChill mở 15:00–00:00 và
 - [CINÉ Saigon](/bar/cine-saigon/), Quận 1: sức chứa 800 chỗ, nhạc EDM, House, Techno, Vinahouse. Mở 21:00–03:00, mức chi 500.000–1.200.000đ/người.
 - [Canalis Club](/bar/canalis-club/), Quận 3: nhạc Vinahouse, sân khấu trung tâm có DJ và vũ công, có dịch vụ chai. Mở 20:30–03:30, mức chi 500.000–1.200.000đ/người.
 - [D-Rave Club SGN](/bar/d-rave-club-sgn/), Quận 1: nhạc EDM, Techno, House, Trap, Hip-hop, Vinahouse; sức chứa khoảng 200 khách, vòng đèn 360° quanh sàn nhảy. Mở 22:00–03:00, mức chi 400.000–1.000.000đ/người.
+
+![Không gian D-Rave Club SGN, club ở Quận 1, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp)
 
 Danh sách đầy đủ ở [bar Sài Gòn](/bar-sai-gon/) và [club Sài Gòn](/club-sai-gon/).
 

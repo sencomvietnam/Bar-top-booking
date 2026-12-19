@@ -4,8 +4,8 @@ description: "Bar Hạ Long nào đáng đi? 12 quán beach club, rooftop ngắm
 keyword: "bar hạ long"
 date: 2026-11-06
 updated: 2026-11-06
-cover: /img/bars/ql/156-valley-beach-club/valley-beach-club-beach-club-ha-long-khong-gian-02-topchill.webp
-coverAlt: "Bar Hạ Long ven biển Bãi Cháy về đêm"
+cover: /img/bars/ql/170-sky-bar-royal-lotus-ha-long/sky-bar-royal-lotus-ha-long-rooftop-ha-long-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian Sky Bar – Royal Lotus Hạ Long, Hạ Long"
 tags: [Hạ Long, Beach club, Rooftop]
 city: ql
 bars: [valley-beach-club, chill-beach-bar, sky21-bar-va-lounge, on-the-rocks, sky-bar-royal-lotus-ha-long, skylight-restaurant-va-pool-bar, h-club, new-ha-long-club, fom-club, brothers-pub, the-mine-bar, love-drunkery-cocktail-bar]
@@ -31,8 +31,6 @@ Xem toàn bộ danh sách tại trang [bar Hạ Long](/bar-ha-long/).
 - Phù hợp: nhóm bạn thích tiệc bãi biển
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Valley Beach Club trên bãi tắm Sun Group, Bãi Cháy](/img/bars/ql/156-valley-beach-club/valley-beach-club-beach-club-ha-long-khong-gian-02-topchill.webp)
-
 ### Chill Beach Bar
 
 [Chill Beach Bar](/bar/chill-beach-bar/) ở đường Kỳ Quan, Bãi Cháy, gần Valley Beach Club và nhìn ra vịnh với những dãy núi đá vôi. So với các điểm xung quanh, quán yên tĩnh hơn, phục vụ bia thủ công, đồ ăn nhanh và có biểu diễn acoustic.
@@ -47,10 +45,10 @@ Xem toàn bộ danh sách tại trang [bar Hạ Long](/bar-ha-long/).
 
 [Sky21 Bar & Lounge](/bar/sky21-bar-va-lounge/) nằm trên tầng 21 khách sạn FLC Grand Hạ Long, đường Nguyễn Văn Cừ, nhìn toàn cảnh vịnh. Không gian lounge lịch sự, hay được chọn để tiếp khách, gặp đối tác hoặc hẹn hò ngắm vịnh về đêm.
 
+![Không gian Sky21 Bar & Lounge, Hạ Long](/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-01-topchill.webp)
+
 - Khu vực: Hồng Gai
 - Mức chi tham khảo: từ 400.000đ/người
-
-![Sky21 Bar & Lounge nhìn ra vịnh Hạ Long từ tầng 21](/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-01-topchill.webp)
 
 ### On The Rocks
 
@@ -63,6 +61,8 @@ Xem toàn bộ danh sách tại trang [bar Hạ Long](/bar-ha-long/).
 ### Sky Bar – Royal Lotus Hạ Long
 
 [Sky Bar – Royal Lotus Hạ Long](/bar/sky-bar-royal-lotus-ha-long/) ở tầng 16 khách sạn Royal Lotus, tận dụng gần như toàn bộ sân thượng làm không gian ngoài trời. Từ đây bạn ngắm khu Bãi Cháy và vịnh, đẹp nhất vào những ngày trời quang.
+
+![Không gian Sky Bar – Royal Lotus Hạ Long, rooftop bar ở Bãi Cháy, Hạ Long](/img/bars/ql/170-sky-bar-royal-lotus-ha-long/sky-bar-royal-lotus-ha-long-rooftop-ha-long-khong-gian-02-topchill.webp)
 
 - Khu vực: Bãi Cháy
 - Mức chi tham khảo: từ 400.000đ/người
@@ -87,11 +87,11 @@ Xem toàn bộ danh sách tại trang [bar Hạ Long](/bar-ha-long/).
 
 - Mức chi tham khảo: từ 600.000đ/người
 
-![New Hạ Long Club, vũ trường lớn ở phường Yết Kiêu](/img/bars/ql/162-new-ha-long-club/new-ha-long-club-club-ha-long-khong-gian-02-topchill.webp)
-
 ### FOM Club
 
 [FOM Club](/bar/fom-club/) nằm đối diện khách sạn Novotel, Bãi Cháy, gần khu khách sạn ven biển và phố cổ Sun World. Không gian theo chủ đề đại dương, có hệ thống âm thanh, ánh sáng và DJ.
+
+![Không gian FOM Club, club ở Bãi Cháy, Hạ Long](/img/bars/ql/164-fom-club/fom-club-club-ha-long-khong-gian-01-topchill.webp)
 
 - Mức chi tham khảo: từ 600.000đ/người
 
@@ -100,6 +100,8 @@ Xem toàn bộ danh sách tại trang [bar Hạ Long](/bar-ha-long/).
 ### Brothers Pub và The Mine Bar
 
 Cả hai nằm trong phố cổ Bãi Cháy, Sun World Halong Park. [Brothers Pub](/bar/brothers-pub/) ở kiot A116, thường đông khách mỗi tối nhờ nhạc sôi động. [The Mine Bar](/bar/the-mine-bar/) ở kiot C107–C108, tiện ghé ngồi nghỉ khi dạo phố đi bộ về đêm.
+
+![Không gian The Mine Bar, pub ở Bãi Cháy, Hạ Long](/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-01-topchill.webp)
 
 - Mức chi tham khảo: từ 300.000đ đến 350.000đ/người
 

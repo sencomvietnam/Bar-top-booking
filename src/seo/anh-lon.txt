@@ -357,3 +357,4 @@ blog/whisky-cho-nguoi-moi/
 blog/bar-ha-long/
 blog/bar-vung-tau/
 blog/rooftop-bar-ha-noi/
+blog/bar-view-bien-nha-trang/

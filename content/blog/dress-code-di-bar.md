@@ -4,8 +4,8 @@ description: "Dress code đi bar là gì? Smart casual, không dép lê, đồ t
 keyword: "dress code đi bar"
 date: 2026-12-03
 updated: 2026-12-03
-cover: /img/bars/sg/220-cine-saigon/cine-saigon-club-sai-gon-khong-gian-02-topchill.webp
-coverAlt: "Không gian CINÉ Saigon, club áp dụng dress code đi bar smart casual"
+cover: /img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian Fetti Social Club, Sài Gòn"
 tags: [Kinh nghiệm, Club, Toàn quốc]
 bars: [cine-saigon, district-k, fetti-social-club, khu-13-sai-gon, d-rave-club-sgn, aplus-hanoi]
 author: "Ban biên tập TopChill"
@@ -35,23 +35,25 @@ Smart casual nằm giữa đồ đi làm và đồ đi chơi:
 
 [CINÉ Saigon](/bar/cine-saigon/) ở 148 Cống Quỳnh, Quận 1, club 800 chỗ trên nền rạp Thăng Long cũ, **ghi rõ không nhận khách mặc áo ba lỗ, quần thể thao, dép lê**.
 
-![Không gian CINÉ Saigon trên nền rạp Thăng Long cũ, Cống Quỳnh, Quận 1](/img/bars/sg/220-cine-saigon/cine-saigon-club-sai-gon-khong-gian-03-topchill.webp)
-
 ### District K và Fetti Social Club
 
 [District K](/bar/district-k/) ở 30 Thủ Khoa Huân và [Fetti](/bar/fetti-social-club/) ở 20 Nguyễn Công Trứ đều yêu cầu **smart casual**, cấm dép lê và đồ thể thao. Fetti mô tả là "trang phục dự tiệc", nên nữ có thể diện đầm, nam sơ mi.
 
-![Không gian Fetti Social Club ánh đèn đỏ, Nguyễn Công Trứ, Quận 1](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp)
+![Không gian Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp)
+
+![Một góc khác tại Fetti Social Club, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-03-topchill.webp)
 
 ### Khu 13 và D-Rave – club nhạc điện tử
 
 [Khu 13](/bar/khu-13-sai-gon/) trong hẻm 175 Phạm Ngũ Lão thoải mái hơn: **"phong cách, năng động"**, streetwear vẫn được, miễn không phải dép lê, đồ thể thao. [D-Rave](/bar/d-rave-club-sgn/) ở Hàm Nghi yêu cầu **smart casual trở lên**.
 
+![Không gian D-Rave Club SGN, club ở Quận 1, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp)
+
+![Một góc khác tại D-Rave Club SGN, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-02-topchill.webp)
+
 ### APLUS HANOI
 
 [APLUS HANOI](/bar/aplus-hanoi/) ở 78 Yên Phụ, Ba Đình, club 800 khách, hạng 43 DJ Mag Top 100 Clubs 2026. Quy định chính là **không mang dép tông**, ăn mặc khá tự do.
-
-![Không gian APLUS HANOI ở 78 Yên Phụ, Ba Đình, Hà Nội](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-03-topchill.webp)
 
 ## Gợi ý mặc theo loại quán
 

@@ -4,8 +4,8 @@ description: "Đi bar nên uống gì? Gợi ý cocktail, bia, whisky và đồ 
 keyword: "đi bar nên uống gì"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-02-topchill.webp
-coverAlt: "Hai ly cocktail trên bàn tại Dram Bar, Sài Gòn"
+cover: /img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian Dram Bar, Sài Gòn"
 tags: [Đồ uống, Kinh nghiệm, Người mới]
 bars: [dram-bar, the-haflington, standing-bar, angelina-sofitel-legend-metropole]
 author: "Ban biên tập TopChill"
@@ -33,6 +33,14 @@ Muốn biết thành phần từng ly, xem bài [các loại cocktail phổ bi�
 - **Pub, quán bia:** gọi bia theo ly, theo tháp nếu đi nhóm. Quán bia thủ công như [Standing Bar](/bar/standing-bar/) có gần 20 vòi bia để thử, xem thêm bài [bia thủ công](/blog/bia-thu-cong-craft-beer/).
 - **Whisky bar:** bắt đầu bằng highball (whisky pha soda) rồi mới thử nguyên chất. Ví dụ [Angelina](/bar/angelina-sofitel-legend-metropole/) trong khách sạn Sofitel Legend Metropole có bộ sưu tập hơn 200 loại whisky. Xem bài [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
 - **Beach club:** đồ uống nhiều đá, trái cây hoặc bia lạnh hợp trời nóng, kèm kem chống nắng nếu ngồi ngoài trời.
+
+![Không gian Dram Bar, cocktail bar ở Thảo Điền, Sài Gòn](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+
+![Không gian The Haflington, cocktail bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+
+![Không gian Standing Bar, pub ở Ba Đình, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+
+![Một góc khác tại Dram Bar, Sài Gòn](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-03-topchill.webp)
 
 ## Cách nói với bartender (không cần biết tên ly)
 

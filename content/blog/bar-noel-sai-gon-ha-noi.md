@@ -5,12 +5,14 @@ keyword: "đặt bàn bar noel"
 date: 2026-12-10
 updated: 2026-12-10
 cover: /img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Le Club Bar (Sofitel Legend Metropole Hà Nội), quán đã công bố chương trình Noel 24/12"
+coverAlt: "TopChill: không gian Le Club Bar (Sofitel Legend Metropole), Hà Nội"
 tags: [Noel, Giáng sinh, Sài Gòn, Hà Nội, Đà Nẵng]
 bars: [le-club-bar-sofitel-legend-metropole, angelina-sofitel-legend-metropole, cloud-sky-bar, social-club-rooftop-bar, canalis-club, cine-saigon, fetti-social-club, district-k, chill-skybar, saigon-saigon-rooftop-bar, eon-heli-bar, aplus-hanoi, 1900-le-theatre, hero-club, track-42, top-of-hanoi, the-summit-pan-pacific-hanoi, new-phuong-dong, adm-club-da-nang, sky36, horizon-bar, the-top-bar-a-la-carte-da-nang-beach, on-the-radio-bar]
 author: "Ban biên tập TopChill"
 ---
 Đêm 24/12/2026 (thứ Năm), [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) (Sofitel Legend Metropole, Hà Nội) là hai quán trên TopChill đã công bố giờ và giá cho đêm Noel. Với các bar Sài Gòn và Đà Nẵng trong bài, đến ngày 09/12/2026 TopChill chưa tìm thấy nguồn chính thức nào nêu chương trình Noel riêng, nên bạn nên gọi hỏi trước khi chốt.
+
+![Không gian Le Club Bar (Sofitel Legend Metropole), jazz bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-02-topchill.webp)
 
 Bài này chỉ nêu giờ và giá khi có trang chính thức, kèm link nguồn ngay dưới bảng; ô nào chưa có nguồn, chúng tôi ghi "chưa xác minh". Từ mục "Chọn quán theo nhu cầu" trở xuống, giờ mở cửa, mức chi và loại nhạc là dữ liệu tham khảo của TopChill cho ngày thường, không phải chương trình đêm Noel. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -53,6 +55,8 @@ Chương trình, vé và giá đêm 24/12 của các quán dưới đây chưa c
 - [Fetti Social Club](/bar/fetti-social-club/), Quận 1 (lounge có DJ): DJ resident mỗi tối, nhạc EDM, Hip-hop, House, Vinahouse. Trang phục dự tiệc, nam không mang dép lê. Mở 20:00–02:00, mức chi 400.000–1.000.000đ/người.
 - [District K](/bar/district-k/), Quận 1: có khu game bi-a, bóng bàn, arcade. Mở 16:00–02:00, smart casual, mức chi 300.000–800.000đ/người.
 
+![Không gian Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
+
 **Lounge, rooftop ngồi chill**
 - [Chill Skybar](/bar/chill-skybar/), Quận 1: có DJ, giờ mở cửa gọi tổng đài xác nhận, mức chi 350.000–1.250.000đ/người. Smart casual, không áo ba lỗ, không dép lê.
 - [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/), Quận 1: ban nhạc thường trú chơi nhạc sống. Giờ mở cửa gọi tổng đài xác nhận, mức chi 450.000–1.150.000đ/người.
@@ -72,6 +76,8 @@ Chương trình, vé và giá đêm 24/12 của các quán dưới đây chưa c
 - [Top of Hanoi](/bar/top-of-hanoi/), Ba Đình: mở 17:00–00:00, mức chi 450.000–1.050.000đ/người. Smart casual, không dép lê, không áo ba lỗ.
 - [The Summit (Pan Pacific Hanoi)](/bar/the-summit-pan-pacific-hanoi/), Ba Đình: lounge, giờ mở cửa gọi tổng đài xác nhận, mức chi 450.000–1.150.000đ/người.
 
+![Không gian Top of Hanoi, rooftop bar ở Ba Đình, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
+
 **Nhóm đông, công ty:** APLUS HANOI (khoảng 800 khách) và 1900 Le Théâtre (1.500 khách) có sức chứa lớn nhất.
 
 ### Đà Nẵng
@@ -84,6 +90,10 @@ Sáu quán dưới đây là lựa chọn TopChill có đủ thông tin cơ bả
 - [Horizon Bar](/bar/horizon-bar/), Sơn Trà: rooftop, ban nhạc sống vào một số ngày trong tuần. Giờ mở cửa gọi tổng đài xác nhận, mức chi 500.000–1.200.000đ/người.
 - [The Top Bar – A La Carte Da Nang Beach](/bar/the-top-bar-a-la-carte-da-nang-beach/), Sơn Trà: rooftop, giờ mở cửa gọi tổng đài xác nhận, mức chi 350.000–1.050.000đ/người.
 - [On The Radio Bar](/bar/on-the-radio-bar/), Hải Châu: nhạc sống, mở 19:00–02:00, mức chi 350.000–1.250.000đ/người.
+
+![Không gian Sky36, Đà Nẵng](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
+
+![Không gian On The Radio Bar, pub ở Hải Châu, Đà Nẵng](/img/bars/dn/65-on-the-radio-bar/on-the-radio-bar-pub-da-nang-khong-gian-01-topchill.webp)
 
 ## Chọn quán theo nhóm đi
 

@@ -7490,8 +7490,8 @@
       "hue": 219,
       "menu": [],
       "images": [
-        "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
         "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
+        "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
         "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
@@ -7508,20 +7508,20 @@
       },
       "imageSeo": [
         {
-          "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
-          "alt": "Poster sự kiện 'Pitcher Lady' tại People Cocktail với không gian quán phía sau",
-          "title": "People Cocktail – Cocktail bar Hải Phòng – ảnh 2/3 | TopChill",
-          "caption": "Không khí sôi động bên trong People Cocktail vào tối thứ Tư hàng tuần",
-          "credit": "Toplist.vn (poster sự kiện của People Cocktail)",
-          "source": "https://www.toplist.vn/top-list/quan-cocktail-hai-phong-hot-trend-gioi-tre-khong-the-bo-lo-66768.htm"
-        },
-        {
           "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
           "alt": "Cocktail bar về đêm – ảnh minh họa cho People Cocktail tại Hải Phòng",
           "title": "People Cocktail – Cocktail bar Hải Phòng | TopChill",
           "caption": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm",
           "credit": "Unsplash",
           "source": "https://unsplash.com/s/photos/cocktail%20bar"
+        },
+        {
+          "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
+          "alt": "Poster sự kiện 'Pitcher Lady' tại People Cocktail với không gian quán phía sau",
+          "title": "People Cocktail – Cocktail bar Hải Phòng – ảnh 2/3 | TopChill",
+          "caption": "Không khí sôi động bên trong People Cocktail vào tối thứ Tư hàng tuần",
+          "credit": "Toplist.vn (poster sự kiện của People Cocktail)",
+          "source": "https://www.toplist.vn/top-list/quan-cocktail-hai-phong-hot-trend-gioi-tre-khong-the-bo-lo-66768.htm"
         },
         {
           "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-03-topchill.webp",

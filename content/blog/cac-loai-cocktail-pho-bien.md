@@ -4,8 +4,8 @@ description: "Các loại cocktail phổ biến: Mojito, Margarita, Old Fashione
 keyword: "các loại cocktail"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Bartender pha chế cocktail tại Nê Cocktail Bar, Hà Nội"
+cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-02-topchill.webp
+coverAlt: "TopChill: không gian Nê Cocktail Bar, Hà Nội"
 tags: [Đồ uống, Cocktail]
 bars: [ne-cocktail-bar, gallery-bespoke-cocktail-bar, the-haflington, hybrid-nha-trang, stir, snuffbox-speakeasy]
 author: "Ban biên tập TopChill"
@@ -58,7 +58,15 @@ Mỗi quán dưới đây nằm trong danh sách của TopChill. Mô tả lấy 
 - **Sài Gòn:** [STIR](/bar/stir/) làm mới các công thức cocktail cổ điển, ở gần chợ Bến Thành. [Snuffbox Speakeasy](/bar/snuffbox-speakeasy/) theo phong cách thập niên 1920 ở Quận 1.
 - **Nha Trang:** [Hybrid Nha Trang](/bar/hybrid-nha-trang/) là speakeasy khuất trong một con hẻm khu Lộc Thọ.
 
+![Không gian Nê Cocktail Bar, cocktail bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+
+![Không gian The Haflington, cocktail bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+
+![Không gian Hybrid Nha Trang, cocktail bar ở Nha Trang](/img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-01-topchill.webp)
+
 Xem toàn bộ danh sách: [cocktail bar Hà Nội](/cocktail-bar-ha-noi/), [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/), [cocktail bar Đà Nẵng](/cocktail-bar-da-nang/).
+
+![Một góc khác tại Nê Cocktail Bar, Hà Nội](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-03-topchill.webp)
 
 :::cta
 Đặt bàn cocktail bar tối nay

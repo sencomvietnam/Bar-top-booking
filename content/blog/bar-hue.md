@@ -5,7 +5,7 @@ keyword: "bar huế"
 date: 2026-11-11
 updated: 2026-11-11
 cover: /img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-01-topchill.webp
-coverAlt: "Bar Huế trên cao nhìn ra sông Hương về đêm"
+coverAlt: "TopChill: không gian Zenith Bar, Huế"
 tags: [Huế, Phố Tây, Rooftop]
 city: hue
 bars: [zenith-bar, barlab, dong-bar, brown-eyes-bar, asta-the-club, xa-ban-bar, new-dtv-bar, dmz-bar-va-restaurant, century-pub-va-beer-garden, ta-vet-coffee-va-pub, imperial-craft-bia-brewpub, secret-lounge-hue]
@@ -27,10 +27,10 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 
 [Zenith Bar](/bar/zenith-bar/) là sky bar trên tầng trên cùng của khách sạn Meliá Vinpearl Hue, 50A Hùng Vương, nhìn toàn cảnh thành phố và sông Hương. Không gian ngoài trời, có cocktail và nhạc DJ vào buổi tối, là chỗ đẹp để ngắm hoàng hôn trên cố đô.
 
+![Không gian Zenith Bar, rooftop bar ở Thuận Hóa, Huế](/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-02-topchill.webp)
+
 - Phù hợp: cặp đôi, nhóm nhỏ
 - Mức chi tham khảo: từ 450.000đ/người
-
-![Zenith Bar trên tầng cao khách sạn Meliá Vinpearl Hue](/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-01-topchill.webp)
 
 ### BarLab
 
@@ -48,8 +48,6 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 - Giờ mở cửa: 21:00 – 02:00
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Đông Bar trên phố Phạm Ngũ Lão, Huế](/img/bars/hue/111-dong-bar/dong-bar-club-hue-khong-gian-01-topchill.webp)
-
 ### Brown Eyes Bar
 
 [Brown Eyes Bar](/bar/brown-eyes-bar/) là quán lâu năm ở 56 Chu Văn An, quen thuộc với dân du lịch ba lô và người nước ngoài. Có sàn nhảy, DJ chơi EDM, hip-hop, R&B và house đến khuya, đồ uống giá mềm, kèm sân vườn phía sau.
@@ -60,6 +58,8 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 ### Asta The Club
 
 [Asta The Club](/bar/asta-the-club/) ở 9 Hùng Vương, không gian rộng có tầng trên, thiết kế hơi hướng châu Âu, đầu tư âm thanh ánh sáng, chơi hip-hop và dance cùng DJ và nghệ sĩ biểu diễn.
+
+![Không gian Asta The Club, club ở Thuận Hóa, Huế](/img/bars/hue/118-asta-the-club/asta-the-club-club-hue-khong-gian-01-topchill.webp)
 
 - Mức chi tham khảo: từ 450.000đ/người
 
@@ -74,6 +74,8 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 ### DMZ Bar & Restaurant
 
 [DMZ Bar & Restaurant](/bar/dmz-bar-va-restaurant/) ở 60 Lê Lợi, trên tuyến phố về đêm của khu phố Tây, trang trí theo chủ đề quân sự. Quán có cocktail, rượu vang cùng món Việt và Âu, nhân viên phục vụ nhanh và thân thiện.
+
+![Không gian DMZ Bar & Restaurant, pub ở Thuận Hóa, Huế](/img/bars/hue/113-dmz-bar-restaurant/dmz-bar-restaurant-pub-hue-khong-gian-01-topchill.webp)
 
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -99,6 +101,8 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 ### Secret Lounge Hue
 
 [Secret Lounge Hue](/bar/secret-lounge-hue/) nằm trong hẻm 42 Nguyễn Công Trứ, có sân vườn ngoài trời thư thái. Quán được giới thiệu với whisky, bia thủ công và thực đơn cocktail. Chỗ ngồi có hạn nên nên đặt trước.
+
+![Không gian Secret Lounge Hue, whisky bar ở Thuận Hóa, Huế](/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp)
 
 - Mức chi tham khảo: từ 300.000đ/người
 

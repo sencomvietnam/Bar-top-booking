@@ -4,8 +4,8 @@ description: "Đi bar một mình có kỳ không? Cách chọn quán có quầy
 keyword: "đi bar một mình"
 date: 2026-12-04
 updated: 2026-12-04
-cover: /img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-01-topchill.webp
-coverAlt: "Không gian Buzz Pub ở quận Hải An, Hải Phòng, quán hợp đi bar một mình"
+cover: /img/bars/dl/42-the-fog-bar/the-fog-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian The Fog Bar, Đà Lạt"
 tags: [Kinh nghiệm, Cocktail bar, Pub]
 bars: [buzz-pub, the-fog-bar, bittersweet-va-co, imperial-craft-bia-brewpub, secret-lounge-hue, 2-lam-son]
 author: "Ban biên tập TopChill"
@@ -46,23 +46,23 @@ Không nên đi một mình vào club lớn đêm cuối tuần nếu bạn chư
 
 [The Fog Bar](/bar/the-fog-bar/) ở 76 Trương Công Định, ngay trung tâm Đà Lạt. Quán nhỏ, đèn neon, tường vẽ graffiti và **những chai rượu treo ngược trên trần**. Tối nào cũng có DJ, thiên về EDM và nhạc Âu Mỹ.
 
+![Không gian The Fog Bar, cocktail bar ở Trung tâm Đà Lạt](/img/bars/dl/42-the-fog-bar/the-fog-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
+
 - Giờ mở cửa: 19:30 – 00:00
 - Mức chi tham khảo: 400.000đ – 800.000đ/người
 
 Hợp người đi một mình muốn có chút không khí sôi động. Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/).
 
-![Không gian The Fog Bar ở trung tâm Đà Lạt](/img/bars/dl/42-the-fog-bar/the-fog-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
-
 ### Bittersweet & Co. – speakeasy pha theo yêu cầu (Phú Quốc)
 
 [Bittersweet & Co.](/bar/bittersweet-va-co/) ở khu Cửa Lấp, Dương Tơ, đối diện Salinda Resort, mở từ năm 2016. Lối vào là **cánh cửa bí mật trong một cửa hàng sô-cô-la**, bên trong **không có menu cố định**: bartender hỏi sở thích rồi pha riêng cho bạn.
+
+![Không gian Bittersweet & Co., cocktail bar ở Dương Tơ, Phú Quốc](/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-01-topchill.webp)
 
 - Giờ mở cửa: 18:00 – 01:00
 - Mức chi tham khảo: 300.000đ – 700.000đ/người
 
 Kiểu quán lý tưởng cho khách lẻ vì cuộc trò chuyện với bartender chính là trải nghiệm.
-
-![Không gian speakeasy Bittersweet & Co. ở Dương Tơ, Phú Quốc](/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-02-topchill.webp)
 
 ### Imperial Craft Bia Brewpub – 14 vòi bia thủ công (Huế)
 
@@ -73,11 +73,11 @@ Kiểu quán lý tưởng cho khách lẻ vì cuộc trò chuyện với bartend
 
 Đi một mình rất hợp để gọi vài ly nhỏ nếm thử. Xem [bia thủ công](/blog/bia-thu-cong-craft-beer/).
 
-![Không gian Imperial Craft Bia Brewpub trong một con hẻm ở Huế](/img/bars/hue/115-imperial-craft-bia-brewpub/imperial-craft-bia-brewpub-pub-hue-khong-gian-02-topchill.webp)
-
 ### Secret Lounge Hue – sân vườn yên tĩnh, whisky
 
 [Secret Lounge Hue](/bar/secret-lounge-hue/) trong hẻm 42 Nguyễn Công Trứ, Huế, có **sân vườn ngoài trời**, bộ sưu tập whisky và bia thủ công, nhạc soft rock, ballad.
+
+![Không gian Secret Lounge Hue, whisky bar ở Thuận Hóa, Huế](/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp)
 
 - Có 2 bàn bi-a, TV lớn chiếu thể thao
 - Giờ mở cửa: 13:00 – 02:00
@@ -87,7 +87,7 @@ Kiểu quán lý tưởng cho khách lẻ vì cuộc trò chuyện với bartend
 
 [2 Lam Son](/bar/2-lam-son/) là quầy bar sảnh khách sạn Park Hyatt Saigon, đối diện Nhà hát Thành phố. Không gian gỗ tối màu, ánh sáng ấm, có **đêm whisky thứ Năm**. Dress code lịch sự. Mức chi tham khảo 400.000đ – 1.300.000đ/người, giờ mở cửa nên gọi tổng đài xác nhận.
 
-![Không gian 2 Lam Son ở sảnh Park Hyatt Saigon, Quận 1, Sài Gòn](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-03-topchill.webp)
+![Không gian 2 Lam Son, lounge ở Quận 1, Sài Gòn](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-01-topchill.webp)
 
 ## Gọi gì khi ngồi quầy một mình?
 

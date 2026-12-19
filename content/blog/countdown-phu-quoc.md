@@ -5,7 +5,7 @@ keyword: "countdown 2027 phú quốc"
 date: 2026-12-11
 updated: 2026-12-11
 cover: /img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian INK 360 Rooftop Bar nhìn ra biển Bãi Trường, Phú Quốc"
+coverAlt: "TopChill: không gian INK 360 Rooftop Bar, Phú Quốc"
 tags: [Countdown, Giao thừa, Phú Quốc]
 city: pq
 bars: [ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, ocsen-beach-bar-va-club, sunset-sanato-beach-club, sailing-club-phu-quoc, night-beach, luna-bar, happy-bear-beer-bar]
@@ -31,6 +31,8 @@ Phú Quốc chia thành vài khu rõ rệt: Bãi Trường phía Tây, thị tr�
 - [Chuồn Chuồn Bistro & Skybar](/bar/chuon-chuon-bistro-va-skybar/), đồi Sao Mai, Dương Đông: nhìn xuống thị trấn Dương Đông và bờ biển. Mở 07:30 đến 22:30, mức chi 450.000đ đến 1.150.000đ mỗi người.
 - [Times Corner Sky Bar](/bar/times-corner-sky-bar/), Sunset Town, An Thới: quán ở trên cao, trang quán mô tả có thể ngắm hoàng hôn và pháo hoa của thị trấn vào buổi tối. Mức chi 500.000đ đến 800.000đ mỗi người; giờ mở cửa gọi tổng đài 0838 000 222 để xác nhận.
 
+![Một góc khác tại INK 360 Rooftop Bar, Phú Quốc](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-02-topchill.webp)
+
 Rooftop ở Phú Quốc đóng cửa khá sớm: INK 360 lúc 23:00, Chuồn Chuồn lúc 22:30. Với giờ này, bạn khó xem hết giờ chuyển năm tại quán, nên hỏi trước xem đêm 31/12 quán có mở muộn không. Xem thêm [rooftop bar Phú Quốc](/rooftop-bar-phu-quoc/).
 
 ### Beach club và bar ven biển
@@ -40,12 +42,18 @@ Rooftop ở Phú Quốc đóng cửa khá sớm: INK 360 lúc 23:00, Chuồn Chu
 - [Sailing Club Phu Quoc](/bar/sailing-club-phu-quoc/), Bãi Trường: có hồ bơi vô cực, lounge bar ven biển, tối có múa lửa và DJ theo mô tả của quán. Mức chi 400.000đ đến 800.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 - [Night Beach](/bar/night-beach/), Dương Đông: ghế lounge kê sát mép nước. Mức chi 500.000đ đến 1.400.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 
+![Không gian OCSEN Beach Bar & Club, beach club ở Bãi Trường – Dương Tơ, Phú Quốc](/img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
+
+![Không gian Sailing Club Phu Quoc, beach club ở Bãi Trường, Phú Quốc](/img/bars/pq/143-sailing-club-phu-quoc/sailing-club-phu-quoc-beach-club-phu-quoc-khong-gian-01-topchill.webp)
+
 Danh sách đầy đủ ở [beach club Phú Quốc](/beach-club-phu-quoc/).
 
 ### Pub và bar nhạc sống ở Dương Đông
 
 - [Luna Bar](/bar/luna-bar/), Dương Đông: có khu sân vườn, bi-a và nhạc sống. Mở 20:00 đến 03:00, mức chi 400.000đ đến 1.300.000đ mỗi người.
 - [Happy Bear Beer Bar](/bar/happy-bear-beer-bar/), Dương Đông: quán bia thủ công, có nhạc sống, cuối tuần có DJ theo mô tả của quán, có khu vui chơi trẻ em nên hợp cả nhóm đi cùng gia đình. Mức chi 350.000đ đến 1.050.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
+
+![Không gian Happy Bear Beer Bar, pub ở Dương Đông, Phú Quốc](/img/bars/pq/151-happy-bear-beer-bar/happy-bear-beer-bar-pub-phu-quoc-khong-gian-01-topchill.webp)
 
 Xem thêm [pub Phú Quốc](/pub-phu-quoc/). TopChill hiện chưa có trang club riêng cho Phú Quốc, nên bài này không có mục club.
 

@@ -5,7 +5,7 @@ keyword: "countdown 2027 đà nẵng"
 date: 2026-12-11
 updated: 2026-12-11
 cover: /img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian rooftop Brilliant Top Bar nhìn ra sông Hàn, Đà Nẵng"
+coverAlt: "TopChill: không gian Brilliant Top Bar, Đà Nẵng"
 tags: [Countdown, Giao thừa, Đà Nẵng]
 city: dn
 bars: [brilliant-top-bar, endless-summer-rooftop-bar-va-lounge-da-nang, horizon-bar, sky-21-bar-va-bistro, adm-club-da-nang, new-phuong-dong, new-golden-pine-pub-va-club, the-craftsman-cocktail-bar, te-cocktail-bar, maia-beach-bar, vive-oceane-beach-club, on-the-radio-bar]
@@ -32,6 +32,8 @@ Cả hai bài đều ghi pháo hoa ở phố Bạch Đằng là pháo hoa không
 
 [Brilliant Top Bar](/bar/brilliant-top-bar/) là rooftop ở Hải Châu, nhìn ra sông Hàn, cầu Rồng và thành phố theo mô tả của quán. Trang quán ghi giờ mở cửa 16:00 đến 23:00, mức chi 400.000đ đến 1.000.000đ mỗi người. Quán đóng cửa lúc 23:00, trước khi chương trình ở Bạch Đằng bắt đầu, nên bạn cần hỏi quán đêm 31/12 có mở muộn hơn không. Chúng tôi chưa có thông tin về lịch đặc biệt của quán đêm này.
 
+![Không gian Brilliant Top Bar, rooftop bar ở Hải Châu, Đà Nẵng](/img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-02-topchill.webp)
+
 ## Chọn quán theo nhu cầu
 
 ### Rooftop ngồi chill
@@ -48,6 +50,8 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/).
 - [New Phương Đông](/bar/new-phuong-dong/), Hải Châu: club lâu năm, mở 20:00 đến 03:00, mức chi 450.000đ đến 1.350.000đ mỗi người.
 - [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/), Sơn Trà: thường có DJ, mở 20:00 đến 04:00, mức chi 450.000đ đến 750.000đ mỗi người.
 
+![Không gian New Phương Đông, club ở Hải Châu, Đà Nẵng](/img/bars/dn/61-new-phuong-dong/new-phuong-dong-club-da-nang-khong-gian-01-topchill.webp)
+
 Danh sách đầy đủ ở [club Đà Nẵng](/club-da-nang/).
 
 ### Lounge, cocktail và nhạc sống
@@ -56,12 +60,16 @@ Danh sách đầy đủ ở [club Đà Nẵng](/club-da-nang/).
 - [Tê Cocktail Bar](/bar/te-cocktail-bar/), Hải Châu: mở 19:00 đến 01:30, mức chi 400.000đ đến 800.000đ mỗi người.
 - [On The Radio Bar](/bar/on-the-radio-bar/), Hải Châu: bar nhạc sống, mở 19:00 đến 02:00, mức chi 350.000đ đến 1.250.000đ mỗi người.
 
+![Không gian Tê Cocktail Bar, cocktail bar ở Hải Châu, Đà Nẵng](/img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
+
 Muốn xem rộng hơn, bạn mở [lounge Đà Nẵng](/lounge-da-nang/), [cocktail bar Đà Nẵng](/cocktail-bar-da-nang/) hoặc [pub Đà Nẵng](/pub-da-nang/).
 
 ### Beach club ven biển
 
 - [Maia Beach Bar](/bar/maia-beach-bar/), Ngũ Hành Sơn: mở 08:00 đến 01:00, mức chi 500.000đ đến 1.100.000đ mỗi người, buổi tối có DJ theo mô tả của quán.
 - [Vive Océane Beach Club](/bar/vive-oceane-beach-club/), Ngũ Hành Sơn: beach club của Hyatt Regency Danang Resort & Spa, mở 11:00 đến 23:00, mức chi 350.000đ đến 650.000đ mỗi người.
+
+![Không gian Vive Océane Beach Club, beach club ở Ngũ Hành Sơn, Đà Nẵng](/img/bars/dn/73-vive-oceane-beach-club/vive-oceane-beach-club-beach-club-da-nang-khong-gian-01-topchill.webp)
 
 Còn lại ở [beach club Đà Nẵng](/beach-club-da-nang/).
 

@@ -4,8 +4,8 @@ description: "Countdown 2027 Nha Trang đêm 31/12/2026: pháo hoa và sự ki�
 keyword: "countdown 2027 nha trang"
 date: 2026-12-11
 updated: 2026-12-11
-cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian sân thượng Skylight Nha Trang nhìn ra phố biển"
+cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-02-topchill.webp
+coverAlt: "TopChill: không gian Skylight Nha Trang, Nha Trang"
 tags: [Countdown, Giao thừa, Nha Trang]
 city: nt
 bars: [skylight-nha-trang, altitude-rooftop-bar, lunar-rooftop-bar-va-grill, paradise-club, hk-club-nha-trang, dom, cartier-lounge, wolpertinger-cocktail-vault, sailing-club-nha-trang, z-beach, louisiane-brewhouse]
@@ -31,6 +31,8 @@ Các quán chủ yếu nằm ven biển phường Nha Trang (khu Lộc Thọ cũ
 - [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/): có phần trong nhà và sân hiên mở nhìn ra vịnh Nha Trang, không khí yên tĩnh theo mô tả của quán. Mở 17:00 đến 00:00, mức chi 350.000đ đến 1.250.000đ mỗi người.
 - [Lunar Rooftop Bar & Grill](/bar/lunar-rooftop-bar-va-grill/): ở tầng thượng Nha Trang Center, có khu lounge rượu vang, sân khấu biểu diễn và khu ngoài trời bên hồ bơi. Mức chi 350.000đ đến 1.050.000đ mỗi người; giờ mở cửa gọi tổng đài 0838 000 222 để xác nhận.
 
+![Không gian Altitude Rooftop Bar, rooftop bar ở Nha Trang](/img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp)
+
 Danh sách đầy đủ ở [rooftop bar Nha Trang](/rooftop-bar-nha-trang/). Altitude đóng 00:00 vào ngày thường, nên đêm 31/12 hãy hỏi quán có mở qua giờ chuyển năm không.
 
 ### Club quẩy
@@ -46,6 +48,8 @@ Xem thêm [club Nha Trang](/club-nha-trang/).
 - [Cartier Lounge](/bar/cartier-lounge/): hợp buổi gặp gỡ nhóm bạn. Mức chi 400.000đ đến 1.000.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 - [Wolpertinger Cocktail Vault](/bar/wolpertinger-cocktail-vault/): quán cocktail kiểu ẩn mình ra mắt năm 2023, dùng siro tự làm, có board game. Mức chi 350.000đ đến 1.250.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 
+![Không gian Wolpertinger Cocktail Vault, cocktail bar ở Nha Trang](/img/bars/nt/136-wolpertinger-cocktail-vault/wolpertinger-cocktail-vault-cocktail-bar-nha-trang-khong-gian-01-topchill.webp)
+
 Còn lại ở [lounge Nha Trang](/lounge-nha-trang/) và [cocktail bar Nha Trang](/cocktail-bar-nha-trang/).
 
 ### Beach club và pub sát biển
@@ -53,6 +57,8 @@ Còn lại ở [lounge Nha Trang](/lounge-nha-trang/) và [cocktail bar Nha Tran
 - [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/): beach club rộng hơn 2.400 m² trên bãi biển Nha Trang, cuối tuần có DJ. Mở 07:00 đến 02:00, mức chi 450.000đ đến 950.000đ mỗi người.
 - [Z Beach](/bar/z-beach/): ghế lười đặt trên cát, nhìn thẳng ra biển. Mức chi 450.000đ đến 850.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 - [Louisiane Brewhouse](/bar/louisiane-brewhouse/): xưởng bia thủ công sát biển, tối cuối tuần có nhạc sống. Mở 07:00 đến 01:00, mức chi 350.000đ đến 950.000đ mỗi người.
+
+![Quầy bar với biển hiệu neon 'Z BEACH' nổi bật về đêm tại Phường Nha Trang (Lộc Thọ cũ)](/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-01-topchill.webp)
 
 Xem thêm [beach club Nha Trang](/beach-club-nha-trang/) và [pub Nha Trang](/pub-nha-trang/).
 
@@ -92,6 +98,8 @@ Theo trang quán, ngày thường Paradise Club và DOM mở đến 02:00, HK Cl
 ### Skylight Nha Trang có nhận khách dưới 18 tuổi không?
 
 Theo trang quán, khu sàn nhảy không nhận khách dưới 18 tuổi sau 21:00.
+
+![Không gian Skylight Nha Trang, rooftop bar ở Nha Trang](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
 ### Đặt bàn countdown ở Nha Trang có phải đặt cọc không?
 

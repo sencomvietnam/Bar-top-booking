@@ -1776,3 +1776,6 @@
 /img/bars/hn/392-zodiac-mixology-and-wine/zodiac-mixology-and-wine-club-ha-noi-khong-gian-04-topchill.webp
 /img/bars/hn/392-zodiac-mixology-and-wine/zodiac-mixology-and-wine-club-ha-noi-khong-gian-06-topchill.webp
 /img/bars/hn/392-zodiac-mixology-and-wine/zodiac-mixology-and-wine-club-ha-noi-khong-gian-08-topchill.webp
+# 19/12/2026: ảnh People Cocktail là poster sự kiện có chữ + địa chỉ, không dùng làm ảnh SEO (Phòng SEO TopChill).
+/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-02-topchill.webp
+/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-03-topchill.webp

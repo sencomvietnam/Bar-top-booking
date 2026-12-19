@@ -4,8 +4,8 @@ description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana
 keyword: "club nha trang"
 date: 2026-12-03
 updated: 2026-12-17
-cover: /img/bars/nt/131-paradise-club/paradise-club-club-nha-trang-khong-gian-01-topchill.webp
-coverAlt: "Không gian Paradise Club, club Nha Trang ven biển"
+cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-03-topchill.webp
+coverAlt: "Sailing Club, beach club ven biển Nha Trang về đêm"
 tags: [Nha Trang, Club, Đi chơi khuya]
 city: nt
 bars: [paradise-club, hk-club-nha-trang, dom, yasaka-club, booze-cruise-sports-bar-va-grill]
@@ -25,8 +25,6 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 - Giờ mở cửa: 20:00 – 02:00
 - Mức chi tham khảo: 500.000đ – 900.000đ/người
 
-![Không gian Paradise Club trong Công viên Bốn Mùa, ven biển Nha Trang](/img/bars/nt/131-paradise-club/paradise-club-club-nha-trang-khong-gian-03-topchill.webp)
-
 ## HK Club – dưới hầm khách sạn Havana
 
 [HK Club](/bar/hk-club-nha-trang/) trên đường Trần Phú, **tên cũ là Havana Club**, nằm dưới tầng hầm đối diện và nối với khách sạn Havana, hoạt động từ 2014.
@@ -36,8 +34,6 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 - Giờ mở cửa: 21:00 – 02:00
 - Mức chi tham khảo: 450.000đ – 850.000đ/người
 
-![Không gian HK Club dưới tầng hầm khách sạn Havana, Nha Trang](/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-02-topchill.webp)
-
 ## DOM – club phong cách industrial
 
 [DOM](/bar/dom/) là club theo **phong cách industrial**: quầy bar trung tâm, tường gạch thô, đèn neon.
@@ -46,8 +42,6 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 - Giờ mở cửa: 20:00 – 02:00
 - Mức chi: chưa có giá công bố, gọi tổng đài để hỏi
 
-![Không gian DOM, club phong cách industrial ở Nha Trang](/img/bars/nt/265-dom/dom-club-nha-trang-khong-gian-01-topchill.webp)
-
 ## Yasaka Club – Lộc Thọ, gần biển
 
 [Yasaka Club](/bar/yasaka-club/) ở 18 Trần Phú, Lộc Thọ, cùng dải ven biển. Chưa có giờ mở cửa và giá công bố rõ, **gọi tổng đài để xác nhận** trước khi đi.
@@ -55,6 +49,12 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 ## Đi tiếp sau 2h sáng
 
 Các club trên thường đóng khoảng 2h. Muốn ngồi tiếp thì [Booze Cruise](/bar/booze-cruise-sports-bar-va-grill/) ở 110 Nguyễn Thiện Thuật, phố Tây, là pub thể thao mở đến 03:00, có burger, pizza.
+
+![Không gian Booze Cruise Sports Bar & Grill, pub ở Nha Trang](/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-grill-pub-nha-trang-khong-gian-01-topchill.webp)
+
+![Một góc khác tại Booze Cruise Sports Bar & Grill, Nha Trang](/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-02-topchill.webp)
+
+![Booze Cruise Sports Bar & Grill nhìn từ một góc khác, Nha Trang](/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-03-topchill.webp)
 
 ## So sánh nhanh
 

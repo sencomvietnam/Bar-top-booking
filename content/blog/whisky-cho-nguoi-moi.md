@@ -4,8 +4,8 @@ description: "Whisky cho người mới: phân biệt Scotch, bourbon, whisky Nh
 keyword: "whisky cho người mới"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar whisky tại Angelina, Sofitel Legend Metropole Hà Nội"
+cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-02-topchill.webp
+coverAlt: "TopChill: không gian Angelina (Sofitel Legend Metropole), Hà Nội"
 tags: [Đồ uống, Whisky]
 bars: [angelina-sofitel-legend-metropole, dram-bar, secret-lounge-hue]
 author: "Ban biên tập TopChill"
@@ -62,7 +62,15 @@ Thông tin dưới đây tổng hợp từ nguồn công khai, bạn nên gọi 
 - **Sài Gòn:** [Dram Bar](/bar/dram-bar/) ở 2 Đặng Hữu Phổ, Thảo Điền là cocktail bar kiểu speakeasy lấy whisky làm trọng tâm, vào qua một cánh cửa ẩn.
 - **Huế:** [Secret Lounge Huế](/bar/secret-lounge-hue/) trong hẻm 42 Nguyễn Công Trứ, có sân vườn ngoài trời và được giới thiệu với bộ sưu tập whisky phong phú.
 
+![Không gian Angelina (Sofitel Legend Metropole), whisky bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
+
+![Không gian Dram Bar, cocktail bar ở Thảo Điền, Sài Gòn](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+
+![Không gian Secret Lounge Hue, whisky bar ở Thuận Hóa, Huế](/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp)
+
 Xem toàn bộ: [whisky bar Sài Gòn](/whisky-bar-sai-gon/), [cocktail bar Hà Nội](/cocktail-bar-ha-noi/). Nếu bạn thích cocktail làm từ whisky như Whisky Sour hay Old Fashioned, xem bài [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
+
+![Một góc khác tại Angelina (Sofitel Legend Metropole), Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-03-topchill.webp)
 
 :::cta
 Đặt bàn whisky bar tối nay
