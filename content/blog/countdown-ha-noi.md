@@ -82,8 +82,6 @@ Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mứ
 - [Cosmos Club](/bar/cosmos-club/), Hoàn Kiếm: nhạc house, tech house, EDM. Mở 21:00–04:00, mức chi 500.000–1.300.000đ/người.
 - [Track 42](/bar/track-42/), Ba Đình: nhạc mainstream, EDM. Giờ mở cửa gọi tổng đài xác nhận, mức chi 500.000–1.200.000đ/người.
 
-![Không gian Cosmos Club, club ở Hoàn Kiếm, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-01-topchill.webp)
-
 Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/).
 
 ## Chọn theo nhóm

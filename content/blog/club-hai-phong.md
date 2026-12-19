@@ -23,6 +23,10 @@ author: "Ban biên tập TopChill"
 
 Thích ngồi nhẹ hơn, xem [cocktail bar Hải Phòng](/cocktail-bar-hai-phong/) hoặc [pub Hải Phòng](/pub-hai-phong/).
 
+![Quầy rượu và bàn DJ của Eyeconic Cocktail Club, cocktail bar ở Hồng Bàng, Hải Phòng](/img/bars/hp/98-eyeconic-cocktail-club/eyeconic-cocktail-club-cocktail-bar-hai-phong-khong-gian-03-topchill.webp)
+
+![Bartender pha chế tại Insider Cocktail Bar, cocktail bar ở Hồng Bàng, Hải Phòng](/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp)
+
 ## Club Hải Phòng ở khu nào?
 
 - **Hồng Bàng:** Fleur d'Or Maison Bar, New HAVEN Club.

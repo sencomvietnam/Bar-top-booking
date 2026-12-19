@@ -81,16 +81,10 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 
 [Cosmos Club](/bar/cosmos-club/) nằm ở **Hoàn Kiếm**, cách hồ Hoàn Kiếm vài phút đi bộ. Club tập trung vào house, tech house và EDM, nổi bật với mái vòm LED và màn hình LED cong 360 độ bao quanh sân khấu.
 
-![Không gian Cosmos Club, club ở Hoàn Kiếm, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-01-topchill.webp)
-
 - Giờ mở cửa: 21:00 – 04:00
 - Nhạc: House, tech house, EDM
 - Phù hợp: nhóm bạn muốn quẩy khuya ngay trung tâm phố cổ
 - Mức chi tham khảo: từ 500.000đ/người
-
-![Một góc khác tại Cosmos Club, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-02-topchill.webp)
-
-![Cosmos Club nhìn từ một góc khác, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-03-topchill.webp)
 
 ## Chọn bar Hà Nội theo nhu cầu
 
@@ -101,6 +95,12 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 - **Muốn ghé nhiều quán trong một tối:** APLUS, Track 42 và Hero Club cùng một tuyến phố ở Ba Đình, đi bộ được giữa các quán.
 
 Nếu bạn thích không gian yên tĩnh hơn, xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/), [lounge Hà Nội](/lounge-ha-noi/) hoặc [pub Hà Nội](/pub-ha-noi/). Danh sách đầy đủ ở trang [bar Hà Nội](/bar-ha-noi/) và [club Hà Nội](/club-ha-noi/).
+
+![Sân thượng Moonlight Sky Bar nhìn ra phố, rooftop bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-03-topchill.webp)
+
+![Bàn ngồi trong Tadioto, lounge ở Hoàn Kiếm, Hà Nội](/img/bars/hn/91-tadioto/tadioto-lounge-ha-noi-khong-gian-02-topchill.webp)
+
+![Quầy bar của The Haflington, cocktail bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 Đọc thêm bài gợi ý theo từng kiểu quán: [6 club, lounge quẩy đêm Hà Nội](/blog/club-ha-noi/) cho tối muốn quẩy, [cẩm nang cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) cho tối ngồi nhâm nhi, [quán bar quanh Hồ Tây](/blog/bar-ho-tay/) nếu muốn ngồi gần hồ.
 

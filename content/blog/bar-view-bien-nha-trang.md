@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Muốn ngồi sát biển nhất, chọn Sailing Club Nha Trang hoặc Z Beach, hai quán đặt ngay trên bãi cát. Muốn ly nước bên hồ bơi nhìn ra vịnh thì có Aqualine Bar, nhưng quán chỉ mở ban ngày. Muốn nhìn biển từ trên cao thì có Altitude Rooftop Bar, Skylight và Lunar Rooftop. Đặt bàn qua tổng đài 0838 000 222, không cần cọc.
 
-**Bar view biển Nha Trang** không đồng nghĩa với rooftop. Có quán bạn đặt chân xuống cát, có quán chỉ cách biển một dải đường Trần Phú, có quán nằm cạnh hồ bơi của khách sạn nhìn thẳng ra vịnh. Mỗi kiểu cho một cảm giác khác, nên chọn đúng kiểu trước rồi mới chọn quán.
+**Bar view biển Nha Trang** không đồng nghĩa với rooftop. Có quán bạn đặt chân xuống cát, có quán chỉ cách biển một dải đường Trần Phú, có quán nằm cạnh hồ bơi của khách sạn nhìn thẳng ra vịnh. Mỗi kiểu cho một cảm giác khác, nên chọn đúng kiểu trước rồi mới chọn quán. Khách nước ngoài hay tìm nhóm quán này bằng cụm "sea view bar Nha Trang" hoặc "beachfront bar Nha Trang", tức là quán sát bãi cát.
 
 Bài này chỉ xoay quanh góc "ngồi nhìn biển". Nếu bạn cần danh sách đầy đủ các kiểu bar khác, xem bài tổng hợp [bar Nha Trang](/blog/bar-nha-trang/) hoặc trang [bar Nha Trang](/bar-nha-trang/). Muốn tập trung vào tầng cao, có bài riêng về [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/).
 
@@ -96,7 +96,7 @@ Giờ mở cửa có thể đổi theo mùa và sự kiện, nên gọi tổng �
 Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
 :::
 
-Đang cân nhắc thêm các kiểu quán khác ở thành phố biển này? Xem [beach club Nha Trang](/beach-club-nha-trang/) hoặc quay lại trang [bar Nha Trang](/bar-nha-trang/).
+Đang cân nhắc thêm các kiểu quán khác ở thành phố biển này? Xem [club Nha Trang](/blog/club-nha-trang/) hoặc quay lại trang [bar Nha Trang](/bar-nha-trang/).
 
 ## Câu hỏi thường gặp
 
@@ -110,7 +110,7 @@ Sailing Club mở từ 07:00 đến 02:00. Z Beach được mô tả là mở c�
 
 ### Muốn ngắm biển từ trên cao thì chọn quán nào?
 
-Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton, Skylight trên nóc Premier Havana và Lunar Rooftop ở tầng thượng Nha Trang Center đều nhìn ra biển hoặc vịnh. Xem thêm trong bài rooftop bar Nha Trang.
+Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton, Skylight trên nóc Premier Havana và Lunar Rooftop ở tầng thượng Nha Trang Center đều nhìn ra biển hoặc vịnh. Xem thêm trong bài [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/).
 
 ### Quán bar ven biển Nha Trang có cần đặt bàn trước không?
 

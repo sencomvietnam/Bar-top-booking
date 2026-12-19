@@ -4,8 +4,8 @@ description: "Bar mở xuyên đêm ở đâu? Weeknd SGN mở đến 5h, Cosmos
 keyword: "bar mở xuyên đêm"
 date: 2026-12-02
 updated: 2026-12-02
-cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Cosmos Club, Hà Nội"
+cover: /img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp
+coverAlt: "TopChill: không gian Luna Bar về đêm, Phú Quốc"
 tags: [Club, Đi chơi khuya, Toàn quốc]
 bars: [weeknd-sgn, canalis-club, khu-13-sai-gon, cine-saigon, cosmos-club, new-golden-pine-pub-va-club, new-phuong-dong, pavo-cuisine-va-mixology, brown-eyes-bar, booze-cruise-sports-bar-va-grill, luna-bar]
 author: "Ban biên tập TopChill"
@@ -44,8 +44,6 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 ### Cosmos Club – đến 4h
 
 [Cosmos Club](/bar/cosmos-club/) ở 21 Tràng Tiền, Hoàn Kiếm, cách hồ Gươm vài phút đi bộ, **house, tech house, EDM**, mái vòm LED và màn hình LED cong 360 độ.
-
-![Không gian Cosmos Club, club ở Hoàn Kiếm, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-02-topchill.webp)
 
 - Giờ mở cửa: 21:00 – 04:00
 - Mức chi tham khảo: từ 500.000đ/người

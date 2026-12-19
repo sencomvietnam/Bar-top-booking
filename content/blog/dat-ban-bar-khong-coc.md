@@ -68,8 +68,14 @@ Nếu nhận được yêu cầu chuyển tiền cọc khi đặt qua TopChill, 
 ## Chọn quán theo thành phố
 
 - **[Bar Hà Nội](https://topchill.vn/bar-ha-noi/):** xem danh sách, địa chỉ và loại hình để chọn điểm hẹn cho nhóm.
+
+![Quầy bar của The Haflington, cocktail bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 - **[Bar Sài Gòn](https://topchill.vn/bar-sai-gon/):** chọn quán phù hợp với khu vực và trải nghiệm bạn muốn.
+
+![Quầy rượu đèn chùm của Stir, cocktail bar ở Quận 1, Sài Gòn](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 - **[Bar Đà Nẵng](https://topchill.vn/bar-da-nang/):** xem các lựa chọn tại thành phố rồi hỏi tình trạng bàn vào ngày bạn đến.
+
+![Quầy bar của Tê Cocktail Bar, cocktail bar ở Hải Châu, Đà Nẵng](/img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
 
 Nếu cần chuẩn bị thêm về cách chọn không gian và trao đổi chi phí, xem [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/). Bài hướng dẫn đó dành cho việc chuẩn bị buổi đi; chính sách không cọc được giải thích tại trang bạn đang đọc.
 
