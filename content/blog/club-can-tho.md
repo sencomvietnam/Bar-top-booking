@@ -4,8 +4,8 @@ description: "Club Cần Thơ nào vui? 777 Club có ca sĩ, vũ đoàn, Golf Cl
 keyword: "club cần thơ"
 date: 2026-12-06
 updated: 2026-12-17
-cover: /img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-01-topchill.webp
-coverAlt: "Không gian 777 Club, club Cần Thơ ở quận Ninh Kiều"
+cover: /img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian Golf Club, Cần Thơ"
 tags: [Cần Thơ, Club, Beer club]
 city: ct
 bars: [777-club, golf-club, inu-beer-club-va-lounge, knight-beer-club, the-grand-anan-hotel-nightclub]
@@ -36,19 +36,23 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 
 [Golf Club](/bar/golf-club/) ở quận Ninh Kiều, thường được nhắc trong nhóm club lớn của thành phố.
 
+![Không gian Golf Club, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-02-topchill.webp)
+
 - Hệ thống **âm thanh, ánh sáng nhập khẩu**, DJ chơi nhạc điện tử
 - Có **dàn dancer biểu diễn**
 - Thường đông, nên đặt bàn trước
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
 - Mức chi tham khảo: 500.000đ – 1.100.000đ/người
 
-Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
+![Một góc khác tại Golf Club, Cần Thơ](/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-03-topchill.webp)
 
-![Không gian Golf Club ở quận Ninh Kiều, Cần Thơ](/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-02-topchill.webp)
+Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
 
 ## INU Beer Club & Lounge – beer club có tầng lửng
 
 [INU Beer Club & Lounge](/bar/inu-beer-club-va-lounge/) ở 81A Trần Phú, Cái Khế, kết hợp beer club và lounge. Không gian rộng, có **tầng lửng và quầy bar trung tâm**, nội thất hiện đại, dàn âm thanh tốt.
+
+![Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-01-topchill.webp)
 
 - **Sự kiện hằng tuần** với DJ và ca sĩ, nghệ sĩ khách mời
 - Rượu nhập khẩu, cocktail do bartender pha
@@ -56,11 +60,11 @@ Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
 - Giờ mở cửa: 16:00 – 01:00
 - Mức chi tham khảo: 600.000đ – 1.100.000đ/người
 
-![Không gian INU Beer Club & Lounge ở Ninh Kiều, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-02-topchill.webp)
-
 ## Knight Beer Club – bàn thoáng, có shisha
 
 [Knight Beer Club](/bar/knight-beer-club/) ở 27 Lê Lợi, Cái Khế, gần trung tâm Ninh Kiều.
+
+![Không gian Knight Beer Club, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-01-topchill.webp)
 
 - Không gian rộng, **bàn đặt thoáng**, nhạc mạnh
 - Có phục vụ shisha, nhân viên được khách khen nhiệt tình
@@ -68,8 +72,6 @@ Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
 - Mức chi tham khảo: 450.000đ – 850.000đ/người
 
 Hợp nhóm bạn muốn ngồi uống bia, nghe nhạc sôi động.
-
-![Không gian Knight Beer Club ở quận Ninh Kiều, Cần Thơ](/img/bars/ct/34-knight-beer-club/knight-beer-club-club-can-tho-khong-gian-02-topchill.webp)
 
 ## The Grand ANAN Hotel Nightclub – trong khách sạn
 

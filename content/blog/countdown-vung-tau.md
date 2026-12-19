@@ -5,7 +5,7 @@ keyword: "countdown 2027 vũng tàu"
 date: 2026-12-11
 updated: 2026-12-11
 cover: /img/bars/vt/195-breeze-rooftop-bar/breeze-rooftop-bar-rooftop-vung-tau-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian rooftop Breeze Rooftop Bar nhìn ra biển Vũng Tàu lúc tối"
+coverAlt: "TopChill: không gian Breeze Rooftop Bar, Vũng Tàu"
 tags: [Countdown, Giao thừa, Vũng Tàu]
 city: vt
 bars: [on-the-top-bar-ibis-styles, breeze-rooftop-bar, finno-messymood, oasky-restaurant-va-lounge, black-pearl-bar, tgt-disco-club, gazebo-beach-front-lounge-va-cafe, deja-vu-cocktail-bar, habana-colorful-beach-bar]
@@ -37,12 +37,18 @@ Quảng trường có chương trình đến 01:00, nên đường quanh khu nà
 - [FINNO Messymood](/bar/finno-messymood/), Phường 1: quầy cocktail ở khách sạn Rex, nhìn ra biển và thành phố. Mở 16:30 đến 00:00, mức chi 400.000đ đến 1.100.000đ mỗi người.
 - [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), Thắng Tam: rooftop nhìn bao quát thành phố và biển, tối cuối tuần thường có sự kiện theo mô tả của quán. Mở 17:00 đến 02:00, mức chi 400.000đ đến 700.000đ mỗi người.
 
+![Không gian On The Top Bar – ibis Styles, rooftop bar ở Thắng Tam, Vũng Tàu](/img/bars/vt/196-on-the-top-bar-ibis-styles/on-the-top-bar-ibis-styles-rooftop-vung-tau-khong-gian-01-topchill.webp)
+
+![Không gian OASKY Restaurant & Lounge, rooftop bar ở Thắng Tam, Vũng Tàu](/img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp)
+
 Mấy quán đóng 23:00 hoặc 00:00 vào ngày thường, vì vậy bạn nên hỏi trước xem quán có mở qua giờ chuyển năm không. Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/).
 
 ### Club quẩy
 
 - [Black Pearl Bar](/bar/black-pearl-bar/), Phường 2: bar nhạc sống ở khu Bãi Trước, có ca sĩ, ban nhạc và DJ. Mở 19:30 đến 01:00, mức chi 600.000đ đến 1.000.000đ mỗi người.
 - [TGT Disco Club](/bar/tgt-disco-club/), Phường 2: club nhạc sàn trên con đường ven Bãi Trước. Mức chi 500.000đ đến 1.400.000đ mỗi người; giờ mở cửa gọi tổng đài 0838 000 222 để xác nhận.
+
+![Không gian TGT Disco Club, club ở Phường 2, Vũng Tàu](/img/bars/vt/205-tgt-disco-club/tgt-disco-club-club-vung-tau-khong-gian-01-topchill.webp)
 
 Xem thêm [club Vũng Tàu](/club-vung-tau/).
 
@@ -51,6 +57,8 @@ Xem thêm [club Vũng Tàu](/club-vung-tau/).
 - [Gazebo Beach Front Lounge & Cafe](/bar/gazebo-beach-front-lounge-va-cafe/), Phường 2: lounge ngay mặt Bãi Trước, ban ngày bán cà phê, tối có cocktail. Mở 08:00 đến 23:00, mức chi 400.000đ đến 700.000đ mỗi người.
 - [Déjà Vu Cocktail Bar](/bar/deja-vu-cocktail-bar/), Phường 1: không gian ấm cúng, nhạc vừa phải để trò chuyện. Mở 18:30 đến 02:00, mức chi 350.000đ đến 650.000đ mỗi người.
 - [Habana Colorful Beach Bar](/bar/habana-colorful-beach-bar/), Thắng Tam, khu Bãi Sau: beach bar ngoài trời, thường có acoustic, DJ, biểu diễn theo mô tả của quán. Mức chi 500.000đ đến 1.400.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
+
+![Không gian Habana Colorful Beach Bar, beach club ở Thắng Tam, Vũng Tàu](/img/bars/vt/199-habana-colorful-beach-bar/habana-colorful-beach-bar-beach-club-vung-tau-khong-gian-01-topchill.webp)
 
 Xem thêm [lounge Vũng Tàu](/lounge-vung-tau/), [cocktail bar Vũng Tàu](/cocktail-bar-vung-tau/) và [pub Vũng Tàu](/pub-vung-tau/).
 

@@ -4,8 +4,8 @@ description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặ
 keyword: "countdown 2027 hà nội"
 date: 2026-12-10
 updated: 2026-12-10
-cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "TopChill: không gian rooftop Cloud Sky Bar, Hà Nội, quán đã công bố chương trình countdown 31/12"
+cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian Cloud Sky Bar, Hà Nội"
 tags: [Countdown, Giao thừa, Hà Nội]
 city: hn
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, top-of-hanoi, lighthouse-sky-bar, moonlight-sky-bar, aplus-hanoi, 1900-le-theatre, cosmos-club, track-42]
@@ -45,6 +45,8 @@ Vì điểm và giờ bắn còn dự kiến, chúng tôi không xác nhận tha
 
 Trang sự kiện của quán nêu lịch từ 21:00, có DJ, buffet và mục "Firework Show" lúc 23:59–00:00 theo lịch trình quán đăng (nên hỏi quán là xem pháo hoa hồ Hoàn Kiếm hay có hiệu ứng riêng). Ngoài combo 2 người từ 3.199.000 đồng, bảng giá còn có combo 2 người với vang sủi 4.299.000 đồng và champagne 5.399.000 đồng; combo bàn 3–4 người từ 5.799.000 đến 10.299.000 đồng; combo VIP 4–6 người từ 14.099.000 đến 16.299.000 đồng; và vé đứng. Trang không nêu điều kiện giữ bàn hay thanh toán, nên bạn hãy hỏi rõ khi đặt. Bạn cũng nên hỏi tổng tiền sau phí phục vụ và thuế. Nếu bạn mang rượu vào, bảng giá ghi phí mở rượu là 500.000 đồng/chai.
 
+![Không gian Cloud Sky Bar, rooftop bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)
+
 ### Le Club Bar: buffet giao thừa
 
 Chương trình của Le Club Bar là bữa buffet giao thừa từ 18:30, không phải chương trình đếm ngược. Bữa buffet này hợp với ai muốn có chỗ ngồi ăn tối từ sớm. Khách sạn yêu cầu đặt trước và thanh toán trước.
@@ -52,6 +54,8 @@ Chương trình của Le Club Bar là bữa buffet giao thừa từ 18:30, khôn
 ### Angelina: bữa tối và countdown được công bố riêng
 
 Angelina có bữa tối 6 món từ 18:00 và phần đếm ngược từ 22:30 với gói bàn. Hai mục này được công bố riêng. Trang không nói hai phần có bán chung không, cũng không nói khách ăn tối có được ở lại dự phần đếm ngược hay không. Vì vậy, bạn hãy hỏi khách sạn về vé hoặc bàn cho từng phần và khả năng đặt cả hai.
+
+![Không gian Angelina (Sofitel Legend Metropole), whisky bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
 
 Trang Sofitel còn nêu một chương trình đếm ngược tại Bamboo Bar bên hồ bơi, từ 22:30, cũng 6.600.000 đồng/gói bàn và bắt buộc đặt bàn. Quầy này chưa có trang trên TopChill, nên chúng tôi không đưa vào bảng.
 
@@ -64,6 +68,10 @@ Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mứ
 - [Top of Hanoi](/bar/top-of-hanoi/), Ba Đình: mở 17:00–00:00, mức chi 450.000–1.050.000đ/người. Smart casual, không dép lê, không áo ba lỗ.
 - [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/), Hoàn Kiếm: mở 17:00–00:00, mức chi 500.000–900.000đ/người.
 - [Moonlight Sky Bar](/bar/moonlight-sky-bar/), Hoàn Kiếm: giờ mở cửa gọi tổng đài xác nhận, mức chi 400.000–1.000.000đ/người.
+
+![Không gian Top of Hanoi, rooftop bar ở Ba Đình, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
+
+![Không gian Moonlight Sky Bar, rooftop bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 **Lưu ý giờ đóng cửa:** giờ ngày thường của Top of Hanoi và Lighthouse Sky Bar đóng lúc 00:00. Theo website của quán, Cloud Sky Bar mở 16:00–24:00 hằng ngày, nên đêm 31/12 chương trình chạy đến 01:30 là khác ngày thường. Với quán đóng 00:00, bạn cần hỏi có mở muộn hơn qua giờ chuyển năm không. Giờ mở cửa của Moonlight Sky Bar chưa xác nhận trên TopChill, bạn gọi tổng đài hỏi trước.
 

@@ -4,8 +4,8 @@ description: "Mocktail là gì? Gợi ý đồ uống không cồn ở bar: Virg
 keyword: "mocktail"
 date: 2026-11-07
 updated: 2026-11-07
-cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Bartender sau quầy bar tại Gallery Bespoke Cocktail Bar, Hà Nội"
+cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian Gallery Bespoke Cocktail Bar, Hà Nội"
 tags: [Đồ uống, Mocktail, Không cồn]
 bars: [dram-bar, u-s-bar-the-art-of-mixology, gallery-bespoke-cocktail-bar, the-haflington]
 author: "Ban biên tập TopChill"
@@ -36,6 +36,14 @@ Công thức mỗi quán có thể khác nhau. Bạn có thể nói vị mình t
 ## Ở bar có mocktail không?
 
 Hầu hết bar có ít nhất vài món không cồn như soda chanh, nước ép, trà. Những quán chú trọng pha chế còn có mục mocktail riêng. Ví dụ theo thông tin tổng hợp, [Dram Bar](/bar/dram-bar/) ở Thảo Điền có mocktail bên cạnh cocktail, và [U.S Bar - The Art Of Mixology](/bar/u-s-bar-the-art-of-mixology/) ở Vũng Tàu có menu cocktail và mocktail nhiều màu sắc do bartender pha chế. Nếu thực đơn không ghi, bạn cứ hỏi, bartender thường sẵn lòng làm theo yêu cầu. Bạn nên gọi tổng đài hỏi trước nếu bàn đi nhóm có người không uống rượu.
+
+![Không gian Dram Bar, cocktail bar ở Thảo Điền, Sài Gòn](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+
+![Không gian U.S Bar - The Art Of Mixology, lounge ở Vũng Tàu](/img/bars/vt/203-u-s-bar-the-art-of-mixology/u-s-bar-the-art-of-mixology-lounge-vung-tau-khong-gian-01-topchill.webp)
+
+![Một góc khác tại Dram Bar, Sài Gòn](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+
+![Một góc khác tại U.S Bar - The Art Of Mixology, Vũng Tàu](/img/bars/vt/203-u-s-bar-the-art-of-mixology/u-s-bar-the-art-of-mixology-lounge-vung-tau-khong-gian-02-topchill.webp)
 
 ## Khi nào nên chọn đồ uống không cồn?
 

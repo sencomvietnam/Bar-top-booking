@@ -4,8 +4,8 @@ description: "Đi club Hải Phòng nên chọn quán nào, đi giờ nào, mang
 keyword: "kinh nghiệm đi club hải phòng"
 date: 2026-12-08
 updated: 2026-12-10
-cover: /img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-01-topchill.webp
-coverAlt: "Không gian Fleur d'Or Maison Bar ở Hồng Bàng, Hải Phòng – TopChill"
+cover: /img/bars/hp/98-eyeconic-cocktail-club/eyeconic-cocktail-club-cocktail-bar-hai-phong-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian Eyeconic Cocktail Club, Hải Phòng"
 tags: [Hải Phòng, Club, Quẩy đêm]
 city: hp
 bars: [fleur-d-or-maison-bar, new-mdm-club, royal-disco, new-haven-club, hmt-club, red-sky-club, dat-cang-club]
@@ -22,6 +22,10 @@ author: "Ban biên tập TopChill"
 - **Ngoài nội thành:** [Red Sky Club](/bar/red-sky-club/) ở huyện Cát Hải và [Đất Cảng Club](/bar/dat-cang-club/) ở huyện Kiến Thụy. Hai quán này nên gọi hỏi đường đi, giờ mở cửa trước khi đến.
 
 Thích ngồi nhẹ hơn, xem [cocktail bar Hải Phòng](/cocktail-bar-hai-phong/) hoặc [pub Hải Phòng](/pub-hai-phong/).
+
+![Quầy rượu và bàn DJ của Eyeconic Cocktail Club, cocktail bar ở Hồng Bàng, Hải Phòng](/img/bars/hp/98-eyeconic-cocktail-club/eyeconic-cocktail-club-cocktail-bar-hai-phong-khong-gian-03-topchill.webp)
+
+![Bartender pha chế tại Insider Cocktail Bar, cocktail bar ở Hồng Bàng, Hải Phòng](/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp)
 
 ## Club Hải Phòng ở khu nào?
 
@@ -51,17 +55,17 @@ NEW MDM CLUB ở Ngô Quyền. Theo các nguồn công khai, club có **3 tầng
 - Mức chi tham khảo: 500.000đ – 1.100.000đ/người
 - Đặt qua TopChill: không cần cọc, giảm 5% bill
 
-![Không gian NEW MDM CLUB ở Ngô Quyền, Hải Phòng – TopChill](/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-02-topchill.webp)
-
 ### Royal Disco – vũ trường quen thuộc
 
 Royal Disco ở Ngô Quyền, trước đây mang tên King Disco, còn được gọi là Hoàng Gia Disco. Đây là **một trong những địa chỉ quẩy đêm quen thuộc** của khu vực.
+
+![Không gian Royal Disco, club ở Ngô Quyền, Hải Phòng](/img/bars/hp/106-royal-disco/royal-disco-club-hai-phong-khong-gian-01-topchill.webp)
 
 - Hợp nhóm bạn thích nhạc sôi động, không khí vũ trường
 - Giờ mở cửa: gọi tổng đài để xác nhận
 - Mức chi tham khảo: 450.000đ – 1.350.000đ/người
 
-![Không gian vũ trường Royal Disco, Ngô Quyền, Hải Phòng – TopChill](/img/bars/hp/106-royal-disco/royal-disco-club-hai-phong-khong-gian-02-topchill.webp)
+![Một góc khác tại Royal Disco, Hải Phòng](/img/bars/hp/106-royal-disco/royal-disco-club-hai-phong-khong-gian-02-topchill.webp)
 
 ### New HAVEN Club và HMT Club
 
@@ -70,8 +74,6 @@ Royal Disco ở Ngô Quyền, trước đây mang tên King Disco, còn được
 - Mức chi tham khảo: 500.000đ – 1.100.000đ/người cho cả hai quán
 - Giờ mở cửa: gọi tổng đài để xác nhận trước khi đến
 - Đặt qua TopChill: không cần cọc, giảm 5% bill
-
-![Không gian New HAVEN Club ở Hồng Bàng, Hải Phòng – TopChill](/img/bars/hp/320-new-haven-club/new-haven-club-club-hai-phong-khong-gian-02-topchill.webp)
 
 ### Red Sky Club và Đất Cảng Club – ngoài nội thành
 

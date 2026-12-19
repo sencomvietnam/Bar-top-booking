@@ -227,7 +227,16 @@ function imgDim(u) {
 }
 const dimAttr = u => { const d = imgDim(u); return d ? ` width="${d[0]}" height="${d[1]}"` : ''; };
 /* Ảnh dạng ImageObject cho JSON-LD trang quán: đủ contentUrl, caption, width, height. */
-const ldImage = (src, m) => { const d = imgDim(src); return { '@type': 'ImageObject', contentUrl: absImg(src), name: m.title, caption: m.caption, ...(d ? { width: d[0], height: d[1] } : {}), ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) }; };
+/* Bản quyền ảnh (19/12/2026): ảnh sạch = ảnh tự host img/bars|ktv, không có trong sitemap-anh-bo.txt, không minh hoạ, không Unsplash, không 9Life.
+   Ảnh sạch chưa ghi nguồn: creditText/creator/copyrightNotice TopChill. Ảnh có nguồn (foody, Google Maps…) giữ nguồn; ảnh 9Life giữ nguyên.
+   Mọi ImageObject có caption: thiếu chú thích thì lấy alt, title, rồi tên trang. */
+const TC_CREDIT = { creditText: 'TopChill', creator: { '@type': 'Organization', name: 'TopChill', url: SITE + '/' }, copyrightNotice: 'TopChill' };
+const relImg = u => { const s = String(u || '').replace(/^https?:\/\/[^/]+/, ''); return '/' + (s.startsWith(BASE) ? s.slice(BASE.length) : s.replace(/^\/+/, '')); };
+const cleanImg = (src, m = {}) => !!src && /^\/img\/(bars|ktv)\//.test(relImg(src)) && !SITEMAP_IMG_SKIP.has(relImg(src)) && !m.illus
+  && !/minh h[oọ]a/i.test(`${m.alt || ''} ${m.caption || ''}`) && !/unsplash|9\s*life/i.test(m.credit || '');
+const imgCredit = (src, m = {}) => ({ ...(m.credit ? { creditText: m.credit } : cleanImg(src, m) ? TC_CREDIT : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) });
+const capOf = (m, cap) => m.caption || m.alt || m.title || cap || undefined;
+const ldImage = (src, m, cap) => { const d = imgDim(src); return { '@type': 'ImageObject', contentUrl: absImg(src), name: m.title, caption: capOf(m, cap), ...(d ? { width: d[0], height: d[1] } : {}), ...imgCredit(src, m) }; };
 /* Chú thích hiện dưới mỗi ảnh (figcaption, chữ nhỏ đè lên đáy ảnh, không đổi kích thước ô). Ảnh đầu tải ngay, các ảnh sau lazy (lead: false thì ảnh đầu cũng lazy, dùng khi trang đã có ảnh LCP riêng như trang karaoke). */
 function galleryHtml(list, metaOf, name, bare = false, { set = 'bar', lead = true } = {}) {
   if (!list || !list.length) return '';
@@ -396,9 +405,19 @@ async function makeThumbs() {
     while (k < jobs.length) {
       const [t, j] = jobs[k++], dst = path.join(OUT, t), src = path.join(ROOT, 'content', j.src);
       try {
-        let p = sharp(src);
-        if (j.crop) p = p.extract({ left: j.crop[0], top: j.crop[1], width: j.crop[2], height: j.crop[3] });
-        const buf = await p.resize(j.w, j.h).keepMetadata().webp({ quality: 75, effort: 4 }).toBuffer();
+        const inp = fs.readFileSync(src);
+        let p = sharp(inp);
+        if (j.fit) { // bản cắt contain: cả ảnh nằm giữa khung, phần thừa là chính ảnh đó phóng to, làm mờ và tối đi
+          const [iw, ih] = j.fit, top = Math.floor((j.h - ih) / 2), left = Math.floor((j.w - iw) / 2);
+          const small = await sharp(inp).resize(Math.max(8, Math.ceil(j.w / 16)), Math.max(8, Math.ceil(j.h / 16)), { fit: 'cover' }).blur(2).modulate({ brightness: 0.55 }).png().toBuffer();
+          const bg = await sharp(small).resize(j.w, j.h).blur(6).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+          p = p.resize(iw, ih, { fit: 'fill' }).extend({ top, bottom: j.h - ih - top, left, right: j.w - iw - left, background: { r: 0, g: 0, b: 0, alpha: 0 } })
+            .composite([{ input: bg.data, raw: bg.info, blend: 'dest-over' }]);
+        } else {
+          if (j.crop) p = p.extract({ left: j.crop[0], top: j.crop[1], width: j.crop[2], height: j.crop[3] });
+          p = p.resize(j.w, j.h);
+        }
+        const buf = await p.keepMetadata().webp(j.q ? { quality: j.q, effort: 6 } : { quality: 75, effort: 4 }).toBuffer();
         fs.mkdirSync(path.dirname(dst), { recursive: true });
         fs.writeFileSync(dst, buf); made++; bytes += buf.length;
       } catch (e) {
@@ -541,7 +560,7 @@ const intlTel = s => { const g = String(s || '').trim().split(/[\s.\-]+/).filter
    mà Rich Results Test báo thiếu address khi Organization có telephone ở gốc (Phòng SEO TopChill, 18/12/2026). */
 const CONTACT_POINT = { '@type': 'ContactPoint', telephone: intlTel(CFG.hotline), contactType: 'customer service', areaServed: 'VN', availableLanguage: 'Vietnamese',
   hoursAvailable: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' } };
-const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: CFG.siteName, alternateName: ['TopChill.vn', 'Top Chill'], url: SITE + '/', logo: { '@type': 'ImageObject', url: url('icon-512.png'), width: 512, height: 512 }, image: url('logo-topchill.jpg'), description: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam: tổng đài giữ bàn 24/7, không cần cọc, thông tin bar có nguồn rõ ràng.', areaServed: 'VN',
+const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: CFG.siteName, alternateName: ['TopChill.vn', 'Top Chill'], url: SITE + '/', logo: { '@type': 'ImageObject', url: url('icon-512.png'), width: 512, height: 512, caption: 'Logo TopChill' }, image: url('logo-topchill.jpg'), description: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam: tổng đài giữ bàn 24/7, không cần cọc, thông tin bar có nguồn rõ ràng.', areaServed: 'VN',
   contactPoint: CONTACT_POINT };
 function breadcrumbLd(items) {
   return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: url(it[1]) })) };
@@ -1063,7 +1082,7 @@ function ghepPage() {
 </div></section>
 <script>window.GB_CFG=${JSON.stringify(cfg).replace(/</g, '\\u003c')};</script><script src="${href('assets/ghep.js')}?v=${STAMP}" defer></script>`;
   const ld = [breadcrumbLd(crumbs)];
-  write('ghep-ban/index.html', page({ title: 'Ghép bàn đi bar: bàn nam tìm nữ, bàn nữ tìm nam | TopChill', desc: 'Ghép bàn đi bar, club online: bàn nam cần thêm nữ, bàn nữ cần thêm nam. Xin vào bàn, chủ bàn tự duyệt, tổng đài TopChill giữ bàn, không cần cọc.', pathRel: 'ghep-ban/', ld, active: 'ghep-ban/' }, body, { mcta: mctaBar('Đăng bàn ghép', '#dang-tin') }));
+  write('ghep-ban/index.html', page({ title: 'Ghép bàn đi bar: bàn nam tìm nữ, bàn nữ tìm nam | TopChill', desc: 'Ghép bàn đi bar, club online: bàn nam cần thêm nữ, bàn nữ cần thêm nam. Xin vào bàn, chủ bàn tự duyệt, tổng đài TopChill giữ bàn, không cần cọc.', pathRel: 'ghep-ban/', ...withPageImg('ghep-ban/', 'Ghép bàn đi bar', ld), active: 'ghep-ban/' }, body, { mcta: mctaBar('Đăng bàn ghép', '#dang-tin') }));
 }
 
 /* ================= KARAOKE / KTV (tách riêng khỏi bar) ================= */
@@ -1081,6 +1100,8 @@ const KTV = (DATA.ktv || []).filter(k => !k.hidden).map(k => ktvClean({ ...k, ar
 const seoReady = v => (v.imageSeo || []).length === (v.images || []).length && v.imageSeo.every((m, j) => m && m.src === v.images[j] && m.alt);
 for (const b of BARS) if (!seoReady(b)) b.imageSeo = buildImageSeo(b, { kind: 'bar', city: cityOf(b.city).name });
 for (const k of KTV) if (!seoReady(k)) k.imageSeo = buildImageSeo(k, { kind: 'ktv', city: 'Hà Nội' });
+const SRC_META = new Map(); // đường dẫn ảnh -> imageSeo của quán/karaoke (bài blog tra nguồn ảnh)
+for (const e of [...BARS, ...KTV]) (e.imageSeo || []).forEach((m, i) => { const s = (e.images || [])[i] || m.src; if (s && !SRC_META.has(relImg(s))) SRC_META.set(relImg(s), m); });
 const ktvAddr = k => HIDE_ADDR ? [k.ward, k.area].filter(Boolean).join(', ') : (k.addr && k.addr.toLowerCase().includes(k.area.toLowerCase())) ? k.addr : [k.addr, k.area].filter(Boolean).join(', ');
 const ktvPrice = k => k.price && k.price.length === 2 ? `${k.price[0]}k–${k.price[1]}k/giờ` : 'Gọi để lấy bàn ngay';
 const MEMBER_BN = () => `<a class="mbn" href="${href('thanh-vien/')}"><span>🎁</span><span class="mbn-t"><b>Thành viên<i class="mbn-x"> TopChill</i></b> · ưu đãi mỗi tháng<i class="mbn-x">, giảm đến 10% bill</i></span><span class="mbn-go">Đăng ký ›</span></a>`;
@@ -1091,51 +1112,86 @@ const imageSeo = (entity, i, fallback) => (entity.imageSeo || [])[i] || { src: (
    sitemap ảnh và 4 ảnh thân bài có alt + chú thích (lazy, không ảnh hưởng LCP).
    Trang có trong src/seo/anh-lon.txt có thêm 3 bản cắt 16:9, 4:3, 1:1 (rộng tối đa 1200px) cho JSON-LD và og:image 16:9. */
 const ANH_LON = new Set(seoList('anh-lon.txt'));
-const HERO_USED = new Set(), HUB_IMGS = new Map(), HUB_OG_USED = new Set();
+const HERO_USED = new Set(), HUB_IMGS = new Map();
 const isIllus = m => /minh h[oọ]a/i.test(`${m.alt || ''} ${m.caption || ''}`) || /unsplash/i.test(m.credit || '');
 const realImgs = (b, minW = 1200, minR = 1.25) => (b.imageSeo || []).map((m, i) => ({ ...m, src: (b.images || [])[i] || m.src, b }))
-  .filter(m => m.src && /^\//.test(m.src) && !isIllus(m) && !SITEMAP_IMG_SKIP.has(m.src.replace(/^\/+/, '/')) && (d => !!d && d[0] >= minW && d[0] / d[1] >= minR)(imgDim(m.src)));
-function hubImages(pathRel, bars) {
-  let hero = null;
-  // Không lấy ảnh đầu của quán (đó là ảnh chính + og:image của trang quán) để og:image mỗi trang là riêng.
-  const BAR_FIRST = hubImages.first || (hubImages.first = new Set(BARS.map(x => (x.images || [])[0]).filter(Boolean)));
-  for (const b of bars) { hero = realImgs(b).find(m => !HERO_USED.has(m.src) && !BAR_FIRST.has(m.src)) || null; if (hero) break; }
+  .filter(m => m.src && /^\//.test(m.src) && !isIllus(m) && !/9\s*life/i.test(m.credit || '') && !SITEMAP_IMG_SKIP.has(m.src.replace(/^\/+/, '/')) && (d => !!d && d[0] >= minW && d[0] / d[1] >= minR)(imgDim(m.src)));
+/* Ảnh chính trang quán/karaoke (19/12/2026): ảnh sạch đầu tiên, kể cả khi ảnh đầu trong data là ảnh 9Life. Không có ảnh sạch: null, trang giữ như cũ. */
+const mainImg = b => realImgs(b, 0, 0)[0] || null;
+/* Ảnh chính trang tổng hợp: ưu tiên ảnh ngang ≥1200px, rồi ảnh ≥800px (ngang, vuông, dọc) của quán xếp đầu, chưa làm ảnh chính trang khác
+   và không phải ảnh chính của trang quán. Hết thì cho dùng lại ảnh chính trang quán, rồi ảnh sạch bất kỳ. Không có ảnh sạch nào: null. */
+const HERO_TIERS = [[1200, 1.25], [800, 1.25], [800, 1], [800, 0]];
+function pickHero(list) {
+  const first = pickHero.first || (pickHero.first = new Set([...BARS, ...KTV].flatMap(x => [(x.images || [])[0], (mainImg(x) || {}).src]).filter(Boolean)));
+  for (const reuse of [false, true]) for (const [w, r] of HERO_TIERS) for (const b of list) {
+    const m = realImgs(b, w, r).find(x => !HERO_USED.has(x.src) && (reuse || !first.has(x.src)));
+    if (m) return m;
+  }
+  for (const b of list) { const m = realImgs(b, 800, 0)[0] || realImgs(b, 0, 0)[0]; if (m) return m; }
+  return null;
+}
+function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel) } = {}) {
+  let hero = pickHero(bars);
   if (hero) HERO_USED.add(hero.src);
   // Alt/chú thích của trang quán ghi "không gian ảnh 2/5": trên trang tổng hợp đổi thành "không gian quán".
   const tidy = m => m && ({ ...m, ...Object.fromEntries(['alt', 'title', 'caption'].filter(k => m[k]).map(k => [k, String(m[k]).replace(/:\s*không gian ảnh \d+\/\d+\s*$/i, ': không gian quán')])) });
   hero = tidy(hero);
   const gal = [];
   const used = new Set([hero && hero.src]);
-  for (const b of bars) { if (gal.length >= 5) break; if (hero && b === hero.b) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
-  // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 5 (lưới .gal 5 ô).
-  for (const b of bars) { if (gal.length >= 5) break; for (const m of realImgs(b, 800)) { if (gal.length >= 5) break; if (!used.has(m.src)) { gal.push(m); used.add(m.src); } } }
-  gal.splice(0, gal.length, ...gal.map(tidy));
-  const crops = hero && ANH_LON.has(pathRel) ? ratioCrops(hero.src) : [];
-  HUB_IMGS.set(pathRel, [hero, ...gal].filter(Boolean).map(m => ({ src: m.src, alt: m.alt, title: m.title, caption: m.caption })));
-  // Không có ảnh chính đạt chuẩn: og:image lấy ảnh tự host khác ảnh đầu của quán (ảnh đầu là og:image của trang quán).
-  // Chỉ ảnh sạch: không thuộc sitemap-anh-bo.txt (9Life), không minh hoạ, chưa làm ảnh chính/og trang khác. Hết ảnh sạch thì giữ ảnh cũ.
-  const ogAlt = hero ? null : ((bars.flatMap(x => realImgs(x, 800, 1)).find(m => !BAR_FIRST.has(m.src) && !HERO_USED.has(m.src) && !HUB_OG_USED.has(m.src)) || {}).src || null);
-  if (ogAlt) HUB_OG_USED.add(ogAlt);
-  return { hero, gal, crops, og: crops.length ? crops[0].src : hero ? hero.src : ogAlt };
+  if (gallery) {
+    for (const b of bars) { if (gal.length >= 5) break; if (hero && b === hero.b) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
+    // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 5 (lưới .gal 5 ô).
+    for (const b of bars) { if (gal.length >= 5) break; for (const m of realImgs(b, 800)) { if (gal.length >= 5) break; if (!used.has(m.src)) { gal.push(m); used.add(m.src); } } }
+    gal.splice(0, gal.length, ...gal.map(tidy));
+  }
+  const crops = hero && crop ? ratioCrops(hero.src) : [];
+  // Sitemap ảnh của trang: 3 bản cắt + ảnh chính + ảnh thân bài.
+  HUB_IMGS.set(pathRel, [...crops.map(c => ({ src: c.src, alt: hero.alt, title: hero.title, caption: hero.caption })), hero, ...gal].filter(Boolean).map(m => ({ src: m.src, alt: m.alt, title: m.title, caption: m.caption })));
+  return { hero, gal, crops, og: crops.length ? crops[0].src : hero ? hero.src : null };
 }
-const RATIOS = [[16, 9], [4, 3], [1, 1]];
-/* 3 bản cắt giữa ảnh theo tỉ lệ 16:9, 4:3, 1:1 (không phóng to). Sinh bằng sharp cùng lúc với ảnh nhỏ srcset (makeThumbs). */
+/* Trang không có danh sách quán riêng (trang chủ, khám phá, ghép bàn, sơ đồ web, blog, giới thiệu…): ảnh chính là ảnh sạch của quán xếp đầu. */
+const pageImages = (pathRel, list, opt = {}) => hubImages(pathRel, list || ranked(BARS), { gallery: false, ...opt });
+/* og:image + primaryImageOfPage/image cho trang đó: thêm nút WebPage riêng, hoặc gộp vào nút trang đã có (into). Không có ảnh sạch: giữ ảnh cũ (fallback). */
+const withPageImg = (pathRel, name, ld, { list, type = 'WebPage', into, fallback } = {}) => {
+  const H = pageImages(pathRel, list);
+  if (!H.hero) return { image: fallback, ld };
+  if (into) { Object.assign(into, pageImgLd(H, name)); return { image: H.og, ld }; }
+  return { image: H.og, ld: [...ld, hubPageLd(pathRel, name, H, type)] };
+};
+/* Trang quán/karaoke có ảnh sạch: image = ảnh chính, 3 bản cắt của ảnh chính, rồi các ảnh còn lại (ảnh rộng ≥1200px trước). Sitemap ảnh thêm 3 bản cắt. */
+const mainLdImages = (e, main, crops, cap) => {
+  const wide = i => (imgDim(e.images[i]) || [0])[0] >= 1200, rest = (e.imageSeo || []).map((_, i) => i).filter(i => e.images[i] !== main.src);
+  return [ldImage(main.src, main, cap), ...crops.map(x => cropLd(x, main, cap)), ...rest.filter(wide).concat(rest.filter(i => !wide(i))).map(i => ldImage(e.images[i], e.imageSeo[i], cap))];
+};
+const mainPageLd = (pathRel, name, main, cap, about) => ({ '@context': 'https://schema.org', '@type': 'WebPage', '@id': url(pathRel) + '#webpage', url: url(pathRel), name, inLanguage: 'vi-VN', about: { '@id': about }, primaryImageOfPage: ldImage(main.src, main, cap) });
+const mainFirst = (e, main) => { const o = (e.images || []).map((_, i) => i), mi = main ? o.findIndex(i => e.images[i] === main.src) : -1; if (mi > 0) o.unshift(...o.splice(mi, 1)); return o; };
+/* 3 bản 16:9, 4:3, 1:1 (19/12/2026: dạng contain, không cắt mất quán). Cả ảnh nằm giữa khung; phần thừa là chính ảnh đó phóng to,
+   làm mờ và tối đi. Tỉ lệ ảnh lệch dưới 3% so với khung thì cắt nhẹ giữa ảnh. Không phóng to ảnh.
+   Cỡ tối đa ~810 nghìn điểm ảnh mỗi bản (Google khuyên ≥800 nghìn): 1200×675, 1040×780, 900×900; webp chất lượng 45 cho nhẹ (trung bình ~48 KB mỗi bản).
+   Sinh bằng sharp cùng lúc với ảnh nhỏ srcset (makeThumbs). */
+const RATIOS = [[16, 9, 1200], [4, 3, 1040], [1, 1, 900]], CROP_Q = 45;
 function ratioCrops(src) {
   const d = imgDim(src); if (!sharp || !d) return [];
   const s = String(src), rel = s.startsWith(BASE) ? s.slice(BASE.length) : s.replace(/^\/+/, ''), pre = s.slice(0, s.length - rel.length);
   if (!/^img\/(bars|ktv)\/.+\.webp$/i.test(rel)) return [];
-  const [W, H] = d;
-  return RATIOS.map(([a, b]) => {
-    const r = a / b, cw = W / H > r ? Math.round(H * r) : W, ch = W / H > r ? H : Math.round(W / r);
-    const w = Math.min(1200, cw), h = Math.round(w * b / a), t = rel.replace(/\.webp$/i, `-r${a}x${b}.webp`);
-    THUMBS.set(t, { src: rel, w, h, crop: [Math.floor((W - cw) / 2), Math.floor((H - ch) / 2), cw, ch] });
-    return { src: pre + t, w, h };
+  const [W, H] = d, sr = W / H;
+  return RATIOS.map(([a, b, maxW]) => {
+    const r = a / b, t = rel.replace(/\.webp$/i, `-r${a}x${b}.webp`);
+    if (Math.abs(sr / r - 1) < 0.03) {
+      const cw = sr > r ? Math.round(H * r) : W, ch = sr > r ? H : Math.round(W / r), w = Math.min(maxW, cw), h = Math.round(w / r);
+      THUMBS.set(t, { src: rel, w, h, crop: [Math.floor((W - cw) / 2), Math.floor((H - ch) / 2), cw, ch], q: CROP_Q });
+      return { src: pre + t, w, h, from: src };
+    }
+    const fw = sr > r ? W : H * r, k = Math.min(1, maxW / fw), w = Math.round(fw * k), h = Math.round(w / r);
+    THUMBS.set(t, { src: rel, w, h, crop: null, fit: [Math.min(w, Math.round(W * k)), Math.min(h, Math.round(H * k))], q: CROP_Q });
+    return { src: pre + t, w, h, from: src };
   });
 }
-const cropLd = (c, m) => ({ '@type': 'ImageObject', contentUrl: absImg(c.src), url: absImg(c.src), width: c.w, height: c.h, ...(m.title ? { name: m.title } : {}), ...(m.caption ? { caption: m.caption } : {}), ...(m.credit ? { creditText: m.credit } : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) });
+const cropLd = (c, m, cap) => ({ '@type': 'ImageObject', contentUrl: absImg(c.src), url: absImg(c.src), width: c.w, height: c.h, ...(m.title ? { name: m.title } : {}), ...(capOf(m, cap) ? { caption: capOf(m, cap) } : {}), ...imgCredit(c.from || c.src, m) });
+/* primaryImageOfPage + image (3 bản cắt, ảnh chính, ảnh thân bài) cho nút trang trong JSON-LD. */
+const pageImgLd = (H, cap) => !H.hero ? {} : { primaryImageOfPage: ldImage(H.hero.src, H.hero, cap), image: [...H.crops.map(c => cropLd(c, H.hero, cap)), ldImage(H.hero.src, H.hero, cap), ...H.gal.map(m => ldImage(m.src, m, cap))] };
 /* JSON-LD CollectionPage cho trang tổng hợp: primaryImageOfPage = ảnh chính; image = 3 bản cắt (nếu có) + ảnh chính + ảnh thân bài. */
-const hubPageLd = (pathRel, name, H) => !H.hero ? null : { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url(pathRel) + '#webpage', url: url(pathRel), name, inLanguage: 'vi-VN',
-  primaryImageOfPage: ldImage(H.hero.src, H.hero), image: [...H.crops.map(c => cropLd(c, H.hero)), ldImage(H.hero.src, H.hero), ...H.gal.map(m => ldImage(m.src, m))] };
+const hubPageLd = (pathRel, name, H, type = 'CollectionPage') => !H.hero ? null : { '@context': 'https://schema.org', '@type': type, '@id': url(pathRel) + '#webpage', url: url(pathRel), name, inLanguage: 'vi-VN', ...pageImgLd(H, name) };
 const heroImg = (H, fbIds, fbAlt) => H.hero ? img([H.hero.src, ...[].concat(fbIds)], 1400, H.hero.alt || fbAlt, { eager: true, title: H.hero.title || '', set: 'hero' }) : img(fbIds, 1400, fbAlt, { eager: true, set: 'hero' });
 const hubGallery = (H, heading) => H.gal.length < 3 ? '' : `<section class="sec"><div class="wrap"><h2>${esc(heading)}</h2>${galleryHtml(H.gal.map(m => m.src), i => ({ alt: H.gal[i].alt, title: H.gal[i].title, caption: H.gal[i].caption }), heading, true, { lead: false })}</div></section>`;
 const ktvPh = (k, w = 640, opt = {}) => {
@@ -1185,17 +1241,21 @@ function ktvListPage() {
 function on(box,b){[].forEach.call(box.children,function(x){x.classList.toggle('on',x===b)})}
 document.getElementById('kvSeg').onclick=function(e){var b=e.target.closest('button');if(!b)return;s=b.dataset.s;on(this,b);f()};
 document.getElementById('kvArea').onclick=function(e){var b=e.target.closest('button');if(!b)return;a=b.dataset.a;on(this,b);f()}})();</script>`;
-  write('karaoke-ha-noi/index.html', page({ title: `Karaoke Hà Nội: ${KTV.length} quán KTV, phòng VIP, giá phòng (${new Date().getFullYear()})`, desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
+  write('karaoke-ha-noi/index.html', page({ title: `Karaoke Hà Nội: ${KTV.length} quán KTV, phòng VIP, giá phòng (${new Date().getFullYear()})`, desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ...withPageImg('karaoke-ha-noi/', 'Karaoke Hà Nội', ld, { list: KTV, type: 'CollectionPage' }), active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
 }
 function ktvPage(k) {
   const crumbs = [['Trang chủ', ''], ['Karaoke Hà Nội', 'karaoke-ha-noi/'], [k.name, k.path]];
   const near = KTV.filter(x => x !== k && (x.area === k.area || (k.segment && x.segment === k.segment))).slice(0, 3);
   const maps = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(k.name + ', ' + k.addr + ', ' + k.area + ', Hà Nội');
-  const ldImages = (k.imageSeo || []).map((m, i) => ldImage(k.images[i], m));
-  const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', '@id': url(k.path) + '#place', name: k.name, url: url(k.path), image: ldImages, address: placeAddr(k.ward, k.area, 'Hà Nội'), ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }];
+  const main = mainImg(k), ord = mainFirst(k, main), capK = `${k.name} – karaoke ${k.area}, Hà Nội`;
+  const kv = main ? { ...k, images: ord.map(i => k.images[i]), imageSeo: ord.map(i => (k.imageSeo || [])[i] || imageSeo(k, i, `${k.name} – ảnh ${i + 1}`)) } : k;
+  const kCrops = main && ANH_LON.has(k.path) ? ratioCrops(main.src) : [];
+  const ldImages = main ? mainLdImages(k, main, kCrops, capK) : (k.imageSeo || []).map((m, i) => ldImage(k.images[i], m, capK));
+  HUB_IMGS.set(k.path, [...kCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(k.imageSeo || [])]);
+  const ld = [breadcrumbLd(crumbs), main ? mainPageLd(k.path, k.name, main, capK, url(k.path) + '#place') : null, { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', '@id': url(k.path) + '#place', name: k.name, url: url(k.path), image: ldImages, address: placeAddr(k.ward, k.area, 'Hà Nội'), ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }];
   const body = `
 <div class="kv-hero kv-dt"><div class="wrap">${crumbsHtml(crumbs)}
-  <div class="kv-head"><div class="kv-img big">${ktvPh(k, 1200, { eager: true, set: 'ktv' })}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a>${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}
+  <div class="kv-head"><div class="kv-img big">${ktvPh(kv, 1200, { eager: true, set: 'ktv' })}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a>${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}
     <div class="kv-ov"><span class="kv-eb">🎤 Karaoke · ${esc(k.area)}</span><h1>${esc(k.name)}</h1><p class="kv-ad">📍 ${esc(ktvAddr(k))}, Hà Nội · ${HIDE_ADDR ? `<a href="${ZALO_URL}" target="_blank" rel="noopener">Nhắn lấy địa chỉ</a>` : `<a href="${maps}" target="_blank" rel="noopener">Chỉ đường</a>`}</p></div></div>
   <div class="kv-side">
   <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi')}</b></div>${k.segment ? `<div><small>Phân khúc</small><b>${esc(k.segment)}</b></div>` : ''}</div>
@@ -1204,7 +1264,7 @@ function ktvPage(k) {
   <p class="kv-free">Không cần cọc · tổng đài xác nhận phòng trong vài phút</p>${MEMBER_BN()}</div></div>
 </div></div>
 <script>(function(){var a=document.querySelector('.kv-back');if(!a)return;a.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(x){}})})();</script>
-${k.images && k.images.length > 1 ? galleryHtml(k.images, i => imageSeo(k, i, `${k.name} – ảnh ${i + 1}`), k.name, false, { set: 'ktv', lead: false }) : ''}
+${k.images && k.images.length > 1 ? galleryHtml(kv.images, i => imageSeo(kv, i, `${k.name} – ảnh ${i + 1}`), k.name, false, { set: 'ktv', lead: false }) : ''}
 <section class="sec"><div class="wrap narrow prose">
   <h2>Giới thiệu ${esc(k.name)}</h2>${k.desc ? `<p>${esc(k.desc)}</p>` : ''}
   ${k.stockImage ? `<p class="kv-note">${esc(k.stockImage.notice)} · <a href="${esc(k.stockImage.source)}" target="_blank" rel="nofollow noopener">${esc(k.stockImage.credit)}</a></p>` : ''}
@@ -1227,7 +1287,7 @@ m.textContent='Đang gửi…';m.className='gb-msg';var d=f.date.value.split('-'
 fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:${JSON.stringify(CFG.web3formsKey || '')},subject:'Đặt phòng karaoke: '+${JSON.stringify(k.name)}+' · '+f.time.value+' '+d+' · '+f.n.value+' người · '+ph,from_name:'TopChill karaoke','Quán':${JSON.stringify(k.name + ' – ' + k.addr + ', ' + k.area)},'Ngày':d,'Giờ':f.time.value,'Số người':f.n.value,'Loại phòng':f.room.value,'SĐT':ph})}).then(function(r){return r.json()}).then(function(j){if(j.success===false)throw 0;m.innerHTML='✅ Đã gửi! Tổng đài sẽ gọi lại xác nhận phòng trong vài phút.';m.className='gb-msg ok';try{window.tcConv&&tcConv('form');gtag('event','generate_lead',{method:'karaoke'})}catch(e){}})
 .catch(function(){m.innerHTML='Chưa gửi được. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để giữ phòng.';m.className='gb-msg bad'})}})();</script>`;
   LM_SIG.set(k.path, lmSig('ktv', k)); LM_VKEY.set(k.path, 'ktv:' + k.id);
-  write(k.path + 'index.html', page({ title: clip(`${k.name} – karaoke ${k.area}, Hà Nội: giá phòng, đặt phòng`, 65), desc: clip(`${k.name} ở ${ktvAddr(k)}, Hà Nội. ${k.segment ? `${k.segment}, ` : ''}${ktvPrice(k)}. Xem giờ mở cửa và đặt phòng karaoke không cần cọc qua TopChill.`, 160), pathRel: k.path, ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#dat-phong', 'Gọi giữ phòng'), promo: false }));
+  write(k.path + 'index.html', page({ title: clip(`${k.name} – karaoke ${k.area}, Hà Nội: giá phòng, đặt phòng`, 65), desc: clip(`${k.name} ở ${ktvAddr(k)}, Hà Nội. ${k.segment ? `${k.segment}, ` : ''}${ktvPrice(k)}. Xem giờ mở cửa và đặt phòng karaoke không cần cọc qua TopChill.`, 160), pathRel: k.path, image: kCrops.length ? kCrops[0].src : main ? main.src : undefined, ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#dat-phong', 'Gọi giữ phòng'), promo: false }));
 }
 
 /* Sơ đồ web dạng HTML: mọi trang bar, karaoke, bài viết đều có liên kết nội bộ từ một trang được thu thập thường xuyên. */
@@ -1244,7 +1304,7 @@ function sitemapPage() {
   <section class="sm-sec"><h2>Theo khu vực</h2><ul class="sm-list">${AREAS.map(A => `<li><a href="${href(A.path)}">${esc(A.name)}</a></li>`).join('')}</ul></section>
   <section class="sm-sec"><h2>Cẩm nang</h2><ul class="sm-list">${POSTS.map(p => `<li><a href="${href(p.path)}">${esc(p.title)}</a></li>`).join('')}</ul></section>
 </div>`;
-  write('so-do-web/index.html', page({ title: 'Sơ đồ web TopChill: tất cả bar, club, karaoke, cẩm nang', desc: 'Danh sách đầy đủ bar, lounge, club theo thành phố, quán karaoke Hà Nội và bài cẩm nang đi bar trên TopChill.', pathRel: 'so-do-web/', ld: [breadcrumbLd(crumbs)] }, body, { promo: false }));
+  write('so-do-web/index.html', page({ title: 'Sơ đồ web TopChill: tất cả bar, club, karaoke, cẩm nang', desc: 'Danh sách đầy đủ bar, lounge, club theo thành phố, quán karaoke Hà Nội và bài cẩm nang đi bar trên TopChill.', pathRel: 'so-do-web/', ...withPageImg('so-do-web/', 'Sơ đồ web TopChill', [breadcrumbLd(crumbs)]) }, body, { promo: false }));
 }
 function eventsPage() {
   const crumbs = [['Trang chủ', ''], ['Sự kiện & lịch DJ', 'su-kien/']];
@@ -1381,10 +1441,12 @@ function barPage(b) {
       <div class="perk"><b class="v">-10%</b><div><b>Giảm thêm theo hạng thành viên</b><small>Silver 5%, Vàng 8%, Platinum 10% bill. Newbie: hỗ trợ 24/7, không cần cọc.</small></div></div>
     </div>` : `<h2>Đặt bàn qua TopChill</h2>
     <div class="perkbox"><div class="perk"><b class="v">📞</b><div><b>Tổng đài giữ bàn giúp bạn</b><small>Giảm đến ${PROMO.max}% bill khi đặt ${esc(PROMO.advance)} hoặc đến giờ vàng ${esc(PROMO.golden)}, mức giảm tuỳ bar. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để tổng đài báo ưu đãi và giữ bàn.</small></div></div></div>`;
-  const heroImageMeta = imageSeo(b, 0, `${b.name} – ${b.type} ở ${b.area}, ${c.name}`);
+  // Ảnh chính = ảnh sạch đầu tiên (hero, ảnh đầu gallery, og:image, primaryImageOfPage, phần tử đầu JSON-LD image). Quán không có ảnh sạch giữ thứ tự data.
+  const main = mainImg(b), ord = mainFirst(b, main), capB = `${b.name} – ${b.type} ở ${b.area}, ${c.name}`;
+  const heroImageMeta = imageSeo(b, ord.length ? ord[0] : 0, capB);
   const body = `
 <div class="wrap${(b.images || []).length ? ' bhead' : ''}">${crumbsHtml(crumbs)}
-  <section class="phero">${img(barImgs(b), 1400, heroImageMeta.alt, { eager: true, title: heroImageMeta.title, set: (b.images || []).length ? 'bar' : 'hero' })}
+  <section class="phero">${img(main ? [main.src, ...barImgs(b).filter(x => x !== main.src)] : barImgs(b), 1400, heroImageMeta.alt, { eager: true, title: heroImageMeta.title, set: (b.images || []).length ? 'bar' : 'hero' })}
     <div class="phero-in">
       <span class="eyebrow">${esc(b.type)} · ${esc(b.area)}, ${esc(c.name)}${b.boost === 'top' ? ' · Top ' + esc(c.name) : ''}</span>
       <h1>${esc(h1Name(b, c))}</h1>
@@ -1394,7 +1456,7 @@ function barPage(b) {
       ${b.stockImage ? `<span class="muted" style="font-size:12px;color:#cfc6dd">${esc(b.stockImage.notice)}</span>` : ''}
     </div>
   </section>
-  ${galleryHtml(b.images || [], i => imageSeo(b, i, `${b.name} ${c.name} ảnh ${i + 1}`), b.name, true)}
+  ${galleryHtml(ord.map(i => b.images[i]), j => imageSeo(b, ord[j], `${b.name} ${c.name} ảnh ${ord[j] + 1}`), b.name, true)}
 </div>
 <section class="sec"><div class="wrap grid2">
   <div>
@@ -1423,8 +1485,9 @@ function barPage(b) {
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về ${esc(b.name)}</h2>${faqHtml(faq)}</div></section>
 ${others.length ? `<section class="sec"><div class="wrap"><h2>Bar khác ở ${esc(c.name)}</h2><div class="cards">${others.map(barCardSmall).join('')}</div><p style="margin-top:16px"><a class="btn btn-ghost" href="${href(c.path)}">Xem tất cả bar ${esc(c.name)}</a></p></div></section>` : ''}
 ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi bar</h2><div class="cards">${morePosts.map(postCard).join('')}</div></div></section>` : ''}`;
-  const barHero = ANH_LON.has(b.path) ? (realImgs(b)[0] || realImgs(b, 1200, 0)[0] || null) : null, barCrops = barHero ? ratioCrops(barHero.src) : [];
-  const bizImages = [...barCrops.map(x => cropLd(x, barHero)), ...(b.imageSeo || []).map((m, i) => ldImage(b.images[i], m))];
+  const barCrops = main && ANH_LON.has(b.path) ? ratioCrops(main.src) : [];
+  const bizImages = main ? mainLdImages(b, main, barCrops, capB) : (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m, capB));
+  HUB_IMGS.set(b.path, [...barCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(b.imageSeo || [])]);
   /* Không ghi hotline TopChill vào telephone của quán (số đó thuộc Organization); đặt bàn qua TopChill ghi bằng ReserveAction. */
   const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), image: bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200),
     address: placeAddr(b.ward, b.area, c.name),
@@ -1436,12 +1499,12 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
     if (f.capacity) biz.maximumAttendeeCapacity = f.capacity;
     const am = [f.vip && 'Khu VIP', f.privateRoom === true && 'Phòng riêng'].filter(Boolean);
     if (am.length) biz.amenityFeature = am.map(n => ({ '@type': 'LocationFeatureSpecification', name: n, value: true }));  }
-  const ld = [breadcrumbLd(crumbs), biz, faqLd(faq), ...EVENTS.filter(e => e.bar === b).map(eventLd)];
+  const ld = [breadcrumbLd(crumbs), main ? mainPageLd(b.path, `${b.name} ${c.name}`, main, capB, url(b.path) + '#place') : null, biz, faqLd(faq), ...EVENTS.filter(e => e.bar === b).map(eventLd)];
   { const ev = EVENTS.filter(e => e.bar === b).map(({ bar, ...e }) => e);
     // Trang có title/meta viết tay: đưa phần ghi đè vào mã băm để lastmod đổi khi sửa; trang khác giữ mã băm như cũ.
     LM_SIG.set(b.path, lmSig('bar', b, ov ? [ev, ov] : ev)); }
   LM_VKEY.set(b.path, 'bar:' + b.id);
-  write(b.path + 'index.html', page({ title, desc, pathRel: b.path, image: barCrops.length ? barCrops[0].src : barImgs(b)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', bookHref(b)) }));
+  write(b.path + 'index.html', page({ title, desc, pathRel: b.path, image: barCrops.length ? barCrops[0].src : main ? main.src : barImgs(b)[0], ld, active: c.path }, body, { mcta: mctaBar('Đặt Bàn Ngay', bookHref(b)) }));
 }
 
 /* ---------- 8. Blog ---------- */
@@ -1449,7 +1512,9 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
    Dùng lại ldImage như trang quán; ảnh trong content/ có width/height thật, ảnh ngoài (Unsplash) không đọc được kích thước nên không có hai trường này. */
 const postLdImages = p => { const seen = new Set();
   return [{ src: p.cover, alt: p.coverAlt }, ...(p.imgs || [])].filter(m => { const u = absImg(m.src); if (seen.has(u)) return false; seen.add(u); return true; })
-    .map(m => { const o = ldImage(m.src, { caption: m.alt || undefined }); return { '@type': 'ImageObject', url: o.contentUrl, ...o }; }); };
+    .map(m => { const s = SRC_META.get(relImg(m.src)) || {}; const o = ldImage(m.src, { caption: m.alt || undefined, credit: s.credit, source: s.source, illus: isIllus(s) }, p.title); return { '@type': 'ImageObject', url: o.contentUrl, ...o }; }); };
+/* og:image bài không có bản cắt: ảnh sạch đầu tiên trong bài (ảnh bìa trước), không có thì ảnh bìa như cũ. */
+const postMainImg = p => ([{ src: p.cover }, ...(p.imgs || [])].find(m => { const s = SRC_META.get(relImg(m.src)) || {}; return cleanImg(m.src, { credit: s.credit, illus: isIllus(s) }) && imgDim(m.src); }) || {}).src;
 /* Bài trong src/seo/anh-lon.txt: 3 bản cắt 16:9, 4:3, 1:1 của ảnh bìa (ảnh tự host) đứng đầu JSON-LD image, og:image dùng bản 16:9. */
 /* Ảnh bìa nằm trong sitemap-anh-bo.txt (ảnh nguồn 9Life) hoặc hẹp hơn 1200px thì không cắt: lấy ảnh đầu tiên đạt chuẩn trong bài, chưa bài nào khác dùng. */
 const POST_CROPS = new Map(), POST_CROP_USED = new Set();
@@ -1460,7 +1525,7 @@ const postCrops = p => {
     // Chỉ cắt ảnh thật sự hiện trong bài (ảnh bìa, ảnh thân bài); không có ảnh sạch thì không cắt.
     const m = [{ src: p.cover, alt: p.coverAlt }, ...(p.imgs || [])].find(x => cropOk(x.src) && !POST_CROP_USED.has(x.src));
     if (m) POST_CROP_USED.add(m.src);
-    POST_CROPS.set(p.path, m ? ratioCrops(m.src).map(c => ({ ...c, alt: m.alt })) : []);
+    POST_CROPS.set(p.path, m ? ratioCrops(m.src).map(c => ({ ...c, alt: m.alt, meta: SRC_META.get(relImg(m.src)) || {} })) : []);
   }
   return POST_CROPS.get(p.path);
 };
@@ -1496,12 +1561,12 @@ ${barsIn.length ? `<section class="sec"><div class="wrap"><h2>Bar được nhắ
 ${related.length ? `<section class="sec"><div class="wrap"><h2>Bài viết liên quan</h2><div class="cards">${related.map(postCard).join('')}</div></div></section>` : ''}`;
   const ld = [
     breadcrumbLd(crumbs),
-    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, image: [...postCrops(p).map(x => cropLd(x, { caption: x.alt })), ...postLdImages(p)],
+    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, image: [...postCrops(p).map(x => cropLd(x, { caption: x.alt, credit: x.meta.credit, source: x.meta.source, illus: isIllus(x.meta) }, p.title)), ...postLdImages(p)],
       datePublished: ldDate(p.date), dateModified: ldDate(p.updated), author: { '@type': 'Organization', name: p.author, url: SITE + '/' }, publisher: ORG,
       mainEntityOfPage: url(p.path), keywords: [p.keyword, ...p.tags].filter(Boolean).join(', '), wordCount: p.words, inLanguage: 'vi-VN' },
     faqLd(p.faq.filter(f => f.a)),
   ];
-  write(p.path + 'index.html', page({ title: p.seoTitle || p.title, desc: p.description, pathRel: p.path, image: (postCrops(p)[0] || {}).src || p.cover, type: 'article', ld, active: 'blog/' }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('')) }));
+  write(p.path + 'index.html', page({ title: p.seoTitle || p.title, desc: p.description, pathRel: p.path, image: (postCrops(p)[0] || {}).src || postMainImg(p) || p.cover, type: 'article', ld, active: 'blog/' }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('')) }));
 }
 function blogIndex() {
   const crumbs = [['Trang chủ', ''], ['Cẩm nang', 'blog/']];
@@ -1519,7 +1584,7 @@ function blogIndex() {
 <section class="sec"><div class="wrap"><h2>Tìm bar theo thành phố</h2><div class="citylinks">${CITIES.filter(x => BARS.some(b => b.city === x.id)).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)}</a>`).join('')}</div></div></section>`;
   const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'Blog', name: 'Cẩm nang đi bar TopChill', url: url('blog/'), publisher: ORG,
     blogPost: POSTS.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: url(p.path), datePublished: ldDate(p.date) })) }];
-  write('blog/index.html', page({ title: 'Cẩm nang đi bar: kinh nghiệm, bảng giá, review bar | TopChill', desc: 'Kinh nghiệm đi bar lần đầu, giá đặt bàn bar, top bar Hà Nội, Sài Gòn, Đà Nẵng, kinh nghiệm chọn bar và cách đặt bàn không cần cọc.', pathRel: 'blog/', ld, active: 'blog/' }, body));
+  write('blog/index.html', page({ title: 'Cẩm nang đi bar: kinh nghiệm, bảng giá, review bar | TopChill', desc: 'Kinh nghiệm đi bar lần đầu, giá đặt bàn bar, top bar Hà Nội, Sài Gòn, Đà Nẵng, kinh nghiệm chọn bar và cách đặt bàn không cần cọc.', pathRel: 'blog/', ...withPageImg('blog/', 'Cẩm nang đi bar TopChill', ld, { type: 'CollectionPage' }), active: 'blog/' }, body));
 }
 
 /* ---------- 9b. Giới thiệu ---------- */
@@ -1549,7 +1614,7 @@ function tcPage() {
 </div>`;
   const title = 'Điểm TopChill: cách chấm điểm bar, club theo 4 tiêu chí', desc = 'Điểm TopChill là điểm biên tập thang 10 chấm theo không gian, âm nhạc, giá và vị trí của từng bar, club. Không phải đánh giá của khách.';
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': url('diem-topchill/') + '#webpage', name: title, description: desc, url: url('diem-topchill/'), inLanguage: 'vi-VN', isPartOf: { '@id': SITE + '/#website' }, publisher: { '@id': SITE + '/#org' } }, breadcrumbLd(crumbs)];
-  write('diem-topchill/index.html', page({ title, desc, pathRel: 'diem-topchill/', ld }, body));
+  write('diem-topchill/index.html', page({ title, desc, pathRel: 'diem-topchill/', ...withPageImg('diem-topchill/', title, ld, { into: ld[0] }) }, body));
 }
 function aboutPage() {
   const crumbs = [['Trang chủ', ''], ['Giới thiệu', 'gioi-thieu/']];
@@ -1597,7 +1662,7 @@ function aboutPage() {
 </div>`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Giới thiệu TopChill', url: url('gioi-thieu/'), mainEntity: { '@id': SITE + '/#org' }, inLanguage: 'vi-VN' },
     { '@context': 'https://schema.org', ...ORG }, breadcrumbLd(crumbs)];
-  write('gioi-thieu/index.html', page({ title: 'Giới thiệu TopChill – nền tảng đặt bàn bar, club không cần cọc', desc: `TopChill giúp bạn tìm và đặt bàn ${BARS.length} bar, club, lounge tại ${nCity} thành phố. Miễn phí, không cần cọc, tổng đài ${CFG.hotline} hỗ trợ 24/7.`, pathRel: 'gioi-thieu/', image: '/logo-topchill.jpg', ld }, body));
+  write('gioi-thieu/index.html', page({ title: 'Giới thiệu TopChill – nền tảng đặt bàn bar, club không cần cọc', desc: `TopChill giúp bạn tìm và đặt bàn ${BARS.length} bar, club, lounge tại ${nCity} thành phố. Miễn phí, không cần cọc, tổng đài ${CFG.hotline} hỗ trợ 24/7.`, pathRel: 'gioi-thieu/', ...withPageImg('gioi-thieu/', 'Giới thiệu TopChill', ld, { into: ld[0], fallback: '/logo-topchill.jpg' }) }, body));
 }
 
 /* ---------- 9. Huy hiệu đối tác (backlink) ---------- */
@@ -1628,7 +1693,7 @@ function upd(){var o=s.options[s.selectedIndex];c.value='<a href="${SITE}/bar/'+
 s.onchange=upd;upd();
 document.getElementById('bcopy').onclick=function(){var m=document.getElementById('bmsg');(navigator.clipboard?navigator.clipboard.writeText(c.value):Promise.reject()).then(function(){m.textContent='Đã sao chép.'}).catch(function(){c.select();m.textContent='Đã chọn mã, nhấn Ctrl+C để sao chép.'})};})();
 </script>`;
-  write('huy-hieu/index.html', page({ title: 'Huy hiệu đối tác Top bar trên TopChill – mã nhúng cho chủ bar', desc: 'Lấy mã nhúng huy hiệu Top bar trên TopChill cho website, fanpage và menu QR của bar. Bar gắn huy hiệu được cộng điểm xếp hạng và tăng lượt đặt bàn.', pathRel: 'huy-hieu/', ld: [breadcrumbLd(crumbs)] }, body));
+  write('huy-hieu/index.html', page({ title: 'Huy hiệu đối tác Top bar trên TopChill – mã nhúng cho chủ bar', desc: 'Lấy mã nhúng huy hiệu Top bar trên TopChill cho website, fanpage và menu QR của bar. Bar gắn huy hiệu được cộng điểm xếp hạng và tăng lượt đặt bàn.', pathRel: 'huy-hieu/', ...withPageImg('huy-hieu/', 'Huy hiệu đối tác Top bar trên TopChill', [breadcrumbLd(crumbs)]) }, body));
   write('assets/badge.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="72" viewBox="0 0 220 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset=".6" stop-color="#f0b545"/><stop offset="1" stop-color="#c47d12"/></linearGradient></defs><rect width="220" height="72" rx="14" fill="#0a0912"/><rect x="1" y="1" width="218" height="70" rx="13" fill="none" stroke="url(#g)" stroke-width="2"/><rect x="12" y="14" width="44" height="44" rx="10" fill="url(#g)"/><text x="34" y="47" text-anchor="middle" font-family="Impact,Arial Narrow,sans-serif" font-size="32" font-weight="700" fill="#1a1206">T</text><text x="68" y="33" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#ffd98a">TOP BAR TRÊN</text><text x="68" y="55" font-family="Impact,Arial Narrow,sans-serif" font-size="22" letter-spacing="1" fill="#ffffff">TOPCHILL.VN</text></svg>`);
 }
 
@@ -1698,11 +1763,14 @@ function homePage() {
   const i = body.indexOf('</style>') + 8;
   const title = 'TopChill – Đặt bàn bar, club, lounge toàn quốc, không cần cọc';
   const desc = `${BARS.length} bar, club, lounge tại 12 thành phố, ảnh thật, giá tham khảo. Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn 24/7, không cần cọc.`;
+  // Ảnh chính trang chủ (19/12/2026): ảnh tổng thể sạch của quán nổi bật, og:image bản 16:9; nút WebPage có primaryImageOfPage + 3 bản cắt.
+  const HH = pageImages('', null, { crop: true }); // trang chủ luôn có 3 bản cắt
   const ld = [
     { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + '/#website', name: CFG.siteName, alternateName: 'TopChill.vn', url: SITE + '/', inLanguage: 'vi-VN', publisher: { '@id': SITE + '/#org' } },
     { '@context': 'https://schema.org', ...ORG },
+    hubPageLd('', CFG.siteName, HH, 'WebPage'), // tên không lấy title để không thêm chữ khuyến mãi
   ];
-  const head = headTags({ title, desc, pathRel: '', image: '/logo-topchill.jpg', ld })
+  const head = headTags({ title, desc, pathRel: '', image: HH.og || '/logo-topchill.jpg', ld })
     .replace(/<link rel="stylesheet" href="[^"]*site\.css[^"]*">\n/, '');
   write('index.html', `<!doctype html>
 <html lang="vi">
@@ -1725,9 +1793,15 @@ ${CHAT_TAGS()}
   const HOME_H1 = /<h1><span class="h-a">[^<]*<\/span><span class="h-sr">[^<]*<\/span><\/h1>/;
   // H1 riêng không còn chữ "không cần cọc" của H1 trang chủ: giữ câu đó thành dòng phụ ngay dưới H1, không bỏ chữ nào về cọc.
   const routeTag = (m, h1) => { const sr = (m.match(/<span class="h-sr">([^<]*)<\/span>/) || [])[1] || ''; return /không cần cọc/i.test(sr) && !/không cần cọc/i.test(h1) ? `<p class="h1-tag">${sr}</p>` : ''; };
+  const HOME_PAGE_LD = /<script type="application\/ld\+json">\{"@context":"https:\/\/schema\.org","@type":"WebPage","@id":"[^"]*#webpage"[^<]*<\/script>/;
   for (const [dir, t, d, h1] of APP_ROUTES) {
     if (h1 && !HOME_H1.test(home)) throw new Error('Không tìm thấy H1 trang chủ để thay cho ' + dir);
+    // Mỗi trang app có ảnh chính riêng (og:image, WebPage của chính trang đó), không dùng chung ảnh trang chủ.
+    const HR = pageImages(dir), rld = hubPageLd(dir, t.split(' – ')[0], HR, 'WebPage');
+    if (HH.hero && !HOME_PAGE_LD.test(home)) throw new Error('Không tìm thấy JSON-LD WebPage trang chủ để thay cho ' + dir);
     write(dir + 'index.html', home
+      .replace(HOME_PAGE_LD, () => rld ? `<script type="application/ld+json">${JSON.stringify(rld)}</script>` : '')
+      .replace(/(<meta property="og:image" content=")[^"]*/, (m, a) => HR.og ? a + esc(url(HR.og)) : m)
       .replace(HOME_H1, m => h1 ? `<h1 class="h1-route">${esc(h1)}</h1>${routeTag(m, h1)}` : m)
       .replace(/<title>[^<]*<\/title>/, `<title>${esc(t)}</title>`)
       .replace(/(<meta name="description" content=")[^"]*/, `$1${esc(d)}`)
@@ -1879,7 +1953,6 @@ GENERATED.push('assets/site.css', 'assets/chat.css', 'assets/chat.js', 'assets/g
 }
 
 const pages = [{ path: '', priority: '1.0' }, { path: 'kham-pha/', priority: '0.9' }, { path: 'thanh-vien/', priority: '0.4' }, { path: 'hoi-nhom/', priority: '0.4' }, { path: 'chu-bar/', priority: '0.3' }];
-homePage();
 for (const c of CITIES) { const r = cityPage(c); pages.push({ path: r.path, noindex: r.noindex, priority: '0.9', images: HUB_IMGS.get(r.path) }); }
 for (const L of Object.values(LAND)) { landingPage(L); pages.push({ path: L.path, priority: '0.8', images: HUB_IMGS.get(L.path) }); }
 for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8', images: HUB_IMGS.get(N.path) }); }
@@ -1888,15 +1961,16 @@ for (const A of AREA_ALL) if (A.to && !AREAS.includes(A)) areaRedirect(A);
 { const ni = eventsPage(); pages.push({ path: 'su-kien/', priority: '0.7', noindex: ni }); }
 ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
 sitemapPage(); pages.push({ path: 'so-do-web/', priority: '0.5' });
-if (KTV.length) { ktvListPage(); pages.push({ path: 'karaoke-ha-noi/', priority: '0.8' }); for (const k of KTV) { ktvPage(k); pages.push({ path: k.path, priority: '0.6', images: k.imageSeo || [] }); } }
-for (const b of BARS) { barPage(b); pages.push({ path: b.path, priority: '0.7', images: b.imageSeo || [] }); }
+if (KTV.length) { ktvListPage(); pages.push({ path: 'karaoke-ha-noi/', priority: '0.8' }); for (const k of KTV) { ktvPage(k); pages.push({ path: k.path, priority: '0.6', images: HUB_IMGS.get(k.path) || k.imageSeo || [] }); } }
+for (const b of BARS) { barPage(b); pages.push({ path: b.path, priority: '0.7', images: HUB_IMGS.get(b.path) || b.imageSeo || [] }); }
 blogIndex(); pages.push({ path: 'blog/', priority: '0.8' });
 const postImgs = p => { const seen = new Set(); const out = [];
   const add = (src, alt) => { src = (src || '').replace(/^https?:\/\/[^/]+/, '').replace(new RegExp('^' + BASE.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), '/'); if (!/^\/img\/(bars|ktv)\//.test(src) || seen.has(src)) return; seen.add(src); out.push({ src, alt, title: alt, caption: alt }); };
   add(p.cover, p.coverAlt);
   for (const m of (p.html || '').matchAll(/<img[^>]*?src="([^"]+)"[^>]*?alt="([^"]*)"/g)) add(m[1], m[2].replace(/&amp;/g, '&').replace(/&quot;/g, '"'));
   return out; };
-POSTS.forEach((p, i) => { postPage(p, i); pages.push({ path: p.path, lastmod: p.updated, priority: '0.8', images: postImgs(p) }); });
+POSTS.forEach((p, i) => { postPage(p, i); pages.push({ path: p.path, lastmod: p.updated, priority: '0.8', images: [...postCrops(p).map(c => ({ src: c.src, alt: c.alt, title: c.alt, caption: c.alt })), ...postImgs(p)] }); });
+homePage(); // sau trang tổng hợp và trang quán: ảnh chính trang chủ/trang app không lấy mất ảnh của trang tổng hợp
 badgePage(); pages.push({ path: 'huy-hieu/', priority: '0.3' });
 aboutPage(); pages.push({ path: 'gioi-thieu/', priority: '0.5' });
 tcPage(); pages.push({ path: 'diem-topchill/', priority: '0.4' });
@@ -1907,6 +1981,7 @@ adminPage();
   const i = src.indexOf('</style>') + 8;
   write('mau-bia/index.html', '<!doctype html>\n<html lang="vi">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<link rel="icon" href="' + href('icon.svg') + '" type="image/svg+xml">\n' + src.slice(0, i) + '\n</head>\n<body>\n' + src.slice(i) + '\n</body>\n</html>\n');
 }
+for (const p of pages) if (!p.images && HUB_IMGS.has(p.path)) p.images = HUB_IMGS.get(p.path); // sitemap ảnh: trang chủ, trang app, trang tiện ích
 misc(pages);
 write('_headers', `/*
   Content-Security-Policy: ${CSP}; frame-ancestors 'none'

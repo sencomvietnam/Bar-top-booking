@@ -4,8 +4,8 @@ description: "Pub Hải Phòng nào chill? T-Pub bia thủ công Vinhomes Imperi
 keyword: "pub hải phòng"
 date: 2026-12-01
 updated: 2026-12-01
-cover: /img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar gỗ Buzz Pub ở quận Hải An, pub Hải Phòng phong cách Ireland"
+cover: /img/bars/hp/102-t-pub-craft-beer-station/t-pub-craft-beer-station-pub-hai-phong-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian T-Pub Craft Beer Station, Hải Phòng"
 tags: [Hải Phòng, Pub, Bia thủ công]
 city: hp
 bars: [buzz-pub, t-pub-craft-beer-station, chill-pub, guzzle-pub-va-cafe, oasis-bar-cat-ba]
@@ -21,19 +21,19 @@ Xem thêm [pub Hải Phòng](/pub-hai-phong/) và bài [bar Hải Phòng](/bar-h
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Buzz Pub phong cách Ireland ở 335 Văn Cao, Hải An, Hải Phòng](/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-02-topchill.webp)
-
 ## T-Pub Craft Beer Station – bia thủ công (Hồng Bàng)
 
 [T-Pub](/bar/t-pub-craft-beer-station/) ở BH03-05 Manhattan 10, Vinhomes Imperia, **nhìn ra quảng trường Ánh Sáng**. Nhiều bia thủ công trong nước, có cả loại nặng độ, kèm đồ ăn nhẹ và món fusion, hợp người mê bia muốn ngồi lâu.
 
-- Mức chi tham khảo: từ 350.000đ/người
+![Không gian T-Pub Craft Beer Station, pub ở Hồng Bàng, Hải Phòng](/img/bars/hp/102-t-pub-craft-beer-station/t-pub-craft-beer-station-pub-hai-phong-khong-gian-02-topchill.webp)
 
-![T-Pub Craft Beer Station trong khu Vinhomes Imperia, Hồng Bàng, Hải Phòng](/img/bars/hp/102-t-pub-craft-beer-station/t-pub-craft-beer-station-pub-hai-phong-khong-gian-01-topchill.webp)
+- Mức chi tham khảo: từ 350.000đ/người
 
 ## Chill Pub – sôi nổi (Hồng Bàng)
 
 [Chill Pub](/bar/chill-pub/) ở 22C Minh Khai, gần trung tâm, được khách khen đồ ăn và phục vụ, **nhạc mở khá to**, hợp nhóm bạn ăn uống, trò chuyện rôm rả.
+
+![Không gian Chill Pub, pub ở Hồng Bàng, Hải Phòng](/img/bars/hp/108-chill-pub/chill-pub-pub-hai-phong-khong-gian-01-topchill.webp)
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -41,13 +41,15 @@ Xem thêm [pub Hải Phòng](/pub-hai-phong/) và bài [bar Hải Phòng](/bar-h
 
 [Guzzle](/bar/guzzle-pub-va-cafe/) ở 62 Đường số 5B, KĐT Waterfront, Vĩnh Niệm, pub kiêm cà phê trong khu đô thị ven sông, nhẹ nhàng, hợp cư dân quanh khu ghé từ chiều đến tối.
 
-- Mức chi tham khảo: từ 350.000đ/người
+![Không gian Guzzle Pub & Café, pub ở Lê Chân, Hải Phòng](/img/bars/hp/107-guzzle-pub-cafe/guzzle-pub-cafe-pub-hai-phong-khong-gian-01-topchill.webp)
 
-![Guzzle Pub & Café khu đô thị Waterfront, Lê Chân, Hải Phòng](/img/bars/hp/107-guzzle-pub-cafe/guzzle-pub-cafe-pub-hai-phong-khong-gian-01-topchill.webp)
+- Mức chi tham khảo: từ 350.000đ/người
 
 ## Oasis Bar Cát Bà – ra đảo
 
 [Oasis Bar](/bar/oasis-bar-cat-ba/) ở 228 đường 1/4, thị trấn Cát Bà, gần bến tàu. Có cocktail, đồ không cồn, pizza, burger, **bàn bi-a, phi tiêu và hồ bơi ngoài trời**, hợp du khách sau một ngày khám phá đảo.
+
+![Không gian Oasis Bar Cát Bà, pub ở Cát Hải, Hải Phòng](/img/bars/hp/109-oasis-bar-cat-ba/oasis-bar-cat-ba-pub-hai-phong-khong-gian-01-topchill.webp)
 
 - Mức chi tham khảo: từ 300.000đ/người
 

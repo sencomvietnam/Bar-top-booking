@@ -5,7 +5,7 @@ keyword: "bia thủ công"
 date: 2026-11-07
 updated: 2026-11-07
 cover: /img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Bia thủ công IPA của Turtle Lake Brewing Company, Hà Nội"
+coverAlt: "TopChill: không gian Turtle Lake Brewing Company, Hà Nội"
 tags: [Đồ uống, Bia thủ công]
 bars: [standing-bar, turtle-lake-brewing-company, heart-of-darkness-craft-brewery, imperial-craft-bia-brewpub, louisiane-brewhouse, happy-bear-beer-bar, t-pub-craft-beer-station]
 author: "Ban biên tập TopChill"
@@ -46,8 +46,12 @@ Thông tin dưới đây tổng hợp từ nguồn công khai, bạn nên gọi 
 - [Standing Bar](/bar/standing-bar/) ở 170 Trấn Vũ, bên hồ Trúc Bạch, có gần 20 vòi bia từ các nhà nấu bia độc lập khắp Việt Nam, thường có những buổi tap takeover với xưởng bia khách mời, ăn kèm xiên nướng và tapas.
 - [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) ở 105 Quảng Khánh, Tây Hồ, là xưởng bia kiêm brewpub phục vụ bia tự nấu như IPA, pale ale, stout, lager, có bàn shuffleboard cho nhóm đông.
 
+![Không gian Standing Bar, pub ở Ba Đình, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+
 **Sài Gòn**
 - [Heart of Darkness Craft Brewery](/bar/heart-of-darkness-craft-brewery/) ở 31D Lý Tự Trọng, Quận 1, là taproom của nhà nấu bia thành lập năm 2016, với hơn 30 loại bia tự nấu và đồ ăn kiểu pub.
+
+![Không gian Heart of Darkness Craft Brewery, pub ở Quận 1, Sài Gòn](/img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-01-topchill.webp)
 
 **Huế**
 - [Imperial Craft Bia Brewpub](/bar/imperial-craft-bia-brewpub/) trong hẻm 21 Ngô Gia Tự có 14 vòi bia, phần lớn nấu tại chỗ gồm IPA, pale ale, stout và lager.
@@ -55,11 +59,15 @@ Thông tin dưới đây tổng hợp từ nguồn công khai, bạn nên gọi 
 **Nha Trang**
 - [Louisiane Brewhouse](/bar/louisiane-brewhouse/) là nhà hàng kiêm xưởng bia thủ công sát biển trên đường Trần Phú, bia nấu ngay tại chỗ, thực đơn có món Việt, Âu và Nhật.
 
+![Không gian Louisiane Brewhouse, pub ở Nha Trang](/img/bars/nt/128-louisiane-brewhouse/louisiane-brewhouse-pub-nha-trang-khong-gian-01-topchill.webp)
+
 **Phú Quốc**
 - [Happy Bear Beer Bar](/bar/happy-bear-beer-bar/) ở Phu Quoc Centre, 01 Trần Hưng Đạo, Dương Đông, có nhiều bia thủ công trong nước và quốc tế, có khu vui chơi cho trẻ em.
 
 **Hải Phòng**
 - [T-Pub Craft Beer Station](/bar/t-pub-craft-beer-station/) ở khu Vinhomes Imperia, nhìn ra quảng trường Ánh Sáng, có nhiều bia thủ công trong nước, gồm cả bia nặng độ.
+
+![Không gian T-Pub Craft Beer Station, pub ở Hồng Bàng, Hải Phòng](/img/bars/hp/102-t-pub-craft-beer-station/t-pub-craft-beer-station-pub-hai-phong-khong-gian-01-topchill.webp)
 
 Xem thêm các pub: [pub Hà Nội](/pub-ha-noi/), [bar Hải Phòng](/bar-hai-phong/), [bar Phú Quốc](/bar-phu-quoc/).
 

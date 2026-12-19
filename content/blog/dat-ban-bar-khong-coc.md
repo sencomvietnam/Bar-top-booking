@@ -4,8 +4,8 @@ description: "Đặt bàn bar không cọc qua TopChill: chọn quán, gửi yê
 keyword: "đặt bàn bar không cọc"
 date: 2026-11-12
 updated: 2026-11-12
-cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Không gian APLUS HANOI ở Yên Phụ, minh họa đặt bàn bar không cọc"
+cover: /img/bars/hn/87-the-alchemist-cocktail-bar/the-alchemist-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
+coverAlt: "Không gian The Alchemist Cocktail Bar, Hà Nội, quán đặt bàn bar không cọc qua TopChill"
 tags: [Đặt bàn, Kinh nghiệm]
 bars: [aplus-hanoi, hero-club]
 author: "Ban biên tập TopChill"
@@ -47,13 +47,9 @@ Hai ví dụ dưới đây giúp bạn nhận diện đường đi từ trang qu
 
 [APLUS HANOI](/bar/aplus-hanoi/) là club tại 78 Yên Phụ, khu vực Ba Đình, Hà Nội. Dữ liệu quán trên TopChill ghi nhận dòng nhạc EDM, trance và techno. Nếu đây là trải nghiệm nhóm đang tìm, bạn có thể [mở bảng đặt bàn APLUS HANOI](/?dat=19) rồi chọn thông tin buổi đi.
 
-![Không gian APLUS HANOI, club tại Ba Đình, Hà Nội](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-03-topchill.webp)
-
 ### Ví dụ với Hero Club
 
 [Hero Club](/bar/hero-club/) nằm tại 42M Yên Phụ, Trúc Bạch, Ba Đình, Hà Nội. Loại hình trong dữ liệu là club, với deep house, hip-hop và R&B. Bạn có thể [mở bảng đặt bàn Hero Club](/?dat=93), kiểm tra lại tên quán rồi chọn ngày, giờ và số khách của nhóm.
-
-![Không gian Hero Club tại Trúc Bạch, Ba Đình, Hà Nội](/img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-03-topchill.webp)
 
 Trong bảng đặt bàn, hãy đọc lựa chọn của đúng quán thay vì áp dụng mức chi hoặc loại bàn của quán khác. Nếu chưa rõ một mục, dùng nút gọi để hỏi trước khi gửi yêu cầu. Việc mở bảng hoặc bấm gửi chỉ bắt đầu quá trình liên hệ; bạn vẫn cần nhận xác nhận bàn cụ thể.
 
@@ -72,8 +68,14 @@ Nếu nhận được yêu cầu chuyển tiền cọc khi đặt qua TopChill, 
 ## Chọn quán theo thành phố
 
 - **[Bar Hà Nội](https://topchill.vn/bar-ha-noi/):** xem danh sách, địa chỉ và loại hình để chọn điểm hẹn cho nhóm.
+
+![Quầy bar của The Haflington, cocktail bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 - **[Bar Sài Gòn](https://topchill.vn/bar-sai-gon/):** chọn quán phù hợp với khu vực và trải nghiệm bạn muốn.
+
+![Quầy rượu đèn chùm của Stir, cocktail bar ở Quận 1, Sài Gòn](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 - **[Bar Đà Nẵng](https://topchill.vn/bar-da-nang/):** xem các lựa chọn tại thành phố rồi hỏi tình trạng bàn vào ngày bạn đến.
+
+![Quầy bar của Tê Cocktail Bar, cocktail bar ở Hải Châu, Đà Nẵng](/img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
 
 Nếu cần chuẩn bị thêm về cách chọn không gian và trao đổi chi phí, xem [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/). Bài hướng dẫn đó dành cho việc chuẩn bị buổi đi; chính sách không cọc được giải thích tại trang bạn đang đọc.
 

@@ -66,8 +66,6 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 - Giờ mở cửa: 21:00 – 04:00
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Sân khấu DJ và màn LED tại Cosmos Club, Tràng Tiền](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-01-topchill.webp)
-
 ### Maxx Bar & Lounge
 
 [Maxx Bar & Lounge](/bar/maxx-bar-va-lounge/) (còn gọi New Fame Bar) ở 25 Ngô Văn Sở, gần trung tâm và hồ Hoàn Kiếm. Phong cách bar lounge có DJ, đặt bàn theo nhóm, hợp tụ tập bạn bè hay tổ chức sinh nhật.

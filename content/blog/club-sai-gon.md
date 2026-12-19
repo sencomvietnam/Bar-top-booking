@@ -4,8 +4,8 @@ description: "Club Sài Gòn nào đáng đi? 9 club, lounge Quận 1, Quận 3:
 keyword: "club sài gòn"
 date: 2026-11-17
 updated: 2026-12-15
-cover: /img/bars/sg/220-cine-saigon/cine-saigon-club-sai-gon-khong-gian-02-topchill.webp
-coverAlt: "Club Sài Gòn với sân khấu ánh sáng và đám đông trên sàn nhảy"
+cover: /img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian D-Rave Club SGN, Sài Gòn"
 tags: [Sài Gòn, Club, Quận 1]
 city: sg
 bars: [canalis-club, khu-13-sai-gon, cine-saigon, d-rave-club-sgn, weeknd-sgn, fetti-social-club, district-k, frolic-bar, apocalypse-now, empire-club, volar-club, papi, sac-station, b40]
@@ -31,8 +31,6 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 - Nhạc: Vinahouse
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Sân khấu và ánh sáng tại Canalis Club, Sài Gòn](/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-02-topchill.webp)
-
 ### CINÉ Saigon
 
 [CINÉ Saigon](/bar/cine-saigon/) ở 148 Cống Quỳnh, Quận 1, cải tạo từ rạp chiếu phim Thăng Long cũ, giữ lại trần cao khoảng 13 mét và dấu ấn kiến trúc của rạp. Các đêm tiệc kết hợp EDM, house, techno và nhạc club Việt, có chuỗi sự kiện với DJ trong và ngoài nước.
@@ -40,13 +38,15 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 - Giờ mở cửa: 21:00 – 03:00
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Đám đông và hiệu ứng khói tại CINÉ Saigon](/img/bars/sg/220-cine-saigon/cine-saigon-club-sai-gon-khong-gian-03-topchill.webp)
-
 ### D-Rave Club SGN
 
 [D-Rave Club SGN](/bar/d-rave-club-sgn/) ở 11-21 Hàm Nghi, ngay trung tâm Quận 1. Club có sân khấu trung tâm, âm thanh ánh sáng hiện đại và sàn nhảy mở, sức chứa khoảng 200 khách. Nhạc tập trung vào EDM, techno, house và trap, xen kẽ hip-hop và Vinahouse.
 
+![Không gian D-Rave Club SGN, club ở Quận 1, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-02-topchill.webp)
+
 - Mức chi tham khảo: từ 400.000đ/người
+
+![Một góc khác tại D-Rave Club SGN, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-03-topchill.webp)
 
 ## Techno, underground và hip-hop
 
@@ -56,8 +56,6 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 - Giờ mở cửa: 21:00 – 03:00
 - Mức chi tham khảo: từ 400.000đ/người
-
-![Không gian công nghiệp và DJ tại Khu 13 Sài Gòn](/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-02-topchill.webp)
 
 ### Weeknd SGN
 
@@ -70,8 +68,12 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 [Frolic Bar](/bar/frolic-bar/) là bar LGBTQ+ ở 151 Đề Thám, Quận 1, gần phố Tây Bùi Viện. Có DJ, vũ công go-go và drag show vào cuối tuần, không gian nhỏ, sôi động và cởi mở.
 
+![Mặt tiền Frolic Bar với biển hiệu neon tại Quận 1, Sài Gòn](/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-01-topchill.webp)
+
 - Giờ mở cửa: 20:00 – 03:00
 - Mức chi tham khảo: từ 300.000đ/người
+
+![Khu vực quầy bar với tranh tường phong cách pop-art tại Frolic Bar, Quận 1, Sài Gòn](/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-02-topchill.webp)
 
 ## Lounge, beer club và club lâu đời
 
@@ -79,11 +81,11 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 [Fetti Social Club](/bar/fetti-social-club/) ở 20 Nguyễn Công Trứ, Quận 1, kết hợp social club, lounge và club. Không gian đèn đỏ với điểm nhấn là những quả cầu disco xếp chồng, sức chứa khoảng 200 khách, có Ladies Night vào thứ Tư.
 
+![Không gian Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
+
 - Giờ mở cửa: 20:00 – 02:00
 - Dress code: trang phục dự tiệc, nam không mang dép lê
 - Mức chi tham khảo: từ 400.000đ/người
-
-![Ánh đèn và quả cầu disco tại Fetti Social Club](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp)
 
 ### District K
 
@@ -91,8 +93,6 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 - Giờ mở cửa: 16:00 – 02:00
 - Mức chi tham khảo: từ 300.000đ/người
-
-![Sân khấu neon tại District K, Sài Gòn](/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-02-topchill.webp)
 
 ### Apocalypse Now
 
@@ -106,13 +106,9 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 [Empire Club](/bar/empire-club/) ở phường Bến Thành, Quận 1, hợp nhóm thích quẩy cùng đám đông. Sân khấu lớn, đèn LED đổi màu, có DJ và dàn dancer, nhạc EDM, hip-hop, house xen remix. Muốn nhìn toàn cảnh sân khấu thì hỏi khu VIP trên cao, còn thích sát sàn thì lấy bàn đứng gần DJ.
 
-![Không gian Empire Club, club phường Bến Thành, Quận 1](/img/bars/sg/270-empire-club/empire-club-club-sai-gon-khong-gian-01-topchill.webp)
-
 ### VOLAR CLUB
 
 [VOLAR CLUB](/bar/volar-club/) cũng ở phường Bến Thành, dễ nhận ra nhờ tông đỏ đô và trần vòm treo hàng trăm ống đèn. Sân khấu đặt giữa sàn, đêm có ca sĩ và DJ diễn giữa vòng khách. Lịch nghệ sĩ đổi theo đêm, nên hỏi trước khi giữ bàn.
-
-![Không gian VOLAR CLUB, club tông đỏ ở Quận 1, Sài Gòn](/img/bars/sg/375-volar-club/volar-club-club-sai-gon-khong-gian-01-topchill.webp)
 
 ### Papi
 
@@ -125,8 +121,6 @@ Không muốn vào club đèn tối thì hai chỗ này vừa ăn vừa nghe DJ,
 ### Sạc Station
 
 [Sạc Station](/bar/sac-station/) ở phường Phạm Ngũ Lão, gần khu phố Tây. Không gian công nghiệp gam đỏ cam, có chỗ trong nhà và ngoài trời. Tối có DJ chơi pop, hip-hop, Vinahouse; đồ ăn thiên về món chia sẻ như sườn nướng, lẩu.
-
-![Không gian Sạc Station, beer club phường Phạm Ngũ Lão, Quận 1](/img/bars/sg/343-sac-station/sac-station-club-sai-gon-khong-gian-01-topchill.webp)
 
 ### B40
 
