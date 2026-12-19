@@ -521,10 +521,10 @@ function postHeld(p) {
 }
 /* Bài trụ cột của từng thành phố (khoá = id trong CITIES, giá trị = slug bài trong content/blog/). Sửa ở đây là đủ:
    - trang thành phố ghim bài này lên đầu mục "Cẩm nang đi bar";
-   - trang chủ link tới các bài này ở khối "Cẩm nang bar theo thành phố", theo đúng thứ tự dưới đây. */
+   - trang chủ link tới các bài này ở khối "Cẩm nang bar theo thành phố", theo đúng thứ tự dưới đây (xếp theo thứ tự CITIES). */
 const PILLAR = {
-  sg: 'bar-sai-gon', hn: 'top-bar-ha-noi', dn: 'bar-da-nang', ql: 'bar-ha-long', hue: 'bar-hue', hp: 'bar-hai-phong',
-  dl: 'bar-da-lat', vt: 'bar-vung-tau', nt: 'bar-nha-trang', pq: 'bar-phu-quoc', ct: 'bar-can-tho', bd: 'bar-binh-duong',
+  hn: 'top-bar-ha-noi', sg: 'bar-sai-gon', dn: 'bar-da-nang', nt: 'bar-nha-trang', pq: 'bar-phu-quoc', dl: 'bar-da-lat',
+  hp: 'bar-hai-phong', vt: 'bar-vung-tau', ql: 'bar-ha-long', ct: 'bar-can-tho', hue: 'bar-hue', bd: 'bar-binh-duong',
 };
 const postBySlug = slug => POSTS.find(p => p.slug === slug);
 /* Bài đang lên web và đang index: có trong POSTS (không nháp, không hẹn ngày, không bị tạm dừng) và không có trong src/seo/noindex-s3.txt. */
@@ -533,10 +533,16 @@ const postIndexed = p => !!p && POSTS.includes(p) && !NOINDEX_FOLLOW.has(p.path)
 const ldDate = d => { const m = String(d).match(/^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2})(:\d{2})?)?$/); return m ? `${m[1]}T${m[2] || '08:00'}${m[3] || ':00'}+07:00` : d; };
 
 /* ---------- 4. Khung trang ---------- */
+/* Hotline dạng quốc tế cho JSON-LD, sinh từ CFG.hotline theo cách nhóm số sẵn có: "0838 000 222" → "+84-838-000-222".
+   Chữ hiển thị, link tel: và Zalo trên web vẫn dùng CFG.hotline như cũ. */
+const intlTel = s => { const g = String(s || '').trim().split(/[\s.\-]+/).filter(Boolean); if (!g.length) return ''; if (g[0].startsWith('+')) return g.join('-'); g[0] = g[0].replace(/^0/, ''); return ['+84', ...g].join('-'); };
+/* Một contactPoint duy nhất cho thực thể #org trên mọi trang (trang chủ, /gioi-thieu/, publisher của blog...): tổng đài 24/7, ghi giờ
+   bằng OpeningHoursSpecification đủ 7 ngày. Hotline ghi ở đây, không để telephone ở gốc Organization: TopChill không có địa chỉ công khai,
+   mà Rich Results Test báo thiếu address khi Organization có telephone ở gốc (Phòng SEO TopChill, 18/12/2026). */
+const CONTACT_POINT = { '@type': 'ContactPoint', telephone: intlTel(CFG.hotline), contactType: 'customer service', areaServed: 'VN', availableLanguage: 'Vietnamese',
+  hoursAvailable: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' } };
 const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: CFG.siteName, alternateName: ['TopChill.vn', 'Top Chill'], url: SITE + '/', logo: { '@type': 'ImageObject', url: url('icon-512.png'), width: 512, height: 512 }, image: url('logo-topchill.jpg'), description: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam: tổng đài giữ bàn 24/7, không cần cọc, thông tin bar có nguồn rõ ràng.', areaServed: 'VN',
-  /* Hotline ghi trong contactPoint, không để telephone ở gốc: TopChill không có địa chỉ công khai, mà Rich Results Test báo thiếu address
-     khi Organization có telephone ở gốc (Phòng SEO TopChill, 18/12/2026). Trang chủ, /gioi-thieu/ ghi đè contactPoint bằng 'customer service'. */
-  contactPoint: { '@type': 'ContactPoint', telephone: CFG.hotline, contactType: 'reservations', areaServed: 'VN', availableLanguage: 'Vietnamese' } };
+  contactPoint: CONTACT_POINT };
 function breadcrumbLd(items) {
   return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: url(it[1]) })) };
 }
@@ -1295,7 +1301,7 @@ function cityPage(c) {
   const faq = cityFaq(c, bars);
   /* Cẩm nang đi bar: 6 bài đang index. Bài trụ cột (PILLAR) đứng đầu, rồi bài club-<thành phố> nếu có, rồi bài cùng thành phố mới nhất trước.
      Chưa đủ 6 thì thêm bài chung (không gắn thành phố, không gắn tag thành phố khác), mới nhất trước. */
-  const tagCity = (p, x) => p.tags.some(t => slugify(t).includes(slugify(x.name)));
+  const tagCity = (p, x) => p.tags.some(t => slugify(t) === slugify(x.name));
   const related = [postBySlug(PILLAR[c.id]), postBySlug('club-' + slugify(c.name)),
     ...POSTS.filter(p => p.city === c.id || tagCity(p, c)),
     ...POSTS.filter(p => !p.city && !CITIES.some(x => x.id !== c.id && tagCity(p, x)))]
@@ -1590,7 +1596,7 @@ function aboutPage() {
   </div>
 </div>`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Giới thiệu TopChill', url: url('gioi-thieu/'), mainEntity: { '@id': SITE + '/#org' }, inLanguage: 'vi-VN' },
-    { '@context': 'https://schema.org', ...ORG, contactPoint: { '@type': 'ContactPoint', telephone: CFG.hotline, contactType: 'customer service', areaServed: 'VN', availableLanguage: 'Vietnamese', hoursAvailable: 'Mo-Su 00:00-23:59' } }, breadcrumbLd(crumbs)];
+    { '@context': 'https://schema.org', ...ORG }, breadcrumbLd(crumbs)];
   write('gioi-thieu/index.html', page({ title: 'Giới thiệu TopChill – nền tảng đặt bàn bar, club không cần cọc', desc: `TopChill giúp bạn tìm và đặt bàn ${BARS.length} bar, club, lounge tại ${nCity} thành phố. Miễn phí, không cần cọc, tổng đài ${CFG.hotline} hỗ trợ 24/7.`, pathRel: 'gioi-thieu/', image: '/logo-topchill.jpg', ld }, body));
 }
 
@@ -1675,7 +1681,7 @@ function homePage() {
   const pillarLinks = Object.entries(PILLAR).map(([id, slug]) => ({ c: cityOf(id), p: postBySlug(slug) })).filter(x => x.c && postIndexed(x.p));
   const seoBlock = (POSTS.length ? `<section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
-    <div class="grid">${POSTS.slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
+    <div class="grid">${POSTS.filter(postIndexed).slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Cẩm nang bar theo thành phố</h3>
     <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}
   </div></section>` : '') + `
@@ -1694,7 +1700,7 @@ function homePage() {
   const desc = `${BARS.length} bar, club, lounge tại 12 thành phố, ảnh thật, giá tham khảo. Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn 24/7, không cần cọc.`;
   const ld = [
     { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + '/#website', name: CFG.siteName, alternateName: 'TopChill.vn', url: SITE + '/', inLanguage: 'vi-VN', publisher: { '@id': SITE + '/#org' } },
-    { '@context': 'https://schema.org', ...ORG, contactPoint: { '@type': 'ContactPoint', telephone: CFG.hotline, contactType: 'customer service', areaServed: 'VN', availableLanguage: 'Vietnamese' } },
+    { '@context': 'https://schema.org', ...ORG },
   ];
   const head = headTags({ title, desc, pathRel: '', image: '/logo-topchill.jpg', ld })
     .replace(/<link rel="stylesheet" href="[^"]*site\.css[^"]*">\n/, '');
