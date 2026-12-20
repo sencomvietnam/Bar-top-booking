@@ -3,7 +3,7 @@ title: "Bar Hải Phòng: 11 quán cocktail, pub, club, rooftop nên đi"
 description: "Bar Hải Phòng nào đáng đi? 11 quán cocktail, pub bia thủ công, club, rooftop ở Hồng Bàng, Lê Chân, Ngô Quyền kèm địa chỉ, mức chi, đặt bàn không cọc."
 keyword: "bar hải phòng"
 date: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-20
 cover: /img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-01-topchill.webp
 coverAlt: "Bar Hải Phòng trên tầng cao nhìn ra trung tâm thành phố"
 tags: [Hải Phòng, Cocktail bar, Pub]

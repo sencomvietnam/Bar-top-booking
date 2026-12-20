@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi club Vũng Tàu: chọn quán, giờ đi, chi phí"
 description: "Đi club Vũng Tàu nên chọn nhạc sàn, nhạc sống hay beach bar? Kinh nghiệm chọn quán theo nhu cầu, giờ đi và mức chi, kèm các quán để so sánh."
 keyword: "kinh nghiệm đi club vũng tàu"
 date: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-20
 cover: /img/bars/vt/205-tgt-disco-club/tgt-disco-club-club-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Không gian TGT Disco Club ở Bãi Trước, Vũng Tàu – TopChill"
 tags: [Vũng Tàu, Club, Quẩy đêm]
