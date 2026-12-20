@@ -64,7 +64,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 - Phù hợp: hẹn hò, tiếp khách, dịp đặc biệt
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Top of Hanoi trên tầng thượng Lotte Center, Ba Đình](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
+![Top of Hanoi trên tầng thượng Lotte Center, Ba Đình, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Summit (Pan Pacific Hanoi)
 

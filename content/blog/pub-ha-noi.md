@@ -3,7 +3,7 @@ title: "Pub Hà Nội: quán bia thủ công, pub chill ven hồ"
 description: "Pub Hà Nội nào đáng đi? Standing Bar gần 20 vòi bia bên hồ Trúc Bạch, Turtle Lake Brewing ở Tây Hồ, các pub phố cổ, Hai Bà Trưng, Cầu Giấy cho nhóm bạn."
 keyword: "pub hà nội"
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-20
 cover: /img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian Standing Bar bên hồ Trúc Bạch, pub Hà Nội bia thủ công"
 tags: [Hà Nội, Pub, Bia thủ công]
@@ -58,7 +58,7 @@ Hợp nhóm bạn yêu bia thủ công muốn ngồi chill bên hồ.
 
 Phố cổ còn nhiều lựa chọn khác trong bài [bar phố cổ Hà Nội](/bar-hoan-kiem/).
 
-![Không gian Havana Pub ở số 1B Mã Mây, phố cổ Hoàn Kiếm, Hà Nội](/img/bars/hn/280-havana-pub/havana-pub-pub-ha-noi-khong-gian-08-topchill.webp)
+![Không gian Standing Bar, Ba Đình, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-02-topchill.webp)
 
 ## Ben's Pub – ngõ Thi Sách, Hai Bà Trưng
 
@@ -68,7 +68,7 @@ Phố cổ còn nhiều lựa chọn khác trong bài [bar phố cổ Hà Nội]
 - Giờ mở cửa và mức chi: gọi tổng đài để xác nhận
 - Đặt qua TopChill: giảm 5% bill
 
-![Không gian Ben's Pub ở ngõ Thi Sách, quận Hai Bà Trưng, Hà Nội](/img/bars/hn/241-ben-s-pub/ben-s-pub-pub-ha-noi-khong-gian-06-topchill.webp)
+![Không gian Standing Bar, Ba Đình, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-03-topchill.webp)
 
 ## Memories Pub – Nguyễn Thị Định, Cầu Giấy
 

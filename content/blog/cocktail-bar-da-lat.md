@@ -3,7 +3,7 @@ title: "Cocktail bar Đà Lạt: 8 quán cocktail chill, speakeasy ẩn"
 description: "Cocktail bar Đà Lạt nào chill? Léon, Gemination, On The Rocks, Fox's Den, The Balcony, Woody, Heyla, The Fog Bar: cocktail nông sản Đà Lạt, speakeasy ẩn."
 keyword: "cocktail bar đà lạt"
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-20
 cover: /img/bars/dl/50-leon-bar/leon-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar Léon Bar, cocktail bar ở trung tâm Đà Lạt"
 tags: [Đà Lạt, Cocktail bar, Speakeasy]
@@ -53,7 +53,7 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![The Balcony Speakeasy Bar ở 6 Quang Trung, trung tâm Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/the-balcony-speakeasy-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp)
+![Không gian The Fog Bar, Trung tâm Đà Lạt](/img/bars/dl/42-the-fog-bar/the-fog-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
 
 ## Nhạc sống, hẹn hò
 

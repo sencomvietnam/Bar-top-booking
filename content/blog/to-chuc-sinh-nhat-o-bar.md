@@ -3,7 +3,7 @@ title: "Tổ chức sinh nhật ở bar: cách đặt bàn, chi phí, 10 quán h
 description: "Tổ chức sinh nhật ở bar cần chuẩn bị gì, chi phí bao nhiêu? Cách đặt bàn, mang bánh, trang trí và 10 bar, lounge, club hợp tổ chức sinh nhật ở nhiều thành phố."
 keyword: "tổ chức sinh nhật ở bar"
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-20
 cover: /img/bars/bd/22-imperial-dragon-lounge/imperial-dragon-lounge-lounge-binh-duong-khong-gian-01-topchill.webp
 coverAlt: "Tổ chức sinh nhật ở bar cùng nhóm bạn trong lounge"
 tags: [Sinh nhật, Kinh nghiệm, Đặt bàn]
@@ -47,7 +47,7 @@ Gọi tổng đài TopChill **0838 000 222**: tổng đài hỏi giúp chính s�
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Không gian nhà hát cocktail tại The Black Sheep, Hà Nội](/img/bars/hn/83-the-black-sheep/the-black-sheep-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+![Không gian Sky36, Hải Châu, Đà Nẵng](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-02-topchill.webp)
 
 ### Sky36 (Đà Nẵng)
 

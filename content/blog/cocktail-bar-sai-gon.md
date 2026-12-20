@@ -3,7 +3,7 @@ title: "Cocktail bar Sài Gòn: 9 quán cocktail ngon Quận 1"
 description: "Cocktail bar Sài Gòn nào ngon? STIR, The Enigma Mansion, Dot Bar, Madam Kew, Snuffbox, Firkin… 9 quán Quận 1, Thảo Điền kèm địa chỉ, mức chi tham khảo."
 keyword: "cocktail bar sài gòn"
 date: 2026-11-29
-updated: 2026-12-15
+updated: 2026-12-20
 cover: /img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Cocktail bar Sài Gòn với quầy bar và ánh đèn ấm"
 tags: [Sài Gòn, Cocktail bar, Quận 1]
@@ -23,7 +23,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Quầy bar STIR trên phố Lê Thánh Tôn, Quận 1](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+![Quầy bar STIR trên phố Lê Thánh Tôn, Quận 1, Sài Gòn](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### The Enigma Mansion
 
@@ -88,7 +88,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 - Giờ mở cửa và mức chi: gọi tổng đài 0838 000 222 để xác nhận
 
-![Không gian Ministry Social Club, cocktail bar Quận 1, Sài Gòn](/img/bars/sg/312-ministry-social-club/ministry-social-club-club-sai-gon-khong-gian-01-topchill.webp)
+![Không gian Drinking & Healing, Quận 1, Sài Gòn](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
 
 ## So sánh nhanh
 

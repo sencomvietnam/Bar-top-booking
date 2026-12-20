@@ -3,7 +3,7 @@ title: "Bar Bùi Viện: đi đâu ở phố Tây Sài Gòn về đêm"
 description: "Bar Bùi Viện nào đáng ghé? Rooftop The View, club underground Khu 13, Frolic Bar có drag show, các quán dọc phố Tây Quận 1, kèm mẹo đi an toàn."
 keyword: "bar bùi viện"
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-20
 cover: /img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Không gian The View Rooftop Bar trên phố Bùi Viện, bar Bùi Viện Quận 1"
 tags: [Sài Gòn, Club, Phố Tây]
@@ -48,7 +48,7 @@ Muốn xem thêm rooftop khác ở trung tâm, mở [rooftop bar Sài Gòn](/roo
 
 Giá từng hạng bàn có trong bài [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/).
 
-![Không gian club Khu 13 trong hẻm Phạm Ngũ Lão, Quận 1, Sài Gòn](/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-02-topchill.webp)
+![Không gian The View Rooftop Bar, Quận 1, Sài Gòn](/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 
 ## Frolic Bar – bar LGBTQ+ trên Đề Thám
 
@@ -61,7 +61,7 @@ Giá từng hạng bàn có trong bài [giá bàn VIP club Sài Gòn](/blog/gia-
 
 Hợp với ai muốn trải nghiệm đời sống về đêm cởi mở của Sài Gòn.
 
-![Không gian Frolic Bar trên đường Đề Thám, gần phố Tây Bùi Viện, Quận 1](/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-02-topchill.webp)
+![Không gian Frolic Bar trên đường Đề Thám, gần phố Tây Bùi Viện, Quận 1, Sài Gòn](/img/bars/sg/216-frolic-bar/frolic-bar-club-sai-gon-khong-gian-02-topchill.webp)
 
 ## Các quán ngay mặt phố Bùi Viện
 
@@ -73,7 +73,9 @@ TopChill có thêm các quán dưới đây ngay trên phố Bùi Viện và khu
 - [Ocean Bar & Lounge](/bar/ocean-bar-va-lounge/): 45 Bùi Viện
 - [LOCO Complex](/bar/loco-complex/): cocktail bar ở 11 Nam Quốc Cang, cách Bùi Viện vài phút đi bộ
 
-![Không gian CABANA CLUB ở số 136 phố Bùi Viện, Quận 1, Sài Gòn](/img/bars/sg/252-cabana-club/cabana-club-club-sai-gon-khong-gian-04-topchill.webp)
+Cùng ở Sài Gòn, bạn có thể xem thêm [Banana Mama Rooftop Bar & Kitchen Saigon](/bar/banana-mama-rooftop-bar-va-kitchen-saigon/), rooftop bar ở Quận 1.
+
+![Không gian Banana Mama Rooftop Bar & Kitchen Saigon, Quận 1, Sài Gòn](/img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-02-topchill.webp)
 
 Ngoài mấy quán trên, khu phố Tây phường Phạm Ngũ Lão còn [86 Phố Tây](/bar/86-pho-tay/) và [Viet Star Buffet Club](/bar/viet-star-buffet-club/), hợp đi theo nhóm, nhớ báo trước số người. Nếu nhóm có người muốn ăn tối trước khi uống, [Waikiki Bar & Restaurant](/bar/waikiki-bar-va-restaurant/) hoặc [Miss Saigon Restaurant & Bar](/bar/miss-saigon-restaurant-va-bar/) gom cả hai việc vào một chỗ.
 

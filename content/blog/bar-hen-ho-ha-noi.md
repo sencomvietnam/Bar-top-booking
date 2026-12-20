@@ -47,7 +47,7 @@ Muốn xem thêm quán theo khu vực, bạn mở trang [bar Hà Nội](/bar-ha-
 - Giờ mở cửa: 17:00 – 00:00
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Top of Hanoi trên tầng thượng Lotte Center](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
+![Top of Hanoi trên tầng thượng Lotte Center, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Summit
 

@@ -2,8 +2,8 @@
 title: "Pub Nha Trang: quán bia, nhạc sống gần biển Trần Phú"
 description: "Pub Nha Trang nào đáng ghé? Louisiane Brewhouse bia tự nấu sát biển, Booze Cruise chiếu thể thao mở khuya, Oasis phố Tây: khu vực, giờ mở cửa, mức chi."
 keyword: "pub nha trang"
-date: 2026-12-10
-updated: 2026-12-10
+date: 2026-12-20
+updated: 2026-12-20
 cover: /img/bars/nt/128-louisiane-brewhouse/louisiane-brewhouse-pub-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Không gian Louisiane Brewhouse sát biển Trần Phú, pub Nha Trang bia thủ công"
 tags: [Nha Trang, Pub]
@@ -33,6 +33,8 @@ Muốn quẩy nhạc sàn, xem [club Nha Trang](/blog/club-nha-trang/). Muốn n
 - Giờ mở cửa: 07:00 – 01:00, ghé từ trưa đến khuya đều được
 - Hợp: gia đình, nhóm bạn, du khách muốn ăn uống cạnh biển
 - Mức chi tham khảo: 350.000đ – 950.000đ/người
+
+![Louisiane Brewhouse, sát biển Trần Phú, Nha Trang](/img/bars/nt/128-louisiane-brewhouse/louisiane-brewhouse-pub-nha-trang-khong-gian-02-topchill.webp)
 
 Tò mò về bia thủ công, đọc [bia thủ công (craft beer) là gì](/blog/bia-thu-cong-craft-beer/).
 

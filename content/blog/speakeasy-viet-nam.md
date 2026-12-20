@@ -42,7 +42,7 @@ Phần lớn nằm trong phố cổ Hoàn Kiếm. Xem thêm [cocktail bar Hà N�
 - Giờ mở cửa: 15:00 – 01:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Quầy bar và bộ xương khủng long tại The Haflington](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+![Quầy bar và bộ xương khủng long tại The Haflington, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Alchemist Cocktail Bar
 
@@ -81,7 +81,7 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Không gian kể chuyện tại Madam Kew, Quận 1](/img/bars/sg/185-madam-kew/madam-kew-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+![Không gian kể chuyện tại Madam Kew, Quận 1, Sài Gòn](/img/bars/sg/185-madam-kew/madam-kew-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### Drinking & Healing
 

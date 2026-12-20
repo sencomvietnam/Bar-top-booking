@@ -2,8 +2,8 @@
 title: "Beach bar Đà Nẵng: quán bar sát biển Mỹ Khê, Non Nước"
 description: "Beach bar Đà Nẵng nào đáng đi? Esco sát biển Mỹ Khê có múa lửa, Maia Beach Bar DJ tối, Vive Océane bãi Non Nước, The Trip 66: khu vực, giờ mở, mức chi."
 keyword: "beach bar đà nẵng"
-date: 2026-12-10
-updated: 2026-12-10
+date: 2026-12-20
+updated: 2026-12-20
 cover: /img/bars/dn/74-esco-beach-bar-lounge-restaurant/esco-beach-bar-lounge-restaurant-beach-club-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Không gian Esco Beach Bar sát bãi biển Mỹ Khê, beach bar Đà Nẵng"
 tags: [Đà Nẵng, Beach club]
@@ -32,6 +32,8 @@ Muốn hiểu thêm về loại hình này, đọc [beach club là gì](/blog/be
 - Hợp: nhóm bạn, cặp đôi muốn vừa ăn tối vừa nghe nhạc bên biển
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
 - Mức chi tham khảo: 350.000đ – 1.250.000đ/người
+
+![Esco Beach Bar, Lounge & Restaurant, sát biển Mỹ Khê, Sơn Trà, Đà Nẵng](/img/bars/dn/74-esco-beach-bar-lounge-restaurant/esco-beach-bar-lounge-restaurant-beach-club-da-nang-khong-gian-02-topchill.webp)
 
 ### Maia Beach Bar – từ sáng đến khuya, DJ buổi tối
 

@@ -3,7 +3,7 @@ title: "Cocktail bar Việt Nam: 19 quán ngon theo 9 thành phố"
 description: "Cocktail bar Việt Nam nằm ở đâu, quán cocktail ngon nào đáng thử? 19 quán ở 9 thành phố, kèm khu vực, mức chi tham khảo và kinh nghiệm đi lần đầu."
 keyword: "cocktail bar"
 date: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-20
 cover: /img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian Workshop14, cocktail bar nhỏ ở Tây Hồ, Hà Nội"
 tags: [Cocktail bar, Toàn quốc, Hướng dẫn]
@@ -68,7 +68,7 @@ Danh sách đầy đủ ở [bài gợi ý quán cocktail Sài Gòn](/blog/cockt
 
 - Mức chi tham khảo: từ 400k/người
 
-![Không gian The Balcony Speakeasy Bar, cocktail bar ở trung tâm Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/the-balcony-speakeasy-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp)
+![Không gian Nê Cocktail Bar, Hoàn Kiếm, Hà Nội](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
 
 ### Gemination Eatery & Bar
 

@@ -3,7 +3,7 @@ title: "Bar Hải Phòng: 11 quán cocktail, pub, club, rooftop nên đi"
 description: "Bar Hải Phòng nào đáng đi? 11 quán cocktail, pub bia thủ công, club, rooftop ở Hồng Bàng, Lê Chân, Ngô Quyền kèm địa chỉ, mức chi, đặt bàn không cọc."
 keyword: "bar hải phòng"
 date: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-20
 cover: /img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-01-topchill.webp
 coverAlt: "Bar Hải Phòng trên tầng cao nhìn ra trung tâm thành phố"
 tags: [Hải Phòng, Cocktail bar, Pub]
@@ -83,7 +83,7 @@ Xem toàn bộ danh sách tại trang [bar Hải Phòng](/bar-hai-phong/) và [b
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Buzz Pub phong cách Ireland trên đường Văn Cao, Hải Phòng](/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-02-topchill.webp)
+![Không gian T-Pub Craft Beer Station, Hồng Bàng, Hải Phòng](/img/bars/hp/102-t-pub-craft-beer-station/t-pub-craft-beer-station-pub-hai-phong-khong-gian-02-topchill.webp)
 
 ### Chill Pub
 

@@ -3,9 +3,9 @@ title: "Club Hà Nội: 6 club, lounge quẩy đêm Yên Phụ, phố cổ"
 description: "Club Hà Nội nào đáng đi? APLUS, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos kèm địa chỉ Yên Phụ, phố cổ, gu nhạc, giờ mở cửa, đặt bàn không cọc."
 keyword: "club hà nội"
 date: 2026-11-18
-updated: 2026-12-15
-cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Club Hà Nội với sân khấu ánh sáng và đám đông trên sàn nhảy"
+updated: 2026-12-20
+cover: /img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-01-topchill.webp
+coverAlt: "Binh Minh Jazz Club, Hoàn Kiếm, Hà Nội"
 tags: [Hà Nội, Club, Yên Phụ]
 city: hn
 bars: [aplus-hanoi, 1900-le-theatre, hero-club, track-42, maxx-bar-va-lounge, cosmos-club]
@@ -32,7 +32,9 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 - Nhạc: EDM, trance, techno
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sân khấu và ánh sáng tại APLUS HANOI, phố Yên Phụ](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
+Cùng ở Hà Nội, bạn có thể xem thêm [Binh Minh Jazz Club](/bar/binh-minh-jazz-club/), jazz bar ở Hoàn Kiếm.
+
+![Không gian Binh Minh Jazz Club, Hoàn Kiếm, Hà Nội](/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-02-topchill.webp)
 
 ### Hero Club
 
@@ -41,7 +43,9 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 - Nhạc: deep house, hip-hop, R&B
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Sàn nhảy và ánh sáng laser tại Hero Club Hà Nội](/img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-02-topchill.webp)
+Cùng ở Hà Nội, bạn có thể xem thêm [Tadioto](/bar/tadioto/), lounge ở Hoàn Kiếm.
+
+![Không gian Tadioto, Hoàn Kiếm, Hà Nội](/img/bars/hn/91-tadioto/tadioto-lounge-ha-noi-khong-gian-02-topchill.webp)
 
 ### Track 42
 
@@ -57,7 +61,9 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 
 - Mức chi tham khảo: từ 600.000đ/người
 
-![Không gian 1900 Le Théâtre trên phố Tạ Hiện](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp)
+Cùng ở Hà Nội, bạn có thể xem thêm [The Summit (Pan Pacific Hanoi)](/bar/the-summit-pan-pacific-hanoi/), lounge ở Ba Đình.
+
+![Không gian The Summit (Pan Pacific Hanoi), Ba Đình, Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
 
 ### Cosmos Club
 

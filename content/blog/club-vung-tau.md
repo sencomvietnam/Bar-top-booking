@@ -3,7 +3,7 @@ title: "Kinh nghiệm đi club Vũng Tàu: chọn quán, giờ đi, chi phí"
 description: "Đi club Vũng Tàu nên chọn nhạc sàn, nhạc sống hay beach bar? Kinh nghiệm chọn quán theo nhu cầu, giờ đi và mức chi, kèm các quán để so sánh."
 keyword: "kinh nghiệm đi club vũng tàu"
 date: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-20
 cover: /img/bars/vt/205-tgt-disco-club/tgt-disco-club-club-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Không gian TGT Disco Club ở Bãi Trước, Vũng Tàu – TopChill"
 tags: [Vũng Tàu, Club, Quẩy đêm]
@@ -58,7 +58,7 @@ LOX là club hợp nhóm bạn muốn trải nghiệm âm nhạc, không khí s�
 - Giờ mở cửa và lịch nhạc: gọi tổng đài để xác nhận
 - Đặt qua TopChill: không cần cọc, giảm 5% bill
 
-![Không gian LOX club ở Vũng Tàu – TopChill](/img/bars/vt/302-lox-vung-tau/lox-vung-tau-club-vung-tau-khong-gian-02-topchill.webp)
+![Không gian TGT Disco Club, Phường 2, Vũng Tàu](/img/bars/vt/205-tgt-disco-club/tgt-disco-club-club-vung-tau-khong-gian-02-topchill.webp)
 
 ### Habana Colorful Beach Bar – tiệc bên biển Bãi Sau
 

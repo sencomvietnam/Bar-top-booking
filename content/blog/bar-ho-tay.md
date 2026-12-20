@@ -30,7 +30,7 @@ Xem thêm [bar Ba Đình](/bar-ba-dinh/) và [bar Hà Nội](/bar-ha-noi/).
 
 - Mức chi tham khảo: từ 450.000đ/người
 
-![The Summit trên tầng 20 Pan Pacific Hanoi nhìn ra Hồ Tây](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-01-topchill.webp)
+![The Summit trên tầng 20 Pan Pacific nhìn ra Hồ Tây, Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-01-topchill.webp)
 
 ### Top of Hanoi (Lotte Center)
 
@@ -58,7 +58,7 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Ban công nhìn hồ Trúc Bạch tại Standing Bar](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+![Ban công nhìn hồ Trúc Bạch tại Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
 
 ### Turtle Lake Brewing Company (Tây Hồ)
 
@@ -76,7 +76,7 @@ Sau khi ngắm hồ, nhiều nhóm chuyển sang phố Yên Phụ ven hồ, nơi
 - [Hero Club](/bar/hero-club/), 42M Yên Phụ: deep house, hip-hop, R&B, quầy DJ đặt trong xe tải cũ, từ 400.000đ/người.
 - [Track 42](/bar/track-42/), 42 Yên Phụ: mainstream, EDM, bàn SVIP và dịch vụ chai, từ 500.000đ/người.
 
-![Sân khấu APLUS HANOI trên phố Yên Phụ](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
+![Sân khấu APLUS HANOI gần Hồ Tây, Hà Nội](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
 
 Xem thêm [club Hà Nội](/club-ha-noi/).
 

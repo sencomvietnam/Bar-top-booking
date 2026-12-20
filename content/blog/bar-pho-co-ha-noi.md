@@ -39,7 +39,7 @@ Xem toàn bộ danh sách tại trang [bar Hoàn Kiếm](/bar-hoan-kiem/) và [b
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Mô hình cầu Long Biên trên quầy Moonlight Sky Bar, phố Mã Mây](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
+![Mô hình cầu Long Biên trên quầy Moonlight Sky Bar, phố cổ Hà Nội](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ### Cloud Sky Bar
 
@@ -57,7 +57,7 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 - Mức chi tham khảo: từ 300.000đ/người (Nê), 350.000đ/người (The Black Sheep)
 
-![Quầy bar Nê Cocktail Bar trên phố Tống Duy Tân](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+![Quầy bar Nê Cocktail Bar, Hoàn Kiếm, Hà Nội](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### Gallery Bespoke và Bee'Znees (Phùng Hưng)
 
@@ -87,7 +87,7 @@ Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [speakeasy Việt 
 
 - Mức chi tham khảo: từ 600.000đ/người
 
-![Sàn nhảy 1900 Le Théâtre trên phố Tạ Hiện](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp)
+![Sàn nhảy 1900 Le Théâtre ở phố cổ Hà Nội](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp)
 
 ### Cosmos Club
 

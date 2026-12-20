@@ -29,7 +29,7 @@ Xem thêm [bar Bãi Cháy](/bar-bai-chay/) và bài [bar Hạ Long](/bar-ha-long
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Hot Pub Cafe & Lounge trong phố cổ Bãi Cháy, Sun World Halong Park](/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-lounge-pub-ha-long-khong-gian-01-topchill.webp)
+![Hot Pub Cafe & Lounge trong phố cổ Bãi Cháy, Hạ Long](/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-lounge-pub-ha-long-khong-gian-01-topchill.webp)
 
 ### The Mine Bar
 

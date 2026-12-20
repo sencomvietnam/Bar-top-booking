@@ -32,7 +32,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 - Phù hợp: nhóm bạn, du khách muốn thư giãn bên biển
 - Mức chi tham khảo: từ 350.000đ/người
 
-![OCSEN Beach Bar & Club sát biển Bãi Trường](/img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
+![OCSEN Beach Bar & Club sát biển Bãi Trường, Phú Quốc](/img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
 
 ### Sailing Club Phu Quoc
 
@@ -67,7 +67,7 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 - Phù hợp: hẹn hò, gặp gỡ bạn bè
 - Mức chi tham khảo: từ 450.000đ/người
 
-![INK 360 Rooftop Bar trên tầng 19 InterContinental Phu Quoc](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp)
+![INK 360 Rooftop Bar Phú Quốc trên tầng 19 InterContinental](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp)
 
 ### Chuồn Chuồn Bistro & Skybar
 
