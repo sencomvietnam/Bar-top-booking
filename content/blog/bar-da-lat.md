@@ -3,7 +3,7 @@ title: "Bar Đà Lạt: 12 quán cocktail, speakeasy, nhạc sống nên ghé"
 description: "Bar Đà Lạt nào đáng đi? 12 quán cocktail, speakeasy, pub nhạc sống và club ở trung tâm Đà Lạt kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
 keyword: "bar đà lạt"
 date: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-20
 cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
 coverAlt: "On The Rocks, quán cocktail bar Đà Lạt ấm cúng về đêm"
 tags: [Đà Lạt, Cocktail bar, Nhạc sống]
@@ -52,7 +52,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![The Balcony Speakeasy Bar ở trung tâm Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/the-balcony-speakeasy-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
+![The Balcony Speakeasy Bar Đà Lạt: sân thượng ngồi bệt với nệm đỏ, dây đèn bóng tròn, nhìn ra phố đồi Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/the-balcony-speakeasy-bar-cocktail-bar-da-lat-khong-gian-07-topchill.webp)
 
 ### Fox's Den
 

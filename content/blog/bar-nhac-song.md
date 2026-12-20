@@ -22,7 +22,7 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 
 - Mức chi tham khảo: từ 450.000đ/người
 
-![Saigon Saigon Rooftop Bar trên sân thượng khách sạn Caravelle](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
+![Saigon Saigon Rooftop Bar trên sân thượng khách sạn Caravelle, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
 
 ### Rooftop Garden Bar – Rex Hotel
 

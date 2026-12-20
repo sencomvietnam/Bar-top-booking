@@ -48,7 +48,7 @@ Hợp hẹn hò, tiếp khách hoặc du khách muốn ngắm Hà Nội từ tr�
 
 Muốn ngồi gần hồ hơn, xem thêm [bar Hồ Tây](/blog/bar-ho-tay/).
 
-![Không gian The Summit tầng 20 Pan Pacific Hanoi, đường Thanh Niên, Ba Đình](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
+![Không gian The Summit tầng 20 Pan Pacific, Ba Đình, Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
 
 ## Angelina – whisky lounge ở Sofitel Legend Metropole
 

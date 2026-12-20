@@ -54,7 +54,7 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 - Mức chi tham khảo: từ 450.000đ/người
 
-![The Summit trên tầng 20 Pan Pacific Hanoi nhìn ra Hồ Tây](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-01-topchill.webp)
+![The Summit trên tầng 20 Pan Pacific nhìn ra Hồ Tây, Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-01-topchill.webp)
 
 ### Tadioto
 

@@ -3,9 +3,9 @@ title: "Club Hà Nội: 6 club, lounge quẩy đêm Yên Phụ, phố cổ"
 description: "Club Hà Nội nào đáng đi? APLUS, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos kèm địa chỉ Yên Phụ, phố cổ, gu nhạc, giờ mở cửa, đặt bàn không cọc."
 keyword: "club hà nội"
 date: 2026-11-18
-updated: 2026-12-15
-cover: /img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Club Hà Nội với sân khấu ánh sáng và đám đông trên sàn nhảy"
+updated: 2026-12-20
+cover: /img/bars/hn/19-aplus/aplus-hanoi-club-ha-noi-khong-gian-08-topchill.webp
+coverAlt: "APLUS HANOI: hệ loa và giàn đèn hình cánh treo trên sàn nhảy, khói đỏ cam phủ đám đông, biển A PLUS trên vách, Hà Nội"
 tags: [Hà Nội, Club, Yên Phụ]
 city: hn
 bars: [aplus-hanoi, 1900-le-theatre, hero-club, track-42, maxx-bar-va-lounge, cosmos-club]
@@ -32,7 +32,7 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 - Nhạc: EDM, trance, techno
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sân khấu và ánh sáng tại APLUS HANOI, phố Yên Phụ](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
+![APLUS HANOI: sân khấu lớn với màn LED, nghệ sĩ múa vòng treo trên cao, khói CO2 trắng hai bên, chữ APLUS HANOI ở bàn DJ, đám đông phía dưới, Hà Nội](/img/bars/hn/19-aplus/aplus-hanoi-club-ha-noi-khong-gian-07-topchill.webp)
 
 ### Hero Club
 
@@ -41,7 +41,7 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 - Nhạc: deep house, hip-hop, R&B
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Sàn nhảy và ánh sáng laser tại Hero Club Hà Nội](/img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-02-topchill.webp)
+![Hero Club Hà Nội: quầy bar với kệ rượu đèn cam, biển neon hồng trên trần và logo Hero Club neon trên quầy](/img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-07-topchill.webp)
 
 ### Track 42
 
@@ -57,7 +57,7 @@ Xem toàn bộ danh sách tại trang [club Hà Nội](/club-ha-noi/), [bar Ba �
 
 - Mức chi tham khảo: từ 600.000đ/người
 
-![Không gian 1900 Le Théâtre trên phố Tạ Hiện](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp)
+![1900 Le Théâtre Hà Nội: quầy bar gỗ tối với ghế đỏ, đèn bóng tròn treo trần, cầu thang sắt và biển phố trang trí](/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-07-topchill.webp)
 
 ### Cosmos Club
 

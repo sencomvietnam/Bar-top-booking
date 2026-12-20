@@ -29,7 +29,7 @@ Phú Quốc có nhiều beach club nhất, phần lớn nằm dọc Bãi Trườ
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Sailing Club Phu Quoc bên bờ Bãi Trường](/img/bars/pq/143-sailing-club-phu-quoc/sailing-club-phu-quoc-beach-club-phu-quoc-khong-gian-01-topchill.webp)
+![Sailing Club Phú Quốc bên bờ Bãi Trường](/img/bars/pq/143-sailing-club-phu-quoc/sailing-club-phu-quoc-beach-club-phu-quoc-khong-gian-01-topchill.webp)
 
 ### OCSEN Beach Bar & Club
 

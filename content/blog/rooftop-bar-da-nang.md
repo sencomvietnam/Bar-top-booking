@@ -29,7 +29,7 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 - Giờ mở cửa: 18:00 – 02:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Sky36 trên tầng cao khách sạn Novotel nhìn ra sông Hàn](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
+![Sky36 Đà Nẵng trên tầng cao khách sạn Novotel nhìn ra sông Hàn](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
 
 ### Brilliant Top Bar
 
@@ -55,7 +55,7 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Horizon Bar trên tầng 36 nhìn ra biển Mỹ Khê](/img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp)
+![Horizon Bar Đà Nẵng trên tầng 36 nhìn ra biển Mỹ Khê](/img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp)
 
 ### Sky 21 Bar & Bistro
 

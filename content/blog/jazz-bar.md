@@ -58,7 +58,7 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Ca sĩ và ban nhạc trên sân khấu rèm đỏ Sax n' Art, Quận 1](/img/bars/sg/190-sax-n-art-jazz-club/sax-n-art-jazz-club-jazz-bar-sai-gon-khong-gian-03-topchill.webp)
+![Ca sĩ và ban nhạc trên sân khấu rèm đỏ Sax n' Art, Quận 1, Sài Gòn](/img/bars/sg/190-sax-n-art-jazz-club/sax-n-art-jazz-club-jazz-bar-sai-gon-khong-gian-03-topchill.webp)
 
 ### The Rabbit Hole
 

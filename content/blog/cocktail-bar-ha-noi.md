@@ -32,7 +32,7 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Quầy bar Nê Cocktail Bar trên phố Tống Duy Tân](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+![Quầy bar Nê Cocktail Bar, Hoàn Kiếm, Hà Nội](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Alchemist Cocktail Bar
 
@@ -65,7 +65,7 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Không gian tường gạch, sofa da tại Gallery Bespoke Cocktail Bar](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+![Không gian tường gạch, sofa da tại Gallery Bespoke Cocktail Bar, Hà Nội](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Black Sheep
 
