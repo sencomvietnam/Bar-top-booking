@@ -27,6 +27,8 @@ Muốn hiểu thêm các dòng IPA, stout, pale ale trước khi đi, đọc [bi
 
 [Standing Bar](/bar/standing-bar/) ở 170 Trấn Vũ, Trúc Bạch, Ba Đình, là quán bia thủ công có **ban công nhìn ra mặt hồ Trúc Bạch**.
 
+![Standing Bar – Pub Ba Đình, Hà Nội: không gian ảnh 2/5](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-02-topchill.webp)
+
 - **Gần 20 vòi bia** từ các nhà nấu bia độc lập khắp Việt Nam
 - Thường có buổi **tap takeover** với các xưởng bia khách mời
 - Đồ ăn: xiên nướng kiểu yakitori và tapas
@@ -58,7 +60,7 @@ Hợp nhóm bạn yêu bia thủ công muốn ngồi chill bên hồ.
 
 Phố cổ còn nhiều lựa chọn khác trong bài [bar phố cổ Hà Nội](/bar-hoan-kiem/).
 
-![Không gian Standing Bar, Ba Đình, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-02-topchill.webp)
+
 
 ## Ben's Pub – ngõ Thi Sách, Hai Bà Trưng
 
@@ -68,7 +70,7 @@ Phố cổ còn nhiều lựa chọn khác trong bài [bar phố cổ Hà Nội]
 - Giờ mở cửa và mức chi: gọi tổng đài để xác nhận
 - Đặt qua TopChill: giảm 5% bill
 
-![Không gian Standing Bar, Ba Đình, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-03-topchill.webp)
+![Ben's Pub Hà Nội: lối vào quán với biển hiệu BEN'S Home - Rooftop - Pub phát sáng và đèn neon Ben's Pub ở cầu thang](/img/bars/hn/241-ben-s-pub/ben-s-pub-pub-ha-noi-khong-gian-09-topchill.webp)
 
 ## Memories Pub – Nguyễn Thị Định, Cầu Giấy
 

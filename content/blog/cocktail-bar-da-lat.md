@@ -53,7 +53,7 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Không gian The Fog Bar, Trung tâm Đà Lạt](/img/bars/dl/42-the-fog-bar/the-fog-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
+![The Balcony Speakeasy Bar Đà Lạt: sân thượng ngồi bệt với nệm đỏ, dây đèn bóng tròn, nhìn ra phố đồi Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/the-balcony-speakeasy-bar-cocktail-bar-da-lat-khong-gian-07-topchill.webp)
 
 ## Nhạc sống, hẹn hò
 

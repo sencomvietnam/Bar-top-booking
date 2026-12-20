@@ -47,7 +47,7 @@ Gọi tổng đài TopChill **0838 000 222**: tổng đài hỏi giúp chính s�
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-![Không gian Sky36, Hải Châu, Đà Nẵng](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-02-topchill.webp)
+![The Black Sheep Hà Nội: quầy bar nhìn qua khung vòm, đèn lồng đồng treo trần, kệ rượu sáng đèn](/img/bars/hn/83-the-black-sheep/the-black-sheep-cocktail-bar-ha-noi-khong-gian-05-topchill.webp)
 
 ### Sky36 (Đà Nẵng)
 

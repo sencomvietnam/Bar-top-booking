@@ -3,7 +3,7 @@ title: "Cocktail bar Sài Gòn: 9 quán cocktail ngon Quận 1"
 description: "Cocktail bar Sài Gòn nào ngon? STIR, The Enigma Mansion, Dot Bar, Madam Kew, Snuffbox, Firkin… 9 quán Quận 1, Thảo Điền kèm địa chỉ, mức chi tham khảo."
 keyword: "cocktail bar sài gòn"
 date: 2026-11-29
-updated: 2026-12-20
+updated: 2026-12-15
 cover: /img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Cocktail bar Sài Gòn với quầy bar và ánh đèn ấm"
 tags: [Sài Gòn, Cocktail bar, Quận 1]
@@ -21,9 +21,11 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 [STIR](/bar/stir/) ở tầng 1, 136 Lê Thánh Tôn, trong một khu nhà cũ gần chợ Bến Thành, làm mới cocktail cổ điển bằng chất liệu đường phố Việt Nam, như **Nuoc Mia Highball**. Có tên trong **Asia's 50 Best Bars 51–100 năm 2025**.
 
+![Stir – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 2/5](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Quầy bar STIR trên phố Lê Thánh Tôn, Quận 1, Sài Gòn](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+![Quầy bar STIR ở Quận 1, Sài Gòn](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### The Enigma Mansion
 
@@ -88,7 +90,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 - Giờ mở cửa và mức chi: gọi tổng đài 0838 000 222 để xác nhận
 
-![Không gian Drinking & Healing, Quận 1, Sài Gòn](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+
 
 ## So sánh nhanh
 

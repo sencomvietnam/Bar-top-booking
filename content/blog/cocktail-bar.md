@@ -68,7 +68,7 @@ Danh sách đầy đủ ở [bài gợi ý quán cocktail Sài Gòn](/blog/cockt
 
 - Mức chi tham khảo: từ 400k/người
 
-![Không gian Nê Cocktail Bar, Hoàn Kiếm, Hà Nội](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
+![The Balcony Speakeasy Bar Đà Lạt: sân thượng ngồi bệt với nệm đỏ, dây đèn bóng tròn, nhìn ra phố đồi Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/the-balcony-speakeasy-bar-cocktail-bar-da-lat-khong-gian-07-topchill.webp)
 
 ### Gemination Eatery & Bar
 

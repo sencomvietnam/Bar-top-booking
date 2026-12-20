@@ -45,6 +45,8 @@ Muốn hiểu kỹ hơn về loại hình này, đọc [lounge bar là gì](/blo
 
 The Summit là lounge ở khách sạn Pan Pacific Hanoi, Ba Đình. Không gian rộng, tầm nhìn 360 độ ra Hồ Tây, hồ Trúc Bạch, đường chân trời thành phố và sông Hồng. Quán phục vụ cocktail signature, các món cổ điển của khách sạn và đồ ăn nhẹ kiểu châu Á.
 
+![The Summit (Pan Pacific Hanoi) – Lounge Ba Đình, Hà Nội: không gian ảnh 2/5](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
+
 - Hợp: ngắm hoàng hôn, gặp bạn bè, tiếp đối tác
 - Mức chi tham khảo: 450.000đ – 1.150.000đ/người
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
@@ -69,7 +71,7 @@ Maxx Bar & Lounge (còn gọi New Fame Bar) ở Hoàn Kiếm, gần hồ Hoàn K
 - Mức chi tham khảo: 400.000đ – 1.000.000đ/người
 - Đặt qua TopChill: giảm 5% bill
 
-![Không gian The Summit (Pan Pacific Hanoi), Ba Đình, Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
+![Maxx Bar & Lounge Hà Nội: sân khấu với màn LED xanh hoạ tiết chữ X, khách nhảy trên sân khấu, khu bàn phía trước](/img/bars/hn/212-maxx-bar-va-lounge/maxx-bar-va-lounge-lounge-ha-noi-khong-gian-09-topchill.webp)
 
 ### CICI, SOJE và Hybra – ba lounge ở Hoàn Kiếm
 
@@ -81,7 +83,7 @@ CICI Lounge, SOJE LOUNGE và Hybra Ultra Lounge đều thuộc Hoàn Kiếm, h�
 
 Muốn đi nhiều quán trong một tối, đọc thêm [bar phố cổ Hà Nội](/bar-hoan-kiem/).
 
-![Không gian The Summit (Pan Pacific Hanoi), Ba Đình, Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-03-topchill.webp)
+
 
 ### Twinkle và VEGA – hai lounge ở Ba Đình
 
@@ -91,7 +93,7 @@ Twinkle Japanese Bar & Lounge và VEGA Bar & Lounge đều thuộc Ba Đình, h�
 - Giờ mở cửa: gọi tổng đài để xác nhận
 - Đặt qua TopChill: giảm 5% bill
 
-![Không gian Tadioto, Hoàn Kiếm, Hà Nội](/img/bars/hn/91-tadioto/tadioto-lounge-ha-noi-khong-gian-03-topchill.webp)
+
 
 ### Two Schmucks, TOP.U Beer Lounge, X Club & Lounge
 

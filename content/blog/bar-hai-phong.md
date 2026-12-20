@@ -3,7 +3,7 @@ title: "Bar Hải Phòng: 11 quán cocktail, pub, club, rooftop nên đi"
 description: "Bar Hải Phòng nào đáng đi? 11 quán cocktail, pub bia thủ công, club, rooftop ở Hồng Bàng, Lê Chân, Ngô Quyền kèm địa chỉ, mức chi, đặt bàn không cọc."
 keyword: "bar hải phòng"
 date: 2026-11-10
-updated: 2026-12-20
+updated: 2026-11-10
 cover: /img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-01-topchill.webp
 coverAlt: "Bar Hải Phòng trên tầng cao nhìn ra trung tâm thành phố"
 tags: [Hải Phòng, Cocktail bar, Pub]
@@ -26,6 +26,8 @@ Xem toàn bộ danh sách tại trang [bar Hải Phòng](/bar-hai-phong/) và [b
 ### Endless Summer Rooftop Bar & Lounge
 
 [Endless Summer Rooftop Bar & Lounge](/bar/endless-summer-rooftop-bar-va-lounge-hai-phong/) nằm trên tầng 22 của Wink Hotel Hai Phong, số 135 Điện Biên Phủ, Hồng Bàng, nhìn 360 độ ra trung tâm thành phố. Điểm nhấn là hồ bơi vô cực trên mái được làm ấm vào mùa đông, có không gian thư thả bên hồ để ngắm hoàng hôn và các buổi tiệc hồ bơi cuối tuần.
+
+![Endless Summer Rooftop Bar & Lounge – Rooftop bar Hồng Bàng, Hải Phòng: không gian ảnh 2/3](/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-02-topchill.webp)
 
 - Phù hợp: cặp đôi, nhóm bạn muốn ngắm cảnh từ trên cao
 - Mức chi tham khảo: từ 450.000đ/người
@@ -83,7 +85,7 @@ Xem toàn bộ danh sách tại trang [bar Hải Phòng](/bar-hai-phong/) và [b
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Không gian T-Pub Craft Beer Station, Hồng Bàng, Hải Phòng](/img/bars/hp/102-t-pub-craft-beer-station/t-pub-craft-beer-station-pub-hai-phong-khong-gian-02-topchill.webp)
+
 
 ### Chill Pub
 

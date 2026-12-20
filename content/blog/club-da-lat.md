@@ -34,6 +34,10 @@ Thích ngồi nhẹ, nghe nhạc, xem [cocktail bar Đà Lạt](/cocktail-bar-da
 
 Rain Night Club ở trung tâm Đà Lạt, được giới trẻ thích nhảy nhót trong thành phố biết đến nhiều. Không gian rộng, tập trung vào nhạc dance và không khí sôi động về đêm.
 
+![Rain Night Club – Club Trung tâm Đà Lạt: không gian ảnh 3/3](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp)
+
+![Rain Night Club – Club Trung tâm Đà Lạt: không gian ảnh 2/3](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-02-topchill.webp)
+
 - Nhạc: dance
 - Hợp nhóm bạn, du khách muốn quẩy thay vì ngồi chill như ở quán cocktail
 - Giờ mở cửa: 19:00 – 02:00
@@ -48,7 +52,7 @@ Theo các nguồn công khai, Warm Night Club có **diện tích trên 2.000 m²
 - Mức chi tham khảo: 500.000đ – 1.100.000đ/người
 - Đặt qua TopChill: không cần cọc, giảm 5% bill
 
-![Không gian Rain Night Club, Trung tâm Đà Lạt](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-02-topchill.webp)
+
 
 ### Monaco Bar – Restaurant – ca sĩ biểu diễn mỗi đêm
 
@@ -60,15 +64,13 @@ Theo các nguồn công khai, Warm Night Club có **diện tích trên 2.000 m²
 
 Thích nghe hát trực tiếp, xem thêm [bar nhạc sống](/blog/bar-nhac-song/).
 
-![Không gian Rain Night Club, Trung tâm Đà Lạt](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp)
+
 
 ### Omega
 
 [Omega](/bar/omega/) là club ở thành phố Đà Lạt. TopChill chưa có thêm mô tả riêng về quán này. Mức chi tham khảo là 500.000đ – 1.100.000đ/người; giờ mở cửa và lịch nhạc, bạn gọi tổng đài để xác nhận trước khi đến.
 
-Cùng ở Đà Lạt, bạn có thể xem thêm [Envy Lounge Bar](/bar/envy-lounge-bar/), lounge ở Trung tâm Đà Lạt.
-
-![Không gian Envy Lounge Bar, Trung tâm Đà Lạt](/img/bars/dl/52-envy-lounge-bar/envy-lounge-bar-lounge-da-lat-khong-gian-01-topchill.webp)
+![Omega Đà Lạt: góc nhìn từ dưới lên khối mặt tiền bo cong viền LED đỏ của Omega cạnh lối vào cửa kính](/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-10-topchill.webp)
 
 ## Bảng so sánh nhanh
 
