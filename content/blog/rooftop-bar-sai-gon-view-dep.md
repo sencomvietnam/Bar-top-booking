@@ -1,0 +1,127 @@
+---
+title: "Rooftop bar Sài Gòn view đẹp: 5 quán Quận 1, Quận 3"
+description: "Rooftop bar Sài Gòn view đẹp nào đáng đi? Chill Skybar, Social Club, Saigon Saigon, Banana Mama, The View: khu vực, nhạc, giờ mở cửa, mức chi tham khảo."
+keyword: "rooftop bar sài gòn view đẹp"
+date: 2026-12-21
+updated: 2026-12-21
+cover: /img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-01-topchill.webp
+coverAlt: "Rooftop bar Sài Gòn view đẹp: không gian Chill Skybar ở Quận 1"
+tags: [Sài Gòn, Rooftop]
+city: sg
+bars: [chill-skybar, social-club-rooftop-bar, saigon-saigon-rooftop-bar, banana-mama-rooftop-bar-va-kitchen-saigon, the-view-rooftop-bar]
+author: "Ban biên tập TopChill"
+---
+Nếu bạn muốn một **rooftop bar Sài Gòn view đẹp**, bốn trong năm quán dưới đây nằm ở Quận 1 và một quán nằm ở Quận 3, đều trên tầng cao của tòa nhà hoặc khách sạn và nhìn ra trung tâm thành phố. Mỗi quán có một kiểu riêng: Chill Skybar sôi động với DJ, Social Club Rooftop Bar sang trọng và yên tĩnh hơn, Saigon Saigon có ban nhạc sống, Banana Mama rộng rãi cho nhóm đông, còn The View nằm ngay phố Tây Bùi Viện.
+
+Bài này chỉ dùng thông tin có trong dữ liệu của TopChill: khu vực, địa chỉ, loại hình, nhạc, giờ mở cửa và mức chi tham khảo. Quán nào chưa có giờ mở cửa chính xác, chúng tôi ghi rõ để bạn gọi xác nhận trước khi đi. Muốn xem thêm lựa chọn, bạn có thể vào trang [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/), danh sách [bar Sài Gòn](/bar-sai-gon/) hoặc [bar Quận 1](/bar-quan-1/).
+
+## 5 rooftop bar Sài Gòn view đẹp
+
+### Chill Skybar – tầng 26–27 AB Tower, cách chợ Bến Thành vài phút đi bộ
+
+[Chill Skybar](/bar/chill-skybar/) nằm ở tầng 26–27 tòa AB Tower trên đường Lê Lai, phường Bến Thành, Quận 1, chỉ cách chợ Bến Thành vài phút đi bộ. Quán có không gian mở nhìn bao quát trung tâm thành phố, gồm khu ngoài trời và khu lounge. Buổi tối quán chơi nhạc DJ khá sôi động.
+
+- Khu vực: Quận 1 (phường Bến Thành)
+- Nhạc: DJ
+- Dress code: smart casual, không mặc áo ba lỗ, không đi dép lê
+- Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
+- Mức chi tham khảo: 350.000đ – 1.250.000đ/người
+
+### Social Club Rooftop Bar – tầng 24 Hôtel des Arts Saigon
+
+[Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) nằm trên tầng 24 khách sạn Hôtel des Arts Saigon – MGallery trên đường Nguyễn Thị Minh Khai, phường Võ Thị Sáu, Quận 3, ngay phía trên nhà hàng Social Club. Không gian có bàn cao, ghế bành và tầm nhìn rộng ra đường chân trời thành phố, phục vụ các loại cocktail signature. Hồ bơi vô cực chỉ dành cho khách lưu trú, còn quầy bar mở cho khách bên ngoài.
+
+![Không gian Social Club Rooftop Bar trên tầng cao khách sạn ở Quận 3, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
+
+- Khu vực: Quận 3 (phường Võ Thị Sáu)
+- Hợp: buổi hẹn hay gặp gỡ nhẹ nhàng
+- Giờ mở cửa: 15:00 – 00:00
+- Mức chi tham khảo: 450.000đ – 1.350.000đ/người
+
+### Saigon Saigon Rooftop Bar – sân thượng khách sạn Caravelle
+
+[Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/) là bar sân thượng của khách sạn Caravelle ở Công trường Lam Sơn, Quận 1, gần Nhà hát Thành phố. Quán hoạt động từ năm 1959 và từng là nơi tụ họp quen thuộc của phóng viên chiến trường thời chiến tranh. Hiện bar có ban nhạc thường trú biểu diễn nhạc sống, cocktail signature gắn với lịch sử khách sạn.
+
+![Không gian Saigon Saigon Rooftop Bar, sân thượng khách sạn Caravelle, Quận 1, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
+
+- Khu vực: Quận 1
+- Nhạc: nhạc sống với ban nhạc thường trú
+- Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
+- Mức chi tham khảo: 450.000đ – 1.150.000đ/người
+
+### Banana Mama Rooftop Bar & Kitchen Saigon – điểm ngắm hoàng hôn ở Phạm Ngũ Lão
+
+[Banana Mama Rooftop Bar & Kitchen Saigon](/bar/banana-mama-rooftop-bar-va-kitchen-saigon/) nằm trên tầng 10 tòa WMC Tower trên đường Cống Quỳnh, phường Phạm Ngũ Lão, Quận 1. Nhiều hướng dẫn du lịch gợi ý đây là điểm ngắm hoàng hôn. Quán rộng, có chỗ ngồi sát lan can, bàn dài cho nhóm đông và sofa cho buổi tối nhẹ nhàng. Cuối tuần quán sôi động hơn với nhạc house, funk, disco. Thực đơn có burger, món ăn kiểu Pháp và cocktail Banana Mama.
+
+![Không gian Banana Mama Rooftop Bar & Kitchen Saigon trên tầng 10 ở Quận 1, Sài Gòn](/img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-01-topchill.webp)
+
+- Khu vực: Quận 1 (phường Phạm Ngũ Lão)
+- Nhạc: house, funk, disco vào cuối tuần
+- Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
+- Mức chi tham khảo: 450.000đ – 950.000đ/người
+
+### The View Rooftop Bar – rooftop hai tầng giữa phố Tây
+
+[The View Rooftop Bar](/bar/the-view-rooftop-bar/) nằm trên tầng 8–9 một khách sạn trên phố Bùi Viện, giữa phố Tây Quận 1. Đây là rooftop hai tầng với không gian lấy cảm hứng từ Hội An, có đèn lồng, đèn neon và tầm nhìn ra khu trung tâm. Theo mô tả của quán, đồ uống ở mức giá phổ thông, hợp khách du lịch và nhóm bạn muốn nghỉ chân trước khi hòa vào nhịp sống về đêm của Bùi Viện.
+
+![Sân thượng The View Rooftop Bar với bàn đứng, chậu hoa và đèn lồng đỏ về đêm, Sài Gòn](/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
+
+- Khu vực: Quận 1 (phường Phạm Ngũ Lão)
+- Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
+- Mức chi tham khảo: 500.000đ – 900.000đ/người
+
+## Bar ngắm hoàng hôn Sài Gòn: nên chọn quán nào?
+
+Trong năm quán, dữ liệu của chúng tôi chỉ ghi rõ một quán được nhiều hướng dẫn du lịch gợi ý để ngắm hoàng hôn là Banana Mama ở tầng 10 WMC Tower. Với các quán còn lại, chúng tôi không có thông tin về hướng nhìn nên không khẳng định. Nếu bạn muốn đi đúng lúc trời chuyển màu, hãy gọi tổng đài hỏi trước chỗ ngồi hướng nào còn trống.
+
+## So sánh nhanh 5 rooftop bar Sài Gòn
+
+| Quán | Khu vực | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
+|---|---|---|---|---|
+| Chill Skybar | Quận 1 (Bến Thành) | Tầng 26–27, DJ, khu ngoài trời và lounge | Gọi tổng đài xác nhận | 350k–1.250k/người |
+| Social Club Rooftop Bar | Quận 3 (Võ Thị Sáu) | Tầng 24, cocktail signature, bàn cao ghế bành | 15:00 – 00:00 | 450k–1.350k/người |
+| Saigon Saigon Rooftop Bar | Quận 1 | Khách sạn Caravelle, nhạc sống | Gọi tổng đài xác nhận | 450k–1.150k/người |
+| Banana Mama Rooftop Bar & Kitchen | Quận 1 (Phạm Ngũ Lão) | Tầng 10, ngắm hoàng hôn, bàn dài cho nhóm đông | Gọi tổng đài xác nhận | 450k–950k/người |
+| The View Rooftop Bar | Quận 1 (Phạm Ngũ Lão) | Hai tầng, đèn lồng kiểu Hội An | Gọi tổng đài xác nhận | 500k–900k/người |
+
+Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đổi theo thời điểm.
+
+:::cta
+Đặt bàn rooftop Sài Gòn
+Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
+:::
+
+## Đặt bàn rooftop Sài Gòn qua TopChill
+
+Đặt bàn qua TopChill không cần cọc, và tổng đài 0838 000 222 hỗ trợ 24/7. Bạn nên nói rõ số người, giờ đến và quán muốn ngồi khu nào.
+
+Nếu thích cocktail hơn view, bạn có thể đọc thêm [cocktail bar Sài Gòn](/blog/cocktail-bar-sai-gon/) hoặc bài tổng hợp [bar Sài Gòn](/blog/bar-sai-gon/).
+
+## Lưu ý khi đi rooftop bar
+
+- Chill Skybar áp dụng dress code smart casual, không mặc áo ba lỗ, không đi dép lê.
+- Hồ bơi vô cực của Social Club chỉ dành cho khách lưu trú, khách bên ngoài dùng quầy bar.
+- Quán ngoài trời phụ thuộc thời tiết, nên gọi hỏi trước nếu trời mưa.
+- Chỉ dành cho người từ đủ 18 tuổi trở lên. Hãy uống có trách nhiệm, đi taxi hoặc xe công nghệ về nhà, không lái xe sau khi uống rượu bia.
+
+## Câu hỏi thường gặp
+
+### Rooftop bar Sài Gòn view đẹp nào nằm ở Quận 1?
+
+Trong bài này có bốn quán ở Quận 1: Chill Skybar, Saigon Saigon Rooftop Bar, Banana Mama Rooftop Bar & Kitchen và The View Rooftop Bar. Social Club Rooftop Bar nằm ở Quận 3, trên đường Nguyễn Thị Minh Khai.
+
+### Rooftop bar nào ở Sài Gòn có nhạc sống hoặc DJ?
+
+Saigon Saigon Rooftop Bar có ban nhạc thường trú chơi nhạc sống. Chill Skybar chơi nhạc DJ vào buổi tối. Banana Mama có nhạc house, funk, disco vào cuối tuần.
+
+### Giờ mở cửa các rooftop bar này là mấy giờ?
+
+Social Club Rooftop Bar mở 15:00 – 00:00. Với bốn quán còn lại, TopChill chưa có giờ mở cửa chính xác, bạn gọi tổng đài 0838 000 222 để xác nhận trước khi đi.
+
+### Đi rooftop bar Sài Gòn hết khoảng bao nhiêu tiền?
+
+Mức chi tham khảo trong dữ liệu của chúng tôi nằm trong khoảng 350.000đ đến 1.350.000đ mỗi người, tùy quán và số đồ uống. Đây là giá tham khảo, không phải bảng giá chính thức của quán.
+
+### Đặt bàn rooftop qua TopChill có phải đặt cọc không?
+
+Không. Đặt qua TopChill không cần cọc, tổng đài 0838 000 222 hỗ trợ 24/7.
