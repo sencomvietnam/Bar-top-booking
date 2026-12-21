@@ -51,5 +51,45 @@
   "sixteen-saloon-mong-cai": {
     "title": "Sixteen Saloon Móng Cái, Quảng Ninh: giá, menu, đặt bàn giảm 5%",
     "desc": "Sixteen Saloon Móng Cái, cocktail bar ở phường Ka Long, TP Móng Cái, Quảng Ninh. Tham khảo 300k–900k/người. Đặt qua TopChill giảm 5%."
+  },
+  "the-astro-ha-noi-whisky-va-cocktail-bar": {
+    "title": "The Astro Hà Nội: whisky & cocktail bar Ba Đình, đặt bàn giảm 5%",
+    "desc": "The Astro, whisky & cocktail bar ở ngõ 36 Đào Tấn, Ba Đình, Hà Nội: quầy bar dài, kệ whisky tròn ánh cam, trần đèn sao. Đặt qua TopChill giảm 5%.",
+    "afterDesc": "Ảnh thực tế cho thấy quầy bar dài với ghế da nâu, trần đèn sao và kệ whisky hình tròn phát sáng màu cam, hợp cho buổi tối thưởng whisky, cocktail theo nhóm nhỏ hoặc hẹn hò."
+  },
+  "house-of-barbaard-hanoi": {
+    "title": "House of Barbaard Hà Nội (Ba Đình): club, đặt bàn giảm 5%",
+    "desc": "House of Barbaard, club ở tầng 8 Tiến Bộ Plaza, 175 Nguyễn Thái Học, Ba Đình, Hà Nội. Xem ảnh không gian thật. Đặt qua TopChill giảm 5%.",
+    "afterDesc": "Ảnh thực tế cho thấy quầy bar dưới trần ô gỗ, lối vào kiểu cửa két sắt tròn và khu ngồi ngoài trời nhìn ra phố, không gian sang, hợp tiếp khách hoặc đi nhóm."
+  },
+  "room-mate-saigon": {
+    "title": "Room Mate Saigon Quận 1: cocktail bar, đặt bàn giảm 5%",
+    "desc": "Room Mate Saigon, cocktail bar ở 125 Hai Bà Trưng, Quận 1, Sài Gòn: quầy bar đèn xanh, góc sofa ấm cúng. Đặt qua TopChill giảm 5%.",
+    "afterDesc": "Ảnh thực tế cho thấy quầy bar dài chiếu đèn xanh, chữ neon Room Mate trên tường, khu sofa cạnh khung cửa sổ lớn và cocktail trái cây nhiều màu."
+  },
+  "two-schmucks-hanoi": {
+    "title": "Two Schmucks Hà Nội (Xuân Diệu, Tây Hồ): đặt bàn giảm 5%",
+    "desc": "Two Schmucks Hanoi ở 68 Xuân Diệu, Tây Hồ, Hà Nội: quầy bar gỗ, kệ rượu hình vòm, cocktail trang trí đẹp. Đặt qua TopChill giảm 5%.",
+    "afterDesc": "Ảnh thực tế cho thấy không gian ốp gỗ ấm với sofa da nâu, quầy bar dài có các hốc kệ rượu hình vòm và đầu hươu trang trí phát sáng cuối phòng."
+  },
+  "block": {
+    "title": "Block (BLK) Hà Nội, 46 Mã Mây: club phố cổ, đặt bàn giảm 5%",
+    "desc": "Block (BLK Hanoi), club ở 46 Mã Mây, phố cổ Hoàn Kiếm, Hà Nội: tông đỏ cam, quầy DJ, sofa tím trầm. Đặt qua TopChill giảm 5%.",
+    "afterDesc": "Ảnh thực tế cho thấy quầy DJ màu đỏ, kệ tường bo cong chiếu đèn, khu sofa tím trầm và góc ghế đỏ, không gian gọn kiểu phố cổ, hợp nhóm bạn."
+  },
+  "zodiac-mixology-and-wine": {
+    "title": "Zodiac Mixology & Wine Hà Nội (Ba Đình): đặt bàn giảm 5%",
+    "desc": "Zodiac – Mixology And Wine ở 13 Đặng Dung, Ba Đình, Hà Nội: quầy cocktail dưới đèn lồng, góc ghế da, rượu vang. Đặt qua TopChill giảm 5%.",
+    "afterDesc": "Ảnh thực tế cho thấy quầy bar dưới chùm đèn lồng, chữ neon trên tường, góc ghế da cạnh cửa sổ và các ly cocktail trang trí cầu kỳ."
+  },
+  "hybra-ultra-lounge": {
+    "title": "Hybra Ultra Lounge Hà Nội (Mã Mây): lounge, đặt bàn giảm 5%",
+    "desc": "Hybra Ultra Lounge ở 32 Mã Mây, Hoàn Kiếm, Hà Nội: quầy bar ánh đỏ, kệ rượu giữa rèm nhung, cocktail. Đặt qua TopChill giảm 5%.",
+    "afterDesc": "Ảnh thực tế cho thấy quầy bar dài trong ánh đèn đỏ, kệ rượu phát sáng giữa hai tấm rèm nhung, góc kệ đèn xanh cạnh cây xanh và cocktail bọt hồng."
+  },
+  "the-tramp-cocktail-va-wine-bar": {
+    "title": "The Tramp Cocktail & Wine Bar Hà Nội: đặt bàn giảm 5%",
+    "desc": "The Tramp, cocktail & wine bar ở 61 Lương Ngọc Quyến, phố cổ Hoàn Kiếm: tường gạch, kệ rượu cao kín chai. Đặt qua TopChill giảm 5%.",
+    "afterDesc": "Ảnh thực tế cho thấy quầy bar cong với kệ rượu nhiều tầng sáng vàng, tường gạch trần, trần gương phản chiếu và biển neon The Tramp."
   }
 }
