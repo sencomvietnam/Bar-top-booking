@@ -3,7 +3,7 @@ title: "Đặt bàn bar không cọc: cách gửi yêu cầu qua TopChill"
 description: "Đặt bàn bar không cọc qua TopChill: chọn quán, gửi yêu cầu trong app và nhận xác nhận bàn. Tìm hiểu mức chi, phụ phí và điều kiện đổi hoặc hủy trước khi đến."
 keyword: "đặt bàn bar không cọc"
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-21
 cover: /img/bars/hn/87-the-alchemist-cocktail-bar/the-alchemist-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian The Alchemist Cocktail Bar, Hà Nội, quán đặt bàn bar không cọc qua TopChill"
 tags: [Đặt bàn, Kinh nghiệm]
@@ -78,6 +78,8 @@ Nếu nhận được yêu cầu chuyển tiền cọc khi đặt qua TopChill, 
 ![Quầy bar của Tê Cocktail Bar, cocktail bar ở Hải Châu, Đà Nẵng](/img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
 
 Nếu cần chuẩn bị thêm về cách chọn không gian và trao đổi chi phí, xem [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/). Bài hướng dẫn đó dành cho việc chuẩn bị buổi đi; chính sách không cọc được giải thích tại trang bạn đang đọc.
+
+Muốn chọn quán trước khi gửi yêu cầu, bạn xem danh sách theo thành phố: [bar Hà Nội](/bar-ha-noi/), [bar Sài Gòn](/bar-sai-gon/), [bar Đà Nẵng](/bar-da-nang/) và [bar Nha Trang](/bar-nha-trang/).
 
 Thông tin quán và mức giá tham khảo có thể thay đổi. Hãy xác nhận lại cho đúng ngày, giờ và loại bàn của bạn.
 
