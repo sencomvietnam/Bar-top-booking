@@ -11,22 +11,22 @@ city: hue
 bars: [dmz-bar-va-restaurant, imperial-craft-bia-brewpub, century-pub-va-beer-garden, oasis-bar, ta-vet-coffee-va-pub]
 author: "Ban biên tập TopChill"
 ---
-Nếu bạn đang tìm **pub Huế** để ngồi bia, nghe nhạc và trò chuyện sau một ngày tham quan, hầu hết các quán đáng ghé tập trung ở khu phố Tây quanh Lê Lợi và Võ Thị Sáu, cộng thêm một quán bia thủ công trong hẻm Ngô Gia Tự. Bài này gom 5 pub có trong dữ liệu của TopChill: DMZ Bar & Restaurant, Imperial Craft Bia Brewpub, Century Pub & Beer Garden, Oasis Bar và Tà Vẹt Coffee & Pub, kèm khu vực, nhạc, giờ mở cửa và mức chi tham khảo.
+Nếu bạn đang tìm **pub Huế** để ngồi bia, nghe nhạc và trò chuyện sau một ngày tham quan, hầu hết các quán đáng ghé tập trung ở khu phố Tây, cộng thêm một quán bia thủ công nằm trong hẻm ở trung tâm Huế. Dưới đây là 5 quán đáng ghé: DMZ Bar & Restaurant, Imperial Craft Bia Brewpub, Century Pub & Beer Garden, Oasis Bar và Tà Vẹt Coffee & Pub, kèm khu vực, nhạc, giờ mở cửa và mức chi tham khảo.
 
-Xem đủ danh sách tại [bar Huế](/bar-hue/) hoặc bài tổng hợp [bar Huế](/blog/bar-hue/).
+Xem đủ danh sách tại [bar Huế](/bar-hue/), trang [pub Huế](/pub-hue/) hoặc [bài tổng hợp 12 quán bar ở Huế](/blog/bar-hue/).
 
 ## Pub Huế khác bar, club thế nào?
 
-Pub là kiểu quán để ngồi lâu với bia, đồ ăn và chuyện trò. Nhạc ở các pub trong bài này gồm acoustic, DJ hoặc nhạc sôi động, nhưng trọng tâm vẫn là ngồi lại với bạn bè. Nếu bạn muốn sàn nhảy và DJ đến khuya, hãy xem [club Huế](/blog/club-hue/).
+Pub là kiểu quán để ngồi lâu với bia, đồ ăn và chuyện trò. Nhạc ở các pub trong bài này gồm acoustic, DJ hoặc nhạc sôi động, nhưng trọng tâm vẫn là ngồi lại với bạn bè. Nếu bạn muốn sàn nhảy và DJ đến khuya, hãy xem [bài gợi ý 5 club nhạc sàn ở Huế](/blog/club-hue/).
 
 - **Hợp:** nhóm bạn, du khách muốn ăn uống và trò chuyện, người thích bia thủ công.
 - **Đồ uống:** bia, bia thủ công, cocktail, rượu vang tùy quán.
 
 ## 5 pub Huế nên ghé
 
-### DMZ Bar & Restaurant – pub chủ đề quân sự trên đường Lê Lợi
+### DMZ Bar & Restaurant – pub chủ đề quân sự ở phố Tây
 
-[DMZ Bar & Restaurant](/bar/dmz-bar-va-restaurant/) nằm trên đường Lê Lợi, tuyến phố về đêm của khu phố Tây. Quán trang trí theo chủ đề quân sự, phục vụ cocktail, rượu vang cùng các món Việt và Âu. Nhân viên phục vụ nhanh và thân thiện.
+[DMZ Bar & Restaurant](/bar/dmz-bar-va-restaurant/) nằm ngay tuyến phố về đêm của khu phố Tây Huế. Quán trang trí theo chủ đề quân sự, phục vụ cocktail, rượu vang cùng các món Việt và Âu. Nhân viên phục vụ nhanh và thân thiện.
 
 - Nhạc: acoustic live và DJ
 - Hợp: một tối thư giãn với bạn bè, hoặc ghé lại sau khi dạo phố Tây
@@ -35,7 +35,7 @@ Pub là kiểu quán để ngồi lâu với bia, đồ ăn và chuyện trò. N
 
 ### Imperial Craft Bia Brewpub – 14 vòi bia, phần lớn nấu tại chỗ
 
-[Imperial Craft Bia Brewpub](/bar/imperial-craft-bia-brewpub/) nằm trong một con hẻm trên đường Ngô Gia Tự, phường Thuận Hóa. Quán có 14 vòi bia, phần lớn được nấu ngay tại chỗ, gồm IPA, pale ale, stout và lager. Nhân viên am hiểu và sẵn lòng tư vấn nên người mới thử bia thủ công cũng dễ chọn.
+[Imperial Craft Bia Brewpub](/bar/imperial-craft-bia-brewpub/) nằm trong một con hẻm ở trung tâm Huế, khu vực Thuận Hóa. Quán có 14 vòi bia, phần lớn được nấu ngay tại chỗ, gồm IPA, pale ale, stout và lager. Nhân viên am hiểu và sẵn lòng tư vấn nên người mới thử bia thủ công cũng dễ chọn.
 
 - Hợp: người yêu bia thủ công muốn thử nhiều hương vị trong một buổi tối chậm rãi
 - Giờ mở cửa: 14:00 – 23:00
@@ -45,9 +45,9 @@ Pub là kiểu quán để ngồi lâu với bia, đồ ăn và chuyện trò. N
 
 Mới làm quen bia thủ công? Đọc [bia thủ công (craft beer) là gì](/blog/bia-thu-cong-craft-beer/).
 
-### Century Pub & Beer Garden – quán bia sân vườn rộng ở Lê Lợi
+### Century Pub & Beer Garden – beer garden sân vườn rộng ở phố Tây
 
-[Century Pub & Beer Garden](/bar/century-pub-va-beer-garden/) là quán bia sân vườn rộng trên đường Lê Lợi, khu phố Tây, được mô tả là một trong những quán bia lớn của thành phố. Không gian ngoài trời thoáng, có DJ, phục vụ cả đồ ăn lẫn đồ uống với giá phải chăng.
+[Century Pub & Beer Garden](/bar/century-pub-va-beer-garden/) là beer garden sân vườn rộng ở khu phố Tây, được mô tả là một trong những quán bia lớn của thành phố. Không gian ngoài trời thoáng, có DJ, phục vụ cả đồ ăn lẫn đồ uống với giá phải chăng.
 
 - Hợp: người trẻ, nhóm bạn đông người, cả gia đình muốn tụ tập buổi tối
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
@@ -55,9 +55,9 @@ Mới làm quen bia thủ công? Đọc [bia thủ công (craft beer) là gì](/
 
 ![Không gian ngoài trời Century Pub & Beer Garden, quán bia sân vườn khu phố Tây Huế](/img/bars/hue/117-century-pub-beer-garden/century-pub-beer-garden-garden-bar-hue-khong-gian-01-topchill.webp)
 
-### Oasis Bar – quán nhỏ trong hẻm Lê Lợi
+### Oasis Bar – quán nhỏ trong hẻm phố Tây
 
-[Oasis Bar](/bar/oasis-bar/) là quán nhỏ trong hẻm đường Lê Lợi, khu phố Tây, là điểm quen của nhiều du khách nước ngoài. Không khí vui vẻ, sôi nổi nhưng không quá ồn ào, quán giữ được nét riêng giữa các bar trong khu vực.
+[Oasis Bar](/bar/oasis-bar/) là quán nhỏ nằm trong hẻm ở khu phố Tây, là điểm quen của nhiều du khách nước ngoài. Không khí vui vẻ, sôi nổi nhưng không quá ồn ào, quán giữ được nét riêng giữa các bar trong khu vực.
 
 - Hợp: một tối thư giãn, gặp gỡ bạn bè từ khắp nơi
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
@@ -67,7 +67,7 @@ Mới làm quen bia thủ công? Đọc [bia thủ công (craft beer) là gì](/
 
 ### Tà Vẹt Coffee & Pub – rộng, nội thất gỗ, nhạc sôi động
 
-[Tà Vẹt Coffee & Pub](/bar/ta-vet-coffee-va-pub/) nằm trên đường Võ Thị Sáu, ngay phố Tây. Quán kết hợp cà phê và pub, không gian rộng với nội thất gỗ mộc mạc, có nhiều lựa chọn bia cùng thực đơn món Việt giá phải chăng. Quán chơi nhạc sôi động và đông khách khi phố lên đèn.
+[Tà Vẹt Coffee & Pub](/bar/ta-vet-coffee-va-pub/) nằm ngay khu phố Tây. Quán kết hợp cà phê và pub, không gian rộng với nội thất gỗ mộc mạc, có nhiều lựa chọn bia cùng thực đơn món Việt giá phải chăng. Quán chơi nhạc sôi động và đông khách khi phố lên đèn.
 
 - Hợp: du khách và nhóm bạn muốn ăn uống, trò chuyện trong không khí náo nhiệt
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
@@ -79,11 +79,11 @@ Mới làm quen bia thủ công? Đọc [bia thủ công (craft beer) là gì](/
 
 | Quán | Khu vực | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
-| DMZ Bar & Restaurant | Lê Lợi, phố Tây | Acoustic live, DJ, chủ đề quân sự | Gọi tổng đài xác nhận | 400k–800k/người |
-| Imperial Craft Bia Brewpub | Hẻm Ngô Gia Tự, trung tâm | 14 vòi bia thủ công | 14:00 – 23:00 | 300k–700k/người |
-| Century Pub & Beer Garden | Lê Lợi, phố Tây | Sân vườn rộng, có DJ | Gọi tổng đài xác nhận | 300k–1.000k/người |
-| Oasis Bar | Hẻm Lê Lợi, phố Tây | Quán nhỏ, nhiều khách nước ngoài | Gọi tổng đài xác nhận | 300k–700k/người |
-| Tà Vẹt Coffee & Pub | Võ Thị Sáu, phố Tây | Rộng, nội thất gỗ, món Việt | Gọi tổng đài xác nhận | 300k–700k/người |
+| DMZ Bar & Restaurant | Phố Tây | Acoustic live, DJ, chủ đề quân sự | Gọi tổng đài xác nhận | 400k–800k/người |
+| Imperial Craft Bia Brewpub | Trung tâm Huế (Thuận Hóa) | 14 vòi bia thủ công | 14:00 – 23:00 | 300k–700k/người |
+| Century Pub & Beer Garden | Phố Tây | Sân vườn rộng, có DJ | Gọi tổng đài xác nhận | 300k–1.000k/người |
+| Oasis Bar | Hẻm phố Tây | Quán nhỏ, nhiều khách nước ngoài | Gọi tổng đài xác nhận | 300k–700k/người |
+| Tà Vẹt Coffee & Pub | Phố Tây | Rộng, nội thất gỗ, món Việt | Gọi tổng đài xác nhận | 300k–700k/người |
 
 Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đổi theo thời điểm.
 
@@ -97,9 +97,9 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ bàn gi�
 1. **Chiều tối:** ghé Imperial Craft Bia thử vài loại bia thủ công, quán mở từ 14:00.
 2. **Ăn tối:** chọn Tà Vẹt hoặc DMZ, cả hai đều có món Việt, DMZ có thêm món Âu.
 3. **Khuya hơn:** ngồi lại DMZ nghe acoustic, hoặc ghé Oasis Bar.
-4. **Muốn quẩy tiếp:** chuyển sang [club Huế](/blog/club-hue/).
+4. **Muốn quẩy tiếp:** chuyển sang [bài gợi ý club nhạc sàn ở Huế](/blog/club-hue/).
 
-Giờ mở cửa của nhiều quán chưa được xác nhận, nên bạn gọi tổng đài trước khi chia lịch.
+Giờ mở cửa một số quán có thể thay đổi theo ngày, bạn nên gọi tổng đài xác nhận trước khi xếp lịch.
 
 ## Kinh nghiệm đi pub Huế
 
@@ -114,7 +114,7 @@ Lần đầu đi? Đọc [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-
 
 ### Pub Huế tập trung ở đâu?
 
-Phần lớn nằm ở khu phố Tây, quanh đường Lê Lợi và Võ Thị Sáu. Riêng Imperial Craft Bia Brewpub nằm trong một con hẻm trên đường Ngô Gia Tự, phường Thuận Hóa.
+Phần lớn nằm ở khu phố Tây Huế. Riêng Imperial Craft Bia Brewpub nằm trong một con hẻm ở trung tâm Huế, khu vực Thuận Hóa.
 
 ### Ở Huế có quán bia thủ công không?
 
@@ -126,7 +126,7 @@ DMZ Bar & Restaurant có acoustic live và DJ. Century Pub & Beer Garden có DJ,
 
 ### Đi pub Huế hết khoảng bao nhiêu tiền?
 
-Mức chi tham khảo trong dữ liệu của chúng tôi từ 300.000đ đến 1.000.000đ mỗi người, tùy quán và số đồ uống. Đây là giá tham khảo, không phải bảng giá chính thức.
+Mức chi tham khảo khoảng từ 300.000đ đến 1.000.000đ mỗi người, tùy quán và số đồ uống. Đây là giá tham khảo, không phải bảng giá chính thức.
 
 ### Đặt bàn pub Huế qua TopChill có cần cọc không?
 
