@@ -322,7 +322,7 @@ const AREA_DEF = [
 const AREA_ALL = AREA_DEF.map(([city, key, name, pat, intro, byRaw, to]) => {
   const re = new RegExp(pat, 'i');
   const bars = ranked(BARS.filter(b => b.city === city && re.test(`${b.area} ${b.addr}${byRaw ? ' ' + (RAW_ADDR.get(b.id) || '') : ''}`)));
-  return { city, key, name, intro, bars, to, path: `bar-${key}/` };
+  return { city, key, name, pat, intro, bars, to, path: `bar-${key}/` };
 });
 const AREAS = AREA_ALL.filter(A => A.bars.length >= 3);
 const areasOf = b => AREAS.filter(A => A.bars.includes(b));
@@ -728,8 +728,48 @@ const C3 = (label = 'Liên hệ giữ bàn ngay') => `<div class="c3w"><small>${
 const mctaBar = () => `<div class="mcta mcta2">${C3_LINKS()}</div>`;
 
 /* ---------- 5. Thẻ dùng chung ---------- */
-function postCard(p) {
-  return `<a class="card" href="${href(p.path)}"><div class="card-ph">${img([p.cover, POOL.cocktail[1]], 640, p.coverAlt, { set: 'card' })}</div><div class="card-b"><span class="meta"><span>${fmtDate(p.updated)}</span><span>${p.minutes} phút đọc</span></span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;
+// opts.desc === false: thẻ không in mô tả bài (khối "Cẩm nang liên quan" ở trang hub). Gọi qua .map(postCard) thì opts là số thứ tự, vẫn in mô tả.
+function postCard(p, opts) {
+  const desc = !(opts && opts.desc === false);
+  return `<a class="card" href="${href(p.path)}"><div class="card-ph">${img([p.cover, POOL.cocktail[1]], 640, p.coverAlt, { set: 'card' })}</div><div class="card-b"><span class="meta"><span>${fmtDate(p.updated)}</span><span>${p.minutes} phút đọc</span></span><h3>${esc(p.title)}</h3>${desc ? `<p>${esc(p.description)}</p>` : ''}</div></a>`;
+}
+/* ---------- Khối "Cẩm nang liên quan" ở trang loại hình × thành phố, khu vực, nhu cầu (21/12/2026) ----------
+   Tối đa 6 bài đang lên web và đang index (postIndexed: qua blogFreeze, không nháp, không noindex), xếp theo:
+   (a) bài có link tới chính trang hub; (b) bài cùng thành phố và cùng loại hình (trang khu vực: cùng khu, trang nhu cầu: đúng nhu cầu);
+   (c) bài cùng thành phố; (d) chỉ khi (a)–(c) chưa đủ 4 bài: bài chung toàn quốc (không gắn thành phố) cùng loại hình.
+   "Cùng loại hình": tag bài khớp loại hình, slug bài bắt đầu bằng slug loại hình, hoặc bài nhắc tới quán có trong trang hub.
+   Thẻ bài không in mô tả và bỏ bài có tiêu đề nói về cọc, giảm giá: khối mới không thêm chữ nào về cọc, giảm giá vào trang hub
+   (nhiều mô tả bài có "không cần cọc", "giờ vàng", "giảm đến 40%"). Ảnh thẻ lazy-load sẵn trong img(), khối không có JS. */
+const TYPE_TAGS = {
+  'Rooftop': ['Rooftop', 'Rooftop bar', 'Sky bar'], 'Club': ['Club'], 'Pub': ['Pub', 'Beer club', 'Bia thủ công'], 'Lounge': ['Lounge'],
+  'Cocktail bar': ['Cocktail bar', 'Speakeasy'], 'Jazz bar': ['Jazz bar'], 'Whisky bar': ['Whisky bar', 'Whisky'],
+  'Beach club': ['Beach club', 'Beach bar'], 'Garden bar': ['Garden bar'],
+};
+const NEED_TAGS = { 'vip': ['Giá bàn VIP', 'Bàn VIP'], 'sinh-nhat': ['Sinh nhật'], 'nhom-dong': ['Nhóm đông'], 'tiep-khach': ['Tiếp khách'] };
+const POST_PROMO_RE = /cọc|giảm|%|giờ vàng|ưu đãi|khuyến mãi/i;
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const linksTo = (p, rel) => new RegExp(`href="(?:${reEsc(SITE)})?${reEsc(href(rel))}(?:#[^"]*)?"`).test(p.html);
+const postInCity = (p, cid) => p.city === cid || p.tags.some(t => slugify(t) === slugify(cityOf(cid).name));
+const postNoCity = p => !p.city && !CITIES.some(c => p.tags.some(t => slugify(t) === slugify(c.name)));
+// H: { path, city, tags: tag cùng loại (chữ thường hoặc có dấu đều được), slugs: tiền tố slug bài cùng loại, bars: quán trong trang hub }
+function hubPosts(H) {
+  const tags = new Set(H.tags.map(slugify)), barSlugs = new Set(H.bars.map(b => b.slug));
+  const rows = POSTS.filter(p => postIndexed(p) && !POST_PROMO_RE.test(p.title)).map((p, i) => {
+    const overlap = p.bars.filter(s => barSlugs.has(s)).length;
+    const kind = overlap > 0 || p.tags.some(t => tags.has(slugify(t))) || H.slugs.some(s => p.slug === s || p.slug.startsWith(s + '-'));
+    const city = postInCity(p, H.city), a = linksTo(p, H.path);
+    const tier = a ? 0 : city && kind ? 1 : city ? 2 : kind && postNoCity(p) ? 3 : 9;
+    return { p, i, tier, kind: city && kind ? 1 : 0, city: city ? 1 : 0, overlap };
+  }).filter(r => r.tier < 9).sort((x, y) => (x.tier - y.tier) || (y.kind - x.kind) || (y.city - x.city) || (y.overlap - x.overlap) || (x.i - y.i));
+  const main = rows.filter(r => r.tier < 3).slice(0, 6);
+  const fill = main.length < 4 ? rows.filter(r => r.tier === 3).slice(0, 4 - main.length) : [];
+  return main.concat(fill).map(r => r.p);
+}
+const HUB_POSTS = new Map(); // đường dẫn hub -> số bài trong khối (in ra cuối build)
+function hubPostsHtml(H) {
+  const list = hubPosts(H);
+  HUB_POSTS.set(H.path, list.length);
+  return list.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang liên quan</h2><div class="cards">${list.map(p => postCard(p, { desc: false })).join('')}</div></div></section>` : '';
 }
 function barCardSmall(b) {
   const c = cityOf(b.city);
@@ -809,6 +849,7 @@ function landingPage(L) {
 </div></section>
 ${hubGallery(H, `Ảnh không gian ${L.name}`)}
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về ${esc(L.name)}</h2>${faqHtml(faq)}</div></section>
+${hubPostsHtml({ path: L.path, city: c.id, tags: TYPE_TAGS[L.type] || [L.type], slugs: [TYPE_SLUG[L.type]], bars })}
 <section class="sec"><div class="wrap">
   <h2>Loại hình khác ở ${esc(c.name)}</h2>
   <div class="citylinks"><a href="${href(c.path)}">Tất cả bar ${esc(c.name)}</a>${others.map(x => `<a href="${href(x.path)}">${esc(x.name)}</a>`).join('')}</div>
@@ -901,6 +942,7 @@ function needPage(N) {
 </div></section>
 ${hubGallery(H, `Ảnh không gian ${N.name}`)}
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp</h2>${faqHtml(faq)}</div></section>
+${hubPostsHtml({ path: N.path, city: c.id, tags: NEED_TAGS[N.key] || [], slugs: [N.slug], bars })}
 <section class="sec"><div class="wrap">
   <h2>Nhu cầu khác ở ${esc(c.name)}</h2>
   <div class="citylinks"><a href="${href(c.path)}">Tất cả bar ${esc(c.name)}</a>${sib.map(x => `<a href="${href(x.path)}">${esc(x.name)}</a>`).join('')}</div>
@@ -989,6 +1031,7 @@ ${evs.length ? `<section class="sec"><div class="wrap narrow"><h2>Sự kiện s�
 </div></section>
 ${hubGallery(H, `Ảnh không gian bar ${A.name}`)}
 <section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về bar ${esc(A.name)}</h2>${faqHtml(faq)}</div></section>
+${hubPostsHtml({ path: A.path, city: c.id, tags: [A.name, ...A.pat.split('|')], slugs: [], bars })}
 <section class="sec"><div class="wrap">
   <h2>Khu vực và loại hình khác ở ${esc(c.name)}</h2>
   <div class="citylinks"><a href="${href(c.path)}">Tất cả bar ${esc(c.name)}</a>${others.map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)}</a>`).join('')}${lands.map(x => `<a href="${href(x.path)}">${esc(x.name)}</a>`).join('')}</div>
@@ -1247,8 +1290,24 @@ document.getElementById('kvSeg').onclick=function(e){var b=e.target.closest('but
 document.getElementById('kvArea').onclick=function(e){var b=e.target.closest('button');if(!b)return;a=b.dataset.a;on(this,b);f()}})();</script>`;
   write('karaoke-ha-noi/index.html', page({ title: `Karaoke Hà Nội: ${KTV.length} quán KTV, phòng VIP, giá phòng (${new Date().getFullYear()})`, desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ...withPageImg('karaoke-ha-noi/', 'Karaoke Hà Nội', ld, { list: KTV, type: 'CollectionPage' }), active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
 }
+/* Hỏi đáp trang karaoke (21/12/2026): 3–4 câu, chỉ trang đang index (trang trong src/seo/noindex-s3.txt không thêm, lastmod giữ nguyên).
+   Chỉ dùng trường có trong DATA.ktv: khu vực (ktvAddr, ẩn số nhà khi HIDE_ADDR), giờ mở cửa chỉ khi có hours, giá chỉ khi có price,
+   điểm nổi bật từ features khi còn thiếu câu (bỏ dòng nói về giá, cọc, ưu đãi), cách giữ phòng qua tổng đài. Không có chữ nào về cọc, giảm giá. */
+function ktvFaq(k) {
+  if (NOINDEX_FOLLOW.has(k.path)) return [];
+  const hl = CFG.hotline, faq = [];
+  faq.push({ q: `${k.name} ở khu vực nào?`, a: `${k.name} ở ${ktvAddr(k)}, Hà Nội.${HIDE_ADDR ? ` Gọi ${hl} hoặc nhắn Zalo để nhận địa chỉ chính xác.` : ''}` });
+  if (k.hours) faq.push({ q: `${k.name} mở cửa mấy giờ?`, a: `${k.name} ${/^mở/i.test(k.hours) ? k.hours.charAt(0).toLowerCase() + k.hours.slice(1) : 'mở cửa ' + k.hours}. Giờ có thể thay đổi, gọi ${hl} để xác nhận trước khi đến.` });
+  if (k.price && k.price.length === 2) faq.push({ q: `Giá phòng ở ${k.name} bao nhiêu?`, a: `Giá phòng tham khảo ${ktvPrice(k)}. Giá có thể thay đổi, gọi ${hl} để xác nhận trước khi đến.` });
+  const feats = (k.features || []).filter(f => !/giá|cọc|giảm|ưu đãi|%/i.test(f)).slice(0, 3);
+  if (faq.length < 3 && feats.length) faq.push({ q: `${k.name} có gì nổi bật?`, a: feats.map(f => f.replace(/[.\s]+$/, '')).join('. ') + '.' });
+  faq.push({ q: `Đặt phòng ở ${k.name} thế nào?`, a: `Gọi ${hl}, nhắn Zalo hoặc Telegram để giữ phòng, hoặc gửi yêu cầu ở mục Đặt phòng trên trang này. Tổng đài gọi lại xác nhận phòng.` });
+  if (faq.length < 3) faq.push({ q: `Có đặt phòng ${k.name} online được không?`, a: 'Có. Chọn ngày, giờ đến, số người, loại phòng (phòng thường, phòng VIP, phòng tiệc lớn), nhập số điện thoại rồi gửi yêu cầu giữ phòng. Tổng đài gọi lại xác nhận.' });
+  return faq;
+}
 function ktvPage(k) {
   const crumbs = [['Trang chủ', ''], ['Karaoke Hà Nội', 'karaoke-ha-noi/'], [k.name, k.path]];
+  const faq = ktvFaq(k);
   const near = KTV.filter(x => x !== k && (x.area === k.area || (k.segment && x.segment === k.segment))).slice(0, 3);
   const maps = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(k.name + ', ' + k.addr + ', ' + k.area + ', Hà Nội');
   const main = mainImg(k), ord = mainFirst(k, main), capK = `${k.name} – karaoke ${k.area}, Hà Nội`;
@@ -1256,7 +1315,7 @@ function ktvPage(k) {
   const kCrops = main && ANH_LON.has(k.path) ? ratioCrops(main.src) : [];
   const ldImages = main ? mainLdImages(k, main, kCrops, capK) : (k.imageSeo || []).map((m, i) => ldImage(k.images[i], m, capK));
   HUB_IMGS.set(k.path, [...kCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(k.imageSeo || [])]);
-  const ld = [breadcrumbLd(crumbs), main ? mainPageLd(k.path, k.name, main, capK, url(k.path) + '#place') : null, { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', '@id': url(k.path) + '#place', name: k.name, url: url(k.path), image: ldImages, address: placeAddr(k.ward, k.area, 'Hà Nội'), ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }];
+  const ld = [breadcrumbLd(crumbs), main ? mainPageLd(k.path, k.name, main, capK, url(k.path) + '#place') : null, { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', '@id': url(k.path) + '#place', name: k.name, url: url(k.path), image: ldImages, address: placeAddr(k.ward, k.area, 'Hà Nội'), ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }, faqLd(faq)];
   const body = `
 <div class="kv-hero kv-dt"><div class="wrap">${crumbsHtml(crumbs)}
   <div class="kv-head"><div class="kv-img big">${ktvPh(kv, 1200, { eager: true, set: 'ktv' })}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a>${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}
@@ -1284,13 +1343,14 @@ ${k.images && k.images.length > 1 ? galleryHtml(kv.images, i => imageSeo(kv, i, 
     <input type="checkbox" name="botcheck" class="gb-hp" tabindex="-1" autocomplete="off">
     <button class="btn btn-gold btn-lg" type="submit">Gửi yêu cầu giữ phòng</button><p class="gb-msg" id="kvMsg" role="status"></p></form>
 </div></section>
+${faq.length ? `<section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về ${esc(k.name)}</h2>${faqHtml(faq)}</div></section>` : ''}
 ${near.length ? `<section class="sec"><div class="wrap"><h2>Karaoke gần đây</h2><div class="kv-grid">${near.map(x => ktvCard(x)).join('')}</div><p style="margin-top:12px"><a href="${href('karaoke-ha-noi/')}">Xem tất cả karaoke Hà Nội →</a></p></div></section>` : ''}
 <script>(function(){var f=document.getElementById('kvForm'),m=document.getElementById('kvMsg'),t=new Date(Date.now()+7*3600e3).toISOString().slice(0,10);f.date.value=t;f.date.min=t;
 f.onsubmit=function(e){e.preventDefault();if(f.botcheck.checked)return;var ph=f.phone.value.replace(/\\D/g,'');if(!/^(0|84)\\d{9}$/.test(ph)){m.textContent='Nhập số điện thoại hợp lệ để tổng đài gọi lại.';m.className='gb-msg bad';return}
 m.textContent='Đang gửi…';m.className='gb-msg';var d=f.date.value.split('-').reverse().join('/');try{window.TCLive&&TCLive.book({kind:'Đặt phòng karaoke',bar:${JSON.stringify(k.name)},date:d,time:f.time.value,guests:f.n.value,table:f.room.value,phone:ph})}catch(e){}
 fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:${JSON.stringify(CFG.web3formsKey || '')},subject:'Đặt phòng karaoke: '+${JSON.stringify(k.name)}+' · '+f.time.value+' '+d+' · '+f.n.value+' người · '+ph,from_name:'TopChill karaoke','Quán':${JSON.stringify(k.name + ' – ' + k.addr + ', ' + k.area)},'Ngày':d,'Giờ':f.time.value,'Số người':f.n.value,'Loại phòng':f.room.value,'SĐT':ph})}).then(function(r){return r.json()}).then(function(j){if(j.success===false)throw 0;m.innerHTML='✅ Đã gửi! Tổng đài sẽ gọi lại xác nhận phòng trong vài phút.';m.className='gb-msg ok';try{window.tcConv&&tcConv('form');gtag('event','generate_lead',{method:'karaoke'})}catch(e){}})
 .catch(function(){m.innerHTML='Chưa gửi được. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để giữ phòng.';m.className='gb-msg bad'})}})();</script>`;
-  LM_SIG.set(k.path, lmSig('ktv', k)); LM_VKEY.set(k.path, 'ktv:' + k.id);
+  LM_SIG.set(k.path, lmSig('ktv', k, faq.length ? { faq } : null)); LM_VKEY.set(k.path, 'ktv:' + k.id); // trang không có hỏi đáp: chữ ký giữ nguyên như cũ
   write(k.path + 'index.html', page({ title: clip(`${k.name} – karaoke ${k.area}, Hà Nội: giá phòng, đặt phòng`, 65), desc: clip(`${k.name} ở ${ktvAddr(k)}, Hà Nội. ${k.segment ? `${k.segment}, ` : ''}${ktvPrice(k)}. Xem giờ mở cửa và đặt phòng karaoke không cần cọc qua TopChill.`, 160), pathRel: k.path, image: kCrops.length ? kCrops[0].src : main ? main.src : undefined, ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#dat-phong', 'Gọi giữ phòng'), promo: false }));
 }
 
@@ -1748,6 +1808,17 @@ function homePage() {
   const citiesWithBars = CITIES.filter(c => BARS.some(b => b.city === c.id));
   // Bài trụ cột theo thành phố (bảng PILLAR): chỉ bài đang lên web và đang index.
   const pillarLinks = Object.entries(PILLAR).map(([id, slug]) => ({ c: cityOf(id), p: postBySlug(slug) })).filter(x => x.c && postIndexed(x.p));
+  /* Hỏi đáp trang chủ (21/12/2026): chỉ dùng sự thật đã in trên trang chủ (số quán, số thành phố, khu vực, loại hình, cách đặt bàn,
+     tổng đài 24/7). Không có chữ nào về cọc, giảm giá. FAQPage chỉ ở trang chủ: các trang app (APP_ROUTES) chép HTML trang chủ nên bỏ JSON-LD này. */
+  const topAreas = AREAS.slice().sort((x, y) => y.bars.length - x.bars.length).slice(0, 3).map(x => x.name);
+  const topLands = Object.values(LAND).sort((x, y) => y.bars.length - x.bars.length).slice(0, 3).map(x => x.name);
+  const homeFaq = [
+    { q: 'TopChill là gì?', a: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam. Bạn xem danh sách bar theo thành phố, ảnh thật, giá tham khảo, giờ mở cửa, rồi đặt bàn qua tổng đài.' },
+    { q: 'TopChill có bao nhiêu quán, ở những thành phố nào?', a: `${BARS.length} bar, club, lounge tại ${citiesWithBars.length} thành phố: ${citiesWithBars.map(c => c.name).join(', ')}.` },
+    { q: 'Đặt bàn bar qua TopChill thế nào?', a: `Chọn quán, rồi gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số điện thoại. Tổng đài TopChill giữ bàn giúp bạn.` },
+    { q: 'Tổng đài TopChill làm việc giờ nào?', a: `Tổng đài giữ bàn 24/7. Gọi ${CFG.hotline} hoặc nhắn Zalo.` },
+    { q: 'Tìm bar theo khu vực hoặc loại hình được không?', a: `Được. Ngoài danh sách theo thành phố, TopChill có trang bar theo khu vực như ${topAreas.join(', ')} và theo loại hình như ${topLands.join(', ')}.` },
+  ];
   const seoBlock = (POSTS.length ? `<section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
     <div class="grid">${POSTS.filter(postIndexed).slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
@@ -1762,8 +1833,14 @@ function homePage() {
     <div class="rail" style="flex-wrap:wrap">${AREAS.slice().sort((x, y) => y.bars.length - x.bars.length).map(x => `<a class="chip" href="${href(x.path)}">Bar ${esc(x.name)} <small>${x.bars.length}</small></a>`).join('')}</div>
     <h3 style="margin:22px 0 10px;font-size:17px">Tìm theo loại hình</h3>
     <div class="rail" style="flex-wrap:wrap">${Object.values(LAND).sort((x, y) => y.bars.length - x.bars.length).slice(0, 24).map(x => `<a class="chip" href="${href(x.path)}">${esc(x.name)} <small>${x.bars.length}</small></a>`).join('')}</div>
+  </div></section>
+  <section class="block"><div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Hỏi đáp</div><h2>Câu hỏi thường gặp</h2></div></div>
+    ${faqHtml(homeFaq)}
   </div></section>`;
   body = body.replace('<!--SEO_HOME-->', seoBlock);
+  // CSS khối hỏi đáp (trang chủ không tải site.css): chép đúng các dòng .faq của src/site.css vào thẻ <style> đầu tiên của app.html.
+  body = body.replace('</style>', '.faq{display:flex;flex-direction:column;gap:10px;max-width:860px}.faq details{border-radius:14px;background:var(--surface);border:1px solid var(--line);padding:0 18px}.faq summary{cursor:pointer;padding:15px 0;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}.faq details[open] summary::after{content:"−"}.faq details>div{padding-bottom:16px;color:var(--muted)}</style>');
   const i = body.indexOf('</style>') + 8;
   const title = 'TopChill – Đặt bàn bar, club, lounge toàn quốc, không cần cọc';
   const desc = `${BARS.length} bar, club, lounge tại 12 thành phố, ảnh thật, giá tham khảo. Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn 24/7, không cần cọc.`;
@@ -1773,6 +1850,7 @@ function homePage() {
     { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + '/#website', name: CFG.siteName, alternateName: 'TopChill.vn', url: SITE + '/', inLanguage: 'vi-VN', publisher: { '@id': SITE + '/#org' } },
     { '@context': 'https://schema.org', ...ORG },
     hubPageLd('', CFG.siteName, HH, 'WebPage'), // tên không lấy title để không thêm chữ khuyến mãi
+    faqLd(homeFaq),
   ];
   const head = headTags({ title, desc, pathRel: '', image: HH.og || '/logo-topchill.jpg', ld })
     .replace(/<link rel="stylesheet" href="[^"]*site\.css[^"]*">\n/, '');
@@ -1798,12 +1876,15 @@ ${CHAT_TAGS()}
   // H1 riêng không còn chữ "không cần cọc" của H1 trang chủ: giữ câu đó thành dòng phụ ngay dưới H1, không bỏ chữ nào về cọc.
   const routeTag = (m, h1) => { const sr = (m.match(/<span class="h-sr">([^<]*)<\/span>/) || [])[1] || ''; return /không cần cọc/i.test(sr) && !/không cần cọc/i.test(h1) ? `<p class="h1-tag">${sr}</p>` : ''; };
   const HOME_PAGE_LD = /<script type="application\/ld\+json">\{"@context":"https:\/\/schema\.org","@type":"WebPage","@id":"[^"]*#webpage"[^<]*<\/script>/;
+  const HOME_FAQ_LD = /\n?<script type="application\/ld\+json">\{"@context":"https:\/\/schema\.org","@type":"FAQPage"[^<]*<\/script>/;
+  if (!HOME_FAQ_LD.test(home)) throw new Error('Không tìm thấy JSON-LD FAQPage trang chủ để bỏ khỏi các trang app');
   for (const [dir, t, d, h1] of APP_ROUTES) {
     if (h1 && !HOME_H1.test(home)) throw new Error('Không tìm thấy H1 trang chủ để thay cho ' + dir);
     // Mỗi trang app có ảnh chính riêng (og:image, WebPage của chính trang đó), không dùng chung ảnh trang chủ.
     const HR = pageImages(dir), rld = hubPageLd(dir, t.split(' – ')[0], HR, 'WebPage');
     if (HH.hero && !HOME_PAGE_LD.test(home)) throw new Error('Không tìm thấy JSON-LD WebPage trang chủ để thay cho ' + dir);
     write(dir + 'index.html', home
+      .replace(HOME_FAQ_LD, '')
       .replace(HOME_PAGE_LD, () => rld ? `<script type="application/ld+json">${JSON.stringify(rld)}</script>` : '')
       .replace(/(<meta property="og:image" content=")[^"]*/, (m, a) => HR.og ? a + esc(url(HR.og)) : m)
       .replace(HOME_H1, m => h1 ? `<h1 class="h1-route">${esc(h1)}</h1>${routeTag(m, h1)}` : m)
@@ -1961,6 +2042,7 @@ for (const c of CITIES) { const r = cityPage(c); pages.push({ path: r.path, noin
 for (const L of Object.values(LAND)) { landingPage(L); pages.push({ path: L.path, priority: '0.8', images: HUB_IMGS.get(L.path) }); }
 for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8', images: HUB_IMGS.get(N.path) }); }
 for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8', images: HUB_IMGS.get(A.path) }); }
+{ const none = [...HUB_POSTS].filter(([, n]) => !n).map(([p]) => p); console.log(`Cẩm nang liên quan: ${HUB_POSTS.size - none.length}/${HUB_POSTS.size} trang hub có bài${none.length ? '. Không có bài phù hợp: ' + none.join(', ') : ''}.`); }
 for (const A of AREA_ALL) if (A.to && !AREAS.includes(A)) areaRedirect(A);
 { const ni = eventsPage(); pages.push({ path: 'su-kien/', priority: '0.7', noindex: ni }); }
 ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
