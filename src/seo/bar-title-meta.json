@@ -52,44 +52,170 @@
     "title": "Sixteen Saloon Móng Cái, Quảng Ninh: giá, menu, đặt bàn giảm 5%",
     "desc": "Sixteen Saloon Móng Cái, cocktail bar ở phường Ka Long, TP Móng Cái, Quảng Ninh. Tham khảo 300k–900k/người. Đặt qua TopChill giảm 5%."
   },
-  "the-astro-ha-noi-whisky-va-cocktail-bar": {
-    "title": "The Astro Hà Nội: whisky & cocktail bar Ba Đình, đặt bàn giảm 5%",
-    "desc": "The Astro, whisky & cocktail bar ở ngõ 36 Đào Tấn, Ba Đình, Hà Nội: quầy bar dài, kệ whisky tròn ánh cam, trần đèn sao. Đặt qua TopChill giảm 5%.",
-    "afterDesc": "Ảnh thực tế cho thấy quầy bar dài với ghế da nâu, trần đèn sao và kệ whisky hình tròn phát sáng màu cam, hợp cho buổi tối thưởng whisky, cocktail theo nhóm nhỏ hoặc hẹn hò."
+  "adm-club-da-nang": {
+    "title": "ADM Club Đà Nẵng: giá, menu, đặt bàn giảm 5%"
+  },
+  "aplus-saigon": {
+    "title": "Aplus Saigon: giá, menu, đặt bàn giảm 5%"
+  },
+  "astrix-saigon": {
+    "title": "Astrix Saigon: giá, menu, đặt bàn giảm 5%"
+  },
+  "banana-mama-rooftop-bar-va-kitchen-saigon": {
+    "title": "Banana Mama Rooftop Bar & Kitchen Saigon: giá, địa chỉ, đặt bàn"
+  },
+  "bodega-saigon": {
+    "title": "Bodega Saigon: giá, menu, đặt bàn giảm 5%"
+  },
+  "carol-lounge-da-nang": {
+    "title": "Carol Lounge Đà Nẵng: giá, menu, đặt bàn giảm 5%"
+  },
+  "cine-saigon": {
+    "title": "CINÉ Saigon: giá, menu, đặt bàn giảm 5%"
+  },
+  "endless-summer-rooftop-bar-va-lounge-da-nang": {
+    "title": "Endless Summer Rooftop Bar & Lounge Đà Nẵng: giá, đặt bàn"
+  },
+  "endless-summer-rooftop-bar-va-lounge-hai-phong": {
+    "title": "Endless Summer Rooftop Bar & Lounge Hải Phòng: giá, đặt bàn"
+  },
+  "esco-beach-bar-lounge-va-restaurant": {
+    "title": "Esco Beach Bar, Lounge & Restaurant Đà Nẵng: giá, đặt bàn"
+  },
+  "funky-bar-halong": {
+    "title": "Funky Bar Halong, Hạ Long: giá, địa chỉ, giờ mở cửa, đặt bàn"
+  },
+  "hair-of-the-dog-club-saigon": {
+    "title": "Hair Of The Dog Club Saigon: giá, menu, đặt bàn giảm 5%"
+  },
+  "hk-club-nha-trang": {
+    "title": "HK Club Nha Trang: giá, menu, đặt bàn giảm 5%"
   },
   "house-of-barbaard-hanoi": {
-    "title": "House of Barbaard Hà Nội (Ba Đình): club, đặt bàn giảm 5%",
-    "desc": "House of Barbaard, club ở tầng 8 Tiến Bộ Plaza, 175 Nguyễn Thái Học, Ba Đình, Hà Nội. Xem ảnh không gian thật. Đặt qua TopChill giảm 5%.",
+    "title": "House of Barbaard Hanoi: giá, menu, đặt bàn giảm 5%",
+    "desc": "House of Barbaard, club ở tầng 8 Tiến Bộ Plaza, Ba Đình, Hà Nội. Xem ảnh không gian thật. Đặt qua TopChill giảm 5%.",
     "afterDesc": "Ảnh thực tế cho thấy quầy bar dưới trần ô gỗ, lối vào kiểu cửa két sắt tròn và khu ngồi ngoài trời nhìn ra phố, không gian sang, hợp tiếp khách hoặc đi nhóm."
   },
+  "hybrid-nha-trang": {
+    "title": "Hybrid Nha Trang: giá, địa chỉ, giờ mở cửa, đặt bàn"
+  },
+  "karma-night-club-da-nang": {
+    "title": "Karma Night Club Đà Nẵng: giá, menu, đặt bàn giảm 5%"
+  },
+  "khu-13-can-tho": {
+    "title": "Khu 13 Cần Thơ: giá, menu, đặt bàn giảm 5%"
+  },
+  "khu-13-sai-gon": {
+    "title": "Khu 13 Sài Gòn: giá, menu, đặt bàn giảm 5%"
+  },
+  "koto-club-da-nang": {
+    "title": "Koto Club Da Nang: giá, menu, đặt bàn giảm 5%"
+  },
+  "le-club-bar-sofitel-legend-metropole": {
+    "title": "Le Club Bar (Sofitel Legend Metropole) Hà Nội: giá, đặt bàn"
+  },
+  "lox-vung-tau": {
+    "title": "LOX Vũng Tàu: giá, menu, đặt bàn giảm 5%"
+  },
+  "malt-saigon-bar": {
+    "title": "Malt Saigon Bar: giá, menu, đặt bàn giảm 5%"
+  },
+  "miss-saigon-restaurant-va-bar": {
+    "title": "Miss Saigon Restaurant & Bar Quận 1: giá, menu, đặt bàn giảm 5%"
+  },
+  "neighborhood-sgn": {
+    "title": "Neighborhood SGN, Sài Gòn: giá, menu, đặt bàn giảm 5%"
+  },
+  "new-ha-long-club": {
+    "title": "New Hạ Long Club: giá, menu, đặt bàn giảm 5%"
+  },
+  "nha-xuong-so-3-coffee-va-beer-bar": {
+    "title": "Nhà Xưởng Số 3 - Coffee & Beer Bar Bình Dương: giá, đặt bàn"
+  },
+  "rooftop-lounge-nha-trang": {
+    "title": "Rooftop Lounge Nha Trang: giá, menu, đặt bàn giảm 5%"
+  },
   "room-mate-saigon": {
-    "title": "Room Mate Saigon Quận 1: cocktail bar, đặt bàn giảm 5%",
-    "desc": "Room Mate Saigon, cocktail bar ở 125 Hai Bà Trưng, Quận 1, Sài Gòn: quầy bar đèn xanh, góc sofa ấm cúng. Đặt qua TopChill giảm 5%.",
+    "title": "Room Mate Saigon: giá, menu, đặt bàn giảm 5%",
+    "desc": "Room Mate Saigon, cocktail bar ở phường Bến Nghé, Quận 1, Sài Gòn: quầy bar đèn xanh, góc sofa ấm cúng. Đặt qua TopChill giảm 5%.",
     "afterDesc": "Ảnh thực tế cho thấy quầy bar dài chiếu đèn xanh, chữ neon Room Mate trên tường, khu sofa cạnh khung cửa sổ lớn và cocktail trái cây nhiều màu."
   },
+  "saigon-saigon-rooftop-bar": {
+    "title": "Saigon Saigon Rooftop Bar: giá, địa chỉ, đặt bàn"
+  },
+  "sailing-club-nha-trang": {
+    "title": "Sailing Club Nha Trang: giá, địa chỉ, đặt bàn"
+  },
+  "sailing-club-phu-quoc": {
+    "title": "Sailing Club Phu Quoc: giá, địa chỉ, giờ mở cửa, đặt bàn"
+  },
+  "secret-lounge-hue": {
+    "title": "Secret Lounge Hue, Huế: giá, địa chỉ, giờ mở cửa, đặt bàn"
+  },
+  "sim-bar-vinpearl-resort-va-spa-phu-quoc": {
+    "title": "Sim Bar (Vinpearl Resort & Spa Phú Quốc): giá, địa chỉ, đặt bàn"
+  },
+  "sky-bar-royal-lotus-ha-long": {
+    "title": "Sky Bar – Royal Lotus Hạ Long: giá, địa chỉ, đặt bàn"
+  },
+  "skylight-nha-trang": {
+    "title": "Skylight Nha Trang: giá, địa chỉ, giờ mở cửa, đặt bàn"
+  },
+  "the-astro-ha-noi-whisky-va-cocktail-bar": {
+    "title": "The Astro - Ha Noi Whisky & Cocktail Bar: giá, đặt bàn giảm 5%",
+    "desc": "The Astro, whisky & cocktail bar ở phường Cống Vị, Ba Đình, Hà Nội: quầy bar dài, kệ whisky tròn ánh cam, trần đèn sao. Đặt qua TopChill giảm 5%.",
+    "afterDesc": "Ảnh thực tế cho thấy quầy bar dài với ghế da nâu, trần đèn sao và kệ whisky hình tròn phát sáng màu cam, hợp cho buổi tối thưởng whisky, cocktail theo nhóm nhỏ hoặc hẹn hò."
+  },
+  "the-cheeky-traveller-english-pub-va-bar": {
+    "title": "The Cheeky Traveller English Pub & Bar Phú Quốc: giá, đặt bàn"
+  },
+  "the-summit-pan-pacific-hanoi": {
+    "title": "The Summit (Pan Pacific Hanoi): giá, địa chỉ, đặt bàn"
+  },
+  "the-top-bar-a-la-carte-da-nang-beach": {
+    "title": "The Top Bar – A La Carte Da Nang Beach: giá, địa chỉ, đặt bàn"
+  },
+  "top-of-hanoi": {
+    "title": "Top of Hanoi: giá, địa chỉ, giờ mở cửa, đặt bàn"
+  },
   "two-schmucks-hanoi": {
-    "title": "Two Schmucks Hà Nội (Xuân Diệu, Tây Hồ): đặt bàn giảm 5%",
-    "desc": "Two Schmucks Hanoi ở 68 Xuân Diệu, Tây Hồ, Hà Nội: quầy bar gỗ, kệ rượu hình vòm, cocktail trang trí đẹp. Đặt qua TopChill giảm 5%.",
+    "title": "Two Schmucks Hanoi: giá, menu, đặt bàn giảm 5%",
+    "desc": "Two Schmucks Hanoi ở phường Tứ Liên, Tây Hồ, Hà Nội: quầy bar gỗ, kệ rượu hình vòm, cocktail trang trí đẹp. Đặt qua TopChill giảm 5%.",
     "afterDesc": "Ảnh thực tế cho thấy không gian ốp gỗ ấm với sofa da nâu, quầy bar dài có các hốc kệ rượu hình vòm và đầu hươu trang trí phát sáng cuối phòng."
   },
+  "united-bar-danang": {
+    "title": "United Bar Danang, Đà Nẵng: giá, địa chỉ, giờ mở cửa, đặt bàn"
+  },
+  "weeknd-hanoi": {
+    "title": "Weeknd Hanoi: giá, menu, đặt bàn giảm 5%"
+  },
+  "weeknd-sgn": {
+    "title": "Weeknd SGN, Sài Gòn: giá, menu, đặt bàn giảm 5%"
+  },
+  "love-drunkery-cocktail-va-more": {
+    "title": "Love Drunkery - Cocktail & More Hạ Long: giá, đặt bàn giảm 5%"
+  },
+  "gemination-eatery-va-bar-sun-world-ba-na-hills": {
+    "title": "Gemination Eatery & Bar Bà Nà Hills Đà Nẵng: giá, đặt bàn giảm 5%"
+  },
   "block": {
-    "title": "Block (BLK) Hà Nội, 46 Mã Mây: club phố cổ, đặt bàn giảm 5%",
-    "desc": "Block (BLK Hanoi), club ở 46 Mã Mây, phố cổ Hoàn Kiếm, Hà Nội: tông đỏ cam, quầy DJ, sofa tím trầm. Đặt qua TopChill giảm 5%.",
+    "title": "Block (BLK) Hà Nội (Hoàn Kiếm): club phố cổ, đặt bàn giảm 5%",
+    "desc": "Block (BLK Hanoi), club ở phường Hàng Buồm, phố cổ Hoàn Kiếm, Hà Nội: tông đỏ cam, quầy DJ, sofa tím trầm. Đặt qua TopChill giảm 5%.",
     "afterDesc": "Ảnh thực tế cho thấy quầy DJ màu đỏ, kệ tường bo cong chiếu đèn, khu sofa tím trầm và góc ghế đỏ, không gian gọn kiểu phố cổ, hợp nhóm bạn."
   },
   "zodiac-mixology-and-wine": {
     "title": "Zodiac Mixology & Wine Hà Nội (Ba Đình): đặt bàn giảm 5%",
-    "desc": "Zodiac – Mixology And Wine ở 13 Đặng Dung, Ba Đình, Hà Nội: quầy cocktail dưới đèn lồng, góc ghế da, rượu vang. Đặt qua TopChill giảm 5%.",
+    "desc": "Zodiac – Mixology And Wine ở phường Quán Thánh, Ba Đình, Hà Nội: quầy cocktail dưới đèn lồng, góc ghế da, rượu vang. Đặt qua TopChill giảm 5%.",
     "afterDesc": "Ảnh thực tế cho thấy quầy bar dưới chùm đèn lồng, chữ neon trên tường, góc ghế da cạnh cửa sổ và các ly cocktail trang trí cầu kỳ."
   },
   "hybra-ultra-lounge": {
-    "title": "Hybra Ultra Lounge Hà Nội (Mã Mây): lounge, đặt bàn giảm 5%",
-    "desc": "Hybra Ultra Lounge ở 32 Mã Mây, Hoàn Kiếm, Hà Nội: quầy bar ánh đỏ, kệ rượu giữa rèm nhung, cocktail. Đặt qua TopChill giảm 5%.",
+    "title": "Hybra Ultra Lounge Hà Nội (Hoàn Kiếm): lounge, đặt bàn giảm 5%",
+    "desc": "Hybra Ultra Lounge ở phố cổ Hoàn Kiếm, Hà Nội: quầy bar ánh đỏ, kệ rượu giữa rèm nhung, cocktail. Đặt qua TopChill giảm 5%.",
     "afterDesc": "Ảnh thực tế cho thấy quầy bar dài trong ánh đèn đỏ, kệ rượu phát sáng giữa hai tấm rèm nhung, góc kệ đèn xanh cạnh cây xanh và cocktail bọt hồng."
   },
   "the-tramp-cocktail-va-wine-bar": {
     "title": "The Tramp Cocktail & Wine Bar Hà Nội: đặt bàn giảm 5%",
-    "desc": "The Tramp, cocktail & wine bar ở 61 Lương Ngọc Quyến, phố cổ Hoàn Kiếm: tường gạch, kệ rượu cao kín chai. Đặt qua TopChill giảm 5%.",
+    "desc": "The Tramp, cocktail & wine bar ở phường Hàng Buồm, phố cổ Hoàn Kiếm: tường gạch, kệ rượu cao kín chai. Đặt qua TopChill giảm 5%.",
     "afterDesc": "Ảnh thực tế cho thấy quầy bar cong với kệ rượu nhiều tầng sáng vàng, tường gạch trần, trần gương phản chiếu và biển neon The Tramp."
   }
 }

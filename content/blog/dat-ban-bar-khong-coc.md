@@ -3,7 +3,7 @@ title: "Đặt bàn bar không cọc: cách gửi yêu cầu qua TopChill"
 description: "Đặt bàn bar không cọc qua TopChill: chọn quán, gửi yêu cầu trong app và nhận xác nhận bàn. Tìm hiểu mức chi, phụ phí và điều kiện đổi hoặc hủy trước khi đến."
 keyword: "đặt bàn bar không cọc"
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-21
 cover: /img/bars/hn/87-the-alchemist-cocktail-bar/the-alchemist-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian The Alchemist Cocktail Bar, Hà Nội, quán đặt bàn bar không cọc qua TopChill"
 tags: [Đặt bàn, Kinh nghiệm]
@@ -12,7 +12,7 @@ author: "Ban biên tập TopChill"
 ---
 **Đặt bàn bar không cọc** qua TopChill giúp bạn gửi yêu cầu giữ chỗ mà không phải chuyển khoản cọc trước buổi đi. Khi đặt bàn qua TopChill, bạn không cần đặt cọc tại toàn bộ quán trên nền tảng. Bạn chọn quán, cung cấp thông tin buổi đi và nhận xác nhận bàn trước khi đến.
 
-**[Chọn bar Hà Nội](https://topchill.vn/bar-ha-noi/) · [Chọn bar Sài Gòn](https://topchill.vn/bar-sai-gon/) · [Chọn bar Đà Nẵng](https://topchill.vn/bar-da-nang/)**
+**[Chọn bar Hà Nội](/bar-ha-noi/) · [Chọn bar Sài Gòn](/bar-sai-gon/) · [Chọn bar Đà Nẵng](/bar-da-nang/)**
 
 Đã chọn được quán? Mở trang quán và bấm **Đặt Bàn Ngay** để vào app, hoặc **[gọi 0838 000 222 để đặt bàn](tel:0838000222)**. Chuẩn bị tên quán, ngày, giờ đến và số khách để TopChill kiểm tra tình trạng bàn.
 
@@ -67,15 +67,16 @@ Nếu nhận được yêu cầu chuyển tiền cọc khi đặt qua TopChill, 
 
 ## Chọn quán theo thành phố
 
-- **[Bar Hà Nội](https://topchill.vn/bar-ha-noi/):** xem danh sách, địa chỉ và loại hình để chọn điểm hẹn cho nhóm.
+- **[Bar Hà Nội](/bar-ha-noi/):** xem danh sách, địa chỉ và loại hình để chọn điểm hẹn cho nhóm.
 
 ![Quầy bar của The Haflington, cocktail bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
-- **[Bar Sài Gòn](https://topchill.vn/bar-sai-gon/):** chọn quán phù hợp với khu vực và trải nghiệm bạn muốn.
+- **[Bar Sài Gòn](/bar-sai-gon/):** chọn quán phù hợp với khu vực và trải nghiệm bạn muốn.
 
 ![Quầy rượu đèn chùm của Stir, cocktail bar ở Quận 1, Sài Gòn](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
-- **[Bar Đà Nẵng](https://topchill.vn/bar-da-nang/):** xem các lựa chọn tại thành phố rồi hỏi tình trạng bàn vào ngày bạn đến.
+- **[Bar Đà Nẵng](/bar-da-nang/):** xem các lựa chọn tại thành phố rồi hỏi tình trạng bàn vào ngày bạn đến.
 
 ![Quầy bar của Tê Cocktail Bar, cocktail bar ở Hải Châu, Đà Nẵng](/img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
+- **[Bar Nha Trang](/bar-nha-trang/):** xem các quán ở Nha Trang rồi hỏi tình trạng bàn trước khi ra phố biển.
 
 Nếu cần chuẩn bị thêm về cách chọn không gian và trao đổi chi phí, xem [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/). Bài hướng dẫn đó dành cho việc chuẩn bị buổi đi; chính sách không cọc được giải thích tại trang bạn đang đọc.
 
