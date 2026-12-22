@@ -36,7 +36,7 @@ Nếu muốn nhạc lớn và sàn nhảy hơn là ngồi bia, hãy xem [club H�
 
 [The Mine Bar](/bar/the-mine-bar/) thuộc khu phố cổ Bãi Cháy, Sun World Halong Park, nằm giữa dãy quán cà phê và bar của phố đi bộ. Quán hoạt động vào buổi tối, tiện cho du khách ghé ngồi nghỉ, uống nước khi dạo phố cổ Bãi Cháy về đêm.
 
-![Bàn rượu có chai champagne trong xô đá phát sáng tại The Mine Bar, pub Hạ Long Bãi Cháy](/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-01-topchill.webp)
+![Bàn rượu có chai vang nổ cạnh xô đá phát sáng tại The Mine Bar, pub Hạ Long Bãi Cháy](/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-01-topchill.webp)
 
 - Hợp: dạo phố cổ rồi ghé ngồi nghỉ
 - Giờ mở cửa: 19:00 – 01:00
@@ -63,7 +63,7 @@ Nếu muốn nhạc lớn và sàn nhảy hơn là ngồi bia, hãy xem [club H�
 
 ### Sixteen Saloon Hạ Long – pub phong cách cao bồi
 
-[Sixteen Saloon Hạ Long](/bar/sixteen-saloon-ha-long/) là pub ở phường Hồng Hải, thành phố Hạ Long, hợp với nhóm bạn muốn uống bia, trò chuyện và nghe nhạc buổi tối. Quầy bar gỗ theo phong cách cao bồi miền Tây, kệ rượu phía sau và ánh đèn vàng tạo không khí khác với các quán neon ở phố cổ. Đây không phải Sixteen Saloon ở Móng Cái, là quán khác ở thành phố khác.
+[Sixteen Saloon Hạ Long](/bar/sixteen-saloon-ha-long/) là pub ở phường Hồng Hải, thành phố Hạ Long, hợp với nhóm bạn muốn uống bia, trò chuyện và nghe nhạc buổi tối. Quầy bar gỗ theo phong cách cao bồi miền Tây, kệ rượu phía sau và ánh đèn vàng tạo không khí khác với các quán neon ở phố cổ. Lưu ý cơ sở này ở phường Hồng Hải (Hạ Long), tách biệt hoàn toàn với Sixteen Saloon tại Móng Cái.
 
 ![Quầy bar gỗ phong cách cao bồi tại Sixteen Saloon Hạ Long, pub Hạ Long với đèn vàng](/img/bars/ql/350-sixteen-saloon/sixteen-saloon-ha-long-pub-ha-long-khong-gian-09-topchill.webp)
 
@@ -92,7 +92,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ bàn gi�
 
 1. **Sau bữa tối:** dạo phố cổ Bãi Cháy, ghé The Mine Bar ngồi nghỉ, quán mở từ 19:00.
 2. **Muốn nhạc sôi động:** chuyển sang Brothers Pub.
-3. **Muốn ngồi lounge yên hơn:** Hot Pub - Cafe & Lounge.
+3. **Muốn ngồi kiểu cà phê kết hợp lounge:** Hot Pub - Cafe & Lounge.
 4. **Ở khách sạn ven biển:** Funky Bar Halong là lựa chọn đi bộ được.
 5. **Đi tiếp:** xem thêm [bar phố cổ Bãi Cháy](/blog/bar-pho-co-bai-chay/) hoặc bài [club Hạ Long](/blog/club-ha-long/) nếu muốn quẩy khuya.
 

@@ -40,7 +40,7 @@ Nếu bạn thích góc nhìn từ trên cao hơn là nhạc lớn, hãy xem th�
 
 [CoCo Dining](/bar/coco-dining/) thuộc khu ẩm thực CoCo Saigon ở phường Võ Thị Sáu, gồm phòng ăn với quầy bếp mở, biệt thự tiệc riêng và một quầy whisky riêng. Bếp trưởng theo đuổi ẩm thực Việt đương đại với kỹ thuật hiện đại và lên men. Quầy whisky phù hợp khi bạn muốn nhâm nhi trước hoặc sau bữa tối trong không gian riêng tư.
 
-![Quầy bar ngoài trời đèn vàng, mặt quầy in tên các dòng whisky tại CoCo Dining, Quận 3 Sài Gòn](/img/bars/sg/188-coco-dining/coco-dining-whisky-bar-sai-gon-khong-gian-05-topchill.webp)
+![Quầy bar sàn gỗ đèn vàng, mặt quầy in tên các dòng whisky tại CoCo Dining, Quận 3 Sài Gòn](/img/bars/sg/188-coco-dining/coco-dining-whisky-bar-sai-gon-khong-gian-05-topchill.webp)
 
 - Loại hình: whisky bar
 - Hợp: cặp đôi, nhóm nhỏ thích không gian riêng tư
@@ -62,7 +62,7 @@ Tìm thêm quán chơi nhạc lớn tại [club Sài Gòn](/club-sai-gon/).
 
 ### Pocpoc Garden – club ngoài trời dưới tán cây
 
-[Pocpoc Garden](/bar/pocpoc-garden/) là club ở Phường 6, Quận 3, hợp với nhóm bạn muốn trải nghiệm âm nhạc và không khí sôi động, kèm dịch vụ đặt bàn đi chơi tối. Khu bàn ngoài trời nằm dưới tán cây, có đèn tím và dây đèn trang trí. Bạn nên gọi tổng đài trước để biết lịch nhạc và giờ mở cửa.
+[Pocpoc Garden](/bar/pocpoc-garden/) là club ở Phường 6, Quận 3, hợp với nhóm bạn thích nghe nhạc ngoài trời thay vì chui vào phòng kín. Khu bàn nằm dưới tán cây, ánh đèn tím chiếu lên giàn khung treo chùm bóng bạc. Bạn nên gọi tổng đài trước để biết lịch nhạc và giờ mở cửa.
 
 ![Khu bàn ngoài trời dưới tán cây, đèn tím tại Pocpoc Garden, club Quận 3 Sài Gòn](/img/bars/sg/331-pocpoc-garden/pocpoc-garden-club-sai-gon-khong-gian-10-topchill.webp)
 
