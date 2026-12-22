@@ -1198,56 +1198,11 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .mq-acts i{font-size:20px}
   .bn-cta a{min-height:44px;font-size:16px}
 }
-.hero2.hx{background:#0d0b0c;color:#f7f1ea}
-:root[data-theme="brown"] .hero2.hx{background:var(--bg)}
-.hx-in{position:relative;padding-block:72px 40px}
-/* Sóng nhạc như trên logo: chỉ chạy transform nên nhẹ máy; bật nhạc thì nhảy theo nhịp */
-.hx-eq{display:flex;align-items:flex-end;gap:8px;position:absolute;left:830px;right:24px;bottom:40px;height:360px}
-@media (min-width:721px) and (max-width:1160px){.hx-eq{display:none}}
-.hx-eq i{flex:1 1 0;height:var(--h);border-radius:3px 3px 0 0;background:#f0367f;transform-origin:50% 100%;animation:hxEq var(--d) var(--w) ease-in-out infinite alternate}
-.hx-eq i:nth-child(3n+2){background:#ff8a4c}.hx-eq i:nth-child(5n+4){background:#ffcf6b}
-html.music-on .hx-eq i{animation-duration:var(--tc-beat,.47s)}
-@keyframes hxEq{from{transform:scaleY(.28)}to{transform:scaleY(1)}}
-.hero2.hx h1{display:block;margin:0;font-family:var(--font-display);font-weight:700;text-transform:uppercase;letter-spacing:0;font-size:clamp(46px,7.4vw,104px);line-height:1.24;max-width:10ch;color:#f7f1ea}
-.hero2.hx h1 span{color:inherit;text-shadow:none}
-.hx h1 .h-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.hero2.hx h1.h1-route{font-size:clamp(32px,4.4vw,60px);max-width:22ch}
-.hx .h1-tag{margin:6px 0 0;color:#ffcf6b;font-weight:600}
-.hx-sub{margin:12px 0 0;font-size:18px;line-height:1.5;max-width:44ch;color:#efe5dd}
-.hero2.hx .search{margin-top:24px;background:rgba(13,11,12,.86);border:1px solid rgba(255,240,230,.16);border-radius:14px;box-shadow:none;color:#f7f1ea}
-.hx .kv-switch{margin:18px 0 0;max-width:420px}
-.hx-why{list-style:none;margin:22px 0 0;padding:0;display:flex;max-width:560px}
-.hx-why li{flex:1 1 0;padding:0 14px;border-left:1px solid rgba(255,240,230,.22)}.hx-why li:first-child{padding-left:0;border:0}
-.hx-why b{display:block;font-family:var(--font-display);font-size:30px;line-height:1.2;color:#ffcf6b}
-.hx-why span{font-size:13px;color:#d8ccc6;line-height:1.3;display:block}
-.hx-city{padding:22px 0 26px;background:var(--bg)}
-.hx-ch{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
-.hx-ch h2{font-size:22px;text-transform:uppercase}
-.near-btn{margin:0;border-radius:8px;background:none;border-color:var(--line2);color:var(--fg);font-weight:600;font-size:13.5px}
-.mq-cities{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;min-height:0}
-.mq-cities button{position:relative;overflow:hidden;min-height:0;aspect-ratio:4/3;border-radius:10px;border:0;background:var(--surface2);backdrop-filter:none;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:0;padding:10px;text-align:left;color:#fff}
-.mq-cities img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.mq-cities button:hover img{transform:scale(1.05)}
-.mq-cities button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,rgba(13,11,12,.85))}
-.mq-cities b,.mq-cities small{position:relative;z-index:1}
-.mq-cities button b{font-family:var(--font-display);font-size:19px;line-height:1.25}
-.mq-cities button small{font-size:12px;color:#e2d8d0}
 @media (max-width:720px){
-  .hx-in{padding-block:14px 18px}
-  .hx-eq{position:static;width:calc(100% - 58px);height:74px;gap:4px;margin-bottom:14px}
-  .hx-eq i{border-radius:2px 2px 0 0}
-  .bnav{background:#0d0b0c!important}
-  .bnav>a:not(.on){color:#b5a9a4}
-  /* Đầu trang chủ: nút nhạc nằm cạnh sóng nhạc, nút chat chỉ hiện khi cuộn, không che nút chính */
-  html.on-hero .tcm{top:calc(var(--hdr-h) + 40px + env(safe-area-inset-top,0px));bottom:auto!important;left:auto;right:16px}
+  .bnav{background:#170a1c!important}
+  /* Đầu trang chủ: nút nhạc nằm ngang hàng bảng OPEN, nút chat hiện khi cuộn, không che nút và ô thành phố */
+  html.on-hero .tcm{top:calc(var(--hdr-h) + 14px + env(safe-area-inset-top,0px));bottom:auto!important;left:auto;right:16px}
   html.on-hero .tcw:not(.open),html.on-hero .tcc-fab{visibility:hidden}
-  .hero2.hx h1{font-size:clamp(40px,12.6vw,54px)}
-  .hx-sub{font-size:15px;max-width:34ch;margin-top:8px}
-  .hx .search{display:none!important}
-  .hx-why{margin-top:18px}.hx-why b{font-size:25px}.hx-why span{font-size:12px}.hx-why li{padding:0 10px}
-  .hx-city{padding:6px 0 22px}
-  .mq-cities{grid-template-columns:repeat(3,1fr);gap:8px}
-  .mq-cities button{aspect-ratio:1/.86;padding:8px 9px}.mq-cities button b{font-size:17px}
 }
 /*TC_LOOK*/
 </style>
@@ -1259,7 +1214,7 @@ html.music-on .hx-eq i{animation-duration:var(--tc-beat,.47s)}
     <a href="/kham-pha/" data-v="bars">Khám phá bar</a>
     <a href="/thanh-vien/" data-v="member">Thành viên</a>
     <a href="/hoi-nhom/" data-v="community">Hội nhóm</a>
-    <a href="/karaoke-ha-noi/"><i class="ic ic-mic" aria-hidden="true"></i> Karaoke</a>
+    <a href="/karaoke-ha-noi/">🎤 Karaoke</a>
     <a href="/chu-bar/" data-v="partner">Chủ bar</a>
     <a href="/blog/">Cẩm nang</a>
   </nav>
@@ -1276,25 +1231,49 @@ html.music-on .hx-eq i{animation-duration:var(--tc-beat,.47s)}
 
 <!-- ============ HOME ============ -->
 <main id="v-home" class="view home">
-  <section class="hero2 hx">
-    <div class="wrap hx-in">
-      <div class="hx-eq" aria-hidden="true"><i style="--h:34%;--d:0.9s;--w:-0.0s"></i><i style="--h:58%;--d:1.3s;--w:-0.2s"></i><i style="--h:42%;--d:1.7s;--w:-0.4s"></i><i style="--h:76%;--d:1.0s;--w:-0.6s"></i><i style="--h:52%;--d:1.4s;--w:-0.8s"></i><i style="--h:92%;--d:1.8s;--w:-1.0s"></i><i style="--h:66%;--d:1.1s;--w:-1.2s"></i><i style="--h:48%;--d:1.5s;--w:-1.4s"></i><i style="--h:84%;--d:1.9s;--w:-1.6s"></i><i style="--h:60%;--d:1.2s;--w:-0.1s"></i><i style="--h:100%;--d:1.6s;--w:-0.3s"></i><i style="--h:72%;--d:0.9s;--w:-0.5s"></i><i style="--h:44%;--d:1.3s;--w:-0.7s"></i><i style="--h:88%;--d:1.7s;--w:-0.9s"></i><i style="--h:56%;--d:1.0s;--w:-1.1s"></i><i style="--h:70%;--d:1.4s;--w:-1.3s"></i><i style="--h:38%;--d:1.8s;--w:-1.5s"></i><i style="--h:80%;--d:1.1s;--w:-0.0s"></i><i style="--h:62%;--d:1.5s;--w:-0.2s"></i><i style="--h:94%;--d:1.9s;--w:-0.4s"></i><i style="--h:50%;--d:1.2s;--w:-0.6s"></i><i style="--h:74%;--d:1.6s;--w:-0.8s"></i><i style="--h:40%;--d:0.9s;--w:-1.0s"></i><i style="--h:64%;--d:1.3s;--w:-1.2s"></i><i style="--h:86%;--d:1.7s;--w:-1.4s"></i><i style="--h:46%;--d:1.0s;--w:-1.6s"></i><i style="--h:68%;--d:1.4s;--w:-0.1s"></i><i style="--h:54%;--d:1.8s;--w:-0.3s"></i><i style="--h:36%;--d:1.1s;--w:-0.5s"></i><i style="--h:78%;--d:1.5s;--w:-0.7s"></i></div>
-      <h1><span class="h-a">Tối nay, quẩy ở đâu?</span><span class="h-sr">Đặt bàn bar không cần cọc</span></h1>
-      <p class="hx-sub"><span id="barCount">Hàng trăm</span> bar, lounge, club ở 12 thành phố. Gọi một cuộc, tổng đài giữ bàn giúp bạn.</p>
-      <form class="search" id="searchForm">
-        <div class="field"><label for="sCity">Thành phố</label><select id="sCity"></select></div>
-        <div class="field"><label for="sDate">Ngày</label><input type="date" id="sDate"></div>
-        <div class="field"><label for="sGuests">Số người</label><select id="sGuests"><option>2 người</option><option selected>4 người</option><option>6 người</option><option>8 người</option><option>10+ người</option></select></div>
-        <button class="btn btn-gold" type="submit">Đặt Bàn Ngay</button>
-      </form>
-      <div class="kv-switch home"><a class="on" href="/kham-pha/"><i class="ic ic-glass" aria-hidden="true"></i> Đi Bar</a><a href="/karaoke-ha-noi/"><i class="ic ic-mic" aria-hidden="true"></i> Hát Karaoke</a></div>
-      <ul class="hx-why"><li><b>−__PROMO_MAX__%</b><span>giảm bill tối đa</span></li><li><b>0đ</b><span>tiền cọc</span></li><li><b>24/7</b><span>có người trực</span></li></ul>
+  <section class="hero2 neon">
+    <div class="nw-wall" aria-hidden="true"></div>
+    <div class="nw-fx" aria-hidden="true">
+      <div class="nw-dots"></div>
+      <i class="laser l1"></i><i class="laser l2"></i><i class="laser l3"></i><i class="laser l4"></i>
+      <div class="disco"><span class="string"></span><span class="ball"></span></div>
     </div>
+    <div class="wrap hero2-in nw-grid">
+      <div class="nw-main">
+        <div class="nw-sign" aria-hidden="true">Top<span class="fl">C</span>hill</div>
+        <h1><span class="h-a">Tối nay, quẩy ở đâu?</span><span class="h-sr">Đặt bàn bar không cần cọc</span></h1>
+        <p class="nw-sub"><span id="barCount">Hàng trăm</span> bar, lounge, club ở 12 thành phố. Đặt bàn trong 30 giây, tổng đài giữ bàn giúp bạn.</p>
+        <form class="search" id="searchForm">
+          <div class="field"><label for="sCity">Thành phố</label><select id="sCity"></select></div>
+          <div class="field"><label for="sDate">Ngày</label><input type="date" id="sDate"></div>
+          <div class="field"><label for="sGuests">Số người</label><select id="sGuests"><option>2 người</option><option selected>4 người</option><option>6 người</option><option>8 người</option><option>10+ người</option></select></div>
+          <button class="btn btn-gold" type="submit">Đặt Bàn Ngay</button>
+        </form>
+        <div class="kv-switch home"><a class="on" href="/kham-pha/">🍸 Đi Bar</a><a href="/karaoke-ha-noi/">🎤 Hát Karaoke</a></div>
+        <button type="button" class="near-btn" id="nearBtn">📍 Bar gần tôi</button>
+        <div class="m-quick">
+          <div class="mq-label">Chạm vào thành phố để xem bar</div>
+          <div class="mq-cities" id="mqCities"></div>
+          <a class="mq-call" href="tel:__TEL__"><i class="ic ic-call" aria-hidden="true"></i> Gọi giữ ưu đãi <b>__HOTLINE__</b></a>
+          <div class="mq-why"><span>✓ Giảm đến __PROMO_MAX__% bill</span><span>✓ 0đ tiền cọc</span><span>✓ Giữ bàn đẹp</span><span>✓ Hỗ trợ 24/7</span></div>
+          <div class="mq-acts">
+            <button type="button" data-jump="rankSec"><i>🔥</i>Top bar</button>
+            <a href="/karaoke-ha-noi/"><i>🎤</i>Karaoke</a>
+            <button type="button" data-jump="perksSec"><i>🎁</i>Ưu đãi</button>
+            <button type="button" data-chat="1"><i>💬</i>Chat tổng đài</button>
+          </div>
+        </div>
+        <div class="nw-perks"><span>Giảm đến __PROMO_MAX__% bill</span><span>Hỗ trợ 24/7</span><span>0đ tiền cọc</span><span>Huỷ miễn phí trước 18:00</span></div>
+      </div>
+      <div class="nw-side" aria-hidden="true">
+        <div class="nw-open">OPEN</div>
+        <div class="nw-hours">18:00 – 04:00</div>
+        <svg class="nw-glass" viewBox="0 0 120 150"><path class="g1" d="M14 22 H106 L60 78 Z M60 78 V128 M34 132 H86"/><path class="g2" d="M30 40 H90"/><circle class="g3" cx="78" cy="34" r="7"/><path class="g4" d="M78 34 L96 8"/></svg>
+      </div>
+    </div>
+    <div class="nw-crowd" aria-hidden="true"><svg id="crowd" viewBox="0 0 1600 150" preserveAspectRatio="xMidYMax slice"></svg></div>
+    <div class="nw-ticker" aria-label="Hoạt động mới"><div class="nw-track" id="ticker"></div></div>
   </section>
-  <section class="hx-city"><div class="wrap">
-    <div class="hx-ch"><h2>Bạn đang ở đâu?</h2><button type="button" class="near-btn" id="nearBtn"><i class="ic ic-pin" aria-hidden="true"></i> Bar gần tôi</button></div>
-    <div class="mq-cities" id="mqCities"><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button></div>
-  </div></section>
 
   <section class="flash" id="flashSec" aria-label="Flash sale đặt bàn"><div class="wrap">
     <div class="fs-head"><span class="fs-bolt" aria-hidden="true">⚡</span><div class="fs-ttl"><h2>FLASH SALE TỐI NAY</h2><p>Giảm đến <b>__PROMO_MAX__% bill</b> · đặt __PROMO_ADV__ hoặc giờ vàng __PROMO_GOLDEN__</p></div>
@@ -1305,7 +1284,7 @@ html.music-on .hx-eq i{animation-duration:var(--tc-beat,.47s)}
   </div></section>
 
   <section class="kvs" id="kvStrip" hidden><div class="wrap">
-    <div class="kvs-head"><div><span class="kvs-eb"><i class="ic ic-mic" aria-hidden="true"></i> Phòng VIP đến quán bình dân</span><h2>Karaoke Hà Nội</h2></div><a class="kvs-all" href="/karaoke-ha-noi/">Xem tất cả →</a></div>
+    <div class="kvs-head"><div><span class="kvs-eb">🎤 Mới · Hệ sinh thái TopChill</span><h2>Karaoke Hà Nội</h2></div><a class="kvs-all" href="/karaoke-ha-noi/">Xem tất cả →</a></div>
     <div class="kvs-row" id="kvRow"></div>
   </div></section>
 
@@ -1498,7 +1477,7 @@ html.music-on .hx-eq i{animation-duration:var(--tc-beat,.47s)}
 </div></footer>
 
 <nav class="bnav" id="bnav">
-  <div class="bn-why">Gọi giữ bàn: <b>giảm đến __PROMO_MAX__% bill</b>, không cần cọc</div><div class="bn-cta"><a class="bn-call" href="tel:0838000222" aria-label="Gọi tổng đài TopChill 0838 000 222"><i class="ic ic-call" aria-hidden="true"></i> Gọi</a><a class="bn-zalo" href="https://zalo.me/0838000222" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài TopChill"><i class="ic ic-chat" aria-hidden="true"></i> Zalo</a><a class="bn-tele" href="https://t.me/+84838000222" target="_blank" rel="noopener" aria-label="Nhắn Telegram tổng đài TopChill"><i class="ic ic-tele" aria-hidden="true"></i> Tele</a></div>
+  <div class="bn-why">Gọi tổng đài: giảm đến __PROMO_MAX__% bill · 0đ cọc · hỗ trợ 24/7</div><div class="bn-cta"><a class="bn-call" href="tel:0838000222" aria-label="Gọi tổng đài TopChill 0838 000 222"><i class="ic ic-call" aria-hidden="true"></i> Gọi</a><a class="bn-zalo" href="https://zalo.me/0838000222" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài TopChill"><i class="ic ic-chat" aria-hidden="true"></i> Zalo</a><a class="bn-tele" href="https://t.me/+84838000222" target="_blank" rel="noopener" aria-label="Nhắn Telegram tổng đài TopChill"><i class="ic ic-tele" aria-hidden="true"></i> Tele</a></div>
   <a href="/" data-v="home"><i class="ic ic-home"></i>Trang chủ</a>
   <a href="/kham-pha/" data-v="bars"><i class="ic ic-find"></i>Khám phá</a>
   <a href="/karaoke-ha-noi/" class="bn-kv"><i class="ic ic-mic"></i>Karaoke</a>
@@ -1557,7 +1536,6 @@ const CITIES=[
 const cityName=id=>CITIES.find(c=>c.id===id)?.name||'';
 
 const KTV=[];
-const CITY_TILE={};
 const BARS=[
  {id:1,name:'Mộc Sky Bar',city:'hn',area:'Tây Hồ',type:'Rooftop',rating:4.8,reviews:1240,price:[350,700],deal:20,bonus:'Tặng 1 chai Chivas 18 cho bàn VIP từ 5 triệu',boost:'top',hue:42,music:'Deep house · R&B',dress:'Smart casual',hours:'18:00 – 02:00',addr:'Tầng 26, phố Trích Sài',desc:'View toàn cảnh Hồ Tây 360°, DJ quốc tế cuối tuần. Bar rooftop được đặt nhiều nhất Hà Nội 3 tháng liên tiếp.',gpct:15},
  {id:2,name:'Ngõ Nhỏ Cocktail',city:'hn',area:'Hoàn Kiếm',type:'Cocktail bar',rating:4.7,reviews:860,price:[180,350],deal:15,bonus:'Free 2 cocktail signature cho nhóm từ 4 người',boost:'hot',hue:300,music:'Jazz-hop · Soul',dress:'Tự do',hours:'17:00 – 01:00',addr:'Ngõ Hàng Bạc',desc:'Bar giấu mình trong ngõ phố cổ, 12 ghế quầy, bartender từng thi World Class. Hợp hẹn hò và nhóm nhỏ.',gpct:10},
@@ -1679,7 +1657,7 @@ function locate(btn){
   },()=>{if(btn)btn.removeAttribute('aria-busy');toast('Chưa lấy được vị trí. Bạn chọn thành phố ở ô tìm kiếm nhé.',4000)},{enableHighAccuracy:false,timeout:15000,maximumAge:30*60000});
 }
 {const nb=document.getElementById('nearBtn');if(nb)nb.addEventListener('click',()=>locate(nb))}
-const hereNote=b=>isHere(b)?'<div class="here-note"><i class="ic ic-pin" aria-hidden="true"></i> Bar tại khu vực bạn</div>':'';
+const hereNote=b=>isHere(b)?'<div class="here-note">📍 Bar tại khu vực bạn</div>':'';
 
 
 /* ---------- FLASH SALE: top 5 mỗi khu vực + đếm ngược giờ vàng thật ---------- */
@@ -1688,7 +1666,7 @@ function renderFlash(){
   const row=document.getElementById('fsRow');if(!row)return;
   const have=CITIES.filter(c=>BARS.some(b=>b.city===c.id));
   const cur=FS||HERE||'hn';
-  let tabs=have.map(c=>[c.id,c.name]);if(HERE)tabs=[[HERE,cityName(HERE)]].concat(tabs.filter(t=>t[0]!==HERE));
+  let tabs=have.map(c=>[c.id,c.name]);if(HERE)tabs=[[HERE,'📍 '+cityName(HERE)]].concat(tabs.filter(t=>t[0]!==HERE));
   const tb=document.getElementById('fsTabs');
   tb.innerHTML=tabs.map(([id,n])=>`<button type="button" class="${id===cur?'on':''}" data-fs="${id}">${n}</button>`).join('');
   tb.onclick=e=>{const b=e.target.closest('[data-fs]');if(b){FS=b.dataset.fs;renderFlash()}};
@@ -1697,9 +1675,9 @@ function renderFlash(){
   row.innerHTML=list.map((b,i)=>{
     const ph=barImg(b,600);
     const off=isP(b)&&b.deal?`<small>GIẢM</small>${b.deal+(b.gpct||0)}%`:`<small>GIẢM ĐẾN</small>__PROMO_MAX__%`;
-    return `<article class="fs-card"><a class="fs-ph" href="/bar/${slugOf(b)}/">${ph}<span class="fs-no">#${i+1}</span><span class="fs-off">${off}</span><span class="fs-gv">Giờ vàng __PROMO_GOLDEN__</span></a>
-      <div class="fs-b"><h3><a href="/bar/${slugOf(b)}/">${escH(b.name)}</a></h3><div class="fs-ad"><i class="ic ic-pin" aria-hidden="true"></i> ${escH(addrTxt(b))}</div>
-      <a class="fs-call" href="tel:${CONTACT.tel}"><i class="ic ic-call" aria-hidden="true"></i> Gọi giữ ưu đãi</a><button type="button" class="fs-bk" data-book="${b.id}">hoặc đặt bàn online</button></div></article>`}).join('');
+    return `<article class="fs-card"><a class="fs-ph" href="/bar/${slugOf(b)}/">${ph}<span class="fs-no">#${i+1}</span><span class="fs-off">${off}</span><span class="fs-gv">⚡ Giờ vàng __PROMO_GOLDEN__</span></a>
+      <div class="fs-b"><h3><a href="/bar/${slugOf(b)}/">${escH(b.name)}</a></h3><div class="fs-ad">📍 ${escH(addrTxt(b))}</div>
+      <a class="fs-call" href="tel:${CONTACT.tel}"><i class="ic ic-call" aria-hidden="true"></i> GỌI GIỮ ƯU ĐÃI</a><button type="button" class="fs-bk" data-book="${b.id}">hoặc đặt bàn online</button></div></article>`}).join('');
 }
 function fsTick(){const g='__PROMO_GOLDEN__'.match(/(\d{1,2}):\d{2}\D+(\d{1,2}):\d{2}/)||[0,19,21];const a=+g[1]*3600,z=+g[2]*3600;const d=Math.floor((Date.now()/1000+25200)%86400);let s,l,live=false;
   /* giờ Việt Nam (UTC+7), không phụ thuộc múi giờ máy khách */
@@ -1711,13 +1689,13 @@ fsTick();setInterval(fsTick,1000);
 
 /* ---------- KARAOKE: dải quán trên trang chủ ---------- */
 function renderKtv(){const box=document.getElementById('kvRow');if(!box||!KTV.length)return;document.getElementById('kvStrip').hidden=false;
-  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}" alt="${escH(k.n)}" loading="lazy">`:'<b><i class="ic ic-mic"></i></b>'}${k.g?`<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i>`:''}</span><span class="kvs-b"><b>${escH(k.n)}</b><small><i class="ic ic-pin" aria-hidden="true"></i> ${k.ad?escH(k.ad)+", ":""}${escH(k.a)}</small><small><i class="ic ic-cash" aria-hidden="true"></i> ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b><i class="ic ic-mic"></i></b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
+  box.innerHTML=KTV.slice(0,6).map(k=>`<a class="kvs-card" href="/karaoke/${k.s}/"><span class="kvs-ph">${k.i?`<img src="${escH(k.i)}" alt="${escH(k.n)}" loading="lazy">`:'<b>🎤</b>'}${k.g?`<i>${k.g==='Đối tác'?'⭐ TOP':escH(k.g)}</i>`:''}</span><span class="kvs-b"><b>${escH(k.n)}</b><small>📍 ${k.ad?escH(k.ad)+", ":""}${escH(k.a)}</small><small>💰 ${k.p.length===2?k.p[0]+'k–'+k.p[1]+'k/giờ':'Gọi để lấy bàn ngay'}</small></span></a>`).join('')+`<a class="kvs-card more" href="/karaoke-ha-noi/"><b>🎤</b><span>Xem ${KTV.length>=8?'thêm':'tất cả'} quán karaoke →</span></a>`}
 /* ---------- TRANG CHỦ: XẾP HẠNG, QUYỀN LỢI, THÀNH PHỐ ---------- */
 let RK=null;
 function renderRank(){
   const rk=RK===null?(HERE||''):RK;
   let tabs=[['','Toàn quốc'],['hn','Hà Nội'],['sg','Sài Gòn'],['dn','Đà Nẵng']];
-  if(HERE)tabs=[[HERE,cityName(HERE)]].concat(tabs.filter(t=>t[0]!==HERE));
+  if(HERE)tabs=[[HERE,'📍 '+cityName(HERE)]].concat(tabs.filter(t=>t[0]!==HERE));
   const tb=document.getElementById('rankTabs');
   tb.innerHTML=tabs.map(([id,n])=>`<button class="chip ${rk===id?'on':''}" data-rk="${id}">${n}</button>`).join('')+'<a class="chip" href="/kham-pha/">Tỉnh khác →</a>';
   tb.onclick=e=>{const b=e.target.closest('[data-rk]');if(b){RK=b.dataset.rk;renderRank()}};
@@ -1732,11 +1710,11 @@ function renderRank(){
         <h3>${f.name}</h3>
         ${addrHTML(f)}
         <div class="rk-rate">${tcB(f)}<span class="muted">${f.tc?' · ':''}${escH(f.music||f.type)}</span></div>
-        <div class="rk-perks">${isP(f)?`<span class="pk gold">Giảm ${f.deal}% bill</span>${f.gpct?`<span class="pk neon">Giờ vàng ${f.gLabel} -${f.gpct}%</span>`:''}${f.bonus?`<span class="pk">🎁 ${escH(f.bonus)}</span>`:''}`:'<span class="pk gold"><i class="ic ic-call" aria-hidden="true"></i> Gọi nhận ưu đãi đến __PROMO_MAX__%</span>'}</div>
+        <div class="rk-perks">${isP(f)?`<span class="pk gold">Giảm ${f.deal}% bill</span>${f.gpct?`<span class="pk neon">⚡ Giờ vàng ${f.gLabel} -${f.gpct}%</span>`:''}${f.bonus?`<span class="pk">🎁 ${escH(f.bonus)}</span>`:''}`:'<span class="pk gold"><i class="ic ic-call" aria-hidden="true"></i> Gọi nhận ưu đãi đến __PROMO_MAX__%</span>'}</div>
         <div class="rk-cta"><span class="price num">${f.priceKnown===false?'Giá: liên hệ':`Từ <b>${f.price[0]}k</b> / người`}</span><button class="btn btn-gold" data-book="${f.id}">Đặt Bàn Ngay</button></div>
       </div>
     </article>
-    <ol class="rk-list">${rest.map((b,i)=>`<li class="rk-row" data-id="${b.id}" tabindex="0" role="button" aria-label="${b.name}"><span class="rk-n">${i+2}</span><div class="rk-th">${barImg(b,300)}</div><div class="rk-info">${isHere(b)?'<span class="here-mini"><i class="ic ic-pin" aria-hidden="true"></i> Khu vực bạn</span>':''}<b>${b.name}</b><span class="rk-addr"><i class="ic ic-pin" aria-hidden="true"></i> ${escH(addrTxt(b))}</span><span class="meta"><span>${cityName(b.city)}</span><span>${b.type}</span></span><span class="rk-mini">${b.tc?tcB(b)+' · ':''}${isP(b)?`<span class="d">-${b.deal}%</span>${b.gpct?` · <span class="g">⚡ -${b.gpct}%</span>`:''}`:'Đặt qua tổng đài'}</span></div><button class="btn btn-gold btn-sm" data-book="${b.id}">Đặt Bàn Ngay</button></li>`).join('')}</ol>`;
+    <ol class="rk-list">${rest.map((b,i)=>`<li class="rk-row" data-id="${b.id}" tabindex="0" role="button" aria-label="${b.name}"><span class="rk-n">${i+2}</span><div class="rk-th">${barImg(b,300)}</div><div class="rk-info">${isHere(b)?'<span class="here-mini">📍 Khu vực bạn</span>':''}<b>${b.name}</b><span class="rk-addr">📍 ${escH(addrTxt(b))}</span><span class="meta"><span>${cityName(b.city)}</span><span>${b.type}</span></span><span class="rk-mini">${b.tc?tcB(b)+' · ':''}${isP(b)?`<span class="d">-${b.deal}%</span>${b.gpct?` · <span class="g">⚡ -${b.gpct}%</span>`:''}`:'Đặt qua tổng đài'}</span></div><button class="btn btn-gold btn-sm" data-book="${b.id}">Đặt Bàn Ngay</button></li>`).join('')}</ol>`;
 }
 function renderPerks(){
   const P=[
@@ -1817,6 +1795,12 @@ function buildCrowd(){
     x+=w-6+((i*29)%14);i++}
   svg.innerHTML=h;
 }
+const TICKER=[];
+function buildTicker(){
+  const el=document.getElementById('ticker');if(!el)return;
+  const items=TICKER;if(!items.length)return;
+  const row=items.map(t=>'<span>'+escH(t)+'</span>').join('');el.innerHTML=row+row;
+}
 function initHome(){
   const sc=document.getElementById('sCity');sc.innerHTML=CITIES.map(c=>`<option value="${c.id}">${c.name}</option>`).join('');
   document.getElementById('regCity').innerHTML=sc.innerHTML;
@@ -1824,9 +1808,11 @@ function initHome(){
   document.getElementById('searchForm').onsubmit=e=>{e.preventDefault();setCity(sc.value)};
   renderRank();renderFlash();renderKtv();renderPerks();renderCityTiles();
   const mq=document.getElementById('mqCities');
-  mq.innerHTML=['hn','sg','dn','nt','pq','vt'].map(id=>{const c=CITIES.find(x=>x.id===id);const im=CITY_TILE[id];return `<button type="button" data-c="${id}">${im?`<img src="${im}" alt="" width="400" height="267" loading="lazy" decoding="async">`:''}<b>${c.name}</b><small>${c.n} bar</small></button>`}).join('');
+  mq.innerHTML=['hn','sg','dn','nt','pq','vt'].map(id=>{const c=CITIES.find(x=>x.id===id);return `<button type="button" data-c="${id}"><b>${c.name}</b><small>${c.n} bar</small></button>`}).join('');
   mq.onclick=e=>{const b=e.target.closest('button');if(b)setCity(b.dataset.c)};
+  document.querySelector('.mq-acts').onclick=e=>{if(e.target.closest('[data-chat]')){window.TCChat&&TCChat.open();return}const b=e.target.closest('[data-jump]');if(b){const t=document.getElementById(b.dataset.jump);window.scrollTo({top:t.getBoundingClientRect().top+scrollY-64,behavior:'smooth'})}};
   renderGH();setInterval(renderGH,60000);
+  buildCrowd();buildTicker();
   const bc=document.getElementById('barCount');if(bc)bc.textContent=fmt(BARS.length);
 }
 
@@ -1854,7 +1840,7 @@ function openBar(id,time,fromRoute){
   document.getElementById('sheet').innerHTML=`
     <div class="sheet-art${cur.images&&cur.images.length?' has-real':''}">${cur.images&&cur.images.length?heroStage(cur.images[0],cur.name):barImg(cur,1400)}<button class="close" id="closeM" aria-label="Đóng">✕</button><button type="button" class="share-bar" id="shareBar" aria-label="Gửi link bar này">🔗 Gửi link</button>
       <div class="sheet-title"><div class="badges" style="position:static;margin-bottom:8px">${cur.boost==='top'?'<span class="badge top">★ Top '+cityName(cur.city)+'</span>':''}${cur.boost==='hot'?'<span class="badge hot">Hot</span>':''}<span class="badge type">${cur.type}</span></div><h2>${cur.name}</h2>
-      <div class="meta" style="margin-top:6px;font-size:14px">${cur.tc?`<span>${tcB(cur)}</span>`:''}<span>${cur.area}, ${cityName(cur.city)}</span><span>${cur.addr?escH(cur.addr):'<a href="https://zalo.me/0838000222" target="_blank" rel="noopener"><i class="ic ic-pin" aria-hidden="true"></i> Nhắn Zalo nhận địa chỉ</a>'}</span></div></div></div>
+      <div class="meta" style="margin-top:6px;font-size:14px">${cur.tc?`<span>${tcB(cur)}</span>`:''}<span>${cur.area}, ${cityName(cur.city)}</span><span>${cur.addr?escH(cur.addr):'<a href="https://zalo.me/0838000222" target="_blank" rel="noopener">📍 Nhắn Zalo nhận địa chỉ</a>'}</span></div></div></div>
     <div class="sheet-body">
       <div style="min-width:0">
         <a class="mbn" href="/thanh-vien/"><span>🎁</span><span class="mbn-t"><b>Thành viên<i class="mbn-x"> TopChill</i></b> · ưu đãi mỗi tháng<i class="mbn-x">, giảm đến 10% bill</i></span><span class="mbn-go">Đăng ký ›</span></a>
@@ -1863,7 +1849,7 @@ function openBar(id,time,fromRoute){
         ${cur.photoSources&&cur.photoSources.length?`<p class="gal-src">Ảnh sưu tầm từ ${cur.photoSources.slice(0,4).map((u,i)=>`<a href="${escH(u)}" target="_blank" rel="nofollow noopener">[${i+1}]</a>`).join(' ')}</p>`:''}
         <div class="info-grid">
           <div class="info"><small>Giờ mở cửa</small><b>${hrs(cur)}</b></div>
-          ${cur.gpct?`<div class="info"><small>Giờ vàng</small><b style="color:var(--neon)">${cur.gLabel} · giảm thêm ${cur.gpct}%</b></div>`:`<div class="info"><small>Mức chi / người</small><b>${cur.priceKnown===false?'Liên hệ tổng đài':cur.price[0]+'k – '+cur.price[1]+'k'}</b></div>`}
+          ${cur.gpct?`<div class="info"><small>⚡ Giờ vàng</small><b style="color:var(--neon)">${cur.gLabel} · giảm thêm ${cur.gpct}%</b></div>`:`<div class="info"><small>Mức chi / người</small><b>${cur.priceKnown===false?'Liên hệ tổng đài':cur.price[0]+'k – '+cur.price[1]+'k'}</b></div>`}
           <div class="info"><small>Nhạc</small><b>${cur.music}</b></div>
           <div class="info"><small>Dress code</small><b>${cur.dress}</b></div>
         </div>
