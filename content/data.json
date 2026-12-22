@@ -2092,9 +2092,8 @@
       "hue": 339,
       "menu": [],
       "images": [
-        "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-09-topchill.webp",
-        "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-07-topchill.webp",
         "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-08-topchill.webp",
+        "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-07-topchill.webp",
         "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-01-topchill.webp",
         "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-02-topchill.webp",
         "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-03-topchill.webp",
@@ -2119,12 +2118,12 @@
       "source9lifeId": "1054513225",
       "imageSeo": [
         {
-          "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-09-topchill.webp",
-          "alt": "777 Club Cần Thơ: trần club gắn chùm đèn moving head hình nan quạt, vách LED trắng hình mũi tên và ban công lan can vàng",
+          "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-08-topchill.webp",
+          "alt": "777 Club Cần Thơ: sàn club đông khách dưới chùm đèn laser cam, bàn đứng in chữ Club 777",
           "title": "777 Club – Club Cần Thơ",
-          "caption": "Trần club gắn chùm đèn moving head hình nan quạt, vách LED trắng hình mũi tên và ban công lan can vàng – 777 Club, Cần Thơ",
-          "credit": "Mytour",
-          "source": "https://mytour.vn/vi/blog/bai-viet/top-6-quan-bar-doc-dao-tai-can-tho.html"
+          "caption": "Sàn club đông khách dưới chùm đèn laser cam, bàn đứng in chữ Club 777 – 777 Club, Cần Thơ",
+          "credit": "Impress Travel",
+          "source": "https://impresstravel.com/?p=50435"
         },
         {
           "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-07-topchill.webp",
@@ -2133,14 +2132,6 @@
           "caption": "Trần sàn nhảy với giàn đèn moving head hình tròn, vách LED hình mũi tên và ban công tầng lửng – 777 Club, Cần Thơ",
           "credit": "Toplist.vn",
           "source": "https://toplist.vn/top-list/quan-bar-lon-nhat-tai-can-tho-14699.htm"
-        },
-        {
-          "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-08-topchill.webp",
-          "alt": "777 Club Cần Thơ: sàn club đông khách dưới chùm đèn laser cam, bàn đứng in chữ Club 777",
-          "title": "777 Club – Club Cần Thơ",
-          "caption": "Sàn club đông khách dưới chùm đèn laser cam, bàn đứng in chữ Club 777 – 777 Club, Cần Thơ",
-          "credit": "Impress Travel",
-          "source": "https://impresstravel.com/?p=50435"
         },
         {
           "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-01-topchill.webp",
@@ -7789,17 +7780,11 @@
         "https://www.toplist.vn/top-list/quan-cocktail-hai-phong-hot-trend-gioi-tre-khong-the-bo-lo-66768.htm"
       ],
       "priceEst": true,
-      "stockImage": {
-        "sourceId": "1583417319070-4a69db38a482",
-        "source": "https://unsplash.com/s/photos/cocktail%20bar",
-        "credit": "Unsplash",
-        "notice": "Ảnh minh họa theo loại hình, không phải ảnh xác minh tại địa điểm"
-      },
       "imageSeo": [
         {
           "src": "/img/bars/hp/101-people-cocktail/people-cocktail-cocktail-bar-hai-phong-khong-gian-04-topchill.webp",
           "alt": "People Cocktail Hải Phòng: khay đèn phát sáng xếp nhiều ly shot vàng, đĩa trái cây tỉa hoa, đậu phộng và nến trong chén thủy tinh",
-          "title": "People Cocktail – Cocktail bar Hải Phòng",
+          "title": "People Cocktail – Cocktail bar Hải Phòng | TopChill",
           "caption": "Khay đèn phát sáng xếp nhiều ly shot vàng, đĩa trái cây tỉa hoa, đậu phộng và nến trong chén thủy tinh – People Cocktail, Hải Phòng",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/People+Cocktail/data=!4m6!3m5!1s0x314a7b2c24859ae9:0x1947f25dabcdb8e8!8m2!3d20.83385!4d106.6924254!16s%2Fg%2F11trtggdyx"
@@ -7938,8 +7923,6 @@
       "hue": 298,
       "menu": [],
       "images": [
-        "/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-09-topchill.webp",
-        "/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-10-topchill.webp",
         "/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-07-topchill.webp",
         "/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-08-topchill.webp",
         "/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-01-topchill.webp",
@@ -7964,22 +7947,6 @@
       ],
       "source9lifeId": "1053552603",
       "imageSeo": [
-        {
-          "src": "/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-09-topchill.webp",
-          "alt": "Buzz Pub Hải Phòng: quầy bar gỗ dài với kệ rượu vòm cung chiếu đèn vàng, hàng ghế cao và tivi treo phía trên",
-          "title": "Buzz Pub – Pub Hải Phòng",
-          "caption": "Quầy bar gỗ dài với kệ rượu vòm cung chiếu đèn vàng, hàng ghế cao và tivi treo phía trên – Buzz Pub, Hải Phòng",
-          "credit": "Chill Vietnam",
-          "source": "https://chillvietnam.com/buzz-pub-hai-phong/"
-        },
-        {
-          "src": "/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-10-topchill.webp",
-          "alt": "Buzz Pub Hải Phòng: khu bàn ghế gỗ trong nhà lát gạch bát giác, góc đặt đàn piano, loa và quầy bar sáng đèn",
-          "title": "Buzz Pub – Pub Hải Phòng",
-          "caption": "Khu bàn ghế gỗ trong nhà lát gạch bát giác, góc đặt đàn piano, loa và quầy bar sáng đèn – Buzz Pub, Hải Phòng",
-          "credit": "Chill Vietnam",
-          "source": "https://chillvietnam.com/buzz-pub-hai-phong/"
-        },
         {
           "src": "/img/bars/hp/103-buzz-pub/buzz-pub-pub-hai-phong-khong-gian-07-topchill.webp",
           "alt": "Buzz Pub Hải Phòng: khu ghế ngồi ngoài trời đông khách về đêm với bàn tròn gỗ, mái hiên xanh và biển đèn Buzz Pub",
@@ -10702,7 +10669,6 @@
       "hue": 189,
       "menu": [],
       "images": [
-        "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-04-topchill.webp",
         "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-01-topchill.webp",
         "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-02-topchill.webp",
         "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-03-topchill.webp"
@@ -10719,14 +10685,6 @@
         "https://joinpearl.co/bars/nha-trang/aqualine-bar"
       ],
       "imageSeo": [
-        {
-          "src": "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-04-topchill.webp",
-          "alt": "Aqualine Bar Nha Trang: sảnh lounge buổi tối với vách kính, đèn LED tím xanh, bàn tròn có đèn bàn và dãy ghế cao bên quầy",
-          "title": "Aqualine Bar – Lounge Nha Trang",
-          "caption": "Sảnh lounge buổi tối với vách kính, đèn LED tím xanh, bàn tròn có đèn bàn và dãy ghế cao bên quầy – Aqualine Bar, Nha Trang",
-          "credit": "Google Maps",
-          "source": "https://www.google.com/maps/place/Aqualine+Bar/@12.2447891,109.1960644,17z/data=!3m1!4b1!4m6!3m5!1s0x3170677dd723e16b:0xec8369b21029a894"
-        },
         {
           "src": "/img/bars/nt/138-aqualine-bar/aqualine-bar-lounge-nha-trang-khong-gian-01-topchill.webp",
           "alt": "Aqualine Bar – Lounge Nha Trang: không gian ảnh 1/3",
@@ -19230,24 +19188,24 @@
         {
           "src": "/img/bars/sg/234-aplus/aplus-saigon-club-sai-gon-khong-gian-10-topchill.webp",
           "alt": "Aplus Saigon (Sài Gòn): hai khối hộp đèn treo cao có vũ công, chùm tia sáng cam toả rực khắp không gian sàn nhảy",
-          "title": "Aplus Saigon – Club Sài Gòn",
-          "caption": "Hai khối hộp đèn treo cao có vũ công, chùm tia sáng cam toả rực khắp không gian sàn nhảy – Aplus Saigon",
+          "title": "Aplus Saigon – Club Sài Gòn | TopChill",
+          "caption": "Hai khối hộp đèn treo cao có vũ công, chùm tia sáng cam toả rực khắp không gian sàn nhảy – Aplus Saigon, Sài Gòn",
           "credit": "Website chính thức APLUS Saigon",
           "source": "https://aplussaigon.com.vn/"
         },
         {
           "src": "/img/bars/sg/234-aplus/aplus-saigon-club-sai-gon-khong-gian-11-topchill.webp",
           "alt": "Aplus Saigon (Sài Gòn): nhìn từ phía sau bàn DJ ra sàn club, khói CO2 phun hai bên, loa treo và màn LED trung tâm",
-          "title": "Aplus Saigon – Club Sài Gòn",
-          "caption": "Nhìn từ phía sau bàn DJ ra sàn club, khói CO2 phun hai bên, loa treo và màn LED trung tâm – Aplus Saigon",
+          "title": "Aplus Saigon – Club Sài Gòn | TopChill",
+          "caption": "Nhìn từ phía sau bàn DJ ra sàn club, khói CO2 phun hai bên, loa treo và màn LED trung tâm – Aplus Saigon, Sài Gòn",
           "credit": "Website chính thức APLUS Saigon",
           "source": "https://aplussaigon.com.vn/"
         },
         {
           "src": "/img/bars/sg/234-aplus/aplus-saigon-club-sai-gon-khong-gian-12-topchill.webp",
           "alt": "Aplus Saigon (Sài Gòn): sân khấu với khói trắng và pháo giấy đỏ bay trên đám đông, khu bàn đứng mặt đá đen phía dưới",
-          "title": "Aplus Saigon – Club Sài Gòn",
-          "caption": "Sân khấu với khói trắng và pháo giấy đỏ bay trên đám đông, khu bàn đứng mặt đá đen phía dưới – Aplus Saigon",
+          "title": "Aplus Saigon – Club Sài Gòn | TopChill",
+          "caption": "Sân khấu với khói trắng và pháo giấy đỏ bay trên đám đông, khu bàn đứng mặt đá đen phía dưới – Aplus Saigon, Sài Gòn",
           "credit": "Website chính thức APLUS Saigon",
           "source": "https://aplussaigon.com.vn/"
         },
@@ -23090,9 +23048,9 @@
       "hue": 43,
       "menu": [],
       "images": [
+        "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-10-topchill.webp",
         "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-11-topchill.webp",
         "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-09-topchill.webp",
-        "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-10-topchill.webp",
         "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-01-topchill.webp",
         "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-04-topchill.webp",
@@ -23110,9 +23068,17 @@
       "source9lifeId": "1053597517",
       "imageSeo": [
         {
+          "src": "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-10-topchill.webp",
+          "alt": "Emoi Izakaya Hà Nội: khu bàn ghế bọc nỉ cam, tường gắn thẻ gỗ ema, đèn lồng giấy lớn và biển neon chữ Nhật",
+          "title": "Emoi Izakaya – Club Hà Nội",
+          "caption": "Khu bàn ghế bọc nỉ cam, tường gắn thẻ gỗ ema, đèn lồng giấy lớn và biển neon chữ Nhật – Emoi Izakaya, Hà Nội",
+          "credit": "Google Maps",
+          "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3135ab73f39145b7:0xad58ad59c99a9e29"
+        },
+        {
           "src": "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-11-topchill.webp",
           "alt": "Emoi Izakaya Hà Nội: đèn lồng giấy lớn treo giữa quán, dãy sofa nỉ cam có lan can gỗ, kệ rượu sake ánh xanh và cờ vải Nhật trên trần",
-          "title": "Emoi Izakaya – Club Hà Nội",
+          "title": "Emoi Izakaya – Club Hà Nội | TopChill",
           "caption": "Đèn lồng giấy lớn treo giữa quán, dãy sofa nỉ cam có lan can gỗ, kệ rượu sake ánh xanh và cờ vải Nhật trên trần – Emoi Izakaya, Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3135ab73f39145b7:0xad58ad59c99a9e29"
@@ -23122,14 +23088,6 @@
           "alt": "Emoi Izakaya Hà Nội: không gian izakaya với đèn lồng giấy chữ EMOI, mái hiên neon đỏ kiểu Nhật và các bàn ghế sofa cam",
           "title": "Emoi Izakaya – Club Hà Nội",
           "caption": "Không gian izakaya với đèn lồng giấy chữ EMOI, mái hiên neon đỏ kiểu Nhật và các bàn ghế sofa cam – Emoi Izakaya, Hà Nội",
-          "credit": "Google Maps",
-          "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3135ab73f39145b7:0xad58ad59c99a9e29"
-        },
-        {
-          "src": "/img/bars/hn/269-emoi-izakaya/emoi-izakaya-club-ha-noi-khong-gian-10-topchill.webp",
-          "alt": "Emoi Izakaya Hà Nội: khu bàn ghế bọc nỉ cam, tường gắn thẻ gỗ ema, đèn lồng giấy lớn và biển neon chữ Nhật",
-          "title": "Emoi Izakaya – Club Hà Nội",
-          "caption": "Khu bàn ghế bọc nỉ cam, tường gắn thẻ gỗ ema, đèn lồng giấy lớn và biển neon chữ Nhật – Emoi Izakaya, Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3135ab73f39145b7:0xad58ad59c99a9e29"
         },
@@ -24394,7 +24352,7 @@
         {
           "src": "/img/bars/hn/281-hk-beer/hk-beer-thanh-xuan-club-ha-noi-khong-gian-11-topchill.webp",
           "alt": "HK Beer Thanh Xuân Hà Nội: sảnh ăn uống rộng với nhiều bàn gỗ dài, ghế da nâu, trần lộ ống và vách kính nhìn ra cây xanh",
-          "title": "HK Beer Thanh Xuân – Club Hà Nội",
+          "title": "HK Beer Thanh Xuân – Club Hà Nội | TopChill",
           "caption": "Sảnh ăn uống rộng với nhiều bàn gỗ dài, ghế da nâu, trần lộ ống và vách kính nhìn ra cây xanh – HK Beer Thanh Xuân, Hà Nội",
           "credit": "AB Film",
           "source": "https://www.abfilm.com.vn/thi-cong-dan-phim-cach-nhiet-pnc-20-hk-beer-104-nguy-nhu-kon-tum.html"
@@ -24402,7 +24360,7 @@
         {
           "src": "/img/bars/hn/281-hk-beer/hk-beer-thanh-xuan-club-ha-noi-khong-gian-12-topchill.webp",
           "alt": "HK Beer Thanh Xuân Hà Nội: khu Zone A với dãy bàn bày sẵn chén đĩa, đèn LED xanh và biển đèn HK Beer bên cửa kính",
-          "title": "HK Beer Thanh Xuân – Club Hà Nội",
+          "title": "HK Beer Thanh Xuân – Club Hà Nội | TopChill",
           "caption": "Khu Zone A với dãy bàn bày sẵn chén đĩa, đèn LED xanh và biển đèn HK Beer bên cửa kính – HK Beer Thanh Xuân, Hà Nội",
           "credit": "AB Film",
           "source": "https://www.abfilm.com.vn/thi-cong-dan-phim-cach-nhiet-pnc-20-hk-beer-104-nguy-nhu-kon-tum.html"
@@ -24513,7 +24471,7 @@
         {
           "src": "/img/bars/hn/282-hk-beer/hk-beer-cau-giay-club-ha-noi-khong-gian-10-topchill.webp",
           "alt": "HK Beer Cầu Giấy Hà Nội: toàn cảnh hội trường beer club với vòm kim loại uốn cong, đèn cầu tròn, sân khấu biểu diễn giữa và các bàn khách kín chỗ",
-          "title": "HK Beer Cầu Giấy – Club Hà Nội",
+          "title": "HK Beer Cầu Giấy – Club Hà Nội | TopChill",
           "caption": "Toàn cảnh hội trường beer club với vòm kim loại uốn cong, đèn cầu tròn, sân khấu biểu diễn giữa và các bàn khách kín chỗ – HK Beer Cầu Giấy, Hà Nội",
           "credit": "Website chính thức HK Beer Duy Tân",
           "source": "https://hkbeerduytan.vn/tin-tuc/beer-club-khong-gian-rong-tai-cau-giay-cho-nhom-dong-nguoi/"
@@ -24521,7 +24479,7 @@
         {
           "src": "/img/bars/hn/282-hk-beer/hk-beer-cau-giay-club-ha-noi-khong-gian-11-topchill.webp",
           "alt": "HK Beer Cầu Giấy Hà Nội: sân khấu dưới vòm cong ánh tím, tia laser xanh lá chiếu xuống, vũ công trang phục đỏ biểu diễn trước màn LED",
-          "title": "HK Beer Cầu Giấy – Club Hà Nội",
+          "title": "HK Beer Cầu Giấy – Club Hà Nội | TopChill",
           "caption": "Sân khấu dưới vòm cong ánh tím, tia laser xanh lá chiếu xuống, vũ công trang phục đỏ biểu diễn trước màn LED – HK Beer Cầu Giấy, Hà Nội",
           "credit": "Website chính thức HK Beer Duy Tân",
           "source": "https://hkbeerduytan.vn/tin-tuc/dia-diem-to-chuc-tiec-cong-ty-chuyen-nghiep-tai-cau-giay/"
@@ -24602,9 +24560,9 @@
       "hue": 341,
       "menu": [],
       "images": [
+        "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-08-topchill.webp",
         "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-09-topchill.webp",
         "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-07-topchill.webp",
-        "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-08-topchill.webp",
         "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-01-topchill.webp",
         "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-04-topchill.webp",
@@ -24621,9 +24579,17 @@
       "source9lifeId": "1071587567",
       "imageSeo": [
         {
+          "src": "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-08-topchill.webp",
+          "alt": "HK Beer - Chợ Mơ Hà Nội: cốc bia vàng mát lạnh bên các món nhậu bày trên bàn vàng cam có logo HK Beer",
+          "title": "HK Beer - Chợ Mơ – Club Hà Nội",
+          "caption": "Cốc bia vàng mát lạnh bên các món nhậu bày trên bàn vàng cam có logo HK Beer – HK Beer - Chợ Mơ, Hà Nội",
+          "credit": "Google Maps",
+          "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3135ad7416a0633b:0x7cc551c37a6708ea"
+        },
+        {
           "src": "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-09-topchill.webp",
           "alt": "HK Beer - Chợ Mơ Hà Nội: sảnh beer club với chùm pha lê uốn lượn trên trần, sân khấu tròn ở giữa và các bàn ghế nỉ xanh đậm",
-          "title": "HK Beer - Chợ Mơ – Club Hà Nội",
+          "title": "HK Beer - Chợ Mơ – Club Hà Nội | TopChill",
           "caption": "Sảnh beer club với chùm pha lê uốn lượn trên trần, sân khấu tròn ở giữa và các bàn ghế nỉ xanh đậm – HK Beer - Chợ Mơ, Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3135ad7416a0633b:0x7cc551c37a6708ea"
@@ -24633,14 +24599,6 @@
           "alt": "HK Beer - Chợ Mơ Hà Nội: sảnh beer club với màn LED đỏ xanh phía sau bục DJ, đèn chùm pha lê và dãy bàn ghế bọc nỉ",
           "title": "HK Beer - Chợ Mơ – Club Hà Nội",
           "caption": "Sảnh beer club với màn LED đỏ xanh phía sau bục DJ, đèn chùm pha lê và dãy bàn ghế bọc nỉ – HK Beer - Chợ Mơ, Hà Nội",
-          "credit": "Google Maps",
-          "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3135ad7416a0633b:0x7cc551c37a6708ea"
-        },
-        {
-          "src": "/img/bars/hn/283-hk-beer-cho-mo/hk-beer-cho-mo-club-ha-noi-khong-gian-08-topchill.webp",
-          "alt": "HK Beer - Chợ Mơ Hà Nội: cốc bia vàng mát lạnh bên các món nhậu bày trên bàn vàng cam có logo HK Beer",
-          "title": "HK Beer - Chợ Mơ – Club Hà Nội",
-          "caption": "Cốc bia vàng mát lạnh bên các món nhậu bày trên bàn vàng cam có logo HK Beer – HK Beer - Chợ Mơ, Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3135ad7416a0633b:0x7cc551c37a6708ea"
         },
@@ -25403,7 +25361,7 @@
         {
           "src": "/img/bars/hn/290-hybra-on-top/hybra-on-top-club-ha-noi-khong-gian-10-topchill.webp",
           "alt": "HYBRA On Top Hà Nội: sàn diễn trần bê tông thô, màn LED phía sau, khách vẫy gậy phát sáng giữa mưa kim tuyến",
-          "title": "HYBRA On Top – Club Hà Nội",
+          "title": "HYBRA On Top – Club Hà Nội | TopChill",
           "caption": "Sàn diễn trần bê tông thô, màn LED phía sau, khách vẫy gậy phát sáng giữa mưa kim tuyến – HYBRA On Top, Hà Nội",
           "credit": "Website chính thức HYBRA On Top",
           "source": "https://www.hybraontop.vn/"
@@ -25411,7 +25369,7 @@
         {
           "src": "/img/bars/hn/290-hybra-on-top/hybra-on-top-club-ha-noi-khong-gian-11-topchill.webp",
           "alt": "HYBRA On Top Hà Nội: nghệ sĩ kéo violin trên sân khấu trang trí lụa đỏ, đèn viền xanh trên trần, khách giơ tay cổ vũ",
-          "title": "HYBRA On Top – Club Hà Nội",
+          "title": "HYBRA On Top – Club Hà Nội | TopChill",
           "caption": "Nghệ sĩ kéo violin trên sân khấu trang trí lụa đỏ, đèn viền xanh trên trần, khách giơ tay cổ vũ – HYBRA On Top, Hà Nội",
           "credit": "Website chính thức HYBRA On Top",
           "source": "https://www.hybraontop.vn/"
@@ -25949,7 +25907,7 @@
         {
           "src": "/img/bars/ct/295-khu-13/khu-13-can-tho-club-can-tho-khong-gian-10-topchill.webp",
           "alt": "Khu 13 Cần Thơ: sàn club ngập ánh đỏ cam từ các tấm LED lớn treo nghiêng trên trần, đám đông giơ tay trước sân khấu",
-          "title": "Khu 13 Cần Thơ – Club Cần Thơ",
+          "title": "Khu 13 Cần Thơ – Club Cần Thơ | TopChill",
           "caption": "Sàn club ngập ánh đỏ cam từ các tấm LED lớn treo nghiêng trên trần, đám đông giơ tay trước sân khấu – Khu 13 Cần Thơ",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/KHU+13+C%E1%BA%A7n+Th%C6%A1/@10.0510057,105.7874556,17z"
@@ -28243,7 +28201,7 @@
         {
           "src": "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-11-topchill.webp",
           "alt": "Natra Beer Garden Sài Gòn: toàn cảnh hội trường nhìn từ trên cao, sân khấu tròn caro ở giữa, dãy bàn đông khách và chữ NATRA lớn",
-          "title": "Natra Beer Garden – Club Sài Gòn",
+          "title": "Natra Beer Garden – Club Sài Gòn | TopChill",
           "caption": "Toàn cảnh hội trường nhìn từ trên cao, sân khấu tròn caro ở giữa, dãy bàn đông khách và chữ NATRA lớn – Natra Beer Garden, Sài Gòn",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x317529e8cb1e85f9:0x82698f372fc86280"
@@ -28251,7 +28209,7 @@
         {
           "src": "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-12-topchill.webp",
           "alt": "Natra Beer Garden Sài Gòn: quầy DJ tròn mang chữ NATRA dưới giàn đèn sân khấu, phía sau là bảng chữ neon xanh cỡ lớn",
-          "title": "Natra Beer Garden – Club Sài Gòn",
+          "title": "Natra Beer Garden – Club Sài Gòn | TopChill",
           "caption": "Quầy DJ tròn mang chữ NATRA dưới giàn đèn sân khấu, phía sau là bảng chữ neon xanh cỡ lớn – Natra Beer Garden, Sài Gòn",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x317529e8cb1e85f9:0x82698f372fc86280"
@@ -30757,9 +30715,9 @@
       "hue": 140,
       "menu": [],
       "images": [
+        "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-10-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-11-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-09-topchill.webp",
-        "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-10-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-01-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-02-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-04-topchill.webp",
@@ -30777,9 +30735,17 @@
       "source9lifeId": "1071484317",
       "imageSeo": [
         {
+          "src": "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-10-topchill.webp",
+          "alt": "Rumor Lounge Đà Nẵng: bàn đá cẩm thạch đen với đèn bàn ánh vàng và ly pha lê trong không gian lounge",
+          "title": "Rumor Lounge – Lounge Đà Nẵng",
+          "caption": "Bàn đá cẩm thạch đen với đèn bàn ánh vàng và ly pha lê trong không gian lounge – Rumor Lounge, Đà Nẵng",
+          "credit": "Google Maps",
+          "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x31421731c9e9b9bb:0x755b59a4fa1612bc"
+        },
+        {
           "src": "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-11-topchill.webp",
           "alt": "Rumor Lounge Đà Nẵng: quầy DJ màu trắng đặt trên sàn sân khấu phát sáng, phía sau là màn hình LED xanh lam trong phòng tối",
-          "title": "Rumor Lounge – Lounge Đà Nẵng",
+          "title": "Rumor Lounge – Lounge Đà Nẵng | TopChill",
           "caption": "Quầy DJ màu trắng đặt trên sàn sân khấu phát sáng, phía sau là màn hình LED xanh lam trong phòng tối – Rumor Lounge, Đà Nẵng",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x31421731c9e9b9bb:0x755b59a4fa1612bc"
@@ -30789,14 +30755,6 @@
           "alt": "Rumor Lounge Đà Nẵng: sân khấu DJ với màn hình LED rực sáng, sàn đèn và ghế bành da trong không gian tối",
           "title": "Rumor Lounge – Lounge Đà Nẵng",
           "caption": "Sân khấu DJ với màn hình LED rực sáng, sàn đèn và ghế bành da trong không gian tối – Rumor Lounge, Đà Nẵng",
-          "credit": "Google Maps",
-          "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x31421731c9e9b9bb:0x755b59a4fa1612bc"
-        },
-        {
-          "src": "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-10-topchill.webp",
-          "alt": "Rumor Lounge Đà Nẵng: bàn đá cẩm thạch đen với đèn bàn ánh vàng và ly pha lê trong không gian lounge",
-          "title": "Rumor Lounge – Lounge Đà Nẵng",
-          "caption": "Bàn đá cẩm thạch đen với đèn bàn ánh vàng và ly pha lê trong không gian lounge – Rumor Lounge, Đà Nẵng",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x31421731c9e9b9bb:0x755b59a4fa1612bc"
         },
@@ -31881,8 +31839,6 @@
       "hue": 297,
       "menu": [],
       "images": [
-        "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-10-topchill.webp",
-        "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-11-topchill.webp",
         "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-09-topchill.webp",
         "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-01-topchill.webp",
         "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-02-topchill.webp",
@@ -31900,22 +31856,6 @@
       ],
       "source9lifeId": "1053908714",
       "imageSeo": [
-        {
-          "src": "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-10-topchill.webp",
-          "alt": "SKY BEER CLUB Hà Nội: sảnh lớn đông khách, đèn chiếu vàng xanh quét từ trần, mô hình hành tinh và vòng sáng treo cao",
-          "title": "SKY BEER CLUB – Club Hà Nội",
-          "caption": "Sảnh lớn đông khách, đèn chiếu vàng xanh quét từ trần, mô hình hành tinh và vòng sáng treo cao – SKY BEER CLUB, Hà Nội",
-          "credit": "Chill 9",
-          "source": "https://chill9.com.vn/san-pham/sky-beer-club-thanh-tri/"
-        },
-        {
-          "src": "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-11-topchill.webp",
-          "alt": "SKY BEER CLUB Hà Nội: bàn nhậu với cốc bia tươi cụng ly, khoai tây chiên, rau hấp, gà nướng và món xào",
-          "title": "SKY BEER CLUB – Club Hà Nội",
-          "caption": "Bàn nhậu với cốc bia tươi cụng ly, khoai tây chiên, rau hấp, gà nướng và món xào – SKY BEER CLUB, Hà Nội",
-          "credit": "Chill 9",
-          "source": "https://chill9.com.vn/san-pham/sky-beer-club-thanh-tri/"
-        },
         {
           "src": "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-09-topchill.webp",
           "alt": "SKY BEER CLUB Hà Nội: không gian quán trang trí đèn lồng đỏ, mô hình hành tinh và vòng đèn neon trên trần, khách ngồi quanh bàn",
@@ -32740,15 +32680,15 @@
         {
           "src": "/img/bars/hn/359-the-player-cocktail-bar/the-player-cocktail-bar-cocktail-bar-ha-noi-khong-gian-11-topchill.webp",
           "alt": "The Player Cocktail Bar Hà Nội: không gian tối ấm ánh nến, quầy bar dài với kệ rượu sáng đèn, tường đỏ và biển neon hồng",
-          "title": "The Player Cocktail Bar – Cocktail bar Hà Nội",
+          "title": "The Player Cocktail Bar – Cocktail bar Hà Nội | TopChill",
           "caption": "Không gian tối ấm ánh nến, quầy bar dài với kệ rượu sáng đèn, tường đỏ và biển neon hồng – The Player Cocktail Bar, Hà Nội",
           "credit": "Nightlife Vietnam",
-          "source": "https://www.nightlifevietnam.com/ja/places/the-player-cocktail-bar"
+          "source": "https://www.nightlifevietnam.com/places/the-player-cocktail-bar"
         },
         {
           "src": "/img/bars/hn/359-the-player-cocktail-bar/the-player-cocktail-bar-cocktail-bar-ha-noi-khong-gian-12-topchill.webp",
           "alt": "The Player Cocktail Bar Hà Nội: quầy bar cong với dãy ghế đẩu bọc da, kệ rượu phát sáng và đèn lồng đỏ treo kín phía trên",
-          "title": "The Player Cocktail Bar – Cocktail bar Hà Nội",
+          "title": "The Player Cocktail Bar – Cocktail bar Hà Nội | TopChill",
           "caption": "Quầy bar cong với dãy ghế đẩu bọc da, kệ rượu phát sáng và đèn lồng đỏ treo kín phía trên – The Player Cocktail Bar, Hà Nội",
           "credit": "Tripadvisor",
           "source": "https://www.tripadvisor.com/Restaurant_Review-g293924-d25547400-Reviews-The_Player_Cocktail_Bar-Hanoi.html"
@@ -34494,7 +34434,7 @@
         {
           "src": "/img/bars/sg/375-volar-club/volar-club-club-sai-gon-khong-gian-11-topchill.webp",
           "alt": "VOLAR CLUB Sài Gòn: sân ngoài trời với ô sọc đỏ trắng in chữ Volar, ghế mây, cây cọ và bậc thềm phát sáng buổi tối",
-          "title": "VOLAR CLUB – Club Sài Gòn",
+          "title": "VOLAR CLUB – Club Sài Gòn | TopChill",
           "caption": "Sân ngoài trời với ô sọc đỏ trắng in chữ Volar, ghế mây, cây cọ và bậc thềm phát sáng buổi tối – VOLAR CLUB, Sài Gòn",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x31752f5c3b327053:0xe8ac3b8b2529ae22"
@@ -34502,7 +34442,7 @@
         {
           "src": "/img/bars/sg/375-volar-club/volar-club-club-sai-gon-khong-gian-12-topchill.webp",
           "alt": "VOLAR CLUB Sài Gòn: quầy bar cong mặt đá đen, ghế cao, trần treo nhiều ống đèn viền tím, không gian rộng còn vắng khách",
-          "title": "VOLAR CLUB – Club Sài Gòn",
+          "title": "VOLAR CLUB – Club Sài Gòn | TopChill",
           "caption": "Quầy bar cong mặt đá đen, ghế cao, trần treo nhiều ống đèn viền tím, không gian rộng còn vắng khách – VOLAR CLUB, Sài Gòn",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x31752f5c3b327053:0xe8ac3b8b2529ae22"
@@ -35069,7 +35009,7 @@
         {
           "src": "/img/bars/sg/380-x-club/x-club-club-sai-gon-khong-gian-11-topchill.webp",
           "alt": "X Club Sài Gòn: lối vào X Club với chữ X phát sáng trên vách lam gỗ, bậc thang, tay vịn inox và màn hình LED bên trái",
-          "title": "X Club – Club Sài Gòn",
+          "title": "X Club – Club Sài Gòn | TopChill",
           "caption": "Lối vào X Club với chữ X phát sáng trên vách lam gỗ, bậc thang, tay vịn inox và màn hình LED bên trái – X Club, Sài Gòn",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x31752f85d111df93:0xc30252fcf77a8bb5"
