@@ -189,6 +189,9 @@ const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
     if (x.facts && 'sources' in x.facts) { const { sources, ...f } = x.facts; x.facts = f; }
     // App chỉ in giờ khi đã xác minh, giống trang quán.
     if (x.hoursKnown !== true) x.hoursKnown = false;
+    // Tốc độ trang chủ: app không đọc facts/verify/stockImage; khung quán chỉ cần 6 ảnh đầu (trang quán vẫn đủ ảnh).
+    delete x.facts; delete x.verify; delete x.stockImage;
+    if (Array.isArray(x.images) && x.images.length > 6) x.images = x.images.slice(0, 6);
     return x;
   };
   const full = 'const BARS=' + JSON.stringify(LIVE_BARS) + ';', i = APP.indexOf(full);
@@ -397,6 +400,19 @@ function imgSet(u, kind, maxW = 1400) {
   return { srcset: [...cand].sort((a, b) => a[0] - b[0]).map(([w, x]) => `${x} ${w}w`).join(', '), sizes: S.sizes };
 }
 /* Sinh các ảnh nhỏ đã đăng ký trong THUMBS (sau khi đã chép ảnh gốc sang OUT/img). Ảnh nào lỗi thì chép ảnh gốc vào đúng tên đó để không có link 404. */
+/* Tốc độ trang chủ (22/12): thẻ quán và karaoke trong app hiển thị rộng tối đa ~400px nhưng dữ liệu nhúng trỏ ảnh gốc 1200–1440px (~200KB).
+   Đổi ảnh tự host trong BARS/KTV nhúng sang bản rộng 800px do sharp sinh (makeThumbs; ảnh lỗi thì chép ảnh gốc vào đúng tên nên không 404).
+   Chỉ đổi đường dẫn trong bản nhúng của app, không đụng tệp ảnh gốc hay content/data.json. Không có sharp: giữ nguyên ảnh gốc. */
+const thumbUrl = (u, max = 800) => {
+  const s = imgSet(u, 'list'); if (!s) return u;
+  const c = s.srcset.split(', ').map(x => { const i = x.lastIndexOf(' '); return [x.slice(0, i), parseInt(x.slice(i + 1), 10)]; });
+  return (c.filter(x => x[1] <= max).pop() || c[0])[0];
+};
+for (const key of ['const BARS=', 'const KTV=']) {
+  const a = APP.indexOf(key); if (a < 0) continue;
+  const z = APP.indexOf(';\n', a), seg = APP.slice(a, z);
+  APP = APP.slice(0, a) + seg.replace(/"(\/?img\/(?:bars|ktv)\/[^"\s,]+\.webp)"/g, (m, u) => JSON.stringify(thumbUrl(u))) + APP.slice(z);
+}
 async function makeThumbs() {
   if (!sharp || !THUMBS.size) return;
   const t0 = Date.now(), jobs = [...THUMBS];
@@ -725,7 +741,7 @@ const TG_URL = `https://t.me/${CFG.telegram || ('+84' + CFG.hotline.replace(/\s/
 /* 3 nút liên hệ: Gọi · Zalo · Tele (dùng cho thanh dưới và trong từng quán) */
 const C3_LINKS = (n = '') => `<a class="btn call" href="tel:${TELN}" aria-label="Gọi tổng đài TopChill ${esc(CFG.hotline)}${n}">📞 Gọi</a><a class="btn zalo" href="${ZALO_URL}" target="_blank" rel="noopener" aria-label="Nhắn Zalo tổng đài TopChill${n}">💬 Zalo</a><a class="btn tele" href="${TG_URL}" target="_blank" rel="noopener" aria-label="Nhắn Telegram tổng đài TopChill${n}">✈️ Tele</a>`;
 const C3 = (label = 'Liên hệ giữ bàn ngay') => `<div class="c3w"><small>${esc(label)}</small><div class="c3">${C3_LINKS()}</div></div>`;
-const mctaBar = () => `<div class="mcta mcta2">${C3_LINKS()}</div>`;
+const mctaBar = () => `<div class="mcta mcta2"><div class="mcta-why">Gọi tổng đài: giảm đến ${PROMO.max}% bill · 0đ cọc · hỗ trợ 24/7</div>${C3_LINKS()}</div>`;
 
 /* ---------- 5. Thẻ dùng chung ---------- */
 // opts.desc === false: thẻ không in mô tả bài (khối "Cẩm nang liên quan" ở trang hub). Gọi qua .map(postCard) thì opts là số thứ tự, vẫn in mô tả.
@@ -1244,7 +1260,7 @@ const hubGallery = (H, heading) => H.gal.length < 3 ? '' : `<section class="sec"
 const ktvPh = (k, w = 640, opt = {}) => {
   if (!k.images || !k.images.length) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span>${k.segment ? `<i>${esc(k.segment)}</i>` : ''}</div>`;
   const meta = imageSeo(k, 0, `${k.name} – karaoke ${k.area}, Hà Nội`);
-  return img(k.images, w, meta.alt, { ratio: [16, 10], title: meta.title, ...opt });
+  return img(k.images, w, meta.alt, { ratio: [16, 10], title: meta.title, set: 'list', ...opt });
 };
 function ktvCard(k, i) {
   return `<article class="kv-card" data-seg="${esc(k.segment)}" data-area="${esc(k.area)}">

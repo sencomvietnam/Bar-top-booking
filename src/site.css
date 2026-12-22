@@ -611,7 +611,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 @media (max-width:900px),(pointer:coarse){
   .mcta.mcta2{display:flex}
   .mcta.mcta2 .btn,.mcta.mcta2 .call,.mcta.mcta2 .zalo{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;min-height:52px;font-size:18px;font-weight:900;border-radius:14px;padding:0 8px;white-space:nowrap}
-  body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+  body{padding-bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 }
 @media (max-width:720px){
   .promo-in{flex-wrap:nowrap;align-items:center;gap:8px}
@@ -630,3 +630,11 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 .mcta a,.c3 a{touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,255,255,.15);transition:transform .08s}
 .mcta a:active,.c3 a:active{transform:scale(.96);filter:brightness(1.15)}
 @media (max-width:900px),(pointer:coarse){.mcta.mcta2 .btn{font-size:16.5px}}
+
+/* 22/12: thanh liên hệ gọn hơn + dòng lợi ích khi gọi */
+.mcta-why{display:none}
+@media (max-width:900px),(pointer:coarse){
+  .mcta.mcta2{flex-wrap:wrap;gap:4px 8px;padding-top:4px}
+  .mcta.mcta2 .mcta-why{display:block;flex:1 1 100%;text-align:center;font-size:11.5px;font-weight:700;color:#ffd98a;line-height:1.25}
+  .mcta.mcta2 .btn,.mcta.mcta2 .call,.mcta.mcta2 .zalo{min-height:44px;font-size:16px}
+}
