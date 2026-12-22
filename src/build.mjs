@@ -413,11 +413,8 @@ for (const key of ['const BARS=', 'const KTV=']) {
   const z = APP.indexOf(';\n', a), seg = APP.slice(a, z);
   APP = APP.slice(0, a) + seg.replace(/"(\/?img\/(?:bars|ktv)\/[^"\s,]+\.webp)"/g, (m, u) => JSON.stringify(thumbUrl(u))) + APP.slice(z);
 }
-/* Ảnh bìa trang chủ + ảnh ô thành phố: ảnh thật của quán, bản nhỏ do makeThumbs sinh. Đổi ảnh bìa: sửa HERO_SRC. */
-{ const HERO_SRC = '/img/bars/hn/19-aplus/aplus-hanoi-club-ha-noi-khong-gian-08-topchill.webp', hs = imgSet(HERO_SRC, 'list');
-  if (!imgDim(HERO_SRC)) throw new Error('Không thấy ảnh bìa trang chủ: ' + HERO_SRC);
-  APP = APP.replace('__HERO_IMG__', thumbUrl(HERO_SRC)).replace('__HERO_SET__', hs ? hs.srcset : `${HERO_SRC} 1290w`);
-  const tile = {};
+/* Ảnh ô thành phố ở trang chủ: ảnh thật của quán, bản nhỏ do makeThumbs sinh. */
+{ const tile = {};
   for (const id of ['hn', 'sg', 'dn', 'nt', 'pq', 'vt']) {
     const b = BARS.find(x => x.id === { vt: 195 }[id] && (x.images || []).length && /^\/?img\//.test(x.images[0])) || BARS.filter(x => x.city === id && (x.images || []).length && /^\/?img\//.test(x.images[0])).sort((x, y) => (x.pin || 999) - (y.pin || 999) || ((y.tc ? y.tc.s : 0) - (x.tc ? x.tc.s : 0)))[0];
     if (b) tile[id] = thumbUrl(b.images[0], 400);
