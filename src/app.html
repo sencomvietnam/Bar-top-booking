@@ -1264,7 +1264,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 <!-- ============ HOME ============ -->
 <main id="v-home" class="view home">
   <section class="hero2 hx">
-    <img class="hx-bg" src="__HERO_IMG__" srcset="__HERO_SET__" sizes="100vw" alt="Sân khấu APLUS Hanoi lúc cao điểm" width="1290" height="820" fetchpriority="high" decoding="async">
+    <img class="hx-bg" src="__HERO_IMG__" srcset="__HERO_SET__" sizes="(max-width:720px) 60vw, 100vw" alt="Sân khấu APLUS Hanoi lúc cao điểm" width="1290" height="820" fetchpriority="high" decoding="async">
     <div class="wrap hx-in">
       <h1><span class="h-a">Tối nay, quẩy ở đâu?</span><span class="h-sr">Đặt bàn bar không cần cọc</span></h1>
       <p class="hx-sub"><span id="barCount">Hàng trăm</span> bar, lounge, club ở 12 thành phố. Gọi một cuộc, tổng đài giữ bàn giúp bạn.</p>
@@ -1280,7 +1280,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   </section>
   <section class="hx-city"><div class="wrap">
     <div class="hx-ch"><h2>Bạn đang ở đâu?</h2><button type="button" class="near-btn" id="nearBtn"><i class="ic ic-pin" aria-hidden="true"></i> Bar gần tôi</button></div>
-    <div class="mq-cities" id="mqCities"></div>
+    <div class="mq-cities" id="mqCities"><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button><button type="button" disabled aria-hidden="true"></button></div>
   </div></section>
 
   <section class="flash" id="flashSec" aria-label="Flash sale đặt bàn"><div class="wrap">
