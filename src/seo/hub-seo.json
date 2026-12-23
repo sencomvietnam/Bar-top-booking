@@ -3,7 +3,7 @@
     "title": "Bar Hồng Gai, Hạ Long: 4 quán rooftop, cocktail, club",
     "tip": "Các quán không nằm sát nhau, riêng Sky21 ở khu FLC trên đồi, nên bạn gọi xe khi di chuyển giữa các quán.",
     "desc": "Bar Hồng Gai, Hạ Long: 4 quán gồm rooftop, cocktail bar và club, ở phía bên kia cầu Bãi Cháy. Xem khu vực, ảnh, đặt bàn không cần cọc qua TopChill.",
-    "intro": "Trong trang này, Hồng Gai hiểu theo nghĩa rộng là phía đông cầu Bãi Cháy của Hạ Long, gồm cả khu đồi FLC. Bãi Cháy có bãi tắm Sun Group, phố cổ Sun World Halong Park và phần lớn club, pub, beach club. Trong danh sách TopChill, khu Hồng Gai có lựa chọn cocktail bar, rooftop và club. Có bốn quán: Sky21 Bar & Lounge trên tầng 21 khách sạn FLC Grand Hạ Long, hai quán cocktail Love Drunkery và Circle Mixology & Bar, và Circle Social Club, một social club kiêm lounge có nhạc và biểu diễn. Bạn có thể chọn một hoặc vài quán theo khu vực; hãy kiểm tra khoảng cách và giờ mở trước khi lên lịch. Nếu bạn muốn bãi biển và sàn nhảy đông, hãy xem khu Bãi Cháy thay vì Hồng Gai.",
+    "intro": "Trong trang này, Hồng Gai hiểu theo nghĩa rộng là phía đông cầu Bãi Cháy của Hạ Long, gồm cả khu đồi FLC. Bãi Cháy có bãi tắm Sun Group, phố cổ Sun World Halong Park và phần lớn club, pub, beach club. Trong danh sách TopChill, khu Hồng Gai có lựa chọn cocktail bar, rooftop và club. Trong trang này, nhóm Hồng Gai gom bốn quán đang được TopChill xếp vào khu vực này: Sky21 Bar & Lounge trên tầng 21 khách sạn FLC Grand Hạ Long, hai quán cocktail Love Drunkery và Circle Mixology & Bar, và Circle Social Club, một social club kiêm lounge có nhạc và biểu diễn. Hai quán tên Circle dễ nhầm với nhau, nên bạn gọi tổng đài xác nhận đúng địa điểm và giờ mở. Bạn có thể chọn một hoặc vài quán theo khu vực; hãy kiểm tra khoảng cách và giờ mở trước khi lên lịch. Nếu bạn muốn bãi biển và sàn nhảy đông, hãy xem khu Bãi Cháy thay vì Hồng Gai.",
     "quan": [
       "sky21-bar-va-lounge",
       "love-drunkery-cocktail-bar",
@@ -45,7 +45,7 @@
       },
       {
         "q": "Dram Bar ở đâu và vào bằng cách nào?",
-        "a": "Dram Bar ở Thảo Điền, nằm phía trên một nhà hàng và vào qua một cánh cửa ẩn bên cạnh. Gọi tổng đài TopChill để lấy địa chỉ chính xác."
+        "a": "Dram Bar ở khu Thảo Điền, nằm phía trên nhà hàng Stoker và vào qua lối cửa ẩn. Gọi tổng đài TopChill để lấy địa chỉ chính xác."
       },
       {
         "q": "Người mới uống whisky nên chọn quán nào?",
@@ -58,9 +58,9 @@
     ]
   },
   "lounge-ha-long/": {
-    "title": "Lounge Hạ Long: 4 quán ngồi lâu ở Hồng Gai, Bãi Cháy",
-    "desc": "Lounge Hạ Long: DG Lounge, Sky21 Bar & Lounge, Circle Social Club và Hot Pub Cafe & Lounge, chọn theo khu vực. Đặt bàn không cần cọc qua TopChill.",
-    "intro": "Lounge thường có chỗ ngồi để trò chuyện; âm nhạc và không khí thay đổi theo quán và từng đêm. Ở Hạ Long, mỗi quán đi theo một hướng khác nhau. Sky21 Bar & Lounge ở tầng 21 khách sạn FLC Grand Hạ Long, hợp buổi hẹn ngắm vịnh lúc hoàng hôn. DG Lounge ở phường Hồng Hà có màn LED lớn sau sân khấu DJ, nghiêng về tiếp khách và sinh nhật. Circle Social Club ở phường Hồng Gai giống một social club kiêm lounge, không gian dựng theo ý tưởng hang đá dưới đáy biển, có khu riêng cho nhóm đông. Hot Pub Cafe & Lounge ở Bãi Cháy nằm trong khu phố cổ Sun World Halong Park. Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cần cọc.",
+    "title": "Lounge Hạ Long: 4 quán ở Hồng Gai, Hồng Hà, Bãi Cháy",
+    "desc": "Lounge Hạ Long: DG Lounge, Sky21 Bar & Lounge, Circle Social Club và Hot Pub - Cafe & Lounge, chọn theo khu vực. Đặt bàn không cần cọc qua TopChill.",
+    "intro": "Lounge thường có chỗ ngồi để trò chuyện; âm nhạc và không khí thay đổi theo quán và từng đêm. Ở Hạ Long, mỗi quán đi theo một hướng khác nhau. Sky21 Bar & Lounge ở tầng 21 khách sạn FLC Grand Hạ Long, hợp buổi hẹn ngắm vịnh lúc hoàng hôn. DG Lounge ở phường Hồng Hà có màn LED lớn sau sân khấu DJ, nghiêng về tiếp khách và sinh nhật. Circle Social Club ở phường Hồng Gai giống một social club kiêm lounge, không gian dựng theo ý tưởng hang đá dưới đáy biển, có khu riêng cho nhóm đông. Hot Pub - Cafe & Lounge nằm trong khu phố cổ Sun World Halong Park, Bãi Cháy. Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cần cọc.",
     "quan": [
       "dg-lounge",
       "sky21-bar-va-lounge",
@@ -78,7 +78,7 @@
       },
       {
         "q": "Lounge Hạ Long tập trung ở khu nào?",
-        "a": "Ở Hồng Gai (Sky21, Circle Social Club), phường Hồng Hà (DG Lounge) và Bãi Cháy (Hot Pub Cafe & Lounge)."
+        "a": "Ở Hồng Gai (Sky21, Circle Social Club), phường Hồng Hà (DG Lounge) và Bãi Cháy (Hot Pub - Cafe & Lounge)."
       },
       {
         "q": "Đặt bàn lounge ở Hạ Long có cần đặt cọc không?",

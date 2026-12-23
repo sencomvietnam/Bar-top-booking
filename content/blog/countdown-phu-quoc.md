@@ -45,7 +45,7 @@ Nguồn: [Sun World, trang Phu Quoc Mega Countdown 2027](https://sunworld.vn/phu
 | AURA Beach Club, Mövenpick, bãi Ông Lang | 23:00 đến 01:00 | Người lớn 1.100.000 đồng nett; trẻ 6 đến dưới 12 tuổi 650.000 đồng nett |
 | Amber Sands Beach Club, Crowne Plaza Phu Quoc Starbay, Bãi Dài | 22:00 đến 01:00 | Người lớn 1.499.000++ đồng |
 
-Nguồn (xem ngày 23/12/2026): [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho giờ và giá trẻ em ở AURA; [Nara Travel Notes](https://naratravelnotes.com/new-years-eve-in-phu-quoc/) cho INK 360, giá người lớn ở AURA và Amber Sands; OCSEN, Sailing Club và Sunset Beach Bar lấy từ trang bán vé OCSEN và Phu Quoc Pulse (xem link bên dưới). Nara là blog du lịch, không phải trang của khách sạn, nên bạn hãy hỏi khách sạn trước khi thanh toán. Giá "++" thường chưa gồm phí phục vụ và thuế. AURA và Crowne Plaza chưa có trang trên TopChill.
+Nguồn (xem ngày 23/12/2026): [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho giờ và giá ở AURA; [Nara Travel Notes](https://naratravelnotes.com/new-years-eve-in-phu-quoc/) cho INK 360 và Amber Sands; OCSEN, Sailing Club và Sunset Beach Bar lấy từ trang bán vé OCSEN và Phu Quoc Pulse (xem link bên dưới). Nara là blog du lịch, không phải trang của khách sạn, nên bạn hãy hỏi khách sạn trước khi thanh toán. Giá "++" thường chưa gồm phí phục vụ và thuế. AURA và Crowne Plaza chưa có trang trên TopChill.
 
 Ba tiệc bên biển đêm 31/12 có gì:
 

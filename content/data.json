@@ -9595,7 +9595,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "Đêm DJ",
+      "music": "",
       "dress": "",
       "desc": "Zenith Bar nằm trên tầng 34 của khách sạn Meliá Vinpearl Hue, phường Thuận Hóa, nên từ chỗ ngồi bạn nhìn bao quát thành phố. Nếu muốn ngắm hoàng hôn rồi xem đèn Huế lên, bạn nên đến sớm một chút để kịp chọn chỗ ngắm trời chuyển màu.",
       "rating": null,
@@ -9675,11 +9675,15 @@
           {
             "q": "Quán có gì để uống?",
             "a": "Có cocktail, mocktail và vài món ăn nhẹ. Hãy hỏi thực đơn hiện tại khi đặt bàn."
+          },
+          {
+            "q": "Đi Zenith Bar nên mặc gì?",
+            "a": "Nguồn công khai chưa nêu quy định trang phục riêng. Quán nằm trong khách sạn, bạn nên mặc gọn gàng, lịch sự và hỏi tổng đài nếu đi dịp lễ."
           }
         ],
         "src": [
           {
-            "n": "Vinwonders",
+            "n": "VinWonders",
             "u": "https://vinwonders.com/en/wonderpedia/news/hue-bars/"
           },
           {
@@ -12907,7 +12911,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Love Drunkery Cocktail Bar là quán cocktail tại số 154 Tô Hiến Thành, khu Hồng Gai, Hạ Long, được xếp đầu danh sách bar nên ghé ở thành phố trong một bài gợi ý của VinWonders. Quán có không gian ấm cúng với ghế ngồi êm ái, mở cửa đến khuya. Phù hợp cho cặp đôi hoặc nhóm bạn nhỏ muốn thưởng thức cocktail trong không khí riêng tư.",
+      "desc": "Love Drunkery Cocktail Bar là quán cocktail tại số 154 Tô Hiến Thành, khu Hồng Gai, Hạ Long. Quán có không gian ấm cúng với ghế ngồi êm ái, mở cửa đến khuya. Phù hợp cho cặp đôi hoặc nhóm bạn nhỏ muốn thưởng thức cocktail trong không khí riêng tư.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -14944,13 +14948,13 @@
         "checked": "2026-12-23",
         "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
-          "Điều làm STIR khác biệt là đồ uống. Bartender biến những thức uống đường phố Việt thành cocktail kiểu cổ điển hiện đại. Ly Nước Mía Highball là một trong những món đặc trưng của quán. Ly Xôi Mít dùng mít, hoa nhài, gạo nếp và whisky khói, lấy ý tưởng từ món xôi mít. Quán phục vụ cocktail cổ điển và có thể có lựa chọn không cồn; hãy hỏi thực đơn hiện tại trước khi đặt. Với không gian nhỏ như vậy, STIR hợp với cặp đôi hoặc nhóm bạn ít người muốn ngồi gần quầy, thong thả thưởng thức từng ly. Không gian quán nhỏ, cuối tuần bạn nên đặt bàn trước."
+          "Điều làm STIR khác biệt là đồ uống. Bartender đưa những nguyên liệu và hương vị quen thuộc của ẩm thực Việt vào cocktail kiểu cổ điển hiện đại. Ly Nước Mía Highball là một trong những món đặc trưng của quán. Ly Xôi Mít dùng mít, hoa nhài, gạo nếp và whisky khói, lấy ý tưởng từ món xôi mít. Quán phục vụ cocktail cổ điển và có thể có lựa chọn không cồn; hãy hỏi thực đơn hiện tại trước khi đặt. Nhờ không gian nhỏ, STIR hợp với cặp đôi hoặc nhóm bạn ít người muốn ngồi gần quầy, thong thả thưởng thức từng ly; cuối tuần bạn nên đặt bàn trước để chắc chỗ."
         ],
         "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
         "faq": [
           {
             "q": "STIR có gì đặc biệt?",
-            "a": "Cocktail làm từ hương vị đường phố Việt như nước mía, xôi mít, trong một không gian gạch trần kiểu Indochine."
+            "a": "Cocktail lấy cảm hứng từ nguyên liệu và món quen của ẩm thực Việt như nước mía, xôi mít, trong không gian gạch trần kiểu Indochine."
           },
           {
             "q": "Quán có đồ uống không cồn không?",
@@ -15340,7 +15344,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Madam Kew nằm trên tầng lầu phía trên nhà hàng Quince, ở phường Nguyễn Thái Bình, Quận 1. Không gian lấy cảm hứng từ câu chuyện về nhân vật Madam Kew và phong cách Sài Gòn pha nét Thượng Hải xưa.",
+      "desc": "Madam Kew nằm trên tầng lầu phía trên nhà hàng Quince, ở phường Nguyễn Thái Bình, Quận 1. Không gian lấy cảm hứng từ Sài Gòn thập niên 1930–1940 pha nét Thượng Hải và Á Đông xưa.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -15392,7 +15396,7 @@
         "checked": "2026-12-23",
         "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
-          "Ánh đèn vàng ấm, đồ trang trí mang nét Trung Hoa xưa, nhân viên mặc trang phục cổ điển. Ở lối vào có chiếc tủ cũ nhiều ngăn kéo, bên cạnh là điện thoại quay số và bàn tính; trên ban công dài treo những chiếc đèn lồng đỏ. Điểm riêng của quán là cách pha chế. Bạn có thể chia sẻ khẩu vị với bartender để được gợi ý đồ uống phù hợp. Lịch nhạc nên hỏi trước khi đi. Madam Kew hợp với cặp đôi, nhóm bạn nhỏ và những ai thích một buổi tối có chút kể chuyện. Bạn có thể ăn tối ở Quince rồi lên lầu uống tiếp."
+          "Ánh đèn vàng ấm, đồ trang trí mang nét Trung Hoa xưa, nhân viên mặc trang phục cổ điển. Theo ghi nhận từ các bài review công khai, lối vào đặt chiếc tủ gỗ nhiều ngăn kéo cùng đồ xưa như điện thoại quay số và bàn tính; ban công dài treo đèn lồng đỏ. Điểm riêng của quán là cách pha chế. Bạn có thể chia sẻ khẩu vị với bartender để được gợi ý đồ uống phù hợp. Lịch nhạc nên hỏi trước khi đi. Madam Kew hợp với cặp đôi, nhóm bạn nhỏ và những ai thích một buổi tối có chút kể chuyện. Bạn có thể ăn tối ở Quince rồi lên lầu uống tiếp."
         ],
         "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
         "faq": [
@@ -16013,7 +16017,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Dram Bar là cocktail bar phong cách speakeasy tại 2 Đặng Hữu Phổ, Thảo Điền, nằm phía trên nhà hàng Stoker và vào qua một cánh cửa ẩn. Quán lấy whisky làm trọng tâm và chú trọng làm mới các công thức cocktail cổ điển, bên cạnh mocktail. Không gian nhỏ, ấm cúng, phù hợp cho buổi hẹn hoặc nhóm bạn muốn thưởng thức đồ uống tinh tế ở khu Thảo Điền.",
+      "desc": "Dram Bar là cocktail bar phong cách speakeasy tại 2 Đặng Hữu Phổ, Thảo Điền, nằm phía trên nhà hàng Stoker và vào qua một cánh cửa ẩn. Quán lấy whisky làm trọng tâm và chú trọng làm mới các công thức cocktail cổ điển. Không gian nhỏ, ấm cúng, phù hợp cho buổi hẹn hoặc nhóm bạn muốn thưởng thức đồ uống tinh tế ở khu Thảo Điền.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -35980,7 +35984,7 @@
       "guide": {
         "checked": "2026-12-23",
         "notes": [
-          "Quán hướng đến khách yêu hip-hop, R&B và trap; khách cần đủ 18 tuổi. Theo trang chính thức, quán mở 20:00 – 03:00 từ Thứ Năm đến Chủ nhật, sức chứa 200 khách; bạn mặc gọn gàng, không đi dép lê, không mặc áo ba lỗ. Nguồn công khai ghi quán chuyển sang địa điểm mới ở phường Cửa Nam trong tháng 10/2026, nên bạn hãy gọi tổng đài hỏi đúng chỗ trước khi đi. Người thích EDM hay nhạc club đại chúng có thể thấy chưa hợp gu. Nhóm đông nên giữ bàn trước và hỏi luôn khu ngồi phù hợp."
+          "Quán hướng đến khách yêu hip-hop, R&B và trap; khách cần đủ 18 tuổi. Theo trang chính thức, quán mở 20:00 – 03:00 từ Thứ Năm đến Chủ nhật, sức chứa 200 khách; bạn mặc gọn gàng, không đi dép lê, không mặc áo ba lỗ và không mặc quần short thể thao. Nguồn công khai ghi quán chuyển sang địa điểm mới ở phường Cửa Nam trong tháng 10/2026, nên bạn hãy gọi tổng đài hỏi đúng chỗ trước khi đi. Người thích EDM hay nhạc club đại chúng có thể thấy chưa hợp gu. Nhóm đông nên giữ bàn trước và hỏi luôn khu ngồi phù hợp."
         ],
         "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
         "faq": [
