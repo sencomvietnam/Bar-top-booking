@@ -1217,6 +1217,9 @@ const SRC_META = new Map(); // đường dẫn ảnh -> imageSeo của quán/kar
 for (const e of [...BARS, ...KTV]) (e.imageSeo || []).forEach((m, i) => { const s = (e.images || [])[i] || m.src; if (s && !SRC_META.has(relImg(s))) SRC_META.set(relImg(s), m); });
 const ktvAddr = k => HIDE_ADDR ? [k.ward, k.area].filter(Boolean).join(', ') : (k.addr && k.addr.toLowerCase().includes(k.area.toLowerCase())) ? k.addr : [k.addr, k.area].filter(Boolean).join(', ');
 const ktvPrice = k => k.price && k.price.length === 2 ? `${k.price[0]}k–${k.price[1]}k/giờ` : 'Gọi để lấy bàn ngay';
+/* Mốc thời gian của giờ, giá karaoke lấy từ nguồn ngoài (k.ref, 23/12/2026): luôn hiện kèm con số. */
+const ktvRef = k => k.ref ? ` (tham khảo, ${k.ref})` : '';
+const ktvPriceRef = k => ktvPrice(k) + (k.price && k.price.length === 2 ? ktvRef(k) : '');
 const MEMBER_BN = () => `<a class="mbn" href="${href('thanh-vien/')}"><span>🎁</span><span class="mbn-t"><b>Thành viên<i class="mbn-x"> TopChill</i></b> · ưu đãi mỗi tháng<i class="mbn-x">, giảm đến 10% bill</i></span><span class="mbn-go">Đăng ký ›</span></a>`;
 const imageSeo = (entity, i, fallback) => (entity.imageSeo || [])[i] || { src: (entity.images || [])[i], alt: fallback, title: fallback, caption: fallback };
 /* ---------- Ảnh lớn trên Google (18/12/2026) ----------
@@ -1317,7 +1320,7 @@ function ktvCard(k, i) {
   <a class="kv-img" href="${href(k.path)}">${ktvPh(k)}${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}${i != null ? `<span class="kv-no">#${i + 1}</span>` : ''}</a>
   <div class="kv-b"><h3><a href="${href(k.path)}">${esc(k.name)}</a></h3>
   <p class="kv-ad">📍 ${esc(ktvAddr(k))}</p>
-  <p class="kv-meta"><span>💰 ${esc(ktvPrice(k))}</span>${k.hours ? `<span>🕘 ${esc(k.hours)}</span>` : ''}</p>
+  <p class="kv-meta"><span>💰 ${esc(ktvPrice(k))}</span>${k.hours ? `<span>🕘 ${esc(k.hours)}</span>` : ''}${k.ref ? `<span>${esc(ktvRef(k).trim())}</span>` : ''}</p>
   <div class="kv-acts"><a class="kv-call" href="tel:${TELN}"><i class="ic ic-call" aria-hidden="true"></i> Gọi ngay</a>${LINK_AN[k.path] !== undefined ? `<a class="kv-book" href="https://zalo.me/${CFG.zalo}" target="_blank" rel="noopener nofollow">Đặt phòng</a>` : `<a class="kv-book" href="${href(k.path)}#dat-phong">Đặt phòng</a>`}</div></div></article>`;
 }
 function ktvListPage() {
@@ -1363,8 +1366,10 @@ function ktvFaq(k) {
   if (NOINDEX_FOLLOW.has(k.path)) return [];
   const hl = CFG.hotline, faq = [];
   faq.push({ q: `${k.name} ở khu vực nào?`, a: `${k.name} ở ${ktvAddr(k)}, Hà Nội.${HIDE_ADDR ? ` Gọi ${hl} hoặc nhắn Zalo để nhận địa chỉ chính xác.` : ''}` });
-  if (k.hours) faq.push({ q: `${k.name} mở cửa mấy giờ?`, a: `${k.name} ${/^mở/i.test(k.hours) ? k.hours.charAt(0).toLowerCase() + k.hours.slice(1) : 'mở cửa ' + k.hours}. Giờ có thể thay đổi, gọi ${hl} để xác nhận trước khi đến.` });
-  if (k.price && k.price.length === 2) faq.push({ q: `Giá phòng ở ${k.name} bao nhiêu?`, a: `Giá phòng tham khảo ${ktvPrice(k)}. Giá có thể thay đổi, gọi ${hl} để xác nhận trước khi đến.` });
+  const own = (k.seo && k.seo.faq) || [], has = re => own.some(f => re.test(f.q));
+  faq.push(...own);
+  if (k.hours && !has(/mấy giờ/i)) faq.push({ q: `${k.name} mở cửa mấy giờ?`, a: `${k.name} ${/^mở/i.test(k.hours) ? k.hours.charAt(0).toLowerCase() + k.hours.slice(1) : 'mở cửa ' + k.hours}${ktvRef(k)}. Giờ có thể thay đổi, gọi ${hl} để xác nhận trước khi đến.` });
+  if (k.price && k.price.length === 2 && !has(/giá/i)) faq.push({ q: `Giá phòng ở ${k.name} bao nhiêu?`, a: `Giá phòng ${k.ref ? '' : 'tham khảo '}${ktvPriceRef(k)}. Giá có thể thay đổi, gọi ${hl} để xác nhận trước khi đến.` });
   const feats = (k.features || []).filter(f => !/giá|cọc|giảm|ưu đãi|%/i.test(f)).slice(0, 3);
   if (faq.length < 3 && feats.length) faq.push({ q: `${k.name} có gì nổi bật?`, a: feats.map(f => f.replace(/[.\s]+$/, '')).join('. ') + '.' });
   faq.push({ q: `Đặt phòng ở ${k.name} thế nào?`, a: `Gọi ${hl}, nhắn Zalo hoặc Telegram để giữ phòng, hoặc gửi yêu cầu ở mục Đặt phòng trên trang này. Tổng đài gọi lại xác nhận phòng.` });
@@ -1387,7 +1392,7 @@ function ktvPage(k) {
   <div class="kv-head"><div class="kv-img big">${ktvPh(kv, 1200, { eager: true, set: 'ktv' })}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a>${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}
     <div class="kv-ov"><span class="kv-eb">🎤 Karaoke · ${esc(k.area)}</span><h1>${esc(k.name)}</h1><p class="kv-ad">📍 ${esc(ktvAddr(k))}, Hà Nội · ${HIDE_ADDR ? `<a href="${ZALO_URL}" target="_blank" rel="noopener">Nhắn lấy địa chỉ</a>` : `<a href="${maps}" target="_blank" rel="noopener">Chỉ đường</a>`}</p></div></div>
   <div class="kv-side">
-  <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi')}</b></div>${k.segment ? `<div><small>Phân khúc</small><b>${esc(k.segment)}</b></div>` : ''}</div>
+  <div class="kv-facts"><div><small>Giá phòng</small><b>${esc(ktvPrice(k))}</b></div><div><small>Giờ mở cửa</small><b>${esc(k.hours || 'Gọi hỏi')}</b></div>${k.ref ? `<div><small>Giờ, giá tham khảo</small><b>${esc(k.ref)}</b></div>` : ''}${k.segment ? `<div><small>Phân khúc</small><b>${esc(k.segment)}</b></div>` : ''}</div>
   ${k.features && k.features.length ? `<div class="kv-feat">${k.features.slice(0, 4).map(f => `<span>✓ ${esc(f)}</span>`).join('')}</div>` : ''}
   ${C3('Gọi, nhắn Zalo hoặc Telegram để giữ phòng')}<div class="kv-cta"><a class="kv-book big" href="#dat-phong">📝 Đặt phòng online</a></div>
   <p class="kv-free">Không cần cọc · tổng đài xác nhận phòng trong vài phút</p>${MEMBER_BN()}</div></div>
@@ -1398,8 +1403,9 @@ ${k.images && k.images.length > 1 ? galleryHtml(kv.images, i => imageSeo(kv, i, 
   <h2>Giới thiệu ${esc(k.name)}</h2>${k.desc ? `<p>${esc(k.desc)}</p>` : ''}
   ${k.stockImage ? `<p class="kv-note">${esc(k.stockImage.notice)} · <a href="${esc(k.stockImage.source)}" target="_blank" rel="nofollow noopener">${esc(k.stockImage.credit)}</a></p>` : ''}
   ${k.features && k.features.length ? `<h3>Điểm nổi bật</h3><ul>${k.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
-  <table class="kv-tb"><tr><th>${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><td>${esc(ktvAddr(k))}, Hà Nội${HIDE_ADDR ? ADDR_ASK : ''}</td></tr>${k.segment ? `<tr><th>Phân khúc</th><td>${esc(k.segment)}</td></tr>` : ''}<tr><th>Giá phòng tham khảo</th><td>${esc(ktvPrice(k))}</td></tr><tr><th>Giờ mở cửa</th><td>${esc(k.hours || 'Gọi tổng đài để xác nhận')}</td></tr></table>
-  <p class="kv-note">Thông tin tổng hợp từ nguồn công khai, giá và giờ có thể thay đổi. Gọi ${esc(CFG.hotline)} để xác nhận trước khi đến.</p>
+  <table class="kv-tb"><tr><th>${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><td>${esc(ktvAddr(k))}, Hà Nội${HIDE_ADDR ? ADDR_ASK : ''}</td></tr>${k.segment ? `<tr><th>Phân khúc</th><td>${esc(k.segment)}</td></tr>` : ''}<tr><th>Giá phòng${k.ref ? '' : ' tham khảo'}</th><td>${esc(ktvPriceRef(k))}</td></tr><tr><th>Giờ mở cửa</th><td>${k.hours ? esc(k.hours + ktvRef(k)) : 'Gọi tổng đài để xác nhận'}</td></tr></table>
+  ${k.seo && k.seo.bang ? `<h3>Giá phòng theo số người${esc(ktvRef(k))}</h3><table class="kv-tb">${k.seo.bang.map(x => `<tr><th>${esc(x[0])}</th><td>${esc(x[1])}</td></tr>`).join('')}</table>` : ''}
+  <p class="kv-note">Thông tin tổng hợp từ nguồn công khai, giá và giờ có thể thay đổi. Gọi ${esc(CFG.hotline)} để xác nhận trước khi đến.${k.seo && k.seo.src.length ? ` Tham khảo: ${k.seo.src.map(x => `<a href="${esc(x.u)}" target="_blank" rel="nofollow noopener">${esc(x.n)}</a>`).join(', ')} (xem 23/12/2026).` : ''}</p>
 </div></section>
 <section class="sec" id="dat-phong"><div class="wrap narrow">
   <form class="gb-form kv-form" id="kvForm" novalidate><h2>🎤 Đặt phòng ${esc(k.name)}</h2>
@@ -1417,7 +1423,7 @@ m.textContent='Đang gửi…';m.className='gb-msg';var d=f.date.value.split('-'
 fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:${JSON.stringify(CFG.web3formsKey || '')},subject:'Đặt phòng karaoke: '+${JSON.stringify(k.name)}+' · '+f.time.value+' '+d+' · '+f.n.value+' người · '+ph,from_name:'TopChill karaoke','Quán':${JSON.stringify(k.name + ' – ' + k.addr + ', ' + k.area)},'Ngày':d,'Giờ':f.time.value,'Số người':f.n.value,'Loại phòng':f.room.value,'SĐT':ph})}).then(function(r){return r.json()}).then(function(j){if(j.success===false)throw 0;m.innerHTML='✅ Đã gửi! Tổng đài sẽ gọi lại xác nhận phòng trong vài phút.';m.className='gb-msg ok';try{window.tcConv&&tcConv('form');gtag('event','generate_lead',{method:'karaoke'})}catch(e){}})
 .catch(function(){m.innerHTML='Chưa gửi được. Gọi <a href="tel:${TELN}">${esc(CFG.hotline)}</a> để giữ phòng.';m.className='gb-msg bad'})}})();</script>`;
   LM_SIG.set(k.path, lmSig('ktv', k, faq.length ? { faq } : null)); LM_VKEY.set(k.path, 'ktv:' + k.id); // trang không có hỏi đáp: chữ ký giữ nguyên như cũ
-  write(k.path + 'index.html', page({ title: clip(`${k.name} – karaoke ${k.area}, Hà Nội: giá phòng, đặt phòng`, 65), desc: clip(`${k.name} ở ${ktvAddr(k)}, Hà Nội. ${k.segment ? `${k.segment}, ` : ''}${ktvPrice(k)}. Xem giờ mở cửa và đặt phòng karaoke không cần cọc qua TopChill.`, 160), pathRel: k.path, image: kCrops.length ? kCrops[0].src : main ? main.src : undefined, ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#dat-phong', 'Gọi giữ phòng'), promo: false }));
+  write(k.path + 'index.html', page({ title: k.seo ? k.seo.title : clip(`${k.name} – karaoke ${k.area}, Hà Nội: giá phòng, đặt phòng`, 65), desc: k.seo ? k.seo.desc : clip(`${k.name} ở ${ktvAddr(k)}, Hà Nội. ${k.segment ? `${k.segment}, ` : ''}${ktvPrice(k)}. Xem giờ mở cửa và đặt phòng karaoke không cần cọc qua TopChill.`, 160), pathRel: k.path, image: kCrops.length ? kCrops[0].src : main ? main.src : undefined, ld, active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#dat-phong', 'Gọi giữ phòng'), promo: false }));
 }
 
 /* Sơ đồ web dạng HTML: mọi trang bar, karaoke, bài viết đều có liên kết nội bộ từ một trang được thu thập thường xuyên. */
@@ -1627,7 +1633,7 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
     potentialAction: { '@type': 'ReserveAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + bookHref(b), inLanguage: 'vi-VN' }, provider: { '@id': SITE + '/#org' } } };
   // Giờ mở cửa chỉ khi đã xác minh (hoursKnown === true), không đưa giờ ước tính vào schema.
   if (b.hoursKnown === true) biz.openingHours = b.guide?.ld || `Mo-Su ${b.hours.replace(/\s/g, '').replace('–', '-')}`;
-  if (pk) biz.priceRange = `${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ`;
+  if (pk && !(b.priceEst && b.guide)) biz.priceRange = `${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ`;
   { const f = b.facts || {};
     if (f.capacity) biz.maximumAttendeeCapacity = f.capacity;
     const am = [f.vip && 'Khu VIP', f.privateRoom === true && 'Phòng riêng'].filter(Boolean);
