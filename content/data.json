@@ -17344,7 +17344,7 @@
         "/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-03-topchill.webp"
       ],
-      "hoursKnown": true,
+      "hoursKnown": false,
       "priceKnown": true,
       "priceEst": true,
       "boost": "top",
