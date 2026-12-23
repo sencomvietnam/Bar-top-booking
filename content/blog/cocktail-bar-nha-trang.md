@@ -29,7 +29,7 @@ Nhiều danh sách "bar Nha Trang" trộn cả rooftop, beach club và quầy co
 
 ### Hybrid Nha Trang
 
-Theo [trang The 50 Discovery](https://www.the50.com/discovery/Establishments/Vietnam/Nha-Trang/Hybrid.html), Hybrid mở năm 2019, do Lâm Dương, người Nha Trang, lập nên, và đứng hạng 96 trong Asia's 50 Best Bars 2021. Bài của [Vietcetera](https://vietcetera.com/en/skip-the-tourist-traps-here-are-nha-trangs-5-hidden-gems-for-a-perfect-drink) (tháng 2/2024) mô tả không gian nhỏ cho khoảng 40 khách, trần đèn mô phỏng sóng biển, và nêu tên các ly Black Tomato, Koji Sour, Khổ Qua Đi. Bài này đã gần hai năm, nên hãy hỏi quán còn những ly đó không.
+Theo [trang The 50 Discovery](https://www.the50.com/discovery/Establishments/Vietnam/Nha-Trang/Hybrid.html), Hybrid mở năm 2019, do Lâm Dương, người Nha Trang, lập nên, và đứng hạng 96 trong Asia's 50 Best Bars 2021. Bài của [Vietcetera](https://vietcetera.com/en/skip-the-tourist-traps-here-are-nha-trangs-5-hidden-gems-for-a-perfect-drink) (tháng 2/2024) mô tả không gian nhỏ cho khoảng 40 khách, trần đèn mô phỏng sóng biển, và nêu tên các ly Black Tomato, Koji Sour, Khổ Qua Đi. Bài này đăng từ tháng 2/2024, đã gần ba năm, nên hãy hỏi quán còn những ly đó không.
 
 ![Trần đèn uốn lượn như sóng trong không gian Hybrid Nha Trang, cocktail bar ở Nha Trang - TopChill](/img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-02-topchill.webp)
 *Hybrid Nha Trang.*
@@ -55,12 +55,12 @@ Theo cùng bài Vietcetera, Wolpertinger mở năm 2023, do bartender Trần Ngu
 | [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/) | Rooftop trên khách sạn, tầng 28 | 17:00 – 00:00 | Muốn tầm nhìn |
 | [Skylight Nha Trang](/bar/skylight-nha-trang/) | Rooftop beach club | 17:00 – 00:45 | Muốn nhạc, đông người |
 
-Altitude cũng có quầy bar, nhưng nằm sát cửa kính nhìn ra thành phố.
+Altitude cũng có quầy bar, nằm sát cửa kính nhìn ra thành phố. Quán hợp hơn khi bạn ưu tiên tầm nhìn từ tầng cao.
 
 ![Quầy bar sát cửa kính nhìn ra thành phố tại Altitude Rooftop Bar, Nha Trang - TopChill](/img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp)
 *Altitude Rooftop Bar.*
 
-Với Skylight, khu Rooftop Beach Club không nhận khách dưới 18 tuổi sau 21:00 (theo trang quán TopChill).
+Với Skylight, trang quán TopChill ghi khu sàn nhảy không nhận khách dưới 18 tuổi sau 21:00.
 
 ## Cần hỏi gì trước khi đặt
 

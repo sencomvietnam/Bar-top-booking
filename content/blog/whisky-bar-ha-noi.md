@@ -1,6 +1,6 @@
 ---
 title: "Whisky bar Hà Nội: 5 quán, quán nào có nhiều loại whisky?"
-description: "Whisky bar Hà Nội: Angelina và The Hudson Rooms được ghi có khoảng 200 loại whisky. So 5 quán theo nguồn, giờ mở và câu cần hỏi khi đặt bàn."
+description: "Whisky bar Hà Nội: Angelina và The 371 Bar được ghi có hơn 200 loại whisky, The Hudson Rooms khoảng 200 nhãn. So 5 quán và câu cần hỏi khi đặt bàn."
 keyword: "whisky bar Hà Nội"
 date: 2026-12-23
 updated: 2026-12-23
@@ -23,7 +23,7 @@ Một quán có chữ "whisky" trong tên chưa chắc có nhiều whisky. Bài 
 |---|---|---|---|
 | [Angelina](/bar/angelina-sofitel-legend-metropole/) | Hoàn Kiếm | Hơn 200 loại, có lounge whisky và xì gà | Quầy bar 11:00 – 01:00 |
 | The Hudson Rooms | Hoàn Kiếm | Khoảng 200 nhãn | T2 – T5 từ 17:30, T6 – CN từ 11:30, đến 00:00 |
-| The 371 Bar | Phố cổ | Hơn 200 loại (theo Wanderlog) | Gọi xác nhận |
+| The 371 Bar | Phố cổ | Hơn 200 loại (theo Wanderlog) | 20:00 – 00:00, thứ Năm đến thứ Bảy theo Wanderlog, cần gọi lại |
 | [The Alchemist](/bar/the-alchemist-cocktail-bar/) | Hoàn Kiếm | Gợi ý cho người thích whisky, không nêu số loại | Từ 18:00 |
 | [The Astro](/bar/the-astro-ha-noi-whisky-va-cocktail-bar/) | Ba Đình | Chưa có, chỉ có tên quán | Gọi xác nhận |
 
@@ -45,13 +45,13 @@ Quầy phục vụ đồ uống 11:00 – 01:00. DJ chơi từ thứ Ba đến t
 
 ### The Hudson Rooms, Capella Hanoi
 
-Theo Asia Bars, đây là bar tầng thượng khoảng 120 chỗ, lấy cảm hứng từ New York thập niên 1920. Danh mục whisky khoảng 200 nhãn, và quán có kiểu dùng hàu cùng whisky. Quán chưa có trang riêng trên TopChill, bạn gọi tổng đài để hỏi có giữ chỗ giúp được không.
+Theo Asia Bars, đây là bar tầng thượng khoảng 120 chỗ, lấy cảm hứng từ New York thập niên 1920. Danh mục whisky khoảng 200 nhãn và quán có kiểu dùng hàu cùng whisky. Quán chưa có trang riêng trên TopChill, bạn gọi tổng đài để hỏi có giữ chỗ giúp được không.
 
 ## Hai quán nhỏ ở khu phố cổ
 
 ### The 371 Bar
 
-Wanderlog mô tả đây là quán nhỏ có hơn 200 loại whisky, nhiều single malt, chủ quán trực tiếp tư vấn. Tầng một ngồi gần quầy, tầng trên riêng tư hơn. Một nhận xét của khách trên trang này nói quán không có đồ ăn, và khá bí khi đông. Chúng tôi chưa xác nhận được giờ mở hiện tại, nên bạn cần gọi trước.
+Wanderlog mô tả đây là quán nhỏ có hơn 200 loại whisky, nhiều single malt, chủ quán trực tiếp tư vấn. Tầng một ngồi gần quầy, tầng trên riêng tư hơn. Một nhận xét của khách trên trang này (tháng 11/2026) nói quán không có đồ ăn, bên trong khá bí và nóng. Wanderlog ghi quán chỉ mở 20:00 – 00:00 từ thứ Năm đến thứ Bảy. Bạn vẫn nên gọi xác nhận giờ hiện tại trước khi đi.
 
 ### The Alchemist Cocktail Bar
 

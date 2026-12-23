@@ -37,14 +37,14 @@ Theo [trang chính thức của Hôtel des Arts Saigon](https://www.hoteldesarts
 
 ### Saigon Saigon Rooftop Bar
 
-Quán ở tầng 9 khách sạn Caravelle, có ban công ngoài trời nhìn ra Nhà hát Thành phố, theo [MIA.vn](https://mia.vn/cam-nang-du-lich/saigon-saigon-rooftop-bar-18346). Cùng nguồn này ghi quán mở 16:00 – 01:00, nhạc sống từ 21:00 mỗi đêm. Tiếng nhạc có thể át lời bạn nói, nên lúc hoàng hôn hợp để cầu hôn hơn giờ diễn. Hãy gọi xác nhận giờ trước khi chốt.
+Quán ở tầng 9 khách sạn Caravelle, có ban công ngoài trời nhìn ra Nhà hát Thành phố, theo [MIA.vn](https://mia.vn/cam-nang-du-lich/saigon-saigon-rooftop-bar-18346). Cùng nguồn này ghi quán mở 16:00 – 01:00, nhạc sống từ 21:00 mỗi đêm. Theo chúng tôi, tiếng nhạc có thể át lời bạn nói, nên lúc hoàng hôn dễ ngỏ lời hơn giờ diễn. Hãy gọi xác nhận giờ trước khi chốt.
 
 ![Bàn ghế rooftop sàn caro lúc hoàng hôn tại Saigon Saigon Rooftop Bar, Sài Gòn - TopChill](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 *Saigon Saigon Rooftop Bar.*
 
 ### Banana Mama Rooftop Bar & Kitchen Saigon
 
-Theo [MIA.vn](https://mia.vn/cam-nang-du-lich/banana-mama-rooftop-bar-kitchen-saigon-18165), quán ở tầng 10. Không gian có sofa, ô che ngoài trời và bàn dài cho nhóm. Hợp khi bạn muốn bạn bè có mặt cùng chúc mừng. Quán có nhạc sôi động vào cuối tuần, nên hỏi thử một tối trong tuần. Giờ mở cần gọi xác nhận.
+Theo [MIA.vn](https://mia.vn/cam-nang-du-lich/banana-mama-rooftop-bar-kitchen-saigon-18165), quán ở tầng 10. Quán có khu sofa và bàn dài cho nhóm. Ảnh không gian cho thấy chỗ ngồi ngoài trời có ô che. Hợp khi bạn muốn bạn bè có mặt cùng chúc mừng. Cuối tuần quán có nhạc sôi động, nên bạn có thể hỏi một tối giữa tuần. MIA.vn ghi quán nghỉ thứ Hai; hãy gọi xác nhận ngày và giờ mở trước khi chốt.
 
 ![Sofa gối màu và ô che ngoài trời tại Banana Mama Rooftop Bar, Sài Gòn - TopChill](/img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-01-topchill.webp)
 *Banana Mama Rooftop Bar & Kitchen Saigon.*
@@ -55,7 +55,7 @@ Theo [MIA.vn](https://mia.vn/cam-nang-du-lich/banana-mama-rooftop-bar-kitchen-sa
 |---|---|---|---|
 | [Social Club](/bar/social-club-rooftop-bar/) | 24 | 15:00 – 00:00 (T6, T7 đến 01:00) | Có hỗ trợ dịp đặc biệt không, ở mức nào |
 | [Saigon Saigon](/bar/saigon-saigon-rooftop-bar/) | 9 | 16:00 – 01:00 theo MIA.vn, cần gọi lại | Giờ nhạc sống, chỗ ngồi xa loa |
-| [Banana Mama](/bar/banana-mama-rooftop-bar-va-kitchen-saigon/) | 10 | Gọi xác nhận | Khu ngồi ngoài trời, thời tiết |
+| [Banana Mama](/bar/banana-mama-rooftop-bar-va-kitchen-saigon/) | 10 | Từ 16:00, nghỉ thứ Hai theo MIA.vn, cần gọi lại | Khu ngồi ngoài trời, thời tiết |
 
 ## Danh sách câu hỏi gửi quán
 
@@ -74,7 +74,7 @@ Số khách, thời lượng và phí trang trí đều do quán quyết định
 
 > "Mình muốn đặt bàn cho 2 người tối [ngày], khoảng [giờ], ở [tên quán]. Đây là dịp đặc biệt và mình muốn giữ bất ngờ nên nhờ không nhắc với người đi cùng. Quán có hỗ trợ trang trí đơn giản và nhờ nhân viên giúp không? Nếu có, báo giúp mình chi phí từng phần."
 
-Gọi 0838 000 222 để TopChill gửi yêu cầu cho bạn. Yêu cầu đặt qua TopChill ở trạng thái chờ xác nhận. Yêu cầu vừa gửi chưa phải bàn đã xác nhận. Không lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm.
+Gọi 0838 000 222 để TopChill gửi yêu cầu cho bạn. Yêu cầu gửi qua TopChill đang chờ xác nhận, chưa phải bàn đã chốt. Không lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm.
 
 ## Câu hỏi thường gặp
 
