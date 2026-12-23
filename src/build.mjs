@@ -1907,6 +1907,8 @@ function homePage() {
   /* Bài Countdown theo thành phố: thẻ ảnh nhỏ có chú thích, tải sau. Tự ẩn từ 02/01/2027. */
   const countdownLinks = CITIES.map(c => ({ c, p: countdownOf(c) })).filter(x => x.p);
   const cdSet = new Set(countdownLinks.map(x => x.p));
+  // Link bài Noel, tự ẩn từ 26/12/2026.
+  const noel0 = TODAY_VN <= '2026-12-25' ? postBySlug('bar-noel-sai-gon-ha-noi') : null, noelPost = postIndexed(noel0) ? noel0 : null;
   const cdFig = x => { const ss = imgSet(x.p.cover, 'list'), th = ss ? ss.srcset.split(', ')[0].split(' ')[0] : UNS(x.p.cover, 400), d = imgDim(x.p.cover), h = d ? Math.round(400 * d[1] / d[0]) : 225; return `<a href="${href(x.p.path)}" style="text-decoration:none;color:inherit"><figure style="margin:0"><img src="${esc(th)}"${ss ? ` srcset="${ss.srcset}" sizes="(max-width:720px) 46vw, 275px"` : ''} alt="${esc(x.p.coverAlt)}" width="400" height="${h}" loading="lazy" decoding="async" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block"><figcaption style="padding:8px 2px 0;font-weight:700;font-size:14px">Countdown 2027 ${esc(x.c.name)}</figcaption></figure></a>`; };
   const pillarLinks = Object.entries(PILLAR).map(([id, slug]) => ({ c: cityOf(id), p: postBySlug(slug) })).filter(x => x.c && postIndexed(x.p));
   /* Hỏi đáp trang chủ (21/12/2026): chỉ dùng sự thật đã in trên trang chủ (số quán, số thành phố, khu vực, loại hình, cách đặt bàn,
@@ -1924,7 +1926,8 @@ function homePage() {
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
     <div class="grid">${POSTS.filter(p => postIndexed(p) && !cdSet.has(p)).slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Cẩm nang bar theo thành phố</h3>
-    <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}${countdownLinks.length ? `
+    <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}${noelPost ? `
+    <p style="margin:18px 0 0"><a class="lnk" href="${href(noelPost.path)}">Noel 24/12 đi bar ở đâu: giờ và giá đã công bố →</a></p>` : ''}${countdownLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Countdown 2027: đêm 31/12 đi đâu</h3>
     <div class="cd-grid">${countdownLinks.map(cdFig).join('')}</div>` : ''}
   </div></section>` : '') + `

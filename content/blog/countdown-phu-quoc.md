@@ -1,6 +1,6 @@
 ---
 title: "Countdown 2027 Phú Quốc: đi bar đêm 31/12, đặt bàn"
-description: "Countdown 2027 Phú Quốc đêm 31/12/2026: Mega Countdown ở Thị trấn Hoàng Hôn, giá vé, pháo hoa 0 giờ, tiệc ở INK 360, AURA, rooftop, beach club và cách đặt bàn."
+description: "Countdown 2027 Phú Quốc đêm 31/12/2026: Mega Countdown ở Thị trấn Hoàng Hôn, giá vé, pháo hoa 0 giờ, tiệc ở INK 360, OCSEN, Sailing Club, AURA và cách đặt bàn."
 keyword: "countdown 2027 phú quốc"
 date: 2026-12-11
 updated: 2026-12-23
@@ -8,10 +8,10 @@ cover: /img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc
 coverAlt: "TopChill: không gian INK 360 Rooftop Bar, Phú Quốc"
 tags: [Countdown, Giao thừa, Phú Quốc]
 city: pq
-bars: [ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, ocsen-beach-bar-va-club, sunset-sanato-beach-club, sailing-club-phu-quoc, night-beach, luna-bar, happy-bear-beer-bar]
+bars: [ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, ocsen-beach-bar-va-club, sunset-sanato-beach-club, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, night-beach, luna-bar, happy-bear-beer-bar]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Phú Quốc lớn nhất là Phu Quoc Mega Countdown 2027 tại Thị trấn Hoàng Hôn (Sunset Town). Khán đài mở từ 22:00 ngày 31/12/2026, pháo hoa bắn lúc 0 giờ và kéo dài khoảng 15 phút, vé online từ 970.000 đồng. Muốn dự tiệc ở bar, [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) và AURA Beach Club (Mövenpick) có chương trình đêm này. Giữ bàn bar trên đảo, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+**Trả lời nhanh:** Countdown 2027 Phú Quốc lớn nhất là Phu Quoc Mega Countdown 2027 tại Thị trấn Hoàng Hôn (Sunset Town). Khán đài mở từ 22:00 ngày 31/12/2026, pháo hoa bắn lúc 0 giờ và kéo dài khoảng 15 phút, vé online từ 970.000 đồng. Muốn dự tiệc ở bar, [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/), [OCSEN](/bar/ocsen-beach-bar-va-club/), [Sailing Club](/bar/sailing-club-phu-quoc/), [Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/) và AURA Beach Club (Mövenpick) có chương trình đêm này. Giữ bàn bar trên đảo, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Phần chọn quán ở dưới dùng giờ mở cửa và mức chi ngày thường, lấy từ trang quán trên TopChill; lịch đêm 31/12 bạn nên gọi hỏi trước. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -39,10 +39,23 @@ Nguồn: [Sun World, trang Phu Quoc Mega Countdown 2027](https://sunworld.vn/phu
 | Nơi | Giờ | Giá theo nguồn |
 |---|---|---|
 | [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/), InterContinental, Bãi Trường | Từ 21:00 | 2.200.000++ đồng/khách |
+| [OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/), Bãi Trường | 16:00 đến 06:00 ngày 01/01 | Vé online đã hết, kể cả VIP (xem 23/12); hỏi quán có bán tại cửa không |
+| [Sailing Club Phu Quoc](/bar/sailing-club-phu-quoc/), Bãi Trường | Gala từ 19:30, DJ đến 03:00 | Người lớn 2.000.000 đồng; trẻ em 1.000.000 đồng |
+| [Sunset Beach Bar & Restaurant](/bar/sunset-beach-bar-va-restaurant/), Dương Đông | Từ 16:30 | Vào cửa miễn phí |
 | AURA Beach Club, Mövenpick, bãi Ông Lang | 23:00 đến 01:00 | Người lớn 1.100.000 đồng nett; trẻ 6 đến dưới 12 tuổi 650.000 đồng nett |
 | Amber Sands Beach Club, Crowne Plaza Phu Quoc Starbay, Bãi Dài | 22:00 đến 01:00 | Người lớn 1.499.000++ đồng |
 
 Nguồn (xem ngày 23/12/2026): [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho giờ và giá trẻ em ở AURA; [Nara Travel Notes](https://naratravelnotes.com/new-years-eve-in-phu-quoc/) cho các giá còn lại. Nara là blog du lịch, không phải trang của khách sạn, nên bạn hãy hỏi khách sạn trước khi thanh toán. Giá "++" thường chưa gồm phí phục vụ và thuế. AURA và Crowne Plaza chưa có trang trên TopChill.
+
+Ba tiệc bên biển đêm 31/12 có gì:
+
+- **OCSEN:** 4 DJ thay nhau, 2 sàn nhảy, 3 quầy bar, múa lửa, pháo hoa và lửa trại. [Trang bán vé của quán](https://www.ocsenbeachbar.com/event-details/nye-31-dec-2026-ocsen-beach-bar-club) báo đã hết vé; danh sách tiết mục từ [Phu Quoc Pulse](https://phuquocpulse.com/post/cmuwmvrgi0001jn04tlvhrhpp?locale=en).
+- **Sailing Club:** The Grand Grill Gala từ 19:30, laser lúc 21:05, múa lửa lúc 23:15, sau đó DJ chơi đến 03:00. Nguồn: [Phu Quoc Pulse](https://phuquocpulse.com/post/cmwj3w4jd000dl708foro3j7t?locale=en).
+- **Sunset Beach Bar:** nhạc sống, DJ, múa lửa và pháo hoa lúc nửa đêm. Nguồn: [Phu Quoc Pulse](https://phuquocpulse.com/post/cmxliwutl0001zs1wgm9lkllz?locale=en).
+
+Phu Quoc Pulse là trang tổng hợp lịch, chép lại bài đăng của quán. Bạn hãy gọi quán hoặc tổng đài xác nhận trước khi đi (xem ngày 23/12/2026).
+
+![Không gian Sunset Beach Bar & Restaurant lúc hoàng hôn, Dương Đông, Phú Quốc](/img/bars/pq/148-sunset-beach-bar-restaurant/sunset-beach-bar-restaurant-beach-club-phu-quoc-khong-gian-02-topchill.webp)
 
 ## Chọn quán theo nhu cầu
 
@@ -113,7 +126,7 @@ Sự kiện lớn nhất là Phu Quoc Mega Countdown 2027 ở Thị trấn Hoàn
 
 ### Quán nào ở Phú Quốc mở muộn nhất?
 
-Theo trang quán, Luna Bar mở đến 03:00 và OCSEN đến 00:00 vào ngày thường. Giờ đêm 31/12 hãy hỏi quán.
+Đêm 31/12, OCSEN có lịch đến 06:00 sáng 01/01 nhưng vé online đã hết; Sailing Club có DJ đến 03:00. Ngày thường, theo trang quán, Luna Bar mở đến 03:00 và OCSEN đến 00:00.
 
 ### Có rooftop nào ở Phú Quốc xem được pháo hoa không?
 
