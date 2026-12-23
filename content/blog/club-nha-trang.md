@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Club Nha Trang** tập trung ở **khu ven biển trung tâm**, đi bộ được từ các khách sạn lân cận, nên rất tiện cho khách du lịch muốn quẩy sau bữa tối hải sản. Bài này gom 4 club có thật, kèm khu vực, giờ mở cửa và mức chi tham khảo, thông tin kiểm tra từ nguồn công khai, cập nhật ngày 17/12/2026.
 
-Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/).
+Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/). Muốn chỗ yên hơn, xem [cocktail bar Nha Trang](/blog/cocktail-bar-nha-trang/).
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/): giờ pháo hoa ở Quảng trường 2 Tháng 4 và tiệc trên Skylight.
 

@@ -69,7 +69,7 @@ Xem toàn bộ danh sách tại trang [bar Hải Phòng](/bar-hai-phong/) và [b
 
 ### People Cocktail
 
-[People Cocktail](/bar/people-cocktail/) ở số 159 Quán Nam, Lê Chân, phong cách hiện đại với đèn neon, thực đơn từ cocktail cổ điển đến công thức sáng tạo, trình bày bắt mắt. Hợp nhóm bạn trẻ thích chụp ảnh.
+[People Cocktail](/bar/people-cocktail/) ở Lê Chân, phong cách hiện đại với đèn neon, thực đơn từ cocktail cổ điển đến công thức sáng tạo, trình bày bắt mắt. Hợp nhóm bạn trẻ thích chụp ảnh.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
