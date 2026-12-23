@@ -9043,16 +9043,16 @@
       "city": "hue",
       "area": "Thuận Hóa",
       "addr": "15/42 Nguyễn Công Trứ",
-      "type": "Whisky bar",
+      "type": "Lounge",
       "hours": "13:00 – 02:00",
       "price": [
-        300,
-        600
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "Soft rock, ballad",
       "dress": "",
-      "desc": "Secret Lounge Hue là lounge nằm trong hẻm 42 Nguyễn Công Trứ, có không gian sân vườn ngoài trời thư thái. Quán được giới thiệu với bộ sưu tập whisky phong phú cùng nhiều loại bia thủ công trong và ngoài nước, bên cạnh thực đơn cocktail sáng tạo. Chỗ ngồi có hạn nên nên đặt trước, phù hợp cho nhóm bạn muốn nhâm nhi trong không khí yên tĩnh.",
+      "desc": "Secret Lounge nằm trong một kiệt nhỏ ở phường Thuận Hóa, Huế, nên lần đầu đến bạn nên mở bản đồ cho chắc. Bước vào là một khu vườn nhiệt đới, bàn ghế đặt ngoài trời dưới ánh đèn lồng.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -9082,21 +9082,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp",
-          "alt": "Secret Lounge Hue – Whisky bar Thuận Hóa, Huế: không gian ảnh 1/3",
+          "alt": "Khối đá ghi tên nhiều ban nhạc trước cổng Secret Lounge Hue về đêm",
           "title": "Secret Lounge Hue – Whisky bar Huế – ảnh 1/3 | TopChill",
-          "caption": "Không gian Secret Lounge Hue, whisky bar ở Thuận Hóa, Huế – ảnh 1/3"
+          "caption": "Khối đá ghi tên nhiều ban nhạc trước cổng Secret Lounge Hue về đêm – Huế"
         },
         {
           "src": "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-02-topchill.webp",
-          "alt": "Secret Lounge Hue – Whisky bar Thuận Hóa, Huế: không gian ảnh 2/3",
+          "alt": "Bên trong Secret Lounge Hue: sofa da đỏ, bàn hoa văn, kệ trang trí",
           "title": "Secret Lounge Hue – Whisky bar Huế – ảnh 2/3 | TopChill",
-          "caption": "Không gian Secret Lounge Hue, whisky bar ở Thuận Hóa, Huế – ảnh 2/3"
+          "caption": "Bên trong Secret Lounge Hue: sofa da đỏ, bàn hoa văn, kệ trang trí – Huế"
         },
         {
           "src": "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-03-topchill.webp",
-          "alt": "Secret Lounge Hue – Whisky bar Thuận Hóa, Huế: không gian ảnh 3/3",
+          "alt": "Tảng đá phát sáng ghi tên nghệ sĩ cạnh bảng hiệu Secret Lounge Hue",
           "title": "Secret Lounge Hue – Whisky bar Huế – ảnh 3/3 | TopChill",
-          "caption": "Không gian Secret Lounge Hue, whisky bar ở Thuận Hóa, Huế – ảnh 3/3",
+          "caption": "Tảng đá phát sáng ghi tên nghệ sĩ cạnh bảng hiệu Secret Lounge Hue – Huế",
           "credit": "vnguide.vn",
           "source": "https://vnguide.vn/restaurant/secret-lounge-hue"
         }
@@ -9111,6 +9111,31 @@
           "Khu vườn ngoài trời",
           "2 bàn bi-a",
           "TV lớn chiếu thể thao"
+        ]
+      },
+      "hoursKnown": false,
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Phần nhà bên trong có hai bàn bi-a và một màn hình lớn để xem thể thao. Quán thiên về cocktail, shisha và đồ nhắm nhẹ, và buổi tối khoảng 20:00–22:00 có ban nhạc chơi. Quán hợp nhóm nhỏ hoặc cặp đôi muốn ngồi vườn nói chuyện, chơi bi-a rồi nghe nhạc."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Secret Lounge có ban nhạc không, mấy giờ?",
+            "a": "Có, ban nhạc chơi buổi tối khoảng 20:00–22:00."
+          },
+          {
+            "q": "Quán có bàn bi-a không?",
+            "a": "Có hai bàn bi-a trong khu nhà phía trong, kèm màn hình lớn chiếu thể thao."
+          }
+        ],
+        "src": [
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/1784128/secret-lounge-hue"
+          }
         ]
       }
     },
@@ -10376,13 +10401,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        400,
-        1100
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Why Not Bar là quán bar sôi động trong khu phố Tây Nha Trang, chỉ cách bãi biển một quãng đi bộ ngắn. Quán đông khách trẻ với không khí tiệc tùng và là một trong số ít nơi ở Nha Trang mở cửa rất khuya, thường đông hơn sau khi các quán ven biển đóng cửa. Phù hợp cho những ai muốn kéo dài cuộc vui về đêm.",
+      "desc": "Why Not Bar nằm ở phường Nha Trang (khu Lộc Thọ cũ), đi bộ chưa đến hai phút là ra bãi biển. Phía trước có khoảng sân ngoài trời kê bàn, phía trong là sàn nhảy rộng, được một trang du lịch ước chứa tới khoảng 200 người.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -10418,21 +10443,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/nt/130-why-not-bar/why-not-bar-club-nha-trang-khong-gian-01-topchill.webp",
-          "alt": "Why Not Bar – Club Nha Trang: không gian ảnh 1/5",
+          "alt": "Why Not Bar tông đỏ, dầm gỗ chéo, quầy bar và chữ đèn LED",
           "title": "Why Not Bar – Club Nha Trang – ảnh 1/5 | TopChill",
-          "caption": "Không gian Why Not Bar, club ở Nha Trang – ảnh 1/5"
+          "caption": "Why Not Bar tông đỏ, dầm gỗ chéo, quầy bar và chữ đèn LED – Nha Trang"
         },
         {
           "src": "/img/bars/nt/130-why-not-bar/why-not-bar-club-nha-trang-khong-gian-02-topchill.webp",
-          "alt": "Why Not Bar – Club Nha Trang: không gian ảnh 2/5",
+          "alt": "DJ chơi trước màn hình LED, đông khách nhảy tại Why Not Bar",
           "title": "Why Not Bar – Club Nha Trang – ảnh 2/5 | TopChill",
-          "caption": "Không gian Why Not Bar, club ở Nha Trang – ảnh 2/5"
+          "caption": "DJ chơi trước màn hình LED, đông khách nhảy tại Why Not Bar – Nha Trang"
         },
         {
           "src": "/img/bars/nt/130-why-not-bar/why-not-bar-club-nha-trang-khong-gian-03-topchill.webp",
-          "alt": "Why Not Bar – Club Nha Trang: không gian ảnh 3/5",
+          "alt": "Mặt tiền Why Not Bar có hồ nước phản chiếu ánh đèn, khách ngồi bàn",
           "title": "Why Not Bar – Club Nha Trang – ảnh 3/5 | TopChill",
-          "caption": "Không gian Why Not Bar, club ở Nha Trang – ảnh 3/5"
+          "caption": "Mặt tiền Why Not Bar có hồ nước phản chiếu ánh đèn, khách ngồi bàn – Nha Trang"
         },
         {
           "src": "/img/bars/nt/130-why-not-bar/why-not-bar-club-nha-trang-khong-gian-04-topchill.webp",
@@ -10449,7 +10474,35 @@
           "source": "https://www.9life.com.vn/products/why-not-bar-54-nguyen-thien-thuat"
         }
       ],
-      "verify": "moved?"
+      "verify": "moved?",
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Nhạc thiên về EDM, top 40 và pop remix, và quán là một trong số ít điểm chơi đêm ở Nha Trang mở qua 3 giờ sáng. Quán hợp nhóm bạn trẻ muốn nhảy và kéo dài đêm, nhạc to nên không hợp ai cần chỗ yên tĩnh."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Why Not Bar chơi thể loại nhạc nào?",
+            "a": "Nhạc điện tử: EDM, top 40 và pop remix."
+          },
+          {
+            "q": "Quán có chỗ ngồi ngoài trời không?",
+            "a": "Có, quán có sân ngoài trời kê bàn ở phía trước, cùng sàn nhảy trong nhà."
+          }
+        ],
+        "src": [
+          {
+            "n": "IndochinaValue",
+            "u": "https://www.indochinavalue.com/vietnam-travel-destinations/nha-trang-travel-guide/entertainment-in-nha-trang/why-not-bar"
+          },
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/11491918/why-not-bar-nha-trang"
+          }
+        ]
+      }
     },
     {
       "id": 131,
@@ -10608,13 +10661,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        450,
-        850
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Z Beach là quán bar bãi biển ngoài trời nằm trên dải bãi biển trung tâm Nha Trang, mở cửa cả ngày. Khách ngồi trên những chiếc ghế lười màu cam đặt ngay trên cát, nhìn thẳng ra biển, và quán đôi khi tổ chức sự kiện. Đây là điểm tụ tập quen thuộc của giới trẻ Nha Trang, phù hợp để ngồi thư giãn sát biển cùng bạn bè.",
+      "desc": "Z Beach nằm ngay trên bãi biển trung tâm Nha Trang, dễ ghé khi dạo biển buổi tối. Chỗ ngồi đặt thẳng trên cát gồm ghế lười, ghế nằm và ghế xếp, kèm một sàn gỗ nhìn ra biển và những hòn đảo phía xa.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -10640,32 +10693,56 @@
       "imageSeo": [
         {
           "src": "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-01-topchill.webp",
-          "alt": "Quầy bar gỗ mái lá với biển hiệu neon 'Z BEACH' và 'SAIGON CHILL' về đêm, Nha Trang",
+          "alt": "Quầy bar gỗ mái lá với biển neon Z Beach và Saigon Chill",
           "title": "Z Beach – Beach club Nha Trang – ảnh 1/3 | TopChill",
-          "caption": "Quầy bar với biển hiệu neon 'Z BEACH' nổi bật về đêm tại Phường Nha Trang (Lộc Thọ cũ)",
+          "caption": "Quầy bar gỗ mái lá với biển neon Z Beach và Saigon Chill – Nha Trang",
           "credit": "Wanderlog (ảnh venue Z Beach Nha Trang)",
           "source": "https://wanderlog.com/place/details/4230408/z-beach-nha-trang"
         },
         {
           "src": "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-02-topchill.webp",
-          "alt": "Z Beach: Hàng ghế lười (bean bag) màu cam trên bãi cát về đêm với skyline Nha Trang phía xa",
+          "alt": "Ghế lười màu cam trên bãi cát ban đêm cạnh biển tại Z Beach",
           "title": "Z Beach – Beach club Nha Trang – ảnh 2/3 | TopChill",
-          "caption": "Khu vực ghế lười cam đặc trưng trên bãi biển, view skyline Nha Trang về đêm tại Z Beach",
+          "caption": "Ghế lười màu cam trên bãi cát ban đêm cạnh biển tại Z Beach – Nha Trang",
           "credit": "Wanderlog (ảnh venue Z Beach Nha Trang)",
           "source": "https://wanderlog.com/place/details/4230408/z-beach-nha-trang"
         },
         {
           "src": "/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-03-topchill.webp",
-          "alt": "Quầy phục vụ đồ uống với tủ lạnh và đồ decor ban đêm tại Z Beach, Nha Trang",
+          "alt": "Bãi cát với ghế lười cam và quầy nước nhỏ phía sau tại Z Beach",
           "title": "Z Beach – Beach club Nha Trang – ảnh 3/3 | TopChill",
-          "caption": "Góc quầy phục vụ đồ uống về đêm tại Z Beach, Nha Trang",
+          "caption": "Bãi cát với ghế lười cam và quầy nước nhỏ phía sau tại Z Beach – Nha Trang",
           "credit": "Wanderlog (ảnh venue Z Beach Nha Trang)",
           "source": "https://wanderlog.com/place/details/4230408/z-beach-nha-trang"
         }
       ],
       "photoSources": [
         "https://wanderlog.com/place/details/4230408/z-beach-nha-trang"
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Bên cạnh có sân bóng chuyền bãi biển, và buổi tối quán có các đêm DJ cùng tiệc bãi biển. Z Beach hợp nhóm bạn thích ngồi cát, hóng gió biển và nghe nhạc to hơn là một chỗ yên tĩnh."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Z Beach có gì để chơi ngoài uống?",
+            "a": "Có sân bóng chuyền bãi biển ngay cạnh, và quán tổ chức các đêm DJ cùng tiệc bãi biển."
+          },
+          {
+            "q": "Ngồi ở đâu trong quán?",
+            "a": "Khách có thể ngồi ghế lười, ghế nằm hoặc ghế xếp trên cát, hoặc lên sàn gỗ nhìn ra biển."
+          }
+        ],
+        "src": [
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/4230408/z-beach-nha-trang"
+          }
+        ]
+      }
     },
     {
       "id": 133,
@@ -10818,13 +10895,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        300,
-        700
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Hybrid Nha Trang là speakeasy cocktail đương đại nằm khuất trong một con hẻm ở khu Lộc Thọ, do nhà sáng lập Lâm Dương gây dựng tại quê nhà. Không gian ấm cúng với sức chứa khoảng 40 khách, quán từng có tên trong danh sách 51–100 của Asia's 50 Best Bars năm 2021 và sau đó mở thêm chi nhánh tại Sài Gòn. Hợp với khách mê cocktail muốn tìm một quán bar kín đáo, tinh tế.",
+      "desc": "Hybrid là quán của Lâm Dương, một bartender người Nha Trang, mở ngay tại quê nhà. Không gian rất nhỏ, chỉ đón khoảng 40 khách một lúc, nên nói chuyện ở đây gần gũi hơn so với những bar lớn ven biển.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -10856,21 +10933,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-01-topchill.webp",
-          "alt": "Hybrid Nha Trang – Cocktail bar Nha Trang: không gian ảnh 1/4",
+          "alt": "Bartender sau quầy Hybrid Nha Trang, phía sau là kệ rượu và trần LED",
           "title": "Hybrid Nha Trang – Cocktail bar Nha Trang – ảnh 1/4 | TopChill",
-          "caption": "Không gian Hybrid Nha Trang, cocktail bar ở Nha Trang – ảnh 1/4"
+          "caption": "Bartender sau quầy Hybrid Nha Trang, phía sau là kệ rượu và trần LED"
         },
         {
           "src": "/img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-02-topchill.webp",
-          "alt": "Hybrid Nha Trang – Cocktail bar Nha Trang: không gian ảnh 2/4",
+          "alt": "Hybrid Nha Trang với trần đèn LED uốn sóng, quầy bar và ghế cao",
           "title": "Hybrid Nha Trang – Cocktail bar Nha Trang – ảnh 2/4 | TopChill",
-          "caption": "Không gian Hybrid Nha Trang, cocktail bar ở Nha Trang – ảnh 2/4"
+          "caption": "Hybrid Nha Trang với trần đèn LED uốn sóng, quầy bar và ghế cao"
         },
         {
           "src": "/img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-03-topchill.webp",
-          "alt": "Hybrid Nha Trang – Cocktail bar Nha Trang: không gian ảnh 3/4",
+          "alt": "Bartender pha chế tại quầy dài trong Hybrid Nha Trang dưới trần LED",
           "title": "Hybrid Nha Trang – Cocktail bar Nha Trang – ảnh 3/4 | TopChill",
-          "caption": "Không gian Hybrid Nha Trang, cocktail bar ở Nha Trang – ảnh 3/4"
+          "caption": "Bartender pha chế tại quầy dài trong Hybrid Nha Trang dưới trần LED"
         },
         {
           "src": "/img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-04-topchill.webp",
@@ -10878,7 +10955,39 @@
           "title": "Hybrid Nha Trang – Cocktail bar Nha Trang – ảnh 4/4 | TopChill",
           "caption": "Không gian Hybrid Nha Trang, cocktail bar ở Nha Trang – ảnh 4/4"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Thiết kế lấy cảm hứng từ sóng, với trần sáng uốn lượn và chất liệu tối giản. Cocktail đi theo hướng hiện đại, dùng nguyên liệu địa phương theo mùa; một vài cái tên được báo chí nhắc là Black Tomato, Koji Sour và Khổ Qua Đi. Năm 2021 quán nằm trong nhóm 51–100 của Asia's 50 Best Bars (hạng 96), và đến năm 2025 góp mặt trong danh sách Tatler Best 20 Vietnam."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Hybrid có tiếng ở đâu?",
+            "a": "Quán nằm trong nhóm 51–100 của Asia's 50 Best Bars năm 2021 (hạng 96), và có tên trong danh sách Tatler Best 20 Vietnam 2025."
+          },
+          {
+            "q": "Quán chứa được bao nhiêu người?",
+            "a": "Khoảng 40 khách."
+          }
+        ],
+        "src": [
+          {
+            "n": "Vietcetera",
+            "u": "https://vietcetera.com/en/skip-the-tourist-traps-here-are-nha-trangs-5-hidden-gems-for-a-perfect-drink"
+          },
+          {
+            "n": "Tatler Asia",
+            "u": "https://www.tatlerasia.com/dining/hybrid-nha-trang"
+          },
+          {
+            "n": "The World's 50 Best",
+            "u": "https://www.theworlds50best.com/discovery/Establishments/Vietnam/Nha-Trang/Hybrid.html"
+          }
+        ]
+      }
     },
     {
       "id": 136,
@@ -10890,13 +10999,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        350,
-        1250
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Wolpertinger Cocktail Vault là quán cocktail kiểu ẩn mình ở Nha Trang, ra mắt năm 2023 do bartender Trần Nguyễn Tấn Tài sáng lập. Tên quán lấy cảm hứng từ sinh vật huyền thoại Wolpertinger, không gian ấm cúng mang chút bí ẩn, có máy lạnh và board game. Cocktail sử dụng siro tự làm, phù hợp với khách muốn tìm lựa chọn khác ngoài các quán đông khách du lịch.",
+      "desc": "Wolpertinger Cocktail Vault mở năm 2023, do bartender Trần Nguyễn Tấn Tài lập nên. Quán nằm trên tầng hai, khá kín đáo giữa trung tâm Nha Trang, không gian ấm cúng cho buổi tối yên tĩnh.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -10925,23 +11034,51 @@
       "imageSeo": [
         {
           "src": "/img/bars/nt/136-wolpertinger-cocktail-vault/wolpertinger-cocktail-vault-cocktail-bar-nha-trang-khong-gian-01-topchill.webp",
-          "alt": "Wolpertinger Cocktail Vault – Cocktail bar Nha Trang: không gian ảnh 1/3",
+          "alt": "Ly cocktail phủ bọt, trang trí táo khô, oải hương tại Wolpertinger Cocktail Vault",
           "title": "Wolpertinger Cocktail Vault – Cocktail bar Nha Trang – ảnh 1/3 | TopChill",
-          "caption": "Không gian Wolpertinger Cocktail Vault, cocktail bar ở Nha Trang – ảnh 1/3"
+          "caption": "Ly cocktail phủ bọt, trang trí táo khô, oải hương tại Wolpertinger Cocktail Vault – Nha Trang"
         },
         {
           "src": "/img/bars/nt/136-wolpertinger-cocktail-vault/wolpertinger-cocktail-vault-cocktail-bar-nha-trang-khong-gian-02-topchill.webp",
-          "alt": "Wolpertinger Cocktail Vault – Cocktail bar Nha Trang: không gian ảnh 2/3",
+          "alt": "Hai bartender pha chế sau quầy bar với kệ chai rượu tại Wolpertinger Cocktail Vault",
           "title": "Wolpertinger Cocktail Vault – Cocktail bar Nha Trang – ảnh 2/3 | TopChill",
-          "caption": "Không gian Wolpertinger Cocktail Vault, cocktail bar ở Nha Trang – ảnh 2/3"
+          "caption": "Hai bartender pha chế sau quầy bar với kệ chai rượu tại Wolpertinger Cocktail Vault – Nha Trang"
         },
         {
           "src": "/img/bars/nt/136-wolpertinger-cocktail-vault/wolpertinger-cocktail-vault-cocktail-bar-nha-trang-khong-gian-03-topchill.webp",
-          "alt": "Wolpertinger Cocktail Vault – Cocktail bar Nha Trang: không gian ảnh 3/3",
+          "alt": "Bức tranh thỏ mặc vest có đôi cánh đen treo tại Wolpertinger Cocktail Vault",
           "title": "Wolpertinger Cocktail Vault – Cocktail bar Nha Trang – ảnh 3/3 | TopChill",
-          "caption": "Không gian Wolpertinger Cocktail Vault, cocktail bar ở Nha Trang – ảnh 3/3"
+          "caption": "Bức tranh thỏ mặc vest có đôi cánh đen treo tại Wolpertinger Cocktail Vault – Nha Trang"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Siro được quán tự nấu, và bartender hỏi khẩu vị rồi chỉnh ly cho vừa miệng. Một số ly được khách nhắc nhiều là Dreamy Rose, Wolper Sour và Deer Rum. Quán hợp cặp đôi hoặc nhóm nhỏ muốn ngồi chậm, trò chuyện và thử cocktail pha theo gu riêng."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Quán mở từ khi nào?",
+            "a": "Quán mở từ năm 2023."
+          },
+          {
+            "q": "Quán có gì khác với bar du lịch ở Nha Trang?",
+            "a": "Siro được quán tự nấu và bartender trao đổi khẩu vị để chỉnh ly theo gu từng khách, trong không gian tầng hai kín đáo."
+          }
+        ],
+        "src": [
+          {
+            "n": "Vietcetera",
+            "u": "https://vietcetera.com/en/skip-the-tourist-traps-here-are-nha-trangs-5-hidden-gems-for-a-perfect-drink"
+          },
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/11995701"
+          }
+        ]
+      }
     },
     {
       "id": 137,
@@ -11968,15 +12105,15 @@
       "addr": "100 Trần Hưng Đạo",
       "type": "Pub",
       "hours": "20:00 – 03:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
-        400,
-        1300
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Luna Bar là quán bar ở khu Dương Đông, Phú Quốc, hoạt động từ tối đến gần sáng. Quán có khu ngồi sân vườn, bàn bi-a và có nhạc sống, tạo không khí ấm cúng nhưng vẫn sôi động. Đây là lựa chọn cho khách muốn đi chơi khuya, gặp gỡ bạn bè sau bữa tối.",
+      "desc": "Luna Bar nằm ở khu Dương Đông, Phú Quốc, đi bộ ra biển không xa. Quán có khoảng sân ngoài trời với bãi cỏ và ghế nằm, cùng bàn bi-a và phi tiêu, khách từng đến cho biết chơi không mất thêm tiền.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -12004,27 +12141,51 @@
       "imageSeo": [
         {
           "src": "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp",
-          "alt": "Luna Bar – Pub Dương Đông, Phú Quốc: không gian ảnh 1/3",
+          "alt": "Luna Bar về đêm với tường kính sáng đèn vàng, kệ rượu và cây xanh",
           "title": "Luna Bar – Pub Phú Quốc – ảnh 1/3 | TopChill",
-          "caption": "Không gian Luna Bar, pub ở Dương Đông, Phú Quốc – ảnh 1/3"
+          "caption": "Luna Bar về đêm với tường kính sáng đèn vàng, kệ rượu và cây xanh – Phú Quốc"
         },
         {
           "src": "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp",
-          "alt": "Luna Bar – Pub Dương Đông, Phú Quốc: không gian ảnh 2/3",
+          "alt": "Khu ngồi ngoài trời Luna Bar ban đêm, tường kính nhìn vào quầy rượu",
           "title": "Luna Bar – Pub Phú Quốc – ảnh 2/3 | TopChill",
-          "caption": "Không gian Luna Bar, pub ở Dương Đông, Phú Quốc – ảnh 2/3",
+          "caption": "Khu ngồi ngoài trời Luna Bar ban đêm, tường kính nhìn vào quầy rượu – Phú Quốc",
           "credit": "expatolife.com",
           "source": "https://www.expatolife.com/bars-clubs-phu-quoc-vietnam/"
         },
         {
           "src": "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-03-topchill.webp",
-          "alt": "Luna Bar – Pub Dương Đông, Phú Quốc: không gian ảnh 3/3",
+          "alt": "Biển hiệu và lối vào Luna Bar về đêm, mái hiên trắng và bàn ghế",
           "title": "Luna Bar – Pub Phú Quốc – ảnh 3/3 | TopChill",
-          "caption": "Không gian Luna Bar, pub ở Dương Đông, Phú Quốc – ảnh 3/3",
+          "caption": "Biển hiệu và lối vào Luna Bar về đêm, mái hiên trắng và bàn ghế – Phú Quốc",
           "credit": "expatolife.com",
           "source": "https://www.expatolife.com/bars-clubs-phu-quoc-vietnam/"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Không khí quán khá thoải mái, có những đêm DJ khuấy động buổi tối. Quán có cả cocktail lẫn mocktail, hợp nhóm bạn muốn vừa uống vừa chơi."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Luna Bar có bàn bi-a không?",
+            "a": "Có, khách đến quán cho biết có bàn bi-a và phi tiêu để chơi miễn phí."
+          },
+          {
+            "q": "Luna Bar nằm ở khu nào của Phú Quốc?",
+            "a": "Ở khu Dương Đông."
+          }
+        ],
+        "src": [
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/4466494/luna-bar"
+          }
+        ]
+      }
     },
     {
       "id": 150,
@@ -14462,13 +14623,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        350,
-        1050
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Blank Lounge nằm trên tầng 75–76 tòa Landmark 81, 720A Điện Biên Phủ, Bình Thạnh, và được giới thiệu là nơi ngắm hoàng hôn Sài Gòn từ trên cao. Khu ngoài trời ở tầng 75 có vách kính nhô ra khỏi tòa nhà, cho tầm nhìn gần như toàn cảnh thành phố và là góc chụp ảnh được nhiều người tìm đến. Quán phục vụ cocktail và món ăn nhẹ, nên đặt chỗ trước nếu muốn ngồi vào giờ hoàng hôn.",
+      "desc": "Blank Lounge nằm trên tầng 75 và 76 tòa Landmark 81, quận Bình Thạnh. Phần lớn chỗ ngồi ở trong nhà, sau những ô cửa kính nhìn ra thành phố, còn khu ngoài trời nhỏ hơn và nhô ra khỏi thân tòa nhà, cho tầm nhìn rộng xuống Sài Gòn.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -14502,21 +14663,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Blank Lounge – Lounge Bình Thạnh, Sài Gòn: không gian ảnh 1/5",
+          "alt": "Quầy bar gỗ tối giản, đèn lồng lớn và trần xếp nếp tại Blank Lounge",
           "title": "Blank Lounge – Lounge Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Blank Lounge, lounge ở Bình Thạnh, Sài Gòn – ảnh 1/5"
+          "caption": "Quầy bar gỗ tối giản, đèn lồng lớn và trần xếp nếp tại Blank Lounge – Sài Gòn"
         },
         {
           "src": "/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Blank Lounge – Lounge Bình Thạnh, Sài Gòn: không gian ảnh 2/5",
+          "alt": "Sân thượng Blank Lounge về đêm, ghế đẩu họa tiết và toàn cảnh thành phố",
           "title": "Blank Lounge – Lounge Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Blank Lounge, lounge ở Bình Thạnh, Sài Gòn – ảnh 2/5"
+          "caption": "Sân thượng Blank Lounge về đêm, ghế đẩu họa tiết và toàn cảnh thành phố – Sài Gòn"
         },
         {
           "src": "/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Blank Lounge – Lounge Bình Thạnh, Sài Gòn: không gian ảnh 3/5",
+          "alt": "Khách ngồi bàn gỗ ngoài trời nhìn nhà cao tầng lên đèn tại Blank Lounge",
           "title": "Blank Lounge – Lounge Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Blank Lounge, lounge ở Bình Thạnh, Sài Gòn – ảnh 3/5"
+          "caption": "Khách ngồi bàn gỗ ngoài trời nhìn nhà cao tầng lên đèn tại Blank Lounge – Sài Gòn"
         },
         {
           "src": "/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-04-topchill.webp",
@@ -14530,7 +14691,39 @@
           "title": "Blank Lounge – Lounge Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian Blank Lounge, lounge ở Bình Thạnh, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Thực đơn có cà phê, trà, cocktail, bia, rượu vang, canapé và bánh ngọt, kèm đồ uống không cồn. Nơi này hợp buổi hẹn hai người hoặc đón bạn từ xa về, trang phục thoải mái là được."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Quán có chỗ ngồi ngoài trời không?",
+            "a": "Có, một khu ngoài trời nhỏ ở tầng 75, nhô ra khỏi tòa nhà."
+          },
+          {
+            "q": "Quán phục vụ những gì?",
+            "a": "Cà phê, trà, cocktail, bia, vang, canapé và bánh ngọt."
+          },
+          {
+            "q": "Cần ăn mặc thế nào?",
+            "a": "Phong cách thoải mái, không yêu cầu đặc biệt."
+          }
+        ],
+        "src": [
+          {
+            "n": "The Rooftop Guide",
+            "u": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/blank-lounge"
+          },
+          {
+            "n": "TVBS Supertaste",
+            "u": "https://supertaste.tvbs.com.tw/travel/320730"
+          }
+        ]
+      }
     },
     {
       "id": 179,
@@ -15145,13 +15338,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        350,
-        1050
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Firkin Bar là quán whisky nhỏ kín đáo tại 20 Mạc Thị Bưởi, Quận 1, nằm sau một lối vào nhỏ và cầu thang hẹp. Quán có bộ sưu tập hơn 200 loại whisky, chủ yếu single malt Nhật Bản và Scotland, cùng cocktail pha theo yêu cầu của khách. Không gian chỉ khoảng 30 chỗ, phù hợp người mê whisky muốn được bartender tư vấn tận tình, nên đặt chỗ trước.",
+      "desc": "Firkin Bar không có bảng hiệu nổi bật. Bạn bước qua một cánh cửa sát vỉa hè ở Quận 1, leo cầu thang hẹp, rồi mới tới căn phòng tối ấm với nội thất gỗ sẫm và ghế da.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -15185,21 +15378,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Firkin Bar – Whisky bar Quận 1, Sài Gòn: không gian ảnh 1/5",
+          "alt": "Quầy bar gỗ dài và kệ rượu cao hai bên tại Firkin Bar",
           "title": "Firkin Bar – Whisky bar Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Firkin Bar, whisky bar ở Quận 1, Sài Gòn – ảnh 1/5"
+          "caption": "Quầy bar gỗ dài và kệ rượu cao hai bên tại Firkin Bar – Sài Gòn"
         },
         {
           "src": "/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Firkin Bar – Whisky bar Quận 1, Sài Gòn: không gian ảnh 2/5",
+          "alt": "Sofa da nâu và bàn tròn dưới tường xanh treo tranh tại Firkin Bar",
           "title": "Firkin Bar – Whisky bar Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Firkin Bar, whisky bar ở Quận 1, Sài Gòn – ảnh 2/5"
+          "caption": "Sofa da nâu và bàn tròn dưới tường xanh treo tranh tại Firkin Bar – Sài Gòn"
         },
         {
           "src": "/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Firkin Bar – Whisky bar Quận 1, Sài Gòn: không gian ảnh 3/5",
+          "alt": "Khách đứng và ngồi trong quầy bar đèn vàng tường treo tranh tại Firkin Bar",
           "title": "Firkin Bar – Whisky bar Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Firkin Bar, whisky bar ở Quận 1, Sài Gòn – ảnh 3/5"
+          "caption": "Khách đứng và ngồi trong quầy bar đèn vàng tường treo tranh tại Firkin Bar – Sài Gòn"
         },
         {
           "src": "/img/bars/sg/187-firkin-bar/firkin-bar-whisky-bar-sai-gon-khong-gian-04-topchill.webp",
@@ -15213,7 +15406,43 @@
           "title": "Firkin Bar – Whisky bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian Firkin Bar, whisky bar ở Quận 1, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Không gian lấy cảm hứng từ những quán whisky kiểu Tokyo: trầm và không ồn. Ngoài tủ whisky, quán có cocktail kinh điển như Old Fashioned, Manhattan và các ly riêng dùng nguyên liệu châu Á, chẳng hạn một ly kết hợp Scotch xông khói với yuzu và nước dừa ngâm dứa. Quán nhỏ, hợp cặp đôi hoặc hai ba người bạn hơn nhóm đông."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Cửa vào quán trông thế nào?",
+            "a": "Lối vào là một cửa sát đường, sau đó đi lên cầu thang hẹp mới tới phòng bar, nên dễ đi qua mà không nhận ra."
+          },
+          {
+            "q": "Quán hợp đi với ai?",
+            "a": "Quán nhỏ và kín đáo, hợp cặp đôi hoặc nhóm nhỏ hơn là nhóm đông."
+          }
+        ],
+        "src": [
+          {
+            "n": "Asia Bars",
+            "u": "https://asia-bars.com/?p=82323"
+          },
+          {
+            "n": "Tatler Asia",
+            "u": "https://www.tatlerasia.com/dining/firkin-bar-vn-en"
+          },
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/435300/firkin-bar"
+          },
+          {
+            "n": "Table Journey",
+            "u": "https://tablejourney.com/vietnam/ho-chi-minh-city/bars/firkin-bar/"
+          }
+        ]
+      }
     },
     {
       "id": 188,
@@ -29749,7 +29978,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Omega là club tại 01 Đường Bà Triệu, Phường 1, Thành phố Đà Lạt, Lâm Đồng, Đà Lạt. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Omega được giới thiệu là dự án giải trí đêm đầu tiên của WinGroup tại Đà Lạt, nằm ở khu trung tâm thành phố. Đây là một sàn nhảy đúng nghĩa, có sân khấu DJ lớn, màn hình LED và hệ thống âm thanh, ánh sáng làm khá mạnh tay.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -29780,23 +30009,23 @@
       "imageSeo": [
         {
           "src": "/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-10-topchill.webp",
-          "alt": "Omega Đà Lạt: góc nhìn từ dưới lên khối mặt tiền bo cong viền LED đỏ của Omega cạnh lối vào cửa kính",
+          "alt": "Mặt tiền Omega về đêm với khối tường bo cong và đèn LED đỏ",
           "title": "Omega – Club Đà Lạt",
-          "caption": "Góc nhìn từ dưới lên khối mặt tiền bo cong viền LED đỏ của Omega cạnh lối vào cửa kính – Omega, Đà Lạt",
+          "caption": "Mặt tiền Omega về đêm với khối tường bo cong và đèn LED đỏ – Đà Lạt",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/?q=place_id:ChIJxUjVTgATcTER0GFfisiGRV8"
         },
         {
           "src": "/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-01-topchill.webp",
-          "alt": "Omega – Club Đà Lạt: không gian ảnh 1/5",
+          "alt": "Omega với quầy bar sáng đèn, bàn ghế da và đèn chùm tròn",
           "title": "Omega – Club Đà Lạt – ảnh 1/5 | TopChill",
-          "caption": "Không gian Omega, club ở Đà Lạt – ảnh 1/5"
+          "caption": "Omega với quầy bar sáng đèn, bàn ghế da và đèn chùm tròn – Đà Lạt"
         },
         {
           "src": "/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-02-topchill.webp",
-          "alt": "Omega – Club Đà Lạt: không gian ảnh 2/5",
+          "alt": "Sảnh Omega với ghế bành nhung đỏ, đèn chùm tròn và quầy bar",
           "title": "Omega – Club Đà Lạt – ảnh 2/5 | TopChill",
-          "caption": "Không gian Omega, club ở Đà Lạt – ảnh 2/5",
+          "caption": "Sảnh Omega với ghế bành nhung đỏ, đèn chùm tròn và quầy bar – Đà Lạt",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/omega-1-ba-trieu"
         },
@@ -29825,7 +30054,31 @@
           "source": "https://www.9life.com.vn/products/omega-1-ba-trieu"
         }
       ],
-      "verify": "no-source"
+      "verify": "no-source",
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Nhạc ở đây xoay quanh EDM và Vinahouse, nên quán hợp nhóm bạn trẻ muốn nhảy và nghe DJ hơn là cặp đôi cần chỗ yên tĩnh để trò chuyện."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố; khoảng giá trên trang là ước tính của TopChill theo loại hình và thành phố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Omega chơi nhạc gì?",
+            "a": "Chủ yếu là EDM và Vinahouse, do DJ chơi trên sân khấu lớn (thông tin tháng 11/2025)."
+          },
+          {
+            "q": "Omega thuộc đơn vị nào?",
+            "a": "Quán được giới thiệu là dự án giải trí đêm đầu tiên của WinGroup ở Đà Lạt (thông tin cập nhật 13/10/2025)."
+          }
+        ],
+        "src": [
+          {
+            "n": "Nightlife Vietnam",
+            "u": "https://www.nightlifevietnam.com/vi/places/omega-da-lat"
+          }
+        ]
+      }
     },
     {
       "id": 327,
@@ -37107,15 +37360,10 @@
       "area": "Cầu Giấy",
       "addr": "202 Trung Kính",
       "segment": "Đối tác",
-      "hours": "",
+      "hours": "Mở cả ngày",
       "price": [],
-      "features": [
-        "Khoảng 20 phòng VIP, sức chứa đến 80 người/phòng (GreenSM)",
-        "Phòng VIP trên 50 người (Foody)",
-        "Phòng phong cách cổ điển với đèn chùm, sofa da và phòng phong cách hiện đại",
-        "Mở cả ngày; giá liên hệ báo giá"
-      ],
-      "desc": "Kenz Club (còn gọi Karaoke 202 Trung Kính) nằm tại 202 Trung Kính, phường Yên Hòa, quận Cầu Giấy. Quán có hệ thống phòng VIP lớn, với hai phong cách cổ điển (đèn chùm, sofa da) và hiện đại, phù hợp nhóm đông người. Giá phòng không công bố, cần liên hệ để được báo giá.",
+      "features": [],
+      "desc": "Karaoke Kenz Club nằm trên phố Trung Kính, phường Yên Hòa, Cầu Giấy. Theo thông tin tham khảo tháng 1/2025, quán có khoảng 20 phòng VIP, mỗi phòng chứa tối đa 80 người, nên hợp liên hoan phòng ban, họp lớp, sinh nhật cả hội. Cũng trên phố Trung Kính có Karaoke KTV Trung Kính; muốn đổi khu vực trong Cầu Giấy thì xem Karaoke Vương Miện hoặc Karaoke Las Vegas.",
       "sources": [
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay",
         "https://www.foody.vn/ha-noi/entertain/karaoke",
@@ -37138,25 +37386,25 @@
       "imageSeo": [
         {
           "src": "/img/ktv/karaoke-kenz-club/karaoke-kenz-club-khong-gian-karaoke-ha-noi-09-topchill.webp",
-          "alt": "Karaoke Kenz Club Hà Nội: phòng karaoke chủ đề vũ trụ với trần đèn tím xanh, sofa da đen và bàn đá phát sáng",
+          "alt": "Karaoke Kenz Club: phòng hát trần vũ trụ, đèn viền tím, sofa đen",
           "title": "Karaoke Kenz Club – Karaoke Hà Nội",
-          "caption": "Phòng karaoke chủ đề vũ trụ với trần đèn tím xanh, sofa da đen và bàn đá phát sáng – Karaoke Kenz Club, Hà Nội",
+          "caption": "Karaoke Kenz Club: phòng hát trần vũ trụ, đèn viền tím, sofa đen – Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/KENZ+CLUB/@21.0213705,105.7914041,17z/data=!4m6!3m5!1s0x3135ab9797af4015:0xf0c6280cd7e519!8m2!3d21.0213705!4d105.7914041"
         },
         {
           "src": "/img/ktv/karaoke-kenz-club/karaoke-kenz-club-khong-gian-karaoke-ha-noi-10-topchill.webp",
-          "alt": "Karaoke Kenz Club Hà Nội: phòng karaoke rộng với dãy bàn đá trắng, sofa xanh, trần chiếu hình cá và màn hình lớn",
+          "alt": "Karaoke Kenz Club: phòng hát sofa xanh đậm, bàn đá trắng, màn hình lớn",
           "title": "Karaoke Kenz Club – Karaoke Hà Nội",
-          "caption": "Phòng karaoke rộng với dãy bàn đá trắng, sofa xanh, trần chiếu hình cá và màn hình lớn – Karaoke Kenz Club, Hà Nội",
+          "caption": "Karaoke Kenz Club: phòng hát sofa xanh đậm, bàn đá trắng, màn hình lớn – Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/KENZ+CLUB/@21.0213705,105.7914041,17z/data=!4m6!3m5!1s0x3135ab9797af4015:0xf0c6280cd7e519!8m2!3d21.0213705!4d105.7914041"
         },
         {
           "src": "/img/ktv/karaoke-kenz-club/karaoke-kenz-club-khong-gian-karaoke-ha-noi-11-topchill.webp",
-          "alt": "Karaoke Kenz Club Hà Nội: phòng karaoke ánh đèn hồng tím, tường ốp kim loại lấp lánh, bàn phát sáng và màn hình",
+          "alt": "Karaoke Kenz Club: phòng hát ánh hồng tím, tường kim loại lấp lánh",
           "title": "Karaoke Kenz Club – Karaoke Hà Nội",
-          "caption": "Phòng karaoke ánh đèn hồng tím, tường ốp kim loại lấp lánh, bàn phát sáng và màn hình – Karaoke Kenz Club, Hà Nội",
+          "caption": "Karaoke Kenz Club: phòng hát ánh hồng tím, tường kim loại lấp lánh – Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/KENZ+CLUB/@21.0213705,105.7914041,17z/data=!4m6!3m5!1s0x3135ab9797af4015:0xf0c6280cd7e519!8m2!3d21.0213705!4d105.7914041"
         },
@@ -37206,7 +37454,29 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-kenz-club-202-trung-kinh"
         }
-      ]
+      ],
+      "ward": "phường Yên Hòa",
+      "ref": "tháng 1/2025",
+      "seo": {
+        "title": "Karaoke Kenz Club Yên Hòa, Cầu Giấy: phòng VIP nhóm đông",
+        "desc": "Karaoke Kenz Club ở phố Trung Kính, phường Yên Hòa, Cầu Giấy: khoảng 20 phòng VIP, có phòng cổ điển và hiện đại. Đặt phòng không cần cọc qua TopChill.",
+        "faq": [
+          {
+            "q": "Quán có phòng cho nhóm đông không?",
+            "a": "Có. Quán có khoảng 20 phòng VIP, sức chứa tối đa 80 người mỗi phòng (thông tin tham khảo, tháng 1/2025)."
+          },
+          {
+            "q": "Phòng ở đây thuộc kiểu nào?",
+            "a": "Quán có cả phòng theo phong cách cổ điển lẫn hiện đại."
+          }
+        ],
+        "src": [
+          {
+            "n": "GreenSM",
+            "u": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay"
+          }
+        ]
+      }
     },
     {
       "id": 4,
@@ -37216,14 +37486,13 @@
       "area": "Cầu Giấy",
       "addr": "31 Nguyễn Khang",
       "segment": "VIP",
-      "hours": "",
-      "price": [],
-      "features": [
-        "15 phòng hát sang trọng phong cách minibar",
-        "Sức chứa đến 50 người",
-        "Loa, micro cao cấp, hệ thống đèn LED đa dạng"
+      "hours": "Mở 24/7",
+      "price": [
+        100,
+        300
       ],
-      "desc": "Karaoke Hoàng Gia (Karaoke Royal) nằm tại 31 Nguyễn Khang, phường Trung Hòa, quận Cầu Giấy. Quán có 15 phòng hát sang trọng theo phong cách minibar, sức chứa đến 50 người. Mỗi phòng được trang bị loa, micro cao cấp và hệ thống đèn LED.",
+      "features": [],
+      "desc": "Karaoke Hoàng Gia (Royal) nằm trên phố Nguyễn Khang, phường Trung Hòa, Cầu Giấy. Quán có 15 phòng kiểu minibar, chứa tới 50 người, hợp nhóm bạn và tiệc nhỏ thích không khí giống quán bar. Cùng phố có Karaoke Point 33, và ở Trung Hòa có Karaoke Babylon.",
       "sources": [
         "https://www.greensm.com/vn-vi/news/quan-karaoke-cau-giay",
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
@@ -37244,7 +37513,7 @@
       "imageSeo": [
         {
           "src": "/img/ktv/karaoke-hoang-gia-karaoke-royal/karaoke-hoang-gia-karaoke-royal-anh-minh-hoa-karaoke-ha-noi-topchill.webp",
-          "alt": "Micro karaoke trong không gian biểu diễn – minh họa cho Karaoke Hoàng Gia (Karaoke Royal), Hà Nội",
+          "alt": "Micro trước nền mờ đông người, ảnh minh hoạ Karaoke Hoàng Gia – Karaoke Hoàng Gia (Karaoke Royal)",
           "title": "Karaoke Hoàng Gia (Karaoke Royal) – karaoke Cầu Giấy, Hà Nội",
           "caption": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm",
           "credit": "Kane Reinholdtsen / Unsplash",
@@ -37252,17 +37521,17 @@
         },
         {
           "src": "/img/ktv/karaoke-hoang-gia-karaoke-royal/karaoke-hoang-gia-karaoke-royal-khong-gian-karaoke-ha-noi-02-topchill.webp",
-          "alt": "Mặt tiền Karaoke Hoàng Gia (Royal) ở Cầu Giấy, Hà Nội",
+          "alt": "Mặt tiền Karaoke Hoàng Gia (Royal) về đêm, biển hiệu vàng, tòa nhà sáng đèn",
           "title": "Karaoke Hoàng Gia (Karaoke Royal) – Karaoke Hà Nội – ảnh 2/3 | TopChill",
-          "caption": "Mặt tiền Karaoke Hoàng Gia - Royal, Cầu Giấy, Hà Nội",
+          "caption": "Mặt tiền Karaoke Hoàng Gia (Royal) về đêm, biển hiệu vàng, tòa nhà sáng đèn – Hà Nội",
           "credit": "Google Maps (ảnh doanh nghiệp)",
           "source": "https://www.google.com/maps/search/Karaoke+Ho%C3%A0ng+Gia+C%E1%BA%A7u+Gi%E1%BA%A5y+Ha+Noi"
         },
         {
           "src": "/img/ktv/karaoke-hoang-gia-karaoke-royal/karaoke-hoang-gia-karaoke-royal-khong-gian-karaoke-ha-noi-03-topchill.webp",
-          "alt": "Karaoke Hoàng Gia (Karaoke Royal) Hà Nội: Phòng hát sang trọng tông đỏ-vàng với sofa da tại Karaoke Royal (Hoàng Gia)",
+          "alt": "Karaoke Hoàng Gia: phòng hát sofa da nâu đỏ, khung vàng, đèn chùm – Karaoke Hoàng Gia (Karaoke Royal)",
           "title": "Karaoke Hoàng Gia (Karaoke Royal) – Karaoke Hà Nội – ảnh 3/3 | TopChill",
-          "caption": "Không gian phòng hát sang trọng tại Karaoke Royal (Hoàng Gia), khu vực Trung Hòa - Cầu Giấy",
+          "caption": "Karaoke Hoàng Gia: phòng hát sofa da nâu đỏ, khung vàng, đèn chùm – Hà Nội",
           "credit": "Green SM (bài viết tổng hợp karaoke Trung Hòa - Cầu Giấy)",
           "source": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
         }
@@ -37270,7 +37539,33 @@
       "photoSources": [
         "https://www.google.com/maps/search/Karaoke+Ho%C3%A0ng+Gia+31+Nguy%E1%BB%85n+Khang+Ha+Noi",
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
-      ]
+      ],
+      "ward": "phường Trung Hòa",
+      "ref": "tháng 1/2025",
+      "seo": {
+        "title": "Karaoke Hoàng Gia (Royal) Nguyễn Khang, Cầu Giấy",
+        "desc": "Karaoke Hoàng Gia (Royal) trên phố Nguyễn Khang, Trung Hòa, Cầu Giấy: 15 phòng kiểu minibar, chứa đến 50 người. Nhắn TopChill đặt phòng không cần cọc.",
+        "faq": [
+          {
+            "q": "Quán có nhận trang trí sinh nhật không?",
+            "a": "Có, quán nhận trang trí sinh nhật theo yêu cầu."
+          },
+          {
+            "q": "Phòng lớn nhất chứa bao nhiêu người?",
+            "a": "Đến 50 người."
+          }
+        ],
+        "src": [
+          {
+            "n": "GreenSM",
+            "u": "https://www.greensm.com/vn-vi/news/quan-karaoke-cau-giay"
+          },
+          {
+            "n": "GreenSM",
+            "u": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
+          }
+        ]
+      }
     },
     {
       "id": 5,
@@ -37282,11 +37577,8 @@
       "segment": "Đối tác",
       "hours": "",
       "price": [],
-      "features": [
-        "Hạng phòng từ VIP đến Deluxe",
-        "Không gian rộng, nội thất tương đối cao cấp"
-      ],
-      "desc": "Karaoke Star World tọa lạc tại 107 Đào Tấn, quận Ba Đình. Quán được giới thiệu là một trong những địa chỉ karaoke cao cấp, với các hạng phòng từ VIP đến Deluxe. Không gian rộng rãi, nội thất tương đối sang trọng.",
+      "features": [],
+      "desc": "Karaoke Star World nằm trên phố Đào Tấn, phường Ngọc Khánh, quận Ba Đình. Quán có các hạng phòng từ VIP đến Deluxe, mỗi phòng chứa khoảng 30 người, hợp liên hoan nhóm vừa, sinh nhật hay họp mặt bạn cũ. Trong Ba Đình còn có Karaoke Chợt Nhớ (phường Kim Mã) và Karaoke Miss Teen KTV (phường Trúc Bạch) để so thêm.",
       "sources": [
         "https://mia.vn/cam-nang-du-lich/quan-karaoke-ha-noi-19146",
         "https://www.foody.vn/ha-noi/karaoke-co-tra-bang-the",
@@ -37308,25 +37600,25 @@
       "imageSeo": [
         {
           "src": "/img/ktv/karaoke-star-world/karaoke-star-world-khong-gian-karaoke-ha-noi-09-topchill.webp",
-          "alt": "Karaoke Star World Hà Nội: phòng hát rộng với sofa chữ U, bàn đá lục giác, sàn caro đen trắng và trần đèn LED tím",
+          "alt": "Phòng hát Karaoke Star World sofa vòng cung, bàn lục giác, sàn caro đen trắng",
           "title": "Karaoke Star World – Karaoke Hà Nội",
-          "caption": "Phòng hát rộng với sofa chữ U, bàn đá lục giác, sàn caro đen trắng và trần đèn LED tím – Karaoke Star World, Hà Nội",
+          "caption": "Phòng hát Karaoke Star World sofa vòng cung, bàn lục giác, sàn caro đen trắng – Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/Karaoke+Star+World/data=!4m7!3m6!1s0x3169457a2ff4d9c5:0x302d76ae1468119f!8m2!3d21.0337282!4d105.8058171!16s%2Fg%2F11qqsh_lh2!19sChIJxdn0L3pFaTERnxFoFK52LTA"
         },
         {
           "src": "/img/ktv/karaoke-star-world/karaoke-star-world-khong-gian-karaoke-ha-noi-10-topchill.webp",
-          "alt": "Karaoke Star World Hà Nội: phòng karaoke tông tím với màn hình lớn giữa tường, hai hộp đèn chữ PARTY và dãy sofa da",
+          "alt": "Phòng Karaoke Star World tông tím, màn hình lớn, hộp đèn chữ PARTY, sofa da",
           "title": "Karaoke Star World – Karaoke Hà Nội",
-          "caption": "Phòng karaoke tông tím với màn hình lớn giữa tường, hai hộp đèn chữ PARTY và dãy sofa da – Karaoke Star World, Hà Nội",
+          "caption": "Phòng Karaoke Star World tông tím, màn hình lớn, hộp đèn chữ PARTY, sofa da – Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/Karaoke+Star+World/data=!4m7!3m6!1s0x3169457a2ff4d9c5:0x302d76ae1468119f!8m2!3d21.0337282!4d105.8058171!16s%2Fg%2F11qqsh_lh2!19sChIJxdn0L3pFaTERnxFoFK52LTA"
         },
         {
           "src": "/img/ktv/karaoke-star-world/karaoke-star-world-khong-gian-karaoke-ha-noi-11-topchill.webp",
-          "alt": "Karaoke Star World Hà Nội: góc phòng hát với vòm đèn LED xanh tím, màn hình karaoke, bàn kính bày bia, nước và đĩa trái cây",
+          "alt": "Góc phòng Karaoke Star World có màn hình, đèn LED xanh và bàn đồ uống",
           "title": "Karaoke Star World – Karaoke Hà Nội",
-          "caption": "Góc phòng hát với vòm đèn LED xanh tím, màn hình karaoke, bàn kính bày bia, nước và đĩa trái cây – Karaoke Star World, Hà Nội",
+          "caption": "Góc phòng Karaoke Star World có màn hình, đèn LED xanh và bàn đồ uống – Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/Karaoke+Star+World/data=!4m7!3m6!1s0x3169457a2ff4d9c5:0x302d76ae1468119f!8m2!3d21.0337282!4d105.8058171!16s%2Fg%2F11qqsh_lh2!19sChIJxdn0L3pFaTERnxFoFK52LTA"
         },
@@ -37368,7 +37660,28 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-star-world-107-dao-tan"
         }
-      ]
+      ],
+      "ward": "phường Ngọc Khánh",
+      "seo": {
+        "title": "Karaoke Star World Ngọc Khánh, Ba Đình: phòng VIP, Deluxe",
+        "desc": "Karaoke Star World ở phố Đào Tấn, phường Ngọc Khánh, Ba Đình: phòng từ VIP đến Deluxe, sức chứa khoảng 30 người. Giữ phòng không cần cọc qua TopChill.",
+        "faq": [
+          {
+            "q": "Một phòng ở Karaoke Star World chứa được bao nhiêu người?",
+            "a": "Khoảng 30 người mỗi phòng."
+          },
+          {
+            "q": "Quán có những hạng phòng nào?",
+            "a": "Từ phòng VIP đến phòng Deluxe."
+          }
+        ],
+        "src": [
+          {
+            "n": "Mia.vn",
+            "u": "https://mia.vn/cam-nang-du-lich/quan-karaoke-ha-noi-19146"
+          }
+        ]
+      }
     },
     {
       "id": 6,
@@ -37380,12 +37693,8 @@
       "segment": "Đối tác",
       "hours": "",
       "price": [],
-      "features": [
-        "16 phòng nhiều kích cỡ",
-        "Tông màu vàng ấm, mỗi phòng một phong cách",
-        "Nhiều phòng có sân khấu ở giữa"
-      ],
-      "desc": "Golden Crown Karaoke nằm tại 299 Xã Đàn, quận Đống Đa. Quán có 16 phòng với nhiều kích cỡ, thiết kế tông vàng ấm và mỗi phòng mang một phong cách riêng. Nhiều phòng có sân khấu ở giữa, phù hợp cả nhóm nhỏ lẫn nhóm đông.",
+      "features": [],
+      "desc": "Golden Crown Karaoke nằm trên phố Xã Đàn, quận Đống Đa. Quán có 16 phòng nhiều kích cỡ, từ nhóm nhỏ đến tiệc đông, thiết kế kiểu sân khấu trung tâm. Cùng quận còn có Sing KTV – Thái Thịnh, Karaoke Magic và Karaoke 132 (phường Ô Chợ Dừa).",
       "sources": [
         "https://mytour.vn/en/blog/bai-viet/discover-the-top-7-vip-karaoke-venues-in-hanoi.html",
         "https://www.9life.com.vn/products/karaoke-golden-crown-299-xa-dan"
@@ -37402,23 +37711,23 @@
       "imageSeo": [
         {
           "src": "/img/ktv/golden-crown-karaoke/golden-crown-karaoke-khong-gian-karaoke-ha-noi-topchill.webp",
-          "alt": "Golden Crown Karaoke – Karaoke Đống Đa, Hà Nội: không gian ảnh 1/4",
+          "alt": "Phòng hát Golden Crown Karaoke đèn neon xanh tím, tường gương, màn hình",
           "title": "Golden Crown Karaoke – Karaoke Hà Nội – ảnh 1/4 | TopChill",
-          "caption": "Ảnh tham khảo: không gian Golden Crown Karaoke, karaoke ở Đống Đa, Hà Nội – ảnh 1/4"
+          "caption": "Phòng hát Golden Crown Karaoke đèn neon xanh tím, tường gương, màn hình – Hà Nội"
         },
         {
           "src": "/img/ktv/golden-crown-karaoke/golden-crown-karaoke-khong-gian-karaoke-ha-noi-02-topchill.webp",
-          "alt": "Golden Crown Karaoke – Karaoke Đống Đa, Hà Nội: không gian ảnh 2/4",
+          "alt": "Phòng hát Golden Crown Karaoke trần tròn phát sáng, sofa da đen, sàn xanh",
           "title": "Golden Crown Karaoke – Karaoke Hà Nội – ảnh 2/4 | TopChill",
-          "caption": "Không gian Golden Crown Karaoke, karaoke ở Đống Đa, Hà Nội – ảnh 2/4",
+          "caption": "Phòng hát Golden Crown Karaoke trần tròn phát sáng, sofa da đen, sàn xanh – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-golden-crown-299-xa-dan"
         },
         {
           "src": "/img/ktv/golden-crown-karaoke/golden-crown-karaoke-khong-gian-karaoke-ha-noi-04-topchill.webp",
-          "alt": "Golden Crown Karaoke – Karaoke Đống Đa, Hà Nội: không gian ảnh 3/4",
+          "alt": "Phòng hát dài sàn đèn LED vàng có logo Golden Crown Karaoke",
           "title": "Golden Crown Karaoke – Karaoke Hà Nội – ảnh 3/4 | TopChill",
-          "caption": "Không gian Golden Crown Karaoke, karaoke ở Đống Đa, Hà Nội – ảnh 3/4",
+          "caption": "Phòng hát dài sàn đèn LED vàng có logo Golden Crown Karaoke – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-golden-crown-299-xa-dan"
         },
@@ -37430,7 +37739,27 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-golden-crown-299-xa-dan"
         }
-      ]
+      ],
+      "seo": {
+        "title": "Golden Crown Karaoke Xã Đàn, Đống Đa: 16 phòng nhiều cỡ",
+        "desc": "Golden Crown Karaoke trên phố Xã Đàn, Đống Đa, Hà Nội: 16 phòng nhiều cỡ, có sân khấu trung tâm. Gọi TopChill giữ phòng nhanh, không cần cọc.",
+        "faq": [
+          {
+            "q": "Golden Crown Karaoke có bao nhiêu phòng?",
+            "a": "Quán có 16 phòng với nhiều kích cỡ."
+          },
+          {
+            "q": "Có phòng hát kiểu sân khấu không?",
+            "a": "Có, phòng được thiết kế theo kiểu sân khấu trung tâm."
+          }
+        ],
+        "src": [
+          {
+            "n": "Golook",
+            "u": "https://golook.vn/karaoke-dong-da/"
+          }
+        ]
+      }
     },
     {
       "id": 7,
@@ -37440,14 +37769,10 @@
       "area": "Đống Đa",
       "addr": "215 Xã Đàn",
       "segment": "VIP",
-      "hours": "10:00 – 23:30",
+      "hours": "",
       "price": [],
-      "features": [
-        "Hai cơ sở trên phố Xã Đàn (cơ sở I lớn hơn)",
-        "Sức chứa khoảng 250 khách (Foody)",
-        "Có combo 2 giờ hát kèm trái cây, đồ ăn vặt"
-      ],
-      "desc": "Sunny Royal Karaoke là hệ thống karaoke theo hướng cao cấp tại Hà Nội, cơ sở này thuộc quận Đống Đa. Quán có nội thất sang trọng với nhiều hạng phòng, từ phòng hiện đại đến phòng VIP cao cấp. Hệ thống đèn trang trí kết hợp gương và đèn LED tạo chiều sâu cho không gian, còn phòng được cách âm kỹ để hạn chế vang và tạp âm. Quán có menu đồ ăn, thức uống đa dạng và kho bài hát được cập nhật thường xuyên. Nhân viên được giới thiệu là phục vụ chu đáo.",
+      "features": [],
+      "desc": "Sunny Royal Karaoke có cơ sở trên phố Xã Đàn, quận Đống Đa, với nhiều hạng phòng từ hiện đại đến phòng VIP cho nhóm bạn và tiệc nhỏ. Khi liên hệ đặt phòng, bạn nên hỏi rõ cơ sở đang còn phòng, giờ mở cửa và bảng giá hiện tại. Cùng quận còn có Golden Crown Karaoke, Karaoke Magic và Sing KTV – Thái Thịnh.",
       "sources": [
         "https://www.foody.vn/ha-noi/sunny-royal-karaoke-xa-dan",
         "https://mytour.vn/en/blog/bai-viet/discover-the-top-7-vip-karaoke-venues-in-hanoi.html",
@@ -37470,7 +37795,7 @@
       "imageSeo": [
         {
           "src": "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-anh-minh-hoa-karaoke-ha-noi-topchill.webp",
-          "alt": "Khách hát karaoke trước màn hình trong phòng KTV – minh họa cho Sunny Royal Karaoke - Xã Đàn, Hà Nội",
+          "alt": "Người hát karaoke cầm micro trước màn hình, minh họa Sunny Royal Karaoke Xã Đàn",
           "title": "Sunny Royal Karaoke - Xã Đàn – karaoke Đống Đa, Hà Nội",
           "caption": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm",
           "credit": "Singa Karaoke / Unsplash",
@@ -37478,24 +37803,44 @@
         },
         {
           "src": "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-02-topchill.webp",
-          "alt": "Phòng VIP mạ vàng với đèn LED xanh tại Sunny Royal Karaoke - Xã Đàn, Hà Nội",
+          "alt": "Phòng VIP Sunny Royal Karaoke Xã Đàn với họa tiết mạ vàng, đèn LED xanh",
           "title": "Sunny Royal Karaoke - Xã Đàn – Karaoke Hà Nội – ảnh 2/3 | TopChill",
-          "caption": "Nội thất phòng VIP mạ vàng, đèn LED tại Sunny Royal Karaoke, Đống Đa",
+          "caption": "Phòng VIP Sunny Royal Karaoke Xã Đàn với họa tiết mạ vàng, đèn LED xanh – Hà Nội",
           "credit": "Google Maps (ảnh doanh nghiệp/khách hàng)",
           "source": "https://www.google.com/maps/search/Sunny+Royal+Karaoke+X%C3%A3+%C4%90%C3%A0n+%C4%90%E1%BB%91ng+%C4%90a+Ha+Noi"
         },
         {
           "src": "/img/ktv/sunny-royal-karaoke-xa-dan/sunny-royal-karaoke-xa-dan-khong-gian-karaoke-ha-noi-03-topchill.webp",
-          "alt": "Góc phòng hát với bàn kính và trang trí pha lê tại Sunny Royal Karaoke - Xã Đàn, Hà Nội",
+          "alt": "Góc phòng Sunny Royal Karaoke Xã Đàn với bàn kính, đĩa trang trí, đồ uống",
           "title": "Sunny Royal Karaoke - Xã Đàn – Karaoke Hà Nội – ảnh 3/3 | TopChill",
-          "caption": "Bàn tiếp khách trang trí pha lê sang trọng tại Sunny Royal Karaoke - Xã Đàn",
+          "caption": "Góc phòng Sunny Royal Karaoke Xã Đàn với bàn kính, đĩa trang trí, đồ uống – Hà Nội",
           "credit": "Google Maps (ảnh doanh nghiệp/khách hàng)",
           "source": "https://www.google.com/maps/search/Sunny+Royal+Karaoke+X%C3%A3+%C4%90%C3%A0n+%C4%90%E1%BB%91ng+%C4%90a+Ha+Noi"
         }
       ],
       "photoSources": [
         "https://www.google.com/maps/search/Sunny+Royal+Karaoke+215+X%C3%A3+%C4%90%C3%A0n+%C4%90%E1%BB%91ng+%C4%90a+Ha+Noi"
-      ]
+      ],
+      "seo": {
+        "title": "Sunny Royal Karaoke Xã Đàn, Đống Đa: phòng hiện đại, VIP",
+        "desc": "Sunny Royal Karaoke trên phố Xã Đàn, Đống Đa, Hà Nội: nhiều hạng phòng từ hiện đại đến VIP, liên hệ hỏi giờ và giá. Gọi TopChill đặt không cần cọc.",
+        "faq": [
+          {
+            "q": "Sunny Royal Xã Đàn có mấy cơ sở?",
+            "a": "Quán có hai cơ sở trên phố Xã Đàn; khi đặt phòng bạn nên xác nhận rõ cơ sở muốn đến."
+          },
+          {
+            "q": "Quán có những hạng phòng nào?",
+            "a": "Quán có nhiều hạng phòng từ phòng hiện đại đến phòng VIP; giờ mở và giá phòng gọi tổng đài TopChill để hỏi."
+          }
+        ],
+        "src": [
+          {
+            "n": "Foody",
+            "u": "https://www.foody.vn/ha-noi/sunny-royal-karaoke-xa-dan"
+          }
+        ]
+      }
     },
     {
       "id": 8,
@@ -37510,12 +37855,8 @@
         350,
         600
       ],
-      "features": [
-        "Mở 24/7",
-        "Phòng có nhà vệ sinh riêng",
-        "Wifi"
-      ],
-      "desc": "Karaoke Vương Miện nằm tại 118 Hồ Tùng Mậu, quận Cầu Giấy và mở cửa 24/7. Mỗi phòng có nhà vệ sinh riêng và wifi. Giá tham khảo khoảng 350.000–600.000 đồng/giờ (số liệu tháng 1/2025).",
+      "features": [],
+      "desc": "Karaoke Vương Miện, còn gọi Karaoke Crown, nằm trên phố Hồ Tùng Mậu, quận Cầu Giấy. Quán có 12 phòng, sức chứa tối đa 40 người, hợp nhóm bạn và tiệc sinh nhật quy mô vừa. Trong Cầu Giấy còn có Karaoke Kenz Club (Yên Hòa), Karaoke Las Vegas (Quan Hoa) và Karaoke Point 33 (phố Nguyễn Khang, Trung Hòa).",
       "sources": [
         "https://www.greensm.com/vn-vi/news/quan-karaoke-cau-giay",
         "https://www.9life.com.vn/products/karaoke-crown-118-ho-tung-mau"
@@ -37535,25 +37876,25 @@
       "imageSeo": [
         {
           "src": "/img/ktv/karaoke-vuong-mien/karaoke-vuong-mien-khong-gian-karaoke-ha-noi-09-topchill.webp",
-          "alt": "Karaoke Vương Miện Hà Nội: phòng hát karaoke ánh đèn neon xanh dương, ghế sofa da dài và bàn kính ở giữa phòng",
+          "alt": "Karaoke Vương Miện: phòng hát đèn neon xanh, sofa da dài, bàn kính",
           "title": "Karaoke Vương Miện – Karaoke Hà Nội",
-          "caption": "Phòng hát karaoke ánh đèn neon xanh dương, ghế sofa da dài và bàn kính ở giữa phòng – Karaoke Vương Miện, Hà Nội",
+          "caption": "Karaoke Vương Miện: phòng hát đèn neon xanh, sofa da dài, bàn kính – Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x313455a7308e39ef:0x7725da77f5084a57"
         },
         {
           "src": "/img/ktv/karaoke-vuong-mien/karaoke-vuong-mien-khong-gian-karaoke-ha-noi-10-topchill.webp",
-          "alt": "Karaoke Vương Miện Hà Nội: phòng hát có đèn chùm pha lê trên trần, ghế sofa bao quanh và bóng bay trang trí tiệc",
+          "alt": "Karaoke Vương Miện: phòng hát đèn chùm pha lê, bóng bay tím trắng",
           "title": "Karaoke Vương Miện – Karaoke Hà Nội",
-          "caption": "Phòng hát có đèn chùm pha lê trên trần, ghế sofa bao quanh và bóng bay trang trí tiệc – Karaoke Vương Miện, Hà Nội",
+          "caption": "Karaoke Vương Miện: phòng hát đèn chùm pha lê, bóng bay tím trắng – Hà Nội",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x313455a7308e39ef:0x7725da77f5084a57"
         },
         {
           "src": "/img/ktv/karaoke-vuong-mien/karaoke-vuong-mien-khong-gian-karaoke-ha-noi-topchill.webp",
-          "alt": "Karaoke Vương Miện – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 1/5",
+          "alt": "Karaoke Vương Miện: phòng hát ánh tím xanh, sofa tối màu, bàn kính",
           "title": "Karaoke Vương Miện – Karaoke Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Ảnh tham khảo: không gian Karaoke Vương Miện, karaoke ở Cầu Giấy, Hà Nội – ảnh 1/5"
+          "caption": "Karaoke Vương Miện: phòng hát ánh tím xanh, sofa tối màu, bàn kính – Hà Nội"
         },
         {
           "src": "/img/ktv/karaoke-vuong-mien/karaoke-vuong-mien-khong-gian-karaoke-ha-noi-02-topchill.webp",
@@ -37587,7 +37928,32 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-crown-118-ho-tung-mau"
         }
-      ]
+      ],
+      "ref": "tháng 1/2025",
+      "seo": {
+        "title": "Karaoke Vương Miện Hồ Tùng Mậu, Cầu Giấy: mở 24/7",
+        "desc": "Karaoke Vương Miện (Karaoke Crown) trên phố Hồ Tùng Mậu, Cầu Giấy: 12 phòng, mở 24/7, giá tham khảo, tháng 1/2025. Giữ phòng không cần cọc ở TopChill.",
+        "faq": [
+          {
+            "q": "Karaoke Vương Miện có bao nhiêu phòng, chứa tối đa bao nhiêu người?",
+            "a": "Quán có 12 phòng, sức chứa tối đa 40 người, chia hai hạng karaoke và minibar (tham khảo, tháng 1/2025)."
+          },
+          {
+            "q": "Phòng có nhà vệ sinh riêng không?",
+            "a": "Có, mỗi phòng có nhà vệ sinh riêng và wifi."
+          },
+          {
+            "q": "Tổ chức sinh nhật ở đây được hỗ trợ gì?",
+            "a": "Quán hỗ trợ trang trí phòng tiệc sinh nhật miễn phí (thông tin tham khảo, tháng 1/2025)."
+          }
+        ],
+        "src": [
+          {
+            "n": "GreenSM",
+            "u": "https://www.greensm.com/vn-vi/news/quan-karaoke-cau-giay"
+          }
+        ]
+      }
     },
     {
       "id": 9,
@@ -37598,16 +37964,9 @@
       "addr": "1 Nguyễn Khánh Toàn",
       "segment": "Đối tác",
       "hours": "Mở 24/7",
-      "price": [
-        100,
-        300
-      ],
-      "features": [
-        "Mở 24/7",
-        "16 phòng hát rộng, sạch sẽ",
-        "Sức chứa đến 50 người"
-      ],
-      "desc": "Karaoke Las Vegas nằm tại số 1 Nguyễn Khánh Toàn, phường Quan Hoa, quận Cầu Giấy và mở cửa 24/24. Quán có 16 phòng hát rộng rãi, sức chứa đến 50 người, kèm menu đồ uống và đồ ăn vặt. Giá tham khảo khoảng 100.000–300.000 đồng/giờ.",
+      "price": [],
+      "features": [],
+      "desc": "Karaoke Las Vegas nằm trên phố Nguyễn Khánh Toàn, phường Quan Hoa, Cầu Giấy. Quán mở 24/7, có 16 phòng, phòng lớn chứa đến 50 người, và có menu đồ uống, đồ ăn vặt. Cùng Cầu Giấy còn có Karaoke Vương Miện và Karaoke Point 33 (phố Nguyễn Khang).",
       "sources": [
         "https://mytour.vn/en/blog/bai-viet/compilation-of-affordable-24-7-karaoke-spots-in-hanoi.html",
         "https://www.greensm.com/vn-vi/news/quan-karaoke-cau-giay",
@@ -37626,23 +37985,23 @@
       "imageSeo": [
         {
           "src": "/img/ktv/karaoke-las-vegas/karaoke-las-vegas-khong-gian-karaoke-ha-noi-topchill.webp",
-          "alt": "Karaoke Las Vegas – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 1/5",
+          "alt": "Phòng hát Karaoke Las Vegas cổ điển với đèn chùm, trần ô lưới, ánh tím",
           "title": "Karaoke Las Vegas – Karaoke Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Ảnh tham khảo: không gian Karaoke Las Vegas, karaoke ở Cầu Giấy, Hà Nội – ảnh 1/5"
+          "caption": "Phòng hát Karaoke Las Vegas cổ điển với đèn chùm, trần ô lưới, ánh tím – Hà Nội"
         },
         {
           "src": "/img/ktv/karaoke-las-vegas/karaoke-las-vegas-khong-gian-karaoke-ha-noi-02-topchill.webp",
-          "alt": "Karaoke Las Vegas – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 2/5",
+          "alt": "Phòng Karaoke Las Vegas nội thất mạ vàng, sofa da bọc nút, sàn đá bóng",
           "title": "Karaoke Las Vegas – Karaoke Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian Karaoke Las Vegas, karaoke ở Cầu Giấy, Hà Nội – ảnh 2/5",
+          "caption": "Phòng Karaoke Las Vegas nội thất mạ vàng, sofa da bọc nút, sàn đá bóng – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-las-vegas-1-nguyen-khanh-toan"
         },
         {
           "src": "/img/ktv/karaoke-las-vegas/karaoke-las-vegas-khong-gian-karaoke-ha-noi-04-topchill.webp",
-          "alt": "Karaoke Las Vegas – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 3/5",
+          "alt": "Phòng hát Karaoke Las Vegas với màn hình, khung họa tiết vàng, bàn đèn xanh",
           "title": "Karaoke Las Vegas – Karaoke Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian Karaoke Las Vegas, karaoke ở Cầu Giấy, Hà Nội – ảnh 3/5",
+          "caption": "Phòng hát Karaoke Las Vegas với màn hình, khung họa tiết vàng, bàn đèn xanh – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-las-vegas-1-nguyen-khanh-toan"
         },
@@ -37662,7 +38021,29 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-las-vegas-1-nguyen-khanh-toan"
         }
-      ]
+      ],
+      "ward": "phường Quan Hoa",
+      "ref": "tháng 1/2025",
+      "seo": {
+        "title": "Karaoke Las Vegas Quan Hoa, Cầu Giấy: 16 phòng, mở 24/7",
+        "desc": "Karaoke Las Vegas ở phường Quan Hoa, Cầu Giấy: 16 phòng, phòng lớn chứa đến 50 người, mở 24/7. Đặt phòng karaoke không cần cọc qua TopChill.",
+        "faq": [
+          {
+            "q": "Karaoke Las Vegas có phòng cho nhóm đông không?",
+            "a": "Quán có 16 phòng, phòng lớn chứa đến 50 người."
+          },
+          {
+            "q": "Quán có đồ ăn thức uống không?",
+            "a": "Có menu đồ uống và đồ ăn vặt."
+          }
+        ],
+        "src": [
+          {
+            "n": "GreenSM",
+            "u": "https://www.greensm.com/vn-vi/news/quan-karaoke-cau-giay"
+          }
+        ]
+      }
     },
     {
       "id": 10,
@@ -37674,11 +38055,8 @@
       "segment": "Tầm trung",
       "hours": "11:00 – 02:00",
       "price": [],
-      "features": [
-        "Mở đến 2 giờ sáng",
-        "Giá liên hệ hotline"
-      ],
-      "desc": "Karaoke KTV Trung Kính nằm ở khu vực Yên Hòa, quận Cầu Giấy, Hà Nội. Theo thông tin giới thiệu, phòng hát khá rộng rãi, có điều hòa, màn hình TV lớn, nội thất bọc da và bàn phủ kính. Tường được trang trí họa tiết cổ điển, còn đèn LED có thể nhấp nháy theo nhịp nhạc để tạo không khí sôi động. Quán được giới thiệu là đầu tư hệ thống âm thanh cao cấp. Nhân viên được nhận xét là nhiệt tình, sẵn sàng tư vấn phòng phù hợp với số lượng khách. Không gian hợp với nhóm bạn đông người muốn hát thoải mái.",
+      "features": [],
+      "desc": "Karaoke KTV Trung Kính nằm trên phố Trung Kính, phường Yên Hòa, Cầu Giấy. Phòng khá rộng, có điều hòa, TV màn hình lớn và nội thất bọc da, hợp nhóm bạn đông muốn hát thoải mái. Cũng trên phố Trung Kính có Karaoke Kenz Club; muốn đổi khu vực thì xem Karaoke Vương Miện.",
       "sources": [
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay"
       ],
@@ -37697,7 +38075,7 @@
       "imageSeo": [
         {
           "src": "/img/ktv/karaoke-ktv-trung-kinh/karaoke-ktv-trung-kinh-anh-minh-hoa-karaoke-ha-noi-topchill.webp",
-          "alt": "Nhóm bạn hát trong phòng karaoke – minh họa cho Karaoke KTV Trung Kính, Hà Nội",
+          "alt": "Nhóm bạn trẻ cầm micro hát trước màn hình, minh họa Karaoke KTV Trung Kính",
           "title": "Karaoke KTV Trung Kính – karaoke Cầu Giấy, Hà Nội",
           "caption": "Ảnh minh họa không gian karaoke, không phải ảnh xác minh tại địa điểm",
           "credit": "Singa Karaoke / Unsplash",
@@ -37705,16 +38083,42 @@
         },
         {
           "src": "/img/ktv/karaoke-ktv-trung-kinh/karaoke-ktv-trung-kinh-khong-gian-karaoke-ha-noi-02-topchill.webp",
-          "alt": "Phòng hát với hệ thống đèn LED nhấp nháy tại Karaoke KTV Trung Kính, Hà Nội",
+          "alt": "Phòng hát ánh vàng cam, tường gương hoa văn tại Karaoke KTV Trung Kính",
           "title": "Karaoke KTV Trung Kính – Karaoke Hà Nội – ảnh 2/2 | TopChill",
-          "caption": "Phòng Karaoke KTV Trung Kính với hệ thống đèn LED nhấp nháy tại Cầu Giấy",
+          "caption": "Phòng hát ánh vàng cam, tường gương hoa văn tại Karaoke KTV Trung Kính – Hà Nội",
           "credit": "Green SM (bài viết tổng hợp karaoke Trung Kính - Cầu Giấy, ảnh sưu tầm Internet)",
           "source": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay"
         }
       ],
       "photoSources": [
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay"
-      ]
+      ],
+      "ward": "phường Yên Hòa",
+      "ref": "tháng 1/2025",
+      "seo": {
+        "title": "Karaoke KTV Trung Kính, Cầu Giấy: mở đến 2h sáng",
+        "desc": "Karaoke KTV Trung Kính ở phố Trung Kính, Yên Hòa, Cầu Giấy: mở 11:00–02:00, phòng rộng, tư vấn theo số khách. Liên hệ TopChill giữ phòng không cần cọc.",
+        "faq": [
+          {
+            "q": "Phòng ở Karaoke KTV Trung Kính có những tiện nghi gì?",
+            "a": "Điều hòa, TV màn hình lớn, nội thất bọc da, bàn phủ kính."
+          },
+          {
+            "q": "Quán đóng cửa lúc mấy giờ?",
+            "a": "2 giờ sáng (mở 11:00–02:00, tham khảo tháng 1/2025)."
+          },
+          {
+            "q": "Nhờ quán chọn phòng theo số người được không?",
+            "a": "Được, nhân viên tư vấn theo số lượng khách."
+          }
+        ],
+        "src": [
+          {
+            "n": "GreenSM",
+            "u": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-kinh-cau-giay"
+          }
+        ]
+      }
     },
     {
       "id": 11,
@@ -37724,12 +38128,13 @@
       "area": "Đống Đa",
       "addr": "65 Thái Thịnh",
       "segment": "Đối tác",
-      "hours": "",
-      "price": [],
-      "features": [
-        "Đặt phòng qua điện thoại, fanpage, Zalo"
+      "hours": "08:00 – 24:00",
+      "price": [
+        380,
+        680
       ],
-      "desc": "Karaoke Magic nằm tại 65 Thái Thịnh, quận Đống Đa. Quán có nhiều hạng phòng từ khoảng 10 đến 40 người. Theo GreenSM, giá tính từ 50.000 đồng/giờ/người và khách có thể đặt phòng qua điện thoại, fanpage hoặc Zalo.",
+      "features": [],
+      "desc": "Karaoke Magic nằm trên phố Thái Thịnh, phường Thịnh Quang, quận Đống Đa. Quán cao 7 tầng, sàn hơn 500 m², có phòng từ 5 đến 40 người, xếp được cả nhóm nhỏ lẫn buổi họp mặt công ty. Cùng quận còn có Golden Crown Karaoke, Sing KTV – Thái Thịnh và Karaoke 132.",
       "sources": [
         "https://www.greensm.com/vn-vi/news/karaoke-magic",
         "https://www.9life.com.vn/products/karaoke-sing-ktv-65-thai-thinh"
@@ -37747,23 +38152,23 @@
       "imageSeo": [
         {
           "src": "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-topchill.webp",
-          "alt": "Karaoke Magic – Karaoke Đống Đa, Hà Nội: không gian ảnh 1/5",
+          "alt": "Phòng hát sofa da đỏ tía, màn hình và trần tranh vẽ tại Karaoke Magic",
           "title": "Karaoke Magic – Karaoke Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Ảnh tham khảo: không gian Karaoke Magic, karaoke ở Đống Đa, Hà Nội – ảnh 1/5"
+          "caption": "Phòng hát sofa da đỏ tía, màn hình và trần tranh vẽ tại Karaoke Magic – Hà Nội"
         },
         {
           "src": "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-02-topchill.webp",
-          "alt": "Karaoke Magic – Karaoke Đống Đa, Hà Nội: không gian ảnh 2/5",
+          "alt": "Phòng hát rộng trần họa tiết, sàn đá đen và sofa xanh tại Karaoke Magic",
           "title": "Karaoke Magic – Karaoke Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian Karaoke Magic, karaoke ở Đống Đa, Hà Nội – ảnh 2/5",
+          "caption": "Phòng hát rộng trần họa tiết, sàn đá đen và sofa xanh tại Karaoke Magic – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-sing-ktv-65-thai-thinh"
         },
         {
           "src": "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-04-topchill.webp",
-          "alt": "Karaoke Magic – Karaoke Đống Đa, Hà Nội: không gian ảnh 3/5",
+          "alt": "Sảnh chờ tối màu xanh lục, ghế bành hồng và đèn chùm tại Karaoke Magic",
           "title": "Karaoke Magic – Karaoke Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian Karaoke Magic, karaoke ở Đống Đa, Hà Nội – ảnh 3/5",
+          "caption": "Sảnh chờ tối màu xanh lục, ghế bành hồng và đèn chùm tại Karaoke Magic – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-sing-ktv-65-thai-thinh"
         },
@@ -37783,7 +38188,55 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-sing-ktv-65-thai-thinh"
         }
-      ]
+      ],
+      "ward": "phường Thịnh Quang",
+      "ref": "tháng 2/2025",
+      "seo": {
+        "title": "Karaoke Magic Thái Thịnh, Đống Đa: phòng 5–40 người",
+        "desc": "Karaoke Magic trên phố Thái Thịnh, Đống Đa: 7 tầng, phòng 5–40 người, mở 08:00–24:00, giá tham khảo, tháng 2/2025. Gọi TopChill giữ phòng không cần cọc.",
+        "faq": [
+          {
+            "q": "Phòng 13–15 người ở Karaoke Magic giá bao nhiêu?",
+            "a": "Khoảng 450.000 đồng mỗi giờ theo bảng giá tham khảo tháng 2/2025; giá có thể đổi theo thời điểm."
+          },
+          {
+            "q": "Karaoke Magic rộng cỡ nào?",
+            "a": "Quán có 7 tầng, sàn hơn 500 m², phòng hát từ 5 đến 40 người."
+          },
+          {
+            "q": "Quán mở cửa đến mấy giờ?",
+            "a": "Quán mở 08:00–24:00 (tham khảo, tháng 2/2025)."
+          }
+        ],
+        "src": [
+          {
+            "n": "GreenSM",
+            "u": "https://www.greensm.com/vn-vi/news/karaoke-magic"
+          }
+        ],
+        "bang": [
+          [
+            "Dưới 10 người",
+            "380.000 đ/giờ"
+          ],
+          [
+            "Khoảng 10 người",
+            "400.000 đ/giờ"
+          ],
+          [
+            "13–15 người",
+            "450.000 đ/giờ"
+          ],
+          [
+            "Khoảng 20 người",
+            "580.000 đ/giờ"
+          ],
+          [
+            "Khoảng 40 người",
+            "680.000 đ/giờ"
+          ]
+        ]
+      }
     },
     {
       "id": 12,
@@ -37893,11 +38346,8 @@
         100,
         200
       ],
-      "features": [
-        "Sức chứa đến 40 người/phòng",
-        "Mở đến 4 giờ sáng"
-      ],
-      "desc": "Karaoke Point 33 nằm tại 33 Nguyễn Khang, phường Trung Hòa, quận Cầu Giấy, mở cửa từ 10:00 đến 04:00. Phòng có sức chứa đến 40 người. Giá tham khảo khoảng 100.000–200.000 đồng/giờ, phù hợp nhóm bạn và sinh viên.",
+      "features": [],
+      "desc": "Karaoke Point 33 nằm trên phố Nguyễn Khang, phường Trung Hòa, Cầu Giấy. Quán mở đến 4 giờ sáng, phòng chứa tối đa 40 người, hợp nhóm bạn muốn hát khuya. Cùng phố còn có Karaoke Hoàng Gia (Royal), và ở Trung Hòa có Karaoke Babylon để so giá, không gian.",
       "sources": [
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay",
         "https://www.greensm.com/vn-vi/news/quan-karaoke-cau-giay",
@@ -37916,23 +38366,23 @@
       "imageSeo": [
         {
           "src": "/img/ktv/karaoke-point-33-nguyen-khang/karaoke-point-33-nguyen-khang-khong-gian-karaoke-ha-noi-topchill.webp",
-          "alt": "Karaoke Point 33 Nguyễn Khang – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 1/5",
+          "alt": "Phòng hát Karaoke Point 33 với đèn LED xanh ngọc, sofa xám, sàn caro – Karaoke Point 33 Nguyễn Khang",
           "title": "Karaoke Point 33 Nguyễn Khang – Karaoke Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Ảnh tham khảo: không gian Karaoke Point 33 Nguyễn Khang, karaoke ở Cầu Giấy, Hà Nội – ảnh 1/5"
+          "caption": "Phòng hát Karaoke Point 33 với đèn LED xanh ngọc, sofa xám, sàn caro – Hà Nội"
         },
         {
           "src": "/img/ktv/karaoke-point-33-nguyen-khang/karaoke-point-33-nguyen-khang-khong-gian-karaoke-ha-noi-02-topchill.webp",
-          "alt": "Karaoke Point 33 Nguyễn Khang – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 2/5",
+          "alt": "Phòng karaoke Point 33 sofa kem dài, bàn ánh vàng, màn hình đèn tím hồng – Karaoke Point 33 Nguyễn Khang",
           "title": "Karaoke Point 33 Nguyễn Khang – Karaoke Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian Karaoke Point 33 Nguyễn Khang, karaoke ở Cầu Giấy, Hà Nội – ảnh 2/5",
+          "caption": "Phòng karaoke Point 33 sofa kem dài, bàn ánh vàng, màn hình đèn tím hồng – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-royal-31-33-nguyen-khang"
         },
         {
           "src": "/img/ktv/karaoke-point-33-nguyen-khang/karaoke-point-33-nguyen-khang-khong-gian-karaoke-ha-noi-04-topchill.webp",
-          "alt": "Karaoke Point 33 Nguyễn Khang – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 3/5",
+          "alt": "Phòng hát Karaoke Point 33 trần gương, màn hình san hô nhiều màu, sofa kem – Karaoke Point 33 Nguyễn Khang",
           "title": "Karaoke Point 33 Nguyễn Khang – Karaoke Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian Karaoke Point 33 Nguyễn Khang, karaoke ở Cầu Giấy, Hà Nội – ảnh 3/5",
+          "caption": "Phòng hát Karaoke Point 33 trần gương, màn hình san hô nhiều màu, sofa kem – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-royal-31-33-nguyen-khang"
         },
@@ -37952,7 +38402,29 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-royal-31-33-nguyen-khang"
         }
-      ]
+      ],
+      "ward": "phường Trung Hòa",
+      "ref": "tháng 1/2025",
+      "seo": {
+        "title": "Karaoke Point 33 phố Nguyễn Khang, Cầu Giấy: mở đến 4h",
+        "desc": "Karaoke Point 33 trên phố Nguyễn Khang, Trung Hòa, Cầu Giấy: mở 10:00–04:00, giá 100–200k/giờ (tham khảo, tháng 1/2025). Nhắn TopChill không cần cọc.",
+        "faq": [
+          {
+            "q": "Karaoke Point 33 đóng cửa lúc mấy giờ?",
+            "a": "Quán mở 10:00–04:00 (tham khảo, tháng 1/2025)."
+          },
+          {
+            "q": "Phòng lớn nhất chứa bao nhiêu người?",
+            "a": "Tối đa 40 người mỗi phòng."
+          }
+        ],
+        "src": [
+          {
+            "n": "GreenSM",
+            "u": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
+          }
+        ]
+      }
     },
     {
       "id": 14,
@@ -37967,10 +38439,8 @@
         100,
         200
       ],
-      "features": [
-        "Mở đến 2 giờ sáng"
-      ],
-      "desc": "Babylon là quán karaoke nằm ở phường Trung Hòa, quận Cầu Giấy, Hà Nội, được nhắc đến như một điểm hẹn quen thuộc của giới trẻ. Không gian quán theo phong cách hiện đại, trẻ trung, có các phòng từ phòng nhỏ ấm cúng cho nhóm bạn thân đến phòng VIP rộng rãi, sang trọng. Mỗi phòng có chủ đề trang trí riêng, có phòng thiên về nét cổ điển với tông vàng ánh kim, có phòng theo hướng hiện đại với ghế sofa da. Hệ thống âm thanh được đầu tư kỹ, phòng được cách âm để hạn chế tạp âm bên ngoài và có điều hòa giữ không khí dễ chịu. Nhân viên được mô tả là phục vụ tận tâm.",
+      "features": [],
+      "desc": "Karaoke Babylon nằm trên phố Trung Hòa, quận Cầu Giấy. Quán thiết kế theo hướng hiện đại, có phòng nhỏ cho nhóm bạn thân lẫn phòng VIP rộng, và phục vụ hoa quả tươi theo mùa. Cùng phường Trung Hòa còn có Karaoke Point 33 và Karaoke Hoàng Gia ở phố Nguyễn Khang.",
       "sources": [
         "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay",
         "https://www.9life.com.vn/products/karaoke-babylon-114-trung-hoa",
@@ -37989,23 +38459,23 @@
       "imageSeo": [
         {
           "src": "/img/ktv/karaoke-babylon/karaoke-babylon-khong-gian-karaoke-ha-noi-topchill.webp",
-          "alt": "Karaoke Babylon – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 1/5",
+          "alt": "Phòng hát Karaoke Babylon đèn neon tím viền vòm, sofa da đen, bàn phát sáng",
           "title": "Karaoke Babylon – Karaoke Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Ảnh tham khảo: không gian Karaoke Babylon, karaoke ở Cầu Giấy, Hà Nội – ảnh 1/5"
+          "caption": "Phòng hát Karaoke Babylon đèn neon tím viền vòm, sofa da đen, bàn phát sáng – Hà Nội"
         },
         {
           "src": "/img/ktv/karaoke-babylon/karaoke-babylon-khong-gian-karaoke-ha-noi-02-topchill.webp",
-          "alt": "Karaoke Babylon – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 2/5",
+          "alt": "Phòng hát ốp gỗ nâu, sofa da dài và đèn chùm tại Karaoke Babylon",
           "title": "Karaoke Babylon – Karaoke Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian Karaoke Babylon, karaoke ở Cầu Giấy, Hà Nội – ảnh 2/5",
+          "caption": "Phòng hát ốp gỗ nâu, sofa da dài và đèn chùm tại Karaoke Babylon – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-babylon-114-trung-hoa"
         },
         {
           "src": "/img/ktv/karaoke-babylon/karaoke-babylon-khong-gian-karaoke-ha-noi-04-topchill.webp",
-          "alt": "Karaoke Babylon – Karaoke Cầu Giấy, Hà Nội: không gian ảnh 3/5",
+          "alt": "Phòng hát Karaoke Babylon sofa xanh lục, tường gương lấp lánh, nhiều màn hình",
           "title": "Karaoke Babylon – Karaoke Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian Karaoke Babylon, karaoke ở Cầu Giấy, Hà Nội – ảnh 3/5",
+          "caption": "Phòng hát Karaoke Babylon sofa xanh lục, tường gương lấp lánh, nhiều màn hình – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-babylon-114-trung-hoa"
         },
@@ -38025,7 +38495,33 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/karaoke-babylon-114-trung-hoa"
         }
-      ]
+      ],
+      "ward": "phường Trung Hòa",
+      "ref": "tháng 1/2025",
+      "seo": {
+        "title": "Karaoke Babylon Trung Hòa, Cầu Giấy: mở 11:00–02:00",
+        "desc": "Karaoke Babylon phố Trung Hòa, Cầu Giấy: mở 11:00–02:00, giá 100–200k/giờ (tham khảo, tháng 1/2025), có phòng nhỏ và VIP. Gọi TopChill không cần cọc.",
+        "faq": [
+          {
+            "q": "Karaoke Babylon có phòng nhỏ cho nhóm ít người không?",
+            "a": "Có, quán có phòng nhỏ bên cạnh phòng VIP."
+          },
+          {
+            "q": "Quán có phục vụ đồ ăn kèm khi hát không?",
+            "a": "Theo thông tin tham khảo tháng 1/2025, quán có phục vụ hoa quả tươi theo mùa."
+          },
+          {
+            "q": "Quán mở cửa đến mấy giờ?",
+            "a": "Quán mở 11:00–02:00 (tham khảo, tháng 1/2025)."
+          }
+        ],
+        "src": [
+          {
+            "n": "GreenSM",
+            "u": "https://www.greensm.com/vn-vi/news/quan-karaoke-trung-hoa-cau-giay"
+          }
+        ]
+      }
     },
     {
       "id": 15,

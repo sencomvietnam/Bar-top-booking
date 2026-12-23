@@ -93,7 +93,8 @@
     "afterDesc": "Ảnh thực tế cho thấy quầy bar dưới trần ô gỗ, lối vào kiểu cửa két sắt tròn và khu ngồi ngoài trời nhìn ra phố, không gian sang, hợp tiếp khách hoặc đi nhóm."
   },
   "hybrid-nha-trang": {
-    "title": "Hybrid Nha Trang: giá, địa chỉ, giờ mở cửa, đặt bàn"
+    "title": "Hybrid Nha Trang: speakeasy 40 chỗ, cocktail sóng biển",
+    "desc": "Hybrid Nha Trang, bar ẩn khu Lộc Thọ của bartender Lâm Dương, khoảng 40 chỗ, từng vào nhóm 51–100 Asia's 50 Best Bars 2021. Gọi tổng đài TopChill giữ chỗ."
   },
   "karma-night-club-da-nang": {
     "title": "Karma Night Club Đà Nẵng: giá, menu, đặt bàn giảm 5%"
@@ -146,7 +147,8 @@
     "title": "Sailing Club Phu Quoc: giá, địa chỉ, giờ mở cửa, đặt bàn"
   },
   "secret-lounge-hue": {
-    "title": "Secret Lounge Hue, Huế: giá, địa chỉ, giờ mở cửa, đặt bàn"
+    "title": "Secret Lounge Huế: sân vườn, shisha, ban nhạc buổi tối",
+    "desc": "Secret Lounge ở Thuận Hóa, Huế: lounge sân vườn có cocktail, shisha, hai bàn bi-a và ban nhạc chơi buổi tối. Liên hệ tổng đài TopChill để đặt bàn."
   },
   "sim-bar-vinpearl-resort-va-spa-phu-quoc": {
     "title": "Sim Bar (Vinpearl Resort & Spa Phú Quốc): giá, địa chỉ, đặt bàn"
@@ -284,8 +286,8 @@
     "desc": "Louisiane Brewhouse, xưởng bia thủ công kiêm nhà hàng sát biển Nha Trang, có hồ bơi, nhạc sống cuối tuần. Mức chi 350k–950k/người. Gọi 0838 000 222."
   },
   "z-beach": {
-    "title": "Z Beach Nha Trang: beach bar trên cát trung tâm, giá, đặt bàn",
-    "desc": "Z Beach, beach bar ngoài trời trên bãi biển trung tâm Nha Trang, ghế lười cam nhìn thẳng ra biển. Mức chi 450k–850k/người. Gọi 0838 000 222 hỏi giờ mở."
+    "title": "Z Beach Nha Trang: bar trên cát, nhạc DJ, ngắm biển",
+    "desc": "Z Beach là bar bãi biển ở trung tâm Nha Trang: ghế lười và ghế nằm trên cát, sàn gỗ ngắm biển đảo, đêm DJ. Gọi tổng đài TopChill 0838 000 222 hỏi giờ."
   },
   "aqualine-bar": {
     "title": "Aqualine Bar Nha Trang: pool bar InterContinental, đặt bàn",
@@ -318,5 +320,29 @@
   "canalis-club": {
     "title": "Canalis Club Sài Gòn: giá, menu, đặt bàn giảm 5%",
     "desc": "Canalis Club ở Quận 3 cũ, Sài Gòn: Vinahouse, sân khấu giữa phòng, bàn nhóm theo chai. 500k–1,2 triệu/người, gọi 0838 000 222. Đặt qua TopChill giảm 5%."
+  },
+  "omega": {
+    "title": "Omega Đà Lạt: club EDM, Vinahouse, đặt bàn giảm 5%",
+    "desc": "Omega Đà Lạt là club thuộc WinGroup, nổi với sân khấu DJ lớn, màn hình LED và nhạc EDM, Vinahouse ở khu trung tâm. Đặt qua TopChill giảm 5%."
+  },
+  "blank-lounge": {
+    "title": "Blank Lounge Landmark 81: ngắm Sài Gòn từ tầng 75",
+    "desc": "Blank Lounge ở tầng 75–76 Landmark 81, Bình Thạnh, có góc ngoài trời nhô khỏi tòa nhà, cocktail và món nhẹ. Xem điểm riêng của quán và đặt bàn qua TopChill."
+  },
+  "luna-bar": {
+    "title": "Luna Bar Phú Quốc: sân cỏ, bi-a, phi tiêu ở Dương Đông",
+    "desc": "Luna Bar ở Dương Đông, Phú Quốc: sân cỏ ngoài trời có ghế nằm, bàn bi-a và phi tiêu miễn phí, đêm DJ, nhiều cocktail và mocktail. Giữ bàn tại TopChill."
+  },
+  "firkin-bar": {
+    "title": "Firkin Bar Sài Gòn: whisky bar sau cầu thang hẹp Quận 1",
+    "desc": "Firkin Bar ở Quận 1, Sài Gòn: quán whisky kín đáo, ánh sáng tối, nhiều loại whisky và cocktail pha theo khẩu vị. Xem điểm riêng và đặt bàn qua TopChill."
+  },
+  "why-not-bar": {
+    "title": "Why Not Bar Nha Trang: club EDM, mở khuya, giảm 5%",
+    "desc": "Why Not Bar ở phường Nha Trang (Lộc Thọ cũ), gần biển: sân ngoài trời, sàn nhảy rộng, nhạc EDM và remix, mở rất khuya. Đặt qua TopChill giảm 5%."
+  },
+  "wolpertinger-cocktail-vault": {
+    "title": "Wolpertinger Cocktail Vault Nha Trang: bar ẩn, siro tự nấu",
+    "desc": "Wolpertinger Cocktail Vault, bar ẩn ở trung tâm Nha Trang mở 2023: siro tự nấu, chỉnh ly theo khẩu vị. Gọi tổng đài TopChill 0838 000 222 đặt bàn."
   }
 }
