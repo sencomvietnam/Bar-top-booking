@@ -77,10 +77,13 @@
     box.querySelector('.bks-call').style.display = DESK ? 'none' : '';
     box.querySelector('.bks-copy').style.display = DESK ? '' : 'none';
     box.querySelector('.bks-reqw').style.display = pending ? '' : 'none';
+    /* nút trong bài viết chưa gắn quán cụ thể: bước sau là danh sách quán của thành phố */
+    box.querySelector('.bks-req').textContent = pending && pending.hasAttribute('data-booklink') && !/[?&]dat=/.test(pending.href || '') ? '📍 Chọn quán, ngày giờ & gửi yêu cầu' : '📝 Chọn ngày giờ & gửi yêu cầu';
     box.querySelector('.bks-m').textContent = '';
     box.classList.add('on');
   }
   function nameOf(el) {
+    if (el.hasAttribute('data-booklink')) return el.getAttribute('data-booklink');
     var c = el.closest('[aria-label],[data-name]');
     var n = el.getAttribute('data-name') || (c && (c.getAttribute('data-name') || c.getAttribute('aria-label'))) || '';
     if (!n) { var h = el.closest('article,li,.card,.sheet,.modal'); var t = h && h.querySelector('h1,h2,h3,b'); n = t ? t.textContent.trim() : ''; }

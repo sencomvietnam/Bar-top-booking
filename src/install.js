@@ -32,6 +32,7 @@
     '.tcs > div{width:100%;max-width:480px;background:#140c1e;color:#fff;border-radius:24px 24px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom,0px));font:15px/1.5 "Be Vietnam Pro",system-ui,sans-serif;border:1px solid rgba(255,255,255,.12)}' +
     '.tcs h3{margin:0 0 12px;font-size:20px}.tcs ol{margin:0 0 16px;padding-left:22px;display:flex;flex-direction:column;gap:10px}.tcs b.k{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border-radius:8px;background:#2a2038;margin:0 3px}' +
     '.tcs button{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;text-align:center;min-height:50px;line-height:50px;border-radius:14px;background:linear-gradient(135deg,#ff6fb5,#ff3f8e);font-weight:700}' +
+    '.tci.flow{position:static;z-index:auto;margin:18px max(12px,calc(50% - 210px));box-shadow:none;animation:none}' +
     'html.is-full .tci{display:none}';
   document.head.appendChild(css);
 
@@ -60,7 +61,8 @@
     if (go.hidden && fs.hidden) return;
     bar.hidden = false;
   }
-  function attach() { document.body.appendChild(bar); document.body.appendChild(sheet); setTimeout(show, 2500); }
+  /* Trang nội dung: đặt gợi ý thành một dòng ngay trên chân trang, không treo đè menu và dải ưu đãi. Trang chủ/app giữ như cũ. */
+  function attach() { var ft = document.querySelector('footer.foot'); if (ft) { bar.classList.add('flow'); ft.parentNode.insertBefore(bar, ft); } else document.body.appendChild(bar); document.body.appendChild(sheet); setTimeout(show, 2500); }
   if (document.body) attach(); else document.addEventListener('DOMContentLoaded', attach);
 
   window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; if (!bar.hidden || document.body.contains(bar)) show(); });

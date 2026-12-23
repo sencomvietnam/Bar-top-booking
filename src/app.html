@@ -1179,6 +1179,10 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 .mob-cta .mob-call,.mob-cta .mob-zalo,.mob-cta .mob-tele{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;border-radius:16px;min-height:52px;padding:0 6px;font-size:16px;text-decoration:none;white-space:nowrap}
 .mob-cta .mob-tele{background:#229ed9;box-shadow:0 0 16px rgba(34,158,217,.4)}
 .mob-cta #mobGo[hidden]{display:none}
+/* 23/12: khối gửi yêu cầu (đã có sẵn nút Gọi, Zalo, Telegram) vào màn hình hoặc khách đang gõ thì ẩn thanh liên hệ để không che nút Gửi yêu cầu */
+.mob-cta{transition:opacity .15s}
+.mob-cta.off{opacity:0;visibility:hidden;pointer-events:none}
+.mob-cta[hidden]{display:none!important}
 #fxBg{will-change:auto}
 @media (max-width:720px),(pointer:coarse){#fxBg{display:none}}
 
@@ -1740,7 +1744,7 @@ function cardHTML(b){
       ${b.tc?`<div class="rating" title="Điểm TopChill: điểm biên tập"><i>◆</i>${b.tc.s.toFixed(1)} <span>Điểm TopChill</span></div>`:''}${b.images&&b.images.length?'':'<span class="demo-ph">Ảnh minh hoạ</span>'}</div>
     <div class="card-body">
       ${hereNote(b)}<h3>${b.name}</h3>
-      <div class="meta"><span>${cityName(b.city)}</span><span>${b.area}</span><span>${b.music}</span></div>
+      <div class="meta"><span>${cityName(b.city)}</span><span>${b.area}</span>${b.music?`<span>${b.music}</span>`:''}</div>
       ${isP(b)?`<div class="deal"><span class="ico">%</span>Giảm ${b.deal}% bill khi đặt qua TopChill</div>`:'<div class="deal"><span class="ico">%</span>Giảm đến __PROMO_MAX__% khi đặt __PROMO_ADV__ hoặc giờ vàng __PROMO_GOLDEN__. Gọi tổng đài để giữ ưu đãi</div>'}
       ${b.gpct?`<div class="ghline"><span class="ico">⚡</span>Giờ vàng ${b.gLabel} · giảm thêm ${b.gpct}%</div>`:''}
       ${addrHTML(b)}
@@ -1850,8 +1854,8 @@ function openBar(id,time,fromRoute){
         <div class="info-grid">
           <div class="info"><small>Giờ mở cửa</small><b>${hrs(cur)}</b></div>
           ${cur.gpct?`<div class="info"><small>⚡ Giờ vàng</small><b style="color:var(--neon)">${cur.gLabel} · giảm thêm ${cur.gpct}%</b></div>`:`<div class="info"><small>Mức chi / người</small><b>${cur.priceKnown===false?'Liên hệ tổng đài':cur.price[0]+'k – '+cur.price[1]+'k'}</b></div>`}
-          <div class="info"><small>Nhạc</small><b>${cur.music}</b></div>
-          <div class="info"><small>Dress code</small><b>${cur.dress}</b></div>
+          ${cur.music?`<div class="info"><small>Nhạc</small><b>${cur.music}</b></div>`:''}
+          ${cur.dress?`<div class="info"><small>Dress code</small><b>${cur.dress}</b></div>`:''}
         </div>
         ${isP(cur)?`<div class="h4">Ưu đãi khi đặt qua TopChill</div>
         <div class="deal-list">
@@ -1895,6 +1899,14 @@ function bookMsg(){
 }
 function copyOld(t){try{const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);const ok=document.execCommand('copy');a.remove();return ok}catch(e){return false}}
 function copyText(t){return navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t).then(()=>true,()=>copyOld(t)):Promise.resolve(copyOld(t))}
+let ctaIO=null;
+function watchCta(){
+  if(ctaIO)ctaIO.disconnect();
+  const box=document.getElementById('bookBox'),bar=document.getElementById('mobCta'),a=box&&box.querySelector('.bk-acts');if(!a||!bar)return;
+  let see=false,typing=false;const set=()=>bar.classList.toggle('off',see||typing);
+  if('IntersectionObserver' in window){ctaIO=new IntersectionObserver(es=>{see=es[es.length-1].isIntersecting;set()},{root:document.getElementById('sheet')});ctaIO.observe(a)}
+  a.parentNode.querySelectorAll('input,textarea').forEach(i=>{i.addEventListener('focus',()=>{typing=true;set()});i.addEventListener('blur',()=>{typing=false;set()})});
+}
 function renderBook(){
   document.getElementById('bookBox').innerHTML=`
     <div class="eyebrow">Đặt bàn</div><h3>${escH(cur.name)}</h3>
@@ -1927,6 +1939,7 @@ function renderBook(){
       </div>
       <p class="muted" style="font-size:11.5px;text-align:center">Đặt bàn miễn phí, không cần cọc. Huỷ miễn phí trước 18:00.</p>
     </div>`;
+  watchCta();
   const box=document.getElementById('bookBox');
   box.querySelector('#slots').onclick=e=>{const b=e.target.closest('button');if(!b)return;bk.time=b.dataset.s;box.querySelectorAll('#slots .slot').forEach(x=>x.classList.toggle('on',x===b))};
   box.querySelector('#seg').onclick=e=>{const b=e.target.closest('button');if(!b)return;bk.table=b.dataset.t;box.querySelectorAll('#seg button').forEach(x=>x.classList.toggle('on',x===b))};
