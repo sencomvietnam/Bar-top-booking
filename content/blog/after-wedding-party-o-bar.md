@@ -59,7 +59,7 @@ Ba điều nên hỏi bạn bè trước khi nhắn quán:
 
 Nhạc cũng là một phần của riêng tư. Có quán nhạc nhẹ đến khuya, có quán chuyển sang DJ ở một giờ nhất định. Hãy hỏi giờ quán đổi nhạc để chọn bàn xa loa hoặc chọn giờ đến cho hợp. Nếu nhóm chỉ muốn ngồi nói chuyện, đây là câu hỏi quan trọng hơn cả chuyện bàn lớn hay nhỏ.
 
-![Fetti Social Club, lounge ở Sài Gòn: sofa thấp dưới ánh đèn tím đỏ](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
+![Blank Lounge, lounge ở Sài Gòn: sân ngoài trời trên cao với bàn tròn, ghế đẩu và đèn vàng lúc chập tối](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp)
 
 ## Nhắn quán: ba điều riêng của buổi sau cưới
 

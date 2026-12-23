@@ -7921,9 +7921,9 @@
       "hue": 306,
       "menu": [],
       "images": [
-        "/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
         "/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
-        "/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-03-topchill.webp"
+        "/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-03-topchill.webp",
+        "/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-01-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -7938,12 +7938,6 @@
       ],
       "imageSeo": [
         {
-          "src": "/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
-          "alt": "EYWA Cocktail & Eatery – Cocktail bar Lê Chân, Hải Phòng: không gian ảnh 1/3",
-          "title": "EYWA Cocktail & Eatery – Cocktail bar Hải Phòng – ảnh 1/3 | TopChill",
-          "caption": "Không gian EYWA Cocktail & Eatery, cocktail bar ở Lê Chân, Hải Phòng – ảnh 1/3"
-        },
-        {
           "src": "/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-02-topchill.webp",
           "alt": "EYWA Cocktail & Eatery – Cocktail bar Lê Chân, Hải Phòng: không gian ảnh 2/3",
           "title": "EYWA Cocktail & Eatery – Cocktail bar Hải Phòng – ảnh 2/3 | TopChill",
@@ -7954,6 +7948,12 @@
           "alt": "EYWA Cocktail & Eatery – Cocktail bar Lê Chân, Hải Phòng: không gian ảnh 3/3",
           "title": "EYWA Cocktail & Eatery – Cocktail bar Hải Phòng – ảnh 3/3 | TopChill",
           "caption": "Không gian EYWA Cocktail & Eatery, cocktail bar ở Lê Chân, Hải Phòng – ảnh 3/3"
+        },
+        {
+          "src": "/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-01-topchill.webp",
+          "alt": "EYWA Cocktail & Eatery – Cocktail bar Lê Chân, Hải Phòng: không gian ảnh 1/3",
+          "title": "EYWA Cocktail & Eatery – Cocktail bar Hải Phòng – ảnh 1/3 | TopChill",
+          "caption": "Không gian EYWA Cocktail & Eatery, cocktail bar ở Lê Chân, Hải Phòng – ảnh 1/3"
         }
       ]
     },

@@ -44,7 +44,7 @@ Dấu "++" sau giá, như trong ví dụ 499.000 đồng++, được một số 
 
 Thêm vào đó có vé vào cửa (nếu bán riêng), món gọi ngoài gói, và lúc gói kết thúc thì chuyển sang tính theo menu. Ở bảng dưới, mỗi dòng là một chỗ tiền có thể nằm.
 
-![Fetti Social Club, lounge ở Sài Gòn: khu sofa, đèn neon đỏ tím](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
+![Blank Lounge, lounge ở Sài Gòn: sân ngoài trời trên cao với bàn tròn, ghế đẩu và đèn vàng lúc chập tối](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp)
 
 ## Danh sách kiểm trước khi mua gói
 
