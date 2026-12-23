@@ -65,7 +65,7 @@ Còn lại ở [lounge Nha Trang](/lounge-nha-trang/) và [cocktail bar Nha Tran
 
 ### Beach club và pub sát biển
 
-- [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/): beach club rộng hơn 2.400 m² trên bãi biển Nha Trang, cuối tuần có DJ. Mở 07:00 đến 02:00, mức chi 450.000đ đến 950.000đ mỗi người.
+- [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/): beach club rộng hơn 2.400 m² trên bãi biển Nha Trang, cuối tuần có DJ. Quán đã đăng tiệc đêm 31/12 có ban nhạc từ Sài Gòn, DJ SUSU, MC VASCO và đếm ngược bên biển ([trang quán](https://sailingclubnhatrang.com/), xem ngày 23/12/2026); giá vé và giá bàn bạn gọi hỏi. Ngày thường mở 07:00 đến 02:00, mức chi 450.000đ đến 950.000đ mỗi người.
 - [Z Beach](/bar/z-beach/): ghế lười đặt trên cát, nhìn thẳng ra biển. Mức chi 450.000đ đến 850.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 - [Louisiane Brewhouse](/bar/louisiane-brewhouse/): xưởng bia thủ công sát biển, tối cuối tuần có nhạc sống. Mở 07:00 đến 01:00, mức chi 350.000đ đến 950.000đ mỗi người.
 

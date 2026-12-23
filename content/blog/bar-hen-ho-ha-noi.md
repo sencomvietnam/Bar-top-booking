@@ -88,7 +88,7 @@ Muốn xem thêm quán theo khu vực, bạn mở trang [bar Hà Nội](/bar-ha-
 
 ### Workshop14 (Tây Hồ)
 
-[Workshop14](/bar/workshop14/) chỉ khoảng 14 chỗ, ẩn sau cánh cổng gỗ trong ngõ 5 Từ Hoa, gần Hồ Tây, tối giản và yên tĩnh. Nên đặt trước vì rất ít chỗ.
+[Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ trong ngõ 5 Từ Hoa, gần Hồ Tây, tối giản và yên tĩnh. Nên đặt trước vào tối cuối tuần.
 
 - Giờ mở cửa: 16:00 – 00:30
 - Mức chi tham khảo: từ 350.000đ/người

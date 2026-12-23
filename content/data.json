@@ -1285,6 +1285,21 @@
           "Hệ thống âm thanh L-Acoustics",
           "Sức chứa khoảng 800 khách"
         ]
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "Techno Airlines ghi 21:00 – 03:00 hằng đêm, có thể đổi vào đêm sự kiện",
+        "notes": [
+          "APLUS kiểm giấy tờ bản gốc ở cửa, không nhận ảnh chụp hay bản photo. Dép tông, áo ba lỗ, đồ bơi và áo đấu thể thao bị từ chối; quán không nhận balo hay túi lớn.",
+          "Ngày thường không cần vé vào cửa, một số đêm DJ khách có bán vé. Bạn xem lịch trước khi chọn ngày."
+        ],
+        "price": "Khoảng 300.000đ–1.000.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "Techno Airlines",
+            "u": "https://www.technoairlines.com/club/aplus-hanoi"
+          }
+        ]
       }
     },
     {
@@ -3031,7 +3046,7 @@
       "addr": "68 Trương Công Định",
       "type": "Pub",
       "hours": "15:00 – 01:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         400,
         700
@@ -3128,7 +3143,26 @@
           "title": "B21 Bar – Pub Đà Lạt – ảnh 5/5 | TopChill",
           "caption": "Không gian B21 Bar, pub ở Trung tâm Đà Lạt – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "Mytour (12/2026) ghi 15:00 – 01:00, Wanderlog ghi đóng lúc 02:00; TopChill chưa xác nhận được với quán",
+        "notes": [
+          "Nội thất gỗ tối màu gợi một quán bia kiểu Pháp. Buổi tối quán đông, Mytour khuyên đặt bàn trước khoảng 3–4 tiếng.",
+          "Quán hay được chọn làm sinh nhật. Thực đơn cocktail đổi thường xuyên nên bạn hỏi món mới khi gọi."
+        ],
+        "price": "Khoảng 400.000đ–700.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "Mytour",
+            "u": "https://mytour.vn/en/blog/bai-viet/top-7-most-prestigious-cocktail-bars-in-da-lat-lam-dong-mytour.html"
+          },
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/3981921/b21bar"
+          }
+        ]
+      }
     },
     {
       "id": 44,
@@ -3777,7 +3811,7 @@
       "addr": "10 Tản Đà",
       "type": "Cocktail bar",
       "hours": "17:00 – 00:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         300,
         1200
@@ -3845,7 +3879,26 @@
           "title": "Heyla Cocktail Bar – Cocktail bar Đà Lạt – ảnh 5/5 | TopChill",
           "caption": "Không gian Heyla Cocktail Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "Wanderlog ghi quán đã đóng cửa, TopChill chưa xác nhận được; hãy gọi hỏi trước khi đi",
+        "notes": [
+          "Wanderlog đang ghi Heyla ngừng hoạt động và TopChill chưa có nguồn mới nào cho thấy quán còn mở. Bạn gọi tổng đài trước, nếu quán đã nghỉ sẽ được gợi ý chỗ khác ở Đà Lạt.",
+          "Các bài cũ mô tả đây là quán nhỏ có ban nhạc acoustic, bàn bi-a và board game."
+        ],
+        "price": "Khoảng 300.000đ–1.200.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/6120426/heyla-cocktails--acoustic"
+          },
+          {
+            "n": "Znews (2020)",
+            "u": "https://znews.vn/4-khong-gian-chill-ve-dem-thu-hut-gioi-tre-o-da-lat-post1044648.html"
+          }
+        ]
+      }
     },
     {
       "id": 52,
@@ -4057,7 +4110,7 @@
       "addr": "Tầng 35–37, Novotel Danang Premier Han River, 36 Bạch Đằng",
       "type": "Rooftop",
       "hours": "18:00 – 02:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         300,
         700
@@ -4124,7 +4177,36 @@
           "title": "Sky36 – Rooftop bar Đà Nẵng – ảnh 5/5 | TopChill",
           "caption": "Không gian Sky36, rooftop bar ở Hải Châu, Đà Nẵng – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "The Rooftop Guide (2023) ghi 18:00 – 02:00; bài review tháng 8/2026 chỉ ghi mở từ khoảng 18:00",
+        "notes": [
+          "Sky36 chia ba khu: ngoài trời, lounge trong nhà và khu VIP. Quán đông nhất từ 20:00 đến sau 22:00; đến sớm hơn thì dễ chọn chỗ nhìn sông Hàn.",
+          "Giá trên menu thường chưa gồm VAT và phí dịch vụ, cộng thêm khoảng 10–15%. Cuối tuần và ngày lễ có thể có mức chi tối thiểu cho chỗ đẹp."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Đà Nẵng",
+          "blog/countdown-da-nang/"
+        ],
+        "price": "Bài review tháng 8/2026 của Sun Paradise Land ghi cocktail 120.000đ–250.000đ/ly, bia 80.000đ–150.000đ/chai, rượu mạnh 1.200.000đ–3.000.000đ/chai, trung bình khoảng 300.000đ–700.000đ mỗi người.",
+        "faq": [
+          {
+            "q": "Menu Sky36 giá bao nhiêu?",
+            "a": "Theo bài review tháng 8/2026 của Sun Paradise Land: cocktail 120.000đ–250.000đ/ly, bia 80.000đ–150.000đ/chai, rượu mạnh 1.200.000đ–3.000.000đ/chai. Giá thường chưa gồm VAT và phí dịch vụ. Gọi 0838 000 222 để hỏi giá của ngày bạn đi."
+          }
+        ],
+        "src": [
+          {
+            "n": "Sun Paradise Land",
+            "u": "https://sunparadiseland.com/SunParadiseLandDaNang/tin-tuc/review-bar-sky-36-trai-nghiem-rooftop-view-cuc-dinh-23791"
+          },
+          {
+            "n": "The Rooftop Guide",
+            "u": "https://www.therooftopguide.com/rooftop-bars-in-da-nang/sky36"
+          }
+        ]
+      }
     },
     {
       "id": 56,
@@ -4291,7 +4373,7 @@
       "addr": "Tầng 17, Brilliant Hotel, 162 Bạch Đằng",
       "type": "Rooftop",
       "hours": "16:00 – 23:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         400,
         1000
@@ -4358,7 +4440,30 @@
           "title": "Brilliant Top Bar – Rooftop bar Đà Nẵng – ảnh 5/5 | TopChill",
           "caption": "Không gian Brilliant Top Bar, rooftop bar ở Hải Châu, Đà Nẵng – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn đều ghi mở từ 16:00, giờ đóng cửa ghi khác nhau từ 21:00 đến 00:00",
+        "notes": [
+          "Quán vừa là nhà hàng vừa là bar, có thực đơn steak nên hợp ăn tối rồi ngồi lại uống. Từ tầng 17 bạn thấy sông Hàn và cầu Rồng.",
+          "Muốn chụp ảnh lúc còn nắng thì đến trước 18:00. Trang phục thoải mái, không cần quá chỉnh tề."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Đà Nẵng",
+          "blog/countdown-da-nang/"
+        ],
+        "price": "Khoảng 400.000đ–1.000.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "The Rooftop Guide",
+            "u": "https://www.therooftopguide.com/rooftop-bars-in-da-nang/brilliant-top-bar"
+          },
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/1506856/brilliant-top-bar"
+          }
+        ]
+      }
     },
     {
       "id": 59,
@@ -5695,7 +5800,25 @@
           "title": "Top of Hanoi – Rooftop bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Top of Hanoi, rooftop bar ở Ba Đình, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "notes": [
+          "Quầy nhận món ăn cuối lúc 22:50 và đồ uống cuối lúc 23:30. Tối thứ Sáu có DJ từ 21:30.",
+          "Bar ở ngoài trời nên mùa đông bạn mang thêm áo khoác. Khách sạn đề nghị không đi dép lê, không mặc áo ba lỗ."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Hà Nội",
+          "blog/countdown-ha-noi/"
+        ],
+        "price": "Khoảng 450.000đ–1.050.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "trang chính thức Lotte Hotel Hanoi",
+            "u": "https://www.lottehotel.com/hanoi-hotel/en/dining/restaurant-top-of-hanoi"
+          }
+        ]
+      }
     },
     {
       "id": 76,
@@ -5705,7 +5828,7 @@
       "addr": "Tầng 10, 27 Hàng Bè, Hoàn Kiếm",
       "type": "Rooftop",
       "hours": "17:00 – 00:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         500,
         900
@@ -5772,7 +5895,30 @@
           "title": "Lighthouse Sky Bar – Rooftop bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Lighthouse Sky Bar, rooftop bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "The Rooftop Guide và Vietnam Airlines ghi 17:00 – 00:00, TopChill chưa xác nhận được với quán",
+        "notes": [
+          "Sân thượng có hai tầng, nhìn ra hồ Hoàn Kiếm, mái nhà phố cổ và sông Hồng. Muốn ngồi sát lan can lúc hoàng hôn, bạn nên đặt trước.",
+          "Ngoài cocktail, quán có bia thủ công, đồ nhắm và vài món chính. Trang phục gợi ý là smart casual."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Hà Nội",
+          "blog/countdown-ha-noi/"
+        ],
+        "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "The Rooftop Guide",
+            "u": "https://www.therooftopguide.com/rooftop-bars-in-hanoi/lighthouse-sky-bar"
+          },
+          {
+            "n": "Vietnam Airlines",
+            "u": "https://www.vietnamairlines.com/vn/en/useful-information/travel-guide/hanoi-rooftop-bar"
+          }
+        ]
+      }
     },
     {
       "id": 77,
@@ -6111,7 +6257,7 @@
       "addr": "94 Hàng Mã, Hoàn Kiếm",
       "type": "Cocktail bar",
       "hours": "15:00 – 01:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         300,
         700
@@ -6179,7 +6325,26 @@
           "title": "The Haflington – Cocktail bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian The Haflington, cocktail bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "VnExpress (2024) ghi 15:00 – 01:00, TopChill chưa xác nhận được với quán",
+        "notes": [
+          "Bộ xương khủng long dài khoảng 3 m treo ngay trên quầy bar, xung quanh là hóa thạch và kệ sách cũ. Quán từng vào danh sách Asia's 50 Best Bars.",
+          "Thực đơn cocktail minh họa có tên The Jungle Book, gồm món cổ điển và món riêng của quán."
+        ],
+        "price": "VnExpress (tháng 7/2024) ghi khoảng 250.000đ–300.000đ mỗi người. Khoảng 300.000đ–700.000đ mỗi người là ước tính của TopChill cho 2–3 đồ uống.",
+        "src": [
+          {
+            "n": "VnExpress International",
+            "u": "https://e.vnexpress.net/news/travel/places/hanoi-bar-among-asia-s-50-best-4771129.html"
+          },
+          {
+            "n": "50 Best Discovery",
+            "u": "https://www.the50.com/discovery/Establishments/Vietnam/Hanoi/The-Haflington.html"
+          }
+        ]
+      }
     },
     {
       "id": 82,
@@ -6189,7 +6354,7 @@
       "addr": "6 Ngõ 5 Từ Hoa, Quảng An, Tây Hồ",
       "type": "Cocktail bar",
       "hours": "16:00 – 00:30",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         350,
         1050
@@ -6197,7 +6362,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Workshop14 là quán cocktail nhỏ khoảng 14 chỗ ngồi, ẩn sau một cánh cổng gỗ truyền thống trong ngõ 5 Từ Hoa, Quảng An, Tây Hồ, gần chùa Kim Liên ven Hồ Tây. Quán do bartender Rich McDonough sáng lập, xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025 và nhận giải Campari One To Watch. Không gian tối giản, yên tĩnh, hợp với người yêu cocktail; nên đặt chỗ trước.",
+      "desc": "Workshop14 là quán cocktail nhỏ, ẩn sau một cánh cổng gỗ truyền thống trong ngõ 5 Từ Hoa, Quảng An, Tây Hồ, gần chùa Kim Liên ven Hồ Tây. Quán do bartender Rich McDonough sáng lập, xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025, nhận giải Campari One To Watch và lên hạng 34 năm 2026. Không gian tối giản, yên tĩnh, hợp với người yêu cocktail; nên đặt chỗ trước.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -6235,6 +6400,10 @@
           "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 1/5 | TopChill",
           "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 1/5"
         },
+    {
+      "n": "VnExpress International",
+      "u": "https://e.vnexpress.net/news/travel/places/2-vietnamese-bars-ranked-among-50-best-in-asia-5102995.html"
+    },
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp",
           "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 2/5",
@@ -6259,7 +6428,26 @@
           "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau và có nguồn ghi nghỉ thứ Hai, nên gọi hỏi trước khi đi",
+        "notes": [
+          "Không gian quán vốn là một xưởng kiến trúc cũ, thiết kế tối giản và khá yên, hợp đi hai hoặc ba người muốn ngồi trò chuyện nhẹ nhàng.",
+          "Workshop14 nhận giải Campari One To Watch của Asia's 50 Best Bars 2025, sang năm 2026 đứng hạng 34 châu Á. Tối cuối tuần bạn nên giữ chỗ trước."
+        ],
+        "price": "Khoảng 350.000đ–1.050.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "Table Journey",
+            "u": "https://tablejourney.com/vietnam/hanoi/bars/workshop14/"
+          },
+          {
+            "n": "Asia's 50 Best Bars",
+            "u": "https://www.the50.com/stories/News/workshop14-hanoi-asias-50-best-bars-2025.html"
+          }
+        ]
+      }
     },
     {
       "id": 83,
@@ -7134,6 +7322,25 @@
           "Vé vào cửa Thứ Sáu – Thứ Bảy 200.000đ kèm 1 đồ uống"
         ],
         "hoursNote": "21:00 – 02:00"
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "DJ Mag (2024) ghi quán mở đến 02:00, giờ mở cửa buổi tối chưa xác nhận được với quán",
+        "notes": [
+          "Club nằm trong tòa nhà từng là nhà hát Quảng Lạc ở phố cổ. DJ Mag xếp quán hạng 44 trong Top 100 Clubs năm 2024.",
+          "Lịch DJ đổi theo tuần, bạn hỏi lịch diễn và giá vé vào cửa trước khi chốt ngày."
+        ],
+        "price": "Khoảng 600.000đ–1.100.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "DJ Mag 2024",
+            "u": "https://djmag.com/top100clubs/2024/44/1900-le-theatre"
+          },
+          {
+            "n": "Tatinta",
+            "u": "https://tatinta.com/en/diem-den/1900-le-theatre-mot-cau-lac-bo-dem-cho-nhung-nguoi-hoai-co/4317"
+          }
+        ]
       }
     },
     {
@@ -7265,6 +7472,25 @@
           "Quầy DJ đặt trong cabin xe tải Liên Xô cũ",
           "Phong cách công nghiệp, tranh tường siêu anh hùng và tranh cổ động",
           "Có 2 tầng; đặt trước để có bàn ở tầng 1"
+        ]
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn công khai ghi khác nhau, nên gọi hỏi trước khi đi",
+        "notes": [
+          "Hero Club hợp người thích deep house, hip-hop và R&B hơn là EDM sân khấu lớn. Khách Việt và khách nước ngoài ngồi lẫn nhau, DJ khách mời ghé thường xuyên.",
+          "Quán có hai tầng. Muốn ngồi tầng 1 thì bạn báo ngay khi đặt."
+        ],
+        "price": "Khoảng 400.000đ–1.100.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "ArrivalGuides",
+            "u": "https://www.arrivalguides.com/en/Travelguide/Hanoi/barsandnightlife/hero-club-hanoi-111381"
+          },
+          {
+            "n": "VinWonders",
+            "u": "https://vinwonders.com/en/news/hanoi-night-clubs-top-11-choices"
+          }
         ]
       }
     },
@@ -9662,7 +9888,7 @@
       ],
       "priceKnown": true,
       "music": "",
-      "dress": "",
+      "dress": "Smart casual",
       "desc": "Altitude Rooftop Bar nằm trên tầng 28 khách sạn Sheraton Nha Trang, số 26–28 Trần Phú, nhìn ra vịnh Nha Trang và ánh đèn thành phố về đêm. Quán có không gian trong nhà cùng sân hiên mở ngắm đường bờ biển từ trên cao. Không khí yên tĩnh, lịch sự, phù hợp cho buổi hẹn hò hoặc gặp gỡ nhẹ nhàng bên một ly cocktail.",
       "rating": null,
       "reviews": 0,
@@ -9725,7 +9951,33 @@
           "title": "Altitude Rooftop Bar – Rooftop bar Nha Trang – ảnh 5/5 | TopChill",
           "caption": "Không gian Altitude Rooftop Bar, rooftop bar ở Nha Trang – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "notes": [
+          "Từ tầng 28, tầm nhìn rộng khoảng 270 độ, thấy cả trung tâm thành phố lẫn vịnh Nha Trang. Quán yên hơn các beach club dưới biển.",
+          "Có khách kể quầy dọn từ khoảng 22:30 khi vắng, nên bạn đừng đến quá muộn."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Nha Trang",
+          "blog/countdown-nha-trang/"
+        ],
+        "price": "Khoảng 350.000đ–1.250.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "trang chính thức Sheraton Nha Trang",
+            "u": "https://www.marriott.com/en-us/hotels/nhasi-sheraton-nha-trang-hotel-and-spa/dining"
+          },
+          {
+            "n": "Club Marriott",
+            "u": "https://myclubmarriott.com/hotel/restaurantdetail/en/altitude"
+          },
+          {
+            "n": "VinWonders",
+            "u": "https://vinwonders.com/en/news/bars-nha-trang-chill-to-the-fullest-at-16-hottest-places-for-nightlife/"
+          }
+        ]
+      }
     },
     {
       "id": 126,
@@ -9797,7 +10049,25 @@
           "title": "Sailing Club Nha Trang – Beach club Nha Trang – ảnh 4/4 | TopChill",
           "caption": "Không gian Sailing Club Nha Trang, beach club ở Nha Trang – ảnh 4/4"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "notes": [
+          "Ban ngày bạn có thể ăn sáng, nằm ghế sát biển; combo sáng phục vụ từ 07:00 đến 10:30. Buổi tối mới chuyển sang nhạc DJ.",
+          "Web quán đã đăng tiệc bãi biển đêm 24/12 và đêm đếm ngược 31/12/2026, cả hai có ban nhạc sống và DJ."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Nha Trang",
+          "blog/countdown-nha-trang/"
+        ],
+        "price": "Khoảng 450.000đ–950.000đ mỗi người là ước tính của TopChill. Quán công bố set menu Giáng sinh 1.300.000đ mỗi khách, gồm một ly vang sủi.",
+        "src": [
+          {
+            "n": "trang chính thức Sailing Club Nha Trang",
+            "u": "https://sailingclubnhatrang.com/"
+          }
+        ]
+      }
     },
     {
       "id": 127,
@@ -9936,7 +10206,7 @@
       "addr": "Lô 29 Trần Phú",
       "type": "Pub",
       "hours": "07:00 – 01:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         350,
         950
@@ -10008,7 +10278,26 @@
           "title": "Louisiane Brewhouse – Pub Nha Trang – ảnh 5/5 | TopChill",
           "caption": "Không gian Louisiane Brewhouse, pub ở Nha Trang – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "web quán chưa đăng giờ; Trip.com ghi 07:00 – 01:00, TopChill chưa xác nhận được với quán",
+        "notes": [
+          "Bia nấu tại chỗ từ mạch nha Úc và hoa bia New Zealand. Hồ bơi miễn phí cho khách, mở từ 07:00 đến 16:00.",
+          "Tối thứ Sáu và thứ Bảy có ban nhạc sống từ 20:30. Quán cũng có lớp nấu ăn, cần đặt trước ít nhất 48 giờ."
+        ],
+        "price": "Khoảng 350.000đ–950.000đ mỗi người là ước tính của TopChill. Quán công bố lớp nấu ăn hai món giá 950.000đ mỗi người, tối thiểu hai người.",
+        "src": [
+          {
+            "n": "trang chính thức Louisiane Brewhouse",
+            "u": "https://louisianebrewhouse.com.vn/"
+          },
+          {
+            "n": "Trip.com",
+            "u": "https://ae.trip.com/restaurant/vietnam/nha%20trang/detail/Lousiane%20Brewhouse-17535852"
+          }
+        ]
+      }
     },
     {
       "id": 129,
@@ -11244,6 +11533,25 @@
           "Hồ bơi vô cực hướng biển có swim-up bar",
           "Show múa lửa trên cát lúc hoàng hôn",
           "Nội thất của Gfab Architects bằng mây, tre"
+        ]
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "web quán ghi cả khu mở 06:30 – 23:30 hằng ngày, riêng Beach Club 11:00 – 22:00",
+        "notes": [
+          "Quán cách Dương Đông và An Thới khoảng 15–20 phút xe. Tiệc hồ bơi diễn ra thứ Sáu và thứ Bảy từ 15:00 đến 18:00.",
+          "Buổi tối có DJ từ 19:30 đến 22:00, xiếc lúc 20:00 và múa lửa khoảng 21:00. Lịch có thể đổi theo mùa."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Phú Quốc",
+          "blog/countdown-phu-quoc/"
+        ],
+        "price": "Khoảng 400.000đ–800.000đ mỗi người là ước tính của TopChill. Ưu đãi tháng 11/2026 trên web quán ghi cocktail Symphony of the Sea 200.000đ/ly, combo pizza và hai ly bia 450.000đ.",
+        "src": [
+          {
+            "n": "trang chính thức Sailing Club Phu Quoc",
+            "u": "https://sailingclubphuquoc.com/"
+          }
         ]
       }
     },
@@ -13696,7 +14004,26 @@
           "title": "Chill Skybar – Rooftop bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian Chill Skybar, rooftop bar ở Quận 1, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "The Rooftop Guide ghi 17:30 – 01:30 hằng ngày, TopChill chưa xác nhận được với quán",
+        "notes": [
+          "Quán ở tầng 26, được The Rooftop Guide gọi là sky bar đầu tiên của Việt Nam. Quán mở từ chiều muộn nên kịp ngắm hoàng hôn, buổi tối có DJ.",
+          "Quán giữ quy định trang phục: áo ba lỗ và dép lê có thể bị từ chối. Cuối tuần và ngày lễ bạn nên đặt trước."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Sài Gòn",
+          "blog/countdown-sai-gon/"
+        ],
+        "price": "Khoảng 350.000đ–1.250.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "The Rooftop Guide",
+            "u": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/chill-sky-bar.html"
+          }
+        ]
+      }
     },
     {
       "id": 173,
@@ -15383,7 +15710,7 @@
       "addr": "Tầng 36 tòa Oasky (Sơn Thịnh 2), 02 Lê Hồng Phong",
       "type": "Rooftop",
       "hours": "17:00 – 02:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         400,
         700
@@ -15464,6 +15791,29 @@
           "Nhạc acoustic tối thứ Bảy"
         ],
         "hoursNote": "15:00 – 03:00"
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau: Mia.vn (2023) 15:00 – 03:00, Wanderlog 16:00 – 00:00; nên gọi hỏi cả ngày mở cửa",
+        "notes": [
+          "Có đánh giá khách trên Wanderlog nhắc quán chỉ mở cuối tuần. Nếu bạn đi ngày thường, hãy gọi hỏi trước.",
+          "Quán có combo sashimi và combo nướng cho 3–4 người, tiện cho nhóm muốn ăn tối ngắm biển. Hoàng hôn là lúc đẹp nhất."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Vũng Tàu",
+          "blog/countdown-vung-tau/"
+        ],
+        "price": "Khoảng 400.000đ–700.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "Mia.vn (2023)",
+            "u": "https://mia.vn/cam-nang-du-lich/ngam-canh-ngoan-muc-tren-tang-cao-oasky-restaurant-lounge-vung-tau-1263"
+          },
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/8672280"
+          }
+        ]
       }
     },
     {
@@ -16231,7 +16581,7 @@
       "addr": "64 Hạ Long",
       "type": "Club",
       "hours": "19:30 – 01:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         600,
         1000
@@ -16301,7 +16651,26 @@
           "title": "Black Pearl Bar – Club Vũng Tàu – ảnh 5/5 | TopChill",
           "caption": "Không gian Black Pearl Bar, club ở Phường 2, Vũng Tàu – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "Foody ghi 17:00 – 23:30, TopChill chưa xác nhận được với quán",
+        "notes": [
+          "Black Pearl thiên về nhạc sống: ca sĩ, ban nhạc và DJ thay phiên nhau. Bàn gần sân khấu ồn nhất, muốn nói chuyện thì bạn chọn bàn phía ngoài.",
+          "Cuối tuần quán đông, nhóm từ bốn người nên giữ bàn trước."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Vũng Tàu",
+          "blog/countdown-vung-tau/"
+        ],
+        "price": "Khoảng 600.000đ–1.000.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "Foody",
+            "u": "https://www.foody.vn/vung-tau/black-pearl-bar"
+          }
+        ]
+      }
     },
     {
       "id": 205,
@@ -16975,7 +17344,7 @@
         "/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-03-topchill.webp"
       ],
-      "hoursKnown": true,
+      "hoursKnown": false,
       "priceKnown": true,
       "priceEst": true,
       "boost": "top",
@@ -16992,7 +17361,7 @@
         1300
       ],
       "hue": 200,
-      "desc": "Cosmos Club nằm ở 21 Tràng Tiền, Hoàn Kiếm, cách hồ Hoàn Kiếm vài phút đi bộ. Club tập trung vào house, tech house và EDM, nổi bật với mái vòm LED và màn hình LED cong 360 độ bao quanh sân khấu. Mở cửa từ 21:00 đến 04:00, hợp nhóm bạn muốn quẩy khuya ngay trung tâm phố cổ.",
+      "desc": "Cosmos Club nằm ở 21 Tràng Tiền, Hoàn Kiếm, cách hồ Hoàn Kiếm vài phút đi bộ. Club tập trung vào house, tech house và EDM, nổi bật với mái vòm LED và màn hình LED cong 360 độ bao quanh sân khấu. Hợp nhóm bạn muốn quẩy khuya ngay trung tâm phố cổ.",
       "sources": [
         "https://cosmosclubhanoi.com/",
         "https://vietnamnightlife.com/cosmos-club-ha-noi-991-15.html"
@@ -17058,6 +17427,22 @@
         "sources": [
           "https://vinpearl.com/en/hanoi-night-clubs",
           "https://vinwonders.com/en/wonderpedia/news/hanoi-night-clubs-top-11-choices/"
+        ],
+        "openDays": "thứ Ba đến Chủ nhật, nghỉ thứ Hai"
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "một trang giới thiệu quán ghi 21:00 – 04:00, nghỉ thứ Hai; TopChill chưa xác nhận được với quán, nên gọi hỏi trước khi đi",
+        "notes": [
+          "Bốt DJ đặt giữa sàn nên khách đứng vây quanh, sát người chơi nhạc. Quán đông nhất sau 0 giờ; đến lúc 21:00 thì dễ chọn chỗ và chụp ảnh trần LED hơn.",
+          "Có bàn đứng, bàn sát bốt DJ và hai cỡ sofa. Trang giới thiệu quán ghi nghỉ thứ Hai, bạn gọi hỏi lại nếu định đi đầu tuần."
+        ],
+        "price": "Khoảng 500.000đ–1.300.000đ mỗi người là ước tính của TopChill. Một trang giới thiệu Cosmos Club ghi mức chi tối thiểu đổi theo đêm và khu bàn, chưa gồm VAT và phí dịch vụ; bạn nên gọi tổng đài xác nhận lại.",
+        "src": [
+          {
+            "n": "trang giới thiệu Cosmos Club Hà Nội (không phải trang chính chủ)",
+            "u": "https://cosmosclubhanoi.com/"
+          }
         ]
       }
     },
@@ -17069,7 +17454,7 @@
       "addr": "264 Nam Kỳ Khởi Nghĩa",
       "type": "Club",
       "hours": "20:30 – 03:30",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         500,
         1200
@@ -17190,6 +17575,25 @@
           "Có dịch vụ chai (bottle service)"
         ],
         "hoursNote": "20:30 – 02:00"
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "VinWonders (12/2025) ghi 20:30 – 03:30, Foody ghi 20:00 – 03:00; TopChill chưa xác nhận được với quán",
+        "notes": [
+          "Sân khấu đặt giữa phòng, có vũ công diễn cùng DJ. VinWonders nhắc hai chương trình tối thứ Sáu là Green Special và Colorlis.",
+          "Quán bán rượu theo chai cho bàn nhóm. Bạn hỏi trước combo bàn và phí phục vụ để chia tiền cho dễ."
+        ],
+        "price": "Khoảng 500.000đ–1.200.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "VinWonders",
+            "u": "https://vinwonders.com/en/wonderpedia/news/night-clubs-in-ho-chi-minh-city/"
+          },
+          {
+            "n": "Foody",
+            "u": "https://www.foody.vn/ho-chi-minh/canalis-club"
+          }
+        ]
       }
     },
     {
@@ -34821,7 +35225,27 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/volume-club-kdt-hateco-apollo-xuan-phuong"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "TopChill chưa tìm thấy giờ mở cửa do quán công bố, bạn gọi hỏi quán có đang mở không trước khi đi",
+        "notes": [
+          "Volume Club nằm ở tầng hầm một tòa nhà trong khu đô thị phía Nam Từ Liêm, xa khu bar phố cổ. Nếu bạn đi từ trung tâm, nên tính trước tiền xe lượt về.",
+          "TopChill chưa tìm thấy trang chính thức hay bài viết độc lập về quán. Bạn nên gọi xác nhận quán đang mở và hỏi mức chi trước khi rủ cả nhóm."
+        ],
+        "price": "TopChill chưa có bảng giá của quán. Khi gọi, bạn hỏi luôn giá combo bàn, phí phục vụ và thuế để tính đủ tiền cho cả nhóm.",
+        "faq": [
+          {
+            "q": "Menu Volume Club có gì, giá bao nhiêu?",
+            "a": "TopChill chưa tìm thấy menu hay bảng giá do Volume Club công bố, nên không ghi số để tránh sai. Gọi 0838 000 222, tổng đài hỏi quán menu, giá combo bàn và phí phục vụ của ngày bạn định đi."
+          }
+        ],
+        "src": [
+          {
+            "n": "dữ liệu quán trên TopChill, chưa có nguồn độc lập"
+          }
+        ]
+      }
     },
     {
       "id": 377,

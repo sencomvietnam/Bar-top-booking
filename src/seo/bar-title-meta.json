@@ -237,15 +237,15 @@
   },
   "cosmos-club": {
     "title": "Cosmos Club Hoàn Kiếm, Hà Nội: club house, EDM, đặt bàn",
-    "desc": "Cosmos Club ở Hoàn Kiếm, Hà Nội: house, tech house, EDM, mái vòm LED 360 độ. Mở 21:00–04:00, mức chi 500k–1,3 triệu/người. Gọi 0838 000 222 giữ bàn."
+    "desc": "Cosmos Club ở Hoàn Kiếm, Hà Nội: house, tech house, EDM, trần vòm LED, mức chi 500k–1,3 triệu/người. Gọi 0838 000 222 hỏi giờ mở cửa và giữ bàn."
   },
   "binh-minh-jazz-club": {
     "title": "Binh Minh Jazz Club Hà Nội: jazz sống sau Nhà hát Lớn, đặt bàn",
     "desc": "Binh Minh Jazz Club, CLB jazz lâu năm của nghệ sĩ Quyền Văn Minh sau Nhà hát Lớn, Hoàn Kiếm, nhạc sống mỗi tối. Mức chi 300k–1,2 triệu/người. Gọi 0838 000 222."
   },
   "lighthouse-sky-bar": {
-    "title": "Lighthouse Sky Bar phố cổ Hà Nội: rooftop hải đăng, giá, đặt bàn",
-    "desc": "Lighthouse Sky Bar trên tầng 10–11 khách sạn La Siesta Premium, phố cổ Hà Nội, thiết kế như con thuyền có hải đăng. Mở 17:00–00:00, mức chi 500k–900k/người."
+    "title": "Lighthouse Sky Bar Hà Nội: rooftop phố cổ, giá, đặt bàn",
+    "desc": "Lighthouse Sky Bar trên tầng 10–11 khách sạn La Siesta Premium, phố cổ Hà Nội, thiết kế như con thuyền có hải đăng. Mức chi 500k–900k/người."
   },
   "moonlight-sky-bar": {
     "title": "Moonlight Sky Bar Hoàn Kiếm, Hà Nội: rooftop phố cổ, đặt bàn",
@@ -256,8 +256,8 @@
     "desc": "Cloud Sky Bar tầng 9 khách sạn JM Marvel, phố cổ Hoàn Kiếm, mở 16:00 – 24:00, đẹp nhất lúc hoàng hôn. Mức chi 400k–700k/người. Gọi 0838 000 222 giữ bàn."
   },
   "sky36": {
-    "title": "Sky36 Đà Nẵng: rooftop bar, club view sông Hàn, giá, đặt bàn",
-    "desc": "Sky36 trên tầng 35–37 Novotel Danang Premier Han River, nhìn sông Hàn, có khu VIP và đêm DJ. Mở 18:00–02:00, mức chi 300k–700k/người. Gọi 0838 000 222 giữ bàn."
+    "title": "Sky36 Đà Nẵng: menu, giá đồ uống, view sông Hàn, đặt bàn",
+    "desc": "Sky36 trên tầng 35–37 Novotel Danang, nhìn sông Hàn, có khu VIP và đêm DJ. Cocktail 120k–250k/ly, trung bình 300k–700k/người. Gọi 0838 000 222 giữ bàn."
   },
   "horizon-bar": {
     "title": "Horizon Bar Đà Nẵng: rooftop tầng 36 Four Points, giá, đặt bàn",
@@ -268,8 +268,8 @@
     "desc": "The 1920's Lounge ở Hải Châu, Đà Nẵng, phong cách thập niên 1920, jazz sống mỗi tối. Mở 18:30–01:30, mức chi 300k–700k/người. Gọi 0838 000 222 giữ bàn."
   },
   "brilliant-top-bar": {
-    "title": "Brilliant Top Bar Đà Nẵng: rooftop view cầu Rồng, giá, đặt bàn",
-    "desc": "Brilliant Top Bar trên tầng 17 khách sạn Brilliant, nhìn sông Hàn và cầu Rồng; cocktail, bia tươi, hàu, steak. Mở 16:00–23:00, mức chi 400k–1 triệu/người."
+    "title": "Brilliant Top Bar Đà Nẵng: rooftop cầu Rồng, giá, đặt bàn",
+    "desc": "Brilliant Top Bar trên tầng 17 khách sạn Brilliant, nhìn sông Hàn và cầu Rồng; cocktail, bia tươi, hàu, steak. Mở từ 16:00, mức chi 400k–1 triệu/người."
   },
   "new-phuong-dong": {
     "title": "New Phương Đông Đà Nẵng: club lâu năm Hải Châu, giá, đặt bàn",
@@ -280,7 +280,7 @@
     "desc": "Altitude Rooftop Bar trên tầng 28 Sheraton Nha Trang, nhìn vịnh và bờ biển về đêm. Mở 17:00–00:00, mức chi 350k–1,25 triệu/người. Gọi 0838 000 222."
   },
   "louisiane-brewhouse": {
-    "title": "Louisiane Brewhouse Nha Trang: bia thủ công sát biển, đặt bàn",
+    "title": "Louisiane Brewhouse Nha Trang: bia tươi sát biển, đặt bàn",
     "desc": "Louisiane Brewhouse, xưởng bia thủ công kiêm nhà hàng sát biển Nha Trang, có hồ bơi, nhạc sống cuối tuần. Mức chi 350k–950k/người. Gọi 0838 000 222."
   },
   "z-beach": {
@@ -302,5 +302,21 @@
   "ink-360-rooftop-bar": {
     "title": "INK 360 Rooftop Bar Phú Quốc: giờ mở cửa, giá, đặt bàn",
     "desc": "INK 360 tầng 19 InterContinental Phu Quoc, Bãi Trường, mở 17:00 – 23:00, ngắm hoàng hôn biển. Mức chi 450k–1,05 triệu/người. Gọi 0838 000 222 giữ bàn."
+  },
+  "volume-club": {
+    "title": "Volume Club Hà Nội: giá, menu, đặt bàn giảm 5%",
+    "desc": "Volume Club, club ở Quận Nam Từ Liêm, Hà Nội: thông tin hiện có; gọi 0838 000 222 kiểm tra quán còn mở, giờ và menu. Đặt qua TopChill giảm 5%."
+  },
+  "1900-le-theatre": {
+    "title": "1900 Le Théâtre Hà Nội: giá, menu, đặt bàn giảm 5%",
+    "desc": "1900 Le Théâtre, club phố cổ Hoàn Kiếm trong nhà hát Quảng Lạc cũ, Top 100 Clubs 2024 của DJ Mag. 600k–1,1 triệu/người. Đặt qua TopChill giảm 5%."
+  },
+  "hero-club": {
+    "title": "Hero Club Hà Nội: giá, menu, đặt bàn giảm 5%",
+    "desc": "Hero Club ở Ba Đình, Hà Nội: deep house, hip-hop, R&B, quầy DJ đặt trong xe tải cũ. Mức chi 400k–1,1 triệu/người, gọi 0838 000 222. Đặt qua TopChill giảm 5%."
+  },
+  "canalis-club": {
+    "title": "Canalis Club Sài Gòn: giá, menu, đặt bàn giảm 5%",
+    "desc": "Canalis Club ở Quận 3 cũ, Sài Gòn: Vinahouse, sân khấu giữa phòng, bàn nhóm theo chai. 500k–1,2 triệu/người, gọi 0838 000 222. Đặt qua TopChill giảm 5%."
   }
 }
