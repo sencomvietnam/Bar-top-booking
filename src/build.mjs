@@ -748,7 +748,9 @@ function header(active) {
 }
 function footer() {
   const cityLinks = CITIES.filter(c => BARS.some(b => b.city === c.id)).map(c => `<a href="${href(c.path)}">Bar ${esc(c.name)}</a>`).join('');
-  const postLinks = POSTS.slice(0, 5).map(p => `<a href="${href(p.path)}">${esc(p.title.split(':')[0])}</a>`).join('');
+  /* Trước 02/01/2027 chân trang dẫn về các bài countdown; sau đó tự quay lại 5 bài mới nhất */
+  const cdFoot = COUNTDOWN_ON ? ['countdown-ha-noi', 'countdown-sai-gon', 'countdown-da-nang', 'countdown-nha-trang', 'di-bar-dem-31-12-het-bao-nhieu-tien'].map(s => POSTS.find(p => p.path === `blog/${s}/`)).filter(Boolean) : [];
+  const postLinks = (cdFoot.length ? cdFoot : POSTS.slice(0, 5)).map(p => `<a href="${href(p.path)}">${esc(p.title.split(':')[0])}</a>`).join('');
   return `<footer class="foot"><div class="wrap foot-grid">
   <div><a class="logo" href="${href('')}">${LOGO('')}</a>
     <p style="margin-top:10px">Đặt bàn bar, lounge, club khắp Việt Nam. Đặt bàn không cần cọc, hỗ trợ 24/7, hạng thành viên giảm đến 10% bill.</p>
