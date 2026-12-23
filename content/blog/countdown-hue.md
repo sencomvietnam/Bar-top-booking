@@ -1,6 +1,6 @@
 ---
-title: "Countdown Huế 2027: Sky Bar, nhạc hội phố và bar đêm 31/12"
-description: "Countdown Huế 2027: Midnight Above The City tại La Vela từ 199.000đ, Huế Countdown 2027 ở Quảng trường và 4 quán bar trung tâm, giờ mở cần hỏi trước."
+title: "Countdown Huế 2027: đại nhạc hội, Sky Bar và bar đêm 31/12"
+description: "Countdown Huế 2027: tiệc Sky Bar La Vela từ 199.000đ, đại nhạc hội Quảng trường Văn hóa Thể thao và 4 bar trung tâm Huế (cần hỏi giờ đêm 31/12)."
 keyword: "countdown Huế 2027"
 date: 2026-12-23
 updated: 2026-12-23
@@ -23,11 +23,11 @@ Tìm **countdown Huế 2027**, bạn sẽ gặp bài của mùa trước lẫn b
 
 **2. Midnight Above The City (tiệc trên Sky Bar).** Theo [trang chương trình của La Vela Hue Hotel](https://lavelahuehotel.com/vi/offer/%F0%9D%97%A0%F0%9D%97%9C%F0%9D%97%97%F0%9D%97%A1%F0%9D%97%9C%F0%9D%97%9A%F0%9D%97%9B%F0%9D%97%A7-%F0%9D%97%94%F0%9D%97%95%F0%9D%97%A2%F0%9D%97%A9%F0%9D%97%98-%F0%9D%97%A7%F0%9D%97%9B%F0%9D%97%98-2/), chương trình ở Sky Bar tầng 17 diễn ra "từ 22:00 – 00:00 ngày 31/12/2026", giá vé "chỉ từ 199.000 VND/khách", gói bao gồm 01 Combo Chill & Cheer. Trang không nói giá đã gồm thuế, phí dịch vụ hay chưa, và không nêu số chỗ, nên chúng tôi cũng không khẳng định. Đặt vé qua kênh của khách sạn. TopChill không bán vé và không giữ chỗ cho sự kiện này, và giá này không áp dụng cho quán nào khác.
 
-Hai chương trình có tên gần giống nhau nhưng khác đơn vị, khác địa điểm, khác khung giờ. Đừng nhầm vé của cái này với cái kia.
+Hai chương trình cùng có cụm "Countdown 2027" trong tên nhưng khác đơn vị tổ chức, địa điểm và khung giờ. Vé của La Vela chỉ dùng cho tiệc ở khách sạn.
 
 ## Quán bar trung tâm Huế: chưa thấy lịch 31/12
 
-Huế nhỏ, và phần lớn quán bar tập trung ở khu phố Tây thuộc phường Thuận Hóa. Đêm 31/12, chúng tôi chưa thấy quán nào trong bài công bố chương trình hay giờ mở riêng.
+Khu trung tâm Huế khá gọn; nhiều quán bar trên TopChill nằm quanh khu phố Tây thuộc phường Thuận Hóa. Đêm 31/12, chúng tôi chưa thấy quán nào trong bài công bố chương trình hay giờ mở riêng.
 
 - [DMZ Bar & Restaurant](/bar/dmz-bar-va-restaurant/), pub ở khu phố Tây. Giờ mở: gọi xác nhận. Chương trình "DMZ Countdown" từng được đăng là của đầu năm 2026, thuộc mùa trước nên bài này không dùng.
 - [Đông Bar](/bar/dong-bar/), kiểu club ở khu phố Tây. Giờ mở: gọi xác nhận.

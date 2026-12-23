@@ -11,7 +11,7 @@ city: ct
 bars: [iris-sky-bar, holiday-one-sky-bar, deja-vu-cocktail-va-wine-bar, legi-cocktails-va-dining]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Countdown Cần Thơ 2027 diễn ra tại Công viên Sông Hậu, phường Cái Khế: đại nhạc hội ánh sáng từ 20:00 ngày 31/12/2026, pháo hoa tầm cao lúc 0 giờ ngày 01/01/2027, theo Báo Cần Thơ. Các quán bar trong bài chưa công bố lịch đêm 31/12, nên hãy gọi hỏi quán trước khi đi.
+> **Trả lời nhanh:** Countdown Cần Thơ 2027 diễn ra tại Công viên Sông Hậu, phường Cái Khế: đại nhạc hội ánh sáng từ 20:00 ngày 31/12/2026, pháo hoa tầm cao lúc 0 giờ ngày 01/01/2027, theo tin cuộc họp chuẩn bị trên Báo Cần Thơ (22/12/2026). Các quán bar trong bài chưa công bố lịch đêm 31/12, nên hãy gọi hỏi quán trước khi đi.
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -38,7 +38,7 @@ Giờ trong bài là giờ ngày thường theo trang quán TopChill. Nhiều qu
 
 Rooftop thường đông nhất quanh nửa đêm vì nhiều người muốn có chỗ nhìn ra thành phố. Đây là nhận định của chúng tôi, không phải thông tin từ quán. Vì vậy với rooftop, hãy hỏi cả chỗ ngồi lẫn giờ nhận khách cuối.
 
-### Cocktail bar: tối hơn, phù hợp ngồi trước hoặc sau giờ giao thừa
+### Cocktail bar: phù hợp ngồi trước giờ giao thừa
 
 - [Déjà Vu - Cocktail & Wine Bar](/bar/deja-vu-cocktail-va-wine-bar/), phường An Cư, mở 18:00 – 00:00 ngày thường.
 - [LEGI Cocktails & Dining](/bar/legi-cocktails-va-dining/), khu Bình Thủy, mở 19:00 – 23:30 ngày thường.
@@ -62,7 +62,7 @@ Lưu ý: cả hai quán này đóng trước hoặc đúng 00:00 ngày thường
 
 ## Lên kế hoạch cho đêm 31/12
 
-1. **Chọn một việc chính.** Muốn xem cả nhạc hội lẫn pháo hoa thì ở lại Công viên Sông Hậu từ 20:00 đến sau 0 giờ, ghé quán trước đó. Muốn ngồi quán qua giao thừa thì hỏi trước quán có đóng muộn hơn ngày thường không.
+1. **Chọn một việc chính.** Muốn xem trọn nhạc hội từ 20:00 đến pháo hoa lúc 0 giờ thì nên ăn tối sớm, hoặc chỉ ghé quán mở từ 18:00 rồi đi tiếp để khỏi kẹt giờ. Muốn ngồi quán qua giao thừa thì hỏi trước quán có đóng muộn hơn ngày thường không.
 2. **Gọi hỏi đúng câu:** quán có mở đêm 31/12 không, đóng lúc mấy giờ, có phụ thu hay menu riêng không. Gọi 0838 000 222 hoặc quán, nói rõ tên quán, ngày, giờ, số khách.
 3. **Chốt cách về và quán dự phòng.** Không lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm.
 

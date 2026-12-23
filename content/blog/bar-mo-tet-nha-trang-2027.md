@@ -32,11 +32,11 @@ Về lượng khách, [bài hướng dẫn tháng 1 của Skylight Nha Trang](ht
 | 09/02/2027 | Ba | Mùng 4 | Chưa xác nhận |
 | 10/02/2027 | Tư | Mùng 5 | Chưa xác nhận |
 
-Cột cuối nghĩa là chưa có thông báo của quán, không có nghĩa quán đóng cửa. Chúng tôi không dùng giá hay giờ của các mùa Tết 2024 hoặc 2026 làm thông tin hiện hành.
+Cột cuối nghĩa là chưa có thông báo của quán, không có nghĩa quán đóng cửa. Chúng tôi không lấy giá hay giờ mở cửa của các mùa Tết trước làm thông tin cho Tết 2027.
 
 ## Quán độc lập hay bar khách sạn?
 
-Nha Trang tập trung ở khu trung tâm ven biển (phường Nha Trang, khu Lộc Thọ cũ). Có hai kiểu câu hỏi khác nhau:
+Bốn quán trong bài đều nằm ở khu trung tâm ven biển (phường Nha Trang, khu Lộc Thọ cũ). Có hai kiểu câu hỏi khác nhau:
 
 - **Quán gắn khách sạn:** hỏi xem quán có theo lịch ăn uống của khách sạn dịp Tết không, và khách không ở khách sạn có vào được không.
 - **Quán độc lập, beach club:** hỏi từng ngày, vì quán nhỏ thường tự quyết nghỉ hay mở.
@@ -45,7 +45,7 @@ Phân loại này là nhận định của chúng tôi, không phải thông bá
 
 ### Rooftop
 
-- [Skylight Nha Trang](/bar/skylight-nha-trang/), rooftop, mở 17:00 – 00:45 ngày thường.
+- [Skylight Nha Trang](/bar/skylight-nha-trang/), rooftop, giờ ngày thường 17:00 – 00:45. Trang của quán (tháng 12/2026) ghi mở Thứ Ba đến Chủ nhật, nên hãy hỏi kỹ nếu đi Thứ Hai, mùng 3 Tết.
 - [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/), rooftop, mở 17:00 – 00:00 ngày thường.
 
 ![Không gian Altitude Rooftop Bar, rooftop ở Nha Trang - TopChill](/img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp)
@@ -65,7 +65,7 @@ Các quán còn lại ở [trang bar Nha Trang](/bar-nha-trang/); nhiều quán 
 
 | Quán | Kiểu | Giờ ngày thường | Lịch Tết 2027 |
 |---|---|---|---|
-| Skylight Nha Trang | Rooftop | 17:00 – 00:45 | Chưa xác nhận |
+| Skylight Nha Trang | Rooftop | 17:00 – 00:45 (hỏi lại Thứ Hai) | Chưa xác nhận |
 | Altitude Rooftop Bar | Rooftop | 17:00 – 00:00 | Chưa xác nhận |
 | Sailing Club | Beach club | 07:00 – 02:00 | Chưa xác nhận |
 | Booze Cruise | Pub | 18:00 – 03:00 | Chưa xác nhận |

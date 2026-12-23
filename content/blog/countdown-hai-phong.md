@@ -20,7 +20,7 @@ Tìm **countdown Hải Phòng 2027** thường ra nhiều loại kết quả l�
 ## Đêm 31/12 ở Hải Phòng: đã biết gì, chưa biết gì
 
 - **Đêm nhạc ngoài trời ở Đồ Sơn:** theo [Báo Công Thương](https://congthuong.vn/countdown-fly-high-2027-hoa-nhip-phao-hoa-ben-bien-doi-rong-485849.html) (đăng 19/12/2026, xem ngày 23/12/2026), Countdown 2027 – FLY HIGH mở cửa miễn phí từ 19:00 ngày 31/12/2026 tại Quảng trường Dragon Beach. Chương trình có Đạt G, Thu Hằng, Hùng Min, Đông Chull, vũ đoàn We Dare và các set EDM; pháo hoa nghệ thuật lúc 0 giờ, nhạc tiếp tục đến 0:50. Sự kiện do chủ đầu tư khu du lịch tổ chức, TopChill không giữ chỗ cho sự kiện này.
-- **Pháo hoa ở nội thành:** đến 23/12/2026 chúng tôi chưa tìm được thông báo của thành phố cho đêm 31/12/2026. Tin về khu Nhà hát thành phố mà bạn có thể gặp là của mùa trước.
+- **Pháo hoa ở nội thành:** đến 23/12/2026 chúng tôi chưa tìm được thông báo của thành phố cho đêm 31/12/2026. Các tin nhắc khu Nhà hát thành phố mà chúng tôi gặp khi kiểm tra ngày 23/12/2026 đều thuộc mùa trước; bạn nên theo dõi thêm thông báo của thành phố sát ngày 31/12.
 - **Tiệc của khách sạn:** khách sạn tự bán vé và giữ chỗ, bạn hỏi thẳng khách sạn.
 - **Quán bar độc lập:** chưa thấy quán nào trong bài công bố chương trình 31/12/2026. "Chưa thấy" nghĩa là chúng tôi chưa tìm được thông báo, không có nghĩa quán đóng cửa.
 
@@ -33,7 +33,7 @@ Tìm **countdown Hải Phòng 2027** thường ra nhiều loại kết quả l�
 
 ## Ngồi khu nào? So theo khu và kiểu quán
 
-Hải Phòng không có một "phố bar" duy nhất. Bốn quán dưới đây nằm ở hai khu chính, mỗi khu một kiểu.
+Bốn quán trong bài nằm ở hai khu Lê Chân và Hồng Bàng, không gom trong một tuyến phố.
 
 ### Lê Chân: cocktail bar, tối mở sớm
 
@@ -74,7 +74,7 @@ Cột cuối ghi theo thông tin chúng tôi có đến 23/12/2026. Bảng khôn
 ## Lên kế hoạch cho đêm 31/12
 
 1. **Gọi hỏi trước, hỏi cụ thể.** Gọi tổng đài TopChill 0838 000 222 hoặc quán, nói tên quán, ngày 31/12, giờ bạn muốn đến, số khách. Hỏi quán có mở không, đóng lúc mấy giờ, có phụ thu hay menu riêng không.
-2. **Chốt cách về.** Đêm giao thừa xe công nghệ thường khó bắt sau nửa đêm. Hãy chuẩn bị trước, không lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm.
+2. **Chốt cách về.** Theo nhận định của chúng tôi, sau nửa đêm giao thừa thường khó đặt xe công nghệ hơn ngày thường. Hãy chuẩn bị trước, không lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm.
 3. **Có quán thay thế.** Nếu quán đầu không mở hoặc hết chỗ, chọn sẵn một quán cùng khu.
 
 Yêu cầu đặt qua TopChill ở trạng thái chờ xác nhận. Yêu cầu vừa gửi chưa phải bàn đã xác nhận.

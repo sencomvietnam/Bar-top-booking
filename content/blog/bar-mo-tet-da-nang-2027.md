@@ -1,6 +1,6 @@
 ---
 title: "Bar mở Tết Đà Nẵng 2027: kiểm lịch từng ngày trước khi đặt"
-description: "Bar mở Tết Đà Nẵng 2027: bảng ngày Tết, ADM Club nêu mở cả lễ Tết, giờ ngày thường các quán Hải Châu, Sơn Trà và mẫu hỏi đặt bàn theo ngày."
+description: "Bar mở Tết Đà Nẵng 2027: bảng ngày Tết, ADM Club nêu mở cả lễ Tết, giờ ngày thường 4 quán Hải Châu, lưu ý khu Sơn Trà và mẫu hỏi bàn theo ngày."
 keyword: "bar mở Tết Đà Nẵng 2027"
 date: 2026-12-23
 updated: 2026-12-23
@@ -15,7 +15,7 @@ author: "Ban biên tập TopChill"
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
-Khi tìm **bar mở Tết Đà Nẵng 2027**, bạn dễ gặp danh sách của năm cũ. Bài này không làm danh sách "quán mở Tết". Nó cho biết quán nào đã nói gì, quán nào chưa nói, và nên hỏi ngày nào.
+Khi tìm **bar mở Tết Đà Nẵng 2027**, bạn dễ gặp danh sách của năm cũ. Bài này không lập danh sách "quán mở Tết", mà ghi rõ quán nào đã có thông tin, quán nào chưa công bố và cách hỏi lịch theo từng ngày.
 
 ## Các ngày Tết 2027 cần kiểm lịch
 
@@ -46,7 +46,7 @@ Các giờ dưới đây theo trang quán TopChill. Chúng không bảo đảm l
 ### Hải Châu: trung tâm, nhiều kiểu quán
 
 - [On The Radio Bar](/bar/on-the-radio-bar/), pub, 19:00 – 02:00.
-- [Sky36](/bar/sky36/), rooftop, 18:00 – 02:00.
+- [Sky36](/bar/sky36/), rooftop, mở từ khoảng 18:00 (nguồn năm 2023 ghi đến 02:00, nên hỏi lại giờ đóng).
 - [Pavo Cuisine & Mixology](/bar/pavo-cuisine-va-mixology/), lounge, 17:00 – 03:00.
 
 ![Không gian Sky36, rooftop ở Hải Châu, Đà Nẵng - TopChill](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
@@ -67,7 +67,7 @@ Nhận định của chúng tôi (không phải thông báo của quán): quán 
 |---|---|---|---|---|
 | ADM Club | Hải Châu | Club | Quán ghi 19:30 – 03:00 hằng đêm | Chưa xác nhận năm 2027 |
 | On The Radio Bar | Hải Châu | Pub | 19:00 – 02:00 | Chưa xác nhận |
-| Sky36 | Hải Châu | Rooftop | 18:00 – 02:00 | Chưa xác nhận |
+| Sky36 | Hải Châu | Rooftop | Từ khoảng 18:00, giờ đóng cần hỏi | Chưa xác nhận |
 | Pavo Cuisine & Mixology | Hải Châu | Lounge | 17:00 – 03:00 | Chưa xác nhận |
 
 ## Mẫu hỏi đặt bàn theo ngày

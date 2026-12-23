@@ -178,5 +178,11 @@
  "karaoke/karaoke-zenpearl-club/": "karaoke-ha-noi/",
  "karaoke/karaoke-zone-9/": "karaoke-ha-noi/",
  "karaoke/karaoke-zozo-164/": "karaoke-ha-noi/",
- "karaoke/karaoke-zozo/": "karaoke-ha-noi/"
+ "karaoke/karaoke-zozo/": "karaoke-ha-noi/",
+ "bar/everest-club/": "club-ha-long/",
+ "bar/bistro-fou-beach-club/": "club-ha-long/",
+ "beach-club-ha-long/": "bar-ha-long/",
+ "beach-club-nha-trang/": "bar-nha-trang/",
+ "jazz-bar-ha-noi/": "blog/jazz-bar/",
+ "karaoke/ising-karaoke-tran-duy-hung/": "karaoke-ha-noi/"
 }
