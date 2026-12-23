@@ -92,7 +92,7 @@ APLUS là đối tác của TopChill, nên bạn đặt bàn qua web hoặc tổ
 
 - **Quẩy EDM, techno hết mình:** APLUS HANOI, Track 42.
 - **Club lớn, nhiều DJ quốc tế:** 1900 Le Théâtre.
-- **Club cá tính, EDM và open format:** Hero Club.
+- **Club gần gũi, cá tính, nhạc open format và big-room EDM:** Hero Club.
 - **Ở trung tâm, đi bộ từ hồ Hoàn Kiếm:** Cosmos Club, Maxx Bar & Lounge, 1900 Le Théâtre.
 - **Muốn ghé nhiều quán trong một tối:** APLUS, Track 42 và Hero Club cùng một tuyến phố ở Ba Đình, đi bộ được giữa các quán.
 
@@ -130,7 +130,7 @@ TopChill đang đặt lên đầu danh sách: APLUS HANOI, 1900 Le Théâtre, He
 
 ### Bar nào ở Hà Nội quẩy EDM tốt?
 
-APLUS HANOI chuyên big-room EDM, trance, techno. Track 42 và Cosmos Club cũng chơi EDM, Cosmos thiên về house và tech house.
+APLUS HANOI chuyên big-room EDM, trance, techno. Hero Club chơi big-room EDM và open format. Track 42 và Cosmos Club cũng chơi EDM, Cosmos thiên về house và tech house.
 
 ### Đi bar ở Hà Nội hết bao nhiêu tiền?
 

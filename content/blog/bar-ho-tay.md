@@ -90,7 +90,7 @@ Xem thêm [club Hà Nội](/club-ha-noi/).
 | Standing Bar | Bia thủ công | 170 Trấn Vũ | Từ 400k/người |
 | Turtle Lake Brewing | Brewpub | 105 Quảng Khánh | Từ 350k/người |
 | APLUS HANOI | Club | 78 Yên Phụ | Từ 300k/người |
-| Hero Club | Club | 42M Yên Phụ | Từ 400k/người |
+| Hero Club | Club | Trúc Bạch, Ba Đình | Từ 400k/người |
 | Track 42 | Club | 42 Yên Phụ | Từ 500k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
@@ -116,7 +116,7 @@ The Summit trên tầng 20 Pan Pacific (1 Thanh Niên) nhìn ra cả Hồ Tây v
 
 ### Club gần Hồ Tây ở đâu?
 
-Phố Yên Phụ ven hồ có APLUS HANOI (78 Yên Phụ), Hero Club (42M Yên Phụ) và Track 42 (42 Yên Phụ), đi bộ vài phút là tới nhau.
+Phố Yên Phụ ven hồ có APLUS HANOI (78 Yên Phụ), Hero Club (Trúc Bạch) và Track 42 (42 Yên Phụ), đi bộ vài phút là tới nhau.
 
 ### Đi bar Hồ Tây hết bao nhiêu tiền?
 

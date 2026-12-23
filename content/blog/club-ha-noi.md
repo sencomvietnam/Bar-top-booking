@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Club Hà Nội tập trung ở hai khu: ven hồ Trúc Bạch (Ba Đình) có APLUS HANOI, Hero Club, Track 42 nằm sát nhau, còn trung tâm và phố cổ Hoàn Kiếm có 1900 Le Théâtre, Cosmos Club, Maxx Bar & Lounge. APLUS HANOI mở 21:00–03:00, Cosmos Club 21:00–04:00, giờ có thể đổi theo ngày. Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên cho 2–3 đồ uống, bàn VIP cao hơn; gọi 0838 000 222 để giữ bàn, không cần cọc.
 
-**Club Hà Nội** tập trung ở hai khu: **ven hồ Trúc Bạch (Ba Đình)**, nơi có nhiều club lớn nằm sát nhau, và **khu trung tâm, phố cổ Hoàn Kiếm**. Gu nhạc đa dạng: EDM, trance, techno ở super club, EDM big-room và open format ở club cá tính, house và tech house ở club mái vòm LED. Bài này gom 6 club, lounge được đặt nhiều nhất, kèm khu vực, giờ mở cửa và mức chi tham khảo.
+**Club Hà Nội** tập trung ở hai khu: **ven hồ Trúc Bạch (Ba Đình)**, nơi có nhiều club lớn nằm sát nhau, và **khu trung tâm, phố cổ Hoàn Kiếm**. Gu nhạc đa dạng: EDM, trance, techno ở super club; big-room và open format ở club cá tính; house và tech house ở club mái vòm LED. Bài này gom 6 club, lounge được đặt nhiều nhất, kèm khu vực, giờ mở cửa và mức chi tham khảo.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/): pháo hoa dự kiến ở 4 trận địa, Cloud Sky Bar và Angelina đã công bố tiệc đếm ngược.
 
