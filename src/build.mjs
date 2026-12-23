@@ -50,9 +50,40 @@ const LAND_AREAS = (() => { const p = path.join(ROOT, 'src/seo/landing-areas.jso
   return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(([k]) => !k.startsWith('_'))); })();
 const href = p => BASE + p.replace(/^\//, '');              // đường dẫn trong site
 const UNS = (id, w) => /^(https?:|\/)/.test(id) ? id : `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w || 800}&q=70`;
+/* Trang ẩn (noindex) không nhận link từ trang đang hiện (23/12/2026). src/seo/link-trang-an.json: trang ẩn → trang đích đang index.
+   - Trang khác: link trỏ sang trang đích. Trên chính trang đích và /so-do-web/: tên để dạng chữ (sơ đồ web thì bỏ cả dòng).
+   - ItemList trong JSON-LD bỏ mục trỏ tới trang ẩn và đánh số lại. Trang ẩn thì giữ nguyên link để khách đang xem vẫn đi tiếp được.
+   Muốn mở lại một trang: xoá dòng của trang đó ở noindex-s3.txt và ở tệp JSON này. */
+const LINK_AN = (() => { const p = path.join(ROOT, 'src/seo/link-trang-an.json'); if (!fs.existsSync(p)) return {};
+  return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(([k]) => !k.startsWith('_'))); })();
+const linkAn = (rel, html) => {
+  const p = rel.replace(/index\.html$/, '');
+  if (!/(^|\/)index\.html$/.test(rel) || LINK_AN[p] !== undefined || NOINDEX_FOLLOW.has(p)) return html;
+  const tim = h => { const m = /^([^"#?]*)/.exec(h)[1]; const k = m.startsWith(SITE + '/') ? m.slice(SITE.length + 1) : m.startsWith(BASE) ? m.slice(BASE.length) : ''; return k && LINK_AN[k] !== undefined ? k : ''; };
+  if (p === 'so-do-web/') html = html.replace(/<li><a href="([^"]*)">[^<]*<\/a><\/li>/g, (m, h) => tim(h) ? '' : m);
+  html = html.replace(/<a\b([^>]*?)\shref="([^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (m, a, h, b, t) => {
+    const k = tim(h); if (!k) return m;
+    const d = LINK_AN[k];
+    if (d === '') return m; // chỉ bỏ ở sơ đồ web
+    if (/btn-ghost/.test(a + b) && t.trim() === 'Xem chi tiết') return ''; // không còn trang chi tiết để xem
+    return d === p || p === 'so-do-web/' ? `<span${a}${b}>${t}</span>` : `<a${a} href="${href(d)}"${b}>${t}</a>`;
+  });
+  return html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (m, a, j, z) => {
+    if (!j.includes('"ItemList"')) return m;
+    let o; try { o = JSON.parse(j); } catch { return m; }
+    let doi = false;
+    const di = x => { if (Array.isArray(x)) return x.forEach(di); if (!x || typeof x !== 'object') return;
+      if (x['@type'] === 'ItemList' && Array.isArray(x.itemListElement)) { const l = x.itemListElement.filter(e => !tim(String(e.url || e.item?.url || e.item || '')));
+        if (l.length !== x.itemListElement.length) { doi = true; x.itemListElement = l.map((e, i) => ({ ...e, position: i + 1 })); if (x.numberOfItems) x.numberOfItems = l.length; } }
+      Object.values(x).forEach(di); };
+    di(o);
+    return doi ? a + JSON.stringify(o).replace(/</g, '\\u003c') + z : m;
+  });
+};
 function write(rel, html) {
   const f = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
+  if (/\.html$/.test(rel)) html = linkAn(rel, html);
   if (HIDE_ADDR && /\.(html|xml|txt|json)$/.test(rel)) html = anSoNha(html, rel);
   if (/(^|\/)index\.html$/.test(rel)) lmNote(rel.replace(/index\.html$/, ''), html);
   fs.writeFileSync(f, html);
@@ -244,7 +275,7 @@ const ldImage = (src, m, cap) => { const d = imgDim(src); return { '@type': 'Ima
 /* Chú thích hiện dưới mỗi ảnh (figcaption, chữ nhỏ đè lên đáy ảnh, không đổi kích thước ô). Ảnh đầu tải ngay, các ảnh sau lazy (lead: false thì ảnh đầu cũng lazy, dùng khi trang đã có ảnh LCP riêng như trang karaoke). */
 function galleryHtml(list, metaOf, name, bare = false, { set = 'bar', lead = true } = {}) {
   if (!list || !list.length) return '';
-  const items = list.map((u, i) => { const m = metaOf(i), cap = m.caption || m.alt, ss = i ? null : imgSet(galSrc(u), set); return `<a class="gal-it"${i === 4 && list.length > 5 ? ` data-more="+${list.length - 5}"` : ''} href="${esc(galSrc(u))}"><figure class="gal-fig"><img src="${esc(galSrc(u))}"${ss ? ` srcset="${esc(ss.srcset)}" sizes="${ss.sizes}"` : ''} alt="${esc(m.alt)}" title="${esc(m.title || m.alt)}"${dimAttr(u)} ${i || !lead ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"><figcaption class="gal-cap">${esc(cap)}</figcaption></figure></a>`; }).join('');
+  const items = list.map((u, i) => { const m = metaOf(i), cap = m.caption || m.alt, ss = imgSet(galSrc(u), i ? 'gal' : set); return `<a class="gal-it"${i === 4 && list.length > 5 ? ` data-more="+${list.length - 5}"` : ''} href="${esc(galSrc(u))}"><figure class="gal-fig"><img src="${esc(galSrc(u))}"${ss ? ` srcset="${esc(ss.srcset)}" sizes="${ss.sizes}"` : ''} alt="${esc(m.alt)}" title="${esc(m.title || m.alt)}"${dimAttr(u)} ${i || !lead ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"><figcaption class="gal-cap">${esc(cap)}</figcaption></figure></a>`; }).join('');
   const inner = `<div class="gal${list.length === 1 ? ' one' : ''}" data-gal aria-label="Ảnh ${esc(name)}">${items}</div>${list.length > 1 ? `<p class="gal-hint">📷 ${list.length} ảnh · vuốt để xem, chạm để phóng to</p>` : ''}`;
   return (bare ? `<div class="gal-sec">${inner}</div>` : `<section class="gal-sec"><div class="wrap">${inner}</div></section>`) + GAL_JS;
 }
@@ -358,15 +389,21 @@ function img(ids, w, alt, { eager = false, ratio = [16, 9], title = '', set = ''
    Ảnh Unsplash: lấy cỡ qua tham số w (widths). Ảnh tự host (content/img/bars|ktv, .webp): build sinh bằng sharp 2 bản rộng 400 và 800px
    dùng chung cho mọi khung (LOCAL_W, để repo không phình), ảnh gốc là cỡ lớn nhất. Riêng ảnh dọc/gần vuông trong khung cố định tỉ lệ
    (card, fs) thì cắt sẵn đúng tỉ lệ ở giữa ảnh, giống hệt object-fit:cover, để không tải phần bị che. Chỉ sinh bản nhỏ hơn ảnh gốc. */
+/* 23/12/2026: trên điện thoại sizes ghi nhỏ hơn ô thật (hero/bar/ktv 66vw, list 132px) để máy màn hình 3x lấy bản 800 cho ảnh lớn và bản 400 cho ảnh nhỏ
+   trong danh sách, thay vì tải ảnh gốc 1200–1440px. Độ nét còn khoảng 1,7–2,2 điểm ảnh cho mỗi điểm hiển thị. */
 const IMGSET = {
-  hero: { widths: [480, 800, 1200], sizes: '100vw' },
-  bar: { widths: [480, 800, 1200], sizes: '(max-width:720px) 84vw, 100vw' },
+  hero: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, 100vw' },
+  bar: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, 100vw' },
   card: { widths: [400, 800], crop: [16, 9], sizes: '(max-width:720px) 100vw, (max-width:900px) 50vw, 360px' },
   fs: { widths: [400, 800], crop: [16, 10], sizes: '(max-width:720px) 228px, 290px' }, // điện thoại ~255px: lấy chung bản 400 với danh sách
-  list: { widths: [400, 800], sizes: '(max-width:720px) 228px, 400px' },
+  list: { widths: [400, 800], sizes: '(max-width:720px) 132px, 400px' },
   // ảnh chính trang karaoke .kv-dt .kv-img.big: dưới 860px rộng hết màn hình, từ 860px là cột 1.1fr của .kv-head (~560px).
   // Ảnh đầu gallery dùng chung bộ này nên trình duyệt lấy lại đúng tệp đã tải.
-  ktv: { widths: [480, 800, 1200], sizes: '(max-width:859px) 100vw, (max-width:1120px) 52vw, 560px' },
+  ktv: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, (max-width:859px) 100vw, (max-width:1120px) 52vw, 560px' },
+  // Ảnh thứ 2 trở đi trong bộ ảnh quán và ảnh trong thân bài viết (23/12/2026): chỉ dùng bản rộng 800. Trên điện thoại ghi 66vw (ô thật ~84–92vw)
+  // để máy màn hình 3x cũng lấy bản 800 (nét ~2,2 lần ô hiển thị) thay vì ảnh gốc 1200–1440px. Bấm phóng to vẫn mở ảnh gốc.
+  gal: { widths: [400, 800], local: [800], sizes: '(max-width:720px) 66vw, 290px' },
+  post: { widths: [400, 800, 1200], local: [800], sizes: '(max-width:720px) 66vw, 760px' },
 };
 const LOCAL_W = [400, 800];
 const THUMBS = new Map(); // tệp ảnh nhỏ (tương đối OUT) -> { src: tệp gốc (tương đối content/), w, h, crop: [left, top, width, height] | null }
@@ -390,7 +427,7 @@ function imgSet(u, kind, maxW = 1400) {
     else if (W / H < r - 0.01) { ch = Math.round(W / r); crop = [0, Math.floor((H - ch) / 2), W, ch]; }
   }
   const cand = new Map();
-  for (const w0 of LOCAL_W) {
+  for (const w0 of S.local || LOCAL_W) {
     const w = Math.min(w0, cw);
     if (!crop && w >= W) continue;
     const t = rel.replace(/\.webp$/i, crop ? `-c${S.crop[0]}x${S.crop[1]}w${w}.webp` : `-w${w}.webp`); // mỗi tỉ lệ cắt một tên riêng (card 16:9 → -c16x9w400, fs 16:10 → -c16x10w400)
@@ -494,7 +531,7 @@ function md(src) {
     if ((m = l.match(/^!\[([^\]]*)\]\(([^)\s]+)\)/))) {
       const src = m[2].replace(/^unsplash:/, '');
       imgs.push({ src, alt: m[1] });
-      out.push(`<figure><div class="ph-box">${img([src].concat(POOL.cocktail.slice(0, 1)), 1200, m[1])}</div>${m[1] ? `<figcaption>${esc(m[1])}</figcaption>` : ''}</figure>`); i++; continue;
+      out.push(`<figure><div class="ph-box">${img([src].concat(POOL.cocktail.slice(0, 1)), 1200, m[1], { set: 'post' })}</div>${m[1] ? `<figcaption>${esc(m[1])}</figcaption>` : ''}</figure>`); i++; continue;
     }
     if (/^:::cta/.test(l)) {
       const buf = []; i++; while (i < lines.length && !/^:::/.test(lines[i])) buf.push(lines[i++]); i++;
@@ -1281,7 +1318,7 @@ function ktvCard(k, i) {
   <div class="kv-b"><h3><a href="${href(k.path)}">${esc(k.name)}</a></h3>
   <p class="kv-ad">📍 ${esc(ktvAddr(k))}</p>
   <p class="kv-meta"><span>💰 ${esc(ktvPrice(k))}</span>${k.hours ? `<span>🕘 ${esc(k.hours)}</span>` : ''}</p>
-  <div class="kv-acts"><a class="kv-call" href="tel:${TELN}"><i class="ic ic-call" aria-hidden="true"></i> Gọi ngay</a><a class="kv-book" href="${href(k.path)}#dat-phong">Đặt phòng</a></div></div></article>`;
+  <div class="kv-acts"><a class="kv-call" href="tel:${TELN}"><i class="ic ic-call" aria-hidden="true"></i> Gọi ngay</a>${LINK_AN[k.path] !== undefined ? `<a class="kv-book" href="https://zalo.me/${CFG.zalo}" target="_blank" rel="noopener nofollow">Đặt phòng</a>` : `<a class="kv-book" href="${href(k.path)}#dat-phong">Đặt phòng</a>`}</div></div></article>`;
 }
 function ktvListPage() {
   if (!KTV.length) return;
