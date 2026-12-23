@@ -389,15 +389,17 @@ function img(ids, w, alt, { eager = false, ratio = [16, 9], title = '', set = ''
    Ảnh Unsplash: lấy cỡ qua tham số w (widths). Ảnh tự host (content/img/bars|ktv, .webp): build sinh bằng sharp 2 bản rộng 400 và 800px
    dùng chung cho mọi khung (LOCAL_W, để repo không phình), ảnh gốc là cỡ lớn nhất. Riêng ảnh dọc/gần vuông trong khung cố định tỉ lệ
    (card, fs) thì cắt sẵn đúng tỉ lệ ở giữa ảnh, giống hệt object-fit:cover, để không tải phần bị che. Chỉ sinh bản nhỏ hơn ảnh gốc. */
+/* 23/12/2026: trên điện thoại sizes ghi nhỏ hơn ô thật (hero/bar/ktv 66vw, list 132px) để máy màn hình 3x lấy bản 800 cho ảnh lớn và bản 400 cho ảnh nhỏ
+   trong danh sách, thay vì tải ảnh gốc 1200–1440px. Độ nét còn khoảng 1,7–2,2 điểm ảnh cho mỗi điểm hiển thị. */
 const IMGSET = {
-  hero: { widths: [480, 800, 1200], sizes: '100vw' },
-  bar: { widths: [480, 800, 1200], sizes: '(max-width:720px) 84vw, 100vw' },
+  hero: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, 100vw' },
+  bar: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, 100vw' },
   card: { widths: [400, 800], crop: [16, 9], sizes: '(max-width:720px) 100vw, (max-width:900px) 50vw, 360px' },
   fs: { widths: [400, 800], crop: [16, 10], sizes: '(max-width:720px) 228px, 290px' }, // điện thoại ~255px: lấy chung bản 400 với danh sách
-  list: { widths: [400, 800], sizes: '(max-width:720px) 228px, 400px' },
+  list: { widths: [400, 800], sizes: '(max-width:720px) 132px, 400px' },
   // ảnh chính trang karaoke .kv-dt .kv-img.big: dưới 860px rộng hết màn hình, từ 860px là cột 1.1fr của .kv-head (~560px).
   // Ảnh đầu gallery dùng chung bộ này nên trình duyệt lấy lại đúng tệp đã tải.
-  ktv: { widths: [480, 800, 1200], sizes: '(max-width:859px) 100vw, (max-width:1120px) 52vw, 560px' },
+  ktv: { widths: [480, 800, 1200], sizes: '(max-width:720px) 66vw, (max-width:859px) 100vw, (max-width:1120px) 52vw, 560px' },
   // Ảnh thứ 2 trở đi trong bộ ảnh quán và ảnh trong thân bài viết (23/12/2026): chỉ dùng bản rộng 800. Trên điện thoại ghi 66vw (ô thật ~84–92vw)
   // để máy màn hình 3x cũng lấy bản 800 (nét ~2,2 lần ô hiển thị) thay vì ảnh gốc 1200–1440px. Bấm phóng to vẫn mở ảnh gốc.
   gal: { widths: [400, 800], local: [800], sizes: '(max-width:720px) 66vw, 290px' },
