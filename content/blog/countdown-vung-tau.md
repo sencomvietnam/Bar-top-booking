@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Trả lời nhanh:** Countdown 2027 Vũng Tàu diễn ra tại Quảng trường Tháp Tam Thắng, từ 20:00 ngày 31/12/2026 đến 01:00 ngày 01/01/2027, pháo hoa dự kiến bắn lúc 0 giờ. Đây là đêm mở màn lễ hội "Khơi sóng bình minh" (tên tiếng Anh Waverous 2027), kéo dài đến 03/01/2027. Giờ lấy từ kế hoạch của UBND TP.HCM do báo chí dẫn lại, có thể điều chỉnh sát ngày. Muốn ngồi bar thay vì đứng ở quảng trường, bạn chọn quán ở dưới rồi gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
-Đến ngày 23/12/2026, chúng tôi tìm thấy một tiệc countdown đã công bố ở Vũng Tàu: "Viva! World Colours" của khách sạn The IMPERIAL, vé từ 450.000 đồng. Chưa thấy bar, club hay rooftop nào trong danh sách bên dưới công bố chương trình riêng cho đêm 31/12.
+Đến ngày 23/12/2026, chúng tôi chưa tìm thấy bar, club hay rooftop nào ở Vũng Tàu công bố chương trình riêng cho đêm 31/12.
 
 Bạn muốn ngồi quán thay vì đứng ở quảng trường thì có rooftop, club, lounge và cocktail bar. Giờ và mức chi bên dưới là của ngày thường, lấy từ trang quán trên TopChill; lịch đêm 31/12 bạn cần gọi hỏi. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -29,19 +29,6 @@ Bạn muốn ngồi quán thay vì đứng ở quảng trường thì có roofto
 Nguồn (xem ngày 10/12/2026): [Báo Công lý, "TP.HCM đón năm mới 2027 với chuỗi hoạt động tại Vũng Tàu", đăng 08/12/2026](https://congly.vn/tp-hcm-don-nam-moi-2027-voi-chuoi-hoat-dong-tai-vung-tau-551084.html); [VietNamNet Global, đăng 09/12/2026, bản tiếng Anh](https://vietnamnet.vn/en/vung-tau-to-host-its-first-four-day-coastal-festival-for-new-year-2027-2583158.html), xem ngày 23/12/2026. Hai bài dẫn kế hoạch của UBND TP.HCM về chuỗi hoạt động "Khơi sóng bình minh 2027", từ 31/12/2026 đến 03/01/2027. Các điểm bắn pháo hoa tầm thấp khác của TP.HCM chưa có danh sách cụ thể, nên TopChill không xác nhận thêm.
 
 Quảng trường có chương trình đến 01:00, nên đường quanh khu này có thể đông. Chúng tôi chưa thấy thông tin phân luồng giao thông, bạn hãy theo dõi thông báo chính thức và chừa thêm thời gian di chuyển.
-
-## Tiệc countdown đã công bố: The IMPERIAL
-
-Khách sạn The IMPERIAL ở khu Bãi Sau, phường Vũng Tàu, tổ chức tiệc "Viva! World Colours" tối 31/12/2026. Theo lịch của khách sạn, buffet ở nhà hàng La Sirena đón khách từ 18:30. Tiệc countdown ở Garden Lounge bắt đầu lúc 21:30, có diễu hành carnival, ban nhạc Cuba, samba, DJ lúc 22:45, bốc thăm lúc 23:15 và đếm ngược từ 23:55.
-
-| Hạng vé | Giá khách sạn đăng | Gồm những gì |
-|---|---|---|
-| Countdown | 450.000 đồng | Nhận khách từ 21:30, bàn đứng ở khu countdown, 1 ly vang sủi hoặc 2 bia mỗi khách; không ghi có buffet |
-| Standard | 1.850.000 đồng | Bàn đứng ở khu countdown, buffet, vang đỏ, vang trắng và nước ngọt không giới hạn, 1 phần đồ uống, bốc thăm |
-| VIP | 2.490.000 đồng | Khu ngồi VIP, buffet, vang và nước ngọt không giới hạn, 2 chai vang sủi mỗi bàn, trái cây, bốc thăm |
-| VVIP | 2.890.000 đồng | Khu ngồi VVIP, buffet, vang và nước ngọt không giới hạn, 1 chai rượu mạnh mỗi bàn, đồ nhắm, bốc thăm |
-
-Nguồn: [trang bán vé của The IMPERIAL](https://countdownparty.imperialhotel.vn/), xem ngày 23/12/2026. Giá và lịch nằm trong ảnh trên trang này. Trang không ghi giá đã gồm thuế, phí hay chưa, cũng không nói còn bao nhiêu vé. Vé do khách sạn bán, không phải gói của TopChill: bạn đăng ký trên trang đó, khách sạn sẽ liên hệ lại để xác nhận vé và cách thanh toán.
 
 ## Chọn quán theo nhu cầu
 
@@ -110,7 +97,7 @@ Chương trình "Khơi sóng bình minh" chạy từ 20:00 ngày 31/12/2026 đ�
 
 ### Bar nào ở Vũng Tàu có tiệc countdown đêm 31/12?
 
-Đến ngày 23/12/2026, khách sạn The IMPERIAL đã công bố tiệc countdown từ 21:30, vé từ 450.000 đồng, do khách sạn bán. Với các bar, club và rooftop trong bài, chúng tôi chưa tìm thấy quán nào công bố chương trình riêng, nên bạn gọi tổng đài 0838 000 222 để hỏi trước khi đi.
+Đến ngày 23/12/2026, chúng tôi chưa tìm thấy quán nào công bố chương trình riêng. Bạn gọi tổng đài 0838 000 222 để hỏi quán trước khi đi.
 
 ### Rooftop nào ở Vũng Tàu mở qua nửa đêm?
 
