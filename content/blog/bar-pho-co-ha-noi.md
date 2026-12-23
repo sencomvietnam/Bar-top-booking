@@ -3,7 +3,7 @@ title: "Bar phố cổ Hà Nội: 12 quán rooftop, cocktail, club nên đi"
 description: "Bar phố cổ Hà Nội nào đáng đi? 12 sky bar Hàng Bè, Mã Mây, cocktail bar Tống Duy Tân, jazz Tràng Tiền, club Tạ Hiện kèm địa chỉ, giờ mở cửa, mức chi."
 keyword: "bar phố cổ hà nội"
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-23
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Lighthouse Sky Bar, bar phố cổ Hà Nội trên sân thượng về đêm"
 tags: [Hà Nội, Phố cổ, Hoàn Kiếm]
@@ -43,7 +43,7 @@ Xem toàn bộ danh sách tại trang [bar Hoàn Kiếm](/bar-hoan-kiem/) và [b
 
 ### Cloud Sky Bar
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) trên tầng 9 khách sạn JM Marvel, 16 Hàng Da, nhìn thẳng xuống phố Hàng Da, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp du khách lưu trú quanh phố cổ.
+[Cloud Sky Bar](/bar/cloud-sky-bar/) trên tầng 9 khách sạn JM Marvel, 16 Hàng Da, nhìn bao quát mái nhà phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp du khách lưu trú quanh phố cổ.
 
 - Mức chi tham khảo: từ 400.000đ/người
 

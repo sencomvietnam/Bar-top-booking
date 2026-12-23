@@ -11,7 +11,7 @@ city: pq
 bars: [ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, ocsen-beach-bar-va-club, sunset-sanato-beach-club, sailing-club-phu-quoc, night-beach, luna-bar, happy-bear-beer-bar]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Phú Quốc lớn nhất là Phu Quoc Mega Countdown 2027 tại Thị trấn Hoàng Hôn (Sunset Town). Khán đài mở từ 22:00 ngày 31/12/2026, pháo hoa bắn lúc 0 giờ và kéo dài khoảng 15 phút, vé online từ 970.000 đồng. Muốn dự tiệc ở bar, [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) và AURA Beach Club (Mövenpick) có chương trình đêm này.
+**Trả lời nhanh:** Countdown 2027 Phú Quốc lớn nhất là Phu Quoc Mega Countdown 2027 tại Thị trấn Hoàng Hôn (Sunset Town). Khán đài mở từ 22:00 ngày 31/12/2026, pháo hoa bắn lúc 0 giờ và kéo dài khoảng 15 phút, vé online từ 970.000 đồng. Muốn dự tiệc ở bar, [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) và AURA Beach Club (Mövenpick) có chương trình đêm này. Giữ bàn bar trên đảo, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Phần chọn quán ở dưới dùng giờ mở cửa và mức chi ngày thường, lấy từ trang quán trên TopChill; lịch đêm 31/12 bạn nên gọi hỏi trước. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -50,7 +50,7 @@ Phú Quốc chia thành vài khu rõ rệt: Bãi Trường phía Tây, thị tr�
 
 ### Rooftop ngắm hoàng hôn
 
-- [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/), Bãi Trường: bar trên mái InterContinental Phu Quoc Long Beach Resort, tầm nhìn ra biển và hoàng hôn, có nhạc sống theo mô tả của quán. Mở 17:00 đến 23:00, mức chi 450.000đ đến 1.050.000đ mỗi người.
+- [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/), Bãi Trường: bar trên mái InterContinental Phu Quoc Long Beach Resort, tầm nhìn ra biển và hoàng hôn, có DJ chơi trực tiếp theo trang của quán. Mở 17:00 đến 23:00, mức chi 450.000đ đến 1.050.000đ mỗi người.
 - [Chuồn Chuồn Bistro & Skybar](/bar/chuon-chuon-bistro-va-skybar/), đồi Sao Mai, Dương Đông: nhìn xuống thị trấn Dương Đông và bờ biển. Mở 07:30 đến 22:30, mức chi 450.000đ đến 1.150.000đ mỗi người.
 - [Times Corner Sky Bar](/bar/times-corner-sky-bar/), Sunset Town, An Thới: quán ở trên cao, trang quán mô tả có thể ngắm hoàng hôn và pháo hoa của thị trấn vào buổi tối. Mức chi 500.000đ đến 800.000đ mỗi người; giờ mở cửa gọi tổng đài 0838 000 222 để xác nhận.
 
@@ -87,6 +87,8 @@ Xem thêm [pub Phú Quốc](/pub-phu-quoc/). TopChill hiện chưa có trang clu
 - **Gia đình có người lớn đi cùng:** Happy Bear có khu vui chơi trẻ em. Trẻ em không uống rượu bia; nội dung quầy bar chỉ dành cho người từ 18 tuổi trở lên.
 
 Xem thêm [bar Phú Quốc](/bar-phu-quoc/). Nếu còn cân nhắc điểm đến, bạn có thể đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) và [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/).
+
+Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
 
 ## Đặt bàn đêm 31/12
 

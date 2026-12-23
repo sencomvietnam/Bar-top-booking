@@ -11,7 +11,7 @@ city: sg
 bars: [social-club-rooftop-bar, chill-skybar, saigon-saigon-rooftop-bar, the-view-rooftop-bar, eon-heli-bar, cine-saigon, canalis-club, d-rave-club-sgn]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Sài Gòn diễn ra ở phố đi bộ Nguyễn Huệ từ 28 đến 31/12/2026; pháo hoa dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027, điểm tầm cao gần trung tâm nhất là đầu hầm sông Sài Gòn (phường An Khánh). Muốn ngồi quán, [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) (tầng 24, Hôtel des Arts Saigon) đã công bố Countdown Party từ 21:00, vé 3.500.000 đồng nett/người, gồm 2 đồ uống.
+**Trả lời nhanh:** Countdown 2027 Sài Gòn diễn ra ở phố đi bộ Nguyễn Huệ từ 28 đến 31/12/2026; pháo hoa dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027, điểm tầm cao gần trung tâm nhất là đầu hầm sông Sài Gòn (phường An Khánh). Muốn ngồi quán, [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) (tầng 24, Hôtel des Arts Saigon) đã công bố Countdown Party từ 21:00, vé 3.500.000 đồng nett/người, gồm 2 đồ uống. Đặt bàn quán khác thì gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 ![Không gian Social Club Rooftop Bar, rooftop bar ở Quận 3, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 
@@ -83,6 +83,8 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 4. Ngay khi được xác nhận, bạn hãy hỏi chi phí, thời gian giữ bàn và điều kiện đổi hoặc huỷ.
 
 Đi Hà Nội dịp này, xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/); đi biển gần Sài Gòn, xem [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/). Đi chơi đêm 24/12 thì xem bài [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Về trang phục, bạn có thể xem bài [dress code đi bar, club](/blog/dress-code-di-bar/).
+
+Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
 
 - Nhóm nên chọn một người làm đầu mối liên hệ với quán, và hẹn trước một điểm gặp phòng khi lạc nhau ở khu đông.
 - Bạn nên đặt xe hoặc thống nhất cách về trước khi uống. Các nguồn chúng tôi đã đọc chưa nêu phương án phân luồng giao thông cụ thể, nên bạn hãy theo dõi thông báo chính thức.

@@ -11,7 +11,7 @@ city: nt
 bars: [skylight-nha-trang, altitude-rooftop-bar, lunar-rooftop-bar-va-grill, paradise-club, hk-club-nha-trang, dom, cartier-lounge, wolpertinger-cocktail-vault, sailing-club-nha-trang, z-beach, louisiane-brewhouse]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Nha Trang diễn ra ở Quảng trường 2 Tháng 4 (phường Nha Trang), pháo hoa bắn từ 23:59 ngày 31/12/2026, kéo dài 12 đến 15 phút. Muốn đếm ngược trên cao, [Skylight Nha Trang](/bar/skylight-nha-trang/) ở tầng 43 đã công bố tiệc từ 17:00 đến 01:00; giá vé chưa thấy công bố tính đến ngày 23/12/2026.
+**Trả lời nhanh:** Countdown 2027 Nha Trang diễn ra ở Quảng trường 2 Tháng 4 (phường Nha Trang), pháo hoa bắn từ 23:59 ngày 31/12/2026, kéo dài 12 đến 15 phút. Muốn đếm ngược trên cao, [Skylight Nha Trang](/bar/skylight-nha-trang/) ở tầng 43 đã công bố tiệc từ 17:00 đến 01:00; giá vé chưa thấy công bố tính đến ngày 23/12/2026. Giữ bàn đêm này, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Ngoài Skylight, bạn có thể chọn rooftop, club, beach club hay cocktail bar ở dưới. Giờ mở cửa và mức chi là của ngày thường, lấy từ trang quán trên TopChill; lịch đêm 31/12 bạn cần gọi hỏi. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -81,6 +81,8 @@ Xem thêm [beach club Nha Trang](/beach-club-nha-trang/) và [pub Nha Trang](/pu
 
 Xem thêm [bar Nha Trang](/bar-nha-trang/). Dịp này bạn cũng có thể đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) và [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/).
 
+Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
+
 ## Đặt bàn đêm 31/12
 
 TopChill không biết quán nào còn bàn, nên không hứa chỗ trước khi quán xác nhận.
@@ -104,7 +106,7 @@ Có. Theo UBND tỉnh Khánh Hòa ngày 17/12/2026, pháo hoa bắn từ 23:59 t
 
 ### Quán nào ở Nha Trang mở qua nửa đêm?
 
-Theo trang quán, ngày thường Paradise Club và DOM mở đến 02:00, HK Club đến 02:00, Sailing Club đến 02:00, Skylight đến 01:00. Đêm 31/12, Skylight công bố mở 17:00 đến 01:00; các quán khác bạn hãy gọi hỏi.
+Theo trang quán, ngày thường Paradise Club, DOM, HK Club và Sailing Club mở đến 02:00, còn Rooftop Beach Club của Skylight mở đến 00:45. Đêm 31/12, Skylight công bố mở 17:00 đến 01:00; các quán khác bạn hãy gọi hỏi.
 
 ### Skylight Nha Trang có nhận khách dưới 18 tuổi không?
 

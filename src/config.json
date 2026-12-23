@@ -29,7 +29,7 @@
   "ga4Id": "G-7XB5ELC2YX",
   "blogFreeze": {
     "after": "2026-12-06",
-    "allow": ["pub-nha-trang", "beach-bar-da-nang", "club-hue", "beach-club-phu-quoc", "cocktail-bar-vung-tau", "club-da-nang", "club-hai-phong", "club-da-lat", "bar-noel-sai-gon-ha-noi", "countdown-ha-noi", "countdown-sai-gon", "lounge-ha-noi", "lounge-da-nang", "club-vung-tau", "countdown-da-nang", "countdown-nha-trang", "countdown-phu-quoc", "countdown-vung-tau", "cocktail-bar", "lounge-vung-tau", "dat-ban-tat-nien", "dat-ban-valentine","bar-view-bien-nha-trang", "rooftop-bar-sai-gon-view-dep", "pub-hue", "bar-quan-3", "pub-ha-long"]
+    "allow": ["pub-nha-trang", "beach-bar-da-nang", "club-hue", "beach-club-phu-quoc", "cocktail-bar-vung-tau", "club-da-nang", "club-hai-phong", "club-da-lat", "bar-noel-sai-gon-ha-noi", "countdown-ha-noi", "countdown-sai-gon", "lounge-ha-noi", "lounge-da-nang", "club-vung-tau", "countdown-da-nang", "countdown-nha-trang", "countdown-phu-quoc", "countdown-vung-tau", "cocktail-bar", "lounge-vung-tau", "dat-ban-tat-nien", "dat-ban-valentine","bar-view-bien-nha-trang", "rooftop-bar-sai-gon-view-dep", "pub-hue", "bar-quan-3", "pub-ha-long", "dem-31-12-cho-cap-doi", "dat-ban-nhom-dong-dem-31-12", "di-bar-dem-31-12-het-bao-nhieu-tien"]
   },
   "promo": {
     "max": 15,

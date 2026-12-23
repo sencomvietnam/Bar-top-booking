@@ -63,7 +63,7 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 
 ### INK 360 Rooftop Bar
 
-[INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) nằm trên tầng 19 của InterContinental Phu Quoc Long Beach Resort, nhìn toàn cảnh biển Bãi Trường và hoàng hôn. Nội thất theo chủ đề thần thoại biển cả. Thực đơn có cocktail đa dạng, danh sách Champagne cùng rượu ngâm tự làm, kèm nhạc sống.
+[INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) nằm trên tầng 19 của InterContinental Phu Quoc Long Beach Resort, nhìn toàn cảnh biển Bãi Trường và hoàng hôn. Nội thất theo chủ đề thần thoại biển cả. Thực đơn có cocktail đa dạng, danh sách Champagne cùng rượu ngâm tự làm, có DJ chơi trực tiếp.
 
 - Giờ mở cửa: 17:00 – 00:00
 - Phù hợp: hẹn hò, gặp gỡ bạn bè
@@ -169,7 +169,7 @@ Mức chi tham khảo khoảng 300.000đ–550.000đ mỗi người trở lên c
 
 ### Phú Quốc có bar nhạc sống không?
 
-Có. Luna Bar, The Cheeky Traveller, Happy Bear Beer Bar và INK 360 đều có nhạc sống theo thông tin tổng hợp. Lịch biểu diễn có thể đổi, bạn nên gọi tổng đài để xác nhận.
+Có. Luna Bar, The Cheeky Traveller và Happy Bear Beer Bar có nhạc sống theo thông tin tổng hợp; INK 360 có DJ chơi trực tiếp. Lịch biểu diễn có thể đổi, bạn nên gọi tổng đài để xác nhận.
 
 ### Đặt bàn bar Phú Quốc qua TopChill có cần cọc không?
 

@@ -11,7 +11,7 @@ city: vt
 bars: [on-the-top-bar-ibis-styles, breeze-rooftop-bar, finno-messymood, oasky-restaurant-va-lounge, black-pearl-bar, tgt-disco-club, gazebo-beach-front-lounge-va-cafe, deja-vu-cocktail-bar, habana-colorful-beach-bar]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Vũng Tàu diễn ra tại Quảng trường Tháp Tam Thắng, từ 20:00 ngày 31/12/2026 đến 01:00 ngày 01/01/2027, pháo hoa dự kiến bắn lúc 0 giờ. Đây là đêm mở màn lễ hội "Khơi sóng bình minh" (tên tiếng Anh Waverous 2027), kéo dài đến 03/01/2027. Giờ lấy từ kế hoạch của UBND TP.HCM do báo chí dẫn lại, có thể điều chỉnh sát ngày.
+**Trả lời nhanh:** Countdown 2027 Vũng Tàu diễn ra tại Quảng trường Tháp Tam Thắng, từ 20:00 ngày 31/12/2026 đến 01:00 ngày 01/01/2027, pháo hoa dự kiến bắn lúc 0 giờ. Đây là đêm mở màn lễ hội "Khơi sóng bình minh" (tên tiếng Anh Waverous 2027), kéo dài đến 03/01/2027. Giờ lấy từ kế hoạch của UBND TP.HCM do báo chí dẫn lại, có thể điều chỉnh sát ngày. Muốn ngồi bar thay vì đứng ở quảng trường, bạn chọn quán ở dưới rồi gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Đến ngày 23/12/2026, chúng tôi chưa tìm thấy bar, club hay rooftop nào ở Vũng Tàu công bố chương trình riêng cho đêm 31/12.
 
@@ -71,6 +71,8 @@ Xem thêm [lounge Vũng Tàu](/lounge-vung-tau/), [cocktail bar Vũng Tàu](/coc
 - **Khách từ TP.HCM đi về trong đêm:** chọn sẵn chỗ nghỉ hoặc cách về, vì chương trình kết thúc sau 01:00.
 
 Xem thêm [bar Vũng Tàu](/bar-vung-tau/). Sau Vũng Tàu, bạn có thể đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) hoặc [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/).
+
+Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
 
 ## Đặt bàn đêm 31/12
 

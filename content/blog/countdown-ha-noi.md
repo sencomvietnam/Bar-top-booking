@@ -11,7 +11,7 @@ city: hn
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, top-of-hanoi, lighthouse-sky-bar, moonlight-sky-bar, aplus-hanoi, 1900-le-theatre, cosmos-club, track-42]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn ngồi quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Kiểm lại ngày 23/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết.
+**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn ngồi quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Kiểm lại ngày 23/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết. Để giữ bàn đêm 31/12, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Ba quán này nằm quanh khu Hoàn Kiếm. Giờ và giá chỉ được nêu khi có trang chính thức của khách sạn hoặc quán, kèm link nguồn ngay dưới bảng. Phần chọn quán theo nhu cầu ở dưới dùng dữ liệu tham khảo của TopChill. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -73,7 +73,7 @@ Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mứ
 
 ![Không gian Moonlight Sky Bar, rooftop bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
-**Lưu ý giờ đóng cửa:** giờ ngày thường của Top of Hanoi và Lighthouse Sky Bar đóng lúc 00:00. Theo website của quán (xem ngày 23/12/2026), Cloud Sky Bar ngày thường mở 16:00–22:00, nhận món cuối lúc 21:30, nên đêm 31/12 chương trình chạy đến 01:30 là khác ngày thường. Với quán đóng 00:00, bạn cần hỏi có mở muộn hơn qua giờ chuyển năm không. Giờ mở cửa của Moonlight Sky Bar chưa xác nhận trên TopChill, bạn gọi tổng đài hỏi trước.
+**Lưu ý giờ đóng cửa:** giờ ngày thường của Top of Hanoi và Lighthouse Sky Bar đóng lúc 00:00. Theo website của quán (xem ngày 23/12/2026), Cloud Sky Bar ngày thường mở 16:00–24:00, nhận món cuối lúc 21:30 và đồ uống cuối lúc 23:30, nên đêm 31/12 chương trình chạy đến 01:30 là muộn hơn ngày thường. Với quán đóng 00:00, bạn cần hỏi có mở muộn hơn qua giờ chuyển năm không. Giờ mở cửa của Moonlight Sky Bar chưa xác nhận trên TopChill, bạn gọi tổng đài hỏi trước.
 
 ### Club có DJ
 
@@ -91,6 +91,8 @@ Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/).
 - **Công ty, họp lớp:** cả nhóm nên chọn một người làm đầu mối, và người đó nên hỏi phí phục vụ, điều kiện đổi hoặc huỷ.
 
 Đi Sài Gòn dịp này, xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/). Đi chơi sớm hơn, đêm 24/12, có bài [bar Noel Hà Nội, Sài Gòn, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Bạn có thể xem thêm [bar Hà Nội](/bar-ha-noi/), [bar Hoàn Kiếm](/bar-hoan-kiem/) và [dress code đi bar, club](/blog/dress-code-di-bar/).
+
+Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
 
 ## Đặt bàn đêm 31/12 và về nhà an toàn
 

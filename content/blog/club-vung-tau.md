@@ -11,7 +11,7 @@ city: vt
 bars: [tgt-disco-club, black-pearl-bar, lox-vung-tau, habana-colorful-beach-bar, u-s-bar-the-art-of-mixology, anora-cocktail-bar, unic-lounge, venus-lounge]
 author: "Ban biên tập TopChill"
 ---
-Đi club ở Vũng Tàu, bạn nên chọn theo kiểu nhạc trước: nhạc sàn thì có TGT Disco Club, nhạc sống và ban nhạc rock thì có Black Pearl Bar, còn muốn quẩy ngoài trời thì có Habana Colorful Beach Bar ở Bãi Sau. Mức chi tham khảo ở các quán trong bài từ khoảng 300.000đ đến 1.400.000đ mỗi người. Cần danh sách đầy đủ để đặt bàn thì xem trang [club Vũng Tàu](/club-vung-tau/); bài này giúp bạn chọn quán.
+Đi club ở Vũng Tàu, bạn nên chọn theo kiểu nhạc trước: nhạc sàn thì có TGT Disco Club, nhạc sống và ban nhạc rock thì có Black Pearl Bar, còn muốn quẩy ngoài trời thì có Habana Colorful Beach Bar ở Bãi Sau. Mức chi tham khảo ở các quán trong bài từ khoảng 100.000đ đến 1.400.000đ mỗi người. Cần danh sách đầy đủ để đặt bàn thì xem trang [club Vũng Tàu](/club-vung-tau/); bài này giúp bạn chọn quán.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/): lịch ở Quảng trường Tháp Tam Thắng và cách chọn chỗ ngồi sau pháo hoa.
 

@@ -5938,7 +5938,7 @@
       "area": "Hoàn Kiếm",
       "addr": "Tầng 9, JM Marvel Hotel, 16 Hàng Da, Hoàn Kiếm",
       "type": "Rooftop",
-      "hours": "16:00 – 22:00",
+      "hours": "16:00 – 24:00",
       "hoursKnown": true,
       "price": [
         400,
@@ -5947,7 +5947,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "Casual / smart casual",
-      "desc": "Cloud Sky Bar là quán bar trên tầng 9 của khách sạn JM Marvel Hotel & Spa, số 16 Hàng Da, ngay trong khu phố cổ Hà Nội. Từ sân thượng có thể nhìn thẳng xuống phố Hàng Da và ngắm đường chân trời phố cổ, đẹp nhất là khi hoàng hôn buông xuống. Quán có phong cách thoải mái, phục vụ đồ uống và đồ ăn nhẹ, hợp với du khách lưu trú quanh phố cổ muốn tìm một góc ngồi trên cao.",
+      "desc": "Cloud Sky Bar là quán bar trên tầng 9 của khách sạn JM Marvel Hotel & Spa, số 16 Hàng Da, ngay trong khu phố cổ Hà Nội. Từ sân thượng có thể nhìn bao quát mái nhà và đường chân trời phố cổ, đẹp nhất là khi hoàng hôn buông xuống. Quán có phong cách thoải mái, phục vụ đồ uống và đồ ăn nhẹ, hợp với du khách lưu trú quanh phố cổ muốn tìm một góc ngồi trên cao.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -6010,7 +6010,7 @@
       "guide": {
         "checked": "2026-12-23",
         "notes": [
-          "Cloud Sky Bar mở từ chiều nên hợp ngồi chờ hoàng hôn trên phố cổ, bếp nhận món cuối lúc 21:30. Quán đóng cửa sớm hơn nhiều bar khác, bạn nên đến trước 20:00 nếu muốn ngồi lâu.",
+          "Quán mở từ 16:00 nên hợp ngồi chờ hoàng hôn trên phố cổ. Bếp nhận món cuối lúc 21:30, quầy nhận đồ uống cuối lúc 23:30; muốn ăn tối thì bạn nên đến trước 21:00.",
           "Thực đơn có món Việt để ăn tối. Đêm 31/12/2026 quán có tiệc đếm ngược riêng."
         ],
         "link": [
@@ -11070,7 +11070,7 @@
       "priceKnown": true,
       "music": "DJ chơi trực tiếp",
       "dress": "",
-      "desc": "INK 360 Rooftop Bar nằm trên tầng 19 của InterContinental Phu Quoc Long Beach Resort, với tầm nhìn toàn cảnh biển Bãi Trường và hoàng hôn. Nội thất do nhà thiết kế Ashley Sutton thực hiện theo chủ đề thần thoại biển cả. Thực đơn có cocktail đa dạng, danh sách Champagne cùng rượu ngâm tự làm, kèm nhạc sống, phù hợp cho buổi tối hẹn hò hoặc gặp gỡ bạn bè.",
+      "desc": "INK 360 Rooftop Bar nằm trên tầng 19 của InterContinental Phu Quoc Long Beach Resort, với tầm nhìn toàn cảnh biển Bãi Trường và hoàng hôn. Nội thất do nhà thiết kế Ashley Sutton thực hiện theo chủ đề thần thoại biển cả. Thực đơn có cocktail đa dạng, danh sách Champagne cùng rượu ngâm tự làm, có DJ chơi trực tiếp, phù hợp cho buổi tối hẹn hò hoặc gặp gỡ bạn bè.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -15357,15 +15357,16 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "Vietcetera (2022) ghi 18:00–00:00, nguồn đã cũ nên cần gọi xác nhận",
+        "hoursNote": "Vietcetera (2022) và Wanderlog đều ghi 18:00–00:00, TopChill chưa xác nhận được với quán",
         "notes": [
-          "Dram nằm phía trên nhà hàng Stoker, vào qua một cánh cửa kín cạnh nhà hàng. Tên quán lấy từ từ chỉ một ly whisky; Old Fashioned và Whisky Sour là hai món được nhắc nhiều.",
+          "Dram nằm phía trên nhà hàng Stoker, vào qua một cánh cửa kín cạnh nhà hàng. Tên quán lấy từ từ chỉ một ly whisky; thực đơn nghiêng về cocktail cổ điển.",
           "Khách trên Wanderlog hay khen khoai tây chiên nấm truffle. Có khách lưu ý giá trên thực đơn chưa gồm thuế và phí phục vụ, bạn nên hỏi tổng trước khi gọi món."
         ],
         "price": "Khoảng 300.000đ–1.200.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
         "src": [
           {
-            "n": "Vietcetera"
+            "n": "Vietcetera",
+            "u": "https://vietcetera.com/vn/vietnam-bar-week-2022-chu-du-cac-nuoc-cung-4-quan-bar-tai-sai-gon"
           },
           {
             "n": "Wanderlog",
@@ -15935,12 +15936,12 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "một bài tổng hợp của Mytour ghi 18:00–01:30, TopChill chưa xác nhận được với quán",
+        "hoursNote": "Mytour ghi 18:00–01:30, mia.vn và vietmaptravel.vn ghi 18:30–02:00; TopChill chưa xác nhận được với quán",
         "notes": [
-          "No 21 vừa là quán ăn nhẹ vừa là bar, tiện nếu bạn chưa ăn tối. Quán khá nhỏ, có hôm ban nhạc chơi ngay trong phòng; một bài du lịch ghi nhạc sống tối thứ Bảy từ 21:30 đến 23:30.",
+          "No 21 vừa là quán ăn nhẹ vừa là bar, tiện nếu bạn chưa ăn tối. Quán khá nhỏ, có hôm ban nhạc chơi ngay trong phòng; vungtau.travel ghi nhạc sống tối thứ Bảy từ 21:30 đến 23:30.",
           "Vài món nước đặt tên theo vị Việt như \"Canh chua\" và \"Quất\". Quán cũng có rượu vang và bia."
         ],
-        "price": "Một bài du lịch ghi mức chi khoảng 100.000đ–500.000đ mỗi người. Đây không phải bảng giá của quán.",
+        "price": "Vietmap Travel ghi mức chi khoảng 100.000đ–500.000đ mỗi người. Đây không phải bảng giá của quán.",
         "src": [
           {
             "n": "Mytour",
@@ -15951,10 +15952,12 @@
             "u": "https://mia.vn/cam-nang-du-lich/top-bar-vung-tau-de-chill-va-vui-choi-21526"
           },
           {
-            "n": "vungtau.travel"
+            "n": "vungtau.travel",
+            "u": "https://vungtau.travel/dich-vu/bar"
           },
           {
-            "n": "vietmaptravel.vn"
+            "n": "vietmaptravel.vn",
+            "u": "https://vietmaptravel.vn/quan-bar-vung-tau.html"
           }
         ]
       }
@@ -16124,12 +16127,12 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "chưa có giờ do quán công bố mà TopChill đọc được, nên gọi hỏi trước khi đi",
+        "hoursNote": "mia.vn và vietmaptravel.vn ghi 18:30–01:30, TopChill chưa xác nhận được với quán",
         "notes": [
           "Anora là hidden bar nhỏ, ánh sáng tối, có quầy dài và ghế cao, vừa cho hai người hoặc nhóm bốn, năm bạn. Ngày thường khá yên để trò chuyện; tối thứ Sáu đến Chủ nhật có DJ nên nhạc lớn hơn.",
           "Ngoài món trong thực đơn, có khách kể bartender nhận pha theo khẩu vị. Bạn nói trước vị mình thích (chua, ngọt, đậm rượu) để dễ chọn."
         ],
-        "price": "Hai bài du lịch ghi mức chi khoảng 100.000đ–200.000đ và 200.000đ–300.000đ mỗi người. Đây không phải bảng giá của quán.",
+        "price": "Vietmap Travel ghi khoảng 100.000đ–200.000đ, vungtau.travel ghi 200.000đ–300.000đ mỗi người. Đây không phải bảng giá của quán.",
         "faq": [
           {
             "q": "Thực đơn của Anora Cocktail Bar có gì?",
@@ -16142,13 +16145,16 @@
             "u": "https://mia.vn/cam-nang-du-lich/top-bar-vung-tau-de-chill-va-vui-choi-21526"
           },
           {
-            "n": "vungtau.travel"
+            "n": "vungtau.travel",
+            "u": "https://vungtau.travel/dich-vu/bar"
           },
           {
-            "n": "vietmaptravel.vn"
+            "n": "vietmaptravel.vn",
+            "u": "https://vietmaptravel.vn/quan-bar-vung-tau.html"
           },
           {
-            "n": "nightaround.com"
+            "n": "nightaround.com",
+            "u": "https://nightaround.com/vung-tau-nightlife/"
           }
         ]
       }
