@@ -25,7 +25,7 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 
 ### Zenith Bar
 
-[Zenith Bar](/bar/zenith-bar/) là sky bar trên tầng trên cùng của khách sạn Meliá Vinpearl Hue, 50A Hùng Vương, nhìn toàn cảnh thành phố và sông Hương. Không gian ngoài trời, có cocktail và nhạc DJ vào buổi tối, là chỗ đẹp để ngắm hoàng hôn trên cố đô.
+[Zenith Bar](/bar/zenith-bar/) là sky bar trên tầng trên cùng của khách sạn Meliá Vinpearl Hue, 50A Hùng Vương, nhìn toàn cảnh thành phố và sông Hương. Quán có cocktail và mocktail, là chỗ đẹp để ngắm hoàng hôn trên cố đô.
 
 ![Không gian Zenith Bar, rooftop bar ở Thuận Hóa, Huế](/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-02-topchill.webp)
 
