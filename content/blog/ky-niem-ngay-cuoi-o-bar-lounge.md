@@ -72,8 +72,6 @@ Cách làm yên tâm hơn:
 
 Hỏi sớm thì lỡ quán không nhận, hai người vẫn còn thời gian đổi kế hoạch, thay vì phát hiện lúc đến nơi.
 
-![Fetti Social Club, lounge ở Sài Gòn: sofa thấp, ánh sáng tối](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
-
 ## Mẫu tin nhắn đặt bàn nêu rõ dịp kỷ niệm
 
 Chỉ cần vài dòng. Nhắn hoặc gọi sớm, ghi lại tên người xác nhận:

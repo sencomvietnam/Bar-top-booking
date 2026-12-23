@@ -46,7 +46,7 @@ Xem đủ danh sách tại [cocktail bar Hải Phòng](/cocktail-bar-hai-phong/)
 
 Hợp ăn tối rồi ngồi luôn đến khuya.
 
-![Không gian EYWA Cocktail & Eatery ở Vinhomes Marina, Lê Chân, Hải Phòng](/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-01-topchill.webp)
+![Quầy bar EYWA Cocktail & Eatery dưới giàn cây xanh, Lê Chân, Hải Phòng](/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-02-topchill.webp)
 
 ## Insider Cocktail Bar – nhỏ, riêng tư, pha theo khẩu vị
 

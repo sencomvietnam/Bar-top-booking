@@ -50,7 +50,7 @@ Khi quán đã nhận chai ngoài, hãy hỏi cách tính. Các cách thường 
 
 Các con số trên chỉ là số tròn để dễ nhìn. Điều đáng nhớ là hóa đơn cuối có thể gồm vài dòng, nên hãy hỏi quán "tổng phụ thêm cho chai này khoảng bao nhiêu" thay vì chỉ nghe một con số.
 
-![Fetti Social Club, lounge ở Sài Gòn: sofa và bàn có xô đá đặt sẵn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
+![2 Lam Son, lounge ở Sài Gòn: quầy bar dưới chùm đèn cầu thuỷ tinh](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-02-topchill.webp)
 
 ## Phí mở rượu khác phí phục vụ ở chỗ nào?
 

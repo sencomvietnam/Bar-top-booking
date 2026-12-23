@@ -55,8 +55,8 @@ Cả hai quán ở đây có giờ ngày thường 18:00 – 02:00, hợp nhóm 
 
 Nhận định của chúng tôi (không phải thông báo của quán): vì hai quán Hồng Bàng mở từ 20:30, nếu bạn muốn đón giao thừa tại đó thì nên hỏi sớm xem đêm 31/12 quán mở giờ nào, vì giờ ngày thường không bảo đảm cho đêm lễ.
 
-![Không gian Fleur d'Or Maison Bar, quán kiểu club ở Hồng Bàng, Hải Phòng - TopChill](/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-01-topchill.webp)
-*Fleur d'Or Maison Bar (ảnh TopChill).*
+![Quầy bar EYWA Cocktail & Eatery dưới giàn cây xanh, Hải Phòng - TopChill](/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-02-topchill.webp)
+*Quầy bar EYWA Cocktail & Eatery.*
 
 Các quán khác của thành phố, gồm cả Cát Bà, nằm ở [trang bar Hải Phòng](/bar-hai-phong/). Nhiều quán trong số đó chưa có giờ mở đã kiểm chứng, nên bài này không đưa vào.
 

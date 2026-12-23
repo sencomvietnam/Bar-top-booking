@@ -57,8 +57,6 @@ Với quán, hỏi ba con số trước: mức chi tối thiểu của bàn, gi�
 
 Muốn trang trí bàn, làm bảng tên hay mang bánh thì hỏi quán trước; bài [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/) có sẵn danh sách câu hỏi cho phần này.
 
-![Fetti Social Club, lounge ở Sài Gòn: khu sofa ánh tím đỏ, bàn có xô đá](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
-
 ## Mẫu tin nhắn đặt bàn cho người tổ chức
 
 Người đứng ra tổ chức nên là người duy nhất nhắn quán, để thông tin không bị loãng. Một tin ngắn là đủ:
