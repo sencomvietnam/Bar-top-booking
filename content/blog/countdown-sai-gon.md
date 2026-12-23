@@ -84,7 +84,7 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 
 Đi Hà Nội dịp này, xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/); đi biển gần Sài Gòn, xem [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/). Đi chơi đêm 24/12 thì xem bài [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Về trang phục, bạn có thể xem bài [dress code đi bar, club](/blog/dress-code-di-bar/).
 
-Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
+Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/), [rooftop xem pháo hoa Sài Gòn](/blog/rooftop-xem-phao-hoa-sai-gon-2027/).
 
 - Nhóm nên chọn một người làm đầu mối liên hệ với quán, và hẹn trước một điểm gặp phòng khi lạc nhau ở khu đông.
 - Bạn nên đặt xe hoặc thống nhất cách về trước khi uống. Metro số 1 ngày 31/12 chạy từ 5 giờ đến 23 giờ theo [biểu đồ đã duyệt](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html), tức nghỉ trước giờ pháo hoa. Phương án cấm đường năm nay chưa thấy công bố.

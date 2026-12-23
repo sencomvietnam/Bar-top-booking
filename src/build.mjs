@@ -565,10 +565,10 @@ const PILLAR = {
 };
 const postBySlug = slug => POSTS.find(p => p.slug === slug);
 /* Bài đang lên web và đang index: có trong POSTS (không nháp, không hẹn ngày, không bị tạm dừng) và không có trong src/seo/noindex-s3.txt. */
-/* Mùa Countdown 2027: link về bài countdown cùng thành phố ở bài viết, trang quán, trang chủ. Tự tắt từ 02/01/2027. */
-const COUNTDOWN_ON = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10) <= '2027-01-01';
-const countdownOf = c => { const p = COUNTDOWN_ON && c ? postBySlug('countdown-' + slugify(c.name)) : null; return postIndexed(p) ? p : null; };
 const postIndexed = p => !!p && POSTS.includes(p) && !NOINDEX_FOLLOW.has(p.path);
+/* Mùa Countdown 2027: link về bài countdown cùng thành phố ở bài viết, trang quán, trang chủ. Tự tắt từ 02/01/2027. */
+const COUNTDOWN_ON = TODAY_VN <= '2027-01-01';
+const countdownOf = c => { const p = COUNTDOWN_ON && c ? postBySlug('countdown-' + slugify(c.name)) : null; return postIndexed(p) ? p : null; };
 /* Ngày trong JSON-LD bài viết: ISO 8601 có múi giờ Việt Nam. Frontmatter chỉ có ngày thì lấy giờ cố định 08:00; ngày giữ nguyên. */
 const ldDate = d => { const m = String(d).match(/^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2})(:\d{2})?)?$/); return m ? `${m[1]}T${m[2] || '08:00'}${m[3] || ':00'}+07:00` : d; };
 
@@ -1628,11 +1628,14 @@ const postCrops = p => {
 function postPage(p, idx) {
   const crumbs = [['Trang chủ', ''], ['Cẩm nang', 'blog/'], [p.title, p.path]];
   const barsIn = p.bars.map(s => BARS.find(b => b.slug === s)).filter(Boolean);
-  const related = POSTS.filter(x => x !== p).sort((a, b) => (b.tags.filter(t => p.tags.includes(t)).length - a.tags.filter(t => p.tags.includes(t)).length)).slice(0, 3);
+  // Bài gắn một thành phố (trừ karaoke) mà thân bài chưa dẫn về bài countdown của thành phố đó: thêm một hộp riêng, đứng trước mục Hỏi đáp.
+  const cdCity = p.city && !/^karaoke-/.test(p.slug) ? cityOf(p.city) : null, cd0 = countdownOf(cdCity);
+  const cdPost = cd0 && cd0 !== p && !p.html.includes('/blog/' + cd0.slug) ? cd0 : null;
+  const cdBox = cdPost ? `<aside class="cdbox" style="margin:24px 0;padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line2)"><b>Đi chơi đêm 31/12 ở ${esc(cdCity.name)}?</b> Xem <a href="${href(cdPost.path)}">${esc(cdPost.title)}</a>.</aside>` : '';
+  const faqAt = cdBox ? p.html.search(/<h2[^>]*>\s*Câu hỏi thường gặp/) : -1;
+  const postHtml = faqAt >= 0 ? p.html.slice(0, faqAt) + cdBox + p.html.slice(faqAt) : p.html + cdBox;
+  const related = POSTS.filter(x => x !== p && x !== cdPost).sort((a, b) => (b.tags.filter(t => p.tags.includes(t)).length - a.tags.filter(t => p.tags.includes(t)).length)).slice(0, 3);
   const shareUrl = encodeURIComponent(url(p.path));
-  // Bài gắn một thành phố mà thân bài chưa dẫn về bài countdown của thành phố đó.
-  const cdCity = p.city ? cityOf(p.city) : null, cd0 = countdownOf(cdCity);
-  const cdPost = cd0 && cd0 !== p && !p.html.includes('/' + cd0.path) ? cd0 : null;
   const body = `
 <article>
 <div class="wrap">${crumbsHtml(crumbs)}
@@ -1644,8 +1647,7 @@ function postPage(p, idx) {
   </header>
   <div class="cover">${img([p.cover, POOL.cocktail[0]], 1400, p.coverAlt, { eager: true, ratio: [16, 8], set: 'hero' })}</div>
   <div class="post-grid">
-    <div class="prose">${p.html}${cdPost ? `
-      <p><b>Đi chơi đêm 31/12 ở ${esc(cdCity.name)}?</b> Xem <a href="${href(cdPost.path)}">${esc(cdPost.title)}</a>.</p>` : ''}
+    <div class="prose">${postHtml}
       <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, đặt bàn không cần cọc, hạng thành viên giảm đến 10% bill.</p><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></aside>
       ${p.tags.length ? `<div class="tags">${p.tags.map(t => `<a href="${href('blog/')}#${slugify(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
       <div class="share">Chia sẻ:
@@ -1765,7 +1767,7 @@ function aboutPage() {
   write('gioi-thieu/index.html', page({ title: 'Giới thiệu TopChill – nền tảng đặt bàn bar, club không cần cọc', desc: `TopChill giúp bạn tìm và đặt bàn ${BARS.length} bar, club, lounge tại ${nCity} thành phố. Miễn phí, không cần cọc, tổng đài ${CFG.hotline} hỗ trợ 24/7.`, pathRel: 'gioi-thieu/', ...withPageImg('gioi-thieu/', 'Giới thiệu TopChill', ld, { into: ld[0], fallback: '/logo-topchill.jpg' }) }, body));
 }
 
-/* ---------- 9. Huy hiệu đối tác (backlink) ---------- */
+/* ---------- 9. Huy hiệu đối tác ---------- */
 function badgePage() {
   const crumbs = [['Trang chủ', ''], ['Huy hiệu đối tác', 'huy-hieu/']];
   const opts = ranked(BARS).map(b => `<option value="${b.slug}" data-name="${esc(b.name)}" data-city="${esc(cityOf(b.city).name)}">${esc(b.name)} – ${esc(cityOf(b.city).name)}</option>`).join('');
@@ -1774,7 +1776,7 @@ function badgePage() {
   <header class="post-head">
     <span class="eyebrow">Dành cho chủ bar</span>
     <h1>Huy hiệu “Top bar trên TopChill”</h1>
-    <p class="lead">Gắn huy hiệu lên website, fanpage hoặc menu QR của bar để khách biết bar đang có ưu đãi khi đặt qua TopChill. Bar gắn huy hiệu được cộng điểm xếp hạng.</p>
+    <p class="lead">Gắn huy hiệu lên website, fanpage hoặc menu QR của bar để khách biết bar đang có ưu đãi khi đặt qua TopChill. Gắn hay không gắn đều không làm thay đổi điểm và thứ hạng của bar trên TopChill.</p>
   </header>
   <div class="prose">
     <p><img src="${href('assets/badge.svg')}" alt="Huy hiệu Top bar trên TopChill" width="220" height="72" style="position:static"></p>
@@ -1789,11 +1791,11 @@ function badgePage() {
 </div>
 <script>
 (function(){var s=document.getElementById('bsel'),c=document.getElementById('bcode');
-function upd(){var o=s.options[s.selectedIndex];c.value='<a href="${SITE}/bar/'+o.value+'/" title="Đặt bàn '+o.dataset.name+' trên TopChill"><img src="${SITE}/assets/badge.svg" alt="'+o.dataset.name+' – Top bar '+o.dataset.city+' trên TopChill" width="220" height="72"></a>'}
+function upd(){var o=s.options[s.selectedIndex];c.value='<a href="${SITE}/bar/'+o.value+'/" rel="nofollow" title="Đặt bàn '+o.dataset.name+' trên TopChill"><img src="${SITE}/assets/badge.svg" alt="'+o.dataset.name+' – Top bar '+o.dataset.city+' trên TopChill" width="220" height="72"></a>'}
 s.onchange=upd;upd();
 document.getElementById('bcopy').onclick=function(){var m=document.getElementById('bmsg');(navigator.clipboard?navigator.clipboard.writeText(c.value):Promise.reject()).then(function(){m.textContent='Đã sao chép.'}).catch(function(){c.select();m.textContent='Đã chọn mã, nhấn Ctrl+C để sao chép.'})};})();
 </script>`;
-  write('huy-hieu/index.html', page({ title: 'Huy hiệu đối tác Top bar trên TopChill – mã nhúng cho chủ bar', desc: 'Lấy mã nhúng huy hiệu Top bar trên TopChill cho website, fanpage và menu QR của bar. Bar gắn huy hiệu được cộng điểm xếp hạng và tăng lượt đặt bàn.', pathRel: 'huy-hieu/', ...withPageImg('huy-hieu/', 'Huy hiệu đối tác Top bar trên TopChill', [breadcrumbLd(crumbs)]) }, body));
+  write('huy-hieu/index.html', page({ title: 'Huy hiệu đối tác Top bar trên TopChill – mã nhúng cho chủ bar', desc: 'Lấy mã nhúng huy hiệu Top bar trên TopChill cho website, fanpage và menu QR của bar. Huy hiệu không ảnh hưởng đến điểm hay thứ hạng của bar.', pathRel: 'huy-hieu/', ...withPageImg('huy-hieu/', 'Huy hiệu đối tác Top bar trên TopChill', [breadcrumbLd(crumbs)]) }, body));
   write('assets/badge.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="72" viewBox="0 0 220 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset=".6" stop-color="#f0b545"/><stop offset="1" stop-color="#c47d12"/></linearGradient></defs><rect width="220" height="72" rx="14" fill="#0a0912"/><rect x="1" y="1" width="218" height="70" rx="13" fill="none" stroke="url(#g)" stroke-width="2"/><rect x="12" y="14" width="44" height="44" rx="10" fill="url(#g)"/><text x="34" y="47" text-anchor="middle" font-family="Impact,Arial Narrow,sans-serif" font-size="32" font-weight="700" fill="#1a1206">T</text><text x="68" y="33" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#ffd98a">TOP BAR TRÊN</text><text x="68" y="55" font-family="Impact,Arial Narrow,sans-serif" font-size="22" letter-spacing="1" fill="#ffffff">TOPCHILL.VN</text></svg>`);
 }
 
@@ -1845,7 +1847,8 @@ function homePage() {
   // Bài trụ cột theo thành phố (bảng PILLAR): chỉ bài đang lên web và đang index.
   /* Bài Countdown theo thành phố: thẻ ảnh nhỏ có chú thích, tải sau. Tự ẩn từ 02/01/2027. */
   const countdownLinks = CITIES.map(c => ({ c, p: countdownOf(c) })).filter(x => x.p);
-  const cdFig = x => { const ss = imgSet(x.p.cover, 'list'), th = ss ? ss.srcset.split(', ')[0].split(' ')[0] : UNS(x.p.cover, 400); return `<a href="${href(x.p.path)}" style="text-decoration:none;color:inherit"><figure style="margin:0"><img src="${esc(th)}" alt="${esc(x.p.coverAlt)}" width="400" height="225" loading="lazy" decoding="async" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block"><figcaption style="padding:8px 2px 0;font-weight:700;font-size:14px">Countdown 2027 ${esc(x.c.name)}</figcaption></figure></a>`; };
+  const cdSet = new Set(countdownLinks.map(x => x.p));
+  const cdFig = x => { const ss = imgSet(x.p.cover, 'list'), th = ss ? ss.srcset.split(', ')[0].split(' ')[0] : UNS(x.p.cover, 400), d = imgDim(x.p.cover), h = d ? Math.round(400 * d[1] / d[0]) : 225; return `<a href="${href(x.p.path)}" style="text-decoration:none;color:inherit"><figure style="margin:0"><img src="${esc(th)}"${ss ? ` srcset="${ss.srcset}" sizes="(max-width:720px) 46vw, 275px"` : ''} alt="${esc(x.p.coverAlt)}" width="400" height="${h}" loading="lazy" decoding="async" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block"><figcaption style="padding:8px 2px 0;font-weight:700;font-size:14px">Countdown 2027 ${esc(x.c.name)}</figcaption></figure></a>`; };
   const pillarLinks = Object.entries(PILLAR).map(([id, slug]) => ({ c: cityOf(id), p: postBySlug(slug) })).filter(x => x.c && postIndexed(x.p));
   /* Hỏi đáp trang chủ (21/12/2026): chỉ dùng sự thật đã in trên trang chủ (số quán, số thành phố, khu vực, loại hình, cách đặt bàn,
      tổng đài 24/7). Không có chữ nào về cọc, giảm giá. FAQPage chỉ ở trang chủ: các trang app (APP_ROUTES) chép HTML trang chủ nên bỏ JSON-LD này. */
@@ -1860,11 +1863,11 @@ function homePage() {
   ];
   const seoBlock = (POSTS.length ? `<section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
-    <div class="grid">${POSTS.filter(postIndexed).slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
+    <div class="grid">${POSTS.filter(p => postIndexed(p) && !cdSet.has(p)).slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Cẩm nang bar theo thành phố</h3>
     <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}${countdownLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Countdown 2027: đêm 31/12 đi đâu</h3>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px">${countdownLinks.map(cdFig).join('')}</div>` : ''}
+    <div class="cd-grid">${countdownLinks.map(cdFig).join('')}</div>` : ''}
   </div></section>` : '') + `
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Đặt bàn bar toàn quốc</div><h2>Bar Hà Nội, Sài Gòn và 12 thành phố</h2></div></div>
@@ -1881,7 +1884,7 @@ function homePage() {
   </div></section>`;
   body = body.replace('<!--SEO_HOME-->', seoBlock);
   // CSS khối hỏi đáp (trang chủ không tải site.css): chép đúng các dòng .faq của src/site.css vào thẻ <style> đầu tiên của app.html.
-  body = body.replace('</style>', '.faq{display:flex;flex-direction:column;gap:10px;max-width:860px}.faq details{border-radius:14px;background:var(--surface);border:1px solid var(--line);padding:0 18px}.faq summary{cursor:pointer;padding:15px 0;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}.faq details[open] summary::after{content:"−"}.faq details>div{padding-bottom:16px;color:var(--muted)}</style>');
+  body = body.replace('</style>', '.cd-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}@media(max-width:720px){.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}.faq{display:flex;flex-direction:column;gap:10px;max-width:860px}.faq details{border-radius:14px;background:var(--surface);border:1px solid var(--line);padding:0 18px}.faq summary{cursor:pointer;padding:15px 0;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}.faq details[open] summary::after{content:"−"}.faq details>div{padding-bottom:16px;color:var(--muted)}</style>');
   const i = body.indexOf('</style>') + 8;
   const title = 'TopChill – Đặt bàn bar, club, lounge toàn quốc, không cần cọc';
   const desc = `${BARS.length} bar, club, lounge tại 12 thành phố, ảnh thật, giá tham khảo. Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn 24/7, không cần cọc.`;
