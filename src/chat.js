@@ -224,12 +224,12 @@
     }).join('\n');
   }
   function mail(subject, beacon) {
-    if (!C.w3f) return;
+    if (!C.w3f) return Promise.resolve(0);
     var mine = st.msgs.filter(function (m) { return m.t === 'me'; });
     var body = JSON.stringify({ access_key: C.w3f, subject: subject, from_name: 'TopChill chat web', botcheck: false,
       'Khách đã nhắn': mine.map(function (m) { return m.x; }).join(' | '), 'Toàn bộ cuộc chat': transcript(), 'Trang': location.href, 'Lúc': new Date().toLocaleString('vi-VN') });
     st.sent = mine.length; save();
-    try { fetch('https://api.web3forms.com/submit', { method: 'POST', keepalive: !!beacon, headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: body }).catch(function () {}); } catch (e) {}
+    try { return fetch('https://api.web3forms.com/submit', { method: 'POST', keepalive: !!beacon, headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: body }).then(function (r) { return r.ok ? r.json().then(function (j) { return j.success === false ? 0 : 1; }, function () { return 1; }) : 0; }).catch(function () { return 0; }); } catch (e) { return Promise.resolve(0); }
   }
   function flush() {
     if (LIVE) return;
@@ -286,15 +286,18 @@
   function send(text) {
     text = String(text).trim(); if (!text) return;
     push({ t: 'me', x: text }); Q.innerHTML = '';
-    if (LIVE) liveSay(text);
+    var sent = LIVE ? liveSay(text) : Promise.resolve(0);
     var cid = findCity(norm(text));
     ga('chat_message', { city: cid ? cityName(cid) : '', chip: DEF_CHIPS.indexOf(text) > -1 ? 1 : 0 });
     var ph = text.match(PHONE);
     if (ph) {
       var num = ph[0].replace(/[^\d+]/g, '');
-      mail('📞 Khách để lại SĐT qua chat: ' + num);
-      ga('generate_lead', { method: 'chat' }); if (window.tcConv) try { tcConv('form'); } catch (e) {}
-      say([{ t: st.agent ? 'agent' : 'bot', x: 'Cảm ơn bạn! Tổng đài đã nhận số ' + num + ' và sẽ gọi lại trong vài phút để giữ bàn.' }, { t: 'contacts' }], ['Gợi ý bar tối nay']);
+      /* chỉ báo đã nhận khi ít nhất một đường gửi thành công; không cấu hình đường nào = bản demo */
+      Promise.all([mail('📞 Khách để lại SĐT qua chat: ' + num), sent]).then(function (r) {
+        if (!r[0] && !r[1] && (C.w3f || LIVE)) { say([{ t: 'bot', x: 'Mình chưa gửi được số ' + num + ' tới tổng đài. Bạn gọi hoặc nhắn Zalo giúp mình để giữ bàn nhé:' }, { t: 'contacts' }], ['Gửi số điện thoại']); return; }
+        ga('generate_lead', { method: 'chat' }); if (window.tcConv) try { tcConv('form'); } catch (e) {}
+        say([{ t: st.agent ? 'agent' : 'bot', x: 'Cảm ơn bạn! Tổng đài đã nhận số ' + num + ' và sẽ gọi lại trong vài phút để giữ bàn.' }, { t: 'contacts' }], ['Gợi ý bar tối nay']);
+      });
       return;
     }
     if (text === 'Gặp nhân viên' || text === 'Đặt giúp mình' || text === 'Đặt bàn giúp mình') { toAgent(); return; }

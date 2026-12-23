@@ -2003,16 +2003,28 @@ ${CHAT_TAGS()}
   const HOME_PAGE_LD = /<script type="application\/ld\+json">\{"@context":"https:\/\/schema\.org","@type":"WebPage","@id":"[^"]*#webpage"[^<]*<\/script>/;
   const HOME_FAQ_LD = /\n?<script type="application\/ld\+json">\{"@context":"https:\/\/schema\.org","@type":"FAQPage"[^<]*<\/script>/;
   if (!HOME_FAQ_LD.test(home)) throw new Error('Không tìm thấy JSON-LD FAQPage trang chủ để bỏ khỏi các trang app');
+  /* 23/12/2026: khối mã + dữ liệu quán (~500 KB) của 4 trang app tách ra assets/app.js dùng chung, trình duyệt tải một lần. Trang chủ giữ nhúng tại chỗ.
+     HTML mở sẵn đúng màn của trang đó, không hiện thoáng màn trang chủ trong lúc chờ mã. */
+  const APP_VIEW = { 'kham-pha/': 'bars', 'thanh-vien/': 'member', 'hoi-nhom/': 'community', 'chu-bar/': 'partner' };
+  const jsC = home.indexOf('const THEMES='), jsA = home.lastIndexOf('<script>', jsC), jsZ = home.indexOf('</script>', jsC);
+  if (jsC < 0 || jsA < 0 || jsZ < 0) throw new Error('Không tìm thấy khối mã chính trong index.html để tách app.js');
+  write('assets/app.js', home.slice(jsA + 8, jsZ));
+  const shell = home.slice(0, jsA) + `<script src="${href('assets/app.js')}?v=${STAMP}">` + home.slice(jsZ);
+  const openView = (h, v) => { const x = '<main id="v-home" class="view home">', y = `<main id="v-${v}" class="view" hidden>`; if (!h.includes(x) || !h.includes(y)) throw new Error('Không tìm thấy màn ' + v); 
+    h = h.replace(x, '<main id="v-home" class="view home" hidden>').replace(y, `<main id="v-${v}" class="view">`);
+    const k = h.indexOf(`<main id="v-${v}"`), tail = h.slice(k), out = tail.replace(/<h2((?:\s[^>]*)?)>([\s\S]*?)<\/h2>/, '<h1$1>$2</h1>'); // H1 nằm trong màn đang mở
+    if (out === tail) throw new Error('Không có tiêu đề để làm H1 ở màn ' + v);
+    return h.slice(0, k) + out; };
   for (const [dir, t, d, h1] of APP_ROUTES) {
     if (h1 && !HOME_H1.test(home)) throw new Error('Không tìm thấy H1 trang chủ để thay cho ' + dir);
     // Mỗi trang app có ảnh chính riêng (og:image, WebPage của chính trang đó), không dùng chung ảnh trang chủ.
     const HR = pageImages(dir), rld = hubPageLd(dir, t.split(' – ')[0], HR, 'WebPage');
     if (HH.hero && !HOME_PAGE_LD.test(home)) throw new Error('Không tìm thấy JSON-LD WebPage trang chủ để thay cho ' + dir);
-    write(dir + 'index.html', home
+    write(dir + 'index.html', openView(shell, APP_VIEW[dir])
       .replace(HOME_FAQ_LD, '')
       .replace(HOME_PAGE_LD, () => rld ? `<script type="application/ld+json">${JSON.stringify(rld)}</script>` : '')
       .replace(/(<meta property="og:image" content=")[^"]*/, (m, a) => HR.og ? a + esc(url(HR.og)) : m)
-      .replace(HOME_H1, m => h1 ? `<h1 class="h1-route">${esc(h1)}</h1>${routeTag(m, h1)}` : m)
+      .replace(HOME_H1, m => h1 ? `<h2 class="h1-route">${esc(h1)}</h2>${routeTag(m, h1)}` : m)
       .replace(/<title>[^<]*<\/title>/, `<title>${esc(t)}</title>`)
       .replace(/(<meta name="description" content=")[^"]*/, `$1${esc(d)}`)
       .replace(/(<meta property="og:title" content=")[^"]*/, `$1${esc(t)}`)

@@ -87,7 +87,7 @@ p{margin:0}
 .view{padding-block:12px 80px}
 section.block{padding-block:40px}
 .sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
-.sec-head h2{font-size:clamp(28px,4vw,40px);text-transform:uppercase}
+.sec-head :is(h1,h2){font-size:clamp(28px,4vw,40px);text-transform:uppercase}
 .sec-head .lnk{color:var(--gold);font-weight:600;font-size:14px}
 
 /* Hero */
@@ -356,8 +356,8 @@ td.c{text-align:center}
 
 /* Partner */
 .partner-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
-.partner-hero h2{font-size:clamp(36px,5vw,64px);text-transform:uppercase;line-height:.95}
-.partner-hero h2 em{font-style:normal;color:var(--gold)}
+.partner-hero :is(h1,h2){font-size:clamp(36px,5vw,64px);text-transform:uppercase;line-height:.95}
+.partner-hero :is(h1,h2) em{font-style:normal;color:var(--gold)}
 .dash{padding:20px;border-radius:22px;background:var(--surface);border:1px solid var(--line2);box-shadow:var(--shadow)}
 .dash-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
 .tile{padding:14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
@@ -590,7 +590,7 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
   body{font-size:16px}
   .meta{font-size:14px}
   .sec-head{margin-bottom:14px}
-  .sec-head h2{font-size:30px}
+  .sec-head :is(h1,h2){font-size:30px}
   .sec-head .muted{display:none}
   section.block{padding-block:28px}
 
@@ -788,10 +788,10 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
 .nw-sign .fl{animation:flick 5s 2s infinite}
 @keyframes powerOn{0%{opacity:0;text-shadow:none}10%{opacity:1}14%{opacity:.2}22%{opacity:1}30%{opacity:.4}40%,100%{opacity:1}}
 @keyframes flick{0%,40%,44%,72%,74%,100%{opacity:1}42%,73%{opacity:.25}}
-.hero2.neon h1{font-family:var(--font-body);text-transform:none;font-weight:800;font-size:clamp(34px,4vw,54px);line-height:1.2;letter-spacing:-.02em;margin:0;max-width:none;display:block}
-.hero2.neon h1 .h-a{color:#fff;display:block}
-.hero2.neon h1 .h-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.hero2.neon h1.h1-route{font-size:clamp(26px,3vw,40px);color:#fff}
+.hero2.neon :is(h1,h2.h1-route){font-family:var(--font-body);text-transform:none;font-weight:800;font-size:clamp(34px,4vw,54px);line-height:1.2;letter-spacing:-.02em;margin:0;max-width:none;display:block}
+.hero2.neon :is(h1,h2.h1-route) .h-a{color:#fff;display:block}
+.hero2.neon :is(h1,h2.h1-route) .h-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero2.neon h2.h1-route{font-size:clamp(26px,3vw,40px);color:#fff}
 .hero2.neon .h1-tag{margin:6px 0 0;color:#ffd98a;font-weight:700;font-size:16px}
 .nw-sub{margin-top:10px;font-size:18px;color:#ecdcea;max-width:48ch}
 .hero2.neon .search{margin-top:22px;max-width:760px;background:rgba(18,10,22,.78);border:1px solid rgba(255,79,163,.45);box-shadow:0 0 30px rgba(255,79,163,.2);backdrop-filter:blur(8px)}
@@ -833,8 +833,8 @@ footer{border-top:1px solid var(--line);padding-block:36px 40px;color:var(--mute
   .nw-hours{font-size:13px}
   .nw-glass{width:40px;height:50px;margin:0}
   .nw-sign{font-size:62px;margin:6px 0 .22em}
-  .hero2.neon h1{font-size:30px}
-  .hero2.neon h1.h1-route{font-size:24px}
+  .hero2.neon :is(h1,h2.h1-route){font-size:30px}
+  .hero2.neon h2.h1-route{font-size:24px}
   .nw-sub{font-size:15.5px}
   .nw-perks{display:none}
   .disco{right:4%}.disco .ball{width:46px;height:46px}.disco .string{height:16px}
@@ -1000,6 +1000,7 @@ button.user-pill{cursor:pointer;font:inherit;color:inherit;text-align:left}
 .share-bar{position:absolute;left:14px;top:14px;z-index:4;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
 .addr{display:flex;gap:6px;align-items:flex-start;font-size:13px;line-height:1.45;color:var(--fg);opacity:.88;margin:6px 0}.addr .ico{flex:none}.rk-addr{display:block;font-size:12px;line-height:1.4;color:var(--muted,#b9b0c9);margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .here-note{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:#3ee6a0;background:rgba(62,230,160,.12);border:1px solid rgba(62,230,160,.35);padding:3px 9px;border-radius:999px;margin-bottom:6px}.here-mini{display:block;font-size:11px;font-weight:700;color:#3ee6a0}
+.ow-steps{list-style:none;counter-reset:ow;margin:14px 0 0;padding:0;display:grid;gap:16px}.ow-steps li{counter-increment:ow;display:grid;grid-template-columns:34px 1fr;column-gap:12px}.ow-steps li::before{content:counter(ow);grid-row:span 2;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#1a1206;background:var(--gold2)}.ow-steps span{color:var(--muted);font-size:14.5px;line-height:1.5}.reg-out{grid-column:1/-1}.reg-out:empty{display:none}.reg-ok{padding:12px;border-radius:12px;border:1px solid rgba(80,220,140,.45);background:rgba(60,200,120,.08);font-size:14px;line-height:1.5}.reg-out .bk-fail{margin-top:0}
 .bk-fail{margin-top:10px;padding:12px;border-radius:12px;border:1px solid rgba(255,90,90,.45);background:rgba(255,60,60,.08);font-size:13.5px;line-height:1.5}.bk-fail-acts{display:flex;gap:8px;margin-top:10px}.bk-fail-acts .btn{flex:1;justify-content:center;color:#fff;border:0}
 .bk-zalo{background:#0068ff}.bk-zalo .i{color:#0068ff}.bk-tg{background:#229ed9}.bk-tg .i{color:#229ed9;font-size:14px}
 .bk-hint{font-size:12px;color:var(--muted);margin:-2px 0 0}
@@ -1194,7 +1195,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .nw-open{font-size:17px;padding:5px 9px 2px 13px;border-width:2px;border-radius:9px}
   .nw-grid{padding-block:12px 96px !important}
   .nw-crowd{height:70px;bottom:36px}
-  .hero2.neon h1{font-size:26px;margin-top:6px}
+  .hero2.neon :is(h1,h2.h1-route){font-size:26px;margin-top:6px}
   .nw-sub{font-size:14.5px;margin-top:6px}
   .mq-why{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:2px 0 10px}
   .mq-why span{font-size:12px;font-weight:700;color:#bdf5cf;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);border-radius:999px;padding:3px 9px}
@@ -1322,7 +1323,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
       <div class="owner-in">
         <div class="eyebrow" style="color:#ffd98a">Dành cho chủ bar</div>
         <h2>Đưa bar của bạn lên Top 1 thành phố</h2>
-        <p>420.000 lượt tìm "bar Hà Nội", "bar Sài Gòn" mỗi tháng. Chỉ trả hoa hồng 8% khi có bàn thật.</p>
+        <p>Để khách đang tìm "bar Hà Nội", "bar Sài Gòn" thấy quán của bạn. Chỉ trả hoa hồng 8% khi có bàn thật.</p>
         <a class="btn btn-gold" href="/chu-bar/">Xem gói đẩy top</a>
       </div>
     </div>
@@ -1332,7 +1333,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 <!-- ============ BARS ============ -->
 <main id="v-bars" class="view" hidden>
   <section class="block" style="padding-top:28px"><div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Khám phá</div><h2 id="barsTitle">Tất cả bar</h2></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Khám phá</div><h2 id="barsTitle">Tất cả bar, club, lounge</h2></div></div>
     <div class="rail" id="cityRail2"></div>
     <div class="filters">
       <div class="field"><label for="fType">Loại hình</label><select id="fType"><option value="">Tất cả</option><option>Rooftop</option><option>Lounge</option><option>Club</option><option>Cocktail bar</option><option>Beach club</option><option>Pub</option><option>Jazz bar</option><option>Whisky bar</option><option>Garden bar</option></select></div>
@@ -1407,12 +1408,12 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
     <div class="community">
       <div class="groups" id="groups"></div>
       <div class="chat">
-        <div class="chat-head"><span class="gi" id="chatIcon"></span><h3 id="chatTitle">Hội Rooftop Hà Nội</h3><span class="online"><span class="dot"></span><span id="chatOnline">312 online</span></span></div>
+        <div class="chat-head"><span class="gi" id="chatIcon"></span><h3 id="chatTitle">Hội Rooftop Hà Nội</h3><span class="online">Hội thoại mẫu</span></div>
         <div class="msgs" id="msgs"></div>
         <form class="chat-in" id="chatForm"><input id="chatInput" maxlength="500" placeholder="Nhắn gì đó cho hội… (vd: tối nay ai đi Mộc không?)" autocomplete="off"><button class="btn btn-gold btn-sm" type="submit">Gửi</button></form>
       </div>
       <div>
-        <div class="eyebrow" style="margin-bottom:10px">Review mới nhất</div>
+        <div class="eyebrow" style="margin-bottom:10px">Review mẫu</div>
         <div class="reviews-feed" id="reviewsFeed"></div>
       </div>
     </div>
@@ -1425,48 +1426,41 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
     <div>
       <div class="eyebrow">Dành cho chủ bar</div>
       <h2 style="margin-top:10px">Đẩy bar của bạn lên <em>Top 1</em> thành phố</h2>
-      <p class="muted" style="margin-top:14px;max-width:52ch;font-size:16px">Mỗi tháng hơn 420.000 lượt tìm kiếm "bar Hà Nội", "bar Sài Gòn", "rooftop Đà Nẵng" trên Google. TopChill chạy quảng cáo đưa khách về cho bạn, bạn chỉ trả hoa hồng khi có bàn thật. Khung giờ vàng giúp lấp bàn trống 2 giờ đầu mở cửa.</p>
+      <p class="muted" style="margin-top:14px;max-width:52ch;font-size:16px">Khách tìm "bar Hà Nội", "bar Sài Gòn", "rooftop Đà Nẵng" trên Google để chọn chỗ đi chơi. TopChill chạy quảng cáo đưa khách về cho bạn, bạn chỉ trả hoa hồng khi có bàn thật. Khung giờ vàng giúp lấp bàn trống 2 giờ đầu mở cửa.</p>
       <div class="stats" style="margin-top:22px">
-        <div class="stat"><b class="num">420K</b><span>lượt search / tháng</span></div>
-        <div class="stat"><b class="num">x3,4</b><span>lượt đặt khi lên top</span></div>
+        <div class="stat"><b class="num">12</b><span>thành phố có trên web</span></div>
+        <div class="stat"><b class="num">24/7</b><span>tổng đài giữ bàn</span></div>
         <div class="stat"><b class="num">8%</b><span>hoa hồng / bàn</span></div>
       </div>
-      <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap"><a class="btn btn-gold" href="/chu-bar/" onclick="document.getElementById('regName').focus();return true">Đăng ký bar miễn phí</a><button class="btn btn-ghost" onclick="toast('Đội ngũ TopChill sẽ gọi lại trong 15 phút.')">Nhận tư vấn</button></div>
+      <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap"><a class="btn btn-gold" href="/chu-bar/" data-plan="">Đăng ký bar miễn phí</a><a class="btn btn-ghost" href="https://zalo.me/0838000222" target="_blank" rel="noopener">Nhận tư vấn qua Zalo</a></div>
     </div>
     <div class="dash">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><div><div class="eyebrow">Bảng điều khiển chủ bar</div><b style="font-family:var(--font-display);font-size:22px;text-transform:uppercase">Mộc Sky Bar</b></div><span class="badge top">Top 1 Hà Nội</span></div>
-      <div class="dash-grid">
-        <div class="tile"><small>Lượt xem 7 ngày</small><b class="num" data-count>18.420</b><span class="up">▲ 212% khi lên top</span></div>
-        <div class="tile"><small>Bàn đã đặt</small><b class="num" data-count>342</b><span class="up">▲ 3,4 lần</span></div>
-        <div class="tile"><small>Bàn giờ vàng lấp đầy</small><b class="num" data-count>86%</b><span class="up">▲ từ 31%</span></div>
-      </div>
-      <div class="spark"><svg viewBox="0 0 300 70" preserveAspectRatio="none" aria-label="Lượt đặt bàn 14 ngày gần nhất">
-        <defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b545" stop-opacity=".5"/><stop offset="1" stop-color="#f0b545" stop-opacity="0"/></linearGradient></defs>
-        <path d="M0,58 L23,54 L46,56 L69,50 L92,52 L115,46 L138,44 L161,30 L184,26 L207,22 L230,18 L253,14 L276,12 L300,8 L300,70 L0,70 Z" fill="url(#sg)"/>
-        <path d="M0,58 L23,54 L46,56 L69,50 L92,52 L115,46 L138,44 L161,30 L184,26 L207,22 L230,18 L253,14 L276,12 L300,8" fill="none" stroke="#f0b545" stroke-width="2.2" stroke-linejoin="round"/>
-        <line x1="138" y1="0" x2="138" y2="70" stroke="#ff3f8e" stroke-dasharray="3 3" stroke-width="1"/>
-        <circle cx="300" cy="8" r="3.5" fill="#ffd98a"/>
-        <text x="142" y="10" font-size="8" fill="#ff3f8e" font-family="sans-serif">Bật đẩy top</text>
-      </svg></div>
+      <div class="eyebrow">Lên TopChill như thế nào</div>
+      <ol class="ow-steps">
+        <li><b>Gửi đăng ký</b><span>Điền tên quán, thành phố và số điện thoại ở mẫu bên dưới.</span></li>
+        <li><b>TopChill gọi xác nhận</b><span>Tổng đài hỏi giờ mở cửa, thực đơn, hình ảnh và khung giờ vàng của quán.</span></li>
+        <li><b>Quán có trang riêng</b><span>Khách xem thông tin rồi đặt bàn. Tổng đài báo quán giữ bàn.</span></li>
+      </ol>
     </div>
   </div></section>
 
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Gói đẩy top</div><h2>Chọn vị trí hiển thị</h2></div></div>
     <div class="plans">
-      <div class="plan"><h3>Nổi bật</h3><div class="pr num">2.000.000đ<small> / tuần</small></div><ul><li>Nhãn "HOT" trên thẻ bar</li><li>Ưu tiên trong danh sách quận/huyện</li><li>Tự đặt khung giờ vàng &amp; mức giảm</li><li>Báo cáo lượt xem, lượt đặt</li></ul><button class="btn btn-ghost" onclick="toast('Đã gửi yêu cầu gói Nổi bật. TopChill sẽ liên hệ xác nhận.')">Chọn gói</button></div>
-      <div class="plan best"><span class="tag">Chủ bar chọn nhiều nhất</span><h3>Top thành phố</h3><div class="pr num">5.000.000đ<small> / tuần</small></div><ul><li>Nhãn "TOP" vàng, viền nổi bật</li><li>Top 3 mục "Top bar tối nay" của thành phố</li><li>Lên mục "Khung giờ vàng" trang chủ</li><li>Xuất hiện trong quảng cáo Google của TopChill</li><li>Đẩy tin vào hội nhóm thành phố</li></ul><button class="btn btn-gold" onclick="toast('Đã gửi yêu cầu gói Top thành phố. TopChill sẽ liên hệ xác nhận.')">Chọn gói</button></div>
-      <div class="plan"><h3>Top toàn quốc</h3><div class="pr num">12.000.000đ<small> / tuần</small></div><ul><li>Vị trí số 1 trang chủ toàn quốc</li><li>Banner deal giờ vàng</li><li>Chiến dịch quảng cáo riêng (Google + Meta)</li><li>Quản lý tài khoản chuyên trách</li></ul><button class="btn btn-ghost" onclick="toast('Đã gửi yêu cầu gói Top toàn quốc. TopChill sẽ liên hệ xác nhận.')">Chọn gói</button></div>
+      <div class="plan"><h3>Nổi bật</h3><div class="pr num">2.000.000đ<small> / tuần</small></div><ul><li>Nhãn "HOT" trên thẻ bar</li><li>Ưu tiên trong danh sách quận/huyện</li><li>Tự đặt khung giờ vàng &amp; mức giảm</li><li>Báo cáo lượt xem, lượt đặt</li></ul><button class="btn btn-ghost" type="button" data-plan="Nổi bật">Chọn gói</button></div>
+      <div class="plan best"><h3>Top thành phố</h3><div class="pr num">5.000.000đ<small> / tuần</small></div><ul><li>Nhãn "TOP" vàng, viền nổi bật</li><li>Top 3 mục "Top bar tối nay" của thành phố</li><li>Lên mục "Khung giờ vàng" trang chủ</li><li>Xuất hiện trong quảng cáo Google của TopChill</li><li>Đẩy tin vào hội nhóm thành phố</li></ul><button class="btn btn-gold" type="button" data-plan="Top thành phố">Chọn gói</button></div>
+      <div class="plan"><h3>Top toàn quốc</h3><div class="pr num">12.000.000đ<small> / tuần</small></div><ul><li>Vị trí số 1 trang chủ toàn quốc</li><li>Banner deal giờ vàng</li><li>Chiến dịch quảng cáo riêng (Google + Meta)</li><li>Quản lý tài khoản chuyên trách</li></ul><button class="btn btn-ghost" type="button" data-plan="Top toàn quốc">Chọn gói</button></div>
     </div>
   </div></section>
 
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Miễn phí lên sàn</div><h2>Đăng ký bar của bạn</h2></div></div>
-    <form class="reg" id="regForm">
-      <div class="field"><label for="regName">Tên bar</label><input id="regName" placeholder="VD: Saigon 52 Rooftop" required></div>
+    <form class="reg" id="regForm" novalidate>
+      <div class="field"><label for="regName">Tên bar</label><input id="regName" maxlength="80" placeholder="VD: Saigon 52 Rooftop" required></div>
       <div class="field"><label for="regCity">Thành phố</label><select id="regCity"></select></div>
-      <div class="field"><label for="regPhone">Số điện thoại / Zalo</label><input id="regPhone" placeholder="09xx xxx xxx" required></div>
-      <button class="btn btn-gold" type="submit">Gửi đăng ký</button>
+      <div class="field"><label for="regPhone">Số điện thoại / Zalo</label><input id="regPhone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="09xx xxx xxx" required></div>
+      <button class="btn btn-gold" type="submit" id="regBtn">Gửi đăng ký</button>
+      <div class="reg-out" id="regOut" role="status" aria-live="polite"></div>
     </form>
   </div></section>
 </main>
@@ -1580,11 +1574,11 @@ const MENU={
 const REVIEWERS=[['Minh Trí','Gold'],['Hà Linh','Platinum'],['Quốc Bảo','Silver'],['Thu Trang','Gold'],['Đức Anh','Newbie'],['Ngọc Mai','Gold'],['Hoàng Nam','Silver'],['Khánh Vy','Platinum']];
 const REVIEW_TEXT=['Bàn đẹp đúng như đặt, nhân viên ra đón tận cửa. Rượu tặng có thật, không phải chiêu trò.','Đặt giờ vàng 18h được giảm thêm 15%, cộng hạng Gold nữa là bớt gần 1 triệu cho nhóm 6 người.','Nhạc hay, âm thanh ổn, giá hơi cao nhưng xứng đáng. Sẽ quay lại.','Check-in QR nhanh, không phải xếp hàng. Dùng 600 điểm trừ luôn 300k vào bill.','Bartender ok, cocktail signature khá đỉnh. Chỗ ngồi hơi chật tối thứ 7.','Đi hẹn hò hợp. Có góc chụp ảnh đẹp, bill có giảm giá thành viên.'];
 const GROUPS=[
- {id:'g1',name:'Hội Rooftop Hà Nội',members:'12.4k',online:312,hue:42,ico:'HN'},
- {id:'g2',name:'Sài Gòn By Night',members:'28.1k',online:874,hue:210,ico:'SG'},
- {id:'g3',name:'Review Bar Đà Nẵng',members:'6.2k',online:98,hue:185,ico:'ĐN'},
- {id:'g4',name:'Whisky Lovers VN',members:'9.8k',online:140,hue:30,ico:'W'},
- {id:'g5',name:'Hội Đi Bar Một Mình',members:'4.1k',online:66,hue:300,ico:'1'},
+ {id:'g1',name:'Hội Rooftop Hà Nội',hue:42,ico:'HN'},
+ {id:'g2',name:'Sài Gòn By Night',hue:210,ico:'SG'},
+ {id:'g3',name:'Review Bar Đà Nẵng',hue:185,ico:'ĐN'},
+ {id:'g4',name:'Whisky Lovers VN',hue:30,ico:'W'},
+ {id:'g5',name:'Hội Đi Bar Một Mình',hue:300,ico:'1'},
 ];
 const MSGS={
  g1:[['Minh Trí','Gold','Tối nay ai đi Mộc không? Giờ vàng 18–20h giảm thêm 15%, bàn VIP còn 2 slot.','17:02'],['Hà Linh','Platinum','Mình đặt 19h rồi, bàn gần DJ. Ai đi thì ghép bàn cho vui.','17:04'],['Đức Anh','Newbie','Hồ Tây Sunset Lounge giờ vàng là mấy giờ mọi người?','17:05'],['Ngọc Mai','Gold','16–18h bạn ơi, giảm thêm 20%. Mai thứ 5 có acoustic, đi sớm là được.','17:06'],['Quốc Bảo','Silver','Tạ Hiện Underground tối qua line-up đỉnh, nhưng 23h là kín bàn, nhớ đặt trước.','17:10']],
@@ -1786,7 +1780,7 @@ function renderBars(){
   let list=BARS.filter(b=>(!F.city||b.city===F.city)&&(!F.type||b.type===F.type)&&(!F.q||(b.name+b.area+cityName(b.city)).toLowerCase().includes(F.q.toLowerCase())));
   const rank={top:0,hot:1,null:2};
   list.sort((a,b)=>(!F.city&&(isHere(b)-isHere(a)))||(F.sort==='rating'?(b.tc?.s||0)-(a.tc?.s||0):F.sort==='deal'?b.deal-a.deal:F.sort==='reviews'?b.reviews-a.reviews:F.sort==='golden'?(b.gpct-a.gpct)||b.rating-a.rating:((a.pin||999)-(b.pin||999))||(rank[a.boost]-rank[b.boost])||(b.rating||0)-(a.rating||0)));
-  document.getElementById('barsTitle').textContent=F.city?`Bar ${cityName(F.city)}`:'Tất cả bar';
+  document.getElementById('barsTitle').textContent=F.city?`Bar ${cityName(F.city)}`:'Tất cả bar, club, lounge';
   document.getElementById('barsCount').textContent=`${list.length} bar${F.city?' · '+(CITIES.find(c=>c.id===F.city).n)+' bar tại '+cityName(F.city):''}`;
   mountCards(document.getElementById('barsGrid'),list);
   if(!document.getElementById('v-bars').hidden)animateView('bars');
@@ -1983,6 +1977,8 @@ function renderBook(){
 }
 /* Gửi yêu cầu đặt bàn về email tổng đài. BOOKING=null: bản demo (chỉ lưu trên máy). Build điền từ config.json. */
 const BOOKING=null;const BOOKING_DEMO=!BOOKING;
+const normPhone=v=>String(v||'').replace(/\D/g,'').replace(/^84(?=\d{9}$)/,'0');
+const failHtml=t=>`<div class="bk-fail"><b>${t}</b> Bạn gọi hoặc nhắn Zalo cho TopChill nhé:<div class="bk-fail-acts"><a class="btn mob-call" href="tel:${CONTACT.tel}"><i class="ic ic-call" aria-hidden="true"></i> Gọi ${CONTACT.show}</a><a class="btn bk-zalo" href="https://zalo.me/${CONTACT.zalo}" target="_blank" rel="noopener">Nhắn Zalo</a></div></div>`;
 function sendBooking(req){
   try{window.TCLive&&TCLive.book(Object.assign({kind:'Đặt bàn bar'},req))}catch(e){}
   try{const L=JSON.parse(localStorage.getItem('topchill-requests')||'[]');L.unshift(req);localStorage.setItem('topchill-requests',JSON.stringify(L.slice(0,20)))}catch(e){}
@@ -1990,9 +1986,14 @@ function sendBooking(req){
   const subject='Đặt bàn '+req.code+': '+req.bar+' · '+req.time+' '+req.date+' · '+req.phone;
   const f={'Mã':req.code,'Số điện thoại':req.phone,'Tên khách':req.name||'(không để tên)','Bar':req.bar,'Thành phố':req.city,'Địa chỉ bar':req.addr||'',
     'Ngày':req.date,'Giờ đến':req.time,'Số khách':String(req.guests),'Loại bàn':req.table,'Ghi chú':req.note||'','Gửi lúc':new Date(req.at).toLocaleString('vi-VN'),'Trang':location.href};
+  return postForm(subject,f,'TopChill đặt bàn');
+}
+/* Đường gửi chung về tổng đài: đặt bàn, đăng ký chủ bar, đổi điểm. Trả true chỉ khi máy chủ nhận. */
+function postForm(subject,f,from){
+  if(!BOOKING)return Promise.resolve(true);
   const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),15000);
   let opt;
-  if(BOOKING.kind==='w3f')opt={headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({access_key:BOOKING.key,subject,from_name:'TopChill đặt bàn',botcheck:false},f))};
+  if(BOOKING.kind==='w3f')opt={headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({access_key:BOOKING.key,subject,from_name:from,botcheck:false},f))};
   else{const q=new URLSearchParams(Object.assign({_subject:subject,_template:'table',_captcha:'false'},f));opt={headers:{Accept:'application/json'},body:q}}
   return fetch(BOOKING.url,Object.assign({method:'POST',signal:ctl.signal},opt))
     .then(r=>r.ok?r.json().then(j=>j.success!==false&&j.success!=='false',()=>true):false).catch(()=>false).finally(()=>clearTimeout(t));
@@ -2022,18 +2023,22 @@ function renderPtsHist(){if(!PTS_HIST.length){document.getElementById('ptsHist')
   document.getElementById('rdGo').onclick=()=>{const v=Math.floor(+inp.value||0);
     if(v<200){toast('Đổi tối thiểu 200 điểm (100.000đ).');return}
     if(v>USER.points){toast(`Bạn chỉ có ${fmt(USER.points)} điểm.`);return}
+    const go=document.getElementById('rdGo');if(go.disabled)return;go.disabled=true;
+    postForm('Đổi điểm: '+(USER.name||'')+' · '+v+' điểm · '+(USER.phone||''),{'Tên khách':USER.name||'','Số điện thoại':USER.phone||'','Mã thành viên':USER.id||'','Số điểm':String(v),'Số tiền':fmt(v*PT)+'đ','Nhận qua':method,'Lưu ý':'Điểm lưu trên trình duyệt của khách, đối chiếu lịch sử đặt bàn trước khi chuyển tiền.'},'TopChill đổi điểm').then(ok=>{
+    go.disabled=false;
+    if(!ok){toast('Chưa gửi được yêu cầu đổi điểm, điểm của bạn còn nguyên. Gọi '+CONTACT.show+' để được hỗ trợ.',5000);return}
     USER.points-=v;syncPts();PTS_HIST.unshift([`Đổi điểm về ${method}`,'Hôm nay',-v]);renderPtsHist();rd.hidden=true;document.getElementById('actCash').classList.remove('on');
-    toast(`Đã đổi ${fmt(v)} điểm = ${fmt(v*PT)}đ về ${method}. Tiền về trong 24h.`)};
+    toast(`Đã đổi ${fmt(v)} điểm = ${fmt(v*PT)}đ về ${method}. Tiền về trong 24h.`)})};
 })();
 
 /* ---------- COMMUNITY ---------- */
 let curG='g1';
 function renderGroups(){
-  document.getElementById('groups').innerHTML=GROUPS.map(g=>`<button class="group ${g.id===curG?'on':''}" data-g="${g.id}"><span class="gi" style="background:hsl(${g.hue} 70% 22%);color:hsl(${g.hue} 90% 75%)">${g.ico}</span><span><b>${g.name}</b><small>${g.members} thành viên</small></span></button>`).join('');
+  document.getElementById('groups').innerHTML=GROUPS.map(g=>`<button class="group ${g.id===curG?'on':''}" data-g="${g.id}"><span class="gi" style="background:hsl(${g.hue} 70% 22%);color:hsl(${g.hue} 90% 75%)">${g.ico}</span><span><b>${g.name}</b><small>Hội thoại mẫu</small></span></button>`).join('');
   document.getElementById('groups').onclick=e=>{const b=e.target.closest('.group');if(b){curG=b.dataset.g;renderGroups();renderChat()}};
 }
 function renderChat(mode){
-  const g=GROUPS.find(x=>x.id===curG);document.getElementById('chatTitle').textContent=g.name;document.getElementById('chatOnline').textContent=g.online+' online';
+  const g=GROUPS.find(x=>x.id===curG);document.getElementById('chatTitle').textContent=g.name;
   const ic=document.getElementById('chatIcon');ic.style.background=`hsl(${g.hue} 70% 22%)`;ic.style.color=`hsl(${g.hue} 90% 75%)`;ic.textContent=g.ico;
   const el=document.getElementById('msgs');el.innerHTML=MSGS[curG].map(m=>`<div class="msg ${m[0]===USER.name?'me':''}"><span class="avatar">${escH(m[0].split(' ').map(w=>w[0]).join(''))}</span><div class="b"><small>${escH(m[0])} <b>· ${escH(m[1])}</b> · ${escH(m[3])}</small>${escH(m[2])}</div></div>`).join('');el.scrollTop=el.scrollHeight;
   const ms=[...el.querySelectorAll('.msg')];(mode==='last'?ms.slice(-1):ms).forEach((m,i)=>{m.style.setProperty('--i',mode==='last'?0:i);m.classList.add('pop')});
@@ -2043,11 +2048,30 @@ document.getElementById('chatForm').onsubmit=e=>{e.preventDefault();const i=docu
 document.getElementById('btnNewGroup').onclick=()=>toast('Tính năng tạo hội sẽ mở cho hạng Gold trở lên.');
 function renderReviews(){
   const RVB=BARS.filter(x=>isP(x)).slice(0,5);if(!RVB.length){document.getElementById('reviewsFeed').innerHTML='<div class="hist-empty">Review của khách sẽ hiện sau khi đặt bàn qua TopChill.</div>';return}
-  document.getElementById('reviewsFeed').innerHTML=RVB.map((b,i)=>{const r=REVIEWERS[(i*2+1)%REVIEWERS.length];return `<div class="rv"><div class="bar">${b.name} <span class="muted" style="font-weight:500">· ${cityName(b.city)}</span></div><div class="stars">${'★'.repeat(5-(i%3?0:1))}${i%3?'':'☆'}</div><p>${REVIEW_TEXT[(i+2)%REVIEW_TEXT.length]}</p><div class="by">${r[0]} · hạng ${r[1]} · ${i+1} giờ trước</div></div>`}).join('');
+  document.getElementById('reviewsFeed').innerHTML=RVB.map((b,i)=>{const r=REVIEWERS[(i*2+1)%REVIEWERS.length];return `<div class="rv"><div class="bar">${b.name} <span class="muted" style="font-weight:500">· ${cityName(b.city)}</span></div><div class="stars">${'★'.repeat(5-(i%3?0:1))}${i%3?'':'☆'}</div><p>${REVIEW_TEXT[(i+2)%REVIEW_TEXT.length]}</p><div class="by">${r[0]} · hạng ${r[1]}</div></div>`}).join('');
 }
 
 /* ---------- PARTNER ---------- */
-document.getElementById('regForm').onsubmit=e=>{e.preventDefault();const n=document.getElementById('regName').value.trim();if(!n)return;toast(`Đã nhận đăng ký "${n}". TopChill sẽ gọi xác nhận trong 24h.`);e.target.reset()};
+let regPlan='';
+document.getElementById('v-partner').addEventListener('click',e=>{const b=e.target.closest('[data-plan]');if(!b)return;e.preventDefault();
+  regPlan=b.dataset.plan;const o=document.getElementById('regOut');o.innerHTML=regPlan?`<p class="muted">Gói bạn chọn: <b>${escH(regPlan)}</b>. Điền thông tin rồi bấm Gửi đăng ký.</p>`:'';
+  document.getElementById('regForm').scrollIntoView({behavior:'smooth',block:'center'});document.getElementById('regName').focus({preventScroll:true})});
+document.getElementById('regForm').onsubmit=e=>{e.preventDefault();
+  const form=e.target,nm=document.getElementById('regName'),ct=document.getElementById('regCity'),tel=document.getElementById('regPhone'),btn=document.getElementById('regBtn'),out=document.getElementById('regOut');
+  if(btn.disabled)return;
+  const n=nm.value.trim(),ph=normPhone(tel.value);
+  if(!n){toast('Nhập tên quán để TopChill liên hệ.');nm.focus();return}
+  if(!/^0\d{9}$/.test(ph)){toast('Nhập số điện thoại 10 số, ví dụ 0912 345 678.');tel.focus();return}
+  const city=ct.selectedOptions[0]?ct.selectedOptions[0].textContent.trim():'',f={'Tên quán':n,'Thành phố':city,'Số điện thoại':ph,'Gửi lúc':new Date().toLocaleString('vi-VN'),'Trang':location.href};
+  if(regPlan)f['Gói quan tâm']=regPlan;
+  btn.disabled=true;btn.textContent='Đang gửi…';
+  postForm('Đăng ký chủ bar: '+n+' · '+city+' · '+ph,f,'TopChill chủ bar').then(ok=>{
+    btn.disabled=false;btn.textContent=ok?'Gửi đăng ký':'Gửi lại đăng ký';
+    if(!ok){out.innerHTML=failHtml('Chưa gửi được đăng ký.');return}
+    out.innerHTML=`<div class="reg-ok">✅ Đã nhận đăng ký "<b>${escH(n)}</b>". TopChill sẽ gọi <b class="num">${ph}</b> xác nhận trong 24h.</div>`;
+    form.reset();regPlan='';
+  });
+};
 document.getElementById('btnLogin').onclick=()=>openAuth('login');
 /* ---------- Tài khoản: khách / đăng nhập / đăng ký (demo, lưu trên máy) ---------- */
 function accts(){return LS.get('topchill-accounts',{})}
@@ -2214,6 +2238,7 @@ function showView(v){
   document.querySelectorAll('.view').forEach(x=>x.hidden=x.id!=='v-'+v);
   document.querySelectorAll('[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
   if(v==='bars')renderBars();
+  if(v==='home'){const r=document.querySelector('#v-home h2.h1-route');if(r)r.outerHTML='<h1><span class="h-a">Tối nay, quẩy ở đâu?</span><span class="h-sr">Đặt bàn bar không cần cọc</span></h1>'}
   window.scrollTo({top:0,behavior:'instant'});
   updHdr();
   requestAnimationFrame(()=>animateView(v));
