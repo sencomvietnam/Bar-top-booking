@@ -638,3 +638,21 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   .mcta.mcta2 .mcta-why{display:block;flex:1 1 100%;text-align:center;font-size:11.5px;font-weight:700;color:#ffd98a;line-height:1.25}
   .mcta.mcta2 .btn,.mcta.mcta2 .call,.mcta.mcta2 .zalo{min-height:44px;font-size:16px}
 }
+
+/* 23/12: điện thoại – nút nhạc và nút tư vấn nằm gọn hai đầu dòng lợi ích của thanh gọi, không đè chữ bài và không sát nút Gọi */
+@media (max-width:720px){
+  .mcta.mcta2{padding-top:3px}
+  .mcta.mcta2 .mcta-why{display:flex;align-items:center;justify-content:center;min-height:36px;padding:0 42px;box-sizing:border-box}
+  body{padding-bottom:calc(98px + env(safe-area-inset-bottom,0px))}
+  body:has(.mcta.mcta2) .tcm{height:34px;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(56px + env(safe-area-inset-bottom,0px));box-shadow:none}
+  body:has(.mcta.mcta2) .tcm button{height:34px}
+  body:has(.mcta.mcta2) .tcm .tg{padding:0}
+  body:has(.mcta.mcta2) .tcm .ic{width:32px;height:32px;font-size:15px}
+  body:has(.mcta.mcta2) .tcm .bars,body:has(.mcta.mcta2) .tcm .nx{display:none}
+  body:has(.mcta.mcta2) .tcw{right:max(12px,env(safe-area-inset-right,0px));bottom:calc(56px + env(safe-area-inset-bottom,0px))}
+  body:has(.mcta.mcta2) .tcw.open{bottom:calc(108px + env(safe-area-inset-bottom,0px))}
+  body:has(.mcta.mcta2) .tcc-fab{height:34px;padding:0;box-shadow:none}
+  body:has(.mcta.mcta2) .tcc-fab .av{width:34px;height:34px;font-size:17px}
+  body:has(.mcta.mcta2) .tcc-fab .badge{min-width:16px;height:16px;padding:0 4px;font-size:10px;top:-5px;right:-3px}
+  body:has(.mcta.mcta2) .tcc-fab::before{inset:-2px}
+}

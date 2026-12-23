@@ -1632,8 +1632,12 @@ function postPage(p, idx) {
   const cdCity = p.city && !/^karaoke-/.test(p.slug) ? cityOf(p.city) : null, cd0 = countdownOf(cdCity);
   const cdPost = cd0 && cd0 !== p && !p.html.includes('/blog/' + cd0.slug) ? cd0 : null;
   const cdBox = cdPost ? `<aside class="cdbox" style="margin:24px 0;padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line2)"><b>Đi chơi đêm 31/12 ở ${esc(cdCity.name)}?</b> Xem <a href="${href(cdPost.path)}">${esc(cdPost.title)}</a>.</aside>` : '';
-  const faqAt = cdBox ? p.html.search(/<h2[^>]*>\s*Câu hỏi thường gặp/) : -1;
-  const postHtml = faqAt >= 0 ? p.html.slice(0, faqAt) + cdBox + p.html.slice(faqAt) : p.html + cdBox;
+  /* Nút "Đặt Bàn Ngay" trong bài: mở bảng đặt bàn tại chỗ (booksheet.js), bước sau tới đúng quán nếu tiêu đề hộp nêu tên quán hoặc bài chỉ nói một quán, còn lại tới danh sách quán của thành phố. */
+  const bookOne = barsIn.length === 1 ? barsIn[0] : null;
+  const bookTo = b => b ? `data-booklink="${esc(b.name)}" href="${bookHref(b)}"` : `data-booklink="" href="${/^karaoke-/.test(p.slug) ? href('karaoke-ha-noi/') : href('kham-pha/') + (p.city && cityOf(p.city) ? '?tp=' + cityOf(p.city).id : '')}"`;
+  const postBody = p.html.replace(/<aside class="ctabox"><b>([\s\S]*?)<\/b>[\s\S]*?<\/aside>/g, (m, t) => { const b = barsIn.find(x => t.includes(esc(x.name))) || bookOne; return m.replace(`<a class="btn btn-gold" href="${href('')}">`, `<a class="btn btn-gold" ${bookTo(b)}>`); });
+  const faqAt = cdBox ? postBody.search(/<h2[^>]*>\s*Câu hỏi thường gặp/) : -1;
+  const postHtml = faqAt >= 0 ? postBody.slice(0, faqAt) + cdBox + postBody.slice(faqAt) : postBody + cdBox;
   const related = POSTS.filter(x => x !== p && x !== cdPost).sort((a, b) => (b.tags.filter(t => p.tags.includes(t)).length - a.tags.filter(t => p.tags.includes(t)).length)).slice(0, 3);
   const shareUrl = encodeURIComponent(url(p.path));
   const body = `
@@ -1648,7 +1652,7 @@ function postPage(p, idx) {
   <div class="cover">${img([p.cover, POOL.cocktail[0]], 1400, p.coverAlt, { eager: true, ratio: [16, 8], set: 'hero' })}</div>
   <div class="post-grid">
     <div class="prose">${postHtml}
-      <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, đặt bàn không cần cọc, hạng thành viên giảm đến 10% bill.</p><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></aside>
+      <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, đặt bàn không cần cọc, hạng thành viên giảm đến 10% bill.</p><a class="btn btn-gold" ${bookTo(bookOne)}>Đặt Bàn Ngay</a></aside>
       ${p.tags.length ? `<div class="tags">${p.tags.map(t => `<a href="${href('blog/')}#${slugify(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
       <div class="share">Chia sẻ:
         <a class="btn btn-ghost" href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener">Facebook</a>
