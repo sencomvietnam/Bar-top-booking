@@ -550,7 +550,7 @@ function md(src) {
       const rows = []; while (i < lines.length && /^\|/.test(lines[i])) rows.push(lines[i++]);
       const cells = r => r.replace(/^\||\|$/g, '').split('|').map(c => c.trim());
       const head = cells(rows[0]); const body = rows.slice(2).map(cells);
-      out.push(`<div class="tbl"><table><thead><tr>${head.map(h => `<th>${inline(h)}</th>`).join('')}</tr></thead><tbody>${body.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+      out.push(`<div class="tbl"><table><thead><tr>${head.map(h => `<th>${inline(h)}</th>`).join('')}</tr></thead><tbody>${body.map(r => `<tr>${r.map(c => `<td${c.replace(/\]\([^)]*\)/g, '').length > 60 ? ' class="dai"' : ''}>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
       continue;
     }
     if (/^\s*([-*]|\d+\.)\s+/.test(l)) {
@@ -1388,8 +1388,9 @@ function ktvPage(k) {
   const kv = main ? { ...k, images: ord.map(i => k.images[i]), imageSeo: ord.map(i => (k.imageSeo || [])[i] || imageSeo(k, i, `${k.name} – ảnh ${i + 1}`)) } : k;
   const kCrops = main && ANH_LON.has(k.path) ? ratioCrops(main.src) : [];
   const ldImages = main ? mainLdImages(k, main, kCrops, capK) : (k.imageSeo || []).map((m, i) => ldImage(k.images[i], m, capK));
+  const ldReal = ldImages.filter(x => !/unsplash/i.test(x.creditText || ''));
   HUB_IMGS.set(k.path, [...kCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(k.imageSeo || [])]);
-  const ld = [breadcrumbLd(crumbs), main ? mainPageLd(k.path, k.name, main, capK, url(k.path) + '#place') : null, { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', '@id': url(k.path) + '#place', name: k.name, url: url(k.path), image: ldImages, address: placeAddr(k.ward, k.area, 'Hà Nội'), ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }, faqLd(faq)];
+  const ld = [breadcrumbLd(crumbs), main ? mainPageLd(k.path, k.name, main, capK, url(k.path) + '#place') : null, { '@context': 'https://schema.org', '@type': 'EntertainmentBusiness', '@id': url(k.path) + '#place', name: k.name, url: url(k.path), ...(ldReal.length ? { image: ldReal } : {}), address: placeAddr(k.ward, k.area, 'Hà Nội'), ...(k.price && k.price.length === 2 ? { priceRange: `${k.price[0]}.000–${k.price[1]}.000 VND/giờ` } : {}) }, faqLd(faq)];
   const body = `
 <div class="kv-hero kv-dt"><div class="wrap">${crumbsHtml(crumbs)}
   <div class="kv-head"><div class="kv-img big">${ktvPh(kv, 1200, { eager: true, set: 'ktv' })}<a class="kv-back" href="${href('karaoke-ha-noi/')}" aria-label="Quay lại danh sách karaoke">‹</a>${k.segment ? `<span class="kv-seg">${esc(segLabel(k.segment))}</span>` : ''}
@@ -1552,10 +1553,13 @@ ${Object.values(LAND).filter(x => x.city === c.id).length ? `<section class="sec
 }
 
 /* ---------- 7. Trang bar ---------- */
+const GIU_TITLE = new Set(['barlab', 'oasis-bar', 'knight-beer-club', 'the-diners-club', 'the-s-hookah', 'kaizen-club', 'the-grand-anan-hotel-nightclub', 'nep-bar', 'ocean-bar-va-lounge', 'hop-sky-bar']);
 function barPage(b) {
   const c = cityOf(b.city), p = P(b), hk = hoursOk(b), pk = b.priceKnown !== false;
   const ov = BAR_SEO[b.slug] || null;
-  const title = ov && ov.title ? ov.title : clip(p ? `${b.name} ${c.name}: giá, menu, đặt bàn giảm ${b.deal}%` : (`${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn`.length <= 65 ? `${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn` : `${b.name} ${c.name}: giá, địa chỉ, đặt bàn`), 65);
+  const title0 = ov && ov.title ? ov.title : clip(p ? `${b.name} ${c.name}: giá, menu, đặt bàn giảm ${b.deal}%` : (`${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn`.length <= 65 ? `${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn` : `${b.name} ${c.name}: giá, địa chỉ, đặt bàn`), 65);
+  // Quán chưa xác nhận giờ: không hứa "giờ mở cửa" ở title. Quán nghi đóng cửa hoặc đang chờ xác nhận giữ nguyên.
+  const title = hk || GIU_TITLE.has(b.slug) ? title0 : title0.replace(/, giờ mở cửa(?=,)/, '');
   const desc = ov && ov.desc ? ov.desc : clip(`${b.name}, ${b.type.toLowerCase()} ở ${b.area}, ${c.name}.${hk ? ` Mở ${b.hours}.` : ''}${pk ? ` ${b.price[0]}k–${b.price[1]}k/người.` : ''} ${p ? `Đặt qua TopChill giảm ${b.deal}%${b.gpct ? `, giờ vàng giảm thêm ${b.gpct}%` : ''}${b.bonus ? ', ' + b.bonus.toLowerCase() : ''}.` : `${b.desc} Đặt bàn nhanh qua tổng đài TopChill.`}`, 160);
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [b.name, b.path]];
   const menu = [];
@@ -1631,7 +1635,8 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
   const bizImages = main ? mainLdImages(b, main, barCrops, capB) : (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m, capB));
   HUB_IMGS.set(b.path, [...barCrops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(b.imageSeo || [])]);
   /* Không ghi hotline TopChill vào telephone của quán (số đó thuộc Organization); đặt bàn qua TopChill ghi bằng ReserveAction. */
-  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), image: bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200),
+  const bizReal = GIU_TITLE.has(b.slug) ? bizImages : bizImages.filter(x => !/unsplash/i.test(x.creditText || ''));   // ảnh minh hoạ không khai là ảnh của quán
+  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), image: bizReal.length ? bizReal : bizImages.length ? bizImages : UNS(barImgs(b)[0], 1200),
     address: placeAddr(b.ward, b.area, c.name),
     potentialAction: { '@type': 'ReserveAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + bookHref(b), inLanguage: 'vi-VN' }, provider: { '@id': SITE + '/#org' } } };
   // Giờ mở cửa chỉ khi đã xác minh (hoursKnown === true), không đưa giờ ước tính vào schema.
