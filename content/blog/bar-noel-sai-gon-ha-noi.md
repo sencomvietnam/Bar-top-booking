@@ -36,12 +36,12 @@ Giá Sofitel tính theo khách, chưa gồm 5% phí phục vụ và thuế theo 
 | Quán | Giờ ngày 24/12 | Chương trình | Giá theo nguồn |
 |---|---|---|---|
 | [OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/), Bãi Trường, Phú Quốc | 16:00 đến 03:00 | 5 DJ, 2 sàn nhảy, 2 quầy bar, múa lửa, pháo hoa | Vé 200.000 đồng online, 250.000 đồng tại cửa; VIP 800.000 đồng. Chỉ vé VIP có bàn |
-| [Times Corner Sky Bar](/bar/times-corner-sky-bar/), Sunset Town, Phú Quốc | 17:30 đến 23:30 | "Christmas On The Sky": DJ, bartender biểu diễn lúc 20:15 và 21:15, pháo hoa và quà ông già Noel lúc 21:30 | Vé 399.000 đồng, gồm 1 ly cocktail Giáng sinh |
+| [Times Corner Sky Bar](/bar/times-corner-sky-bar/), Sunset Town, Phú Quốc | 17:30 đến 23:30 | "Christmas On The Sky": DJ, vũ công, bartender biểu diễn lúc 20:15 và 21:15, ông già Noel tặng quà, pháo hoa lúc 21:30 | Vé 399.000 đồng, gồm 1 ly cocktail Giáng sinh |
 | [Sailing Club Phu Quoc](/bar/sailing-club-phu-quoc/), Bãi Trường, Phú Quốc | Từ 15:30, giờ kết thúc hỏi quán | Tiệc hồ bơi, violin lúc 20:15, múa lửa lúc 21:00 | Bữa tối chi tối thiểu 700.000 đồng/người lớn |
 | [Sunset Beach Bar & Restaurant](/bar/sunset-beach-bar-va-restaurant/), Dương Đông, Phú Quốc | Từ 16:00 tới khuya | Nhạc sống bên biển | Vào cửa miễn phí |
 | [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/), Nha Trang | Hỏi quán | Beach party với DJ VINJAZ, MC MADDY, ban nhạc từ Sài Gòn, ông già Noel tặng quà | Set menu Giáng sinh 1.300.000 đồng/khách, kèm 1 ly vang nổ |
 
-Nguồn (xem ngày 23/12/2026): trang tổng hợp lịch sự kiện Phu Quoc Pulse chép lại bài của từng quán: [OCSEN](https://phuquocpulse.com/post/cmxlqzmrm0001yq1m8dbd7nf2?locale=en), [Times Corner](https://phuquocpulse.com/post/cmxxfpdav0001xq1pwtfqa6c8?locale=en), [Sailing Club Phu Quoc](https://phuquocpulse.com/post/cmwj3w4jd000dl708foro3j7t?locale=en), [Sunset Beach Bar](https://phuquocpulse.com/post/cmxlj1ful0001wm1mhwij7vvi?locale=en). Riêng Nha Trang lấy từ [trang của Sailing Club Nha Trang](https://sailingclubnhatrang.com/).
+Nguồn (xem ngày 23/12/2026): trang tổng hợp lịch sự kiện Phu Quoc Pulse chép lại bài của từng quán: [OCSEN](https://phuquocpulse.com/post/cmxlqzmrm0001yq1m8dbd7nf2?locale=en), [Times Corner](https://phuquocpulse.com/post/cmxxfpdav0001xq1pwtfqa6c8?locale=en), [Sailing Club Phu Quoc](https://phuquocpulse.com/post/cmwj3w4jd000dl708foro3j7t?locale=en), [Sunset Beach Bar](https://phuquocpulse.com/post/cmxlj1ful0001wm1mhwij7vvi?locale=en). Riêng Nha Trang lấy từ [trang của Sailing Club Nha Trang](https://sailingclubnhatrang.com/) (mục bài đăng Instagram trên trang chủ).
 
 ![Khách ngồi ghế lười ngắm hoàng hôn ở OCSEN Beach Bar & Club, Phú Quốc](/img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-02-topchill.webp)
 
@@ -59,7 +59,7 @@ Cả hai là bữa tối thanh toán trước, nên trước khi chuyển tiền
 
 **Cloud Sky Bar:** theo trang JM Marvel Hotel, khách sạn có Christmas Eve Dinner tại nhà hàng; chúng tôi chưa thấy nguồn chính thức nào nêu chương trình Noel riêng của quầy bar.
 
-**The Summit (Pan Pacific Hanoi):** [The Summit](/bar/the-summit-pan-pacific-hanoi/) ở tầng 20 có trà chiều Giáng sinh cho hai người, giá 700.000++ đồng hoặc 999.000++ đồng (bản có thêm Prosecco và cocktail). Tiệc tối 24/12 của khách sạn diễn ra 18:00–22:30 ở nhà hàng Pacifica, không phải quầy bar, giá 999.000++ đồng/người lớn. Nguồn: [CafeF](https://cafef.vn/mot-khach-san-ben-ho-tay-to-chuc-dai-tiec-don-mua-le-hoi-cuoi-nam-khach-duoc-thuong-thuc-do-uong-khong-gioi-han-ngam-phao-hoa-tu-tang-20-18826122211131556.chn), xem ngày 23/12/2026.
+**The Summit (Pan Pacific Hanoi):** [The Summit](/bar/the-summit-pan-pacific-hanoi/) ở tầng 20 có trà chiều Giáng sinh cho hai người, giá 700.000++ đồng hoặc 999.000++ đồng (bản có thêm Prosecco và cocktail). Tiệc tối 24/12 của khách sạn diễn ra 18:00–22:30 ở nhà hàng Pacifica, không phải quầy bar; bài báo ghi giá 999.000++ đồng/người lớn. Dấu "++" là giá chưa gồm thuế và phí phục vụ; bạn hãy gọi khách sạn xác nhận lại mức giá. Nguồn: [CafeF](https://cafef.vn/mot-khach-san-ben-ho-tay-to-chuc-dai-tiec-don-mua-le-hoi-cuoi-nam-khach-duoc-thuong-thuc-do-uong-khong-gioi-han-ngam-phao-hoa-tu-tang-20-18826122211131556.chn), xem ngày 23/12/2026.
 
 **Sài Gòn:** Hôtel des Arts Saigon có bữa tối Noel tại hai nhà hàng của khách sạn, không thuộc [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) (tầng 24, phường Xuân Hòa, khu Quận 3 cũ), nên chúng tôi không ghi đó là chương trình của quầy bar. Bạn hãy gọi hỏi giờ mở cửa đêm 24/12 và chỗ ngồi. Xem thêm [bar Quận 1](/bar-quan-1/), [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/) và [club Sài Gòn](/club-sai-gon/).
 
@@ -151,7 +151,7 @@ Tính đến 23/12/2026 có bảy quán: Le Club Bar và Angelina (Hà Nội), O
 
 ### Noel 2026 ở Phú Quốc đi bar nào?
 
-OCSEN có tiệc từ 16:00 đến 03:00, vé 200.000 đồng online. Times Corner Sky Bar có tiệc 17:30–23:30, vé 399.000 đồng gồm 1 ly cocktail. Sunset Beach Bar vào cửa miễn phí, có nhạc sống. Đây là thông tin từ trang tổng hợp sự kiện, xem ngày 23/12/2026, nên bạn hãy gọi 0838 000 222 xác nhận.
+OCSEN có tiệc từ 16:00 đến 03:00, vé 200.000 đồng online. Times Corner Sky Bar có tiệc 17:30–23:30, vé 399.000 đồng gồm 1 ly cocktail. Sailing Club Phu Quoc có tiệc hồ bơi từ 15:30 và bữa tối chi tối thiểu 700.000 đồng/người lớn. Sunset Beach Bar vào cửa miễn phí, có nhạc sống. Đây là thông tin từ trang tổng hợp sự kiện, xem ngày 23/12/2026, nên bạn hãy gọi 0838 000 222 xác nhận.
 
 ### Đặt bàn bar đêm Noel có phải đặt cọc không?
 
@@ -167,4 +167,4 @@ Theo điều khoản trên trang khách sạn, giá tính theo khách và chịu
 
 ### Đi bar Noel ở Đà Nẵng nên chọn quán nào?
 
-Nếu muốn quẩy, bạn xem New Phương Đông hoặc ADM Club. Nếu muốn ngồi chill, bạn xem Sky36, Horizon Bar, The Top Bar hoặc On The Radio Bar. Chương trình đêm 24/12 của các quán này chưa có, nên hãy gọi 0838 000 222 để hỏi.
+Nếu muốn quẩy, bạn xem New Phương Đông hoặc ADM Club. Nếu muốn ngồi chill, bạn xem Sky36, Horizon Bar, The Top Bar hoặc On The Radio Bar. Chúng tôi chưa thấy nguồn nêu chương trình đêm 24/12 của các quán này, nên bạn hãy gọi 0838 000 222 để hỏi.

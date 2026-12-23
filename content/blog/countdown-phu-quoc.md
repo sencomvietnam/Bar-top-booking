@@ -11,7 +11,7 @@ city: pq
 bars: [ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, ocsen-beach-bar-va-club, sunset-sanato-beach-club, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, night-beach, luna-bar, happy-bear-beer-bar]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Phú Quốc lớn nhất là Phu Quoc Mega Countdown 2027 tại Thị trấn Hoàng Hôn (Sunset Town). Khán đài mở từ 22:00 ngày 31/12/2026, pháo hoa bắn lúc 0 giờ và kéo dài khoảng 15 phút, vé online từ 970.000 đồng. Muốn dự tiệc ở bar, [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/), [OCSEN](/bar/ocsen-beach-bar-va-club/), [Sailing Club](/bar/sailing-club-phu-quoc/), [Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/) và AURA Beach Club (Mövenpick) có chương trình đêm này. Giữ bàn bar trên đảo, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+**Trả lời nhanh:** Countdown 2027 Phú Quốc lớn nhất là Phu Quoc Mega Countdown 2027 tại Thị trấn Hoàng Hôn (Sunset Town). Khán đài mở từ 22:00 ngày 31/12/2026, pháo hoa bắn lúc 0 giờ và kéo dài khoảng 15 phút, vé online từ 970.000 đồng. Muốn dự tiệc ở bar, [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/), [OCSEN](/bar/ocsen-beach-bar-va-club/) (đã hết vé online), [Sailing Club](/bar/sailing-club-phu-quoc/), [Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/) và AURA Beach Club (Mövenpick) có chương trình đêm này. Giữ bàn bar trên đảo, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Phần chọn quán ở dưới dùng giờ mở cửa và mức chi ngày thường, lấy từ trang quán trên TopChill; lịch đêm 31/12 bạn nên gọi hỏi trước. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -45,11 +45,11 @@ Nguồn: [Sun World, trang Phu Quoc Mega Countdown 2027](https://sunworld.vn/phu
 | AURA Beach Club, Mövenpick, bãi Ông Lang | 23:00 đến 01:00 | Người lớn 1.100.000 đồng nett; trẻ 6 đến dưới 12 tuổi 650.000 đồng nett |
 | Amber Sands Beach Club, Crowne Plaza Phu Quoc Starbay, Bãi Dài | 22:00 đến 01:00 | Người lớn 1.499.000++ đồng |
 
-Nguồn (xem ngày 23/12/2026): [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho giờ và giá trẻ em ở AURA; [Nara Travel Notes](https://naratravelnotes.com/new-years-eve-in-phu-quoc/) cho các giá còn lại. Nara là blog du lịch, không phải trang của khách sạn, nên bạn hãy hỏi khách sạn trước khi thanh toán. Giá "++" thường chưa gồm phí phục vụ và thuế. AURA và Crowne Plaza chưa có trang trên TopChill.
+Nguồn (xem ngày 23/12/2026): [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho giờ và giá trẻ em ở AURA; [Nara Travel Notes](https://naratravelnotes.com/new-years-eve-in-phu-quoc/) cho INK 360, giá người lớn ở AURA và Amber Sands; OCSEN, Sailing Club và Sunset Beach Bar lấy từ trang bán vé OCSEN và Phu Quoc Pulse (xem link bên dưới). Nara là blog du lịch, không phải trang của khách sạn, nên bạn hãy hỏi khách sạn trước khi thanh toán. Giá "++" thường chưa gồm phí phục vụ và thuế. AURA và Crowne Plaza chưa có trang trên TopChill.
 
 Ba tiệc bên biển đêm 31/12 có gì:
 
-- **OCSEN:** 4 DJ thay nhau, 2 sàn nhảy, 3 quầy bar, múa lửa, pháo hoa và lửa trại. [Trang bán vé của quán](https://www.ocsenbeachbar.com/event-details/nye-31-dec-2026-ocsen-beach-bar-club) báo đã hết vé; danh sách tiết mục từ [Phu Quoc Pulse](https://phuquocpulse.com/post/cmuwmvrgi0001jn04tlvhrhpp?locale=en).
+- **OCSEN:** các DJ chơi nối tiếp (đã nêu 4 tên, còn công bố thêm), 2 sàn nhảy, 3 quầy bar, múa lửa, pháo hoa và lửa trại. [Trang bán vé của quán](https://www.ocsenbeachbar.com/event-details/nye-31-dec-2026-ocsen-beach-bar-club) báo đã hết vé; danh sách tiết mục từ [Phu Quoc Pulse](https://phuquocpulse.com/post/cmuwmvrgi0001jn04tlvhrhpp?locale=en).
 - **Sailing Club:** The Grand Grill Gala từ 19:30, laser lúc 21:05, múa lửa lúc 23:15, sau đó DJ chơi đến 03:00. Nguồn: [Phu Quoc Pulse](https://phuquocpulse.com/post/cmwj3w4jd000dl708foro3j7t?locale=en).
 - **Sunset Beach Bar:** nhạc sống, DJ, múa lửa và pháo hoa lúc nửa đêm. Nguồn: [Phu Quoc Pulse](https://phuquocpulse.com/post/cmxliwutl0001zs1wgm9lkllz?locale=en).
 
@@ -99,7 +99,7 @@ Xem thêm [pub Phú Quốc](/pub-phu-quoc/). TopChill hiện chưa có trang clu
 - **Nhóm bạn:** Luna Bar nếu muốn ngồi muộn, mở đến 03:00 vào ngày thường.
 - **Gia đình có người lớn đi cùng:** Happy Bear có khu vui chơi trẻ em. Trẻ em không uống rượu bia; nội dung quầy bar chỉ dành cho người từ 18 tuổi trở lên.
 
-Xem thêm [bar Phú Quốc](/bar-phu-quoc/). Nếu còn cân nhắc điểm đến, bạn có thể đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) và [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/).
+Xem thêm [bar Phú Quốc](/bar-phu-quoc/). Nếu còn cân nhắc điểm đến, bạn có thể đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) và [bar Noel Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc](/blog/bar-noel-sai-gon-ha-noi/).
 
 Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/), [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/), [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 
@@ -118,7 +118,7 @@ Trang quán ghi "đặt bàn không cần cọc" và "giảm đến 15% bill", m
 
 ### Phú Quốc có bắn pháo hoa đêm 31/12/2026 không?
 
-Có. Trang Sun World ghi pháo hoa giao thừa lúc 0 giờ ngày 01/01/2027 tại Thị trấn Hoàng Hôn; Báo Đầu tư cho biết màn này kéo dài khoảng 15 phút. AURA Beach Club ở bãi Ông Lang cũng công bố có pháo hoa lúc nửa đêm.
+Có. Trang Sun World ghi pháo hoa giao thừa lúc 0 giờ ngày 01/01/2027 tại Thị trấn Hoàng Hôn; Báo Đầu tư cho biết màn này kéo dài khoảng 15 phút. Theo các nguồn đã kiểm, AURA Beach Club (bãi Ông Lang), Sunset Beach Bar (Dương Đông) và OCSEN (Bãi Trường) cũng nêu có pháo hoa trong chương trình đêm 31/12.
 
 ### Countdown Phú Quốc 2027 tổ chức ở đâu?
 

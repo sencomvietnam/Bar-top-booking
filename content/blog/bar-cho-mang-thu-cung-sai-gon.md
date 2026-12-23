@@ -9,6 +9,7 @@ coverAlt: "Sofa dọc ban công sân thượng Social Club Rooftop Bar, Sài Gò
 tags: [Sài Gòn, Thú cưng, Kinh nghiệm]
 city: sg
 bars: [social-club-rooftop-bar, banana-mama-rooftop-bar-va-kitchen-saigon, chill-skybar]
+barsTitle: "Một số bar Sài Gòn khác (chưa xác nhận nhận thú cưng)"
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Có, nhưng không nhiều. Bài này chọn 7 quán bar, pub từ hướng dẫn của Saigon Scene cập nhật tháng 11/2026. Chính sách có thể đổi, nên nhắn quán xác nhận điều kiện nhận chó và khu ngồi trước khi đi.

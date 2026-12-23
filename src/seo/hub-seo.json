@@ -1,8 +1,9 @@
 {
   "bar-hong-gai/": {
     "title": "Bar Hồng Gai, Hạ Long: 4 quán rooftop, cocktail, club",
+    "tip": "Các quán không nằm sát nhau, riêng Sky21 ở khu FLC trên đồi, nên bạn gọi xe khi di chuyển giữa các quán.",
     "desc": "Bar Hồng Gai, Hạ Long: 4 quán gồm rooftop, cocktail bar và club, ở phía bên kia cầu Bãi Cháy. Xem khu vực, ảnh, đặt bàn không cần cọc qua TopChill.",
-    "intro": "Hồng Gai là phía bên kia cầu Bãi Cháy của Hạ Long. Bãi Cháy có bãi tắm Sun Group, phố cổ Sun World Halong Park và phần lớn club, pub, beach club. Trong danh sách TopChill, khu Hồng Gai có lựa chọn cocktail bar, rooftop và club. Có bốn quán: Sky21 Bar & Lounge trên tầng 21 khách sạn FLC Grand Hạ Long, hai quán cocktail Love Drunkery và Circle Mixology & Bar, và Circle Social Club, nơi duy nhất mang hơi hướng club. Bạn có thể chọn một hoặc vài quán theo khu vực; hãy kiểm tra khoảng cách và giờ mở trước khi lên lịch. Nếu bạn muốn bãi biển và sàn nhảy đông, hãy xem khu Bãi Cháy thay vì Hồng Gai.",
+    "intro": "Trong trang này, Hồng Gai hiểu theo nghĩa rộng là phía đông cầu Bãi Cháy của Hạ Long, gồm cả khu đồi FLC. Bãi Cháy có bãi tắm Sun Group, phố cổ Sun World Halong Park và phần lớn club, pub, beach club. Trong danh sách TopChill, khu Hồng Gai có lựa chọn cocktail bar, rooftop và club. Có bốn quán: Sky21 Bar & Lounge trên tầng 21 khách sạn FLC Grand Hạ Long, hai quán cocktail Love Drunkery và Circle Mixology & Bar, và Circle Social Club, một social club kiêm lounge có nhạc và biểu diễn. Bạn có thể chọn một hoặc vài quán theo khu vực; hãy kiểm tra khoảng cách và giờ mở trước khi lên lịch. Nếu bạn muốn bãi biển và sàn nhảy đông, hãy xem khu Bãi Cháy thay vì Hồng Gai.",
     "quan": [
       "sky21-bar-va-lounge",
       "love-drunkery-cocktail-bar",
@@ -31,7 +32,7 @@
   "whisky-bar-sai-gon/": {
     "title": "Whisky bar Sài Gòn: 3 quán Quận 1, Thảo Điền",
     "desc": "Whisky bar Sài Gòn: Firkin Bar ở Quận 1, Dram Bar kiểu speakeasy ở Thảo Điền và quầy bar Park Hyatt. Đặt bàn không cần cọc qua TopChill.",
-    "intro": "Bạn có thể chọn whisky bar nhỏ để trò chuyện hoặc quầy bar khách sạn, tùy không khí mong muốn. Firkin Bar ở Quận 1 nằm sau một lối vào nhỏ và cầu thang hẹp, được giới thiệu là quán chuyên whisky; bạn nên hỏi danh mục hiện tại và đặt chỗ trước. Dram Bar ở Thảo Điền là speakeasy phía trên một nhà hàng, vào qua cánh cửa ẩn, lấy whisky làm trọng tâm và làm mới các công thức cocktail cổ điển. 2 Lam Son ở sảnh khách sạn Park Hyatt Sài Gòn là quầy bar khách sạn, mạnh về cocktail hương vị Việt hơn là tủ whisky. Người mới làm quen nên xem thêm bài whisky cho người mới trước khi chọn quán. Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cần cọc.",
+    "intro": "Bạn có thể chọn whisky bar nhỏ để trò chuyện hoặc quầy bar khách sạn, tùy không khí mong muốn. Firkin Bar ở Quận 1 nằm sau một lối vào nhỏ và cầu thang hẹp, được giới thiệu là quán chuyên whisky; bạn nên hỏi danh mục hiện tại và đặt chỗ trước. Dram Bar ở Thảo Điền là speakeasy phía trên một nhà hàng, vào qua cánh cửa ẩn, lấy whisky làm trọng tâm và làm mới các công thức cocktail cổ điển. 2 Lam Son ở sảnh khách sạn Park Hyatt Sài Gòn là quầy bar khách sạn phục vụ martini, cocktail cổ điển và vài ly lấy cảm hứng từ hương vị Việt, không phải quán chuyên whisky. Người mới làm quen nên xem thêm bài whisky cho người mới trước khi chọn quán. Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cần cọc.",
     "quan": [
       "firkin-bar",
       "dram-bar",
