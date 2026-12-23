@@ -1,6 +1,6 @@
 ---
 title: "Countdown 2027 Vũng Tàu: đi bar đêm 31/12, đặt bàn"
-description: "Countdown 2027 Vũng Tàu đêm 31/12/2026: Quảng trường Tháp Tam Thắng từ 20:00, pháo hoa dự kiến 0 giờ, rooftop, club, lounge và cách đặt bàn."
+description: "Countdown 2027 Vũng Tàu đêm 31/12/2026: Quảng trường Tháp Tam Thắng từ 20:00, pháo hoa dự kiến 0 giờ, rooftop, club, cocktail bar và cách đặt bàn."
 keyword: "countdown 2027 vũng tàu"
 date: 2026-12-11
 updated: 2026-12-23
@@ -8,14 +8,14 @@ cover: /img/bars/vt/195-breeze-rooftop-bar/breeze-rooftop-bar-rooftop-vung-tau-k
 coverAlt: "TopChill: không gian Breeze Rooftop Bar, Vũng Tàu"
 tags: [Countdown, Giao thừa, Vũng Tàu]
 city: vt
-bars: [on-the-top-bar-ibis-styles, breeze-rooftop-bar, finno-messymood, oasky-restaurant-va-lounge, black-pearl-bar, tgt-disco-club, gazebo-beach-front-lounge-va-cafe, deja-vu-cocktail-bar, habana-colorful-beach-bar]
+bars: [on-the-top-bar-ibis-styles, breeze-rooftop-bar, oasky-restaurant-va-lounge, black-pearl-bar, tgt-disco-club, deja-vu-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
 **Trả lời nhanh:** Countdown 2027 Vũng Tàu diễn ra tại Quảng trường Tháp Tam Thắng, từ 20:00 ngày 31/12/2026 đến 01:00 ngày 01/01/2027, pháo hoa dự kiến bắn lúc 0 giờ. Đây là đêm mở màn lễ hội "Khơi sóng bình minh" (tên tiếng Anh Waverous 2027), kéo dài đến 03/01/2027. Giờ lấy từ kế hoạch của UBND TP.HCM do báo chí dẫn lại, có thể điều chỉnh sát ngày. Muốn ngồi bar thay vì đứng ở quảng trường, bạn chọn quán ở dưới rồi gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Đến ngày 23/12/2026, chúng tôi tìm thấy một tiệc countdown đã công bố ở Vũng Tàu: "Viva! World Colours" của khách sạn The IMPERIAL, vé từ 450.000 đồng. Chưa thấy bar, club hay rooftop nào trong danh sách bên dưới công bố chương trình riêng cho đêm 31/12.
 
-Bạn muốn ngồi quán thay vì đứng ở quảng trường thì có rooftop, club, lounge và cocktail bar. Giờ và mức chi bên dưới là của ngày thường, lấy từ trang quán trên TopChill; lịch đêm 31/12 bạn cần gọi hỏi. Nội dung dành cho người từ 18 tuổi trở lên.
+Bạn muốn ngồi quán thay vì đứng ở quảng trường thì có rooftop, club và cocktail bar. Giờ và mức chi bên dưới là của ngày thường, lấy từ trang quán trên TopChill; lịch đêm 31/12 bạn cần gọi hỏi. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Lịch countdown và pháo hoa Vũng Tàu đêm 31/12
 
@@ -49,14 +49,13 @@ Nguồn: [trang bán vé của The IMPERIAL](https://countdownparty.imperialhote
 
 - [On The Top Bar – ibis Styles](/bar/on-the-top-bar-ibis-styles/), Thắng Tam: rooftop cạnh hồ bơi, nhìn ra Bãi Sau, có những đêm DJ. Mở 15:30 đến 23:00, mức chi 400.000đ đến 1.300.000đ mỗi người.
 - [Breeze Rooftop Bar](/bar/breeze-rooftop-bar/), Phường 2: ở khách sạn Fusion Suites, có hồ bơi vô cực nhìn ra biển và thành phố. Mở 10:00 đến 23:00, mức chi 500.000đ đến 900.000đ mỗi người.
-- [FINNO Messymood](/bar/finno-messymood/), Phường 1: quầy cocktail ở khách sạn Rex, nhìn ra biển và thành phố. Mở 16:30 đến 00:00, mức chi 400.000đ đến 1.100.000đ mỗi người.
 - [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), Thắng Tam: rooftop nhìn bao quát thành phố và biển, tối cuối tuần thường có sự kiện theo mô tả của quán. Mở 17:00 đến 02:00, mức chi 400.000đ đến 700.000đ mỗi người.
 
 ![Không gian On The Top Bar – ibis Styles, rooftop bar ở Thắng Tam, Vũng Tàu](/img/bars/vt/196-on-the-top-bar-ibis-styles/on-the-top-bar-ibis-styles-rooftop-vung-tau-khong-gian-01-topchill.webp)
 
 ![Không gian OASKY Restaurant & Lounge, rooftop bar ở Thắng Tam, Vũng Tàu](/img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp)
 
-Mấy quán đóng 23:00 hoặc 00:00 vào ngày thường, vì vậy bạn nên hỏi trước xem quán có mở qua giờ chuyển năm không. Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/).
+On The Top Bar và Breeze đóng 23:00 vào ngày thường, vì vậy bạn nên hỏi trước xem quán có mở qua giờ chuyển năm không. Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/).
 
 ### Club quẩy
 
@@ -67,13 +66,11 @@ Mấy quán đóng 23:00 hoặc 00:00 vào ngày thường, vì vậy bạn nên
 
 Xem thêm [club Vũng Tàu](/club-vung-tau/).
 
-### Lounge, cocktail và beach bar
+### Cocktail bar ngồi trò chuyện
 
-- [Gazebo Beach Front Lounge & Cafe](/bar/gazebo-beach-front-lounge-va-cafe/), Phường 2: lounge ngay mặt Bãi Trước, ban ngày bán cà phê, tối có cocktail. Mở 08:00 đến 23:00, mức chi 400.000đ đến 700.000đ mỗi người.
 - [Déjà Vu Cocktail Bar](/bar/deja-vu-cocktail-bar/), Phường 1: không gian ấm cúng, nhạc vừa phải để trò chuyện. Mở 18:30 đến 02:00, mức chi 350.000đ đến 650.000đ mỗi người.
-- [Habana Colorful Beach Bar](/bar/habana-colorful-beach-bar/), Thắng Tam, khu Bãi Sau: beach bar ngoài trời, thường có acoustic, DJ, biểu diễn theo mô tả của quán. Mức chi 500.000đ đến 1.400.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 
-![Không gian Habana Colorful Beach Bar, beach club ở Thắng Tam, Vũng Tàu](/img/bars/vt/199-habana-colorful-beach-bar/habana-colorful-beach-bar-beach-club-vung-tau-khong-gian-01-topchill.webp)
+![Quầy pha chế Déjà Vu Cocktail Bar, Phường 1, Vũng Tàu](/img/bars/vt/201-deja-vu-cocktail-bar/deja-vu-cocktail-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp)
 
 Xem thêm [lounge Vũng Tàu](/lounge-vung-tau/), [cocktail bar Vũng Tàu](/cocktail-bar-vung-tau/) và [pub Vũng Tàu](/pub-vung-tau/).
 
@@ -114,7 +111,7 @@ Chương trình "Khơi sóng bình minh" chạy từ 20:00 ngày 31/12/2026 đ�
 
 ### Rooftop nào ở Vũng Tàu mở qua nửa đêm?
 
-Theo trang quán, ngày thường OASKY mở đến 02:00, FINNO Messymood đến 00:00; On The Top Bar và Breeze đóng 23:00. Hãy hỏi lịch đêm 31/12.
+Theo trang quán, ngày thường OASKY mở đến 02:00; On The Top Bar và Breeze đóng 23:00. Hãy hỏi lịch đêm 31/12.
 
 ### Muốn quẩy qua nửa đêm ở Vũng Tàu thì chọn quán nào?
 

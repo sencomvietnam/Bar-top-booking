@@ -8,7 +8,7 @@ cover: /img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong
 coverAlt: "TopChill: không gian Brilliant Top Bar, Đà Nẵng"
 tags: [Countdown, Giao thừa, Đà Nẵng]
 city: dn
-bars: [brilliant-top-bar, endless-summer-rooftop-bar-va-lounge-da-nang, horizon-bar, sky-21-bar-va-bistro, adm-club-da-nang, new-phuong-dong, new-golden-pine-pub-va-club, the-craftsman-cocktail-bar, te-cocktail-bar, maia-beach-bar, vive-oceane-beach-club, on-the-radio-bar]
+bars: [brilliant-top-bar, endless-summer-rooftop-bar-va-lounge-da-nang, horizon-bar, sky-21-bar-va-bistro, adm-club-da-nang, new-golden-pine-pub-va-club, the-craftsman-cocktail-bar, te-cocktail-bar, maia-beach-bar, vive-oceane-beach-club, on-the-radio-bar]
 author: "Ban biên tập TopChill"
 ---
 **Trả lời nhanh:** Countdown 2027 Đà Nẵng có ba điểm vào đêm 31/12/2026: phố đi bộ Bạch Đằng (23:00 đến 00:15), Công viên Biển Đông (từ 19:00 hoặc 22:00 tùy nguồn) và Quảng trường biển Tam Thanh (từ 22:00, ở khu Tam Kỳ cũ, xa trung tâm). Lúc 0 giờ có pháo hoa không nổ dọc phố Bạch Đằng và trên thuyền hoa, cầu Rồng phun lửa, phun nước. Muốn đếm ngược trên cao, hai rooftop đã công bố tiệc là [Horizon](/bar/horizon-bar/) (Four Points by Sheraton) và BlackOut Rooftop Bar (Radisson RED). Đây là kế hoạch đã công bố, có thể điều chỉnh sát ngày. Cần giữ bàn bar, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
@@ -58,10 +58,9 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/).
 ### Club quẩy qua nửa đêm
 
 - [ADM Club Đà Nẵng](/bar/adm-club-da-nang/), Hải Châu: mở 20:00 đến 04:00, mức chi 500.000đ đến 1.100.000đ mỗi người.
-- [New Phương Đông](/bar/new-phuong-dong/), Hải Châu: club lâu năm, mở 20:00 đến 03:00, mức chi 450.000đ đến 1.350.000đ mỗi người.
 - [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/), Sơn Trà: thường có DJ, mở 20:00 đến 04:00, mức chi 450.000đ đến 750.000đ mỗi người.
 
-![Không gian New Phương Đông, club ở Hải Châu, Đà Nẵng](/img/bars/dn/61-new-phuong-dong/new-phuong-dong-club-da-nang-khong-gian-01-topchill.webp)
+![Không gian ADM Club Đà Nẵng, club ở Hải Châu](/img/bars/dn/230-adm-club-da-nang/adm-club-da-nang-club-da-nang-khong-gian-02-topchill.webp)
 
 Danh sách đầy đủ ở [club Đà Nẵng](/club-da-nang/).
 
@@ -121,7 +120,7 @@ Theo trang quán, Brilliant Top Bar đóng 23:00, Endless Summer và Sky 21 đó
 
 ### Muốn quẩy qua nửa đêm ở Đà Nẵng thì chọn quán nào?
 
-Theo giờ trên trang quán, ADM Club Đà Nẵng và New Golden Pine Pub & Club mở đến 04:00, New Phương Đông đến 03:00. Gọi 0838 000 222 để biết lịch đêm 31/12.
+Theo giờ trên trang quán, ADM Club Đà Nẵng và New Golden Pine Pub & Club mở đến 04:00. Gọi 0838 000 222 để biết lịch đêm 31/12.
 
 ### Đặt bàn countdown ở Đà Nẵng có phải đặt cọc không?
 
