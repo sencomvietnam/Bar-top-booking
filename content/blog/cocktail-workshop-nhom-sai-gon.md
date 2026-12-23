@@ -16,7 +16,7 @@ author: "Ban biên tập TopChill"
 
 ## Workshop trải nghiệm khác học nghề thế nào?
 
-Hình dung một buổi tối cả nhóm gọi đồ xong là mỗi người cắm mặt vào điện thoại. Đổi buổi đó thành một lần đứng sau quầy tự pha, cả nhóm có việc để làm, để cười và để kể lại. Vì vậy workshop cocktail hợp với nhóm bạn, đồng nghiệp hoặc dịp sinh nhật.
+Ở workshop, cả nhóm đứng sau quầy tự pha thay vì chỉ ngồi gọi đồ. Vì vậy workshop cocktail hợp với nhóm bạn, đồng nghiệp hoặc dịp sinh nhật.
 
 Cần phân biệt hai thứ dễ nhầm:
 

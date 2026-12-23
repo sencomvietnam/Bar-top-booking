@@ -87,7 +87,7 @@ Xem lịch từng thành phố ở [countdown Hà Nội](/blog/countdown-ha-noi/
 
 ![Không gian OASKY Restaurant & Lounge, rooftop ở Thắng Tam, Vũng Tàu](/img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp)
 
-Lịch theo thành phố: [countdown Đà Nẵng](/blog/countdown-da-nang/), [countdown Nha Trang](/blog/countdown-nha-trang/), [countdown Vũng Tàu](/blog/countdown-vung-tau/). Kết hợp sinh nhật: [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/).
+Lịch theo thành phố: [countdown Đà Nẵng](/blog/countdown-da-nang/), [countdown Nha Trang](/blog/countdown-nha-trang/), [countdown Vũng Tàu](/blog/countdown-vung-tau/), [countdown Phú Quốc](/blog/countdown-phu-quoc/). Quán đã kín chỗ: [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/). Kết hợp sinh nhật: [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/).
 
 ## Mẫu tin nhắn đặt bàn, chép dùng luôn
 

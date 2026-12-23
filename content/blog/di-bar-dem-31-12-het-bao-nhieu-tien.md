@@ -105,7 +105,7 @@ Nhóm này là tiệc và bữa tối ở khách sạn lớn:
 
 Đặt qua TopChill không cần cọc. Gói sự kiện do quán bán thì điều kiện thanh toán theo quán. Sau khi uống, bạn đừng tự lái xe.
 
-Muốn so thêm theo thành phố, xem [countdown Hà Nội](/blog/countdown-ha-noi/), [countdown Sài Gòn](/blog/countdown-sai-gon/), [countdown Đà Nẵng](/blog/countdown-da-nang/) và [countdown Phú Quốc](/blog/countdown-phu-quoc/). Muốn biết giá bàn ngày thường của club, đọc [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/); muốn biết đặt bàn có cọc không, đọc [đặt bàn bar không cọc](/blog/dat-ban-bar-khong-coc/).
+Muốn so thêm theo thành phố, xem [countdown Hà Nội](/blog/countdown-ha-noi/), [countdown Sài Gòn](/blog/countdown-sai-gon/), [countdown Đà Nẵng](/blog/countdown-da-nang/), [countdown Phú Quốc](/blog/countdown-phu-quoc/), [countdown Đà Lạt](/blog/countdown-da-lat/) và [countdown Hạ Long](/blog/countdown-ha-long/). Muốn biết giá bàn ngày thường của club, đọc [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/); muốn biết đặt bàn có cọc không, đọc [đặt bàn bar không cọc](/blog/dat-ban-bar-khong-coc/).
 
 :::cta
 Hỏi giá và giữ bàn đêm 31/12

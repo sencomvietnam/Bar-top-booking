@@ -1,0 +1,88 @@
+{
+  "bar-hong-gai/": {
+    "title": "Bar Hồng Gai, Hạ Long: 4 quán rooftop, cocktail, club",
+    "desc": "Bar Hồng Gai, Hạ Long: 4 quán gồm rooftop, cocktail bar và club, ở phía bên kia cầu Bãi Cháy. Xem khu vực, ảnh, đặt bàn không cần cọc qua TopChill.",
+    "intro": "Hồng Gai là phía bên kia cầu Bãi Cháy của Hạ Long. Bãi Cháy có bãi tắm Sun Group, phố cổ Sun World Halong Park và phần lớn club, pub, beach club. Trong danh sách TopChill, khu Hồng Gai có lựa chọn cocktail bar, rooftop và club. Có bốn quán: Sky21 Bar & Lounge trên tầng 21 khách sạn FLC Grand Hạ Long, hai quán cocktail Love Drunkery và Circle Mixology & Bar, và Circle Social Club, nơi duy nhất mang hơi hướng club. Bạn có thể chọn một hoặc vài quán theo khu vực; hãy kiểm tra khoảng cách và giờ mở trước khi lên lịch. Nếu bạn muốn bãi biển và sàn nhảy đông, hãy xem khu Bãi Cháy thay vì Hồng Gai.",
+    "quan": [
+      "sky21-bar-va-lounge",
+      "love-drunkery-cocktail-bar",
+      "circle-mixology-va-bar",
+      "circle-social-club"
+    ],
+    "faq": [
+      {
+        "q": "Bar Hồng Gai khác bar Bãi Cháy thế nào?",
+        "a": "Bãi Cháy có bãi tắm, phố cổ Sun World và phần lớn club, pub, beach club. Hồng Gai nằm bên kia cầu Bãi Cháy; danh sách TopChill ở đây có cocktail bar, rooftop và club."
+      },
+      {
+        "q": "Ở Hồng Gai có những quán nào trên TopChill?",
+        "a": "Bốn quán: Sky21 Bar & Lounge (rooftop), Love Drunkery Cocktail Bar và Circle Mixology & Bar (cocktail bar), Circle Social Club (club)."
+      },
+      {
+        "q": "Muốn ngồi chậm, nói chuyện thì chọn quán nào?",
+        "a": "Love Drunkery và Circle Mixology & Bar hợp cặp đôi hoặc nhóm nhỏ; Sky21 hợp buổi hẹn có view. Circle Social Club nghiêng về nhạc và biểu diễn."
+      },
+      {
+        "q": "Đặt bàn bar Hồng Gai có cần đặt cọc không?",
+        "a": "Không. Bạn gọi tổng đài TopChill để giữ bàn và hỏi giờ mở cửa, không cần cọc."
+      }
+    ]
+  },
+  "whisky-bar-sai-gon/": {
+    "title": "Whisky bar Sài Gòn: 3 quán Quận 1, Thảo Điền",
+    "desc": "Whisky bar Sài Gòn: Firkin Bar ở Quận 1, Dram Bar kiểu speakeasy ở Thảo Điền và quầy bar Park Hyatt. Đặt bàn không cần cọc qua TopChill.",
+    "intro": "Bạn có thể chọn whisky bar nhỏ để trò chuyện hoặc quầy bar khách sạn, tùy không khí mong muốn. Firkin Bar ở Quận 1 nằm sau một lối vào nhỏ và cầu thang hẹp, được giới thiệu là quán chuyên whisky; bạn nên hỏi danh mục hiện tại và đặt chỗ trước. Dram Bar ở Thảo Điền là speakeasy phía trên một nhà hàng, vào qua cánh cửa ẩn, lấy whisky làm trọng tâm và làm mới các công thức cocktail cổ điển. 2 Lam Son ở sảnh khách sạn Park Hyatt Sài Gòn là quầy bar khách sạn, mạnh về cocktail hương vị Việt hơn là tủ whisky. Người mới làm quen nên xem thêm bài whisky cho người mới trước khi chọn quán. Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cần cọc.",
+    "quan": [
+      "firkin-bar",
+      "dram-bar",
+      "2-lam-son"
+    ],
+    "faq": [
+      {
+        "q": "Firkin Bar có nhiều lựa chọn whisky không?",
+        "a": "Firkin Bar được giới thiệu là quán chuyên whisky; hãy hỏi quán về danh mục hiện tại."
+      },
+      {
+        "q": "Dram Bar ở đâu và vào bằng cách nào?",
+        "a": "Dram Bar ở Thảo Điền, nằm phía trên một nhà hàng và vào qua một cánh cửa ẩn bên cạnh. Gọi tổng đài TopChill để lấy địa chỉ chính xác."
+      },
+      {
+        "q": "Người mới uống whisky nên chọn quán nào?",
+        "a": "Quán nhỏ có bartender tư vấn, như Firkin Bar hoặc Dram Bar, là điểm khởi đầu dễ. Bạn có thể xem bài whisky cho người mới để biết cách gọi từng ly nhỏ."
+      },
+      {
+        "q": "Đặt bàn whisky bar Sài Gòn có cần đặt cọc không?",
+        "a": "Không. Bạn gọi tổng đài TopChill để giữ bàn, không cần cọc."
+      }
+    ]
+  },
+  "lounge-ha-long/": {
+    "title": "Lounge Hạ Long: 4 quán ngồi lâu ở Hồng Gai, Bãi Cháy",
+    "desc": "Lounge Hạ Long: DG Lounge, Sky21 Bar & Lounge, Circle Social Club và Hot Pub Cafe & Lounge, chọn theo khu vực. Đặt bàn không cần cọc qua TopChill.",
+    "intro": "Lounge thường có chỗ ngồi để trò chuyện; âm nhạc và không khí thay đổi theo quán và từng đêm. Ở Hạ Long, mỗi quán đi theo một hướng khác nhau. Sky21 Bar & Lounge ở tầng 21 khách sạn FLC Grand Hạ Long, hợp buổi hẹn ngắm vịnh lúc hoàng hôn. DG Lounge ở phường Hồng Hà có màn LED lớn sau sân khấu DJ, nghiêng về tiếp khách và sinh nhật. Circle Social Club ở phường Hồng Gai giống một social club kiêm lounge, không gian dựng theo ý tưởng hang đá dưới đáy biển, có khu riêng cho nhóm đông. Hot Pub Cafe & Lounge ở Bãi Cháy nằm trong khu phố cổ Sun World Halong Park. Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cần cọc.",
+    "quan": [
+      "dg-lounge",
+      "sky21-bar-va-lounge",
+      "circle-social-club",
+      "hot-pub-cafe-va-lounge"
+    ],
+    "faq": [
+      {
+        "q": "Lounge Hạ Long nào hợp đi hẹn hò?",
+        "a": "Sky21 Bar & Lounge ở tầng 21 có view vịnh, hợp buổi hẹn. Bạn nên gọi tổng đài TopChill để hỏi giờ mở cửa và chỗ ngồi còn trống."
+      },
+      {
+        "q": "Nhóm đông nên chọn lounge nào?",
+        "a": "Circle Social Club có khu riêng cho nhóm đông. DG Lounge cũng hợp sinh nhật và nhóm bạn; nên giữ chỗ trước vào giờ đông khách."
+      },
+      {
+        "q": "Lounge Hạ Long tập trung ở khu nào?",
+        "a": "Ở Hồng Gai (Sky21, Circle Social Club), phường Hồng Hà (DG Lounge) và Bãi Cháy (Hot Pub Cafe & Lounge)."
+      },
+      {
+        "q": "Đặt bàn lounge ở Hạ Long có cần đặt cọc không?",
+        "a": "Không. Gọi tổng đài TopChill để giữ bàn, không cần cọc."
+      }
+    ]
+  }
+}

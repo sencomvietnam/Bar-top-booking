@@ -71,8 +71,11 @@ Không có bàn không có nghĩa là mất đêm countdown. Mỗi thành phố 
 - **Đà Nẵng:** phố đi bộ Bạch Đằng 23:00 – 00:15, cầu Rồng phun lửa, pháo hoa không nổ. Xem [countdown Đà Nẵng](/blog/countdown-da-nang/).
 - **Nha Trang:** pháo hoa tầm thấp 23:59 ở Quảng trường 2 Tháng 4 và Quảng trường 16 Tháng 4. Xem [countdown Nha Trang](/blog/countdown-nha-trang/).
 - **Vũng Tàu và Phú Quốc:** lịch công cộng và quán có chương trình nằm ở [countdown Vũng Tàu](/blog/countdown-vung-tau/) và [countdown Phú Quốc](/blog/countdown-phu-quoc/).
+- **Đà Lạt và Hạ Long:** xem [countdown Đà Lạt](/blog/countdown-da-lat/) và [countdown Hạ Long](/blog/countdown-ha-long/).
 
 Nếu muốn chọn quán theo thành phố, xem danh sách [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/). Giờ mở cửa trên trang quán là giờ thường ngày.
+
+Trước khi ra khỏi nhà, xem [giá vé và bàn đêm 31/12 đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/) và [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/).
 
 Một lưu ý cuối: đêm đông người, hãy sắp xếp người không uống rượu bia lái xe hoặc đi xe công cộng, taxi, xe công nghệ. Không lái xe sau khi uống.
 

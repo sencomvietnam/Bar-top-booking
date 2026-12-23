@@ -6362,7 +6362,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Workshop14 là quán cocktail nhỏ, ẩn sau một cánh cổng gỗ truyền thống trong ngõ 5 Từ Hoa, Quảng An, Tây Hồ, gần chùa Kim Liên ven Hồ Tây. Quán do bartender Rich McDonough sáng lập, xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025, nhận giải Campari One To Watch và lên hạng 34 năm 2026. Không gian tối giản, yên tĩnh, hợp với người yêu cocktail; nên đặt chỗ trước.",
+      "desc": "Workshop14 là quán cocktail nhỏ, ẩn sau một cánh cổng gỗ truyền thống ở Quảng An, Tây Hồ, gần Hồ Tây. Quán do một đội ngũ gồm các nhà sáng lập và chuyên gia đồ uống xây dựng, xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025, nhận giải Campari One To Watch và lên hạng 34 năm 2026. Không gian tối giản, yên tĩnh, hợp với người yêu cocktail; nên đặt chỗ trước.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -6400,10 +6400,10 @@
           "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 1/5 | TopChill",
           "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 1/5"
         },
-    {
-      "n": "VnExpress International",
-      "u": "https://e.vnexpress.net/news/travel/places/2-vietnamese-bars-ranked-among-50-best-in-asia-5102995.html"
-    },
+        {
+          "n": "VnExpress International",
+          "u": "https://e.vnexpress.net/news/travel/places/2-vietnamese-bars-ranked-among-50-best-in-asia-5102995.html"
+        },
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp",
           "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 2/5",
@@ -9591,13 +9591,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        450,
-        950
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "Đêm DJ",
       "dress": "",
-      "desc": "Zenith Bar là sky bar trên tầng trên cùng của khách sạn Meliá Vinpearl Hue, 50A Hùng Vương, với tầm nhìn toàn cảnh thành phố và sông Hương. Không gian ngoài trời, phục vụ cocktail cùng nhạc DJ vào buổi tối, là chỗ đẹp để ngắm hoàng hôn trên cố đô. Phù hợp cho cặp đôi hoặc nhóm nhỏ muốn ngắm Huế về đêm từ trên cao.",
+      "desc": "Zenith Bar nằm trên tầng 34 của khách sạn Meliá Vinpearl Hue, phường Thuận Hóa, nên từ chỗ ngồi bạn nhìn bao quát thành phố. Nếu muốn ngắm hoàng hôn rồi xem đèn Huế lên, bạn nên đến sớm một chút để kịp chọn chỗ ngắm trời chuyển màu.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -9628,35 +9628,71 @@
       "imageSeo": [
         {
           "src": "/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-01-topchill.webp",
-          "alt": "Zenith Bar – Rooftop bar Thuận Hóa, Huế: không gian ảnh 1/5",
+          "alt": "Hành lang vách cây xanh, cửa kính nhìn thành phố tại Zenith Bar Huế, TopChill",
           "title": "Zenith Bar – Rooftop bar Huế – ảnh 1/5 | TopChill",
-          "caption": "Không gian Zenith Bar, rooftop bar ở Thuận Hóa, Huế – ảnh 1/5"
+          "caption": "Hành lang vách cây xanh, cửa kính nhìn thành phố tại Zenith Bar Huế, TopChill"
         },
         {
           "src": "/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-02-topchill.webp",
-          "alt": "Zenith Bar – Rooftop bar Thuận Hóa, Huế: không gian ảnh 2/5",
+          "alt": "Sofa mây cạnh cửa kính nhìn xuống sông tại Zenith Bar Huế, TopChill",
           "title": "Zenith Bar – Rooftop bar Huế – ảnh 2/5 | TopChill",
-          "caption": "Không gian Zenith Bar, rooftop bar ở Thuận Hóa, Huế – ảnh 2/5"
+          "caption": "Sofa mây cạnh cửa kính nhìn xuống sông tại Zenith Bar Huế, TopChill"
         },
         {
           "src": "/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-03-topchill.webp",
-          "alt": "Zenith Bar – Rooftop bar Thuận Hóa, Huế: không gian ảnh 3/5",
+          "alt": "Lối đi vách cây xanh và cửa kính tại Zenith Bar Huế, TopChill",
           "title": "Zenith Bar – Rooftop bar Huế – ảnh 3/5 | TopChill",
-          "caption": "Không gian Zenith Bar, rooftop bar ở Thuận Hóa, Huế – ảnh 3/5"
+          "caption": "Lối đi vách cây xanh và cửa kính tại Zenith Bar Huế, TopChill"
         },
         {
           "src": "/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-04-topchill.webp",
-          "alt": "Zenith Bar – Rooftop bar Thuận Hóa, Huế: không gian ảnh 4/5",
+          "alt": "Cửa sổ nhìn ra thành phố, cầu và sông tại Zenith Bar Huế, TopChill",
           "title": "Zenith Bar – Rooftop bar Huế – ảnh 4/5 | TopChill",
-          "caption": "Không gian Zenith Bar, rooftop bar ở Thuận Hóa, Huế – ảnh 4/5"
+          "caption": "Cửa sổ nhìn ra thành phố, cầu và sông tại Zenith Bar Huế, TopChill"
         },
         {
           "src": "/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-05-topchill.webp",
-          "alt": "Zenith Bar – Rooftop bar Thuận Hóa, Huế: không gian ảnh 5/5",
+          "alt": "Đĩa taco món nhẹ và ly vang trắng tại Zenith Bar Huế, TopChill",
           "title": "Zenith Bar – Rooftop bar Huế – ảnh 5/5 | TopChill",
-          "caption": "Không gian Zenith Bar, rooftop bar ở Thuận Hóa, Huế – ảnh 5/5"
+          "caption": "Đĩa taco món nhẹ và ly vang trắng tại Zenith Bar Huế, TopChill"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Không khí ở đây nghiêng về thư thả, hợp với người muốn ngồi trò chuyện sau một ngày đi nhiều. Thực đơn có cocktail và mocktail. Ngoài đồ uống còn có vài món ăn nhẹ để nhâm nhi. Giờ hoạt động chưa được xác nhận; hãy gọi tổng đài TopChill để kiểm tra trước khi đi. Zenith hợp với cặp đôi, nhóm bạn nhỏ hoặc bất kỳ ai muốn ngắm Huế từ trên cao trong một buổi hẹn nhẹ nhàng."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Zenith Bar ở đâu và mở cửa lúc nào?",
+            "a": "Quán ở tầng 34 khách sạn Meliá Vinpearl Hue, phường Thuận Hóa. Giờ hoạt động chưa được xác nhận; hãy gọi tổng đài TopChill để kiểm tra trước khi đi."
+          },
+          {
+            "q": "Nên đến lúc nào để ngắm cảnh đẹp nhất?",
+            "a": "Khoảng hoàng hôn, rồi ngồi lại khi đèn thành phố lên."
+          },
+          {
+            "q": "Quán có gì để uống?",
+            "a": "Có cocktail, mocktail và vài món ăn nhẹ. Hãy hỏi thực đơn hiện tại khi đặt bàn."
+          }
+        ],
+        "src": [
+          {
+            "n": "Vinwonders",
+            "u": "https://vinwonders.com/en/wonderpedia/news/hue-bars/"
+          },
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/1827746"
+          },
+          {
+            "n": "The Saigon Times",
+            "u": "https://english.thesaigontimes.vn/?p=387679"
+          }
+        ]
+      }
     },
     {
       "id": 122,
@@ -12758,13 +12794,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        400,
-        900
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Sky21 Bar & Lounge nằm trên tầng 21 khách sạn FLC Grand Hạ Long, đường Nguyễn Văn Cừ, với tầm nhìn toàn cảnh vịnh Hạ Long. Không gian lounge lịch sự, phục vụ cocktail và đồ uống từ chiều tối đến đêm. Nơi đây thường được chọn để tiếp khách, gặp gỡ đối tác hoặc hẹn hò ngắm vịnh về đêm.",
+      "desc": "Sky21 Bar & Lounge nằm ở tầng 21 của khách sạn FLC Grand Hạ Long, khu Hồng Gai, có tầm nhìn ra vịnh Hạ Long. Nếu muốn ngắm hoàng hôn và cảnh đèn thành phố, bạn có thể hỏi trước giờ mở cửa phù hợp.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -12798,35 +12834,67 @@
       "imageSeo": [
         {
           "src": "/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-01-topchill.webp",
-          "alt": "Sky21 Bar & Lounge – Rooftop bar Hồng Gai, Hạ Long: không gian ảnh 1/5",
+          "alt": "Sảnh Sky21 Bar & Lounge Hạ Long, tường đèn hổ phách, ghế hồng vàng, TopChill",
           "title": "Sky21 Bar & Lounge – Rooftop bar Hạ Long – ảnh 1/5 | TopChill",
-          "caption": "Không gian Sky21 Bar & Lounge, rooftop bar ở Hồng Gai, Hạ Long – ảnh 1/5"
+          "caption": "Sảnh Sky21 Bar & Lounge Hạ Long, tường đèn hổ phách, ghế hồng vàng, TopChill"
         },
         {
           "src": "/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-02-topchill.webp",
-          "alt": "Sky21 Bar & Lounge – Rooftop bar Hồng Gai, Hạ Long: không gian ảnh 2/5",
+          "alt": "Ghế bành vàng hồng dưới vòng đèn trang trí ở Sky21 Bar & Lounge, TopChill",
           "title": "Sky21 Bar & Lounge – Rooftop bar Hạ Long – ảnh 2/5 | TopChill",
-          "caption": "Không gian Sky21 Bar & Lounge, rooftop bar ở Hồng Gai, Hạ Long – ảnh 2/5"
+          "caption": "Ghế bành vàng hồng dưới vòng đèn trang trí ở Sky21 Bar & Lounge, TopChill – Hạ Long"
         },
         {
           "src": "/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-03-topchill.webp",
-          "alt": "Sky21 Bar & Lounge – Rooftop bar Hồng Gai, Hạ Long: không gian ảnh 3/5",
+          "alt": "Bartender rót cocktail hồng tại quầy Sky21 Bar & Lounge Hạ Long, TopChill",
           "title": "Sky21 Bar & Lounge – Rooftop bar Hạ Long – ảnh 3/5 | TopChill",
-          "caption": "Không gian Sky21 Bar & Lounge, rooftop bar ở Hồng Gai, Hạ Long – ảnh 3/5"
+          "caption": "Bartender rót cocktail hồng tại quầy Sky21 Bar & Lounge Hạ Long, TopChill"
         },
         {
           "src": "/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-04-topchill.webp",
-          "alt": "Sky21 Bar & Lounge – Rooftop bar Hồng Gai, Hạ Long: không gian ảnh 4/5",
+          "alt": "Khu sofa cong màu vàng tại Sky21 Bar & Lounge Hạ Long, TopChill",
           "title": "Sky21 Bar & Lounge – Rooftop bar Hạ Long – ảnh 4/5 | TopChill",
-          "caption": "Không gian Sky21 Bar & Lounge, rooftop bar ở Hồng Gai, Hạ Long – ảnh 4/5"
+          "caption": "Khu sofa cong màu vàng tại Sky21 Bar & Lounge Hạ Long, TopChill"
         },
         {
           "src": "/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-05-topchill.webp",
-          "alt": "Sky21 Bar & Lounge – Rooftop bar Hồng Gai, Hạ Long: không gian ảnh 5/5",
+          "alt": "Quầy bar Sky21 Bar & Lounge với tiết mục múa váy đỏ, TopChill",
           "title": "Sky21 Bar & Lounge – Rooftop bar Hạ Long – ảnh 5/5 | TopChill",
-          "caption": "Không gian Sky21 Bar & Lounge, rooftop bar ở Hồng Gai, Hạ Long – ảnh 5/5"
+          "caption": "Quầy bar Sky21 Bar & Lounge với tiết mục múa váy đỏ, TopChill – Hạ Long"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Quán phục vụ cocktail và món ăn nhẹ, có khu ngoài trời thoáng gió. Lịch nhạc và chương trình có thể thay đổi theo từng tối, nên hỏi khi đặt bàn. Quán hợp với cặp đôi muốn một buổi hẹn có view, nhóm bạn hoặc bữa sinh nhật, kỷ niệm. Khu FLC nằm trên đồi, bạn nên tính đường đi trước."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Nên đến Sky21 lúc nào để ngắm cảnh đẹp nhất?",
+            "a": "Bạn có thể chọn chiều muộn để ngắm hoàng hôn trên vịnh; hãy hỏi trước giờ mở cửa của đúng ngày."
+          },
+          {
+            "q": "Sky21 hợp đi với ai?",
+            "a": "Cặp đôi, nhóm bạn và những buổi sinh nhật, kỷ niệm; khu ngoài trời hợp cho cuộc trò chuyện riêng."
+          },
+          {
+            "q": "Sky21 mở cửa lúc mấy giờ?",
+            "a": "Các nguồn công khai ghi giờ khác nhau, nên TopChill chưa nêu giờ cụ thể. Bạn gọi tổng đài TopChill để xác nhận giờ mở cửa và giữ bàn."
+          }
+        ],
+        "src": [
+          {
+            "n": "Mytour",
+            "u": "https://mytour.vn/en/blog/bai-viet/experience-the-top-3-most-famous-sky-bars-in-ha-long-city-quang-ninh.html"
+          },
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/9636238"
+          }
+        ]
+      }
     },
     {
       "id": 158,
@@ -14808,13 +14876,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        300,
-        1000
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "STIR - Modern Classic Cocktail là cocktail bar nhỏ tại tầng 1, 136 Lê Thánh Tôn, trong một khu nhà cũ gần chợ Bến Thành, Quận 1. Quán làm mới các công thức cocktail cổ điển phương Tây bằng chất liệu đường phố Việt Nam, với các món signature như Nuoc Mia Highball. STIR có tên trong danh sách Asia's 50 Best Bars 51–100 năm 2025 ở vị trí 61, phù hợp người thích trò chuyện cùng bartender và khám phá đồ uống.",
+      "desc": "STIR nằm trên tầng một của một tòa nhà cũ ở phường Bến Thành, gần chợ Bến Thành. Quán hơi kín đáo nên bạn có thể phải tìm một chút, nhưng bước vào là thấy ngay một không gian nhỏ ấm cúng, với những mảng tường gạch trần được giữ nguyên, đồ nội thất phong cách Indochine và chút hoài niệm về Sài Gòn xưa.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -14848,35 +14916,63 @@
       "imageSeo": [
         {
           "src": "/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Stir – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 1/5",
+          "alt": "Quầy bar, kệ chai, đèn chùm ánh ấm tại STIR cocktail bar Sài Gòn, TopChill",
           "title": "Stir – Cocktail bar Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Stir, cocktail bar ở Quận 1, Sài Gòn – ảnh 1/5"
+          "caption": "Quầy bar, kệ chai, đèn chùm ánh ấm tại STIR cocktail bar Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Stir – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 2/5",
+          "alt": "Quầy dài bàn gỗ vàng tại STIR cocktail bar Sài Gòn, TopChill",
           "title": "Stir – Cocktail bar Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Stir, cocktail bar ở Quận 1, Sài Gòn – ảnh 2/5"
+          "caption": "Quầy dài bàn gỗ vàng tại STIR cocktail bar Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Stir – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 3/5",
+          "alt": "Thực đơn cocktail cổ điển của STIR cocktail bar Sài Gòn, TopChill",
           "title": "Stir – Cocktail bar Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Stir, cocktail bar ở Quận 1, Sài Gòn – ảnh 3/5"
+          "caption": "Thực đơn cocktail cổ điển của STIR cocktail bar Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Stir – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 4/5",
+          "alt": "Lối vào gạch lát hoa, cửa gỗ, biển STIR cocktail bar Sài Gòn, TopChill",
           "title": "Stir – Cocktail bar Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian Stir, cocktail bar ở Quận 1, Sài Gòn – ảnh 4/5"
+          "caption": "Lối vào gạch lát hoa, cửa gỗ, biển STIR cocktail bar Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-05-topchill.webp",
-          "alt": "Stir – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 5/5",
+          "alt": "Bartender trang trí ly cocktail đỏ tại STIR cocktail bar Sài Gòn, TopChill",
           "title": "Stir – Cocktail bar Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian Stir, cocktail bar ở Quận 1, Sài Gòn – ảnh 5/5"
+          "caption": "Bartender trang trí ly cocktail đỏ tại STIR cocktail bar Sài Gòn, TopChill"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Điều làm STIR khác biệt là đồ uống. Bartender biến những thức uống đường phố Việt thành cocktail kiểu cổ điển hiện đại. Ly Nước Mía Highball kết hợp nước mía ép, rum, tắc và siro lá dứa. Ly Xôi Mít dùng mít, hoa nhài, gạo nếp và whisky khói, lấy ý tưởng từ món xôi mít. Quán phục vụ cocktail cổ điển và có thể có lựa chọn không cồn; hãy hỏi thực đơn hiện tại trước khi đặt. Với không gian nhỏ như vậy, STIR hợp với cặp đôi hoặc nhóm bạn ít người muốn ngồi gần quầy, thong thả thưởng thức từng ly. Quán ít chỗ nên bạn nên đặt bàn trước."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "STIR có gì đặc biệt?",
+            "a": "Cocktail làm từ hương vị đường phố Việt như nước mía, xôi mít, trong một không gian gạch trần kiểu Indochine."
+          },
+          {
+            "q": "Quán có đồ uống không cồn không?",
+            "a": "Thực đơn có thể có lựa chọn không cồn. Hãy hỏi thực đơn hiện tại trước khi đặt bàn."
+          },
+          {
+            "q": "STIR hợp với ai?",
+            "a": "Cặp đôi và nhóm nhỏ thích ngồi quầy thưởng thức cocktail."
+          }
+        ],
+        "src": [
+          {
+            "n": "Tatler Asia",
+            "u": "https://www.tatlerasia.com/dining/stir-modern-classic-cocktail-bar-vn-en"
+          }
+        ]
+      }
     },
     {
       "id": 181,
@@ -15048,13 +15144,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        400,
-        1300
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "2 Lam Son là quầy bar tầng sảnh khách sạn Park Hyatt Saigon, số 2 Công trường Lam Sơn, đối diện Nhà hát Thành phố, quen thuộc với khách lâu năm dưới tên Martini Bar. Không gian sang trọng với nội thất gỗ tối màu, ánh sáng ấm do Super Potato thiết kế, có tầng lửng riêng tư hơn. Bar có đêm whisky thứ Năm, các đêm DJ và bộ cocktail lấy cảm hứng từ cảnh sắc Việt Nam; dress code lịch sự.",
+      "desc": "2 Lam Son là quầy bar ở tầng sảnh khách sạn Park Hyatt Sài Gòn, ngay Quận 1. Không gian ánh sáng ấm, tường kệ chai rượu và những chùm đèn tròn trên các bàn sang trọng, hợp để ngồi lâu và nói chuyện.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -15086,35 +15182,67 @@
       "imageSeo": [
         {
           "src": "/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "2 Lam Son – Lounge Quận 1, Sài Gòn: không gian ảnh 1/5",
+          "alt": "Phòng ghế da, vách gỗ chạm hoa văn tại 2 Lam Son Sài Gòn, TopChill",
           "title": "2 Lam Son – Lounge Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian 2 Lam Son, lounge ở Quận 1, Sài Gòn – ảnh 1/5"
+          "caption": "Phòng ghế da, vách gỗ chạm hoa văn tại 2 Lam Son Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "2 Lam Son – Lounge Quận 1, Sài Gòn: không gian ảnh 2/5",
+          "alt": "Chùm đèn tròn trên sảnh đông khách tại 2 Lam Son Sài Gòn, TopChill",
           "title": "2 Lam Son – Lounge Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian 2 Lam Son, lounge ở Quận 1, Sài Gòn – ảnh 2/5"
+          "caption": "Chùm đèn tròn trên sảnh đông khách tại 2 Lam Son Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "2 Lam Son – Lounge Quận 1, Sài Gòn: không gian ảnh 3/5",
+          "alt": "Ly cocktail cánh hoa hồng, ống hút sả tại 2 Lam Son Sài Gòn, TopChill",
           "title": "2 Lam Son – Lounge Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian 2 Lam Son, lounge ở Quận 1, Sài Gòn – ảnh 3/5"
+          "caption": "Ly cocktail cánh hoa hồng, ống hút sả tại 2 Lam Son Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "2 Lam Son – Lounge Quận 1, Sài Gòn: không gian ảnh 4/5",
+          "alt": "Ly cocktail hồng trên bàn tay thạch cao tại 2 Lam Son Sài Gòn, TopChill",
           "title": "2 Lam Son – Lounge Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian 2 Lam Son, lounge ở Quận 1, Sài Gòn – ảnh 4/5"
+          "caption": "Ly cocktail hồng trên bàn tay thạch cao tại 2 Lam Son Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-05-topchill.webp",
-          "alt": "2 Lam Son – Lounge Quận 1, Sài Gòn: không gian ảnh 5/5",
+          "alt": "Cốc đen phủ kem trắng trên đá đen tại 2 Lam Son Sài Gòn, TopChill",
           "title": "2 Lam Son – Lounge Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian 2 Lam Son, lounge ở Quận 1, Sài Gòn – ảnh 5/5"
+          "caption": "Cốc đen phủ kem trắng trên đá đen tại 2 Lam Son Sài Gòn, TopChill"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "mở từ 17:00 theo trang chính thức, giờ đóng cửa chưa xác nhận",
+        "notes": [
+          "Điểm riêng của quán là cocktail làm theo hương vị Việt. Ly Canh Chua lấy cảm hứng từ món canh chua; hãy hỏi quán về thành phần và thực đơn hiện tại. Một số tối trong tuần quán có DJ hoặc ban nhạc sống. Theo trang chính thức của nhà hàng khách sạn, quầy mở từ 17:00 và khách ăn mặc smart casual là phù hợp. Quán hợp để tiếp khách, hẹn bạn bè hay kỷ niệm một dịp nhỏ ở khu trung tâm."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "2 Lam Son mở cửa từ mấy giờ?",
+            "a": "Theo trang chính thức, quầy bar mở từ 17:00. Giờ đóng cửa chưa có nguồn thống nhất, bạn gọi tổng đài TopChill để xác nhận."
+          },
+          {
+            "q": "Đến quán nên mặc gì?",
+            "a": "Trang phục smart casual, gọn gàng, lịch sự."
+          },
+          {
+            "q": "Quán có nhạc không?",
+            "a": "Có DJ hoặc nhạc sống vào một số tối trong tuần; lịch cụ thể thay đổi nên hỏi trước khi đặt bàn."
+          }
+        ],
+        "src": [
+          {
+            "n": "Trang chính thức 2 Lam Son",
+            "u": "https://www.parkhyattsaigonrestaurants.com/2-lam-son"
+          },
+          {
+            "n": "Tatler Asia",
+            "u": "https://www.tatlerasia.com/dining/drinks/tatler-best-of-vietnam-2026-best-20-bars-hi"
+          }
+        ]
+      }
     },
     {
       "id": 184,
@@ -15206,13 +15334,13 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        300,
-        1000
+        0,
+        0
       ],
-      "priceKnown": true,
+      "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Madam Kew là quán bar speakeasy tại 37bis Ký Con, Quận 1, nằm phía trên nhà hàng Quince Saigon. Không gian lấy cảm hứng từ một tiệm hút thuốc phiện xưa, gắn với câu chuyện về nhân vật Madam Kew người Thượng Hải. Quán có tên trong danh sách Tatler Best 20 Bars Việt Nam 2025, phù hợp người thích cocktail trong một không gian kín đáo, giàu chất kể chuyện.",
+      "desc": "Madam Kew nằm trên tầng lầu phía trên nhà hàng Quince, ở phường Nguyễn Thái Bình, Quận 1. Không gian lấy cảm hứng từ câu chuyện về nhân vật Madam Kew và phong cách Sài Gòn pha nét Thượng Hải xưa.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -15243,23 +15371,51 @@
       "imageSeo": [
         {
           "src": "/img/bars/sg/185-madam-kew/madam-kew-cocktail-bar-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Madam Kew – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 1/3",
+          "alt": "Đèn lồng đỏ, sofa da, quầy bar tại Madam Kew cocktail bar Sài Gòn, TopChill",
           "title": "Madam Kew – Cocktail bar Sài Gòn – ảnh 1/3 | TopChill",
-          "caption": "Không gian Madam Kew, cocktail bar ở Quận 1, Sài Gòn – ảnh 1/3"
+          "caption": "Đèn lồng đỏ, sofa da, quầy bar tại Madam Kew cocktail bar Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/185-madam-kew/madam-kew-cocktail-bar-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Madam Kew – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 2/3",
+          "alt": "Ly cocktail cam cạnh bình pha lê tại Madam Kew Sài Gòn, TopChill",
           "title": "Madam Kew – Cocktail bar Sài Gòn – ảnh 2/3 | TopChill",
-          "caption": "Không gian Madam Kew, cocktail bar ở Quận 1, Sài Gòn – ảnh 2/3"
+          "caption": "Ly cocktail cam cạnh bình pha lê tại Madam Kew Sài Gòn, TopChill"
         },
         {
           "src": "/img/bars/sg/185-madam-kew/madam-kew-cocktail-bar-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Madam Kew – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 3/3",
+          "alt": "Quầy bar tối, đèn thả, gương bát giác tại Madam Kew Sài Gòn, TopChill",
           "title": "Madam Kew – Cocktail bar Sài Gòn – ảnh 3/3 | TopChill",
-          "caption": "Không gian Madam Kew, cocktail bar ở Quận 1, Sài Gòn – ảnh 3/3"
+          "caption": "Quầy bar tối, đèn thả, gương bát giác tại Madam Kew Sài Gòn, TopChill"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Ánh đèn vàng ấm, đồ trang trí mang nét Trung Hoa xưa, nhân viên mặc trang phục cổ điển. Ở lối vào có chiếc tủ thuốc nhiều ngăn kéo, bên cạnh là điện thoại quay số và bàn tính; trên ban công dài treo những chiếc đèn lồng đỏ. Điểm riêng của quán là cách pha chế. Bạn có thể chia sẻ khẩu vị với bartender để được gợi ý đồ uống phù hợp. Lịch nhạc nên hỏi trước khi đi. Madam Kew hợp với cặp đôi, nhóm bạn nhỏ và những ai thích một buổi tối có chút kể chuyện. Bạn có thể ăn tối ở Quince rồi lên lầu uống tiếp."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Madam Kew ở đâu?",
+            "a": "Quán nằm ngay trên nhà hàng Quince, thuộc phường Nguyễn Thái Bình, Quận 1."
+          },
+          {
+            "q": "Không gian quán có gì đặc biệt?",
+            "a": "Không gian lấy cảm hứng từ Sài Gòn pha nét Thượng Hải xưa, với ánh đèn vàng ấm, đèn lồng đỏ và đồ cổ ở lối vào."
+          },
+          {
+            "q": "Gọi gì nếu không biết chọn?",
+            "a": "Bạn có thể chia sẻ khẩu vị với bartender để được gợi ý đồ uống phù hợp."
+          }
+        ],
+        "src": [
+          {
+            "n": "Tatler Asia",
+            "u": "https://www.tatlerasia.com/dining/madam-kew"
+          }
+        ]
+      }
     },
     {
       "id": 186,
@@ -35735,7 +35891,7 @@
       "name": "Weeknd Hanoi",
       "city": "hn",
       "area": "Quận Hoàn Kiếm",
-      "addr": "15 Lý Thường Kiệt, Phường Trần Hưng Đạo, Quận Hoàn Kiếm",
+      "addr": "15 Lý Thường Kiệt, Phường Cửa Nam, Quận Hoàn Kiếm",
       "type": "Club",
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
@@ -35746,7 +35902,7 @@
       "priceKnown": false,
       "music": "",
       "dress": "",
-      "desc": "Weeknd Hanoi là club tại 15 Lý Thường Kiệt, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
+      "desc": "Weeknd Hanoi là club hip-hop ở phường Cửa Nam, Hà Nội, và không liên quan đến ca sĩ The Weeknd. Nhạc chính là hip-hop, R&B và trap.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -35776,43 +35932,75 @@
       "imageSeo": [
         {
           "src": "/img/bars/hn/379-weeknd/weeknd-club-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "Weeknd Hanoi – Club Hoàn Kiếm, Hà Nội: không gian ảnh 1/5",
+          "alt": "Đám đông và pháo giấy trước tường hồng tại Weeknd Hanoi club, TopChill",
           "title": "Weeknd Hanoi – Club Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Không gian Weeknd Hanoi, club ở Hoàn Kiếm, Hà Nội – ảnh 1/5"
+          "caption": "Đám đông và pháo giấy trước tường hồng tại Weeknd Hanoi club, TopChill – Hà Nội"
         },
         {
           "src": "/img/bars/hn/379-weeknd-hanoi/weeknd-hanoi-club-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "Weeknd Hanoi – Club Hoàn Kiếm, Hà Nội: không gian ảnh 2/5",
+          "alt": "Tường đỏ và cầu thang bên trong Weeknd Hanoi club Hà Nội, TopChill",
           "title": "Weeknd Hanoi – Club Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian Weeknd Hanoi, club ở Hoàn Kiếm, Hà Nội – ảnh 2/5",
+          "caption": "Tường đỏ và cầu thang bên trong Weeknd Hanoi club Hà Nội, TopChill",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/weeknd-hanoi-15-ly-thuong-kiet"
         },
         {
           "src": "/img/bars/hn/379-weeknd-hanoi/weeknd-hanoi-club-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "Weeknd Hanoi – Club Hoàn Kiếm, Hà Nội: không gian ảnh 3/5",
+          "alt": "Khách giơ bảng LED trong ánh cam tại Weeknd Hanoi club, TopChill",
           "title": "Weeknd Hanoi – Club Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian Weeknd Hanoi, club ở Hoàn Kiếm, Hà Nội – ảnh 3/5",
+          "caption": "Khách giơ bảng LED trong ánh cam tại Weeknd Hanoi club, TopChill – Hà Nội",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/weeknd-hanoi-15-ly-thuong-kiet"
         },
         {
           "src": "/img/bars/hn/379-weeknd-hanoi/weeknd-hanoi-club-ha-noi-khong-gian-06-topchill.webp",
-          "alt": "Weeknd Hanoi – Club Hoàn Kiếm, Hà Nội: không gian ảnh 4/5",
+          "alt": "Đám đông nhảy trên sàn tại Weeknd Hanoi club Hà Nội, TopChill",
           "title": "Weeknd Hanoi – Club Hà Nội – ảnh 4/5 | TopChill",
-          "caption": "Không gian Weeknd Hanoi, club ở Hoàn Kiếm, Hà Nội – ảnh 4/5",
+          "caption": "Đám đông nhảy trên sàn tại Weeknd Hanoi club Hà Nội, TopChill",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/weeknd-hanoi-15-ly-thuong-kiet"
         },
         {
           "src": "/img/bars/hn/379-weeknd-hanoi/weeknd-hanoi-club-ha-noi-khong-gian-08-topchill.webp",
-          "alt": "Weeknd Hanoi – Club Hoàn Kiếm, Hà Nội: không gian ảnh 5/5",
+          "alt": "Quả cầu disco và tia sáng tại Weeknd Hanoi club Hà Nội, TopChill",
           "title": "Weeknd Hanoi – Club Hà Nội – ảnh 5/5 | TopChill",
-          "caption": "Không gian Weeknd Hanoi, club ở Hoàn Kiếm, Hà Nội – ảnh 5/5",
+          "caption": "Quả cầu disco và tia sáng tại Weeknd Hanoi club Hà Nội, TopChill",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/weeknd-hanoi-15-ly-thuong-kiet"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "notes": [
+          "Quán hướng đến khách yêu hip-hop, R&B và trap; khách cần đủ 18 tuổi. Nguồn công khai ghi quán chuyển sang địa điểm mới ở phường Cửa Nam trong tháng 10/2026, nên bạn hãy gọi tổng đài hỏi đúng chỗ trước khi đi. Người thích EDM hay nhạc club đại chúng có thể thấy chưa hợp gu. Nhóm đông nên giữ bàn trước và hỏi luôn khu ngồi phù hợp."
+        ],
+        "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
+        "faq": [
+          {
+            "q": "Weeknd Hanoi chơi nhạc gì?",
+            "a": "Chủ yếu hip-hop, R&B và trap. Lịch DJ và khách mời từng tối nên hỏi trước khi đặt."
+          },
+          {
+            "q": "Weeknd Hanoi có chuyển địa điểm không?",
+            "a": "Nguồn công khai ghi quán chuyển sang phường Cửa Nam trong tháng 10/2026. Gọi tổng đài TopChill để lấy chỉ dẫn đúng trước khi đi."
+          },
+          {
+            "q": "Bao nhiêu tuổi được vào Weeknd Hanoi?",
+            "a": "Quán nhận khách từ 18 tuổi trở lên."
+          }
+        ],
+        "src": [
+          {
+            "n": "Trang chính thức Weeknd Hanoi",
+            "u": "https://weekndhanoi.com/en"
+          },
+          {
+            "n": "nightclub.com.vn",
+            "u": "https://nightclub.com.vn/weeknd-hanoi"
+          }
+        ]
+      }
     },
     {
       "id": 380,

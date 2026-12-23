@@ -70,7 +70,7 @@ Một cách khác là ngồi lại quán cho đường vãn bớt. Giờ ngày t
 
 ![Không gian Top of Hanoi rooftop ở Ba Đình, Hà Nội, ảnh TopChill](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
-Bạn có thể xem chi tiết từng thành phố tại [countdown Hà Nội](/blog/countdown-ha-noi/) và [countdown Sài Gòn](/blog/countdown-sai-gon/), hoặc danh sách [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/).
+Bạn có thể xem chi tiết từng thành phố tại [countdown Hà Nội](/blog/countdown-ha-noi/), [countdown Sài Gòn](/blog/countdown-sai-gon/), [countdown Đà Nẵng](/blog/countdown-da-nang/) và [countdown Nha Trang](/blog/countdown-nha-trang/), hoặc danh sách [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/).
 
 :::cta
 Cần chọn quán và hỏi cách về luôn?
