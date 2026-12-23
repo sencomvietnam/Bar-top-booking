@@ -3,7 +3,7 @@ title: "Club Sài Gòn: 9 club, lounge quẩy đêm Quận 1 nên đi"
 description: "Club Sài Gòn nào đáng đi? 9 club, lounge Quận 1, Quận 3: Canalis, Khu 13, CINÉ, D-Rave, Weeknd… kèm địa chỉ, giờ mở cửa, thể loại nhạc, đặt bàn không cọc."
 keyword: "club sài gòn"
 date: 2026-11-17
-updated: 2026-12-15
+updated: 2026-12-23
 cover: /img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian D-Rave Club SGN, Sài Gòn"
 tags: [Sài Gòn, Club, Quận 1]
@@ -12,6 +12,8 @@ bars: [canalis-club, khu-13-sai-gon, cine-saigon, d-rave-club-sgn, weeknd-sgn, f
 author: "Ban biên tập TopChill"
 ---
 **Club Sài Gòn** tập trung gần như hết ở Quận 1, quanh Hàm Nghi, Phạm Ngũ Lão, Cống Quỳnh, Thủ Khoa Huân và Nguyễn Công Trứ, cộng thêm vài club lớn ở Quận 3. Mỗi club một gu nhạc: Vinahouse, EDM, techno underground, hip-hop và R&B. Bài này gom 9 club, lounge theo gu nhạc, kèm địa chỉ, giờ mở cửa và mức chi tham khảo để bạn chọn nhanh.
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/): phố đi bộ Nguyễn Huệ, điểm pháo hoa và tiệc trên Social Club Rooftop Bar.
 
 ## Club Sài Gòn tập trung ở đâu?
 

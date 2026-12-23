@@ -3,7 +3,7 @@ title: "Rooftop bar Hà Nội: 5 sky bar ngắm phố cổ, Hồ Tây về đêm
 description: "Rooftop bar Hà Nội nào view đẹp? 5 sky bar ở phố cổ, Hồ Tây, Liễu Giai kèm địa chỉ, không gian, mức chi tham khảo và cách đặt bàn không cần cọc."
 keyword: "rooftop bar hà nội"
 date: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-23
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Hà Nội nhìn ra phố cổ về đêm"
 tags: [Hà Nội, Rooftop]
@@ -14,6 +14,8 @@ author: "Ban biên tập TopChill"
 **Rooftop bar Hà Nội** là lựa chọn quen thuộc khi bạn muốn vừa nhâm nhi một ly cocktail vừa ngắm thành phố lên đèn. Bài này tổng hợp 5 sky bar ở phố cổ, Ba Đình và ven Hồ Tây, kèm địa chỉ, không gian và mức chi tham khảo để bạn chọn nhanh trước khi đặt bàn.
 
 Danh sách rooftop đầy đủ, kèm giá tham khảo, có ở trang [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/): pháo hoa dự kiến ở 4 trận địa, Cloud Sky Bar và Angelina đã công bố tiệc đếm ngược.
 
 ## Rooftop bar Hà Nội tập trung ở đâu?
 
@@ -46,7 +48,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 ### Cloud Sky Bar
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) nằm trên tầng 9 khách sạn JM Marvel, số 16 Hàng Da. Từ sân thượng bạn nhìn thẳng xuống phố Hàng Da và đường chân trời phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp ngồi lâu trò chuyện.
+[Cloud Sky Bar](/bar/cloud-sky-bar/) nằm trên tầng 9 khách sạn JM Marvel, Hoàn Kiếm. Từ sân thượng bạn nhìn bao quát mái nhà và đường chân trời phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp ngồi lâu trò chuyện.
 
 - Khu vực: Hoàn Kiếm, gần chợ Hàng Da
 - Phù hợp: nhóm bạn, du khách ở quanh phố cổ
@@ -105,7 +107,7 @@ Nếu muốn không khí sôi động hơn, xem thêm các club và bar có nh�
 
 ### Rooftop bar Hà Nội nào gần hồ Hoàn Kiếm?
 
-Lighthouse Sky Bar (27 Hàng Bè), Moonlight Sky Bar (94 Mã Mây) và Cloud Sky Bar (16 Hàng Da) đều nằm trong phố cổ, đi bộ ra hồ Hoàn Kiếm chỉ vài phút.
+Lighthouse Sky Bar (27 Hàng Bè), Moonlight Sky Bar (94 Mã Mây) và Cloud Sky Bar (khách sạn JM Marvel) đều nằm trong phố cổ, đi bộ ra hồ Hoàn Kiếm chỉ vài phút.
 
 ### Đi rooftop bar Hà Nội hết bao nhiêu tiền?
 

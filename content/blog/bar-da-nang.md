@@ -3,7 +3,7 @@ title: "Bar Đà Nẵng: 14 rooftop sông Hàn, beach bar Mỹ Khê, cocktail"
 description: "Bar Đà Nẵng nào đáng đi? 14 rooftop nhìn sông Hàn, beach bar biển Mỹ Khê, cocktail bar và quán nhạc sống Hải Châu kèm địa chỉ, mức chi, đặt bàn không cọc."
 keyword: "bar đà nẵng"
 date: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-23
 cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Bar Đà Nẵng trên cao nhìn ra sông Hàn về đêm"
 tags: [Đà Nẵng, Rooftop, Beach club]
@@ -12,6 +12,8 @@ bars: [sky36, endless-summer-rooftop-bar-va-lounge-da-nang, brilliant-top-bar, h
 author: "Ban biên tập TopChill"
 ---
 **Bar Đà Nẵng** có hai "mặt": bên sông Hàn là rooftop khách sạn nhìn cầu Rồng và trung tâm Hải Châu, còn bên biển Mỹ Khê là beach bar ngồi sát cát. Xen giữa là những quán cocktail kiểu speakeasy và quán nhạc sống jazz, rock ở trung tâm. Bài này gom 14 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo để bạn chọn nhanh.
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Đà Nẵng](/blog/countdown-da-nang/): ba điểm đếm ngược và hai rooftop đã công bố tiệc.
 
 ## Bar Đà Nẵng tập trung ở đâu?
 

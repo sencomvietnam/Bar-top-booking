@@ -3,7 +3,7 @@ title: "Countdown 2027 Sài Gòn: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Sài Gòn: phố đi bộ Nguyễn Huệ, pháo hoa dự kiến, vé và giá bàn đã công bố tại Social Club Rooftop, quán theo nhu cầu và cách đặt chỗ đêm 31/12."
 keyword: "countdown 2027 sài gòn"
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-23
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Social Club Rooftop Bar, Sài Gòn"
 tags: [Countdown, Giao thừa, Sài Gòn]
@@ -11,7 +11,7 @@ city: sg
 bars: [social-club-rooftop-bar, chill-skybar, saigon-saigon-rooftop-bar, the-view-rooftop-bar, eon-heli-bar, cine-saigon, canalis-club, d-rave-club-sgn]
 author: "Ban biên tập TopChill"
 ---
-Countdown 2027 Sài Gòn, đêm 31/12/2026: [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) (tầng 24, Hôtel des Arts Saigon) đã công bố Countdown Party từ 21:00, vé từ 3.500.000 đồng nett/người lớn. Pháo hoa của thành phố dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027.
+**Trả lời nhanh:** Countdown 2027 Sài Gòn diễn ra ở phố đi bộ Nguyễn Huệ từ 28 đến 31/12/2026; pháo hoa dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027, điểm tầm cao gần trung tâm nhất là đầu hầm sông Sài Gòn (phường An Khánh). Muốn ngồi quán, [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) (tầng 24, Hôtel des Arts Saigon) đã công bố Countdown Party từ 21:00, vé 3.500.000 đồng nett/người, gồm 2 đồ uống. Đặt bàn quán khác thì gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 ![Không gian Social Club Rooftop Bar, rooftop bar ở Quận 3, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 
@@ -21,28 +21,28 @@ Countdown 2027 Sài Gòn, đêm 31/12/2026: [Social Club Rooftop Bar](/bar/socia
 
 | Quán | Khu vực | Loại hình | Chương trình / giờ / giá (theo nguồn) | Trang quán |
 |---|---|---|---|---|
-| Social Club Rooftop Bar (Hôtel des Arts Saigon) | Phường Xuân Hòa (khu Quận 3 cũ), tầng 24 | Rooftop bar | Countdown Party 2027, 31/12/2026 từ 21:00 đến khuya; DJ, champagne. Vé từ 3.500.000 đồng nett/người lớn; bàn từ 20.000.000++ đồng/bàn theo cách ghi của khách sạn | [Xem trang quán](/bar/social-club-rooftop-bar/) |
-| Các bar Quận 1 trên TopChill | Quận 1 | Rooftop, sky bar | Chưa xác minh được chương trình 31/12 riêng qua các nguồn đã kiểm ngày 09/12/2026. Xem [bar Quận 1](/bar-quan-1/) và [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/) rồi hỏi trực tiếp quán | [Danh sách rooftop Sài Gòn](/rooftop-bar-sai-gon/) |
+| Social Club Rooftop Bar (Hôtel des Arts Saigon) | Phường Xuân Hòa (khu Quận 3 cũ), tầng 24 | Rooftop bar | Countdown Party 2027, 31/12/2026 từ 21:00 đến khuya; DJ, hiệu ứng hình ảnh. Vé vào cửa 3.500.000 đồng nett/người, gồm 2 đồ uống, đã có VAT và phí phục vụ; đặt bàn chi tối thiểu 20.000.000++ đồng/bàn | [Xem trang quán](/bar/social-club-rooftop-bar/) |
+| Các bar Quận 1 trên TopChill | Quận 1 | Rooftop, sky bar | Chưa xác minh được chương trình 31/12 riêng qua các nguồn đã kiểm đến ngày 23/12/2026. Xem [bar Quận 1](/bar-quan-1/) và [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/) rồi hỏi trực tiếp quán | [Danh sách rooftop Sài Gòn](/rooftop-bar-sai-gon/) |
 
-Nguồn (xem ngày 09/12/2026): [Hôtel des Arts Saigon – festive season 2026](https://www.hoteldesartssaigon.com/festive-season-2026/).
+Nguồn (xem ngày 23/12/2026): [Hôtel des Arts Saigon – festive season 2026](https://www.hoteldesartssaigon.com/festive-season-2026/).
 
-Trên trang, khách sạn ghi giá bàn kèm ký hiệu "++". Trang không giải thích ký hiệu này gồm những khoản nào, nên bạn hãy hỏi rõ phí, thuế và tổng tiền phải trả trước khi chốt.
+Mức chi tối thiểu của bàn được ghi kèm ký hiệu "++", thường hiểu là chưa gồm phí phục vụ và thuế. Bạn hãy hỏi tổng tiền phải trả trước khi chốt.
 
 ## Khu trung tâm đêm 31/12
 
 Theo báo Sài Gòn Giải Phóng và Báo điện tử Chính phủ, TP.HCM tổ chức chương trình đếm ngược tại phố đi bộ Nguyễn Huệ từ 28 đến 31/12/2026, trên đoạn từ đường Tôn Đức Thắng đến đường Lê Lợi. Báo điện tử Chính phủ (06/12/2026) còn nêu kế hoạch dự kiến trình chiếu ánh sáng nghệ thuật và đồ họa 3D tối 31/12/2026 và 01/01/2027 trước trụ sở UBND thành phố, khách sạn Rex và Nhà hát Thành phố.
 
-Theo kế hoạch, pháo hoa dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027. Có 3 điểm bắn tầm cao: đầu hầm sông Sài Gòn (phường An Khánh), Trung tâm Thành phố mới (phường Bình Dương) và Quảng trường Tháp Tam Thắng (phường Vũng Tàu). Kế hoạch cũng có pháo hoa tầm thấp "tại các địa điểm phù hợp", nhưng chưa nêu cụ thể là những nơi nào. Mọi giờ giấc đều còn là dự kiến; chúng tôi sẽ cập nhật bài vào ngày 16/12.
+Theo kế hoạch, pháo hoa dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027. Có 3 điểm bắn tầm cao: đầu hầm sông Sài Gòn (phường An Khánh), Trung tâm Thành phố mới (phường Bình Dương) và Quảng trường Tháp Tam Thắng (phường Vũng Tàu). Kế hoạch cũng có pháo hoa tầm thấp "tại các địa điểm phù hợp", nhưng chưa nêu cụ thể là những nơi nào. Kiểm lại ngày 23/12/2026, chúng tôi chưa thấy danh sách điểm tầm thấp hay phương án cấm đường.
 
-Nguồn: [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tphcm-to-chuc-countdown-don-nam-2027-trong-4-ngay-tai-pho-di-bo-nguyen-hue-post880868.html); [Báo điện tử Chính phủ, 06/12/2026](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm); xem ngày 09/12/2026.
+Nguồn: [Sài Gòn Giải Phóng](https://www.sggp.org.vn/tphcm-to-chuc-countdown-don-nam-2027-trong-4-ngay-tai-pho-di-bo-nguyen-hue-post880868.html); [Báo điện tử Chính phủ, 06/12/2026](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm); xem ngày 09/12/2026. [Thanh Niên](https://thanhnien.vn/tphcm-ban-phao-hoa-tam-cao-tai-3-diem-cung-loat-su-kien-don-nam-moi-2027-185261203124539668.htm), xem ngày 23/12/2026.
 
 Vì chưa có danh sách điểm bắn tầm thấp, chúng tôi không khẳng định rooftop nào nhìn được pháo hoa. Gần nửa đêm, khu Nguyễn Huệ có thể đông, nên bạn hãy dự phòng thời gian di chuyển giữa các quán. Đây là nhận định của chúng tôi, không phải số liệu lượng khách.
 
 ## Social Club Rooftop: có vé, có bàn, có giá
 
-Social Club Rooftop nằm ở tầng 24 Hôtel des Arts Saigon, phường Xuân Hòa (khu Quận 3 cũ). Theo trang sự kiện của khách sạn, tiệc bắt đầu 21:00 và kéo dài đến khuya, có DJ, champagne và hiệu ứng hình ảnh. Khách có hai cách vào: mua vé từ 3.500.000 đồng nett/người lớn, hoặc đặt bàn từ 20.000.000++ đồng/bàn theo cách ghi của khách sạn.
+Social Club Rooftop nằm ở tầng 24 Hôtel des Arts Saigon, phường Xuân Hòa (khu Quận 3 cũ). Theo trang sự kiện của khách sạn, tiệc bắt đầu 21:00 và kéo dài đến khuya, có DJ và hiệu ứng hình ảnh. Khách có hai cách vào: mua vé 3.500.000 đồng nett/người, gồm 2 đồ uống, hoặc đặt bàn với mức chi tối thiểu 20.000.000++ đồng/bàn.
 
-Trang không nói bàn ngồi được mấy người, có kèm đồ uống không, hay hạn thanh toán là khi nào. Đó là ba câu bạn cần hỏi trước khi chốt, đặc biệt nếu nhóm đông và chia tiền. Bạn cũng đừng cho rằng vé và bàn có quyền lợi giống nhau hoặc đổi qua lại được; hãy hỏi khách sạn.
+Trước khi chốt bàn, bạn hãy hỏi bàn ngồi được mấy người, khách ngồi bàn có phải mua thêm vé không và hạn thanh toán là khi nào, nhất là khi nhóm đông và chia tiền.
 
 ## Đêm giao thừa đi bar Sài Gòn: chọn quán theo nhu cầu
 
@@ -82,7 +82,9 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 3. Chờ xác nhận cụ thể, vì yêu cầu vừa gửi chưa phải là bàn đã xác nhận.
 4. Ngay khi được xác nhận, bạn hãy hỏi chi phí, thời gian giữ bàn và điều kiện đổi hoặc huỷ.
 
-Đi Hà Nội dịp này, xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/). Đi chơi đêm 24/12 thì xem bài [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Về trang phục, bạn có thể xem bài [dress code đi bar, club](/blog/dress-code-di-bar/).
+Đi Hà Nội dịp này, xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/); đi biển gần Sài Gòn, xem [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/). Đi chơi đêm 24/12 thì xem bài [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Về trang phục, bạn có thể xem bài [dress code đi bar, club](/blog/dress-code-di-bar/).
+
+Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
 
 - Nhóm nên chọn một người làm đầu mối liên hệ với quán, và hẹn trước một điểm gặp phòng khi lạc nhau ở khu đông.
 - Bạn nên đặt xe hoặc thống nhất cách về trước khi uống. Các nguồn chúng tôi đã đọc chưa nêu phương án phân luồng giao thông cụ thể, nên bạn hãy theo dõi thông báo chính thức.
@@ -92,15 +94,15 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 
 ### Đêm 31/12 ở Sài Gòn quán nào trên TopChill đã công bố countdown?
 
-Tính đến 09/12/2026, Social Club Rooftop Bar ở tầng 24 Hôtel des Arts Saigon đã công bố Countdown Party 2027 từ 21:00. Với các bar Quận 1 khác trên TopChill, chúng tôi chưa tìm thấy nguồn chính thức nào nêu chương trình riêng.
+Tính đến 23/12/2026, Social Club Rooftop Bar ở tầng 24 Hôtel des Arts Saigon đã công bố Countdown Party 2027 từ 21:00. Với các bar Quận 1 khác trên TopChill, chúng tôi chưa tìm thấy nguồn chính thức nào nêu chương trình riêng.
 
 ### Vé và bàn Countdown Party ở Social Club Rooftop giá bao nhiêu?
 
-Theo trang Hôtel des Arts Saigon, vé từ 3.500.000 đồng nett/người lớn, bàn từ 20.000.000++ đồng/bàn theo cách ghi của khách sạn. Bạn hãy hỏi rõ phí, thuế và tổng tiền phải trả trước khi chốt.
+Theo trang Hôtel des Arts Saigon, vé vào cửa 3.500.000 đồng nett/người, gồm 2 đồ uống, đã có VAT và phí phục vụ. Đặt bàn chi tối thiểu 20.000.000++ đồng/bàn; bạn hãy hỏi tổng tiền sau phí và thuế.
 
 ### Pháo hoa Sài Gòn đêm giao thừa dương lịch bắn lúc mấy giờ?
 
-Theo kế hoạch của UBND TP.HCM, pháo hoa nghệ thuật dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027, với ba điểm tầm cao ở đầu hầm sông Sài Gòn, Trung tâm Thành phố mới và Quảng trường Tháp Tam Thắng. Đây mới là kế hoạch dự kiến; chúng tôi sẽ cập nhật bài vào ngày 16/12.
+Theo kế hoạch của UBND TP.HCM, pháo hoa nghệ thuật dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027, với ba điểm tầm cao ở đầu hầm sông Sài Gòn, Trung tâm Thành phố mới và Quảng trường Tháp Tam Thắng. Đây là kế hoạch, giờ có thể điều chỉnh sát ngày.
 
 ### Countdown ở phố đi bộ Nguyễn Huệ diễn ra những ngày nào?
 

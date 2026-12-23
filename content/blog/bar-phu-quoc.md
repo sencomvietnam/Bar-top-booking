@@ -3,7 +3,7 @@ title: "Bar Phú Quốc: 12 beach club, rooftop, speakeasy nên ghé"
 description: "Bar Phú Quốc nào đáng đi? 12 beach club ngắm hoàng hôn, rooftop, speakeasy và pub Dương Đông, Bãi Trường, Sunset Town kèm địa chỉ, mức chi và cách đặt bàn."
 keyword: "bar phú quốc"
 date: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-23
 cover: /img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "Bar Phú Quốc sát biển Bãi Trường lúc hoàng hôn"
 tags: [Phú Quốc, Beach club, Rooftop]
@@ -12,6 +12,8 @@ bars: [ocsen-beach-bar-va-club, sailing-club-phu-quoc, sunset-sanato-beach-club,
 author: "Ban biên tập TopChill"
 ---
 **Bar Phú Quốc** gắn với hai thứ: biển và hoàng hôn. Phần lớn quán nằm dọc đường Trần Hưng Đạo ở Dương Đông và Bãi Trường, một nhóm khác ở khu Sunset Town phía nam đảo và các khu nghỉ dưỡng Bãi Dài. Bạn có thể ngồi beach club sát bờ biển lúc chiều tà, lên rooftop ngắm cả đảo, rồi tìm một quán speakeasy hay pub nhạc sống cho buổi khuya. Bài này gom 12 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Phú Quốc](/blog/countdown-phu-quoc/): vé Mega Countdown và tiệc ở các bar trên đảo.
 
 ## Bar Phú Quốc tập trung ở đâu?
 
@@ -61,9 +63,9 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 
 ### INK 360 Rooftop Bar
 
-[INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) nằm trên tầng 19 của InterContinental Phu Quoc Long Beach Resort, nhìn toàn cảnh biển Bãi Trường và hoàng hôn. Nội thất theo chủ đề thần thoại biển cả. Thực đơn có cocktail đa dạng, danh sách Champagne cùng rượu ngâm tự làm, kèm nhạc sống.
+[INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) nằm trên tầng 19 của InterContinental Phu Quoc Long Beach Resort, nhìn toàn cảnh biển Bãi Trường và hoàng hôn. Nội thất theo chủ đề thần thoại biển cả. Thực đơn có cocktail đa dạng, danh sách Champagne cùng rượu ngâm tự làm, có DJ chơi trực tiếp.
 
-- Giờ mở cửa: 17:00 – 00:00
+- Giờ mở cửa: 17:00 – 23:00
 - Phù hợp: hẹn hò, gặp gỡ bạn bè
 - Mức chi tham khảo: từ 450.000đ/người
 
@@ -167,7 +169,7 @@ Mức chi tham khảo khoảng 300.000đ–550.000đ mỗi người trở lên c
 
 ### Phú Quốc có bar nhạc sống không?
 
-Có. Luna Bar, The Cheeky Traveller, Happy Bear Beer Bar và INK 360 đều có nhạc sống theo thông tin tổng hợp. Lịch biểu diễn có thể đổi, bạn nên gọi tổng đài để xác nhận.
+Có. Luna Bar, The Cheeky Traveller và Happy Bear Beer Bar có nhạc sống theo thông tin tổng hợp; INK 360 có DJ chơi trực tiếp. Lịch biểu diễn có thể đổi, bạn nên gọi tổng đài để xác nhận.
 
 ### Đặt bàn bar Phú Quốc qua TopChill có cần cọc không?
 

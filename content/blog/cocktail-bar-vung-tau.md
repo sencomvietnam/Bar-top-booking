@@ -3,7 +3,7 @@ title: "Cocktail bar Vũng Tàu: 4 quán yên tĩnh gần Bãi Trước"
 description: "Cocktail bar Vũng Tàu nào đáng ghé? No 21 ban công nhìn Bãi Trước, Déjà Vu mở đến 2h, Anora hidden bar có DJ, Pineapple Beach Bar tầng thượng nhìn biển."
 keyword: "cocktail bar vũng tàu"
 date: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-23
 cover: /img/bars/vt/201-deja-vu-cocktail-bar/deja-vu-cocktail-bar-cocktail-bar-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Không gian Déjà Vu Cocktail Bar ở phường 1, cocktail bar Vũng Tàu"
 tags: [Vũng Tàu, Cocktail bar, Hẹn hò]
@@ -37,7 +37,7 @@ Thích không khí sôi động hơn, xem [pub Vũng Tàu](/pub-vung-tau/). Mu�
 
 - Đông khách quen, hợp ngồi trò chuyện lâu bên cocktail hoặc rượu vang
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
-- Mức chi tham khảo: 300.000đ – 600.000đ/người, mềm nhất trong danh sách
+- Mức chi tham khảo: 100.000đ – 500.000đ/người
 
 ![Không gian No 21 Eatery & Bar ở phường 1, Vũng Tàu](/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp)
 
@@ -49,7 +49,7 @@ Thích không khí sôi động hơn, xem [pub Vũng Tàu](/pub-vung-tau/). Mu�
 - **DJ tối thứ Sáu đến Chủ nhật**
 - Hợp cặp đôi, nhóm nhỏ muốn tránh ồn ào
 - Giờ mở cửa: gọi tổng đài để xác nhận
-- Mức chi tham khảo: 300.000đ – 1.200.000đ/người
+- Mức chi tham khảo: 100.000đ – 300.000đ/người, mềm nhất trong danh sách
 
 Thích kiểu quán ẩn mình, xem thêm [speakeasy Việt Nam](/blog/speakeasy-viet-nam/).
 
@@ -70,8 +70,8 @@ Thích kiểu quán ẩn mình, xem thêm [speakeasy Việt Nam](/blog/speakeasy
 | Quán | Khu vực | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
 | Déjà Vu | Phường 1 | Sang, ấm, nhạc vừa phải | 18:30 – 02:00 | 350k–650k/người |
-| No 21 Eatery & Bar | Phường 1 | Ban công nhìn Bãi Trước | Liên hệ | 300k–600k/người |
-| Anora | TP. Vũng Tàu | Hidden bar, DJ T6–CN | Liên hệ | 300k–1.200k/người |
+| No 21 Eatery & Bar | Phường 1 | Ban công nhìn Bãi Trước | Liên hệ | 100k–500k/người |
+| Anora | TP. Vũng Tàu | Hidden bar, DJ T6–CN | Liên hệ | 100k–300k/người |
 | Pineapple Beach Bar | TP. Vũng Tàu | Tầng thượng nhìn biển | Liên hệ | 350k–950k/người |
 
 Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đổi.
@@ -104,7 +104,7 @@ No 21 Eatery & Bar có ban công nhìn về Bãi Trước, Pineapple Beach Bar c
 
 ### Đi cocktail bar Vũng Tàu hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 300.000đ – 1.200.000đ mỗi người tuỳ quán và số ly.
+Mức chi tham khảo khoảng 100.000đ – 950.000đ mỗi người tuỳ quán và số ly.
 
 ### Đặt bàn cocktail bar qua TopChill có cần cọc không?
 

@@ -3,7 +3,7 @@ title: "Rooftop bar Sài Gòn view đẹp: 5 quán Quận 1, Quận 3"
 description: "Rooftop bar Sài Gòn view đẹp nào đáng đi? Chill Skybar, Social Club, Saigon Saigon, Banana Mama, The View: khu vực, nhạc, giờ mở cửa, mức chi tham khảo."
 keyword: "rooftop bar sài gòn view đẹp"
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 cover: /img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Sài Gòn view đẹp: không gian Chill Skybar ở Quận 1"
 tags: [Sài Gòn, Rooftop]
@@ -14,6 +14,8 @@ author: "Ban biên tập TopChill"
 Nếu bạn muốn một **rooftop bar Sài Gòn view đẹp**, bốn trong năm quán dưới đây nằm ở Quận 1 và một quán nằm ở Quận 3, đều trên tầng cao của tòa nhà hoặc khách sạn và nhìn ra trung tâm thành phố. Mỗi quán có một kiểu riêng: Chill Skybar sôi động với DJ, Social Club Rooftop Bar sang trọng và yên tĩnh hơn, Saigon Saigon có ban nhạc sống, Banana Mama rộng rãi cho nhóm đông, còn The View nằm ngay khu phố Tây.
 
 Dưới đây là 5 gợi ý kèm khu vực, gu nhạc và mức chi tham khảo; với quán chưa có khung giờ cố định, bạn gọi 0838 000 222 để xác nhận trước khi đi. Muốn xem thêm lựa chọn, bạn có thể vào trang [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/), danh sách [bar Sài Gòn](/bar-sai-gon/) hoặc [bar Quận 1](/bar-quan-1/).
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/): phố đi bộ Nguyễn Huệ, điểm pháo hoa và tiệc trên Social Club Rooftop Bar.
 
 ## 5 rooftop bar Sài Gòn view đẹp
 

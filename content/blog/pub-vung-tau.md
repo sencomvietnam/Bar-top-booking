@@ -3,7 +3,7 @@ title: "Pub Vũng Tàu: 7 quán pub, bar nhỏ Bãi Sau, Bãi Trước"
 description: "Pub Vũng Tàu nào chill? Anchor Bar, La Sirena Bãi Sau, Fang Pub nhạc sống, Summer Wine, No 21, Anora, Pineapple Beach Bar kèm khu vực, mức chi tham khảo."
 keyword: "pub vũng tàu"
 date: 2026-12-02
-updated: 2026-12-11
+updated: 2026-12-23
 cover: /img/bars/vt/208-fang-pub/fang-pub-pub-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Fang Pub, pub Vũng Tàu có ban nhạc sống ở phường 1, gần Bãi Trước"
 tags: [Vũng Tàu, Pub, Cocktail bar]
@@ -77,8 +77,8 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 | La Sirena | Bãi Sau | Đồ nướng, vang | Từ 300k/người |
 | Fang Pub | Phường 1 | Ban nhạc, sinh nhật | Từ 300k/người |
 | Summer Wine | Phường 1 | Vang, quán góc phố | Từ 350k/người |
-| No 21 | Phường 1 | Ban công hướng Bãi Trước | Từ 300k/người |
-| Anora | TP. Vũng Tàu | Hidden bar, DJ cuối tuần | Từ 300k/người |
+| No 21 | Phường 1 | Ban công hướng Bãi Trước | Từ 100k/người |
+| Anora | TP. Vũng Tàu | Hidden bar, DJ cuối tuần | Từ 100k/người |
 | Pineapple | TP. Vũng Tàu | Tầng thượng view biển | Từ 350k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.

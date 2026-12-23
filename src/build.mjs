@@ -191,7 +191,7 @@ const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
     // App chỉ in giờ khi đã xác minh, giống trang quán.
     if (x.hoursKnown !== true) x.hoursKnown = false;
     // Tốc độ trang chủ: app không đọc facts/verify/stockImage; khung quán chỉ cần 6 ảnh đầu (trang quán vẫn đủ ảnh).
-    delete x.facts; delete x.verify; delete x.stockImage;
+    delete x.facts; delete x.guide; delete x.verify; delete x.stockImage;
     if (Array.isArray(x.images) && x.images.length > 6) x.images = x.images.slice(0, 6);
     return x;
   };
@@ -256,6 +256,7 @@ function quickFacts(b, c) {
   const f = b.facts || {}, pk = b.priceKnown !== false, hk = hoursOk(b), L = [];
   L.push(`<b>${esc(b.name)}</b> là ${esc(b.type.toLowerCase())} ở ${esc([b.ward, b.area].filter(Boolean).join(', '))}, ${esc(c.name)}${b.addr ? `, địa chỉ ${esc(b.addr)}` : ''}.`);
   if (hk) L.push(`Giờ mở cửa: ${esc(b.hours)}${f.openDays ? ` (${esc(f.openDays)})` : ''}${f.hoursNote ? ` <em class="muted">(có nguồn ghi ${esc(f.hoursNote)})</em>` : ''}.`);
+  else if (b.guide?.hoursNote) L.push(`Giờ mở cửa: ${esc(b.guide.hoursNote)}.`);
   else if (f.hoursNote) L.push(`Giờ mở cửa: theo nguồn công khai khoảng ${esc(f.hoursNote)} <em class="muted">(các nguồn ghi khác nhau, gọi tổng đài xác nhận)</em>.`);
   else if (f.openDays) L.push(`Ngày mở cửa: ${esc(f.openDays)}.`);
   if (f.capacity) L.push(`Sức chứa: khoảng ${fmt(f.capacity)} khách.`);
@@ -267,13 +268,13 @@ function quickFacts(b, c) {
   if (f.dress || b.dress) L.push(`Dress code: ${esc(f.dress || b.dress)}.`);
   if (f.age) L.push(`Độ tuổi: chỉ nhận khách ${esc(f.age)}, mang CCCD.`);
   (f.highlights || []).filter(h => !/sức chứa/i.test(h)).slice(0, 3).forEach(h => L.push(`${esc(h)}.`.replace(/\.\.$/, '.')));
-  const g = GROUP_EST[b.type];
+  const g = b.guide ? null : GROUP_EST[b.type];
   if (g && !f.capacity) L.push(`Nhóm phù hợp: khoảng ${g[0]}–${g[1]} người <em class="muted">(ước tính theo loại hình)</em>.`);
-  if (FIT_EST[b.type]) L.push(`Hợp với: ${FIT_EST[b.type]} <em class="muted">(ước tính)</em>.`);
+  if (!b.guide && FIT_EST[b.type]) L.push(`Hợp với: ${FIT_EST[b.type]} <em class="muted">(ước tính)</em>.`);
   L.push(`Đặt bàn: gọi tổng đài TopChill ${esc(CFG.hotline)}, không cần cọc${P(b) ? `, giảm ${b.deal}% bill` : ''}.`);
   return `<h2 style="margin-top:28px">Thông tin nhanh về ${esc(b.name)}</h2>
     <ul class="qfacts">${L.map(x => `<li>${x}</li>`).join('')}</ul>
-    <p class="muted" style="font-size:12px">Mục ghi "ước tính" là TopChill ước lượng, không phải quán công bố. Thông tin có thể thay đổi, gọi ${esc(CFG.hotline)} để xác nhận.</p>`;
+    <p class="muted" style="font-size:12px">${b.guide ? '' : 'Mục ghi "ước tính" là TopChill ước lượng, không phải quán công bố. '}Thông tin có thể thay đổi, gọi ${esc(CFG.hotline)} để xác nhận.</p>`;
 }
 for (const b of BARS) {
   if (!P(b)) { b.deal = 0; b.gpct = 0; b.bonus = ''; b.rating = null; b.reviews = 0; }
@@ -1448,13 +1449,13 @@ function cityPage(c) {
   const desc = S.description || `Danh sách bar ${c.name} nổi bật: rooftop, lounge, club. Xem giá, giờ mở cửa, giá tham khảo và đặt bàn không cần cọc qua TopChill.`;
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path]];
   const faq = cityFaq(c, bars);
-  /* Cẩm nang đi bar: 6 bài đang index. Bài trụ cột (PILLAR) đứng đầu, rồi bài club-<thành phố> nếu có, rồi bài cùng thành phố mới nhất trước.
+  /* Cẩm nang đi bar: 6 bài đang index. Bài trụ cột (PILLAR) đứng đầu, rồi bài countdown-<thành phố> và club-<thành phố> nếu có, rồi bài cùng thành phố mới nhất trước.
      Chưa đủ 6 thì thêm bài chung (không gắn thành phố, không gắn tag thành phố khác), mới nhất trước. */
   const tagCity = (p, x) => p.tags.some(t => slugify(t) === slugify(x.name));
-  const related = [postBySlug(PILLAR[c.id]), postBySlug('club-' + slugify(c.name)),
+  const related = [postBySlug(PILLAR[c.id]), postBySlug('countdown-' + slugify(c.name)), postBySlug('club-' + slugify(c.name)),
     ...POSTS.filter(p => p.city === c.id || tagCity(p, c)),
     ...POSTS.filter(p => !p.city && !CITIES.some(x => x.id !== c.id && tagCity(p, x)))]
-    .filter((p, i, a) => postIndexed(p) && a.indexOf(p) === i).slice(0, 6);
+    .filter((p, i, a) => postIndexed(p) && a.indexOf(p) === i).slice(0, postBySlug('countdown-' + slugify(c.name)) ? 7 : 6);
   const list = bitems(bars, c);
   const H = hubImages(c.path, bars);
   const body = `
@@ -1511,7 +1512,7 @@ function barPage(b) {
   const menu = [];
   const where = [b.addr || b.ward, b.addr && b.addr.includes(b.area) ? '' : b.area, b.area && b.area.includes(c.name) ? '' : c.name].filter(Boolean).join(', ');
   const faq = [];
-  if (hk) faq.push({ q: `${b.name} mở cửa mấy giờ?`, a: `${b.name} mở cửa từ ${b.hours}.${b.gpct ? ` Giờ vàng ${b.gLabel} được giảm thêm ${b.gpct}% khi đặt bàn qua TopChill.` : ''} Giờ có thể thay đổi vào dịp lễ, nên gọi ${CFG.hotline} để xác nhận.` });
+  if (hk) faq.push({ q: `${b.name} mở cửa mấy giờ?`, a: `${b.name} mở cửa từ ${b.hours}${b.facts?.openDays ? ` (${b.facts.openDays})` : ''}.${b.gpct ? ` Giờ vàng ${b.gLabel} được giảm thêm ${b.gpct}% khi đặt bàn qua TopChill.` : ''} Giờ có thể thay đổi vào dịp lễ, nên gọi ${CFG.hotline} để xác nhận.` });
   // Quán chưa có trường hoursKnown: bỏ giờ mở cửa nhưng giữ nguyên câu giờ vàng đang có (không bỏ chữ khuyến mãi).
   else if (b.hoursKnown === undefined && b.gpct) faq.push({ q: `${b.name} mở cửa mấy giờ?`, a: `Giờ mở cửa của ${b.name} chưa được xác minh, nên gọi ${CFG.hotline} để xác nhận trước khi đi. Giờ vàng ${b.gLabel} được giảm thêm ${b.gpct}% khi đặt bàn qua TopChill.` });
   if (pk || menu.length) faq.push({ q: `Đi ${b.name} hết bao nhiêu tiền?`, a: `${pk ? `Mức chi tham khảo ${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ mỗi người.` : ''} ${menu.length ? `Đồ uống nổi bật: ${menu.map(m => `${m[0]} ${fmt(m[1])}.000đ`).join(', ')}.` : ''}${p ? ` Đặt qua TopChill được giảm ${b.deal}% tổng bill.` : ''}`.trim() });
@@ -1520,6 +1521,7 @@ function barPage(b) {
   const mapUrl = HIDE_ADDR ? '' : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([b.name, b.addr, b.area, c.name].filter(Boolean).join(', '));
   const story = barStory(b, { esc, fmt, land: LAND[b.city + '|' + b.type], areas: areasOf(b), c, href, hotline: CFG.hotline, bars: ranked(BARS), P, pk, hk, mapUrl });
   faq.push(...story.extraFaq);
+  if (b.guide?.faq) faq.unshift(...b.guide.faq);
   const others = ranked(BARS.filter(x => x.city === b.city && x.id !== b.id)).slice(0, 3);
   const morePosts = POSTS.filter(x => x.bars.includes(b.slug) || x.city === b.city).concat(POSTS).filter((x, i, arr) => arr.indexOf(x) === i).slice(0, 3);
   const offers = p ? `<h2>Ưu đãi khi đặt qua TopChill</h2>
@@ -1556,7 +1558,7 @@ function barPage(b) {
     <h2 style="margin-top:28px">Thông tin cần biết</h2>
     <table class="info"><tbody>
       <tr><th scope="row">${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><td>${esc(where)}${HIDE_ADDR ? ADDR_ASK : ''}</td></tr>
-      <tr><th scope="row">Giờ mở cửa</th><td>${esc(hoursTxt(b))}</td></tr>
+      <tr><th scope="row">Giờ mở cửa</th><td>${esc(hoursTxt(b))}${hk && b.facts?.openDays ? ` (${esc(b.facts.openDays)})` : ''}</td></tr>
       ${b.gpct ? `<tr><th scope="row">Giờ vàng</th><td>${b.gLabel}, giảm thêm ${b.gpct}%</td></tr>` : ''}
       <tr><th scope="row">Mức chi</th><td>${pk ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ / người${b.priceEst ? ' <small>(tham khảo)</small>' : ''}` : 'Gọi để giữ bàn'}<br><small><a href="tel:${TELN}"><i class="ic ic-call" aria-hidden="true"></i> Gọi để giữ bàn</a></small></td></tr>
       ${b.music ? `<tr><th scope="row">Nhạc</th><td>${esc(b.music)}</td></tr>` : ''}
@@ -1582,7 +1584,7 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
     address: placeAddr(b.ward, b.area, c.name),
     potentialAction: { '@type': 'ReserveAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + bookHref(b), inLanguage: 'vi-VN' }, provider: { '@id': SITE + '/#org' } } };
   // Giờ mở cửa chỉ khi đã xác minh (hoursKnown === true), không đưa giờ ước tính vào schema.
-  if (b.hoursKnown === true) biz.openingHours = `Mo-Su ${b.hours.replace(/\s/g, '').replace('–', '-')}`;
+  if (b.hoursKnown === true) biz.openingHours = b.guide?.ld || `Mo-Su ${b.hours.replace(/\s/g, '').replace('–', '-')}`;
   if (pk) biz.priceRange = `${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ`;
   { const f = b.facts || {};
     if (f.capacity) biz.maximumAttendeeCapacity = f.capacity;
@@ -1832,6 +1834,8 @@ function homePage() {
   body = body.replace(/<title>[^<]*<\/title>\n?/, '');
   const citiesWithBars = CITIES.filter(c => BARS.some(b => b.city === c.id));
   // Bài trụ cột theo thành phố (bảng PILLAR): chỉ bài đang lên web và đang index.
+  /* Bài Countdown theo thành phố: đang index mới hiện. Hết mùa thì bỏ hàng chip này. */
+  const countdownLinks = CITIES.map(c => ({ c, p: postBySlug('countdown-' + slugify(c.name)) })).filter(x => postIndexed(x.p));
   const pillarLinks = Object.entries(PILLAR).map(([id, slug]) => ({ c: cityOf(id), p: postBySlug(slug) })).filter(x => x.c && postIndexed(x.p));
   /* Hỏi đáp trang chủ (21/12/2026): chỉ dùng sự thật đã in trên trang chủ (số quán, số thành phố, khu vực, loại hình, cách đặt bàn,
      tổng đài 24/7). Không có chữ nào về cọc, giảm giá. FAQPage chỉ ở trang chủ: các trang app (APP_ROUTES) chép HTML trang chủ nên bỏ JSON-LD này. */
@@ -1848,7 +1852,9 @@ function homePage() {
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
     <div class="grid">${POSTS.filter(postIndexed).slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Cẩm nang bar theo thành phố</h3>
-    <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}
+    <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}${countdownLinks.length ? `
+    <h3 style="margin:22px 0 10px;font-size:17px">Countdown 2027: đêm 31/12 đi đâu</h3>
+    <div class="rail" style="flex-wrap:wrap">${countdownLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Countdown 2027 ${esc(x.c.name)}</a>`).join('')}</div>` : ''}
   </div></section>` : '') + `
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Đặt bàn bar toàn quốc</div><h2>Bar Hà Nội, Sài Gòn và 12 thành phố</h2></div></div>

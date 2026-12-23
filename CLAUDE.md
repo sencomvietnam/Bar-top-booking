@@ -10,6 +10,9 @@ Nếu phiên này là **phiên viết bài tự động hằng ngày** (theo `co
 - Không tạo file mới trong `content/blog/`, không sửa bài đã có, không commit, không push.
 - Kết thúc phiên và ghi một dòng: "Lịch viết bài TopChill đang tạm dừng theo CLAUDE.md (K29)".
 
+Cập nhật 23/12/2026: theo yêu cầu viết bài mới liên tục, **phòng SEO TopChill** đăng lại bài mới (ít nhất 3 bài/ngày,
+qua chấm chéo, thêm slug vào `blogFreeze.allow`). Phiên viết tự động hằng ngày kiểu cũ vẫn tạm dừng như trên.
+
 Bản build cũng đang chặn: bài có `date` sau `blogFreeze.after` trong `src/config.json` không được đăng,
 trừ slug có trong `blogFreeze.allow`. Chỉ phòng SEO TopChill thêm slug vào danh sách này.
 Bài có `date` sau hôm nay (giờ Việt Nam) chờ đến đúng ngày, bản build 0h05 hằng ngày sẽ đăng.

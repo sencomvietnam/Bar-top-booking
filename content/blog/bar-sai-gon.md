@@ -3,7 +3,7 @@ title: "Bar Sài Gòn: 15 rooftop, speakeasy, jazz bar nên đi"
 description: "Bar Sài Gòn nào đáng đi? 15 rooftop, lounge Landmark 81, speakeasy, jazz bar và club Quận 1 kèm địa chỉ, mức chi, đặt bàn không cần cọc."
 keyword: "bar sài gòn"
 date: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-23
 cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Bar Sài Gòn trên sân thượng nhìn ra trung tâm Quận 1 về đêm"
 tags: [Sài Gòn, Rooftop, Speakeasy]
@@ -12,6 +12,8 @@ bars: [saigon-saigon-rooftop-bar, chill-skybar, social-club-rooftop-bar, banana-
 author: "Ban biên tập TopChill"
 ---
 **Bar Sài Gòn** đa dạng nhất cả nước: rooftop khách sạn nhìn ra Nhà hát Thành phố, lounge trên tầng 75 Landmark 81, speakeasy ẩn sau bốt điện thoại hay cầu thang không biển hiệu, jazz club có nhạc sống mỗi tối và club mở tới gần sáng. Phần lớn quán nằm trong Quận 1, đi bộ hoặc đi xe vài phút là tới. Bài này gom 15 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/): phố đi bộ Nguyễn Huệ, điểm pháo hoa và tiệc trên Social Club Rooftop Bar.
 
 ## Bar Sài Gòn tập trung ở đâu?
 

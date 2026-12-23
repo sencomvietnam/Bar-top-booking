@@ -3,7 +3,7 @@ title: "Top 6 bar Hà Nội: club, lounge quẩy đêm nên thử (2026)"
 description: "Top bar Hà Nội: APLUS HANOI, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos Club. Khu vực, mức chi tham khảo, đặt bàn không cần cọc."
 keyword: "top bar hà nội"
 date: 2026-11-07
-updated: 2026-12-15
+updated: 2026-12-23
 cover: /img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "TopChill: không gian Moonlight Sky Bar, Hà Nội"
 tags: [Hà Nội, Club, Top bar]
@@ -16,6 +16,8 @@ author: "Ban biên tập TopChill"
 Nếu bạn đang tìm **top bar Hà Nội** để quẩy tối nay, đây là 6 địa điểm TopChill đang đặt lên đầu danh sách: **APLUS HANOI, 1900 Le Théâtre, Hero Club, Track 42, Maxx Bar & Lounge và Cosmos Club**. Các quán tập trung ở hai cụm Ba Đình và khu phố cổ Hoàn Kiếm, nên bạn dễ đến và dễ ghé nhiều nơi trong một tối. Bài này nói rõ từng quán có gì, hợp ai, mức chi tham khảo và cách đặt bàn.
 
 Thứ tự trong bài do ban biên tập TopChill chọn, ưu tiên quán dễ tìm, không khí quẩy đêm và dễ đặt bàn. Đây không phải bảng xếp hạng theo số liệu bình chọn.
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/): pháo hoa dự kiến ở 4 trận địa, Cloud Sky Bar và Angelina đã công bố tiệc đếm ngược.
 
 ## Bảng tóm tắt top 6 bar Hà Nội
 

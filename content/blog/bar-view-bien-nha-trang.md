@@ -3,7 +3,7 @@ title: "Bar view biển Nha Trang: 7 quán ngồi nhìn biển đáng ghé"
 description: "Bar view biển Nha Trang: quán sát bãi cát, hồ bơi hướng vịnh, bar ven đường biển Trần Phú và rooftop. Gợi ý theo giờ, mẹo chọn bàn, đặt bàn không cần cọc."
 keyword: "bar view biển nha trang"
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-23
 cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Bar view biển Nha Trang: Sailing Club bên bãi biển lúc chiều tối"
 tags: [Nha Trang, Beach club, View biển]
@@ -69,7 +69,7 @@ Bài này chỉ xoay quanh góc "ngồi nhìn biển". Nếu bạn cần danh s�
 Phần rooftop chỉ nói gọn ở đây, chi tiết từng quán nằm trong bài [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/).
 
 - [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/) ở tầng 28 khách sạn Sheraton, nhìn ra vịnh và đường bờ biển từ sân hiên mở. Không khí yên tĩnh, hợp buổi hẹn hò. Giờ mở cửa 17:00 – 00:00.
-- [Skylight Nha Trang](/bar/skylight-nha-trang/) trên nóc khách sạn Premier Havana, có Skydeck 360°, Skywalk và Rooftop Beach Club. Đêm có DJ, nhạc EDM. Giờ mở cửa 17:30 – 01:00, khu sàn nhảy không nhận khách dưới 18 tuổi sau 21h.
+- [Skylight Nha Trang](/bar/skylight-nha-trang/) trên nóc khách sạn Premier Havana, có Skydeck 360°, Skywalk và Rooftop Beach Club. Đêm có DJ, nhạc EDM. Rooftop Beach Club mở 17:00 – 00:45, khu sàn nhảy không nhận khách dưới 18 tuổi sau 21h.
 - [Lunar Rooftop Bar & Grill](/bar/lunar-rooftop-bar-va-grill/) trên tầng thượng Nha Trang Center, sát đường biển Trần Phú, có khu ngoài trời nhìn ra biển bên hồ bơi. Giờ mở cửa: gọi 0838 000 222 để xác nhận.
 
 ![Quầy bar bên cửa kính lớn tại Altitude Rooftop Bar, Nha Trang](/img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp)

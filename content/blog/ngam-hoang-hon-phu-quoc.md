@@ -3,7 +3,7 @@ title: "Ngắm hoàng hôn Phú Quốc: 9 bar, beach club đẹp nhất"
 description: "Ngắm hoàng hôn Phú Quốc ở đâu đẹp? 9 sky bar, beach club Bãi Trường, Dương Đông, Sunset Town: INK 360, Chuồn Chuồn, Sunset Sanato, OCSEN kèm địa chỉ, mức chi."
 keyword: "ngắm hoàng hôn phú quốc"
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-23
 cover: /img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Sunset Sanato Beach Club, Phú Quốc"
 tags: [Phú Quốc, Hoàng hôn, Beach club]
@@ -19,7 +19,7 @@ Xem thêm danh sách [bar Phú Quốc](/bar-phu-quoc/) và [beach club Phú Qu�
 
 ### INK 360 Rooftop Bar
 
-[INK 360](/bar/ink-360-rooftop-bar/) trên tầng 19 InterContinental Phu Quoc Long Beach, **toàn cảnh biển Bãi Trường và hoàng hôn**. Nội thất do nhà thiết kế Ashley Sutton làm theo chủ đề thần thoại biển cả, có Champagne, rượu ngâm tự làm và nhạc sống.
+[INK 360](/bar/ink-360-rooftop-bar/) trên tầng 19 InterContinental Phu Quoc Long Beach, **toàn cảnh biển Bãi Trường và hoàng hôn**. Nội thất do nhà thiết kế Ashley Sutton làm theo chủ đề thần thoại biển cả, có Champagne, rượu ngâm tự làm và DJ chơi trực tiếp.
 
 ![Không gian INK 360 Rooftop Bar, Phú Quốc](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp)
 

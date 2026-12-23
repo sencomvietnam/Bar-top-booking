@@ -132,7 +132,14 @@ export function barStory(b, ctx) {
     ? `<p>Mức chi tham khảo tại ${esc(b.name)} khoảng <b>${fmt(b.price[0] * 1000)}đ đến ${fmt(b.price[1] * 1000)}đ mỗi người</b> cho 2–3 đồ uống. ${b.priceEst ? 'Đây là ước tính của TopChill theo mặt bằng giá của loại hình này, không phải bảng giá chính thức của quán. ' : ''}Giá thực tế phụ thuộc đồ uống bạn chọn, bàn ngồi và ngày đi, vì vậy bạn nên gọi <a href="tel:${hotline.replace(/\s/g, '')}">${esc(hotline)}</a> để biết thực đơn và phí phục vụ trước khi đến.</p>`
     : `<p>TopChill chưa có bảng giá chính thức của ${esc(b.name)}. Bạn gọi <a href="tel:${hotline.replace(/\s/g, '')}">${esc(hotline)}</a>, tổng đài sẽ hỏi quán và báo lại mức chi cùng chỗ ngồi còn trống.</p>`;
 
-  const html = `
+  /* Quán có b.guide: nội dung riêng đã kiểm nguồn, thay các đoạn khuôn theo loại hình. Phần khu vực và đặt bàn giữ như trang khác. */
+  const g = b.guide;
+  const intro = g ? `
+    <h2 style="margin-top:32px">${esc(b.name)} có gì đáng chú ý?</h2>
+    <div class="prose">${g.notes.map(t => `<p>${esc(t)}</p>`).join('')}${g.link ? `<p><a href="${href(g.link[1])}">${esc(g.link[0])}</a></p>` : ''}</div>
+    <h2 style="margin-top:28px">Mức chi tại ${esc(b.name)}</h2>
+    <div class="prose"><p>${esc(g.price)}</p></div>
+    <p class="muted" style="font-size:12px">Nguồn: ${g.src.map(s => s.u ? `<a href="${esc(s.u)}" target="_blank" rel="nofollow noopener">${esc(s.n)}</a>` : esc(s.n)).join(', ')}. TopChill kiểm tra ngày ${g.checked.split('-').reverse().join('/')}.</p>` : `
     <h2 style="margin-top:32px">${esc(b.name)} có gì đáng chú ý?</h2>
     <div class="prose">
       <p>${esc(pick(T.space, seed))}</p>
@@ -145,7 +152,8 @@ export function barStory(b, ctx) {
     <h2 style="margin-top:28px">Mức chi tại ${esc(b.name)}</h2>
     <div class="prose">${priceNote}</div>
     <h2 style="margin-top:28px">Lưu ý khi đi</h2>
-    <ul class="story-tips">${tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+    <ul class="story-tips">${tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`;
+  const html = `${intro}
     <h2 style="margin-top:28px">Địa chỉ và đường đi</h2>
     <div class="prose"><p>${esc(b.name)} ${b.addr ? `ở ${esc(where)}` : `nằm ở khu vực ${esc(b.area)}, ${esc(c.name)}`}. ${mapUrl ? `Bạn có thể <a href="${esc(mapUrl)}" target="_blank" rel="noopener">xem đường đi trên Google Maps</a> hoặc báo tổng đài, nhân viên sẽ chỉ đường khi gọi xác nhận bàn.` : `<b>Gọi ${esc(hotline)} hoặc nhắn Zalo để nhận địa chỉ chính xác</b>, tổng đài giữ bàn và chỉ đường cho bạn.`}</p>
     ${sameArea.length ? `<p><b>Bar cùng khu vực ${esc(b.area)}:</b> ${sameArea.map(link).join(', ')}.</p>` : ''}
@@ -164,5 +172,5 @@ export function barStory(b, ctx) {
     { q: `${b.name} phù hợp đi cùng ai?`, a: `Kiểu ${T.label} như ${b.name} thường hợp với ${T.who}.` },
     { q: `Nên đến ${b.name} vào lúc nào?`, a: `Thời điểm thường được chọn là ${T.best}. ${hk ? `Quán mở cửa ${b.hours}, bạn nên xác nhận lại trước khi đi.` : `Gọi ${hotline} để xác nhận giờ mở cửa.`}` },
   ];
-  return { html, extraFaq };
+  return { html, extraFaq: g ? extraFaq.slice(0, 1) : extraFaq };
 }
