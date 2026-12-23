@@ -187,7 +187,7 @@ p{margin:0}
 /* Footer */
 .foot{border-top:1px solid var(--line);margin-top:40px;padding-block:32px 40px;color:var(--muted);font-size:14px}
 .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:24px}
-.foot h4{font-family:var(--font-display);font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--fg);margin:0 0 8px;font-weight:600}
+.foot h3{font-family:var(--font-display);font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--fg);margin:0 0 8px;font-weight:600}
 .foot a{display:block;padding:3px 0;text-decoration:none}
 .foot a:hover{color:var(--gold2)}
 .foot .note{font-size:12.5px;color:var(--dim);margin-top:12px}
