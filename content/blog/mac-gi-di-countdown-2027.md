@@ -2,17 +2,17 @@
 title: "Mặc gì đi countdown 2027: đủ ấm, đủ lịch sự vào quán"
 description: "Mặc gì đi countdown đêm 31/12 để không lạnh khi đứng ngoài trời và không bị chặn cửa? Gợi ý theo lớp áo, giày, quy định trang phục từng quán đã có nguồn."
 keyword: "mặc gì đi countdown"
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-23
+updated: 2026-12-23
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Skylight Nha Trang, rooftop bar có quy định trang phục"
 tags: [Countdown, Trang phục, Đêm 31/12]
-bars: [top-of-hanoi, chill-skybar, skylight-nha-trang, horizon-bar, lighthouse-sky-bar]
+bars: [top-of-hanoi, chill-skybar, skylight-nha-trang, horizon-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Mặc theo lớp: áo trong gọn, áo giữ ấm bên ngoài dễ cởi, giày kín gót, đủ chỉn chu để qua cửa quán. Top of Hanoi và Chill Skybar yêu cầu smart casual, không dép lê, không áo ba lỗ; Skylight Nha Trang không nhận đồ bơi, đồ ngủ. Dự báo thời tiết riêng cho 31/12/2026 chưa có, bạn xem lại bản tin khí tượng vài ngày trước đó.
 
-Đi countdown thường có hai khoảng khác nhau trong cùng một đêm. Bạn đứng ngoài đường hoặc ở rooftop trước giờ pháo hoa, rồi có thể vào quán ngồi hoặc nhảy. Khoảng thứ nhất cần ấm và tiện, khoảng thứ hai cần đủ lịch sự để qua cửa. Bài này giúp bạn gom hai yêu cầu đó vào một bộ đồ, không nhắc lại quy định cửa club đã có ở [dress code đi bar](/blog/dress-code-di-bar/). Nội dung dành cho người từ 18 tuổi trở lên.
+Khi chọn **mặc gì đi countdown**, bạn cần tính cho hai khoảng khác nhau trong cùng một đêm. Bạn đứng ngoài đường hoặc ở rooftop trước giờ pháo hoa, rồi có thể vào quán ngồi hoặc nhảy. Khoảng thứ nhất cần ấm và tiện, khoảng thứ hai cần đủ lịch sự để qua cửa. Bài này giúp bạn gom hai yêu cầu đó vào một bộ đồ, không nhắc lại quy định cửa club đã có ở [dress code đi bar](/blog/dress-code-di-bar/). Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Thời tiết đêm 31/12: có gì chắc, có gì chưa
 
@@ -40,7 +40,7 @@ Các quán khác trong bài chưa thấy đăng quy định. Nếu bạn định
 
 Cách dễ nhất để không phải thay đồ giữa đêm là mặc ba lớp.
 
-1. **Lớp trong:** áo gọn, đủ lịch sự để một mình ngồi trong quán nếu cởi áo ngoài ra. Chất liệu thoáng, vì quán đông và nóng.
+1. **Lớp trong:** áo gọn, mặc riêng vẫn đủ lịch sự khi bạn cởi áo khoác trong quán. Chất liệu thoáng, vì quán đông và nóng.
 2. **Lớp giữa:** áo len mỏng hoặc áo cardigan, ấm vừa phải, dễ vắt lên ghế.
 3. **Lớp ngoài:** áo khoác hoặc blazer có thể cởi nhanh. Ở miền Bắc nên chọn loại giữ gió. Ở miền Nam một áo khoác mỏng là đủ.
 
@@ -55,10 +55,12 @@ Phụ kiện: túi nhỏ đeo chéo, găng tay mỏng hoặc khăn cổ nếu �
 Chỗ bạn đứng quyết định bộ đồ nhiều hơn tên thành phố: quảng trường thì cần ấm và giày êm, rooftop thì cần cản gió và qua được cửa.
 
 - **Hà Nội:** sự kiện công cộng dự kiến ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và đường đua F1, theo [countdown Hà Nội](/blog/countdown-ha-noi/). Đứng ngoài trời lâu mà đêm miền Bắc có thể rét, nên ưu tiên giữ ấm. Quán rooftop thì xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
-- **Đà Nẵng:** phố đi bộ Bạch Đằng 23:00 – 00:15 và cầu Rồng phun lửa, theo [countdown Đà Nẵng](/blog/countdown-da-nang/). Horizon Bar ở Sơn Trà có tiệc đếm ngược từ 21:00; quy định trang phục chưa thấy đăng, nên hỏi khi giữ bàn.
-- **Sài Gòn:** phố đi bộ Nguyễn Huệ mở từ 28 đến 31/12/2026, xem [countdown Sài Gòn](/blog/countdown-sai-gon/). Chill Skybar có quy định smart casual như trên.
+- **Đà Nẵng:** phố đi bộ Bạch Đằng 23:00 – 00:15 và cầu Rồng phun lửa, theo [countdown Đà Nẵng](/blog/countdown-da-nang/). [Horizon Bar](/bar/horizon-bar/) ở Sơn Trà có tiệc đếm ngược từ 21:00; quy định trang phục chưa thấy đăng, nên hỏi khi giữ bàn.
+- **Sài Gòn:** chương trình đếm ngược tại phố đi bộ Nguyễn Huệ diễn ra từ 28 đến 31/12/2026, xem [countdown Sài Gòn](/blog/countdown-sai-gon/). Chill Skybar có quy định smart casual như trên.
 
 ![Không gian Horizon Bar rooftop ở Sơn Trà, Đà Nẵng, ảnh TopChill](/img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp)
+
+Đi bar đêm giao thừa, bạn nhớ uống có trách nhiệm và không tự lái xe sau khi uống rượu bia.
 
 :::cta
 Muốn hỏi quán về trang phục và chỗ gửi đồ?

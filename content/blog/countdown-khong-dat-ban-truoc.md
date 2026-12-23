@@ -2,8 +2,8 @@
 title: "Đi countdown không đặt bàn trước: còn vào được không?"
 description: "Chưa đặt bàn mà vẫn muốn đi countdown đêm 31/12? Xem quán nào bắt buộc đặt trước, nơi có vé đứng, cách chọn giờ và gọi ai để hỏi chỗ phút chót."
 keyword: "đi countdown không đặt bàn trước"
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-23
+updated: 2026-12-23
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Cloud Sky Bar rooftop ở Hoàn Kiếm, Hà Nội, đêm countdown"
 tags: [Countdown, Đặt bàn, Đêm 31/12]
@@ -12,7 +12,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Chưa đặt bàn vẫn có thể còn chỗ đêm 31/12, nhưng không chắc, và mỗi quán một kiểu. Có quán bắt buộc đặt trước (Angelina, Sofitel), có quán bán vé đứng số lượng giới hạn (Cloud Sky Bar tối đa 30 vé, 825.000 đồng chưa thuế phí; BlackOut Đà Nẵng từ 499.000 đồng). Cách nhanh nhất là gọi 0838 000 222 để hỏi quán nào còn chỗ cho đúng số người và khu vực của bạn. Đặt qua TopChill không cần cọc.
 
-Bài này dành cho người đã nghĩ ra kế hoạch đi countdown nhưng chưa giữ chỗ ở đâu. Số bàn trống thay đổi từng giờ nên bài không hứa quán nào còn chỗ. Bài cho bạn biết quán nào phải đặt trước, quán nào bán vé đứng, cần hỏi câu gì và nếu hết chỗ thì đi đâu. Nội dung dành cho người từ 18 tuổi trở lên.
+Bài này dành cho người **đi countdown không đặt bàn trước** và đang tìm chỗ sát ngày. Số bàn trống thay đổi từng giờ nên bài không hứa quán nào còn chỗ. Bài cho bạn biết quán nào phải đặt trước, quán nào bán vé đứng, cần hỏi câu gì và nếu hết chỗ thì đi đâu. Nội dung dành cho người từ 18 tuổi trở lên.
 
 Nếu bạn còn đủ thời gian và muốn đặt bàn đàng hoàng, đọc [cách đặt bàn bar không cần cọc](/blog/dat-ban-bar-khong-coc/) trước. Bài này viết cho trường hợp phút chót.
 
@@ -21,7 +21,7 @@ Nếu bạn còn đủ thời gian và muốn đặt bàn đàng hoàng, đọc 
 Thông tin xem ngày 23/12/2026: Angelina, Cloud Sky Bar, Social Club và Skylight lấy từ trang của quán hoặc khách sạn; BlackOut và Horizon lấy từ trang du lịch dẫn lại. Giá có thể đổi, bạn hỏi lại khi gọi.
 
 - **[Angelina](/bar/angelina-sofitel-legend-metropole/), Sofitel Legend Metropole (Hà Nội):** countdown từ 22:30, bắt buộc đặt bàn, 6.600.000 đồng/gói bàn, chưa gồm 5% phí phục vụ và thuế. Trang không nói một gói ngồi mấy người. Khách sạn yêu cầu đặt trước và thanh toán trước cho các chương trình đêm 31/12. Nguồn: [trang chương trình lễ hội của Sofitel](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/).
-- **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** có vé đứng 825.000 đồng, kèm 1 bia, tối đa 30 vé. Giá chưa gồm 10% VAT và 15% phí phục vụ. Vì số vé có giới hạn, bạn nên hỏi còn vé hay không trước khi lên kế hoạch. Nguồn: [trang sự kiện Cloud Sky Bar](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html).
+- **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** có vé đứng 825.000 đồng, kèm 1 bia, tối đa 30 vé. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5%. Vì số vé có giới hạn, bạn nên hỏi còn vé hay không trước khi lên kế hoạch. Nguồn: [trang sự kiện Cloud Sky Bar](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html).
 - **[Social Club Rooftop](/bar/social-club-rooftop-bar/) (Sài Gòn):** vé 3.500.000 đồng/người nett, gồm 2 đồ uống. Đặt bàn có mức chi tối thiểu 20.000.000++ đồng, trang không nói bàn ngồi mấy người. Nguồn: [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/).
 - **BlackOut Rooftop Bar, Radisson RED (Đà Nẵng):** vé đứng từ 499.000 đồng kèm 2 đồ uống, bàn từ 1.499.000 đồng trừ vào đồ ăn uống, chương trình từ 20:00. Đây là mức vé thấp nhất trong các quán đã tra. Nguồn: [Visit Danang](https://visitdanang.org/new-years-eve-da-nang/).
 - **[Horizon](/bar/horizon-bar/), Four Points (Đà Nẵng):** 1.500.000 đồng nett/khách, từ 21:00. Nguồn: [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027).
@@ -41,7 +41,7 @@ Thông tin xem ngày 23/12/2026: Angelina, Cloud Sky Bar, Social Club và Skylig
 
 **3. Đổi sang quán ít tên tuổi hơn hoặc quán ở khu xa trung tâm.** Khi hai ba quán đầu đã kín, nhờ tổng đài hỏi giúp quán ở khu khác trong cùng thành phố. Đường về từ khu ngoài vùng cấm xe cũng thường dễ hơn.
 
-**4. Chọn đi trước hoặc sau giờ cao điểm.** Quán mở từ chiều như Top of Hanoi (17:00 – 00:00 ngày thường) hay Skylight Nha Trang (17:00 – 00:45 ngày thường) cho phép đến sớm. Riêng giờ đêm 31/12 của Top of Hanoi chưa thấy công bố, bạn hỏi lại khi đặt. Nếu quán nhận khách sớm, bạn có thể ngồi từ chiều, vừa dễ có chỗ vừa tránh đoạn đường kẹt nhất. Chưa có thông tin phân luồng giao thông đêm 31/12/2026, nên bạn hãy theo dõi thông báo chính thức. Xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+**4. Chọn đi trước hoặc sau giờ cao điểm.** Quán mở từ chiều như [Top of Hanoi](/bar/top-of-hanoi/) (17:00 – 00:00 ngày thường) hay Skylight Nha Trang (17:00 – 00:45 ngày thường) cho phép đến sớm. Riêng giờ đêm 31/12 của Top of Hanoi chưa thấy công bố, bạn hỏi lại khi đặt. Nếu quán nhận khách sớm, bạn có thể ngồi từ chiều, vừa dễ có chỗ vừa tránh đoạn đường kẹt nhất. Chưa có thông tin phân luồng giao thông đêm 31/12/2026, nên bạn hãy theo dõi thông báo chính thức. Xem thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ![Không gian Skylight rooftop ở phường Nha Trang, ảnh TopChill](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
@@ -67,7 +67,7 @@ Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài giữ
 Không có bàn không có nghĩa là mất đêm countdown. Mỗi thành phố đều có sự kiện công cộng ngoài trời mà bạn có thể đến trước, rồi vào quán sau pháo hoa nếu còn chỗ. Lịch dưới đây tóm từ các bài countdown của TopChill (nguồn gốc ghi trong từng bài), xem ngày 23/12/2026:
 
 - **Hà Nội:** dự kiến countdown ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và đường đua F1; pháo hoa dự kiến ở 4 trận địa. Chưa có giờ bắn chi tiết. Xem [countdown Hà Nội](/blog/countdown-ha-noi/).
-- **Sài Gòn:** phố đi bộ Nguyễn Huệ mở từ 28 đến 31/12/2026, pháo hoa dự kiến 0:00 – 0:15 ngày 01/01/2027. Xem [countdown Sài Gòn](/blog/countdown-sai-gon/).
+- **Sài Gòn:** chương trình đếm ngược tại phố đi bộ Nguyễn Huệ diễn ra từ 28 đến 31/12/2026, pháo hoa dự kiến 0:00 – 0:15 ngày 01/01/2027. Xem [countdown Sài Gòn](/blog/countdown-sai-gon/).
 - **Đà Nẵng:** phố đi bộ Bạch Đằng 23:00 – 00:15, cầu Rồng phun lửa, pháo hoa không nổ. Xem [countdown Đà Nẵng](/blog/countdown-da-nang/).
 - **Nha Trang:** pháo hoa tầm thấp 23:59 ở Quảng trường 2 Tháng 4 và Quảng trường 16 Tháng 4. Xem [countdown Nha Trang](/blog/countdown-nha-trang/).
 - **Vũng Tàu và Phú Quốc:** lịch công cộng và quán có chương trình nằm ở [countdown Vũng Tàu](/blog/countdown-vung-tau/) và [countdown Phú Quốc](/blog/countdown-phu-quoc/).

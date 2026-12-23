@@ -2,17 +2,17 @@
 title: "Đêm 31/12 về bằng gì? Giờ metro, cấm đường, phạt cồn"
 description: "Uống xong đêm 31/12 về bằng gì? Metro số 1 chạy đến 23 giờ theo lịch đã duyệt, khu nào năm ngoái bị cấm đường, mức phạt nồng độ cồn và cách tính đường về."
 keyword: "đêm 31/12 về bằng gì"
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-23
+updated: 2026-12-23
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Lighthouse Sky Bar, rooftop ở Hoàn Kiếm, Hà Nội"
 tags: [Đêm 31/12, Đi lại, An toàn]
 bars: [cosmos-club, canalis-club, top-of-hanoi, lighthouse-sky-bar, social-club-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đã uống thì không lái xe. Hãy chốt cách về trước khi vào quán: Theo lịch đã duyệt, Metro số 1 TP.HCM ngày 31/12/2026 chạy từ 5 giờ đến 23 giờ, tức nghỉ trước giờ pháo hoa; tính đến 23/12 chưa thấy thông báo chuyến chạy thêm sau nửa đêm. Năm ngoái quanh hồ Hoàn Kiếm cấm xe từ 13 giờ, trung tâm Sài Gòn cấm từ 21 giờ. Phương án cấm đường năm nay chưa công bố, nên bạn xem lại thông báo trước khi đi.
+> **Trả lời nhanh:** Đã uống thì không lái xe. Hãy chốt cách về trước khi vào quán. Theo lịch đã duyệt, Metro số 1 TP.HCM ngày 31/12/2026 chạy từ 5 giờ đến 23 giờ, tức nghỉ trước giờ pháo hoa; tính đến 23/12 chưa thấy thông báo chuyến chạy thêm sau nửa đêm. Năm ngoái quanh hồ Hoàn Kiếm cấm xe từ 13 giờ, trung tâm Sài Gòn cấm từ 21 giờ. Phương án cấm đường năm nay chưa công bố, nên bạn xem lại thông báo trước khi đi.
 
-Chọn quán xong mới là một nửa kế hoạch; nửa còn lại là đường về, khi phố bị cấm xe và ai cũng gọi xe cùng lúc. Bài này gom giờ tàu, khu cấm xe và mức phạt có nguồn, ghi rõ chỗ nào là của năm nay, chỗ nào là của năm ngoái. Nội dung dành cho người từ 18 tuổi trở lên.
+Chọn quán xong mới là một nửa kế hoạch; nửa còn lại là tính **đêm 31/12 về bằng gì**, khi phố bị cấm xe và ai cũng gọi xe cùng lúc. Bài này gom giờ tàu, khu cấm xe và mức phạt có nguồn, ghi rõ chỗ nào là của năm nay, chỗ nào là của năm ngoái. Nội dung dành cho người từ 18 tuổi trở lên.
 
 Cước xe công nghệ đêm lễ thay đổi theo từng phút nên bài không đưa con số. Bạn mở ứng dụng xem giá trước khi vào quán để có mốc so sánh.
 
@@ -50,7 +50,7 @@ Mức phạt theo Nghị định 168/2024/NĐ-CP, chia ba bậc theo nồng đ�
 | Trên 50 đến 80 mg/100 ml máu hoặc trên 0,25 đến 0,4 mg/lít khí thở | 6 đến 8 triệu đồng, trừ 10 điểm | 18 đến 20 triệu đồng, trừ 10 điểm |
 | Trên 80 mg/100 ml máu hoặc trên 0,4 mg/lít khí thở | 8 đến 10 triệu đồng, tước bằng 22 đến 24 tháng | 30 đến 40 triệu đồng, tước bằng 22 đến 24 tháng |
 
-Nguồn: [Thế Giới Luật](https://thegioiluat.vn/bai-viet/muc-phat-nong-do-con-xe-may/), [Sức khỏe & Đời sống](https://giadinh.suckhoedoisong.vn/quy-dinh-moi-nhat-ve-muc-phat-nong-do-con-ap-dung-tu-2026-172260129162836563.htm), xem ngày 23/12/2026. Theo Thế Giới Luật, Nghị định 238/2026/NĐ-CP có hiệu lực từ 15/08/2026 không đổi các mức phạt này. Đây là trang tổng hợp, bạn cần trích dẫn chính thức thì xem văn bản gốc.
+Nguồn: [Thế Giới Luật](https://thegioiluat.vn/bai-viet/muc-phat-nong-do-con-xe-may/), xem ngày 23/12/2026. Theo Thế Giới Luật, Nghị định 238/2026/NĐ-CP có hiệu lực từ 15/08/2026 không đổi các mức phạt này. Đây là trang tổng hợp, bạn cần trích dẫn chính thức thì xem văn bản gốc.
 
 Ngay bậc thấp nhất cũng đã bị phạt, nên cách an toàn duy nhất là người lái không uống.
 
@@ -64,13 +64,13 @@ Năm việc nên làm trước ly đầu tiên:
 4. **Hẹn điểm đón cách quán một đoạn**, nhất là quán gần hồ Hoàn Kiếm hoặc Nguyễn Huệ nơi có thể cấm xe.
 5. **Báo cho người thân điểm đến, giờ dự kiến về.**
 
-Một cách khác là ngồi lại quán cho đường vãn bớt. Giờ ngày thường của hai quán mở khuya: Cosmos Club (Hà Nội) 21:00 – 04:00, Canalis Club (Sài Gòn) 20:30 – 03:30. Quán rooftop ngày thường đóng sớm hơn: Top of Hanoi và Lighthouse Sky Bar 17:00 – 00:00, Social Club Rooftop 15:00 – 00:00 (thứ Sáu và thứ Bảy đến 01:00). Đêm 31/12 giờ có thể khác, bạn hỏi quán khi đặt bàn.
+Một cách khác là ngồi lại quán cho đường vãn bớt. Giờ ngày thường của hai quán mở khuya: [Cosmos Club](/bar/cosmos-club/) (Hà Nội) 21:00 – 04:00, [Canalis Club](/bar/canalis-club/) (Sài Gòn) 20:30 – 03:30. Quán rooftop ngày thường đóng sớm hơn: [Top of Hanoi](/bar/top-of-hanoi/) và [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) 17:00 – 00:00, [Social Club Rooftop](/bar/social-club-rooftop-bar/) 15:00 – 00:00 (thứ Sáu và thứ Bảy đến 01:00). Đêm 31/12 giờ có thể khác, bạn hỏi quán khi đặt bàn.
 
 ![Không gian Canalis Club ở Quận 3, Sài Gòn, quán mở khuya, ảnh TopChill](/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp)
 
 ![Không gian Top of Hanoi rooftop ở Ba Đình, Hà Nội, ảnh TopChill](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
-Bạn có thể xem chi tiết từng thành phố tại [countdown Hà Nội](/blog/countdown-ha-noi/) và [countdown Sài Gòn](/blog/countdown-sai-gon/), hoặc danh sách [bar Sài Gòn](/bar-sai-gon/).
+Bạn có thể xem chi tiết từng thành phố tại [countdown Hà Nội](/blog/countdown-ha-noi/) và [countdown Sài Gòn](/blog/countdown-sai-gon/), hoặc danh sách [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/).
 
 :::cta
 Cần chọn quán và hỏi cách về luôn?
