@@ -17,6 +17,8 @@ author: "Ban biên tập TopChill"
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/): giờ pháo hoa ở Quảng trường 2 Tháng 4 và tiệc trên Skylight.
 
+Đi dịp Tết Nguyên đán, xem [bar mở Tết Nha Trang 2027: cách kiểm lịch](/blog/bar-mo-tet-nha-trang-2027/).
+
 ## Bar Nha Trang tập trung ở đâu?
 
 - **Đường Trần Phú (ven biển):** rooftop khách sạn, beach club và club lớn nằm gần nhau, đi bộ được giữa các quán.

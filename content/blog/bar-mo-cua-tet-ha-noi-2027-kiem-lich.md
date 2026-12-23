@@ -66,7 +66,7 @@ Với nhóm này, hãy hỏi:
 
 [Bee'Znees](/bar/bee-znees/) vào qua lối giấu sau kệ sách, bên trong theo phong cách thập niên 1920 và nhạc jazz. Với quán nhỏ, hãy hỏi chính xác ngày mở cửa, giờ hoạt động và lịch nhạc của ngày bạn định đi: đúng ngày nào mở, có nhạc sống như thường lệ không, và số chỗ có bị giới hạn không. Lịch nhạc sống ngày thường không mặc định áp dụng cho ngày Tết.
 
-Nếu muốn xem thêm quán, hãy mở trang [bar Hà Nội](/bar-ha-noi/) và [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/).
+Nếu muốn xem thêm quán, hãy mở trang [bar Hà Nội](/bar-ha-noi/) và [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/). Đi biển dịp Tết, xem cách kiểm lịch ở [Đà Nẵng](/blog/bar-mo-tet-da-nang-2027/).
 
 ## Phụ thu, menu và điều kiện giữ bàn
 

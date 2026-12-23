@@ -42,7 +42,7 @@ Cột nhạc là lịch ngày thường. Đêm Tết ban nhạc có thể nghỉ
 
 [Carmen Bar](/bar/carmen-bar/) là quán nhạc sống ở Quận 1 hoạt động từ đầu những năm 2000, khách thường đứng dậy nhảy theo nhạc. Nếu muốn ngồi gần sân khấu, hãy hỏi quán về vị trí còn trống khi đặt. Bạn nên hỏi giờ biểu diễn và đặt sớm. Ảnh trên trang Carmen Bar là ảnh minh họa theo loại hình, nên bài này không dùng ảnh của quán.
 
-Để chọn thêm, xem [jazz bar](/blog/jazz-bar/) và [bar nhạc sống](/blog/bar-nhac-song/).
+Để chọn thêm, xem [jazz bar](/blog/jazz-bar/) và [bar nhạc sống](/blog/bar-nhac-song/). Đi biển dịp Tết, xem cách kiểm lịch ở [Nha Trang](/blog/bar-mo-tet-nha-trang-2027/).
 
 ## Kiểu 2: rooftop và đêm có DJ
 
