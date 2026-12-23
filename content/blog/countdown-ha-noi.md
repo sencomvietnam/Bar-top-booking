@@ -27,6 +27,16 @@ Nguồn (xem ngày 09/12/2026, mở lại ngày 23/12/2026): [Sofitel Legend Met
 
 Giá bữa tối của Sofitel tính theo khách, chưa gồm 5% phí phục vụ và thuế theo điều khoản trên trang khách sạn. Với gói bàn đếm ngược của Angelina, trang khách sạn ghi giá cho mỗi gói bàn nhưng không nói bàn ngồi mấy người. Vì vậy, bạn đừng tự lấy giá chia cho số người. Bạn hãy hỏi khách sạn về sức chứa và tổng tiền sau phí, thuế.
 
+## Thêm một lựa chọn: Vivu Sky Bar, Grand Mercure Hanoi
+
+Vivu Sky Bar ở tầng 16 khách sạn Grand Mercure Hanoi, phường Ô Chợ Dừa (khu Cát Linh cũ). Tiệc countdown của quán chạy từ 22:00 ngày 31/12/2026 đến 00:00.
+
+- **Giá:** 699.000++ đồng/người lớn. Dấu "++" nghĩa là chưa gồm thuế và phí phục vụ, nên bạn hãy hỏi khách sạn tổng tiền phải trả.
+- **Vé gồm:** DJ, bia và nước ngọt không giới hạn trong 2 giờ, một khay đồ ăn nhẹ cho mỗi khách.
+- **Early Bird:** khách sạn giảm 15% nếu đặt trước ít nhất 5 ngày và trả trước tiền đặt cọc. Đây là điều kiện của khách sạn, không phải của TopChill.
+
+Nguồn: [Grand Mercure Hanoi – Tiệc Countdown 2027](https://www.grandmercurehanoi.com/vi/offers/tiec-countdown-2027/), xem ngày 23/12/2026. Vé do khách sạn bán và quán chưa có trang trên TopChill, nên bạn đặt trực tiếp với khách sạn. Trang không nói quán có nhìn thấy pháo hoa hay không.
+
 ## Chương trình của thành phố: mới ở mức dự kiến
 
 Theo bài của Báo điện tử Chính phủ đăng 06/12/2026, Hà Nội dự kiến tổ chức Countdown 2027 theo hình thức xã hội hóa tại Quảng trường Đông Kinh Nghĩa Thục, không gian đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm).
@@ -111,7 +121,7 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 
 ### Đêm 31/12 ở Hà Nội quán nào trên TopChill đã công bố chương trình?
 
-Tính đến 23/12/2026, Cloud Sky Bar và Angelina có chương trình đếm ngược đã công bố; Le Club Bar có bữa buffet giao thừa từ 18:30, không phải chương trình đếm ngược. Chi tiết giờ và giá nằm trong bảng của bài.
+Tính đến 23/12/2026, Cloud Sky Bar và Angelina có chương trình đếm ngược đã công bố; Le Club Bar có bữa buffet giao thừa từ 18:30, không phải chương trình đếm ngược. Chi tiết giờ và giá nằm trong bảng của bài. Ngoài TopChill, Vivu Sky Bar của Grand Mercure Hanoi có tiệc 22:00–00:00, giá 699.000++ đồng/người lớn, chưa gồm thuế và phí.
 
 ### Pháo hoa đêm giao thừa dương lịch ở Hà Nội bắn ở đâu, lúc mấy giờ?
 
