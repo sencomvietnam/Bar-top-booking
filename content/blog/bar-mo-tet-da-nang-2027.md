@@ -1,14 +1,14 @@
 ---
 title: "Bar mở Tết Đà Nẵng 2027: kiểm lịch từng ngày trước khi đặt"
-description: "Bar mở Tết Đà Nẵng 2027: bảng ngày Tết, ADM Club nêu mở cả lễ Tết, giờ ngày thường 4 quán Hải Châu, lưu ý khu Sơn Trà và mẫu hỏi bàn theo ngày."
+description: "Bar mở Tết Đà Nẵng 2027: bảng ngày Tết, ADM Club nêu mở cả lễ Tết, giờ ngày thường 3 quán Hải Châu, lưu ý khu Sơn Trà và mẫu hỏi bàn theo ngày."
 keyword: "bar mở Tết Đà Nẵng 2027"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/dn/230-adm-club/adm-club-da-nang-club-da-nang-khong-gian-09-topchill.webp
 coverAlt: "TopChill: không gian ADM Club Đà Nẵng, club ở Hải Châu"
 tags: [Đà Nẵng, Tết 2027, Đặt bàn]
 city: dn
-bars: [adm-club-da-nang, on-the-radio-bar, sky36, pavo-cuisine-va-mixology]
+bars: [adm-club-da-nang, on-the-radio-bar, sky36]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Tính đến 23/12/2026, chưa có quán nào ở Đà Nẵng trong bài công bố lịch riêng cho Tết 2027. Riêng trang hỏi đáp của ADM Club ghi quán "mở cửa từ 19:30 đến 03:00 sáng hằng đêm, kể cả cuối tuần và lễ tết", nhưng trang không nhắc năm 2027. Mùng Một là 06/02/2027. Hãy hỏi quán theo từng ngày bạn muốn đi.
@@ -47,7 +47,6 @@ Các giờ dưới đây theo trang quán TopChill. Chúng không bảo đảm l
 
 - [On The Radio Bar](/bar/on-the-radio-bar/), pub, 19:00 – 02:00.
 - [Sky36](/bar/sky36/), rooftop, mở từ khoảng 18:00 (nguồn năm 2023 ghi đến 02:00, nên hỏi lại giờ đóng).
-- [Pavo Cuisine & Mixology](/bar/pavo-cuisine-va-mixology/), lounge, 17:00 – 03:00.
 
 ![Không gian Sky36, rooftop ở Hải Châu, Đà Nẵng - TopChill](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
 *Sky36 (ảnh TopChill).*
@@ -68,7 +67,6 @@ Nhận định của chúng tôi (không phải thông báo của quán): quán 
 | ADM Club | Hải Châu | Club | Quán ghi 19:30 – 03:00 hằng đêm | Chưa xác nhận năm 2027 |
 | On The Radio Bar | Hải Châu | Pub | 19:00 – 02:00 | Chưa xác nhận |
 | Sky36 | Hải Châu | Rooftop | Từ khoảng 18:00, giờ đóng cần hỏi | Chưa xác nhận |
-| Pavo Cuisine & Mixology | Hải Châu | Lounge | 17:00 – 03:00 | Chưa xác nhận |
 
 ## Mẫu hỏi đặt bàn theo ngày
 

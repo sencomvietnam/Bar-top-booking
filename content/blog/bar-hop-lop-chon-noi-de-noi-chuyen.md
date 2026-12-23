@@ -1,20 +1,20 @@
 ---
 title: "Bar họp lớp: chọn nơi nói chuyện được, chia tiền gọn"
-description: "Bar họp lớp nên chọn thế nào khi bạn cũ đến lệch giờ, cần nói chuyện và chia tiền: so bốn quán ở Hà Nội, Sài Gòn, mẫu brief và cách chia chi phí."
+description: "Bar họp lớp nên chọn thế nào khi bạn cũ đến lệch giờ, cần nói chuyện và chia tiền: so ba quán ở Hà Nội, Sài Gòn, mẫu brief và cách chia chi phí."
 keyword: "bar họp lớp"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "TopChill: bàn gỗ ngoài trời cạnh tường logo Heart of Darkness Brewery, Sài Gòn"
 tags: [Họp lớp, Nhóm bạn, Đặt bàn]
-bars: [heart-of-darkness-craft-brewery, drinking-va-healing, bee-znees, cloud-sky-bar]
+bars: [heart-of-darkness-craft-brewery, drinking-va-healing, cloud-sky-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Họp lớp ở bar hợp khi cả nhóm chủ yếu muốn nói chuyện và chịu ngồi lâu. Hãy chọn quán mở từ chiều, tránh đêm có nhạc to, báo trước số người dạng khoảng, và thống nhất cách chia tiền ngay từ lời mời. Đặt qua TopChill không cần cọc. Nội dung dành cho người từ 18 tuổi trở lên, đừng ép bạn cũ uống.
 
 Chọn **bar họp lớp** khác với chọn chỗ đi chơi thông thường. Nhóm bạn cũ không đến cùng một lúc, mỗi người một mức uống, và ai cũng có chuyện muốn kể. Quán nhạc quá to hoặc bàn tách rời khiến mọi người khó ngồi gần và nghe nhau trò chuyện.
 
-Bài này đi theo bốn việc người tổ chức hay vướng: chốt mục đích và số người, xử lý người đến lệch giờ, chọn quán để nói chuyện được, và chia tiền. Bốn quán nêu ở giữa bài là ví dụ từ dữ liệu TopChill, không phải bảng xếp hạng. Nếu cả lớp trên 30 người, hãy xem thêm [đặt bàn nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
+Bài này đi theo bốn việc người tổ chức hay vướng: chốt mục đích và số người, xử lý người đến lệch giờ, chọn quán để nói chuyện được, và chia tiền. Ba quán nêu ở giữa bài là ví dụ từ dữ liệu TopChill, không phải bảng xếp hạng. Nếu cả lớp trên 30 người, hãy xem thêm [đặt bàn nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
 
 ## Họp lớp ở bar có hợp không?
 
@@ -36,7 +36,7 @@ Nếu phần lớn là "ngồi lâu, nói chuyện", chọn pub, cocktail bar ha
 - **Chọn quán mở sớm nếu muốn có người ngồi trước.** Giờ mở khác nhau rất nhiều: có pub mở từ 11:00, có speakeasy mở từ 18:00 hoặc 19:00. Người đến sớm sẽ phải đợi ở ngoài nếu quán chưa mở.
 - **Cho phép "ở lại ngắn".** Đặt bàn gần cửa hoặc khu dễ ra vào để người ghé một lát không phải đi xuyên cả quán.
 
-## Chọn nơi đủ nói chuyện: bốn ví dụ
+## Chọn nơi đủ nói chuyện: ba ví dụ
 
 ### Heart of Darkness Craft Brewery: pub rộng, mở từ trưa (Sài Gòn)
 
@@ -47,12 +47,6 @@ Nếu phần lớn là "ngồi lâu, nói chuyện", chọn pub, cocktail bar ha
 [Drinking & Healing](/bar/drinking-va-healing/) là cocktail bar kiểu speakeasy trên tầng 2 một tòa nhà Pháp cổ ở Quận 1, lối lên là cầu thang hẹp không biển hiệu. Quán nổi bật với các biến tấu gin tonic và cocktail cổ điển. Giờ 18:00 – 01:00, mức chi tham khảo 300.000đ – 1.000.000đ mỗi người. Quán nhỏ, trang quán khuyên tối cuối tuần nên giữ bàn trước. Hợp nhóm nhỏ muốn ngồi sát nhau, không hợp cả lớp đông.
 
 ![TopChill: quầy bar kệ chai và bàn ánh nến, Drinking & Healing, Sài Gòn](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
-
-### Bee'Znees: speakeasy trong phố cổ (Hà Nội)
-
-[Bee'Znees](/bar/bee-znees/) ở Hoàn Kiếm, lối vào ngụy trang thành kệ sách, bên trong theo phong cách thập niên 1920. Giờ mở 19:00 – 00:00, nhạc jazz là chủ đạo và có nhạc sống tối thứ Tư. Nếu lớp bạn muốn trò chuyện thì nên hỏi giờ biểu diễn của tối bạn chọn, vì nhạc sống sẽ làm nói chuyện khó hơn. Mức chi tham khảo 300.000đ – 1.000.000đ mỗi người.
-
-![TopChill: khách ngồi quanh bàn dưới quả cầu disco ở Bee'Znees, Hà Nội](/img/bars/hn/86-bee-znees/bee-znees-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
 
 ### Cloud Sky Bar: sân thượng phố cổ (Hà Nội)
 

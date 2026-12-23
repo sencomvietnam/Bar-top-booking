@@ -1,19 +1,19 @@
 ---
-title: "Speakeasy Việt Nam: 14 bar ẩn mình Hà Nội, Sài Gòn nên thử"
-seoTitle: "Speakeasy là gì? 14 speakeasy bar ẩn mình ở Hà Nội, Sài Gòn"
-description: "Speakeasy là bar giấu lối vào sau kệ sách, bốt điện thoại, xe bánh mì. 14 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc, mức chi từ 300k/người, giữ chỗ không cọc."
+title: "Speakeasy Việt Nam: 13 bar ẩn mình Hà Nội, Sài Gòn nên thử"
+seoTitle: "Speakeasy là gì? 13 speakeasy bar ẩn mình ở Hà Nội, Sài Gòn"
+description: "Speakeasy là bar giấu lối vào sau kệ sách, bốt điện thoại, xe bánh mì. 13 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc, mức chi từ 300k/người, giữ chỗ không cọc."
 keyword: "speakeasy"
 date: 2026-11-19
-updated: 2026-12-15
+updated: 2026-12-24
 cover: /img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Quán bar speakeasy ánh đèn mờ, ẩn mình trong thành phố"
 tags: [Speakeasy, Cocktail bar, Hà Nội, Sài Gòn]
-bars: [bee-znees, the-haflington, the-alchemist-cocktail-bar, polite-va-co, the-rabbit-hole, snuffbox-speakeasy, madam-kew, drinking-va-healing, dram-bar, united-bar-danang, the-craftsman-cocktail-bar, hybrid-nha-trang, bittersweet-va-co, the-balcony-speakeasy-bar]
+bars: [the-haflington, the-alchemist-cocktail-bar, polite-va-co, the-rabbit-hole, snuffbox-speakeasy, madam-kew, drinking-va-healing, dram-bar, united-bar-danang, the-craftsman-cocktail-bar, hybrid-nha-trang, bittersweet-va-co, the-balcony-speakeasy-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Speakeasy là quán bar giấu lối vào, sau kệ sách, bốt điện thoại hay một cửa hàng nhỏ; bên trong đèn mờ, nhạc nhẹ và cocktail là trọng tâm. Ở Hà Nội có Bee'Znees, The Haflington, The Alchemist trong phố cổ Hoàn Kiếm; ở Sài Gòn có The Rabbit Hole, Madam Kew, Drinking & Healing ở Quận 1 và Dram Bar ở Thảo Điền. Mức chi tham khảo từ khoảng 300.000đ mỗi người; quán thường nhỏ nên gọi 0838 000 222 giữ chỗ trước, không cần cọc.
+> **Trả lời nhanh:** Speakeasy là quán bar giấu lối vào, sau kệ sách, bốt điện thoại hay một cửa hàng nhỏ; bên trong đèn mờ, nhạc nhẹ và cocktail là trọng tâm. Ở Hà Nội có The Haflington, The Alchemist, Polite & Co trong phố cổ Hoàn Kiếm; ở Sài Gòn có The Rabbit Hole, Madam Kew, Drinking & Healing ở Quận 1 và Dram Bar ở Thảo Điền. Mức chi tham khảo từ khoảng 300.000đ mỗi người; quán thường nhỏ nên gọi 0838 000 222 giữ chỗ trước, không cần cọc.
 
-**Speakeasy** là cách gọi các quán bar ẩn mình. Tên gọi bắt nguồn từ các quán rượu lén lút ở Mỹ thời cấm rượu thập niên 1920. Ở Việt Nam, speakeasy nhiều nhất ở phố cổ Hà Nội và Quận 1 Sài Gòn, rải rác ở Đà Nẵng, Nha Trang, Phú Quốc, Đà Lạt. Bài này gom 14 quán kèm địa chỉ và mức chi tham khảo.
+**Speakeasy** là cách gọi các quán bar ẩn mình. Tên gọi bắt nguồn từ các quán rượu lén lút ở Mỹ thời cấm rượu thập niên 1920. Ở Việt Nam, speakeasy nhiều nhất ở phố cổ Hà Nội và Quận 1 Sài Gòn, rải rác ở Đà Nẵng, Nha Trang, Phú Quốc, Đà Lạt. Bài này gom 13 quán kèm địa chỉ và mức chi tham khảo.
 
 ## Speakeasy khác cocktail bar thường thế nào?
 
@@ -25,15 +25,6 @@ author: "Ban biên tập TopChill"
 ## Speakeasy Hà Nội
 
 Phần lớn nằm trong phố cổ Hoàn Kiếm. Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
-
-### Bee'Znees
-
-[Bee'Znees](/bar/bee-znees/) ở 163 Phùng Hưng, Hoàn Kiếm, lối vào ngụy trang như một **kệ sách**. Bên trong mang hơi hướng thập niên 1920 với quả cầu disco, rèm đỏ và bản đồ thế giới vẽ trên trần. Nhạc jazz là chủ đạo, có nhạc sống tối thứ Tư.
-
-- Giờ mở cửa: 19:00 – 00:00
-- Mức chi tham khảo: từ 300.000đ/người
-
-![Không gian thập niên 1920 tại Bee'Znees, Hà Nội](/img/bars/hn/86-bee-znees/bee-znees-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
 ### The Haflington
 
@@ -137,7 +128,6 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 
 | Speakeasy | Thành phố | Lối vào | Mức chi tham khảo |
 |---|---|---|---|
-| Bee'Znees | Hà Nội | Kệ sách | Từ 300k/người |
 | The Haflington | Hà Nội | Tầng trên nhà cũ, Hàng Mã | Từ 300k/người |
 | The Alchemist | Hà Nội | Qua quán cà phê | Từ 350k/người |
 | The Rabbit Hole | Sài Gòn | Bốt điện thoại | Từ 400k/người |
@@ -172,7 +162,7 @@ Speakeasy là quán bar ẩn mình, lối vào giấu kín hoặc không biển 
 
 ### Speakeasy ở Hà Nội ở đâu?
 
-Phần lớn trong phố cổ Hoàn Kiếm: Bee'Znees (163 Phùng Hưng), The Haflington (94 Hàng Mã), The Alchemist, Polite & Co (5B Bảo Khánh).
+Phần lớn trong phố cổ Hoàn Kiếm: The Haflington, The Alchemist, Polite & Co.
 
 ### Speakeasy ở Sài Gòn ở đâu?
 

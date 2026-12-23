@@ -1,17 +1,17 @@
 ---
-title: "Rooftop bar Vũng Tàu: 4 sky bar view biển ngắm hoàng hôn"
-description: "Rooftop bar Vũng Tàu nào view đẹp? OASKY tầng 36, Breeze tầng 20 hồ bơi vô cực, On The Top Bar Bãi Sau, FINNO Messymood khách sạn Rex kèm giờ mở cửa, mức chi."
+title: "Rooftop bar Vũng Tàu: 3 sky bar view biển ngắm hoàng hôn"
+description: "Rooftop bar Vũng Tàu nào view đẹp? OASKY tầng 36, Breeze tầng 20 hồ bơi vô cực, On The Top Bar cạnh hồ bơi ở Bãi Sau, kèm giờ mở cửa, mức chi."
 keyword: "rooftop bar vũng tàu"
 date: 2026-11-30
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Vũng Tàu OASKY trên tầng 36 nhìn ra biển và thành phố"
 tags: [Vũng Tàu, Rooftop, Sky bar]
 city: vt
-bars: [oasky-restaurant-va-lounge, breeze-rooftop-bar, on-the-top-bar-ibis-styles, finno-messymood]
+bars: [oasky-restaurant-va-lounge, breeze-rooftop-bar, on-the-top-bar-ibis-styles]
 author: "Ban biên tập TopChill"
 ---
-**Rooftop bar Vũng Tàu** là cách đẹp nhất để ngắm hoàng hôn trên biển mà không cần ra bãi: lên tầng cao khách sạn ở Bãi Sau, Bãi Trước, gọi một ly cocktail và nhìn cả thành phố biển lên đèn. Bài này gom 4 rooftop có thật, kèm tầng cao, giờ mở cửa và mức chi tham khảo.
+**Rooftop bar Vũng Tàu** là cách đẹp nhất để ngắm hoàng hôn trên biển mà không cần ra bãi: lên tầng cao ở phường 2, Thắng Tam và Bãi Sau, gọi một ly cocktail và nhìn cả thành phố biển lên đèn. Bài này gom 3 rooftop có thật, kèm tầng cao, giờ mở cửa và mức chi tham khảo.
 
 Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-tau/).
 
@@ -19,7 +19,7 @@ Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và bài [bar Vũng T
 
 ## OASKY Restaurant & Lounge – cao nhất
 
-[OASKY](/bar/oasky-restaurant-va-lounge/) trên **tầng 36 tòa Oasky (Sơn Thịnh 2)**, 02 Lê Hồng Phong, phường Thắng Tam, nhìn bao quát thành phố lẫn biển. Đẹp nhất lúc hoàng hôn, tối cuối tuần thường có sự kiện, hợp hẹn hò hoặc tiếp khách.
+[OASKY](/bar/oasky-restaurant-va-lounge/) trên **tầng 36 tòa Oasky (Sơn Thịnh 2)**, phường Thắng Tam, nhìn bao quát thành phố lẫn biển. Đẹp nhất lúc hoàng hôn, tối cuối tuần thường có sự kiện, hợp hẹn hò hoặc tiếp khách.
 
 - Giờ mở cửa: 17:00 – 02:00
 - Mức chi tham khảo: từ 400.000đ/người
@@ -28,7 +28,7 @@ Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và bài [bar Vũng T
 
 ## Breeze Rooftop Bar – hồ bơi vô cực
 
-[Breeze](/bar/breeze-rooftop-bar/) trên **tầng 20 khách sạn Fusion Suites**, 2 Trương Công Định, có **hồ bơi vô cực nhìn ra biển**. Phục vụ cocktail, bia thủ công địa phương, mocktail, cà phê và đồ ăn nhẹ, mở từ sáng nên ngắm được cả bình minh lẫn hoàng hôn.
+[Breeze](/bar/breeze-rooftop-bar/) trên **tầng 20 khách sạn Fusion Suites**, phường 2, có **hồ bơi vô cực nhìn ra biển**. Phục vụ cocktail, bia thủ công địa phương, mocktail, cà phê và đồ ăn nhẹ, mở từ sáng nên ngắm được cả bình minh lẫn hoàng hôn.
 
 - Giờ mở cửa: 10:00 – 23:00
 - Mức chi tham khảo: từ 500.000đ/người
@@ -37,19 +37,10 @@ Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và bài [bar Vũng T
 
 ## On The Top Bar – ibis Styles (Bãi Sau)
 
-[On The Top Bar](/bar/on-the-top-bar-ibis-styles/) trên tầng thượng ibis Styles, 117 Thùy Vân, **cạnh hồ bơi, nhìn ra Bãi Sau**. Có rượu vang, đồ ăn nhẹ, một số đêm có DJ. Hợp thư giãn sau ngày tắm biển.
+[On The Top Bar](/bar/on-the-top-bar-ibis-styles/) trên tầng thượng ibis Styles, phường Thắng Tam, **cạnh hồ bơi, nhìn ra Bãi Sau**. Có rượu vang, đồ ăn nhẹ, một số đêm có DJ. Hợp thư giãn sau ngày tắm biển.
 
 - Giờ mở cửa: 15:30 – 23:00
 - Mức chi tham khảo: từ 400.000đ/người
-
-## FINNO Messymood – khách sạn Rex (Bãi Trước)
-
-[FINNO Messymood](/bar/finno-messymood/) là quầy cocktail trên **tầng 8 khách sạn Rex**, 01 Lê Quý Đôn, phường 1, điểm ngắm **hoàng hôn trên biển** quen thuộc. Không khí ấm cúng, lãng mạn, hợp cặp đôi.
-
-- Giờ mở cửa: 16:30 – 00:00
-- Mức chi tham khảo: từ 400.000đ/người
-
-![FINNO Messymood tầng 8 khách sạn Rex, Bãi Trước Vũng Tàu](/img/bars/vt/197-finno-messymood/finno-messymood-rooftop-vung-tau-khong-gian-01-topchill.webp)
 
 ## So sánh nhanh
 
@@ -58,7 +49,6 @@ Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và bài [bar Vũng T
 | OASKY | 36 | Cao nhất, sự kiện cuối tuần | 17:00–02:00 | Từ 400k/người |
 | Breeze | 20 | Hồ bơi vô cực, mở từ sáng | 10:00–23:00 | Từ 500k/người |
 | On The Top Bar | Tầng thượng ibis | Bãi Sau, DJ | 15:30–23:00 | Từ 400k/người |
-| FINNO Messymood | 8 | Hoàng hôn, hẹn hò | 16:30–00:00 | Từ 400k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
 
@@ -81,7 +71,7 @@ Xem thêm [rooftop bar Nha Trang](/rooftop-bar-nha-trang/) và [beach club Việ
 
 ### Rooftop bar nào ở Vũng Tàu cao nhất?
 
-OASKY Restaurant & Lounge trên tầng 36 tòa Oasky (Sơn Thịnh 2), 02 Lê Hồng Phong.
+OASKY Restaurant & Lounge trên tầng 36 tòa Oasky (Sơn Thịnh 2), phường Thắng Tam.
 
 ### Rooftop Vũng Tàu nào có hồ bơi vô cực?
 

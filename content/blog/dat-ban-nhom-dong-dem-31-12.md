@@ -3,11 +3,11 @@ title: "Đặt bàn nhóm đông đêm 31/12: cách chốt, mẫu tin nhắn"
 description: "Đặt bàn nhóm đông đêm 31/12 cho 6 đến 20 người: việc cần chốt theo cỡ nhóm, câu hỏi nên hỏi quán, cách chia tiền rõ ràng và mẫu tin nhắn đặt bàn chép dùng được."
 keyword: "đặt bàn nhóm đông đêm 31/12"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-04-topchill.webp
 coverAlt: "TopChill: không gian Cosmos Club ở Hoàn Kiếm, Hà Nội, cho nhóm bạn đêm 31/12"
 tags: [Nhóm đông, Countdown, Đặt bàn]
-bars: [cosmos-club, canalis-club, heart-of-darkness-craft-brewery, louisiane-brewhouse, sailing-club-nha-trang, oasky-restaurant-va-lounge, new-phuong-dong, cloud-sky-bar]
+bars: [cosmos-club, canalis-club, heart-of-darkness-craft-brewery, louisiane-brewhouse, sailing-club-nha-trang, oasky-restaurant-va-lounge, sky36, cloud-sky-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Nhóm từ 6 người trở lên muốn ngồi chung đêm 31/12 nên chốt bốn việc trước khi gọi quán: số người chắc chắn, một người đại diện đặt và thu tiền, mức chi cả nhóm chấp nhận, và giờ cả nhóm có mặt. Sau đó hỏi quán về ghép bàn, giữ bàn đến mấy giờ, tổng tiền sau phí phục vụ và thuế. Gọi 0838 000 222 để đặt qua TopChill, không cần cọc. Mẫu tin nhắn đặt bàn ở cuối bài.
@@ -78,7 +78,7 @@ Xem lịch từng thành phố ở [countdown Hà Nội](/blog/countdown-ha-noi/
 
 ### Đà Nẵng, Nha Trang và Vũng Tàu
 
-- [New Phương Đông](/bar/new-phuong-dong/), Hải Châu, club: mở 20:00 đến 03:00, mức chi tham khảo 450.000 đến 1.350.000 đồng/người.
+- [Sky36](/bar/sky36/), Hải Châu, Đà Nẵng, rooftop có DJ: mở từ khoảng 18:00, giờ đóng cửa nên hỏi lại, mức chi tham khảo 300.000 đến 700.000 đồng/người.
 - [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/), beach club: mở 07:00 đến 02:00, DJ cuối tuần, mức chi tham khảo 450.000 đến 950.000 đồng/người. Đêm 31/12/2026 là thứ Năm, nên hãy hỏi quán có DJ không.
 - [Louisiane Brewhouse](/bar/louisiane-brewhouse/), Nha Trang, pub: mở 07:00 đến 01:00, nhạc sống tối thứ Sáu và thứ Bảy, mức chi tham khảo 350.000 đến 950.000 đồng/người. Lịch nhạc sống cuối tuần không rơi vào thứ Năm 31/12, nên bạn gọi hỏi quán xem đêm lễ có ban nhạc không.
 - [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), Thắng Tam, Vũng Tàu, rooftop: mở 17:00 đến 02:00, DJ từ khoảng 22:00, mức chi tham khảo 400.000 đến 700.000 đồng/người.

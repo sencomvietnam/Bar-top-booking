@@ -1,16 +1,16 @@
 ---
-title: "Bar mở xuyên đêm: 11 bar, club mở đến 3–5 giờ sáng"
+title: "Bar mở xuyên đêm: 10 bar, club mở đến 3–5 giờ sáng"
 description: "Bar mở xuyên đêm ở đâu? Weeknd SGN mở đến 5h, Cosmos Hà Nội, New Golden Pine Đà Nẵng đến 4h, Canalis, Khu 13, CINÉ, Brown Eyes Huế… giờ mở cửa, mức chi."
 keyword: "bar mở xuyên đêm"
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-24
 cover: /img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp
 coverAlt: "TopChill: không gian Luna Bar về đêm, Phú Quốc"
 tags: [Club, Đi chơi khuya, Toàn quốc]
-bars: [weeknd-sgn, canalis-club, khu-13-sai-gon, cine-saigon, cosmos-club, new-golden-pine-pub-va-club, new-phuong-dong, pavo-cuisine-va-mixology, brown-eyes-bar, booze-cruise-sports-bar-va-grill, luna-bar]
+bars: [weeknd-sgn, canalis-club, khu-13-sai-gon, cine-saigon, cosmos-club, new-golden-pine-pub-va-club, pavo-cuisine-va-mixology, brown-eyes-bar, booze-cruise-sports-bar-va-grill, luna-bar]
 author: "Ban biên tập TopChill"
 ---
-**Bar mở xuyên đêm** là lựa chọn khi cuộc vui chưa muốn dừng lúc nửa đêm: sau bữa tiệc, sau ca làm, hay chuyến bay đêm vừa hạ cánh. Bài này gom 11 bar, club mở **đến 3–5 giờ sáng** ở Sài Gòn, Hà Nội, Đà Nẵng, Huế, Nha Trang, Phú Quốc, theo giờ mở cửa quán công bố, kèm địa chỉ và mức chi tham khảo.
+**Bar mở xuyên đêm** là lựa chọn khi cuộc vui chưa muốn dừng lúc nửa đêm: sau bữa tiệc, sau ca làm, hay chuyến bay đêm vừa hạ cánh. Bài này gom 10 bar, club mở **đến 3–5 giờ sáng** ở Sài Gòn, Hà Nội, Đà Nẵng, Huế, Nha Trang, Phú Quốc, theo giờ mở cửa quán công bố, kèm khu vực và mức chi tham khảo.
 
 Giờ đóng cửa thực tế có thể sớm hơn tuỳ ngày và quy định địa phương. **Gọi tổng đài 0838 000 222 để xác nhận tối nay quán mở đến mấy giờ** trước khi đi.
 
@@ -20,21 +20,21 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 
 ### Weeknd SGN – đến 5h sáng
 
-[Weeknd SGN](/bar/weeknd-sgn/) ở tầng 3, 66 Huỳnh Thúc Kháng, Quận 1, club **hip-hop và R&B**, sức chứa khoảng 300 khách. **Chỉ mở thứ Sáu đến Chủ nhật.**
+[Weeknd SGN](/bar/weeknd-sgn/) ở Quận 1, club **hip-hop và R&B**, sức chứa khoảng 300 khách. **Chỉ mở thứ Sáu đến Chủ nhật.**
 
 - Giờ mở cửa: 22:00 – 05:00
 - Mức chi tham khảo: từ 500.000đ/người
 
 ### Canalis Club – đến 3h30
 
-[Canalis](/bar/canalis-club/) ở 264 Nam Kỳ Khởi Nghĩa, Quận 3, hộp đêm lớn (tên cũ Barocco), **nhạc Vinahouse**, màn LED cỡ lớn.
+[Canalis](/bar/canalis-club/) ở Quận 3, hộp đêm lớn (tên cũ Barocco), **nhạc Vinahouse**, màn LED cỡ lớn.
 
 - Giờ mở cửa: 20:30 – 03:30
 - Mức chi tham khảo: từ 500.000đ/người
 
 ### Khu 13 Sài Gòn và CINÉ Saigon – đến 3h
 
-[Khu 13](/bar/khu-13-sai-gon/) trong hẻm 175 Phạm Ngũ Lão, Quận 1, club **underground techno, house, minimal**. [CINÉ Saigon](/bar/cine-saigon/) ở 148 Cống Quỳnh, cải tạo từ rạp Thăng Long cũ, trần cao khoảng 13 mét, EDM, house, techno.
+[Khu 13](/bar/khu-13-sai-gon/) ở Quận 1, club **underground techno, house, minimal**. [CINÉ Saigon](/bar/cine-saigon/) ở Quận 1, cải tạo từ rạp Thăng Long cũ, trần cao khoảng 13 mét, EDM, house, techno.
 
 - Giờ mở cửa: 21:00 – 03:00
 - Mức chi tham khảo: từ 400.000–500.000đ/người
@@ -43,7 +43,7 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 
 ### Cosmos Club – đến 4h
 
-[Cosmos Club](/bar/cosmos-club/) ở 21 Tràng Tiền, Hoàn Kiếm, cách hồ Gươm vài phút đi bộ, **house, tech house, EDM**, mái vòm LED và màn hình LED cong 360 độ.
+[Cosmos Club](/bar/cosmos-club/) ở Hoàn Kiếm, cách hồ Gươm vài phút đi bộ, **house, tech house, EDM**, mái vòm LED và màn hình LED cong 360 độ.
 
 - Giờ mở cửa: 21:00 – 04:00
 - Mức chi tham khảo: từ 500.000đ/người
@@ -52,25 +52,25 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 
 ### New Golden Pine Pub & Club – đến 4h
 
-[New Golden Pine](/bar/new-golden-pine-pub-va-club/) ở 325 Trần Hưng Đạo, Sơn Trà, bản mới của Golden Pine quen với khách quốc tế, **có DJ, mở đến gần sáng**.
+[New Golden Pine](/bar/new-golden-pine-pub-va-club/) ở Sơn Trà, bản mới của Golden Pine quen với khách quốc tế, **có DJ, mở đến gần sáng**.
 
 - Giờ mở cửa: 20:00 – 04:00
 - Mức chi tham khảo: từ 450.000đ/người
 
-### New Phương Đông và Pavo – đến 3h
+### Pavo Cuisine & Mixology – đến 3h
 
-[New Phương Đông](/bar/new-phuong-dong/) ở 20 Đống Đa, Hải Châu, club lâu năm, không gian rộng. [Pavo Cuisine & Mixology](/bar/pavo-cuisine-va-mixology/) ở 11B Trần Phú, lounge Địa Trung Hải, **quầy bar 360 độ, nhạc sống**.
+[Pavo Cuisine & Mixology](/bar/pavo-cuisine-va-mixology/) ở Hải Châu, lounge Địa Trung Hải, **quầy bar 360 độ, nhạc sống**.
 
 ![Không gian Pavo Cuisine & Mixology, lounge ở Hải Châu, Đà Nẵng](/img/bars/dn/70-pavo-cuisine-mixology/pavo-cuisine-mixology-lounge-da-nang-khong-gian-01-topchill.webp)
 
-- Giờ mở cửa: New Phương Đông 20:00 – 03:00, Pavo 17:00 – 03:00
-- Mức chi tham khảo: từ 350.000–450.000đ/người
+- Giờ mở cửa: 17:00 – 03:00
+- Mức chi tham khảo: từ 350.000đ/người
 
 ## Huế, Nha Trang, Phú Quốc
 
 ### Brown Eyes Bar (Huế) – đến 3h
 
-[Brown Eyes](/bar/brown-eyes-bar/) ở 56 Chu Văn An, phố Tây Huế, quán lâu năm, **sàn nhảy, DJ EDM, hip-hop**, đồ uống giá mềm.
+[Brown Eyes](/bar/brown-eyes-bar/) ở khu phố Tây Huế, quán lâu năm, **sàn nhảy, DJ EDM, hip-hop**, đồ uống giá mềm.
 
 ![Mặt tiền Brown Eyes Bar về đêm với biển đèn neon tím, khu phố Tây Huế](/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-01-topchill.webp)
 
@@ -79,14 +79,14 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 
 ### Booze Cruise (Nha Trang) – đến 3h
 
-[Booze Cruise](/bar/booze-cruise-sports-bar-va-grill/) ở 110 Nguyễn Thiện Thuật, phố Tây, **pub thể thao chiếu trận quốc tế**, burger, pizza.
+[Booze Cruise](/bar/booze-cruise-sports-bar-va-grill/) ở khu phố Tây, **pub thể thao chiếu trận quốc tế**, burger, pizza.
 
 - Giờ mở cửa: 18:00 – 03:00
 - Mức chi tham khảo: từ 350.000đ/người
 
 ### Luna Bar (Phú Quốc) – đến 3h
 
-[Luna Bar](/bar/luna-bar/) ở 100 Trần Hưng Đạo, Dương Đông, sân vườn, bi-a, nhạc sống.
+[Luna Bar](/bar/luna-bar/) ở Dương Đông, sân vườn, bi-a, nhạc sống.
 
 ![Không gian Luna Bar, pub ở Dương Đông, Phú Quốc](/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp)
 
@@ -103,7 +103,6 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 | Canalis | Sài Gòn | 03:30 | Vinahouse |
 | Khu 13 | Sài Gòn | 03:00 | Techno, underground |
 | CINÉ Saigon | Sài Gòn | 03:00 | EDM, house |
-| New Phương Đông | Đà Nẵng | 03:00 | Club |
 | Pavo | Đà Nẵng | 03:00 | Lounge, nhạc sống |
 | Brown Eyes | Huế | 03:00 | EDM, hip-hop |
 | Booze Cruise | Nha Trang | 03:00 | Pub thể thao |
@@ -130,15 +129,15 @@ Xem thêm [club Sài Gòn](/club-sai-gon/), [club Hà Nội](/club-ha-noi/) và 
 
 ### Bar nào ở Sài Gòn mở đến sáng?
 
-Weeknd SGN (66 Huỳnh Thúc Kháng, Quận 1) mở đến 5h sáng các đêm thứ Sáu đến Chủ nhật. Canalis mở đến 3h30, Khu 13 và CINÉ Saigon đến 3h.
+Weeknd SGN (Quận 1) mở đến 5h sáng các đêm thứ Sáu đến Chủ nhật. Canalis mở đến 3h30, Khu 13 và CINÉ Saigon đến 3h.
 
 ### Club nào ở Hà Nội mở khuya nhất?
 
-Cosmos Club (21 Tràng Tiền, Hoàn Kiếm) mở từ 21h đến 4h sáng.
+Cosmos Club (Hoàn Kiếm) mở từ 21h đến 4h sáng.
 
 ### Đà Nẵng có bar nào mở đến gần sáng?
 
-New Golden Pine Pub & Club (325 Trần Hưng Đạo, Sơn Trà) mở đến 4h. New Phương Đông và Pavo mở đến 3h.
+New Golden Pine Pub & Club (Sơn Trà) mở đến 4h. Pavo mở đến 3h.
 
 ### Đặt bàn bar khuya qua TopChill có cần cọc không?
 

@@ -3,12 +3,12 @@ title: "Bar mở cửa Tết Hà Nội 2027: cách kiểm lịch trước khi đ
 description: "Bar mở cửa Tết Nguyên đán Hà Nội 2027: bảng ngày Tết, thông tin ngày thường đã kiểm, câu cần hỏi quán khách sạn và quán nhỏ, mẫu yêu cầu đặt bàn theo ngày."
 keyword: "bar mở cửa tết nguyên đán hà nội"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "TopChill: biển chữ Lighthouse Sky Bar trên sân thượng phố cổ, Hà Nội"
 tags: [Hà Nội, Tết 2027, Đặt bàn]
 city: hn
-bars: [lighthouse-sky-bar, top-of-hanoi, angelina-sofitel-legend-metropole, bee-znees]
+bars: [lighthouse-sky-bar, top-of-hanoi, angelina-sofitel-legend-metropole]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Tính đến 23/12/2026, TopChill chưa có xác nhận lịch Tết 2027 của quán nào ở Hà Nội, nên bài này không ghi quán nào mở dịp Tết. Mùng Một là 06/02/2027. Hãy hỏi theo từng ngày bạn muốn đi, hỏi cả phụ thu và giờ nhận món cuối, rồi mới giữ bàn. Đặt qua TopChill không cần cọc. Bài sẽ được cập nhật khi quán công bố.
@@ -32,7 +32,7 @@ Mùng Một Tết Đinh Mùi là 06/02/2027, rơi vào thứ Bảy. Theo [VTC Ne
 
 Cột cuối nghĩa là TopChill chưa có thông báo của quán, không có nghĩa quán đóng cửa. Đừng suy ra quán mở hay nghỉ từ giờ ngày thường.
 
-## Bốn quán Hà Nội: đã có gì, còn thiếu gì
+## Ba quán Hà Nội: đã có gì, còn thiếu gì
 
 Bảng dưới chỉ ghi thông tin ngày thường từ trang quán TopChill đã kiểm. Nó giúp bạn biết quán thuộc kiểu nào để hỏi cho đúng.
 
@@ -40,14 +40,13 @@ Bảng dưới chỉ ghi thông tin ngày thường từ trang quán TopChill đ
 |---|---|---|---|
 | [Top of Hanoi](/bar/top-of-hanoi/) | Rooftop trên khách sạn Lotte, Ba Đình | 17:00 – 00:00 | Chưa xác nhận |
 | [Angelina](/bar/angelina-sofitel-legend-metropole/) | Whisky bar, nhà hàng trong Sofitel Legend Metropole, Hoàn Kiếm | 11:00 – 01:00, DJ thứ Ba đến thứ Bảy | Chưa xác nhận |
-| [Bee'Znees](/bar/bee-znees/) | Speakeasy ở Hoàn Kiếm | 19:00 – 00:00, nhạc sống tối thứ Tư | Chưa xác nhận |
 | [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) | Sky bar tầng 10–11 khách sạn La Siesta Premium Hàng Bè, Hoàn Kiếm | Hỏi tổng đài (chưa có nguồn chính thức) | Chưa xác nhận |
 
 ![TopChill: ghế sofa trắng và chữ LOVE trên sân thượng Top of Hanoi, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-02-topchill.webp)
 
 ## Quán trong khách sạn và quán nhỏ phố cổ: hỏi khác nhau
 
-Ba trong bốn quán trên nằm trong khách sạn. Quán nhỏ như Bee'Znees thì độc lập hơn. Cách hỏi nên khác nhau, vì ai quyết định lịch Tết cũng khác nhau.
+Cả ba quán trên nằm trong khách sạn. Quán nhỏ trong phố cổ thì độc lập hơn. Cách hỏi nên khác nhau, vì ai quyết định lịch Tết cũng khác nhau.
 
 ### Với quán trong khách sạn
 
@@ -64,7 +63,7 @@ Với nhóm này, hãy hỏi:
 
 ### Với quán nhỏ phố cổ
 
-[Bee'Znees](/bar/bee-znees/) vào qua lối giấu sau kệ sách, bên trong theo phong cách thập niên 1920 và nhạc jazz. Với quán nhỏ, hãy hỏi chính xác ngày mở cửa, giờ hoạt động và lịch nhạc của ngày bạn định đi: đúng ngày nào mở, có nhạc sống như thường lệ không, và số chỗ có bị giới hạn không. Lịch nhạc sống ngày thường không mặc định áp dụng cho ngày Tết.
+Với quán nhỏ, hãy hỏi chính xác ngày mở cửa, giờ hoạt động và lịch nhạc của ngày bạn định đi: đúng ngày nào mở, có nhạc sống như thường lệ không, và số chỗ có bị giới hạn không. Lịch nhạc sống ngày thường không mặc định áp dụng cho ngày Tết.
 
 Nếu muốn xem thêm quán, hãy mở trang [bar Hà Nội](/bar-ha-noi/) và [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/). Đi biển dịp Tết, xem cách kiểm lịch ở [Đà Nẵng](/blog/bar-mo-tet-da-nang-2027/).
 
