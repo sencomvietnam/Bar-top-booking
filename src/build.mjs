@@ -738,12 +738,20 @@ const FONT_PRELOAD = () => ['be-vietnam-pro-400.woff2', 'oswald-400-700.woff2'].
 // chat.css chỉ dùng cho nút/khung chat do chat.js (defer) chèn vào, nên nạp không chặn hiển thị trang.
 const CHAT_TAGS = () => `<link rel="stylesheet" href="${href('assets/chat.css')}?v=${STAMP}" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="${href('assets/chat.css')}?v=${STAMP}"></noscript>\n<script src="${href('assets/chat-data.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/chat.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/music.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/install.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/hscroll.js')}?v=${STAMP}" defer></script>\n<script src="${href('assets/booksheet.js')}?v=${STAMP}" defer></script>`;
 const NAV = [['bar-ha-noi/', 'Bar Hà Nội'], ['bar-sai-gon/', 'Bar Sài Gòn'], ['bar-da-nang/', 'Bar Đà Nẵng'], ['karaoke-ha-noi/', '🎤 Karaoke'], ['blog/', 'Cẩm nang']];
-function header(active) {
+/* Nút đặt bàn đầu trang: trang quán mở đặt đúng quán, bài viết và trang thành phố tới danh sách quán đúng thành phố, trang khác về trang chủ. */
+const headBook = o => {
+  if (o.book) return o.book;
+  const b = /^bar\//.test(o.pathRel || '') && BARS.find(x => x.path === o.pathRel);
+  if (b) return `data-booklink="${esc(b.name)}" href="${bookHref(b)}"`;
+  const c = o.active && !o.noindex && CITIES.find(x => x.path === o.active);
+  return `href="${c ? href('kham-pha/') + '?tp=' + c.id : href('')}"`;
+};
+function header(active, book = `href="${href('')}"`) {
   const links = NAV.map(([p, t]) => `<a href="${href(p)}"${active === p ? ' aria-current="page"' : ''}>${t}</a>`).join('');
   return `<header class="hdr"><div class="wrap hdr-in">
   <a class="logo" href="${href('')}" aria-label="TopChill trang chủ">${LOGO('')}</a>
   <nav class="nav" aria-label="Chính">${links}</nav>
-  <div class="hdr-cta"><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></div>
+  <div class="hdr-cta"><a class="btn btn-gold" ${book}>Đặt Bàn Ngay</a></div>
 </div><div class="wrap subnav">${links}</div></header>`;
 }
 function footer() {
@@ -782,7 +790,7 @@ function page(opts, body, { promo = true } = {}) {
 ${headTags({ ...opts, preload: lcpPreload(body) })}
 </head>
 <body>
-${header(opts.active)}
+${header(opts.active, headBook(opts))}
 <main>
 ${promo ? promoStrip() : ''}
 ${body}
@@ -1738,7 +1746,7 @@ ${related.length ? `<section class="sec"><div class="wrap"><h2>Bài viết liên
       mainEntityOfPage: url(p.path), keywords: [p.keyword, ...p.tags].filter(Boolean).join(', '), wordCount: p.words, inLanguage: 'vi-VN' },
     faqLd(p.faq.filter(f => f.a)),
   ];
-  write(p.path + 'index.html', page({ title: p.seoTitle || p.title, desc: p.description, pathRel: p.path, image: (postCrops(p)[0] || {}).src || postMainImg(p) || p.cover, type: 'article', ld, active: 'blog/' }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('')) }));
+  write(p.path + 'index.html', page({ title: p.seoTitle || p.title, desc: p.description, pathRel: p.path, image: (postCrops(p)[0] || {}).src || postMainImg(p) || p.cover, type: 'article', ld, active: 'blog/', book: bookTo(bookOne) }, body, { mcta: mctaBar('Đặt Bàn Ngay', href('')) }));
 }
 function blogIndex() {
   const crumbs = [['Trang chủ', ''], ['Cẩm nang', 'blog/']];
