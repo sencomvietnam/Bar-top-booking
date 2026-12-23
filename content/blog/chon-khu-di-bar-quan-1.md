@@ -1,0 +1,80 @@
+---
+title: "Chọn khu đi bar Quận 1: Bến Nghé, Bến Thành hay phố Tây?"
+description: "Chọn khu đi bar Quận 1 giữa Bến Nghé, Bến Thành và phố Tây: chọn cocktail, quán ngầm hay rooftop, hỏi lịch đêm 31/12 và 1/1 trước khi đặt."
+keyword: "chọn khu đi bar Quận 1"
+date: 2026-12-25
+updated: 2026-12-23
+cover: /img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
+coverAlt: "Quầy gỗ, kệ chai và đèn chùm tại STIR, Sài Gòn"
+tags: [Sài Gòn, Quận 1, Chọn khu vực]
+city: sg
+bars: [stir, the-rabbit-hole, the-view-rooftop-bar]
+author: "Ban biên tập TopChill"
+---
+> **Trả lời nhanh:** Chọn khu đi bar Quận 1 theo buổi tối bạn muốn: xem The Rabbit Hole nếu thích quán ngầm ở khu Bến Nghé, STIR nếu muốn tìm cocktail quanh Bến Thành, The View Rooftop Bar nếu muốn ngồi trên cao ở khu phố Tây (P. Phạm Ngũ Lão). Đêm 31/12 và tối 1/1, hãy gọi hỏi giờ mở cửa trước khi đi.
+
+Nội dung dành cho người từ 18 tuổi trở lên. Bến Nghé, Bến Thành và phố Tây ở đây là tên khu quen gọi; khi đặt, hãy xin vị trí chính xác từ quán. **Chọn khu đi bar Quận 1** dễ nhất là bắt đầu từ nơi bạn định hẹn nhau. Muốn xem hết các quán, mở [danh sách bar Quận 1](/bar-quan-1/).
+
+## Chọn khu theo kế hoạch của nhóm
+
+Trước khi xem tên quán, chốt nơi nhóm gặp nhau, nhu cầu chính và phương tiện về. Một tối muốn thử cocktail khác với một tối muốn ngắm thành phố. Cùng khu vẫn có nhiều kiểu không gian, nên mô tả của từng quán có ích hơn nhãn gắn cho cả khu.
+
+Dưới đây là ba kiểu tối khác nhau. Dịp lễ quán dễ kín bàn, nên hỏi chỗ trước khi rủ cả nhóm.
+
+| Khu muốn tìm | Điểm tham khảo | Nhu cầu để cân nhắc | Cần hỏi trước |
+|---|---|---|---|
+| Bến Nghé | The Rabbit Hole | Quán ngầm, ngồi thưởng thức đồ uống | Lối vào và chương trình đúng tối |
+| Bến Thành | STIR | Cocktail, quan sát quầy pha chế | Chỗ ở quầy hay bàn riêng |
+| Khu phố Tây | The View Rooftop Bar | Rooftop, ngắm thành phố | Khu bàn và phương án thời tiết |
+
+## Bến Nghé: xem The Rabbit Hole nếu thích quán ngầm
+
+[The Rabbit Hole](/bar/the-rabbit-hole/) là bar tầng hầm phong cách speakeasy ở khu Bến Nghé, có dãy ghế quầy dưới ánh sáng ấm. Nếu đi hẹn hò, hãy hỏi trước quán có chỗ ngồi cạnh nhau hay đối diện đúng ý bạn không.
+
+![Ghế quầy và ánh sáng ấm tại The Rabbit Hole, Sài Gòn](/img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp)
+
+Lịch jazz thường lệ là thứ Hai, thứ Tư và Chủ nhật, không phải tối nào cũng có ban nhạc. Lưu ý 31/12/2026 là thứ Năm và 1/1/2027 là thứ Sáu. Hãy yêu cầu tên chương trình và giờ biểu diễn đúng ngày.
+
+Với quán ngầm, nên xin hướng dẫn lối vào trước lúc xuất phát. Nếu nhóm cần lối đi thuận tiện hoặc không muốn dùng cầu thang, hãy hỏi trước khi đặt.
+
+## Bến Thành: STIR cho buổi tối tập trung vào cocktail
+
+[STIR](/bar/stir/) là cocktail bar trong một tòa nhà cũ gần chợ Bến Thành. Không gian nhỏ, phong cách Indochine, hợp với người muốn ngồi thử cocktail.
+
+Quán có quầy gỗ, kệ chai và đèn chùm ánh ấm. Nếu muốn theo dõi pha chế, hãy hỏi có nhận chỗ ngồi tại quầy không. Nếu muốn trò chuyện riêng, hỏi bàn tách khỏi quầy và số ghế thực tế.
+
+TopChill chưa xác nhận được giờ mở cửa hiện tại của STIR. Hãy gọi hỏi giờ đúng ngày bạn đến.
+
+## Khu phố Tây: The View nếu muốn thử rooftop
+
+[The View Rooftop Bar](/bar/the-view-rooftop-bar/) là rooftop của khách sạn Đức Vượng, có bàn ghế dưới đèn lồng và nhìn ra các tòa nhà phía xa.
+
+![Khách ngồi dưới đèn lồng The View Rooftop Bar, Sài Gòn về đêm](/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
+
+Khu này về đêm khá sôi động, nên nếu cần chỗ nói chuyện, hãy hỏi trước về nhạc và khu bàn. TopChill cũng chưa xác nhận được giờ mở cửa của The View; hãy gọi trước khi đến.
+
+## Nếu đi đêm 31/12 hoặc tối 1/1
+
+Ghi tách hai ngày trong yêu cầu. Hỏi giờ nhận khách cuối, vé hoặc thực đơn riêng nếu có, tổng chi phí và điều kiện thay đổi số người. Với đêm 31/12, TopChill chưa có chương trình riêng của ba quán tính đến 23/12/2026; nếu muốn xem pháo hoa, hãy hỏi thẳng quán về hướng nhìn.
+
+Chọn một quán chính, xin vị trí chính xác và điểm đón xe từ đầu mối nhận bàn. Xem [đủ danh sách bar Quận 1](/bar-quan-1/), [bar Sài Gòn](/bar-sai-gon/), [countdown Sài Gòn](/blog/countdown-sai-gon/) và [đường về đêm 31/12](/blog/dem-31-12-ve-bang-gi/) để hoàn thiện kế hoạch.
+
+## Mẫu tin nhắn đặt bàn theo kiểu tối
+
+> “Tôi muốn hỏi [quán], ngày [ngày], lúc [giờ], [số khách]. Nhóm muốn [thử cocktail/ngồi trò chuyện/ngắm cảnh]. Xin xác nhận giờ mở cửa, loại bàn, chương trình, tổng chi phí và hướng dẫn lối vào. Vị trí bàn có được xác nhận trước không?”
+
+Gọi 0838 000 222 và chờ phản hồi xác nhận. Uống có trách nhiệm, không lái xe sau khi uống rượu bia.
+
+## Câu hỏi thường gặp
+
+### Khu nào hợp hẹn hò nhất?
+Thích riêng tư thì xem The Rabbit Hole hoặc STIR; thích ngắm phố thì xem The View. Nhớ hỏi trước chỗ ngồi.
+
+### Khu phố Tây chỉ có club đông người không?
+Không. Khu này cũng có rooftop như The View Rooftop Bar.
+
+### STIR và The View mở mấy giờ?
+TopChill chưa xác nhận được giờ của hai quán này. Gọi 0838 000 222 để hỏi giúp.
+
+### Có ghép cả ba quán trong một tối không?
+Nên chọn điểm chính trước; chỉ thêm điểm sau khi biết lịch, vị trí và phương tiện.
