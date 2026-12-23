@@ -54,8 +54,6 @@ Các club trên thường đóng khoảng 2h. Muốn ngồi tiếp thì [Booze C
 
 ![Không gian Booze Cruise Sports Bar & Grill, pub ở Nha Trang](/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-grill-pub-nha-trang-khong-gian-01-topchill.webp)
 
-![Một góc khác tại Booze Cruise Sports Bar & Grill, Nha Trang](/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-02-topchill.webp)
-
 ![Booze Cruise Sports Bar & Grill nhìn từ một góc khác, Nha Trang](/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-03-topchill.webp)
 
 ## So sánh nhanh

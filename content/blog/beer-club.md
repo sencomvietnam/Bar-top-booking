@@ -4,7 +4,7 @@ description: "Beer club là gì, khác bar thế nào? 8 beer club, quán bia c�
 keyword: "beer club"
 date: 2026-11-24
 updated: 2026-11-24
-cover: /img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-01-topchill.webp
+cover: /img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-04-topchill.webp
 coverAlt: "TopChill: không gian INU Beer Club & Lounge, Cần Thơ"
 tags: [Beer club, Pub, Kinh nghiệm]
 bars: [district-k, inu-beer-club-va-lounge, knight-beer-club, century-pub-va-beer-garden, happy-bear-beer-bar, tiem-bia-nha-an, beer-zone-vinh-phu-41, thon-yang-ky]
@@ -42,7 +42,7 @@ Cần Thơ là nơi beer club phát triển mạnh, tập trung ở phường C�
 
 [INU Beer Club & Lounge](/bar/inu-beer-club-va-lounge/) ở 81A Trần Phú, phường Cái Khế. Không gian rộng có tầng lửng và quầy bar trung tâm, âm thanh tốt, thường có sự kiện hằng tuần với DJ và nghệ sĩ khách mời.
 
-![Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-02-topchill.webp)
+![Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-03-topchill.webp)
 
 - Giờ mở cửa: 16:00 – 01:00
 - Mức chi tham khảo: từ 600.000đ/người

@@ -4,7 +4,7 @@ description: "Club Cần Thơ nào vui? 777 Club có ca sĩ, vũ đoàn, Golf Cl
 keyword: "club cần thơ"
 date: 2026-12-06
 updated: 2026-12-17
-cover: /img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-01-topchill.webp
+cover: /img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-04-topchill.webp
 coverAlt: "TopChill: không gian Golf Club, Cần Thơ"
 tags: [Cần Thơ, Club, Beer club]
 city: ct
@@ -36,7 +36,7 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 
 [Golf Club](/bar/golf-club/) ở quận Ninh Kiều, thường được nhắc trong nhóm club lớn của thành phố.
 
-![Không gian Golf Club, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-02-topchill.webp)
+![Không gian Golf Club, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-05-topchill.webp)
 
 - Hệ thống **âm thanh, ánh sáng nhập khẩu**, DJ chơi nhạc điện tử
 - Có **dàn dancer biểu diễn**
@@ -52,7 +52,7 @@ Hợp nhóm muốn quẩy nhạc sàn đêm cuối tuần.
 
 [INU Beer Club & Lounge](/bar/inu-beer-club-va-lounge/) ở 81A Trần Phú, Cái Khế, kết hợp beer club và lounge. Không gian rộng, có **tầng lửng và quầy bar trung tâm**, nội thất hiện đại, dàn âm thanh tốt.
 
-![Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-01-topchill.webp)
+![Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-04-topchill.webp)
 
 - **Sự kiện hằng tuần** với DJ và ca sĩ, nghệ sĩ khách mời
 - Rượu nhập khẩu, cocktail do bartender pha
