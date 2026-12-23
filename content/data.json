@@ -9116,7 +9116,7 @@
       "hoursKnown": false,
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Phần nhà bên trong có hai bàn bi-a và một màn hình lớn để xem thể thao. Quán thiên về cocktail, shisha và đồ nhắm nhẹ, và buổi tối khoảng 20:00–22:00 có ban nhạc chơi. Quán hợp nhóm nhỏ hoặc cặp đôi muốn ngồi vườn nói chuyện, chơi bi-a rồi nghe nhạc."
         ],
@@ -9588,8 +9588,8 @@
       "area": "Thuận Hóa",
       "addr": "Meliá Vinpearl Hue, 50A Hùng Vương",
       "type": "Rooftop",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "15:00 – 23:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
@@ -9659,15 +9659,14 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
         "notes": [
-          "Không khí ở đây nghiêng về thư thả, hợp với người muốn ngồi trò chuyện sau một ngày đi nhiều. Thực đơn có cocktail và mocktail. Ngoài đồ uống còn có vài món ăn nhẹ để nhâm nhi. Giờ hoạt động chưa được xác nhận; hãy gọi tổng đài TopChill để kiểm tra trước khi đi. Zenith hợp với cặp đôi, nhóm bạn nhỏ hoặc bất kỳ ai muốn ngắm Huế từ trên cao trong một buổi hẹn nhẹ nhàng."
+          "Không khí ở đây nghiêng về thư thả, hợp với người muốn ngồi trò chuyện sau một ngày đi nhiều. Thực đơn có cocktail và mocktail. Ngoài đồ uống còn có vài món ăn nhẹ để nhâm nhi. Hai nguồn công khai đều ghi quán mở 15:00 – 23:00; giờ có thể đổi vào dịp lễ, nên bạn gọi tổng đài TopChill xác nhận trước khi đi. Zenith hợp với cặp đôi, nhóm bạn nhỏ hoặc bất kỳ ai muốn ngắm Huế từ trên cao trong một buổi hẹn nhẹ nhàng."
         ],
         "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
         "faq": [
           {
-            "q": "Zenith Bar ở đâu và mở cửa lúc nào?",
-            "a": "Quán ở tầng 34 khách sạn Meliá Vinpearl Hue, phường Thuận Hóa. Giờ hoạt động chưa được xác nhận; hãy gọi tổng đài TopChill để kiểm tra trước khi đi."
+            "q": "Zenith Bar ở đâu?",
+            "a": "Quán ở tầng 34 khách sạn Meliá Vinpearl Hue, phường Thuận Hóa, Huế. Gọi 0838 000 222 hoặc nhắn Zalo để được chỉ đường và giữ bàn."
           },
           {
             "q": "Nên đến lúc nào để ngắm cảnh đẹp nhất?",
@@ -9686,10 +9685,6 @@
           {
             "n": "Wanderlog",
             "u": "https://wanderlog.com/place/details/1827746"
-          },
-          {
-            "n": "The Saigon Times",
-            "u": "https://english.thesaigontimes.vn/?p=387679"
           }
         ]
       }
@@ -10513,7 +10508,7 @@
       "verify": "moved?",
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Nhạc thiên về EDM, top 40 và pop remix, và quán là một trong số ít điểm chơi đêm ở Nha Trang mở qua 3 giờ sáng. Quán hợp nhóm bạn trẻ muốn nhảy và kéo dài đêm, nhạc to nên không hợp ai cần chỗ yên tĩnh."
         ],
@@ -10757,7 +10752,7 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Bên cạnh có sân bóng chuyền bãi biển, và buổi tối quán có các đêm DJ cùng tiệc bãi biển. Z Beach hợp nhóm bạn thích ngồi cát, hóng gió biển và nghe nhạc to hơn là một chỗ yên tĩnh."
         ],
@@ -10994,7 +10989,7 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Thiết kế lấy cảm hứng từ sóng, với trần sáng uốn lượn và chất liệu tối giản. Cocktail đi theo hướng hiện đại, dùng nguyên liệu địa phương theo mùa; một vài cái tên được báo chí nhắc là Black Tomato, Koji Sour và Khổ Qua Đi. Năm 2021 quán nằm trong nhóm 51–100 của Asia's 50 Best Bars (hạng 96), và đến năm 2025 góp mặt trong danh sách Tatler Best 20 Vietnam."
         ],
@@ -11089,7 +11084,7 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Siro được quán tự nấu, và bartender hỏi khẩu vị rồi chỉnh ly cho vừa miệng. Một số ly được khách nhắc nhiều là Dreamy Rose, Wolper Sour và Deer Rum. Quán hợp cặp đôi hoặc nhóm nhỏ muốn ngồi chậm, trò chuyện và thử cocktail pha theo gu riêng."
         ],
@@ -12200,7 +12195,7 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Không khí quán khá thoải mái, có những đêm DJ khuấy động buổi tối. Quán có cả cocktail lẫn mocktail, hợp nhóm bạn muốn vừa uống vừa chơi."
         ],
@@ -12865,7 +12860,7 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Quán phục vụ cocktail và món ăn nhẹ, có khu ngoài trời thoáng gió. Lịch nhạc và chương trình có thể thay đổi theo từng tối, nên hỏi khi đặt bàn. Quán hợp với cặp đôi muốn một buổi hẹn có view, nhóm bạn hoặc bữa sinh nhật, kỷ niệm. Khu FLC nằm trên đồi, bạn nên tính đường đi trước."
         ],
@@ -12881,7 +12876,7 @@
           },
           {
             "q": "Sky21 mở cửa lúc mấy giờ?",
-            "a": "Các nguồn công khai ghi giờ khác nhau, nên TopChill chưa nêu giờ cụ thể. Bạn gọi tổng đài TopChill để xác nhận giờ mở cửa và giữ bàn."
+            "a": "TopChill chưa đủ nguồn xác nhận nên chưa nêu giờ cụ thể. Bạn gọi tổng đài TopChill để xác nhận giờ mở cửa và giữ bàn."
           }
         ],
         "src": [
@@ -14762,7 +14757,7 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Thực đơn có cà phê, trà, cocktail, bia, rượu vang, canapé và bánh ngọt, kèm đồ uống không cồn. Nơi này hợp buổi hẹn hai người hoặc đón bạn từ xa về, trang phục thoải mái là được."
         ],
@@ -14947,9 +14942,9 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
-          "Điều làm STIR khác biệt là đồ uống. Bartender biến những thức uống đường phố Việt thành cocktail kiểu cổ điển hiện đại. Ly Nước Mía Highball kết hợp nước mía ép, rum, tắc và siro lá dứa. Ly Xôi Mít dùng mít, hoa nhài, gạo nếp và whisky khói, lấy ý tưởng từ món xôi mít. Quán phục vụ cocktail cổ điển và có thể có lựa chọn không cồn; hãy hỏi thực đơn hiện tại trước khi đặt. Với không gian nhỏ như vậy, STIR hợp với cặp đôi hoặc nhóm bạn ít người muốn ngồi gần quầy, thong thả thưởng thức từng ly. Quán ít chỗ nên bạn nên đặt bàn trước."
+          "Điều làm STIR khác biệt là đồ uống. Bartender biến những thức uống đường phố Việt thành cocktail kiểu cổ điển hiện đại. Ly Nước Mía Highball là một trong những món đặc trưng của quán. Ly Xôi Mít dùng mít, hoa nhài, gạo nếp và whisky khói, lấy ý tưởng từ món xôi mít. Quán phục vụ cocktail cổ điển và có thể có lựa chọn không cồn; hãy hỏi thực đơn hiện tại trước khi đặt. Với không gian nhỏ như vậy, STIR hợp với cặp đôi hoặc nhóm bạn ít người muốn ngồi gần quầy, thong thả thưởng thức từng ly. Không gian quán nhỏ, cuối tuần bạn nên đặt bàn trước."
         ],
         "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
         "faq": [
@@ -14970,6 +14965,10 @@
           {
             "n": "Tatler Asia",
             "u": "https://www.tatlerasia.com/dining/stir-modern-classic-cocktail-bar-vn-en"
+          },
+          {
+            "n": "En Primeur Club",
+            "u": "https://www.enprimeurclub.com/bars/stir-ho-chi-minh-city"
           }
         ]
       }
@@ -15215,7 +15214,7 @@
         "checked": "2026-12-23",
         "hoursNote": "mở từ 17:00 theo trang chính thức, giờ đóng cửa chưa xác nhận",
         "notes": [
-          "Điểm riêng của quán là cocktail làm theo hương vị Việt. Ly Canh Chua lấy cảm hứng từ món canh chua; hãy hỏi quán về thành phần và thực đơn hiện tại. Một số tối trong tuần quán có DJ hoặc ban nhạc sống. Theo trang chính thức của nhà hàng khách sạn, quầy mở từ 17:00 và khách ăn mặc smart casual là phù hợp. Quán hợp để tiếp khách, hẹn bạn bè hay kỷ niệm một dịp nhỏ ở khu trung tâm."
+          "Ngoài menu martini và cocktail cổ điển, quán có một số ly pha chế lấy cảm hứng từ hương vị Việt. Ly Canh Chua lấy cảm hứng từ món canh chua; hãy hỏi quán về thành phần và thực đơn hiện tại. Một số tối trong tuần quán có DJ hoặc ban nhạc sống. Theo trang chính thức của nhà hàng khách sạn, quầy mở từ 17:00 và khách ăn mặc smart casual là phù hợp. Quán hợp để tiếp khách, hẹn bạn bè hay kỷ niệm một dịp nhỏ ở khu trung tâm."
         ],
         "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
         "faq": [
@@ -15239,9 +15238,10 @@
           },
           {
             "n": "Tatler Asia",
-            "u": "https://www.tatlerasia.com/dining/drinks/tatler-best-of-vietnam-2026-best-20-bars-hi"
+            "u": "https://www.tatlerasia.com/dining/drinks/tatler-best-of-vietnam-2026-best-20-bars-vn"
           }
-        ]
+        ],
+        "hoursCell": "Mở từ 17:00, giờ đóng cửa gọi xác nhận"
       }
     },
     {
@@ -15390,15 +15390,15 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
-          "Ánh đèn vàng ấm, đồ trang trí mang nét Trung Hoa xưa, nhân viên mặc trang phục cổ điển. Ở lối vào có chiếc tủ thuốc nhiều ngăn kéo, bên cạnh là điện thoại quay số và bàn tính; trên ban công dài treo những chiếc đèn lồng đỏ. Điểm riêng của quán là cách pha chế. Bạn có thể chia sẻ khẩu vị với bartender để được gợi ý đồ uống phù hợp. Lịch nhạc nên hỏi trước khi đi. Madam Kew hợp với cặp đôi, nhóm bạn nhỏ và những ai thích một buổi tối có chút kể chuyện. Bạn có thể ăn tối ở Quince rồi lên lầu uống tiếp."
+          "Ánh đèn vàng ấm, đồ trang trí mang nét Trung Hoa xưa, nhân viên mặc trang phục cổ điển. Ở lối vào có chiếc tủ cũ nhiều ngăn kéo, bên cạnh là điện thoại quay số và bàn tính; trên ban công dài treo những chiếc đèn lồng đỏ. Điểm riêng của quán là cách pha chế. Bạn có thể chia sẻ khẩu vị với bartender để được gợi ý đồ uống phù hợp. Lịch nhạc nên hỏi trước khi đi. Madam Kew hợp với cặp đôi, nhóm bạn nhỏ và những ai thích một buổi tối có chút kể chuyện. Bạn có thể ăn tối ở Quince rồi lên lầu uống tiếp."
         ],
         "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
         "faq": [
           {
             "q": "Madam Kew ở đâu?",
-            "a": "Quán nằm ngay trên nhà hàng Quince, thuộc phường Nguyễn Thái Bình, Quận 1."
+            "a": "Quán nằm ở tầng lầu trên nhà hàng Quince, khu vực phường Nguyễn Thái Bình, Quận 1, Sài Gòn. Gọi 0838 000 222 hoặc nhắn Zalo để nhận địa chỉ chính xác và giữ bàn."
           },
           {
             "q": "Không gian quán có gì đặc biệt?",
@@ -15413,6 +15413,14 @@
           {
             "n": "Tatler Asia",
             "u": "https://www.tatlerasia.com/dining/madam-kew"
+          },
+          {
+            "n": "Blog Cavin Teo",
+            "u": "https://cavinteo.blogspot.com/2023/04/madam-kew-saigon-cocktail-bar-in-ho-chi-minh-city-vietnam.html"
+          },
+          {
+            "n": "The Dot Magazine",
+            "u": "https://thedotmagazine.com/one-night-eating-and-drinking-through-saigons-nguyen-thai-binh-ward/"
           }
         ]
       }
@@ -15565,7 +15573,7 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Không gian lấy cảm hứng từ những quán whisky kiểu Tokyo: trầm và không ồn. Ngoài tủ whisky, quán có cocktail kinh điển như Old Fashioned, Manhattan và các ly riêng dùng nguyên liệu châu Á, chẳng hạn một ly kết hợp Scotch xông khói với yuzu và nước dừa ngâm dứa. Quán nhỏ, hợp cặp đôi hoặc hai ba người bạn hơn nhóm đông."
         ],
@@ -22938,7 +22946,7 @@
       "id": 259,
       "name": "Circle Social Club",
       "city": "ql",
-      "area": "Thành phố Hạ Long",
+      "area": "Hồng Gai",
       "addr": "Lô LK 2, Số 4 Cặp Bè, Phường Hồng Gai, Thành phố Hạ Long, Quảng Ninh",
       "type": "Club",
       "hours": "18:00 – 02:00",
@@ -23467,7 +23475,7 @@
       "id": 264,
       "name": "DG Lounge",
       "city": "ql",
-      "area": "Thành phố Hạ Long",
+      "area": "Hồng Hà",
       "addr": "1 Lô B9 Phố Cột 5, Phường Hồng Hà, Thành phố Hạ Long, Quảng Ninh",
       "type": "Lounge",
       "hours": "18:00 – 02:00",
@@ -30213,7 +30221,7 @@
       "verify": "no-source",
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
+        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Nhạc ở đây xoay quanh EDM và Vinahouse, nên quán hợp nhóm bạn trẻ muốn nhảy và nghe DJ hơn là cặp đôi cần chỗ yên tĩnh để trò chuyện."
         ],
@@ -35893,8 +35901,8 @@
       "area": "Quận Hoàn Kiếm",
       "addr": "15 Lý Thường Kiệt, Phường Cửa Nam, Quận Hoàn Kiếm",
       "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "20:00 – 03:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
@@ -35971,9 +35979,8 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau, gọi tổng đài hỏi trước khi đi",
         "notes": [
-          "Quán hướng đến khách yêu hip-hop, R&B và trap; khách cần đủ 18 tuổi. Nguồn công khai ghi quán chuyển sang địa điểm mới ở phường Cửa Nam trong tháng 10/2026, nên bạn hãy gọi tổng đài hỏi đúng chỗ trước khi đi. Người thích EDM hay nhạc club đại chúng có thể thấy chưa hợp gu. Nhóm đông nên giữ bàn trước và hỏi luôn khu ngồi phù hợp."
+          "Quán hướng đến khách yêu hip-hop, R&B và trap; khách cần đủ 18 tuổi. Theo trang chính thức, quán mở 20:00 – 03:00 từ Thứ Năm đến Chủ nhật, sức chứa 200 khách; bạn mặc gọn gàng, không đi dép lê, không mặc áo ba lỗ. Nguồn công khai ghi quán chuyển sang địa điểm mới ở phường Cửa Nam trong tháng 10/2026, nên bạn hãy gọi tổng đài hỏi đúng chỗ trước khi đi. Người thích EDM hay nhạc club đại chúng có thể thấy chưa hợp gu. Nhóm đông nên giữ bàn trước và hỏi luôn khu ngồi phù hợp."
         ],
         "price": "TopChill chưa có bảng giá do quán công bố. Khi gọi đặt bàn, bạn hỏi luôn mức chi, phí phục vụ và thuế.",
         "faq": [
@@ -35999,7 +36006,11 @@
             "n": "nightclub.com.vn",
             "u": "https://nightclub.com.vn/weeknd-hanoi"
           }
-        ]
+        ],
+        "ld": "Th-Su 20:00-03:00"
+      },
+      "facts": {
+        "openDays": "Thứ Năm – Chủ nhật"
       }
     },
     {

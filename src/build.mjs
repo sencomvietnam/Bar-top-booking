@@ -147,7 +147,9 @@ const cellLoc = row => {
 };
 /* Giữ nguyên tên quán và tiêu đề bài blog (thẻ bài, link chân trang, JSON-LD headline); năm trước tên thành phố không phải số nhà.
    Hai danh sách đọc ở lần ghi trang đầu tiên, lúc đã có POSTS và CITIES. */
-const anSoNha = HIDE_ADDR ? makeAnSoNha(() => [...[...(DATA.bars || []), ...(DATA.ktv || [])].map(b => b.name).flatMap(n => [n, esc(n)]),
+/* Tên riêng bắt đầu bằng số, không có trong data.json nhưng được nhắc trong bài: không phải số nhà. */
+const TEN_CO_SO = ['7 Bridges Brewing', '7 Bridges', '7 Thao Dien', '3 Cô Tiên'];
+const anSoNha = HIDE_ADDR ? makeAnSoNha(() => [...TEN_CO_SO.flatMap(n => [n, esc(n)]), ...[...(DATA.bars || []), ...(DATA.ktv || [])].map(b => b.name).flatMap(n => [n, esc(n)]),
   ...POSTS.map(p => p.title).flatMap(t => [t, esc(t), JSON.stringify(t).slice(1, -1)])], AN_LOG, cellLoc, () => CITIES.map(c => c.name)) : (t => t);
 /* Địa chỉ gốc chỉ giữ trong bộ nhớ để xếp quán vào trang khu vực theo tuyến biển (Mỹ Khê); không in ra trang nào. */
 const RAW_ADDR = new Map((DATA.bars || []).map(b => [b.id, String(b.addr || '')]));
@@ -236,7 +238,7 @@ const pad = n => String(n).padStart(2, '0');
 const P = b => b.partner !== false;
 /* Giờ mở cửa chỉ in khi đã xác minh (hoursKnown === true), giống JSON-LD. Quán chưa xác minh (false hoặc chưa có trường) hiện câu gọi xác nhận. */
 const hoursOk = b => b.hoursKnown === true;
-const hoursTxt = b => hoursOk(b) ? b.hours : 'Mở tối đến khuya, gọi xác nhận';
+const hoursTxt = b => hoursOk(b) ? b.hours : b.guide?.hoursCell || (b.guide?.hoursNote ? 'Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi' : 'Mở tối đến khuya, gọi xác nhận');
 /* Điểm TopChill: điểm biên tập (src/score.mjs), không phải đánh giá của khách */
 const tcBadge = b => b.tc ? `<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>` : '';
 const priceTxtS = b => b.priceKnown === false ? 'Gọi để giữ bàn' : `${b.priceEst ? 'Khoảng ' : ''}${b.price[0]}k–${b.price[1]}k/người`;
@@ -266,13 +268,15 @@ function imgDim(u) {
 const dimAttr = u => { const d = imgDim(u); return d ? ` width="${d[0]}" height="${d[1]}"` : ''; };
 /* Ảnh dạng ImageObject cho JSON-LD trang quán: đủ contentUrl, caption, width, height. */
 /* Bản quyền ảnh (19/12/2026): ảnh sạch = ảnh tự host img/bars|ktv, không có trong sitemap-anh-bo.txt, không minh hoạ, không Unsplash, không 9Life.
-   Ảnh sạch chưa ghi nguồn: creditText/creator/copyrightNotice TopChill. Ảnh có nguồn (foody, Google Maps…) giữ nguồn; ảnh 9Life giữ nguyên.
+   Ảnh sạch chưa ghi nguồn: creditText/creator/copyrightNotice TopChill. Ảnh có nguồn (foody, Google Maps…) giữ nguồn; ảnh 9Life không khai credit (xem la9Life).
    Mọi ImageObject có caption: thiếu chú thích thì lấy alt, title, rồi tên trang. */
 const TC_CREDIT = { creditText: 'TopChill', creator: { '@type': 'Organization', name: 'TopChill', url: SITE + '/' }, copyrightNotice: 'TopChill' };
 const relImg = u => { const s = String(u || '').replace(/^https?:\/\/[^/]+/, ''); return '/' + (s.startsWith(BASE) ? s.slice(BASE.length) : s.replace(/^\/+/, '')); };
 const cleanImg = (src, m = {}) => !!src && /^\/img\/(bars|ktv)\//.test(relImg(src)) && !SITEMAP_IMG_SKIP.has(relImg(src)) && !m.illus
   && !/minh h[oọ]a/i.test(`${m.alt || ''} ${m.caption || ''}`) && !/unsplash|9\s*life/i.test(m.credit || '');
-const imgCredit = (src, m = {}) => ({ ...(m.credit ? { creditText: m.credit } : cleanImg(src, m) ? TC_CREDIT : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) });
+/* Ảnh 9Life (23/12/2026): không khai creditText/acquireLicensePage trong JSON-LD vì link nguồn chứa số nhà, tên đường; cũng không gắn credit TopChill. */
+const la9Life = m => /9\s*life/i.test(`${m.credit || ''} ${m.source || ''}`);
+const imgCredit = (src, m = {}) => la9Life(m) ? {} : ({ ...(m.credit ? { creditText: m.credit } : cleanImg(src, m) ? TC_CREDIT : {}), ...(m.source ? { acquireLicensePage: m.source } : {}) });
 const capOf = (m, cap) => m.caption || m.alt || m.title || cap || undefined;
 const ldImage = (src, m, cap) => { const d = imgDim(src); return { '@type': 'ImageObject', contentUrl: absImg(src), name: m.title, caption: capOf(m, cap), ...(d ? { width: d[0], height: d[1] } : {}), ...imgCredit(src, m) }; };
 /* Chú thích hiện dưới mỗi ảnh (figcaption, chữ nhỏ đè lên đáy ảnh, không đổi kích thước ô). Ảnh đầu tải ngay, các ảnh sau lazy (lead: false thì ảnh đầu cũng lazy, dùng khi trang đã có ảnh LCP riêng như trang karaoke). */
@@ -577,7 +581,7 @@ const ALL_POSTS = fs.readdirSync(path.join(ROOT, 'content/blog')).filter(f => f.
     file: f, slug, path: `blog/${slug}/`, title: meta.title || slug, seoTitle: meta.seoTitle || '', description: meta.description || '',
     keyword: meta.keyword || '', date: meta.date || TODAY, updated: meta.updated || meta.date || TODAY,
     cover: meta.cover || POOL.cocktail[0], coverAlt: meta.coverAlt || meta.title, tags: [].concat(meta.tags || []),
-    bars: [].concat(meta.bars || []), city: meta.city || '', author: meta.author || CFG.defaultAuthor,
+    bars: [].concat(meta.bars || []), barsTitle: meta.barsTitle || '', city: meta.city || '', author: meta.author || CFG.defaultAuthor,
     draft: meta.draft === 'true', ...r, minutes: Math.max(2, Math.round(r.words / 220)),
   };
 });
@@ -1094,7 +1098,7 @@ ${evs.length ? `<section class="sec"><div class="wrap narrow"><h2>Sự kiện s�
   <div class="prose">${route}
     <div class="tbl"><table><thead><tr><th>Quán</th><th>Loại hình</th><th>${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><th>Mức chi tham khảo</th></tr></thead><tbody>${bars.map(b => `<tr><td>${link(b)}</td><td>${esc(b.type)}</td><td>${esc(b.addr || [b.ward, b.area].filter(Boolean).join(', '))}</td><td>${b.priceKnown !== false && b.price[1] > 0 ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td></tr>`).join('')}</tbody></table></div>
     <h3>Lưu ý khi đi</h3>
-    <ul>${[COMMON_TIPS[0], COMMON_TIPS[1], 'Các quán trong khu khá gần nhau, nên đi bộ hoặc gọi xe thay vì tự lái.', COMMON_TIPS[3], COMMON_TIPS[4]].map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    <ul>${[COMMON_TIPS[0], COMMON_TIPS[1], X.tip || 'Các quán trong khu khá gần nhau, nên đi bộ hoặc gọi xe thay vì tự lái.', COMMON_TIPS[3], COMMON_TIPS[4]].map(x => `<li>${esc(x)}</li>`).join('')}</ul>
   </div>
   <aside class="ctabox"><b>Đặt bàn bar ${esc(A.name)}</b><p>Gọi ${esc(CFG.hotline)} hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.</p><a class="btn btn-gold" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></aside>
 </div></section>
@@ -1473,7 +1477,7 @@ function bitems(bars, c) {
       <h3><a href="${href(b.path)}">${esc(b.name)}</a></h3>
       <p>${esc(b.desc)}</p>
       ${P(b) ? `<div class="chips on-surface"><span class="chip gold">Giảm ${b.deal}% bill</span>${b.gpct ? `<span class="chip neon">⚡ Giờ vàng ${b.gLabel} -${b.gpct}%</span>` : ''}${b.bonus ? `<span class="chip">🎁 ${esc(b.bonus)}</span>` : ''}</div>` : ''}
-      <span class="meta"><span>Giờ mở ${hoursTxt(b)}</span><span>${priceTxtS(b)}</span>${b.music ? `<span>${esc(b.music)}</span>` : ''}${b.addr ? `<span>${esc(b.addr)}</span>` : ''}</span>
+      <span class="meta"><span>${hoursOk(b) ? 'Giờ mở ' : ''}${hoursTxt(b)}</span><span>${priceTxtS(b)}</span>${b.music ? `<span>${esc(b.music)}</span>` : ''}${b.addr ? `<span>${esc(b.addr)}</span>` : ''}</span>
       <div class="acts"><a class="btn btn-gold" href="${bookHref(b)}">Đặt Bàn Ngay</a><a class="btn btn-ghost" href="${href(b.path)}">Xem chi tiết</a></div>
     </div></li>`).join('');
 }
@@ -1576,9 +1580,13 @@ function barPage(b) {
   if (b.dress || b.music) faq.push({ q: `${b.name} có dress code không?`, a: `${b.dress ? `Dress code: ${b.dress}.` : 'Nên mặc lịch sự, smart casual.'}${b.music ? ` Nhạc: ${b.music}.` : ''}` });
   faq.push({ q: `${b.name} ở đâu?`, a: HIDE_ADDR ? `${b.name} nằm ở khu vực ${where}. Gọi ${CFG.hotline} hoặc nhắn Zalo để nhận địa chỉ chính xác và giữ bàn.` : `${b.name} nằm tại ${where}.` });
   const mapUrl = HIDE_ADDR ? '' : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([b.name, b.addr, b.area, c.name].filter(Boolean).join(', '));
-  const story = barStory(b, { esc, fmt, land: LAND[b.city + '|' + b.type], areas: areasOf(b), c, href, hotline: CFG.hotline, bars: ranked(BARS), P, pk, hk, mapUrl });
+  const story = barStory(b, { esc, fmt, land: LAND[b.city + '|' + b.type], areas: areasOf(b), c, href, hotline: CFG.hotline, bars: ranked(BARS.filter(x => !NOINDEX_FOLLOW.has(x.path))), P, pk, hk, mapUrl });
   faq.push(...story.extraFaq);
-  if (b.guide?.faq) faq.unshift(...b.guide.faq);
+  if (b.guide?.faq) {   // guide đã có câu "<tên quán> ở đâu?" thì bỏ câu tự sinh trùng
+    const co = new Set(b.guide.faq.map(x => x.q)), i = faq.findIndex(x => co.has(x.q));
+    if (i >= 0) faq.splice(i, 1);
+    faq.unshift(...b.guide.faq);
+  }
   const others = ranked(BARS.filter(x => x.city === b.city && x.id !== b.id)).slice(0, 3);
   // Quán có mặt trong bài countdown của thành phố: bài đó đứng đầu.
   const cdBar = countdownOf(c);
@@ -1718,7 +1726,7 @@ function postPage(p, idx) {
   </div>
 </div>
 </article>
-${barsIn.length ? `<section class="sec"><div class="wrap"><h2>Bar được nhắc trong bài</h2><div class="cards">${barsIn.slice(0, 6).map(barCardSmall).join('')}</div></div></section>` : ''}
+${barsIn.length ? `<section class="sec"><div class="wrap"><h2>${esc(p.barsTitle || 'Bar được nhắc trong bài')}</h2><div class="cards">${barsIn.slice(0, 6).map(barCardSmall).join('')}</div></div></section>` : ''}
 ${related.length ? `<section class="sec"><div class="wrap"><h2>Bài viết liên quan</h2><div class="cards">${related.map(postCard).join('')}</div></div></section>` : ''}`;
   const ld = [
     breadcrumbLd(crumbs),
@@ -1907,6 +1915,8 @@ function homePage() {
   /* Bài Countdown theo thành phố: thẻ ảnh nhỏ có chú thích, tải sau. Tự ẩn từ 02/01/2027. */
   const countdownLinks = CITIES.map(c => ({ c, p: countdownOf(c) })).filter(x => x.p);
   const cdSet = new Set(countdownLinks.map(x => x.p));
+  // Link bài Noel, tự ẩn từ 26/12/2026.
+  const noel0 = TODAY_VN <= '2026-12-25' ? postBySlug('bar-noel-sai-gon-ha-noi') : null, noelPost = postIndexed(noel0) ? noel0 : null;
   const cdFig = x => { const ss = imgSet(x.p.cover, 'list'), th = ss ? ss.srcset.split(', ')[0].split(' ')[0] : UNS(x.p.cover, 400), d = imgDim(x.p.cover), h = d ? Math.round(400 * d[1] / d[0]) : 225; return `<a href="${href(x.p.path)}" style="text-decoration:none;color:inherit"><figure style="margin:0"><img src="${esc(th)}"${ss ? ` srcset="${ss.srcset}" sizes="(max-width:720px) 46vw, 275px"` : ''} alt="${esc(x.p.coverAlt)}" width="400" height="${h}" loading="lazy" decoding="async" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block"><figcaption style="padding:8px 2px 0;font-weight:700;font-size:14px">Countdown 2027 ${esc(x.c.name)}</figcaption></figure></a>`; };
   const pillarLinks = Object.entries(PILLAR).map(([id, slug]) => ({ c: cityOf(id), p: postBySlug(slug) })).filter(x => x.c && postIndexed(x.p));
   /* Hỏi đáp trang chủ (21/12/2026): chỉ dùng sự thật đã in trên trang chủ (số quán, số thành phố, khu vực, loại hình, cách đặt bàn,
@@ -1924,7 +1934,8 @@ function homePage() {
     <div class="sec-head"><div><div class="eyebrow">Cẩm nang đi bar</div><h2>Kinh nghiệm &amp; review bar</h2></div><a class="lnk" href="${href('blog/')}">Xem tất cả bài viết →</a></div>
     <div class="grid">${POSTS.filter(p => postIndexed(p) && !cdSet.has(p)).slice(0, 3).map(p => `<a class="card" href="${href(p.path)}" style="text-decoration:none"><div class="art"><img class="ph" src="${esc(UNS(p.cover, 700))}" data-c="${esc(POOL.cocktail[0])}" data-w="700" data-seed="${p.title.length}" data-hue="${p.title.length * 13 % 360}" alt="${esc(p.coverAlt)}" width="700" height="438" loading="lazy" decoding="async"></div><div class="card-body"><h3 style="font-size:21px">${esc(p.title)}</h3><p class="bonus">${esc(p.description)}</p></div></a>`).join('')}</div>${pillarLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Cẩm nang bar theo thành phố</h3>
-    <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}${countdownLinks.length ? `
+    <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}${noelPost ? `
+    <p style="margin:18px 0 0"><a class="lnk" href="${href(noelPost.path)}">Noel 24/12 đi bar ở đâu: giờ và giá đã công bố →</a></p>` : ''}${countdownLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Countdown 2027: đêm 31/12 đi đâu</h3>
     <div class="cd-grid">${countdownLinks.map(cdFig).join('')}</div>` : ''}
   </div></section>` : '') + `

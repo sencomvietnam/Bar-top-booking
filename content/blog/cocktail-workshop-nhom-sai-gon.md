@@ -8,6 +8,7 @@ cover: /img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.we
 coverAlt: "Stir, cocktail bar Sài Gòn: quầy gỗ, kệ chai nhiều tầng, đèn chùm. Ảnh minh hoạ, không phải buổi workshop"
 tags: [Cocktail, Nhóm bạn, Trải nghiệm]
 bars: [stir, the-enigma-mansion, drinking-va-healing]
+barsTitle: "Cocktail bar ở Sài Gòn tham khảo"
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Cocktail workshop là một buổi có bartender hướng dẫn, cả nhóm tự pha rồi thưởng thức, khác khóa học nghề nhiều buổi. Hãy chốt số người trước, rồi hỏi nơi tổ chức về thời lượng, mỗi người pha mấy ly và giá đã gồm những gì.

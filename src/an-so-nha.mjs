@@ -18,7 +18,7 @@ export const ADDR_RE = new RegExp(
   `(?:${PRE}${SP}(?:[Ss]ố${SP})?(?:${CODE}|${WORDX})|(?!(?:${STOP})(?![${LL}]))${WORD1})` +
   `(?:${SP}(?:${PRE}(?![${LL}])|${CODE}(?![${LL}\\p{Lu}])|${WORDX}(?![\\p{N}])))*`, 'gu');
 // Từ đứng ngay trước con số cho biết đó không phải số nhà: tầng 3, top 10, hạng 44, đường 30 Tháng 4, khu 13...
-const GUARD = /(?:^|[^\p{L}])(tầng|lầu|top|hạng|best|khu|quận|q\.|phường|p\.|thứ|năm|ngày|tháng|lúc|hơn|gần|khoảng|đường|phố|ô|bàn|phòng|asia's|asia’s|world's|world’s|mag|kỳ|mùa|vol\.|no\.|tòa|toà|block|sảnh|cổng|km|quốc lộ|tỉnh lộ|đại lộ|mất|cách|chỉ|có|với|từ|đến|tới|và)\s*$/iu;
+const GUARD = /(?:^|[^\p{L}])(tầng|lầu|top|hạng|best|khu|quận|q\.|phường|p\.|thứ|năm|ngày|tháng|lúc|hơn|gần|khoảng|đường|phố|ô|bàn|phòng|asia's|asia’s|world's|world’s|mag|kỳ|mùa|vol\.|no\.|tòa|toà|block|sảnh|cổng|km|quốc lộ|tỉnh lộ|đại lộ|mất|cách|chỉ|có|với|từ|đến|tới|và|đêm|tối|điều|level)\s*$/iu;
 
 /* Phường/xã/thị trấn trong địa chỉ gốc. Trả { full: 'Phường Cổ Nhuế', name: 'Cổ Nhuế' } hoặc null. */
 export function wardOf(addr) {

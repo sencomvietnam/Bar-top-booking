@@ -9,6 +9,7 @@ coverAlt: "Workshop14, cocktail bar Hà Nội: bàn gỗ dài, ghế da nâu, k�
 tags: [Hà Nội, Âm nhạc, Cocktail bar]
 city: hn
 bars: [workshop14, the-player-cocktail-bar, the-tramp-cocktail-va-wine-bar, cosmos-club]
+barsTitle: "Bar Hà Nội minh hoạ trong bài"
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Listening bar là quán lấy việc nghe nhạc làm chính: nhạc phát từ bản thu, thường là đĩa than, có người chọn bài cho cả đêm. Ở Hà Nội, Nậu Café & Cassette Workshop và AntiMusic Café & Listening Bar là hai nơi có nguồn nói tới việc nghe đĩa. Mỗi đêm một khác, nên hỏi lịch trước.

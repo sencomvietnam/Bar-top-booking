@@ -8,14 +8,14 @@ cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-
 coverAlt: "TopChill: không gian Cloud Sky Bar, Hà Nội"
 tags: [Countdown, Giao thừa, Hà Nội]
 city: hn
-bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, top-of-hanoi, lighthouse-sky-bar, moonlight-sky-bar, aplus-hanoi, 1900-le-theatre, cosmos-club, track-42]
+bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, top-of-hanoi, lighthouse-sky-bar, moonlight-sky-bar, aplus-hanoi, 1900-le-theatre, cosmos-club, track-42, the-summit-pan-pacific-hanoi]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn ngồi quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Kiểm lại ngày 23/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết. Để giữ bàn đêm 31/12, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn ngồi quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [The Summit](/bar/the-summit-pan-pacific-hanoi/) bên hồ Tây có tiệc Midnight Rouge; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Kiểm lại ngày 23/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết. Để giữ bàn đêm 31/12, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
-Ba quán này nằm quanh khu Hoàn Kiếm. Giờ và giá chỉ được nêu khi có trang chính thức của khách sạn hoặc quán, kèm link nguồn ngay dưới bảng. Phần chọn quán theo nhu cầu ở dưới dùng dữ liệu tham khảo của TopChill. Nội dung dành cho người từ 18 tuổi trở lên.
+Cloud Sky Bar, Angelina và Le Club Bar nằm quanh khu Hoàn Kiếm, The Summit ở Ba Đình. Giờ và giá chỉ được nêu khi có nguồn, kèm link; riêng The Summit lấy theo báo. Phần chọn quán theo nhu cầu ở dưới dùng dữ liệu tham khảo của TopChill. Nội dung dành cho người từ 18 tuổi trở lên.
 
-## Chương trình đêm 31/12 tại ba quán
+## Chương trình đêm 31/12 tại ba quán khu Hoàn Kiếm
 
 | Quán | Khu vực | Loại hình | Chương trình / giờ / giá (theo nguồn) | Trang quán |
 |---|---|---|---|---|
@@ -26,6 +26,17 @@ Ba quán này nằm quanh khu Hoàn Kiếm. Giờ và giá chỉ được nêu k
 Nguồn (xem ngày 09/12/2026, mở lại ngày 23/12/2026): [Sofitel Legend Metropole – 2026 festive programme](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [JM Marvel Hotel – festive season 2026](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Cloud Sky Bar – Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html). Lịch và giá của Cloud Sky Bar nằm trong hai ảnh trên trang sự kiện (lịch trình và thực đơn). Chúng tôi chép số liệu từ hai ảnh này ngày 09/12/2026, nên bạn hãy gọi quán xác nhận lại trước khi chuyển tiền.
 
 Giá bữa tối của Sofitel tính theo khách, chưa gồm 5% phí phục vụ và thuế theo điều khoản trên trang khách sạn. Với gói bàn đếm ngược của Angelina, trang khách sạn ghi giá cho mỗi gói bàn nhưng không nói bàn ngồi mấy người. Vì vậy, bạn đừng tự lấy giá chia cho số người. Bạn hãy hỏi khách sạn về sức chứa và tổng tiền sau phí, thuế.
+
+## Bên hồ Tây: Midnight Rouge ở The Summit, Pan Pacific Hanoi
+
+[The Summit](/bar/the-summit-pan-pacific-hanoi/) là rooftop bar ở tầng 20 khách sạn Pan Pacific Hanoi. Tiệc Midnight Rouge chạy từ 21:30 ngày 31/12/2026 đến 00:30 ngày 01/01/2027, lấy sắc đỏ làm chủ đạo.
+
+- **Giá:** 2.899.000++ đồng/người, chưa gồm thuế và phí.
+- **Gói gồm:** đồ uống không giới hạn (bia, whisky, rượu mạnh, cocktail, vang, vang sủi), một đĩa khai vị và bốc thăm may mắn.
+- **Nhạc:** nu-disco, lounge house và các bản hit.
+- **Pháo hoa:** bài báo viết khách có thể ngắm pháo hoa từ tầng 20. Điểm và giờ bắn của thành phố vẫn ở mức dự kiến, nên bạn hỏi khách sạn chỗ ngồi hướng nào.
+
+Khách ăn buffet tối 31/12 tại nhà hàng Pacifica của khách sạn có thể mua gói nâng cấp 2.399.000++ đồng/người để lên The Summit trong 3 giờ, gồm đồ uống không giới hạn và một đĩa đồ ăn nhẹ. Nguồn: [CafeF](https://cafef.vn/mot-khach-san-ben-ho-tay-to-chuc-dai-tiec-don-mua-le-hoi-cuoi-nam-khach-duoc-thuong-thuc-do-uong-khong-gioi-han-ngam-phao-hoa-tu-tang-20-18826122211131556.chn), xem ngày 23/12/2026.
 
 ## Thêm một lựa chọn: Vivu Sky Bar, Grand Mercure Hanoi
 
@@ -49,7 +60,7 @@ Nguồn: [Báo điện tử Chính phủ, 06/12/2026](https://xaydungchinhsach.c
 
 Vì điểm và giờ bắn còn dự kiến, chúng tôi không xác nhận thay quán nào nhìn được pháo hoa. Riêng Cloud Sky Bar, trang JM Marvel Hotel tự giới thiệu chương trình có view pháo hoa nhìn ra hồ Hoàn Kiếm và phố cổ. Đây là mô tả của quán, chưa phải xác nhận điểm bắn hay chỗ ngồi cụ thể. Bạn hãy hỏi thẳng quán về tầm nhìn và chỗ ngồi gần cửa sổ hoặc lan can.
 
-## Ba quán nên hỏi gì trước khi đặt
+## Ba quán khu Hoàn Kiếm nên hỏi gì trước khi đặt
 
 ### Cloud Sky Bar: có lịch và bảng giá riêng
 
@@ -71,7 +82,7 @@ Trang Sofitel còn nêu một chương trình đếm ngược tại Bamboo Bar b
 
 ## Giao thừa Hà Nội đi đâu: chọn quán theo nhu cầu
 
-Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mức chi và loại nhạc là của ngày thường. Chương trình, vé và giờ đêm 31/12 của từng quán chưa có, nên bạn gọi tổng đài 0838 000 222 để hỏi trước khi chốt.
+Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mức chi và loại nhạc là của ngày thường. Chúng tôi chưa thấy nguồn nêu chương trình, vé và giờ đêm 31/12 của từng quán, nên bạn gọi tổng đài 0838 000 222 để hỏi trước khi chốt.
 
 ### Rooftop ngồi chill
 
@@ -100,7 +111,7 @@ Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/).
 - **Nhóm bạn:** bạn nên hỏi Cloud Sky Bar về bàn nhóm và mức chi tối thiểu nếu có. Nếu muốn nhảy qua nửa đêm, bạn xem APLUS HANOI, Cosmos Club hoặc 1900 Le Théâtre.
 - **Công ty, họp lớp:** cả nhóm nên chọn một người làm đầu mối, và người đó nên hỏi phí phục vụ, điều kiện đổi hoặc huỷ.
 
-Đi Sài Gòn dịp này, xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/). Đi chơi sớm hơn, đêm 24/12, có bài [bar Noel Hà Nội, Sài Gòn, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Bạn có thể xem thêm [bar Hà Nội](/bar-ha-noi/), [bar Hoàn Kiếm](/bar-hoan-kiem/) và [dress code đi bar, club](/blog/dress-code-di-bar/).
+Đi Sài Gòn dịp này, xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/). Đi chơi sớm hơn, đêm 24/12, có bài [bar Noel Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc](/blog/bar-noel-sai-gon-ha-noi/). Bạn có thể xem thêm [bar Hà Nội](/bar-ha-noi/), [bar Hoàn Kiếm](/bar-hoan-kiem/) và [dress code đi bar, club](/blog/dress-code-di-bar/).
 
 Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/), [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/), [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 
@@ -121,7 +132,7 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 
 ### Đêm 31/12 ở Hà Nội quán nào trên TopChill đã công bố chương trình?
 
-Tính đến 23/12/2026, Cloud Sky Bar và Angelina có chương trình đếm ngược đã công bố; Le Club Bar có bữa buffet giao thừa từ 18:30, không phải chương trình đếm ngược. Chi tiết giờ và giá nằm trong bảng của bài. Ngoài TopChill, Vivu Sky Bar của Grand Mercure Hanoi có tiệc 22:00–00:00, giá 699.000++ đồng/người lớn, chưa gồm thuế và phí.
+Tính đến 23/12/2026, Cloud Sky Bar và Angelina có chương trình đếm ngược đã công bố; The Summit (Pan Pacific Hanoi) có tiệc Midnight Rouge 21:30–00:30, giá 2.899.000++ đồng/người theo CafeF; Le Club Bar có bữa buffet giao thừa từ 18:30, không phải chương trình đếm ngược. Chi tiết giờ và giá nằm trong bảng và mục riêng bên trên của bài. Ngoài TopChill, Vivu Sky Bar của Grand Mercure Hanoi có tiệc 22:00–00:00, giá 699.000++ đồng/người lớn, chưa gồm thuế và phí.
 
 ### Pháo hoa đêm giao thừa dương lịch ở Hà Nội bắn ở đâu, lúc mấy giờ?
 
@@ -141,4 +152,4 @@ Chúng tôi không có số liệu, nên không thể nói chắc cần đặt t
 
 ### Muốn nhảy qua nửa đêm ở Hà Nội thì chọn quán nào?
 
-Theo dữ liệu TopChill, APLUS HANOI (21:00–03:00) và Cosmos Club (21:00–04:00) mở qua nửa đêm vào ngày thường; với Track 42, bạn gọi tổng đài xác nhận giờ mở cửa. Chương trình đêm 31/12 của các quán này chưa có, nên hãy gọi 0838 000 222 để hỏi.
+Theo dữ liệu TopChill, APLUS HANOI (21:00–03:00) và Cosmos Club (21:00–04:00) mở qua nửa đêm vào ngày thường; với Track 42, bạn gọi tổng đài xác nhận giờ mở cửa. Chúng tôi chưa thấy nguồn nêu chương trình đêm 31/12 của các quán này, nên bạn hãy gọi 0838 000 222 để hỏi.
