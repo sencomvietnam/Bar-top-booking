@@ -73,7 +73,7 @@ Hai người thích whisky hơn cocktail, xem [whisky bar Hà Nội](/blog/whisk
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-## Speakeasy và quán nhỏ riêng tư
+## Quán nhỏ riêng tư, ít ồn
 
 ### Tadioto
 
@@ -130,7 +130,7 @@ Le Club Bar trong Sofitel Legend Metropole có jazz và swing sống từ 20:00,
 
 ### Hẹn hò ở bar Hà Nội hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người cho 2 đồ uống. Sky bar và bar khách sạn thường cao hơn speakeasy nhỏ.
+Mức chi tham khảo khoảng 350.000đ–500.000đ mỗi người cho 2 đồ uống, tuỳ quán.
 
 ### Đặt bàn hẹn hò qua TopChill có cần cọc không?
 

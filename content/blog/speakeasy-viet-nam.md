@@ -1,7 +1,7 @@
 ---
 title: "Speakeasy Việt Nam: 13 bar ẩn mình Hà Nội, Sài Gòn nên thử"
 seoTitle: "Speakeasy là gì? 13 speakeasy bar ẩn mình ở Hà Nội, Sài Gòn"
-description: "Speakeasy là bar giấu lối vào sau kệ sách, bốt điện thoại, xe bánh mì. 13 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc, mức chi từ 300k/người, giữ chỗ không cọc."
+description: "Speakeasy là bar giấu lối vào sau bốt điện thoại, xe bánh mì, tiệm sô-cô-la. 13 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc, mức chi từ 300k/người, giữ chỗ không cọc."
 keyword: "speakeasy"
 date: 2026-11-19
 updated: 2026-12-24
@@ -11,7 +11,7 @@ tags: [Speakeasy, Cocktail bar, Hà Nội, Sài Gòn]
 bars: [the-haflington, the-alchemist-cocktail-bar, polite-va-co, the-rabbit-hole, snuffbox-speakeasy, madam-kew, drinking-va-healing, dram-bar, united-bar-danang, the-craftsman-cocktail-bar, hybrid-nha-trang, bittersweet-va-co, the-balcony-speakeasy-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Speakeasy là quán bar giấu lối vào, sau kệ sách, bốt điện thoại hay một cửa hàng nhỏ; bên trong đèn mờ, nhạc nhẹ và cocktail là trọng tâm. Ở Hà Nội có The Haflington, The Alchemist, Polite & Co trong phố cổ Hoàn Kiếm; ở Sài Gòn có The Rabbit Hole, Madam Kew, Drinking & Healing ở Quận 1 và Dram Bar ở Thảo Điền. Mức chi tham khảo từ khoảng 300.000đ mỗi người; quán thường nhỏ nên gọi 0838 000 222 giữ chỗ trước, không cần cọc.
+> **Trả lời nhanh:** Speakeasy là quán bar giấu lối vào, sau bốt điện thoại, quán cà phê hay một cửa hàng nhỏ; bên trong đèn mờ, nhạc nhẹ và cocktail là trọng tâm. Ở Hà Nội có The Haflington, The Alchemist, Polite & Co trong phố cổ Hoàn Kiếm; ở Sài Gòn có The Rabbit Hole, Madam Kew, Drinking & Healing ở Quận 1 và Dram Bar ở Thảo Điền. Mức chi tham khảo từ khoảng 300.000đ mỗi người; quán thường nhỏ nên gọi 0838 000 222 giữ chỗ trước, không cần cọc.
 
 **Speakeasy** là cách gọi các quán bar ẩn mình. Tên gọi bắt nguồn từ các quán rượu lén lút ở Mỹ thời cấm rượu thập niên 1920. Ở Việt Nam, speakeasy nhiều nhất ở phố cổ Hà Nội và Quận 1 Sài Gòn, rải rác ở Đà Nẵng, Nha Trang, Phú Quốc, Đà Lạt. Bài này gom 13 quán kèm địa chỉ và mức chi tham khảo.
 

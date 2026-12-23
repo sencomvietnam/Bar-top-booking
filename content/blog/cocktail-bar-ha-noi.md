@@ -108,7 +108,7 @@ Nhiều quán cocktail ở Hà Nội ít chỗ. Gọi 0838 000 222 hoặc để 
 ## Kinh nghiệm đi cocktail bar ở Hà Nội
 
 1. **Đặt chỗ trước,** nhất là Workshop14 và các quán dưới 20 chỗ.
-2. **Đi một tối nhiều quán:** Tống Duy Tân và Phùng Hưng có nhiều quán cách nhau vài phút đi bộ.
+2. **Đi một tối nhiều quán:** khu phố cổ quanh Tống Duy Tân, Phùng Hưng có nhiều quán cách nhau vài phút đi bộ.
 3. **Nói khẩu vị với bartender** (chua, ngọt, đắng, mạnh, nhẹ) để được pha ly hợp ý.
 4. **Thử món vị Việt** như cocktail Phở ở Nê, hoặc cocktail thảo mộc ở The Alchemist.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.

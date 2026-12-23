@@ -61,7 +61,7 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 ### Gallery Bespoke Cocktail Bar
 
-[Gallery Bespoke](/bar/gallery-bespoke-cocktail-bar/) ở Hoàn Kiếm, phía sau một phòng tranh nhỏ, pha cocktail theo yêu cầu.
+[Gallery Bespoke](/bar/gallery-bespoke-cocktail-bar/) ở khu Phùng Hưng, Hoàn Kiếm, phía sau một phòng tranh nhỏ, pha cocktail theo yêu cầu.
 
 - Mức chi tham khảo: từ 300.000đ/người
 

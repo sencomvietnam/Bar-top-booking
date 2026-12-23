@@ -181,7 +181,7 @@ Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](
 | Đà Lạt | The Balcony, Gemination | Trung tâm | Từ 300k/người |
 | Đà Nẵng | Tê, United Bar | Hải Châu | Từ 300k/người |
 | Hải Phòng | Atelier, Eyeconic | Lê Chân, Hồng Bàng | Từ 300k/người |
-| Vũng Tàu | Déjà Vu, No 21 | Phường 1 | Từ 100k/người |
+| Vũng Tàu | Déjà Vu, No 21 | Phường 1 | Từ 300k/người |
 | Hạ Long | Love Drunkery, Circle | Hồng Gai | Từ 300k/người |
 | Cần Thơ | Hiraeth, Déjà Vu | Ninh Kiều | Từ 300k/người |
 | Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Từ 300k/người |

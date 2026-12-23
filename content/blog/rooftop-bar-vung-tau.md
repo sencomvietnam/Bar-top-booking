@@ -11,7 +11,7 @@ city: vt
 bars: [oasky-restaurant-va-lounge, breeze-rooftop-bar, on-the-top-bar-ibis-styles]
 author: "Ban biên tập TopChill"
 ---
-**Rooftop bar Vũng Tàu** là cách đẹp nhất để ngắm hoàng hôn trên biển mà không cần ra bãi: lên tầng cao ở phường 2, Thắng Tam và Bãi Sau, gọi một ly cocktail và nhìn cả thành phố biển lên đèn. Bài này gom 3 rooftop có thật, kèm tầng cao, giờ mở cửa và mức chi tham khảo.
+**Rooftop bar Vũng Tàu** là cách đẹp nhất để ngắm hoàng hôn trên biển mà không cần ra bãi: lên tầng cao ở phường 2 và khu Bãi Sau (Thắng Tam), gọi một ly cocktail và nhìn cả thành phố biển lên đèn. Bài này gom 3 rooftop có thật, kèm tầng cao, giờ mở cửa và mức chi tham khảo.
 
 Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-tau/).
 
