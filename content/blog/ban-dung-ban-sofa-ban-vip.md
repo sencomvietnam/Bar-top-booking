@@ -1,0 +1,76 @@
+---
+title: "Bàn đứng, bàn sofa, bàn VIP: chọn sao cho nhóm bạn?"
+description: "So sánh bàn đứng, bàn sofa, bàn VIP theo số người và cách đi chơi; cách hỏi tiền đồ uống, phí bàn, mức chi tối thiểu trước đêm 31/12."
+keyword: "bàn đứng bàn sofa bàn VIP"
+date: 2026-12-24
+updated: 2026-12-23
+cover: /img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-01-topchill.webp
+coverAlt: "Nhóm khách quanh bàn tại Rain Night Club, Đà Lạt dưới ánh đèn"
+tags: [Loại bàn, Nhóm bạn, Đặt bàn]
+bars: [rain-night-club, new-phuong-dong, fleur-d-or-maison-bar]
+author: "Ban biên tập TopChill"
+---
+> **Trả lời nhanh:** Nhóm ít người muốn di chuyển có thể hỏi bàn đứng; nhóm cần ngồi cùng nhau nên ưu tiên kiểm tra sofa và số ghế. “VIP” chỉ là tên hạng bàn, mỗi quán hiểu một kiểu; hãy hỏi rõ vị trí, tiện ích và điều kiện đi kèm. Tiền bàn, tiền đồ uống và mức chi tối thiểu cũng nên hỏi riêng từng khoản.
+
+Nội dung dành cho người từ 18 tuổi trở lên. Bài này giúp chọn **bàn đứng, bàn sofa, bàn VIP** theo nhu cầu của nhóm. Số người trong bài là gợi ý để bắt đầu hỏi; sức chứa và giá bàn do từng quán báo.
+
+## Chọn theo số người hay theo cách chơi?
+
+Hãy đếm số người cần ghế ngồi cùng lúc, rồi mới xem tổng số khách. Nhóm bốn người thích đứng nghe nhạc có thể cần bố trí khác nhóm bốn người muốn ngồi trò chuyện cả tối. Nếu có người dễ mỏi chân, hãy nói ngay khi đặt.
+
+Với nhóm hai đến ba người, hỏi bàn nhỏ hoặc chỗ ở quầy trước khi chọn cả khu sofa. Với nhóm bốn đến sáu, yêu cầu xác nhận đủ chỗ ngồi thực tế. Nhóm bảy người trở lên nên hỏi sơ đồ và khả năng bố trí cạnh nhau, đừng tự hiểu một bàn lớn sẽ vừa tất cả.
+
+| Lựa chọn | Khi nên hỏi | Cần xác nhận |
+|---|---|---|
+| Bàn đứng | Nhóm thích đi lại, nghe nhạc | Có ghế không, để đồ ở đâu |
+| Sofa | Muốn ngồi lâu, cùng trò chuyện | Bao nhiêu chỗ ngồi, bàn có tách không |
+| VIP | Cần một vị trí hoặc tiện ích cụ thể | Vị trí, quyền sử dụng, điều kiện chi |
+| Nhiều bàn gần nhau | Nhóm vượt sức chứa một bàn | Có bảo đảm liền kề và chung hóa đơn không |
+
+Một sofa không tự bảo đảm yên tĩnh; bàn đứng cũng chưa chắc gần sân khấu. Hãy mô tả điều cần đạt: nhìn DJ, dễ nói chuyện, có ghế cho mọi người hoặc tránh luồng người qua lại. Nhờ người nhận bàn trả lời theo nhu cầu đó.
+
+## Trả tiền theo bàn hay theo đồ uống?
+
+Khi nhận báo giá, tách bốn câu hỏi. Có phí sử dụng bàn riêng không? Đồ uống tính theo món hay theo gói? Có mức chi tối thiểu không? Thuế, phí phục vụ và vé chương trình đã được tính chưa?
+
+Nếu quán đưa một mức chi tối thiểu, hỏi khoản đó được tính vào món nào, áp dụng cho cả bàn hay từng người và xử lý thế nào khi gọi chưa đủ. Nếu có gói đồ uống, xin danh sách thành phần cùng điều kiện gọi thêm. Không phải quán nào cũng áp dụng đủ các khoản này.
+
+Đừng cộng hai lần cùng một khoản khi chia tiền. Nhờ quán minh họa hóa đơn theo lựa chọn của nhóm, phân biệt phần đã nằm trong gói với phần trả thêm. Thống nhất trước ai được gọi món chung và ai chốt hóa đơn; cách này hữu ích hơn chỉ hỏi “bàn này bao nhiêu?”.
+
+## Ví dụ ở ba club: nên hỏi gì về chỗ ngồi?
+
+[Rain Night Club](/bar/rain-night-club/) là club ở trung tâm Đà Lạt, thiên về nhạc dance. Khi hỏi bàn, hãy nói rõ bạn cần ghế cho cả nhóm hay chủ yếu đứng nghe nhạc.
+
+[New Phương Đông](/bar/new-phuong-dong/) là club ở Hải Châu, Đà Nẵng, trong ảnh có các bàn cao cho khách đứng quanh. Cách kê bàn có thể đổi theo đêm, nên hãy hỏi bàn nào còn trống đúng ngày bạn đến.
+
+![Nhóm khách bên bàn cao New Phương Đông, Đà Nẵng dưới đèn màu](/img/bars/dn/61-new-phuong-dong/new-phuong-dong-club-da-nang-khong-gian-02-topchill.webp)
+
+[Fleur d'Or Maison Bar](/bar/fleur-d-or-maison-bar/) là club ở Hồng Bàng, Hải Phòng. Với nhu cầu xem biểu diễn, hãy xin xác nhận khu vực ngồi và hướng nhìn, thay vì chỉ yêu cầu “bàn VIP”.
+
+![Lối vào Fleur d'Or Maison Bar, Hải Phòng với đèn đỏ và cầu gương](/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-06-topchill.webp)
+
+## Đặt cho đêm 31/12 cần thêm bước nào?
+
+Yêu cầu báo điều kiện cho đúng ngày 31/12/2026, số khách và giờ đến. Xin ảnh hoặc sơ đồ hiện hành, hỏi vị trí có được xác nhận cụ thể không, nhóm đến thiếu người trước có nhận bàn được không và thay đổi số khách xử lý thế nào.
+
+Đến ngày 23/12/2026, TopChill chưa có thông tin gói bàn đêm 31/12 của ba club trên. Hãy gọi hỏi, đừng lấy điều kiện ngày thường áp cho đêm lễ. Có thể xem [bar Đà Nẵng](/bar-da-nang/), [countdown Đà Nẵng](/blog/countdown-da-nang/) và [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/) để chuẩn bị phần còn lại.
+
+## Mẫu tin nhắn đặt đúng loại bàn
+
+> “Nhóm tôi [số người], đi [quán] ngày [ngày], lúc [giờ]. Cần [số] ghế ngồi cùng lúc, ưu tiên [nhu cầu]. Xin gợi ý bàn và sơ đồ vị trí. Có phí bàn, vé, mức chi tối thiểu hay gói đồ uống không? Tổng tiền tính thêm những khoản nào?”
+
+Gọi 0838 000 222 để kiểm tra tình trạng và chờ xác nhận trước khi chốt. Uống có trách nhiệm, không lái xe sau khi uống rượu bia.
+
+## Câu hỏi thường gặp
+
+### Bốn người có bắt buộc đặt sofa không?
+Không. Hãy chọn theo số người cần ngồi và cách nhóm muốn chơi.
+
+### VIP có nghĩa là phòng riêng?
+Không hẳn. Có nơi VIP chỉ là vị trí bàn, nên hãy nhờ quán mô tả rõ.
+
+### Mức chi tối thiểu có phải tiền thuê bàn?
+Thường là hai khoản khác nhau. Hãy hỏi riêng từng khoản và cách tính vào hoá đơn.
+
+### Nhóm đông có chắc được ghép bàn?
+Chưa chắc. Chỉ tính là có khi quán đã xác nhận cho đúng ngày bạn đi.
