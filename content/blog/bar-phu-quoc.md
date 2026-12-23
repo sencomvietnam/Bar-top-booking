@@ -3,7 +3,7 @@ title: "Bar Phú Quốc: 12 beach club, rooftop, speakeasy nên ghé"
 description: "Bar Phú Quốc nào đáng đi? 12 beach club ngắm hoàng hôn, rooftop, speakeasy và pub Dương Đông, Bãi Trường, Sunset Town kèm địa chỉ, mức chi và cách đặt bàn."
 keyword: "bar phú quốc"
 date: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-23
 cover: /img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "Bar Phú Quốc sát biển Bãi Trường lúc hoàng hôn"
 tags: [Phú Quốc, Beach club, Rooftop]
@@ -12,6 +12,8 @@ bars: [ocsen-beach-bar-va-club, sailing-club-phu-quoc, sunset-sanato-beach-club,
 author: "Ban biên tập TopChill"
 ---
 **Bar Phú Quốc** gắn với hai thứ: biển và hoàng hôn. Phần lớn quán nằm dọc đường Trần Hưng Đạo ở Dương Đông và Bãi Trường, một nhóm khác ở khu Sunset Town phía nam đảo và các khu nghỉ dưỡng Bãi Dài. Bạn có thể ngồi beach club sát bờ biển lúc chiều tà, lên rooftop ngắm cả đảo, rồi tìm một quán speakeasy hay pub nhạc sống cho buổi khuya. Bài này gom 12 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Phú Quốc](/blog/countdown-phu-quoc/): vé Mega Countdown và tiệc ở các bar trên đảo.
 
 ## Bar Phú Quốc tập trung ở đâu?
 

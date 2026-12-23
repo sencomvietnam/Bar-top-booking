@@ -5938,8 +5938,8 @@
       "area": "Hoàn Kiếm",
       "addr": "Tầng 9, JM Marvel Hotel, 16 Hàng Da, Hoàn Kiếm",
       "type": "Rooftop",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "16:00 – 22:00",
+      "hoursKnown": true,
       "price": [
         400,
         700
@@ -6006,7 +6006,25 @@
           "title": "Cloud Sky Bar – Rooftop bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Cloud Sky Bar, rooftop bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "notes": [
+          "Cloud Sky Bar mở từ chiều nên hợp ngồi chờ hoàng hôn trên phố cổ, bếp nhận món cuối lúc 21:30. Quán đóng cửa sớm hơn nhiều bar khác, bạn nên đến trước 20:00 nếu muốn ngồi lâu.",
+          "Thực đơn có món Việt để ăn tối. Đêm 31/12/2026 quán có tiệc đếm ngược riêng."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Hà Nội",
+          "blog/countdown-ha-noi/"
+        ],
+        "price": "Khoảng 400.000đ–700.000đ mỗi người là ước tính của TopChill, chưa có bảng giá đọc được trên trang của quán.",
+        "src": [
+          {
+            "n": "trang chính thức Cloud Sky Bar",
+            "u": "https://cloudskybar.com/"
+          }
+        ]
+      }
     },
     {
       "id": 80,
@@ -6657,14 +6675,14 @@
       "area": "Hoàn Kiếm",
       "addr": "15 Ngô Quyền, Tràng Tiền, Hoàn Kiếm",
       "type": "Whisky bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "11:00 – 01:00",
+      "hoursKnown": true,
       "price": [
         400,
         1100
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "DJ từ thứ Ba đến thứ Bảy, 21:30–23:30",
       "dress": "",
       "desc": "Angelina là bar kiêm whisky lounge và nhà hàng nằm ở tầng trệt khách sạn Sofitel Legend Metropole Hanoi, số 15 Ngô Quyền, Hoàn Kiếm. Tên quán gợi nhắc thuật ngữ Angel's Share trong ủ rượu whisky, với bộ sưu tập hơn 200 loại whisky gồm nhiều chai hiếm và cổ điển. Quán còn được công nhận là Habanos Lounge dành cho người mê xì gà, hợp với khách yêu whisky và không gian sang trọng.",
       "rating": null,
@@ -6728,7 +6746,25 @@
           "title": "Angelina (Sofitel Legend Metropole) – Whisky bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Angelina (Sofitel Legend Metropole), whisky bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "notes": [
+          "Angelina có sân hiên, quầy bar tầng trệt, phòng ăn ở tầng trên và một lounge riêng cho whisky, xì gà. Đồ ăn khuya phục vụ từ 22:30 đến 00:30.",
+          "Bếp theo hướng Nam Âu và Địa Trung Hải, có burger, trứng cá muối và bò Wagyu Tomahawk để chia."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Hà Nội",
+          "blog/countdown-ha-noi/"
+        ],
+        "price": "Khoảng 400.000đ–1.100.000đ mỗi người là ước tính của TopChill cho đồ uống, chưa tính bữa tối.",
+        "src": [
+          {
+            "n": "trang chính thức Sofitel Legend Metropole Hanoi",
+            "u": "https://www.sofitel-legend-metropole-hanoi.com/dining/angelina/"
+          }
+        ]
+      }
     },
     {
       "id": 89,
@@ -7388,7 +7424,26 @@
           "title": "Turtle Lake Brewing Company – Pub Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Biển hiệu đèn Turtle Lake Brewing Company về đêm, Tây Hồ, Hà Nội"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "chưa có giờ do quán công bố mà TopChill đọc được, nên gọi xác nhận quán có mở trước khi đi",
+        "notes": [
+          "Turtle Lake tự nấu bia và có sân ngồi ngoài trời nhìn ra hồ. Khách trên Wanderlog nhắc nhiều đến Hanoi IPA, pilsner, bia chua ổi Guava Mama và hard lemonade.",
+          "Đồ ăn nghiêng về món Âu Mỹ: cánh gà nhiều vị, burger, khoai tây chiên tỏi. Trong quán có bàn bi-a và phi tiêu."
+        ],
+        "price": "Khoảng 350.000đ–650.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/2612366/turtle-lake-brewing-company"
+          },
+          {
+            "n": "Vietcetera",
+            "u": "https://vietcetera.com/en/turtle-lake-brewing-co-vietnam-craft-beer-built-around-community"
+          }
+        ]
+      }
     },
     {
       "id": 96,
@@ -9500,7 +9555,7 @@
       "area": "Phường Nha Trang (Lộc Thọ cũ)",
       "addr": "Tầng 43–45 khách sạn Premier Havana, 38 Trần Phú",
       "type": "Rooftop",
-      "hours": "17:30 – 01:00",
+      "hours": "17:00 – 00:45",
       "hoursKnown": true,
       "price": [
         350,
@@ -9508,7 +9563,7 @@
       ],
       "priceKnown": true,
       "music": "DJ, EDM",
-      "dress": "",
+      "dress": "Smart casual, được mặc quần short và đi sandal; không mặc bikini, đồ ngủ",
       "desc": "Skylight Nha Trang là tổ hợp giải trí trên nóc khách sạn Premier Havana, số 38 Trần Phú, gồm Skydeck 360°, Skywalk và Rooftop Beach Club. Từ trên cao có thể ngắm toàn cảnh phố biển Nha Trang, ban ngày là điểm tham quan, khi đêm xuống chuyển thành sân thượng sôi động với DJ và nhạc EDM. Khu sàn nhảy không nhận khách dưới 18 tuổi sau 21h.",
       "rating": null,
       "reviews": 0,
@@ -9569,7 +9624,28 @@
           "title": "Skylight Nha Trang – Rooftop bar Nha Trang – ảnh 5/5 | TopChill",
           "caption": "Không gian Skylight Nha Trang, rooftop bar ở Nha Trang – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "minSpend": "bàn đứng từ 1.000.000đ (đến 5 khách), sofa từ 4.000.000đ (đến 10 khách), bàn VIP từ 6.000.000đ (đến 12 khách)"
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "notes": [
+          "Giờ trên là của Rooftop Beach Club. Skydeck 360° và Skywalk đóng lúc 23:30, nhà hàng Lá Kitchen đóng lúc 22:00. Khách dưới 18 tuổi không vào Rooftop Beach Club sau 21:00.",
+          "Vé vào cửa bán tại quầy tầng 43, gồm Skydeck, Skywalk và một ly nước chào; không bán vé trước qua mạng. Hồ bơi chỉ để ngắm, không bơi. Có chỗ gửi xe máy, không có bãi ô tô."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Nha Trang",
+          "blog/countdown-nha-trang/"
+        ],
+        "price": "Quán công bố mức chi tối thiểu theo bàn: bàn đứng 1.000.000đ, sofa 4.000.000đ, VIP 6.000.000đ; ngày lễ có thể khác. Khoảng 350.000đ–1.050.000đ mỗi người là ước tính của TopChill. Giá vé hỏi tại quầy.",
+        "src": [
+          {
+            "n": "trang chính thức Skylight Nha Trang",
+            "u": "https://skylightnhatrang.com/faq/"
+          }
+        ]
+      }
     },
     {
       "id": 125,
@@ -10992,7 +11068,7 @@
         1050
       ],
       "priceKnown": true,
-      "music": "Nhạc sống",
+      "music": "DJ chơi trực tiếp",
       "dress": "",
       "desc": "INK 360 Rooftop Bar nằm trên tầng 19 của InterContinental Phu Quoc Long Beach Resort, với tầm nhìn toàn cảnh biển Bãi Trường và hoàng hôn. Nội thất do nhà thiết kế Ashley Sutton thực hiện theo chủ đề thần thoại biển cả. Thực đơn có cocktail đa dạng, danh sách Champagne cùng rượu ngâm tự làm, kèm nhạc sống, phù hợp cho buổi tối hẹn hò hoặc gặp gỡ bạn bè.",
       "rating": null,
@@ -11057,6 +11133,25 @@
           "Rooftop bar cao nhất Phú Quốc, tầng 19",
           "Thiết kế xúc tu lấy cảm hứng Kraken của Ashley Sutton",
           "View toàn cảnh biển và hoàng hôn"
+        ]
+      },
+      "hoursKnown": true,
+      "guide": {
+        "checked": "2026-12-23",
+        "notes": [
+          "INK 360 mở đúng giờ hoàng hôn, nên đến sớm để chọn chỗ nhìn ra biển. Khu nghỉ dưỡng lưu ý giờ phục vụ có thể đổi theo lượng khách lưu trú.",
+          "Cocktail riêng dùng nguyên liệu trên đảo, có champagne bán theo ly."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Phú Quốc",
+          "blog/countdown-phu-quoc/"
+        ],
+        "price": "Khoảng 450.000đ–1.050.000đ mỗi người là ước tính của TopChill. Đêm 31/12/2026 có mức giá riêng.",
+        "src": [
+          {
+            "n": "trang chính thức InterContinental Phu Quoc Long Beach",
+            "u": "https://phuquoc.intercontinental.com/dining/ink-360/"
+          }
         ]
       }
     },
@@ -13617,7 +13712,7 @@
         1350
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Nhạc nhẹ đầu tối, có đêm DJ chơi trực tiếp",
       "dress": "",
       "desc": "Social Club Rooftop Bar nằm trên tầng 24 khách sạn Hôtel des Arts Saigon - MGallery, số 76-78 Nguyễn Thị Minh Khai, ngay phía trên nhà hàng Social Club. Không gian sang trọng với bàn cao, ghế bành và tầm nhìn rộng ra đường chân trời thành phố, phục vụ các loại cocktail signature. Hồ bơi vô cực chỉ dành cho khách lưu trú, còn quầy bar mở cho khách bên ngoài, hợp cho buổi hẹn hay gặp gỡ nhẹ nhàng.",
       "rating": null,
@@ -13682,7 +13777,33 @@
           "title": "Social Club Rooftop Bar – Rooftop bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian Social Club Rooftop Bar, rooftop bar ở Quận 3, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "openDays": "thứ Sáu và thứ Bảy đến 01:00"
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "ld": [
+          "Mo-Th 15:00-00:00",
+          "Fr-Sa 15:00-01:00",
+          "Su 15:00-00:00"
+        ],
+        "notes": [
+          "Quầy bar ở tầng 24 có ghế bành, bàn đứng và bàn ngoài trời, cạnh hồ bơi vô cực chỉ dành cho khách lưu trú. Khách dưới 18 tuổi được ngồi đến 21:00.",
+          "Hai món cocktail riêng được khách sạn giới thiệu là Artisan Muse (gin hoa nhài, siro sả) và Indochine Negroni. Quán cũng có bộ sưu tập gin và danh sách vang dài."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Sài Gòn",
+          "blog/countdown-sai-gon/"
+        ],
+        "price": "Khoảng 450.000đ–1.350.000đ mỗi người là ước tính của TopChill. Đêm 31/12/2026 bán vé riêng từ 3.500.000đ nett mỗi người.",
+        "src": [
+          {
+            "n": "trang chính thức Hôtel des Arts Saigon",
+            "u": "https://hoteldesartssaigon.com/dining/social-club-rooftop-bar/"
+          }
+        ]
+      }
     },
     {
       "id": 174,
@@ -15233,7 +15354,25 @@
           "title": "Dram Bar – Cocktail bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian Dram Bar, cocktail bar ở Thảo Điền, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "Vietcetera (2022) ghi 18:00–00:00, nguồn đã cũ nên cần gọi xác nhận",
+        "notes": [
+          "Dram nằm phía trên nhà hàng Stoker, vào qua một cánh cửa kín cạnh nhà hàng. Tên quán lấy từ từ chỉ một ly whisky; Old Fashioned và Whisky Sour là hai món được nhắc nhiều.",
+          "Khách trên Wanderlog hay khen khoai tây chiên nấm truffle. Có khách lưu ý giá trên thực đơn chưa gồm thuế và phí phục vụ, bạn nên hỏi tổng trước khi gọi món."
+        ],
+        "price": "Khoảng 300.000đ–1.200.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "Vietcetera"
+          },
+          {
+            "n": "Wanderlog",
+            "u": "https://wanderlog.com/place/details/2580871/dram"
+          }
+        ]
+      }
     },
     {
       "id": 194,
@@ -15741,8 +15880,8 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        300,
-        600
+        100,
+        500
       ],
       "priceKnown": true,
       "music": "",
@@ -15793,7 +15932,32 @@
           "credit": "mytour.vn",
           "source": "https://mytour.vn/en/blog/bai-viet/top-7-popular-cocktail-bars-in-vung-tau-mytour.html"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "một bài tổng hợp của Mytour ghi 18:00–01:30, TopChill chưa xác nhận được với quán",
+        "notes": [
+          "No 21 vừa là quán ăn nhẹ vừa là bar, tiện nếu bạn chưa ăn tối. Quán khá nhỏ, có hôm ban nhạc chơi ngay trong phòng; một bài du lịch ghi nhạc sống tối thứ Bảy từ 21:30 đến 23:30.",
+          "Vài món nước đặt tên theo vị Việt như \"Canh chua\" và \"Quất\". Quán cũng có rượu vang và bia."
+        ],
+        "price": "Một bài du lịch ghi mức chi khoảng 100.000đ–500.000đ mỗi người. Đây không phải bảng giá của quán.",
+        "src": [
+          {
+            "n": "Mytour",
+            "u": "https://mytour.vn/vi/blog/bai-viet/top-7-popular-cocktail-bars-in-vung-tau-mytour"
+          },
+          {
+            "n": "mia.vn",
+            "u": "https://mia.vn/cam-nang-du-lich/top-bar-vung-tau-de-chill-va-vui-choi-21526"
+          },
+          {
+            "n": "vungtau.travel"
+          },
+          {
+            "n": "vietmaptravel.vn"
+          }
+        ]
+      }
     },
     {
       "id": 201,
@@ -15885,8 +16049,8 @@
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
       "price": [
-        300,
-        1200
+        100,
+        300
       ],
       "priceKnown": true,
       "music": "DJ tối thứ Sáu – Chủ nhật",
@@ -15957,7 +16121,37 @@
           "title": "Anora Cocktail Bar – Cocktail bar Vũng Tàu | TopChill",
           "caption": "Không gian Anora Cocktail Bar, cocktail bar ở Vũng Tàu"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "chưa có giờ do quán công bố mà TopChill đọc được, nên gọi hỏi trước khi đi",
+        "notes": [
+          "Anora là hidden bar nhỏ, ánh sáng tối, có quầy dài và ghế cao, vừa cho hai người hoặc nhóm bốn, năm bạn. Ngày thường khá yên để trò chuyện; tối thứ Sáu đến Chủ nhật có DJ nên nhạc lớn hơn.",
+          "Ngoài món trong thực đơn, có khách kể bartender nhận pha theo khẩu vị. Bạn nói trước vị mình thích (chua, ngọt, đậm rượu) để dễ chọn."
+        ],
+        "price": "Hai bài du lịch ghi mức chi khoảng 100.000đ–200.000đ và 200.000đ–300.000đ mỗi người. Đây không phải bảng giá của quán.",
+        "faq": [
+          {
+            "q": "Thực đơn của Anora Cocktail Bar có gì?",
+            "a": "Anora tập trung vào cocktail, có khách kể quán nhận pha món ngoài thực đơn theo khẩu vị. TopChill chưa tìm thấy bảng thực đơn có giá do quán công bố; hai bài du lịch ghi mức chi khoảng 100.000đ–300.000đ mỗi người. Gọi 0838 000 222 để hỏi thực đơn hiện tại."
+          }
+        ],
+        "src": [
+          {
+            "n": "mia.vn",
+            "u": "https://mia.vn/cam-nang-du-lich/top-bar-vung-tau-de-chill-va-vui-choi-21526"
+          },
+          {
+            "n": "vungtau.travel"
+          },
+          {
+            "n": "vietmaptravel.vn"
+          },
+          {
+            "n": "nightaround.com"
+          }
+        ]
+      }
     },
     {
       "id": 203,
@@ -34872,6 +35066,27 @@
           "Diện tích trên 2.000 m²",
           "Sân khấu 3 tầng biểu diễn với màn LED",
           "Hệ thống âm thanh, ánh sáng công suất lớn"
+        ]
+      },
+      "guide": {
+        "checked": "2026-12-23",
+        "hoursNote": "chưa có giờ do quán công bố mà TopChill đọc được, nên gọi hỏi trước khi đi",
+        "notes": [
+          "Warm có hai tầng với sân khấu đặt ở giữa: tầng dưới sát sân khấu, tầng trên riêng tư hơn mà vẫn nghe nhạc trọn vẹn. Nhạc chủ yếu là EDM, Vinahouse, remix và Pop.",
+          "Ngoài bia, rượu và cocktail, quán có đồ uống không cồn và món ăn nhẹ."
+        ],
+        "price": "Topgo từng ghi đồ uống từ 49.000đ đến 1.500.000đ và combo bàn từ 1.380.000đ đến 3.800.000đ. Bài không ghi ngày nên giá có thể đã đổi.",
+        "faq": [
+          {
+            "q": "Menu Warm Đà Lạt có gì, giá bao nhiêu?",
+            "a": "Warm phục vụ bia, rượu, cocktail, đồ uống không cồn và món ăn nhẹ. Topgo từng ghi đồ uống từ 49.000đ đến 1.500.000đ, combo bàn từ 1.380.000đ đến 3.800.000đ; bài không ghi ngày nên cần hỏi lại. Gọi 0838 000 222 để hỏi menu hiện tại."
+          }
+        ],
+        "src": [
+          {
+            "n": "Topgo",
+            "u": "https://topgo.vn/ho-chi-minh/night-club-warm-da-lat/"
+          }
         ]
       }
     },

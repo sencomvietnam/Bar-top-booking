@@ -3,7 +3,7 @@ title: "Countdown 2027 Hà Nội: đi đâu, đặt bàn bar rooftop"
 description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặc bữa tối giao thừa đã công bố, rooftop và club có DJ theo nhu cầu, pháo hoa dự kiến, cách đặt bàn."
 keyword: "countdown 2027 hà nội"
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-23
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Cloud Sky Bar, Hà Nội"
 tags: [Countdown, Giao thừa, Hà Nội]
@@ -11,7 +11,7 @@ city: hn
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, top-of-hanoi, lighthouse-sky-bar, moonlight-sky-bar, aplus-hanoi, 1900-le-theatre, cosmos-club, track-42]
 author: "Ban biên tập TopChill"
 ---
-Countdown 2027 Hà Nội, đêm 31/12/2026: [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) có chương trình đếm ngược đã công bố; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có bữa tối giao thừa. Các điểm bắn pháo hoa hiện mới là dự kiến. Đến ngày 09/12/2026, các nguồn chúng tôi kiểm chưa nêu giờ bắn; bài sẽ cập nhật vào ngày 16/12.
+**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn ngồi quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Kiểm lại ngày 23/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết.
 
 Ba quán này nằm quanh khu Hoàn Kiếm. Giờ và giá chỉ được nêu khi có trang chính thức của khách sạn hoặc quán, kèm link nguồn ngay dưới bảng. Phần chọn quán theo nhu cầu ở dưới dùng dữ liệu tham khảo của TopChill. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -23,7 +23,7 @@ Ba quán này nằm quanh khu Hoàn Kiếm. Giờ và giá chỉ được nêu k
 | Le Club Bar (Sofitel Legend Metropole) | Hoàn Kiếm, Hà Nội | Bar khách sạn | Bữa tối giao thừa (không phải countdown): New Year's Eve Buffet Dinner từ 18:30; 4.600.000 đồng/khách, hoặc 5.700.000 đồng/khách kèm gói rượu vang theo công bố | [Xem trang quán](/bar/le-club-bar-sofitel-legend-metropole/) |
 | Angelina (Sofitel Legend Metropole) | Hoàn Kiếm, Hà Nội | Nhà hàng–bar trong khách sạn | Đêm 31/12 có hai mục công bố riêng. Bữa tối 6 món từ 18:00: 5.000.000 đồng/khách, hoặc 6.900.000 đồng/khách kèm gói rượu vang theo công bố. Countdown từ 22:30: bắt buộc đặt bàn, 6.600.000 đồng/gói bàn, gồm DJ trực tiếp, 1 chai champagne hoặc vang tự chọn, đĩa trái cây, đĩa charcuterie và phô mai | [Xem trang quán](/bar/angelina-sofitel-legend-metropole/) |
 
-Nguồn (xem ngày 09/12/2026): [Sofitel Legend Metropole – 2026 festive programme](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [JM Marvel Hotel – festive season 2026](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Cloud Sky Bar – Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html). Lịch và giá của Cloud Sky Bar nằm trong hai ảnh trên trang sự kiện (lịch trình và thực đơn). Chúng tôi chép số liệu từ hai ảnh này, nên bạn hãy gọi quán xác nhận lại trước khi chuyển tiền.
+Nguồn (xem ngày 09/12/2026, mở lại ngày 23/12/2026): [Sofitel Legend Metropole – 2026 festive programme](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [JM Marvel Hotel – festive season 2026](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Cloud Sky Bar – Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html). Lịch và giá của Cloud Sky Bar nằm trong hai ảnh trên trang sự kiện (lịch trình và thực đơn). Chúng tôi chép số liệu từ hai ảnh này ngày 09/12/2026, nên bạn hãy gọi quán xác nhận lại trước khi chuyển tiền.
 
 Giá bữa tối của Sofitel tính theo khách, chưa gồm 5% phí phục vụ và thuế theo điều khoản trên trang khách sạn. Với gói bàn đếm ngược của Angelina, trang khách sạn ghi giá cho mỗi gói bàn nhưng không nói bàn ngồi mấy người. Vì vậy, bạn đừng tự lấy giá chia cho số người. Bạn hãy hỏi khách sạn về sức chứa và tổng tiền sau phí, thuế.
 
@@ -33,9 +33,9 @@ Theo bài của Báo điện tử Chính phủ đăng 06/12/2026, Hà Nội dự
 
 Ngoài ra, lúc 20:00 ngày 31/12/2026, các đơn vị nghệ thuật của thành phố tổ chức 4 chương trình tại Quảng trường phía Đông hồ Hoàn Kiếm và các xã Dân Hòa, Thượng Phúc, Ứng Hòa. Đây là giờ bắt đầu biểu diễn, không phải giờ đếm ngược.
 
-Với pháo hoa dịp Tết Dương lịch, Bộ Tư lệnh Thủ đô cùng Sở Văn hóa, Thể thao và Du lịch dự kiến 4 trận địa: hồ Hoàn Kiếm và hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến ngày 09/12/2026, các nguồn chúng tôi kiểm chưa nêu giờ bắn pháo hoa. Bài sẽ cập nhật vào ngày 16/12.
+Với pháo hoa dịp Tết Dương lịch, Bộ Tư lệnh Thủ đô cùng Sở Văn hóa, Thể thao và Du lịch dự kiến 4 trận địa: hồ Hoàn Kiếm và hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến ngày 23/12/2026, các nguồn chúng tôi kiểm chưa nêu giờ bắn chi tiết và chưa có phương án cấm đường.
 
-Nguồn: [Báo điện tử Chính phủ, 06/12/2026](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), xem ngày 09/12/2026.
+Nguồn: [Báo điện tử Chính phủ, 06/12/2026](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), xem ngày 09/12/2026; [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm), xem ngày 23/12/2026.
 
 Vì điểm và giờ bắn còn dự kiến, chúng tôi không xác nhận thay quán nào nhìn được pháo hoa. Riêng Cloud Sky Bar, trang JM Marvel Hotel tự giới thiệu chương trình có view pháo hoa nhìn ra hồ Hoàn Kiếm và phố cổ. Đây là mô tả của quán, chưa phải xác nhận điểm bắn hay chỗ ngồi cụ thể. Bạn hãy hỏi thẳng quán về tầm nhìn và chỗ ngồi gần cửa sổ hoặc lan can.
 
@@ -73,7 +73,7 @@ Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mứ
 
 ![Không gian Moonlight Sky Bar, rooftop bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
-**Lưu ý giờ đóng cửa:** giờ ngày thường của Top of Hanoi và Lighthouse Sky Bar đóng lúc 00:00. Theo website của quán, Cloud Sky Bar mở 16:00–24:00 hằng ngày, nên đêm 31/12 chương trình chạy đến 01:30 là khác ngày thường. Với quán đóng 00:00, bạn cần hỏi có mở muộn hơn qua giờ chuyển năm không. Giờ mở cửa của Moonlight Sky Bar chưa xác nhận trên TopChill, bạn gọi tổng đài hỏi trước.
+**Lưu ý giờ đóng cửa:** giờ ngày thường của Top of Hanoi và Lighthouse Sky Bar đóng lúc 00:00. Theo website của quán (xem ngày 23/12/2026), Cloud Sky Bar ngày thường mở 16:00–22:00, nhận món cuối lúc 21:30, nên đêm 31/12 chương trình chạy đến 01:30 là khác ngày thường. Với quán đóng 00:00, bạn cần hỏi có mở muộn hơn qua giờ chuyển năm không. Giờ mở cửa của Moonlight Sky Bar chưa xác nhận trên TopChill, bạn gọi tổng đài hỏi trước.
 
 ### Club có DJ
 
@@ -109,11 +109,11 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 
 ### Đêm 31/12 ở Hà Nội quán nào trên TopChill đã công bố chương trình?
 
-Tính đến 09/12/2026, Cloud Sky Bar và Angelina có chương trình đếm ngược đã công bố; Le Club Bar có bữa buffet giao thừa từ 18:30, không phải chương trình đếm ngược. Chi tiết giờ và giá nằm trong bảng của bài.
+Tính đến 23/12/2026, Cloud Sky Bar và Angelina có chương trình đếm ngược đã công bố; Le Club Bar có bữa buffet giao thừa từ 18:30, không phải chương trình đếm ngược. Chi tiết giờ và giá nằm trong bảng của bài.
 
 ### Pháo hoa đêm giao thừa dương lịch ở Hà Nội bắn ở đâu, lúc mấy giờ?
 
-Theo Báo điện tử Chính phủ ngày 06/12/2026, dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Đến ngày 09/12/2026, các nguồn chúng tôi kiểm chưa nêu giờ bắn pháo hoa. Bài sẽ cập nhật vào ngày 16/12.
+Theo Báo điện tử Chính phủ ngày 06/12/2026, dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Đến ngày 23/12/2026, các nguồn chúng tôi kiểm chưa nêu giờ bắn chi tiết.
 
 ### Đặt bàn countdown ở Hà Nội có phải đặt cọc không?
 

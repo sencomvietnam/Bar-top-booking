@@ -3,7 +3,7 @@ title: "Bar Nha Trang: 12 quán rooftop, beach club, phố Tây nên đi"
 description: "Bar Nha Trang nào đáng đi? 12 rooftop ngắm vịnh, beach club Trần Phú, club, cocktail bar phố Tây kèm địa chỉ, mức chi tham khảo, đặt bàn không cần cọc."
 keyword: "bar nha trang"
 date: 2026-11-07
-updated: 2026-12-15
+updated: 2026-12-23
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Bar Nha Trang trên cao nhìn ra vịnh về đêm"
 tags: [Nha Trang, Rooftop, Beach club]
@@ -14,6 +14,8 @@ author: "Ban biên tập TopChill"
 > **Trả lời nhanh:** Bar Nha Trang phần lớn nằm dọc con đường ven biển, nhìn thẳng ra vịnh. Beachfront bar sát bãi cát thì có Sailing Club, mở trên bãi biển từ năm 1994. Muốn ngắm biển từ trên cao thì có Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton, Skylight trên nóc khách sạn Premier Havana và Lunar Rooftop có khu ngoài trời nhìn ra biển. Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người trở lên, gọi 0838 000 222 để giữ bàn, không cần cọc.
 
 **Bar Nha Trang** gắn với biển: phần lớn quán nằm dọc đường Trần Phú nhìn ra vịnh, cộng với khu phố Tây quanh Nguyễn Thiện Thuật và Trần Quang Khải. Bạn có thể ngắm hoàng hôn trên rooftop, ngồi beach club sát bãi biển hoặc đi tiếp sang club đến khuya. Bài này gom 12 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo để bạn chọn nhanh.
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/): giờ pháo hoa ở Quảng trường 2 Tháng 4 và tiệc trên Skylight.
 
 ## Bar Nha Trang tập trung ở đâu?
 
@@ -29,7 +31,7 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 
 [Skylight Nha Trang](/bar/skylight-nha-trang/) là tổ hợp giải trí trên nóc khách sạn Premier Havana, số 38 Trần Phú, gồm Skydeck 360°, Skywalk và Rooftop Beach Club. Ban ngày là điểm tham quan, khi đêm xuống chuyển thành sân thượng sôi động với DJ và nhạc EDM. Khu sàn nhảy không nhận khách dưới 18 tuổi sau 21h.
 
-- Giờ mở cửa: 17:30 – 01:00
+- Giờ mở cửa: 17:00 – 00:45 (Rooftop Beach Club)
 - Phù hợp: nhóm bạn, khách du lịch muốn ngắm toàn cảnh thành phố
 - Mức chi tham khảo: từ 350.000đ/người
 

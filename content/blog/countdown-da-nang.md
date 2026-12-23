@@ -3,7 +3,7 @@ title: "Countdown 2027 Đà Nẵng: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Đà Nẵng đêm 31/12/2026: lịch đếm ngược ở phố đi bộ Bạch Đằng và Quảng trường biển Tam Thanh, rooftop, club, lounge, beach club và cách đặt bàn."
 keyword: "countdown 2027 đà nẵng"
 date: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-23
 cover: /img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Brilliant Top Bar, Đà Nẵng"
 tags: [Countdown, Giao thừa, Đà Nẵng]
@@ -11,7 +11,7 @@ city: dn
 bars: [brilliant-top-bar, endless-summer-rooftop-bar-va-lounge-da-nang, horizon-bar, sky-21-bar-va-bistro, adm-club-da-nang, new-phuong-dong, new-golden-pine-pub-va-club, the-craftsman-cocktail-bar, te-cocktail-bar, maia-beach-bar, vive-oceane-beach-club, on-the-radio-bar]
 author: "Ban biên tập TopChill"
 ---
-Đêm 31/12/2026, Đà Nẵng có hai điểm đếm ngược chính. Chương trình "Đà Nẵng - Chạm thời khắc 00h00" diễn ra từ 23:00 đến 00:15 trên sân khấu chính ở phố đi bộ Bạch Đằng, còn Da Nang Countdown 2027 bắt đầu từ 22:00 tại Quảng trường biển Tam Thanh. Báo Văn hóa đăng ngày 02/12/2026 cho biết, khi đồng hồ điểm 0 giờ sẽ có màn pháo hoa không nổ dọc phố Bạch Đằng và trên thuyền hoa, cầu Rồng phun lửa, phun nước. Đây là kế hoạch thành phố đã công bố, nội dung có thể được điều chỉnh sát ngày.
+**Trả lời nhanh:** Countdown 2027 Đà Nẵng có ba điểm vào đêm 31/12/2026: phố đi bộ Bạch Đằng (23:00 đến 00:15), Công viên Biển Đông (từ 22:00) và Quảng trường biển Tam Thanh (từ 22:00, ở khu Tam Kỳ cũ, xa trung tâm). Lúc 0 giờ có pháo hoa không nổ dọc phố Bạch Đằng và trên thuyền hoa, cầu Rồng phun lửa, phun nước. Muốn đếm ngược trên cao, hai rooftop đã công bố tiệc là [Horizon](/bar/horizon-bar/) (Four Points by Sheraton) và BlackOut Rooftop Bar (Radisson RED). Đây là kế hoạch đã công bố, có thể điều chỉnh sát ngày.
 
 Nếu muốn ngồi quán thay vì đứng giữa đám đông, bạn có thể chọn rooftop ở Hải Châu hoặc Sơn Trà, club đến sáng, lounge, cocktail bar hay beach club. Dưới đây là từng nhóm, kèm giờ và mức chi lấy từ trang quán trên TopChill. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -20,13 +20,24 @@ Nếu muốn ngồi quán thay vì đứng giữa đám đông, bạn có thể 
 | Địa điểm | Giờ | Nội dung theo nguồn |
 |---|---|---|
 | Phố đi bộ Bạch Đằng (sân khấu chính) | 23:00 đến 00:15 ngày 01/01/2027 | Chương trình "Đà Nẵng - Chạm thời khắc 00h00": 15 đến 20 thuyền hoa diễu hành trên sông Hàn, pháo hoa không nổ, cầu Rồng phun lửa và phun nước, còi tàu từ Cảng Đà Nẵng lúc 0 giờ |
-| Quảng trường biển Tam Thanh, phường Quảng Phú | Từ 22:00 | Da Nang Countdown 2027, chủ đề "Đà Nẵng - Bứt phá tương lai", có nghệ sĩ, ban nhạc, DJ và nhóm nhảy |
-| Công viên Biển Đông | Cùng thời điểm, theo báo | Chương trình nghệ thuật "Lễ hội Chào năm mới 2027" do nhãn hàng Larue tổ chức, có Mỹ Tâm, Hà Nhi, Trịnh Thăng Bình, Lam Trường, ban nhạc Chillies và các DJ |
+| Quảng trường biển Tam Thanh, phường Quảng Phú (khu Tam Kỳ cũ) | Từ 22:00 | Da Nang Countdown 2027, chủ đề "Đà Nẵng - Bứt phá tương lai", có nghệ sĩ, ban nhạc, DJ và nhóm nhảy |
+| Công viên Biển Đông, phường An Hải | Từ 22:00 | Chương trình nghệ thuật "Lễ hội Chào năm mới 2027" do nhãn hàng Larue tổ chức, có Mỹ Tâm, Hà Nhi, Trịnh Thăng Bình, Lam Trường, ban nhạc Chillies và các DJ |
 | Phố đi bộ Bạch Đằng | Tối 31/12 | Giải chạy "Thắp sáng Sông Hàn" 5 km qua cầu Rồng và cầu Nguyễn Văn Trỗi, dự kiến khoảng 2.000 vận động viên |
 
-Nguồn (xem ngày 10/12/2026): [Báo Văn hóa, "Đà Nẵng tổ chức Lễ hội Chào năm mới 2027 với chuỗi hoạt động đặc sắc bên sông Hàn", đăng 02/12/2026](https://baovanhoa.vn/da-nang-to-chuc-le-hoi-chao-nam-moi-2027-voi-chuoi-hoat-dong-dac-sac-ben-song-han.html); [VietnamPlus, "Đà Nẵng công bố Lễ hội Chào năm mới 2027 và kích cầu du lịch", đăng 03/12/2026](https://www.vietnamplus.vn/da-nang-cong-bo-le-hoi-chao-nam-moi-2027-va-kich-cau-du-lich-post1152205.vnp). Lễ hội Chào năm mới Đà Nẵng 2027 kéo dài từ 30/12/2026 đến 03/01/2027.
+Nguồn (xem ngày 10/12/2026): [Báo Văn hóa, "Đà Nẵng tổ chức Lễ hội Chào năm mới 2027 với chuỗi hoạt động đặc sắc bên sông Hàn", đăng 02/12/2026](https://baovanhoa.vn/da-nang-to-chuc-le-hoi-chao-nam-moi-2027-voi-chuoi-hoat-dong-dac-sac-ben-song-han.html); [VietnamPlus, "Đà Nẵng công bố Lễ hội Chào năm mới 2027 và kích cầu du lịch", đăng 03/12/2026](https://www.vietnamplus.vn/da-nang-cong-bo-le-hoi-chao-nam-moi-2027-va-kich-cau-du-lich-post1152205.vnp). Xem ngày 23/12/2026: [Báo Đà Nẵng](https://baodanang.vn/nhieu-hoat-dong-dac-sac-dien-ra-tai-le-hoi-chao-nam-moi-da-nang-2027-3360275.html); [Vietnam.vn, giờ ở Công viên Biển Đông](https://www.vietnam.vn/da-nang-chao-nam-moi-2027-voi-le-hoi-da-sac-hut-khach-du-lich). Lễ hội Chào năm mới Đà Nẵng 2027 kéo dài từ 30/12/2026 đến 03/01/2027.
 
 Cả hai bài đều ghi pháo hoa ở phố Bạch Đằng là pháo hoa không nổ. Nếu bạn đang tìm màn pháo hoa nổ tầm cao, các nguồn trên chưa nhắc đến.
+
+## Rooftop đã công bố tiệc đếm ngược
+
+| Nơi | Giờ đêm 31/12 | Giá theo nguồn | Gồm gì |
+|---|---|---|---|
+| [Horizon](/bar/horizon-bar/), tầng thượng Four Points by Sheraton, Sơn Trà | 21:00 đến 01:00 | 1.500.000 đồng nett/khách | Đồ uống không giới hạn, món nhẹ, DJ |
+| BlackOut Rooftop Bar, tầng 25 Radisson RED Danang | Từ 20:00 đến sau nửa đêm | Vé đứng từ 499.000 đồng, kèm 2 đồ uống; bàn từ 1.499.000 đồng, trừ hết vào đồ ăn uống | DJ, vũ công, trò chơi, bốc thăm |
+
+Nguồn (xem ngày 23/12/2026): [Danang Leisure, chương trình của Four Points by Sheraton Danang](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027); [Visit Danang, cập nhật 21/12/2026](https://visitdanang.org/new-years-eve-da-nang/), dùng cho giờ của Horizon và toàn bộ thông tin BlackOut. Đây là trang du lịch dẫn lại thông tin của khách sạn, nên bạn hãy hỏi khách sạn trước khi thanh toán. BlackOut chưa có trang trên TopChill.
+
+Cũng theo Visit Danang, Sky36, Brilliant Top Bar và Sky 21 chưa công bố chương trình và giá đêm 31/12.
 
 ## Quán nào nhìn ra sông Hàn
 
@@ -40,7 +51,7 @@ Cả hai bài đều ghi pháo hoa ở phố Bạch Đằng là pháo hoa không
 
 - [Endless Summer Rooftop Bar & Lounge](/bar/endless-summer-rooftop-bar-va-lounge-da-nang/), Sơn Trà: mở 16:30 đến 00:00, mức chi 350.000đ đến 850.000đ mỗi người. Quán ở trên khách sạn Wink Hotel Danang Riverside, nhìn ra sông Hàn.
 - [Sky 21 Bar & Bistro](/bar/sky-21-bar-va-bistro/), Sơn Trà: mở 17:00 đến 00:00, mức chi 450.000đ đến 850.000đ mỗi người, hướng ra biển Mỹ Khê.
-- [Horizon Bar](/bar/horizon-bar/), Sơn Trà: có khu trong nhà kính toàn cảnh và sân hiên ngoài trời bên hồ bơi vô cực. Mức chi 500.000đ đến 1.200.000đ mỗi người; giờ mở cửa gọi tổng đài 0838 000 222 để xác nhận.
+- [Horizon Bar](/bar/horizon-bar/), Sơn Trà: có khu trong nhà kính toàn cảnh và sân hiên ngoài trời bên hồ bơi vô cực. Mức chi 500.000đ đến 1.200.000đ mỗi người; giờ ngày thường gọi tổng đài 0838 000 222 để xác nhận, tiệc đêm 31/12 xem bảng ở trên.
 
 Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/).
 
@@ -94,9 +105,13 @@ Hãy chọn cách về trước khi uống, và không lái xe sau khi uống r�
 
 Theo Báo Văn hóa ngày 02/12/2026, lúc 0 giờ có màn pháo hoa không nổ dọc phố đi bộ Bạch Đằng và trên thuyền hoa, kèm cầu Rồng phun lửa, phun nước. Các nguồn chưa nhắc pháo hoa nổ tầm cao.
 
+### Rooftop nào ở Đà Nẵng có tiệc countdown 2027?
+
+Đến ngày 23/12/2026, chúng tôi thấy hai nơi đã có giờ và giá: Horizon ở Four Points by Sheraton (21:00 đến 01:00, 1.500.000 đồng nett/khách) và BlackOut Rooftop Bar ở Radisson RED (từ 20:00, vé đứng từ 499.000 đồng kèm 2 đồ uống).
+
 ### Countdown Đà Nẵng 2027 bắt đầu lúc mấy giờ?
 
-Da Nang Countdown 2027 bắt đầu từ 22:00 ở Quảng trường biển Tam Thanh. Chương trình ở phố Bạch Đằng chạy từ 23:00 đến 00:15 ngày 01/01/2027.
+Da Nang Countdown 2027 bắt đầu từ 22:00 ở Quảng trường biển Tam Thanh, cùng giờ với chương trình ở Công viên Biển Đông. Chương trình ở phố Bạch Đằng chạy từ 23:00 đến 00:15 ngày 01/01/2027.
 
 ### Rooftop nào ở Đà Nẵng đóng cửa trước nửa đêm?
 

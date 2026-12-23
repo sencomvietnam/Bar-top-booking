@@ -11,23 +11,19 @@
   },
   "dram-bar": {
     "title": "Dram Bar Thảo Điền: cocktail speakeasy, giá, đặt bàn",
-    "desc": "Dram Bar, cocktail speakeasy ở Thảo Điền (TP. Thủ Đức), Sài Gòn. Chuyên whisky, cocktail cổ điển, mocktail. 300k–1200k/người. Gọi 0838 000 222 giữ bàn.",
-    "afterDesc": "Mức chi tham khảo 300.000đ–1.200.000đ mỗi người. Giờ mở cửa chưa có nguồn xác nhận, gọi 0838 000 222 để hỏi và giữ bàn."
+    "desc": "Dram Bar, cocktail speakeasy ở Thảo Điền (TP. Thủ Đức), Sài Gòn. Chuyên whisky, cocktail cổ điển, mocktail. 300k–1200k/người. Gọi 0838 000 222 giữ bàn."
   },
   "anora-cocktail-bar": {
     "title": "Anora Cocktail Bar Vũng Tàu: menu cocktail, giá, đặt bàn",
-    "desc": "Anora Cocktail Bar, hidden bar ở TP. Vũng Tàu. Thực đơn cocktail đa dạng, DJ tối thứ Sáu – Chủ nhật. 300k–1200k/người. Gọi 0838 000 222 giữ bàn.",
-    "afterDesc": "Mức chi tham khảo 300.000đ–1.200.000đ mỗi người. Giờ mở cửa và bảng thực đơn chi tiết chưa có nguồn xác nhận, gọi 0838 000 222 để hỏi và giữ bàn."
+    "desc": "Anora Cocktail Bar, hidden bar ở TP. Vũng Tàu. Thực đơn cocktail, DJ tối thứ Sáu – Chủ nhật, mức chi tham khảo 100k–300k/người. Gọi 0838 000 222 giữ bàn."
   },
   "no-21-eatery-va-bar": {
     "title": "No 21 Eatery & Bar Phường 1, Vũng Tàu: cocktail, giá, đặt bàn",
-    "desc": "No 21 Eatery & Bar, quán cocktail nhỏ, ấm cúng ở Phường 1, Vũng Tàu. Mức chi 300k–600k/người. Gọi 0838 000 222 hỏi giờ mở cửa và giữ bàn.",
-    "afterDesc": "Mức chi tham khảo 300.000đ–600.000đ mỗi người. Giờ mở cửa chưa có nguồn xác nhận, gọi 0838 000 222 để hỏi và giữ bàn."
+    "desc": "No 21 Eatery & Bar, quán ăn nhẹ kiêm cocktail bar nhỏ ở Phường 1, Vũng Tàu, có hôm nhạc sống. Mức chi 100k–500k/người. Gọi 0838 000 222 hỏi giờ và giữ bàn."
   },
   "turtle-lake-brewing-company": {
     "title": "Turtle Lake Brewing Tây Hồ, Hà Nội: bia thủ công, giá, đặt bàn",
-    "desc": "Turtle Lake Brewing Company, xưởng bia thủ công kiêm brewpub ở Tây Hồ, gần Hồ Tây, Hà Nội. Mức chi 350k–650k/người. Gọi 0838 000 222 hỏi giờ mở và giữ bàn.",
-    "afterDesc": "Mức chi tham khảo 350.000đ–650.000đ mỗi người. Giờ mở cửa chưa có nguồn xác nhận, gọi 0838 000 222 để hỏi và giữ bàn."
+    "desc": "Turtle Lake Brewing Company, xưởng bia thủ công kiêm brewpub ở Tây Hồ, gần Hồ Tây, Hà Nội. Mức chi 350k–650k/người. Gọi 0838 000 222 hỏi giờ mở và giữ bàn."
   },
   "drinking-va-healing": {
     "title": "Drinking & Healing Quận 1: cocktail speakeasy, giá, đặt bàn",
@@ -159,7 +155,8 @@
     "title": "Sky Bar – Royal Lotus Hạ Long: giá, địa chỉ, đặt bàn"
   },
   "skylight-nha-trang": {
-    "title": "Skylight Nha Trang: giá, địa chỉ, giờ mở cửa, đặt bàn"
+    "title": "Skylight Nha Trang: giá, địa chỉ, giờ mở cửa, đặt bàn",
+    "desc": "Skylight Nha Trang trên nóc Premier Havana: Rooftop Beach Club mở 17:00 – 00:45, bàn từ 1 triệu, vé mua tại quầy tầng 43. Gọi 0838 000 222 giữ bàn."
   },
   "the-astro-ha-noi-whisky-va-cocktail-bar": {
     "title": "The Astro - Ha Noi Whisky & Cocktail Bar: giá, đặt bàn giảm 5%",
@@ -256,7 +253,7 @@
   },
   "cloud-sky-bar": {
     "title": "Cloud Sky Bar phố cổ Hà Nội: rooftop Hoàn Kiếm, giá, đặt bàn",
-    "desc": "Cloud Sky Bar trên tầng 9 khách sạn JM Marvel, phố cổ Hoàn Kiếm, ngắm Hà Nội lúc hoàng hôn. Mức chi 400k–700k/người. Gọi 0838 000 222 hỏi giờ và giữ bàn."
+    "desc": "Cloud Sky Bar tầng 9 khách sạn JM Marvel, phố cổ Hoàn Kiếm, mở 16:00 – 22:00, đẹp nhất lúc hoàng hôn. Mức chi 400k–700k/người. Gọi 0838 000 222 giữ bàn."
   },
   "sky36": {
     "title": "Sky36 Đà Nẵng: rooftop bar, club view sông Hàn, giá, đặt bàn",
@@ -293,5 +290,17 @@
   "aqualine-bar": {
     "title": "Aqualine Bar Nha Trang: pool bar InterContinental, đặt bàn",
     "desc": "Aqualine Bar cạnh hồ bơi tầng 2 InterContinental Nha Trang, sàn ngoài trời nhìn vịnh, sinh tố, cocktail, món nhẹ. Mở 06:00–18:00, mức chi 450k–850k/người."
+  },
+  "social-club-rooftop-bar": {
+    "title": "Social Club Rooftop Bar Sài Gòn: giờ mở cửa, giá, đặt bàn",
+    "desc": "Social Club Rooftop Bar tầng 24 Hôtel des Arts Saigon, mở 15:00 – 00:00, thứ Sáu và thứ Bảy đến 01:00. Mức chi 450k–1,35 triệu/người. Gọi 0838 000 222."
+  },
+  "angelina-sofitel-legend-metropole": {
+    "title": "Angelina Metropole Hà Nội: whisky, giờ mở cửa, giá, đặt bàn",
+    "desc": "Angelina, bar whisky và cocktail trong Sofitel Legend Metropole, Hoàn Kiếm, mở 11:00 – 01:00, DJ thứ Ba đến thứ Bảy. Mức chi từ 400k/người. Gọi 0838 000 222."
+  },
+  "ink-360-rooftop-bar": {
+    "title": "INK 360 Rooftop Bar Phú Quốc: giờ mở cửa, giá, đặt bàn",
+    "desc": "INK 360 tầng 19 InterContinental Phu Quoc, Bãi Trường, mở 17:00 – 23:00, ngắm hoàng hôn biển. Mức chi 450k–1,05 triệu/người. Gọi 0838 000 222 giữ bàn."
   }
 }

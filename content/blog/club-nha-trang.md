@@ -3,7 +3,7 @@ title: "Club Nha Trang: 4 club ven biển và trung tâm đi đêm"
 description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana, Paradise Club hơn 1.000 m² ven biển, DOM industrial, Yasaka Club kèm giờ mở cửa, mức chi."
 keyword: "club nha trang"
 date: 2026-12-03
-updated: 2026-12-17
+updated: 2026-12-23
 cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-03-topchill.webp
 coverAlt: "Sailing Club, beach club ven biển Nha Trang về đêm"
 tags: [Nha Trang, Club, Đi chơi khuya]
@@ -14,6 +14,8 @@ author: "Ban biên tập TopChill"
 **Club Nha Trang** tập trung ở **khu ven biển trung tâm**, đi bộ được từ các khách sạn lân cận, nên rất tiện cho khách du lịch muốn quẩy sau bữa tối hải sản. Bài này gom 4 club có thật, kèm khu vực, giờ mở cửa và mức chi tham khảo, thông tin kiểm tra từ nguồn công khai, cập nhật ngày 17/12/2026.
 
 Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/).
+
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/): giờ pháo hoa ở Quảng trường 2 Tháng 4 và tiệc trên Skylight.
 
 ## Paradise Club – club lớn ven biển
 

@@ -3,7 +3,7 @@ title: "Rooftop bar Nha Trang: 5 sky bar view vịnh, phố biển"
 description: "Rooftop bar Nha Trang nào view đẹp? Skylight tầng 43–45, Altitude Sheraton, Lunar, Riviera, Aqualine nhìn vịnh Nha Trang kèm giờ mở cửa, mức chi."
 keyword: "rooftop bar nha trang"
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-23
 cover: /img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Altitude Rooftop Bar, Nha Trang"
 tags: [Nha Trang, Rooftop, Sky bar]
@@ -15,6 +15,8 @@ author: "Ban biên tập TopChill"
 
 Xem thêm [rooftop bar Nha Trang](/rooftop-bar-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/).
 
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/): giờ pháo hoa ở Quảng trường 2 Tháng 4 và tiệc trên Skylight.
+
 ## Sôi động, có DJ
 
 ### Skylight Nha Trang
@@ -23,7 +25,7 @@ Xem thêm [rooftop bar Nha Trang](/rooftop-bar-nha-trang/) và bài [bar Nha Tra
 
 ![Không gian Skylight Nha Trang, rooftop bar ở Nha Trang](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
-- Giờ mở cửa: 17:30 – 01:00
+- Giờ mở cửa: 17:00 – 00:45 (Rooftop Beach Club)
 - Mức chi tham khảo: từ 350.000đ/người
 
 ### Lunar Rooftop Bar & Grill
