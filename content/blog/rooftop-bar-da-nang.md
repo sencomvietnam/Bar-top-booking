@@ -3,7 +3,7 @@ title: "Rooftop bar Đà Nẵng: 6 sky bar view sông Hàn, biển Mỹ Khê"
 description: "Rooftop bar Đà Nẵng nào view đẹp? 6 sky bar nhìn sông Hàn, cầu Rồng, biển Mỹ Khê, có hồ bơi vô cực: Sky36, Horizon, Brilliant, Sky 21 kèm giờ mở cửa, mức chi."
 keyword: "rooftop bar đà nẵng"
 date: 2026-11-28
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Đà Nẵng trên cao nhìn ra biển và thành phố"
 tags: [Đà Nẵng, Rooftop, Sky bar]
@@ -11,7 +11,7 @@ city: dn
 bars: [sky36, endless-summer-rooftop-bar-va-lounge-da-nang, brilliant-top-bar, horizon-bar, sky-21-bar-va-bistro, the-top-bar-a-la-carte-da-nang-beach]
 author: "Ban biên tập TopChill"
 ---
-**Rooftop bar Đà Nẵng** chia thành hai nhóm rõ ràng: bên **sông Hàn** (Bạch Đằng, Trần Hưng Đạo) nhìn cầu Rồng, cầu Sông Hàn lên đèn, và bên **biển Mỹ Khê** (Võ Nguyên Giáp) ngắm biển và hồ bơi vô cực trên mái. Bài này gom 6 rooftop có thật, kèm tầng cao, giờ mở cửa và mức chi tham khảo để bạn chọn đúng view.
+**Rooftop bar Đà Nẵng** chia thành hai nhóm rõ ràng: bên **sông Hàn** (Hải Châu, Sơn Trà) nhìn cầu Rồng, cầu Sông Hàn lên đèn, và bên **biển Mỹ Khê** (Sơn Trà) ngắm biển và hồ bơi vô cực trên mái. Bài này gom 6 rooftop có thật, kèm tầng cao, giờ mở cửa và mức chi tham khảo để bạn chọn đúng view.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Đà Nẵng](/blog/countdown-da-nang/): ba điểm đếm ngược và hai rooftop đã công bố tiệc.
 
@@ -26,7 +26,7 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 
 ### Sky36
 
-[Sky36](/bar/sky36/) trên tầng 35–37 khách sạn Novotel Danang Premier Han River, 36 Bạch Đằng, nhìn xuống sông Hàn và trung tâm Hải Châu. Vừa là **rooftop vừa là nightclub**, có khu ngoài trời, sofa lounge, khu VIP, thường có đêm DJ EDM, hip-hop, R&B.
+[Sky36](/bar/sky36/) trên tầng 35–37 khách sạn Novotel Danang Premier Han River, Hải Châu, nhìn xuống sông Hàn và trung tâm thành phố. Vừa là **rooftop vừa là nightclub**, có khu ngoài trời, sofa lounge, khu VIP, thường có đêm DJ EDM, hip-hop, R&B.
 
 - Giờ mở cửa: 18:00 – 02:00
 - Mức chi tham khảo: từ 300.000đ/người
@@ -35,14 +35,14 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 
 ### Brilliant Top Bar
 
-[Brilliant Top Bar](/bar/brilliant-top-bar/) trên tầng 17 khách sạn Brilliant, 162 Bạch Đằng, nhìn ra **sông Hàn, cầu Rồng** và thành phố. Thực đơn có cocktail, mocktail, mojito nhiều vị, bia tươi, vang và món ăn.
+[Brilliant Top Bar](/bar/brilliant-top-bar/) trên tầng 17 khách sạn Brilliant, Hải Châu, nhìn ra **sông Hàn, cầu Rồng** và thành phố. Thực đơn có cocktail, mocktail, mojito nhiều vị, bia tươi, vang và món ăn.
 
 - Giờ mở cửa: 16:00 – 23:00
 - Mức chi tham khảo: từ 400.000đ/người
 
 ### Endless Summer Rooftop Bar & Lounge
 
-[Endless Summer](/bar/endless-summer-rooftop-bar-va-lounge-da-nang/) trên tầng 25 Wink Hotel Danang Riverside, 351 Trần Hưng Đạo, **view 360 độ** ra sông Hàn và trung tâm. Mở lại từ 1/3/2025 sau cải tạo, có hồ bơi trên mái, cocktail nhiệt đới và pool party.
+[Endless Summer](/bar/endless-summer-rooftop-bar-va-lounge-da-nang/) trên tầng 25 Wink Hotel Danang Riverside, Sơn Trà, **view 360 độ** ra sông Hàn và trung tâm. Mở lại từ 1/3/2025 sau cải tạo, có hồ bơi trên mái, cocktail nhiệt đới và pool party.
 
 - Giờ mở cửa: 16:30 – 00:00
 - Mức chi tham khảo: từ 350.000đ/người
@@ -53,7 +53,7 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 
 ### Horizon Bar
 
-[Horizon Bar](/bar/horizon-bar/) trên tầng 36 khách sạn Four Points by Sheraton, 118–120 Võ Nguyên Giáp. Có khu trong nhà cửa kính toàn cảnh và sân hiên ngoài trời, **ghế dạng pod bên hồ bơi vô cực** nhìn biển, ban nhạc sống một số ngày trong tuần.
+[Horizon Bar](/bar/horizon-bar/) trên tầng 36 khách sạn Four Points by Sheraton, Sơn Trà. Có khu trong nhà cửa kính toàn cảnh và sân hiên ngoài trời, **ghế dạng pod bên hồ bơi vô cực** nhìn biển, ban nhạc sống một số ngày trong tuần.
 
 - Mức chi tham khảo: từ 500.000đ/người
 
@@ -61,14 +61,14 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 
 ### Sky 21 Bar & Bistro
 
-[Sky 21 Bar & Bistro](/bar/sky-21-bar-va-bistro/) trên tầng 21 khách sạn Belle Maison Parosand, 216 Võ Nguyên Giáp, hướng ra biển Mỹ Khê, phần trong nhà kết hợp sân hiên mở.
+[Sky 21 Bar & Bistro](/bar/sky-21-bar-va-bistro/) trên tầng 21 khách sạn Belle Maison Parosand, Sơn Trà, hướng ra biển Mỹ Khê, phần trong nhà kết hợp sân hiên mở.
 
 - Giờ mở cửa: 17:00 – 00:00
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### The Top Bar – A La Carte Da Nang Beach
 
-[The Top Bar](/bar/the-top-bar-a-la-carte-da-nang-beach/) trên tầng 23 khách sạn A La Carte, 200 Võ Nguyên Giáp, cạnh **hồ bơi vô cực bao quanh tầng thượng**, nhìn biển Mỹ Khê và thành phố, có món nhẹ Việt và quốc tế.
+[The Top Bar](/bar/the-top-bar-a-la-carte-da-nang-beach/) trên tầng 23 khách sạn A La Carte, Sơn Trà, cạnh **hồ bơi vô cực bao quanh tầng thượng**, nhìn biển Mỹ Khê và thành phố, có món nhẹ Việt và quốc tế.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
@@ -104,7 +104,7 @@ Muốn ra bãi biển? Xem [beach club Việt Nam](/blog/beach-club-viet-nam/).
 
 ### Rooftop bar nào ở Đà Nẵng nhìn cầu Rồng đẹp?
 
-Brilliant Top Bar (tầng 17, 162 Bạch Đằng) nhìn ra sông Hàn và cầu Rồng. Sky36 và Endless Summer cũng nhìn bao quát sông Hàn từ trên cao.
+Brilliant Top Bar (tầng 17, Hải Châu) nhìn ra sông Hàn và cầu Rồng. Sky36 và Endless Summer cũng nhìn bao quát sông Hàn từ trên cao.
 
 ### Rooftop Đà Nẵng nào có hồ bơi vô cực?
 

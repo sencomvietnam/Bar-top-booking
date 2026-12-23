@@ -1,17 +1,17 @@
 ---
-title: "Bar hẹn hò Hà Nội: 9 quán lãng mạn, view đẹp cho cặp đôi"
-description: "Bar hẹn hò Hà Nội nào lãng mạn? 9 quán cho cặp đôi: sky bar nhìn hồ Hoàn Kiếm, lounge Hồ Tây, speakeasy, jazz bar khách sạn cổ kèm địa chỉ, giờ mở cửa, mức chi."
+title: "Bar hẹn hò Hà Nội: 8 quán lãng mạn, view đẹp cho cặp đôi"
+description: "Bar hẹn hò Hà Nội nào lãng mạn? 8 quán cho cặp đôi: sky bar nhìn hồ Hoàn Kiếm, lounge Hồ Tây, speakeasy, jazz bar khách sạn cổ kèm địa chỉ, giờ mở cửa, mức chi."
 keyword: "bar hẹn hò hà nội"
 date: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-24
 cover: /img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Bar hẹn hò Hà Nội trên cao nhìn ra phố cổ về đêm"
 tags: [Hà Nội, Hẹn hò, Cặp đôi]
 city: hn
-bars: [moonlight-sky-bar, lighthouse-sky-bar, top-of-hanoi, the-summit-pan-pacific-hanoi, le-club-bar-sofitel-legend-metropole, polite-va-co, bee-znees, tadioto, workshop14]
+bars: [moonlight-sky-bar, lighthouse-sky-bar, top-of-hanoi, the-summit-pan-pacific-hanoi, le-club-bar-sofitel-legend-metropole, polite-va-co, tadioto, workshop14]
 author: "Ban biên tập TopChill"
 ---
-**Bar hẹn hò Hà Nội** cần đủ ba thứ: không gian đẹp, nhạc vừa đủ để trò chuyện và đồ uống ngon. Hà Nội có sky bar nhìn xuống phố cổ, lounge trên cao ngắm Hồ Tây lúc hoàng hôn, jazz bar trong khách sạn cổ và những speakeasy nhỏ ánh nến. Bài này gom 9 quán hợp cho cặp đôi, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
+**Bar hẹn hò Hà Nội** cần đủ ba thứ: không gian đẹp, nhạc vừa đủ để trò chuyện và đồ uống ngon. Hà Nội có sky bar nhìn xuống phố cổ, lounge trên cao ngắm Hồ Tây lúc hoàng hôn, jazz bar trong khách sạn cổ và những speakeasy nhỏ ánh nến. Bài này gom 8 quán hợp cho cặp đôi, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
 
 Muốn xem thêm quán theo khu vực, bạn mở trang [bar Hà Nội](/bar-ha-noi/) hoặc [lounge Hà Nội](/lounge-ha-noi/).
 
@@ -73,14 +73,7 @@ Hai người thích whisky hơn cocktail, xem [whisky bar Hà Nội](/blog/whisk
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-## Speakeasy và quán nhỏ riêng tư
-
-### Bee'Znees
-
-[Bee'Znees](/bar/bee-znees/) ở 163 Phùng Hưng, lối vào ngụy trang như kệ sách, không gian thập niên 1920 với rèm đỏ, nhạc jazz chủ đạo, nhạc sống tối thứ Tư. Bước qua "kệ sách" đã là một khoảnh khắc thú vị cho buổi hẹn.
-
-- Giờ mở cửa: 19:00 – 00:00
-- Mức chi tham khảo: từ 300.000đ/người
+## Quán nhỏ riêng tư, ít ồn
 
 ### Tadioto
 
@@ -105,7 +98,6 @@ Hai người thích whisky hơn cocktail, xem [whisky bar Hà Nội](/blog/whisk
 | The Summit | Lounge nhìn Hồ Tây | 1 Thanh Niên | Từ 450k/người |
 | Le Club Bar | Jazz, khách sạn cổ | 15 Ngô Quyền | Từ 350k/người |
 | Polite & Co | Cocktail cổ điển | 5B Bảo Khánh | Từ 400k/người |
-| Bee'Znees | Speakeasy | 163 Phùng Hưng | Từ 300k/người |
 | Tadioto | Bohemian, nghệ thuật | 24B Tông Đản | Từ 450k/người |
 | Workshop14 | Cocktail nhỏ | Ngõ 5 Từ Hoa | Từ 350k/người |
 
@@ -134,11 +126,11 @@ Sky bar và lounge trên cao như Moonlight Sky Bar, Top of Hanoi, The Summit c�
 
 ### Bar nào ở Hà Nội có nhạc jazz cho cặp đôi?
 
-Le Club Bar trong Sofitel Legend Metropole có jazz và swing sống từ 20:00, thứ Ba đến Chủ nhật. Bee'Znees có nhạc sống tối thứ Tư.
+Le Club Bar trong Sofitel Legend Metropole có jazz và swing sống từ 20:00, thứ Ba đến Chủ nhật.
 
 ### Hẹn hò ở bar Hà Nội hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người cho 2 đồ uống. Sky bar và bar khách sạn thường cao hơn speakeasy nhỏ.
+Mức chi tham khảo khoảng 350.000đ–500.000đ mỗi người cho 2 đồ uống, tuỳ quán.
 
 ### Đặt bàn hẹn hò qua TopChill có cần cọc không?
 

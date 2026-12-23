@@ -3,11 +3,11 @@ title: "Bar Noel 2026: Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc 24/12"
 description: "Đêm Noel 24/12/2026 đi bar ở đâu: giờ và giá đã công bố ở Hà Nội, Phú Quốc, Nha Trang, quán ở Sài Gòn, Đà Nẵng theo nhu cầu và cách đặt bàn."
 keyword: "đặt bàn bar noel"
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Le Club Bar (Sofitel Legend Metropole), Hà Nội"
 tags: [Noel, Giáng sinh, Sài Gòn, Hà Nội, Đà Nẵng, Phú Quốc, Nha Trang]
-bars: [le-club-bar-sofitel-legend-metropole, angelina-sofitel-legend-metropole, ocsen-beach-bar-va-club, sailing-club-nha-trang, times-corner-sky-bar, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, cloud-sky-bar, social-club-rooftop-bar, canalis-club, cine-saigon, fetti-social-club, district-k, chill-skybar, saigon-saigon-rooftop-bar, eon-heli-bar, aplus-hanoi, 1900-le-theatre, hero-club, track-42, top-of-hanoi, the-summit-pan-pacific-hanoi, new-phuong-dong, adm-club-da-nang, sky36, horizon-bar, the-top-bar-a-la-carte-da-nang-beach, on-the-radio-bar]
+bars: [le-club-bar-sofitel-legend-metropole, angelina-sofitel-legend-metropole, ocsen-beach-bar-va-club, sailing-club-nha-trang, times-corner-sky-bar, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, cloud-sky-bar, social-club-rooftop-bar, canalis-club, cine-saigon, fetti-social-club, district-k, chill-skybar, saigon-saigon-rooftop-bar, eon-heli-bar, aplus-hanoi, 1900-le-theatre, hero-club, track-42, top-of-hanoi, the-summit-pan-pacific-hanoi, adm-club-da-nang, sky36, horizon-bar, the-top-bar-a-la-carte-da-nang-beach, on-the-radio-bar]
 author: "Ban biên tập TopChill"
 ---
 **Trả lời nhanh:** Đêm Noel 24/12/2026 (thứ Năm), bảy quán trên TopChill đã có chương trình. Hà Nội có [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) (Sofitel Legend Metropole). Phú Quốc có [OCSEN](/bar/ocsen-beach-bar-va-club/), [Sailing Club](/bar/sailing-club-phu-quoc/), [Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/) và [Times Corner Sky Bar](/bar/times-corner-sky-bar/). Nha Trang có [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/). Với các bar Sài Gòn và Đà Nẵng trong bài, đến ngày 23/12/2026 TopChill chưa tìm thấy nguồn nào nêu chương trình Noel riêng. Để giữ bàn, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
@@ -102,9 +102,8 @@ Chúng tôi chưa thấy nguồn nêu chương trình, vé và giá tiệc tối
 
 ### Đà Nẵng
 
-Sáu quán dưới đây là lựa chọn TopChill có đủ thông tin cơ bản; xem thêm [bar Đà Nẵng](/bar-da-nang/).
+Năm quán dưới đây là lựa chọn TopChill có đủ thông tin cơ bản; xem thêm [bar Đà Nẵng](/bar-da-nang/).
 
-- [New Phương Đông](/bar/new-phuong-dong/), Hải Châu: club, mở 20:00–03:00, mức chi 450.000–1.350.000đ/người.
 - [ADM Club Đà Nẵng](/bar/adm-club-da-nang/), Hải Châu: dàn DJ, nhạc thịnh hành, ánh sáng theo chủ đề cyber city, có mini-game có thưởng. Mở 20:00–04:00, mức chi tham khảo 500.000–1.100.000đ/người.
 - [Sky36](/bar/sky36/), Hải Châu: rooftop có DJ và tiệc theo chủ đề, smart casual. Mở 18:00–02:00, mức chi 300.000–700.000đ/người.
 - [Horizon Bar](/bar/horizon-bar/), Sơn Trà: rooftop, ban nhạc sống vào một số ngày trong tuần. Giờ mở cửa gọi tổng đài xác nhận, mức chi 500.000–1.200.000đ/người.
@@ -167,4 +166,4 @@ Theo điều khoản trên trang khách sạn, giá tính theo khách và chịu
 
 ### Đi bar Noel ở Đà Nẵng nên chọn quán nào?
 
-Nếu muốn quẩy, bạn xem New Phương Đông hoặc ADM Club. Nếu muốn ngồi chill, bạn xem Sky36, Horizon Bar, The Top Bar hoặc On The Radio Bar. Chúng tôi chưa thấy nguồn nêu chương trình đêm 24/12 của các quán này, nên bạn hãy gọi 0838 000 222 để hỏi.
+Nếu muốn quẩy, bạn xem ADM Club. Nếu muốn ngồi chill, bạn xem Sky36, Horizon Bar, The Top Bar hoặc On The Radio Bar. Chúng tôi chưa thấy nguồn nêu chương trình đêm 24/12 của các quán này, nên bạn hãy gọi 0838 000 222 để hỏi.

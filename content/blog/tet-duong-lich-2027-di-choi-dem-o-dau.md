@@ -3,11 +3,11 @@ title: "Tết Dương lịch 2027 đi chơi đêm ở đâu: biển, Đà Lạt,
 description: "Tết Dương lịch 2027 đi chơi đêm ở đâu? Kỳ nghỉ 1–3/1 theo lịch đã kiểm, cách chọn biển, Đà Lạt hay ở lại thành phố, kèm giờ mở cửa tham khảo từng quán."
 keyword: "tết dương lịch 2027 đi chơi đêm ở đâu"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Skylight Nha Trang, rooftop bar ở phố biển Nha Trang"
 tags: [Tết Dương lịch, Kỳ nghỉ, Đi chơi đêm]
-bars: [skylight-nha-trang, sailing-club-nha-trang, oasky-restaurant-va-lounge, finno-messymood, b21-bar, the-escape-bar-va-cafe, ocsen-beach-bar-va-club, ink-360-rooftop-bar]
+bars: [skylight-nha-trang, sailing-club-nha-trang, oasky-restaurant-va-lounge, b21-bar, the-escape-bar-va-cafe, ocsen-beach-bar-va-club, ink-360-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Tết Dương lịch 2027 có kỳ nghỉ ba ngày từ thứ Sáu 1/1 đến Chủ nhật 3/1 với người nghỉ cả thứ Bảy, Chủ nhật. Ba ngày đủ cho một chuyến ngắn: chọn biển (Vũng Tàu, Nha Trang, Phú Quốc) nếu muốn đêm sôi động, Đà Lạt nếu thích ngồi quán nhỏ, hoặc ở lại thành phố nếu ngại di chuyển. Bạn nên chốt chỗ ở trước, rồi gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán để giữ bàn.
@@ -47,7 +47,7 @@ Một điều cần nói thẳng: tính đến 23/12/2026, chúng tôi chưa xá
 
 ![Không gian OASKY Restaurant & Lounge, rooftop bar ở Thắng Tam, Vũng Tàu](/img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp)
 
-Nếu bạn thích kiểu cocktail lúc chiều tà, [FINNO Messymood](/bar/finno-messymood/) nằm trên tầng 8 khách sạn Rex, phường 1, được giới thiệu là điểm ngắm hoàng hôn trên biển. Giờ ngày thường 16:30 – 00:00, mức chi tham khảo 400.000đ – 1.100.000đ. Xem thêm [bar Vũng Tàu](/bar-vung-tau/).
+Muốn xem thêm quán, mở trang [bar Vũng Tàu](/bar-vung-tau/).
 
 ### Nha Trang: rooftop và beach club
 

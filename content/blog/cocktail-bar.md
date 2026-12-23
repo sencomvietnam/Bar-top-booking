@@ -1,13 +1,13 @@
 ---
-title: "Cocktail bar Việt Nam: 19 quán ngon theo 9 thành phố"
-description: "Cocktail bar Việt Nam nằm ở đâu, quán cocktail ngon nào đáng thử? 19 quán ở 9 thành phố, kèm khu vực, mức chi tham khảo và kinh nghiệm đi lần đầu."
+title: "Cocktail bar Việt Nam: 18 quán ngon theo 9 thành phố"
+description: "Cocktail bar Việt Nam nằm ở đâu, quán cocktail ngon nào đáng thử? 18 quán ở 9 thành phố, kèm khu vực, mức chi tham khảo và kinh nghiệm đi lần đầu."
 keyword: "cocktail bar"
 date: 2026-12-15
-updated: 2026-12-20
+updated: 2026-12-24
 cover: /img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian Workshop14, cocktail bar nhỏ ở Tây Hồ, Hà Nội"
 tags: [Cocktail bar, Toàn quốc, Hướng dẫn]
-bars: [ne-cocktail-bar, workshop14, bee-znees, stir, drinking-va-healing, the-balcony-speakeasy-bar, gemination-eatery-va-bar, te-cocktail-bar, united-bar-danang, atelier-cocktail-bar, eyeconic-cocktail-club, deja-vu-cocktail-bar, no-21-eatery-va-bar, love-drunkery-cocktail-bar, circle-mixology-va-bar, hiraeth-cocktail-bar-va-kitchen, deja-vu-cocktail-va-wine-bar, hybrid-nha-trang, wolpertinger-cocktail-vault]
+bars: [ne-cocktail-bar, workshop14, stir, drinking-va-healing, the-balcony-speakeasy-bar, gemination-eatery-va-bar, te-cocktail-bar, united-bar-danang, atelier-cocktail-bar, eyeconic-cocktail-club, deja-vu-cocktail-bar, no-21-eatery-va-bar, love-drunkery-cocktail-bar, circle-mixology-va-bar, hiraeth-cocktail-bar-va-kitchen, deja-vu-cocktail-va-wine-bar, hybrid-nha-trang, wolpertinger-cocktail-vault]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** **Cocktail bar** là quán lấy ly cocktail pha tại quầy làm trọng tâm, thường nhỏ, đông vừa và có bartender đứng pha trước mặt khách. Ở Việt Nam, loại quán này tập trung nhiều nhất ở phố cổ Hà Nội, Quận 1 Sài Gòn, trung tâm Đà Lạt và khu Hải Châu Đà Nẵng. Mức chi tham khảo từ khoảng 300k mỗi người, gọi 0838 000 222 để giữ chỗ, không cần cọc.
@@ -33,12 +33,6 @@ Vì vậy cocktail bar hợp với buổi hẹn hai người hoặc nhóm nhỏ,
 [Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ truyền thống gần chùa Kim Liên, ven Hồ Tây. Quán xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025. Nên đặt chỗ trước.
 
 - Giờ mở cửa: 16:00 – 00:30. Mức chi tham khảo: từ 350k/người
-
-### Bee'Znees
-
-[Bee'Znees](/bar/bee-znees/) là speakeasy có lối vào ngụy trang thành kệ sách, trần vẽ bản đồ thế giới. Nhạc jazz là chủ đạo, có nhạc sống tối thứ Tư.
-
-- Giờ mở cửa: 19:00 – 00:00. Mức chi tham khảo: từ 300k/người
 
 Xem thêm [bài gợi ý quán cocktail Hà Nội](/blog/cocktail-bar-ha-noi/) hoặc trang khu vực [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
 
@@ -182,12 +176,12 @@ Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](
 
 | Thành phố | Quán tiêu biểu | Khu tập trung | Mức chi tham khảo |
 |---|---|---|---|
-| Hà Nội | Nê, Workshop14, Bee'Znees | Hoàn Kiếm, Tây Hồ | Từ 300k/người |
+| Hà Nội | Nê, Workshop14 | Hoàn Kiếm, Tây Hồ | Từ 300k/người |
 | Sài Gòn | Stir, Drinking & Healing | Quận 1 | Từ 300k/người |
 | Đà Lạt | The Balcony, Gemination | Trung tâm | Từ 300k/người |
 | Đà Nẵng | Tê, United Bar | Hải Châu | Từ 300k/người |
 | Hải Phòng | Atelier, Eyeconic | Lê Chân, Hồng Bàng | Từ 300k/người |
-| Vũng Tàu | Déjà Vu, No 21 | Phường 1 | Từ 100k/người |
+| Vũng Tàu | Déjà Vu, No 21 | Phường 1 | Từ 300k/người |
 | Hạ Long | Love Drunkery, Circle | Hồng Gai | Từ 300k/người |
 | Cần Thơ | Hiraeth, Déjà Vu | Ninh Kiều | Từ 300k/người |
 | Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Từ 300k/người |

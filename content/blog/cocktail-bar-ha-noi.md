@@ -1,24 +1,24 @@
 ---
-title: "Cocktail bar Hà Nội: 9 quán cocktail ngon phố cổ, Tây Hồ"
-description: "Cocktail bar Hà Nội nào ngon? Nê, Workshop14, The Black Sheep, Gallery Bespoke, Haflington, Angelina… 9 quán phố cổ, Tây Hồ kèm địa chỉ, món nổi bật, mức chi."
+title: "Cocktail bar Hà Nội: 8 quán cocktail ngon phố cổ, Tây Hồ"
+description: "Cocktail bar Hà Nội nào ngon? Nê, Workshop14, The Black Sheep, Gallery Bespoke, Haflington, Angelina… 8 quán phố cổ, Tây Hồ kèm địa chỉ, món nổi bật, mức chi."
 keyword: "cocktail bar hà nội"
 date: 2026-11-21
-updated: 2026-12-15
+updated: 2026-12-24
 cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy cocktail bar ở phố cổ Hà Nội về đêm"
 tags: [Hà Nội, Cocktail bar, Phố cổ]
 city: hn
-bars: [ne-cocktail-bar, workshop14, the-black-sheep, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, bee-znees, the-alchemist-cocktail-bar, angelina-sofitel-legend-metropole, turtle-lake-brewing-company]
+bars: [ne-cocktail-bar, workshop14, the-black-sheep, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, the-alchemist-cocktail-bar, angelina-sofitel-legend-metropole, turtle-lake-brewing-company]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Cocktail bar Hà Nội tập trung ở phố cổ Hoàn Kiếm, thêm một điểm nhỏ yên tĩnh ở Tây Hồ. Muốn thử cocktail vị Việt thì đến Nê Cocktail Bar (có cocktail Phở); muốn quán có xếp hạng quốc tế thì có Workshop14, hạng 83 danh sách mở rộng Asia's 50 Best Bars 2025; muốn được pha theo khẩu vị riêng thì có Gallery Bespoke. Mức chi tham khảo khoảng 300.000đ–400.000đ mỗi người trở lên cho 2 ly, gọi 0838 000 222 để giữ chỗ, không cần cọc.
 
-**Cocktail bar Hà Nội** tập trung trong phố cổ Hoàn Kiếm, nhất là hai con phố **Tống Duy Tân** và **Phùng Hưng**, cùng vài quán nhỏ yên tĩnh ở **Tây Hồ**. Có quán đưa hương vị Việt vào ly như cocktail Phở, có quán lọt danh sách mở rộng Asia's 50 Best Bars, có quán pha riêng theo khẩu vị từng khách. Bài này gom 9 quán kèm địa chỉ, điểm nổi bật và mức chi tham khảo.
+**Cocktail bar Hà Nội** tập trung trong phố cổ Hoàn Kiếm, nhất là hai con phố **Tống Duy Tân** và **Phùng Hưng**, cùng vài quán nhỏ yên tĩnh ở **Tây Hồ**. Có quán đưa hương vị Việt vào ly như cocktail Phở, có quán lọt danh sách mở rộng Asia's 50 Best Bars, có quán pha riêng theo khẩu vị từng khách. Bài này gom 8 quán kèm địa chỉ, điểm nổi bật và mức chi tham khảo.
 
 ## Cocktail bar Hà Nội tập trung ở đâu?
 
 - **Tống Duy Tân, Hàng Bông:** Nê Cocktail Bar, The Black Sheep.
-- **Phùng Hưng:** Gallery Bespoke, Bee'Znees.
+- **Phùng Hưng:** Gallery Bespoke.
 - **Quanh hồ Hoàn Kiếm, Hàng Mã:** Polite & Co, The Haflington, Angelina (Metropole).
 - **Tây Hồ:** Workshop14 trong ngõ Từ Hoa, gần Hồ Tây.
 
@@ -80,13 +80,6 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 - Giờ mở cửa: 15:00 – 01:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-### Bee'Znees
-
-[Bee'Znees](/bar/bee-znees/) ở 163 Phùng Hưng, lối vào ngụy trang như kệ sách, nhạc jazz chủ đạo, nhạc sống tối thứ Tư. Cocktail xoay quanh gin, whisky, vodka, rum và tequila.
-
-- Giờ mở cửa: 19:00 – 00:00
-- Mức chi tham khảo: từ 300.000đ/người
-
 ### Angelina – Sofitel Legend Metropole
 
 [Angelina](/bar/angelina-sofitel-legend-metropole/) ở tầng trệt khách sạn Metropole, 15 Ngô Quyền. Ngoài cocktail còn có **hơn 200 loại whisky**, nhiều chai hiếm, và là Habanos Lounge cho người mê xì gà.
@@ -103,7 +96,6 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 | Gallery Bespoke | Pha theo yêu cầu | 95 Phùng Hưng | Từ 300k/người |
 | The Black Sheep | Nhà hát cocktail, DJ sau 22h | 28 Tống Duy Tân | Từ 350k/người |
 | The Haflington | Bộ xương khủng long | 94 Hàng Mã | Từ 300k/người |
-| Bee'Znees | Speakeasy, jazz | 163 Phùng Hưng | Từ 300k/người |
 | Angelina | Whisky, xì gà | 15 Ngô Quyền | Từ 400k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
@@ -116,7 +108,7 @@ Nhiều quán cocktail ở Hà Nội ít chỗ. Gọi 0838 000 222 hoặc để 
 ## Kinh nghiệm đi cocktail bar ở Hà Nội
 
 1. **Đặt chỗ trước,** nhất là Workshop14 và các quán dưới 20 chỗ.
-2. **Đi một tối nhiều quán:** Tống Duy Tân và Phùng Hưng có nhiều quán cách nhau vài phút đi bộ.
+2. **Đi một tối nhiều quán:** khu phố cổ quanh Tống Duy Tân, Phùng Hưng có nhiều quán cách nhau vài phút đi bộ.
 3. **Nói khẩu vị với bartender** (chua, ngọt, đắng, mạnh, nhẹ) để được pha ly hợp ý.
 4. **Thử món vị Việt** như cocktail Phở ở Nê, hoặc cocktail thảo mộc ở The Alchemist.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.

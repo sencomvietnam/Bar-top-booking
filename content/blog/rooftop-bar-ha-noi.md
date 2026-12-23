@@ -1,9 +1,9 @@
 ---
 title: "Rooftop bar Hà Nội: 5 sky bar ngắm phố cổ, Hồ Tây về đêm"
-description: "Rooftop bar Hà Nội nào view đẹp? 5 sky bar ở phố cổ, Hồ Tây, Liễu Giai kèm địa chỉ, không gian, mức chi tham khảo và cách đặt bàn không cần cọc."
+description: "Rooftop bar Hà Nội nào view đẹp? 5 sky bar ở phố cổ, Hồ Tây, Ba Đình kèm khu vực, không gian, mức chi tham khảo và cách đặt bàn không cần cọc."
 keyword: "rooftop bar hà nội"
 date: 2026-11-04
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Hà Nội nhìn ra phố cổ về đêm"
 tags: [Hà Nội, Rooftop]
@@ -11,7 +11,7 @@ city: hn
 bars: [lighthouse-sky-bar, moonlight-sky-bar, cloud-sky-bar, top-of-hanoi, the-summit-pan-pacific-hanoi]
 author: "Ban biên tập TopChill"
 ---
-**Rooftop bar Hà Nội** là lựa chọn quen thuộc khi bạn muốn vừa nhâm nhi một ly cocktail vừa ngắm thành phố lên đèn. Bài này tổng hợp 5 sky bar ở phố cổ, Ba Đình và ven Hồ Tây, kèm địa chỉ, không gian và mức chi tham khảo để bạn chọn nhanh trước khi đặt bàn.
+**Rooftop bar Hà Nội** là lựa chọn quen thuộc khi bạn muốn vừa nhâm nhi một ly cocktail vừa ngắm thành phố lên đèn. Bài này tổng hợp 5 sky bar ở phố cổ, Ba Đình và ven Hồ Tây, kèm khu vực, không gian và mức chi tham khảo để bạn chọn nhanh trước khi đặt bàn.
 
 Danh sách rooftop đầy đủ, kèm giá tham khảo, có ở trang [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
@@ -30,19 +30,19 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 ### Lighthouse Sky Bar
 
-[Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) nằm trên tầng 10 và 11 khách sạn La Siesta Premium, số 27 Hàng Bè. Quán được thiết kế như một con thuyền neo trên mái, với ngọn hải đăng đỏ trắng nhấp nháy về đêm. Từ sân thượng bạn nhìn ra hồ Hoàn Kiếm, mái nhà phố cổ và sông Hồng.
+[Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) nằm trên tầng 10 và 11 khách sạn La Siesta Premium, quận Hoàn Kiếm. Quán được thiết kế như một con thuyền neo trên mái, với ngọn hải đăng đỏ trắng nhấp nháy về đêm. Từ sân thượng bạn nhìn ra hồ Hoàn Kiếm, mái nhà phố cổ và sông Hồng.
 
 - Khu vực: Hoàn Kiếm, giữa phố cổ
 - Phù hợp: hẹn hò, nhóm nhỏ, khách du lịch
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Lighthouse Sky Bar trên phố Hàng Bè, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)
+![Lighthouse Sky Bar trên sân thượng ở phố cổ Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)
 
 ### Moonlight Sky Bar
 
-[Moonlight Sky Bar](/bar/moonlight-sky-bar/) ở tầng cao khách sạn La Siesta Classic, số 94 Mã Mây. Điểm nhận diện của quán là mô hình cầu Long Biên thu nhỏ bắc ngang phía trên quầy bar. Thực đơn có cocktail cổ điển lẫn signature, rượu vang và món ăn nhẹ.
+[Moonlight Sky Bar](/bar/moonlight-sky-bar/) ở tầng cao khách sạn La Siesta Classic, quận Hoàn Kiếm. Điểm nhận diện của quán là mô hình cầu Long Biên thu nhỏ bắc ngang phía trên quầy bar. Thực đơn có cocktail cổ điển lẫn signature, rượu vang và món ăn nhẹ.
 
-- Khu vực: Hoàn Kiếm, phố Mã Mây
+- Khu vực: Hoàn Kiếm, giữa phố cổ
 - Phù hợp: khách thích không gian lãng mạn, trang nhã
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -50,7 +50,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 [Cloud Sky Bar](/bar/cloud-sky-bar/) nằm trên tầng 9 khách sạn JM Marvel, Hoàn Kiếm. Từ sân thượng bạn nhìn bao quát mái nhà và đường chân trời phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp ngồi lâu trò chuyện.
 
-- Khu vực: Hoàn Kiếm, gần chợ Hàng Da
+- Khu vực: Hoàn Kiếm, trong phố cổ
 - Phù hợp: nhóm bạn, du khách ở quanh phố cổ
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -60,7 +60,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 ### Top of Hanoi
 
-[Top of Hanoi](/bar/top-of-hanoi/) là quầy bar ngoài trời trên tầng thượng khách sạn Lotte Hotel Hanoi, tòa Lotte Center, 54 Liễu Giai. Đây là một trong những điểm ngắm Hà Nội 360 độ trên cao, đặc biệt đẹp khi trời tối. Thực đơn gồm cocktail, rượu vang, bia và đồ ăn nhẹ.
+[Top of Hanoi](/bar/top-of-hanoi/) là quầy bar ngoài trời trên tầng thượng khách sạn Lotte Hotel Hanoi, tòa Lotte Center, Ba Đình. Đây là một trong những điểm ngắm Hà Nội 360 độ trên cao, đặc biệt đẹp khi trời tối. Thực đơn gồm cocktail, rượu vang, bia và đồ ăn nhẹ.
 
 - Khu vực: Ba Đình
 - Phù hợp: hẹn hò, tiếp khách, dịp đặc biệt
@@ -70,9 +70,9 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 ### The Summit (Pan Pacific Hanoi)
 
-[The Summit](/bar/the-summit-pan-pacific-hanoi/) là lounge trên tầng 20 khách sạn Pan Pacific Hanoi, số 1 Thanh Niên. Không gian rộng, nhìn ra Hồ Tây, hồ Trúc Bạch và sông Hồng. Quán phục vụ cocktail signature và đồ ăn nhẹ kiểu châu Á, hợp ngắm hoàng hôn trên Hồ Tây.
+[The Summit](/bar/the-summit-pan-pacific-hanoi/) là lounge trên tầng 20 khách sạn Pan Pacific Hanoi, Ba Đình. Không gian rộng, nhìn ra Hồ Tây, hồ Trúc Bạch và sông Hồng. Quán phục vụ cocktail signature và đồ ăn nhẹ kiểu châu Á, hợp ngắm hoàng hôn trên Hồ Tây.
 
-- Khu vực: Ba Đình, đường Thanh Niên
+- Khu vực: Ba Đình, giữa Hồ Tây và hồ Trúc Bạch
 - Phù hợp: ngắm hoàng hôn, gặp đối tác
 - Mức chi tham khảo: từ 450.000đ/người
 
@@ -80,11 +80,11 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 | Bar | Khu vực | View nổi bật | Mức chi tham khảo |
 |---|---|---|---|
-| Lighthouse Sky Bar | Hàng Bè | Hồ Hoàn Kiếm, sông Hồng | Từ 500k/người |
-| Moonlight Sky Bar | Mã Mây | Phố cổ về đêm | Từ 400k/người |
-| Cloud Sky Bar | Hàng Da | Mái phố cổ, hoàng hôn | Từ 400k/người |
-| Top of Hanoi | Liễu Giai | Toàn cảnh 360 độ | Từ 450k/người |
-| The Summit | Thanh Niên | Hồ Tây, hồ Trúc Bạch | Từ 450k/người |
+| Lighthouse Sky Bar | Hoàn Kiếm | Hồ Hoàn Kiếm, sông Hồng | Từ 500k/người |
+| Moonlight Sky Bar | Hoàn Kiếm | Phố cổ về đêm | Từ 400k/người |
+| Cloud Sky Bar | Hoàn Kiếm | Mái phố cổ, hoàng hôn | Từ 400k/người |
+| Top of Hanoi | Ba Đình | Toàn cảnh 360 độ | Từ 450k/người |
+| The Summit | Ba Đình | Hồ Tây, hồ Trúc Bạch | Từ 450k/người |
 
 Mức chi là giá tham khảo, có thể thay đổi theo thực đơn và thời điểm. Giờ mở cửa của từng quán có thể đổi theo mùa, gọi tổng đài để xác nhận trước khi đi.
 
@@ -107,7 +107,7 @@ Nếu muốn không khí sôi động hơn, xem thêm các club và bar có nh�
 
 ### Rooftop bar Hà Nội nào gần hồ Hoàn Kiếm?
 
-Lighthouse Sky Bar (27 Hàng Bè), Moonlight Sky Bar (94 Mã Mây) và Cloud Sky Bar (khách sạn JM Marvel) đều nằm trong phố cổ, đi bộ ra hồ Hoàn Kiếm chỉ vài phút.
+Lighthouse Sky Bar, Moonlight Sky Bar và Cloud Sky Bar (khách sạn JM Marvel) đều nằm trong phố cổ, đi bộ ra hồ Hoàn Kiếm chỉ vài phút.
 
 ### Đi rooftop bar Hà Nội hết bao nhiêu tiền?
 
