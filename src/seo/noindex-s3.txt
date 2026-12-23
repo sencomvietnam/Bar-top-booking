@@ -171,18 +171,15 @@ bar-sinh-nhat-da-nang/  # 10/10 quán trùng bar-vip-da-nang
 bar-nhom-dong-da-nang/  # 10/10 quán trùng bar-vip-da-nang
 bar-ninh-kieu/  # 15/15 quán trùng bar-can-tho
 # Ngày 5 (14/12/2026): trang loại hình/khu vực chỉ 2–3 quán, gộp về trang thành phố
-whisky-bar-sai-gon/  # 2 quán
 club-binh-duong/  # 2 quán
 rooftop-bar-hue/  # 2 quán
 lounge-binh-duong/  # 2 quán
-lounge-ha-long/  # 2 quán (17/12: DG Lounge đổi Club → Lounge, AMG chờ nguồn)
 beach-club-ha-long/  # 2 quán
 beach-club-nha-trang/  # 2 quán
 cocktail-bar-nha-trang/  # 2 quán
 jazz-bar-ha-noi/  # 2 quán; trang chính chủ đề: blog/jazz-bar/
 rooftop-bar-can-tho/  # 2 quán
 rooftop-bar-hai-phong/  # 2 quán
-bar-hong-gai/  # 3 quán, nằm trong bar-ha-long
 karaoke/ising-karaoke-tran-duy-hung/  # 14/12: 9life ghi đổi tên rồi dừng hoạt động, chờ xác minh
 karaoke/karaoke-nang-tien-ca/  # 14/12: 9life ghi đổi địa chỉ, chờ xác minh
 

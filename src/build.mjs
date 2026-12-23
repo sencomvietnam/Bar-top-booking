@@ -48,6 +48,9 @@ const BAR_SEO = (() => { const p = path.join(ROOT, 'src/seo/bar-title-meta.json'
    thay cụm khu vực tự sinh ở meta description và đoạn mở đầu khi danh sách khu bị lặp (vd "Hoàn Kiếm, Quận Hoàn Kiếm"). */
 const LAND_AREAS = (() => { const p = path.join(ROOT, 'src/seo/landing-areas.json'); if (!fs.existsSync(p)) return {};
   return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(([k]) => !k.startsWith('_'))); })();
+/* Nội dung viết tay cho trang loại hình hoặc khu vực (src/seo/hub-seo.json, khoá = đường dẫn trang): title, desc, intro, faq và danh sách quán. */
+const HUB_SEO = (() => { const p = path.join(ROOT, 'src/seo/hub-seo.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; })();
+const hubBars = o => { const q = HUB_SEO[o.path]?.quan; return q ? q.map(s => BARS.find(b => b.path === `bar/${s}/`) || (() => { throw new Error(`hub-seo.json: không có quán ${s}`); })()) : o.bars; };
 const href = p => BASE + p.replace(/^\//, '');              // đường dẫn trong site
 const UNS = (id, w) => /^(https?:|\/)/.test(id) ? id : `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w || 800}&q=70`;
 /* Trang ẩn (noindex) không nhận link từ trang đang hiện (23/12/2026). src/seo/link-trang-an.json: trang ẩn → trang đích đang index.
@@ -857,7 +860,7 @@ function cityFaq(c, bars) {
 
 /* ---------- 7b. Trang loại hình × thành phố (pub-ha-noi, rooftop-bar-sai-gon...) ---------- */
 function landingPage(L) {
-  const c = cityOf(L.city), t = L.type, T = TYPE[t], bars = L.bars, n = bars.length;
+  const c = cityOf(L.city), t = L.type, T = TYPE[t], bars = hubBars(L), n = bars.length, X = HUB_SEO[L.path] || {};
   const seed = c.n + t.length + n;
   const label = typeName(t);
   const H = hubImages(L.path, bars);
@@ -867,15 +870,15 @@ function landingPage(L) {
   const areas = [...new Set(bars.map(b => b.area))];
   const names = bars.slice(0, 3).map(b => b.name);
   const areaTxt = LAND_AREAS[L.path];
-  const title = clip(`${L.name}: ${n} quán nổi bật, địa chỉ, giá tham khảo`, 65);
-  const desc = clip(`${L.name}: ${n} quán ở ${areaTxt || areas.slice(0, 3).join(', ')}. Xem địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''} và đặt bàn không cần cọc qua TopChill.`, 158);
-  const intro = `${n} ${T.label} ở ${c.name} được TopChill tổng hợp, nằm ở ${areaTxt || areas.slice(0, 3).join(', ') + (areas.length > 3 ? ' và các khu khác' : '')}.${lo ? ` Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người.` : ''} Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn, không cần cọc.`;
+  const title = X.title || clip(`${L.name}: ${n} quán nổi bật, địa chỉ, giá tham khảo`, 65);
+  const desc = X.desc || clip(`${L.name}: ${n} quán ở ${areaTxt || areas.slice(0, 3).join(', ')}. Xem địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''} và đặt bàn không cần cọc qua TopChill.`, 158);
+  const intro = X.intro || `${n} ${T.label} ở ${c.name} được TopChill tổng hợp, nằm ở ${areaTxt || areas.slice(0, 3).join(', ') + (areas.length > 3 ? ' và các khu khác' : '')}.${lo ? ` Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người.` : ''} Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn, không cần cọc.`;
   const rowTable = `<div class="tbl"><table><thead><tr><th>Quán</th><th>Khu vực</th><th>Âm nhạc</th><th>Mức chi tham khảo</th></tr></thead><tbody>${bars.map(b => `<tr><td><a href="${href(b.path)}">${esc(b.name)}</a></td><td>${esc(b.area)}</td><td>${esc(b.music || '–')}</td><td>${b.priceKnown !== false && b.price[1] > 0 ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td></tr>`).join('')}</tbody></table></div>`;
   const byArea = areas.map(a => { const xs = bars.filter(b => b.area === a); return `<li><b>${esc(a)}:</b> ${xs.map(b => `<a href="${href(b.path)}">${esc(b.name)}</a>`).join(', ')}</li>`; }).join('');
   const others = Object.values(LAND).filter(x => x.city === L.city && x !== L);
   const sameType = Object.values(LAND).filter(x => x.type === t && x.city !== L.city);
   const tips = [...T.tips, COMMON_TIPS[seed % COMMON_TIPS.length], COMMON_TIPS[1], COMMON_TIPS[4]].filter((x, i, a) => a.indexOf(x) === i).slice(0, 5);
-  const faq = [
+  const faq = X.faq || [
     { q: `${L.name} nào đáng đi?`, a: `${names.join(', ')} là những quán đang nằm đầu danh sách ${L.name} trên TopChill. Bạn chọn theo khu vực và mức chi, rồi gọi ${CFG.hotline} để tổng đài giữ bàn.` },
     ...(lo ? [{ q: `Đi ${T.label} ở ${c.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người cho 2–3 đồ uống. Đây là giá tham khảo, giá thực tế tuỳ đồ uống và ngày đi.` }] : []),
     { q: `Có cần đặt bàn trước khi đi ${T.label} ở ${c.name} không?`, a: `Nên đặt trước vào tối thứ 6, thứ 7 và dịp lễ. Đặt qua TopChill không cần cọc: bạn gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số, tổng đài gọi lại xác nhận.` },
@@ -1045,14 +1048,14 @@ function areaRedirect(A) {
 `);
 }
 function areaPage(A) {
-  const c = cityOf(A.city), bars = A.bars, n = bars.length;
+  const c = cityOf(A.city), bars = hubBars(A), n = bars.length, X = HUB_SEO[A.path] || {};
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [`Bar ${A.name}`, A.path]];
   const priced = bars.filter(b => b.priceKnown !== false && b.price && b.price[1] > 0);
   const lo = priced.length ? Math.min(...priced.map(b => b.price[0])) : 0, hi = priced.length ? Math.max(...priced.map(b => b.price[1])) : 0;
   const types = [...new Set(bars.map(b => b.type))];
   const cityTag = A.name.includes(c.name) ? '' : `, ${c.name}`;
-  const title = clip(`Bar ${A.name}${cityTag}: ${n} quán, địa chỉ, giá tham khảo`, 65);
-  const desc = clip(`Bar ${A.name}${cityTag}: ${n} quán ${types.slice(0, 3).map(t => t.toLowerCase()).join(', ')}. Địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''}, đặt bàn không cần cọc qua TopChill.`, 158);
+  const title = X.title || clip(`Bar ${A.name}${cityTag}: ${n} quán, địa chỉ, giá tham khảo`, 65);
+  const desc = X.desc || clip(`Bar ${A.name}${cityTag}: ${n} quán ${types.slice(0, 3).map(t => t.toLowerCase()).join(', ')}. Địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''}, đặt bàn không cần cọc qua TopChill.`, 158);
   const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`bar ${A.name}, ${c.name}`);
   const early = bars.filter(b => /Rooftop|Cocktail bar|Lounge|Whisky bar|Jazz bar|Garden bar|Beach club/.test(b.type)).slice(0, 2);
   const late = bars.filter(b => /Club|Pub/.test(b.type)).slice(0, 2);
@@ -1064,7 +1067,7 @@ function areaPage(A) {
   const lands = Object.values(LAND).filter(x => x.city === A.city);
   const evs = EVENTS.filter(e => bars.includes(e.bar));
   const H = hubImages(A.path, bars);
-  const faq = [
+  const faq = X.faq || [
     { q: `Bar ${A.name} nào đáng đi?`, a: `${bars.slice(0, 3).map(b => b.name).join(', ')} là những quán đang ở đầu danh sách bar ${A.name} trên TopChill. Gọi ${CFG.hotline} để tổng đài tư vấn và giữ bàn.` },
     ...(lo ? [{ q: `Đi bar ở ${A.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người cho 2–3 đồ uống, tuỳ quán và đồ uống bạn chọn.` }] : []),
     { q: `Có cần đặt bàn trước khi đi bar ở ${A.name} không?`, a: `Nên đặt trước vào tối thứ 6, thứ 7 và dịp lễ. Đặt qua TopChill không cần cọc: gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số, tổng đài gọi lại xác nhận.` },
@@ -1075,7 +1078,7 @@ function areaPage(A) {
     <div class="phero-in">
       <span class="eyebrow">${n} quán · ${esc(c.name)} · cập nhật ${fmtDate(TODAY)}</span>
       <h1>Bar ${esc(A.name)}</h1>
-      <p class="lead">${esc(A.intro)} TopChill tổng hợp ${n} quán ở đây${lo ? `, mức chi tham khảo ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ mỗi người` : ''}.</p>
+      <p class="lead">${esc((X.intro || A.intro))} TopChill tổng hợp ${n} quán ở đây${lo ? `, mức chi tham khảo ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ mỗi người` : ''}.</p>
       <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></div>
     </div>
   </section>

@@ -85,7 +85,7 @@ Xem thêm [lounge Vũng Tàu](/lounge-vung-tau/), [cocktail bar Vũng Tàu](/coc
 
 Xem thêm [bar Vũng Tàu](/bar-vung-tau/). Sau Vũng Tàu, bạn có thể đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) hoặc [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/).
 
-Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/), [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/), [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 
 ## Đặt bàn đêm 31/12
 

@@ -47,8 +47,8 @@ Vài thói quen giúp bạn chọn đúng đêm:
 
 - **Đọc tên người chọn nhạc và thể loại họ chơi** trên trang hoặc poster của quán, rồi nghe thử vài đoạn trước. Nếu bạn muốn nghe chậm, đừng chọn đêm ghi "party".
 - **Kiểm tra ngày đăng và ngày diễn ra.** Poster tuần trước vẫn có thể nằm đầu trang quán. Chỉ tin lịch của đêm sắp tới, và nhớ rằng lịch có thể đổi.
-- **Phân biệt "tối thường" và "tối sự kiện".** Tối sự kiện thường đông hơn, nhạc có thể lớn hơn, chỗ ngồi ít hơn.
-- **Đến sớm hơn bình thường nếu muốn ngồi đúng chỗ.** Chỗ nghe tốt thường hết trước.
+- **Phân biệt "tối thường" và "tối sự kiện".** Tối sự kiện có thể đông và ồn hơn tối thường.
+- **Hỏi giữ chỗ nếu muốn ngồi đúng ý.** Hỏi quán có nhận giữ chỗ không và nên tới lúc mấy giờ.
 - **Hỏi thẳng nếu lịch không rõ.** Một tin nhắn ngắn tới quán thường nhanh hơn ngồi đoán qua ảnh.
 
 ![The Tramp Cocktail & Wine Bar, Hà Nội: quầy cong, kệ rượu sáng đèn, tường gạch đỏ](/img/bars/hn/361-the-tramp-cocktail-va-wine-bar/the-tramp-cocktail-va-wine-bar-cocktail-bar-ha-noi-khong-gian-09-topchill.webp)
@@ -99,4 +99,4 @@ Không. Có đêm người ta ngồi nghe lặng lẽ, có đêm quán đông v�
 
 ### Đi listening bar một mình có ổn không?
 
-Nhiều người đi một mình hoặc đi đôi để nghe nhạc, nên không có gì lạ. Chọn chỗ ngồi sát quầy thường thoải mái hơn bàn nhóm lớn.
+Được, vì việc chính là ngồi nghe. Khi hỏi chỗ, nói rõ bạn đi một mình để quán gợi ý ghế phù hợp.

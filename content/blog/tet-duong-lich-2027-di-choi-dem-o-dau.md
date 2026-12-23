@@ -79,6 +79,8 @@ Nếu bạn thích kiểu cocktail lúc chiều tà, [FINNO Messymood](/bar/finn
 - **Đêm 2/1 (thứ Bảy):** đêm đáng đầu tư nhất, vì quán thường có DJ hoặc nhạc sống cuối tuần. Giữ bàn trước.
 - **Đêm 3/1 (Chủ nhật):** đi làm lại thứ Hai, nên chỉ nên ngồi một chỗ rồi về. Nhớ tính giờ di chuyển về nhà.
 
+Muốn đón giao thừa ngay tại điểm đến rồi ở lại chơi, xem lịch đêm 31/12 ở [Vũng Tàu](/blog/countdown-vung-tau/), [Nha Trang](/blog/countdown-nha-trang/), [Phú Quốc](/blog/countdown-phu-quoc/), [Đà Lạt](/blog/countdown-da-lat/), [Đà Nẵng](/blog/countdown-da-nang/) và [Hạ Long](/blog/countdown-ha-long/).
+
 Với những ai chỉ có đêm 1/1 để đi chơi, đọc thêm bài [đặt bàn bar không cọc](/blog/dat-ban-bar-khong-coc/) để biết cách gửi yêu cầu giữ bàn.
 
 :::cta

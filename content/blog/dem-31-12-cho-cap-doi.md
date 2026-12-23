@@ -74,7 +74,7 @@ Theo trang sự kiện của quán, đêm 31/12 [Skylight](/bar/skylight-nha-tra
 
 Nguồn: [Skylight Nha Trang, Countdown 2027](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/), xem ngày 23/12/2026.
 
-Lịch từng thành phố: [countdown Hà Nội](/blog/countdown-ha-noi/), [Sài Gòn](/blog/countdown-sai-gon/), [Nha Trang](/blog/countdown-nha-trang/).
+Lịch từng thành phố: [countdown Hà Nội](/blog/countdown-ha-noi/), [Sài Gòn](/blog/countdown-sai-gon/), [Nha Trang](/blog/countdown-nha-trang/), [Phú Quốc](/blog/countdown-phu-quoc/), [Đà Lạt](/blog/countdown-da-lat/).
 
 ## Kiểu 3: cocktail yên tĩnh, tránh đám đông
 

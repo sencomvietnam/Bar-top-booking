@@ -88,7 +88,7 @@ Phố đi bộ Nguyễn Huệ có chương trình đếm ngược từ 28 đến
 
 Xem thêm [bar Sài Gòn](/bar-sai-gon/), [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/) và bài [đặt bàn bar không cọc](/blog/dat-ban-bar-khong-coc/).
 
-Chuẩn bị cho đêm 31/12: [vé và bàn đêm 31/12 giá bao nhiêu](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Chuẩn bị cho đêm 31/12: [vé và bàn đêm 31/12 giá bao nhiêu](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/), [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/).
 
 :::cta
 Muốn hỏi quán về hướng nhìn giúp bạn?

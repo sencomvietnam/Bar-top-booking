@@ -85,7 +85,7 @@ Cách đặt:
 
 Không lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm. Muốn xem điểm biển khác, xem [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/) hoặc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/). Cần hiểu quy tắc giữ bàn, đọc [đặt bàn bar không cọc](/blog/dat-ban-bar-khong-coc/).
 
-Chuẩn bị cho đêm 31/12: [vé và bàn đêm 31/12 giá bao nhiêu](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+Chuẩn bị cho đêm 31/12: [vé và bàn đêm 31/12 giá bao nhiêu](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/), [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/), [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 
 :::cta
 Cần giữ bàn đêm 31/12 ở Hạ Long?

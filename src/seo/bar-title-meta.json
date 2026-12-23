@@ -186,7 +186,8 @@
     "title": "United Bar Danang, Đà Nẵng: giá, địa chỉ, giờ mở cửa, đặt bàn"
   },
   "weeknd-hanoi": {
-    "title": "Weeknd Hanoi: giá, menu, đặt bàn giảm 5%"
+    "title": "Weeknd Hanoi: giá, menu, đặt bàn giảm 5%",
+    "desc": "Weeknd Hanoi, club hip-hop, R&B, trap ở phường Cửa Nam, Hà Nội, dành cho khách từ 18 tuổi. Hỏi địa điểm mới, giờ mở cửa và đặt bàn qua TopChill giảm 5%."
   },
   "weeknd-sgn": {
     "title": "Weeknd SGN, Sài Gòn: giá, menu, đặt bàn giảm 5%"
@@ -344,5 +345,25 @@
   "wolpertinger-cocktail-vault": {
     "title": "Wolpertinger Cocktail Vault Nha Trang: bar ẩn, siro tự nấu",
     "desc": "Wolpertinger Cocktail Vault, bar ẩn ở trung tâm Nha Trang mở 2023: siro tự nấu, chỉnh ly theo khẩu vị. Gọi tổng đài TopChill 0838 000 222 đặt bàn."
+  },
+  "sky21-bar-va-lounge": {
+    "title": "Sky21 Bar & Lounge Hạ Long: bar tầng 21 ngắm vịnh",
+    "desc": "Sky21 Bar & Lounge ở tầng 21 khách sạn FLC Grand Hạ Long, khu Hồng Gai: view vịnh, cocktail, chỗ ngồi ngoài trời. Đặt bàn không cần cọc qua TopChill."
+  },
+  "2-lam-son": {
+    "title": "2 Lam Son Quận 1: quầy bar sảnh Park Hyatt Sài Gòn",
+    "desc": "2 Lam Son, quầy bar ở sảnh Park Hyatt Sài Gòn, Quận 1: cocktail hương vị Việt, DJ hoặc nhạc sống vài tối trong tuần, mở từ 17h, ăn mặc smart casual."
+  },
+  "stir": {
+    "title": "STIR Quận 1: cocktail Việt trong căn gác kiểu Indochine",
+    "desc": "STIR Modern Classic Cocktail ở phường Bến Thành, Quận 1: quầy bar kín đáo, cocktail từ thức uống đường phố Việt, hợp cặp đôi và nhóm nhỏ."
+  },
+  "madam-kew": {
+    "title": "Madam Kew Sài Gòn: bar kín đáo trên lầu Quince, Quận 1",
+    "desc": "Madam Kew là cocktail bar ở phường Nguyễn Thái Bình, Quận 1, phong cách Sài Gòn pha nét Thượng Hải xưa, nằm trên lầu nhà hàng Quince. Đặt bàn qua TopChill."
+  },
+  "zenith-bar": {
+    "title": "Zenith Bar Huế: rooftop tầng 34 ngắm hoàng hôn",
+    "desc": "Zenith Bar trên tầng 34 khách sạn Meliá Vinpearl Hue: view thành phố, cocktail và không gian rooftop, hợp cặp đôi và nhóm nhỏ. Đặt bàn qua TopChill."
   }
 }
