@@ -36,7 +36,7 @@ Khi quán đã nhận chai ngoài, hãy hỏi cách tính. Các cách thường 
 
 - **Theo chai:** cách phổ biến nhất. Cần hỏi chai tiêu chuẩn là dung tích nào, và chai lớn có bị tính hai lần không.
 - **Theo loại đồ uống:** rượu vang, rượu mạnh, bia có thể tính khác nhau, hoặc quán chỉ nhận một loại.
-- **Theo bàn hoặc theo đầu người:** thấy ở một số nơi khi nhóm đông cùng dùng ly và đá.
+- **Đơn vị tính phí:** hỏi quán phí tính theo chai, theo bàn hay theo người, và ly, đá có được tính trong khoản đó không.
 - **Miễn hoặc giảm khi gọi kèm:** có nơi bỏ phí nếu khách mua thêm một chai từ menu của họ. Quán bạn đến có làm vậy không thì phải hỏi.
 
 Để thấy vì sao nên hỏi tổng chứ không chỉ hỏi "phí bao nhiêu", đây là một **ví dụ giả định**, chỉ để minh họa cách đọc con số, không phải mức phí tham khảo của quán nào:

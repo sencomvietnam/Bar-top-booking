@@ -10,9 +10,9 @@ tags: [Rượu vang, Đồ uống, Chi phí]
 bars: [two-schmucks-hanoi, pavo-cuisine-va-mixology]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Hai người, mỗi người một ly thì gọi theo ly thường gọn hơn. Từ bốn người, hoặc ai cũng định uống hai ly, hãy tính thử cả chai. Cách chắc nhất là lấy giá chai chia cho giá ly cùng nhãn, rồi so với số ly cả bàn thật sự định uống.
+> **Trả lời nhanh:** Hai người, mỗi người một ly thì gọi theo ly thường gọn hơn. Từ bốn người, hoặc ai cũng định uống hai ly, hãy tính thử cả chai. Cách chắc nhất là so tổng tiền số ly bàn định uống với tổng tiền số chai nguyên đủ rót chừng đó ly, cùng một nhãn.
 
-Chọn **vang theo ly hay chai** không cần rành rượu, chỉ cần một phép chia và một câu hỏi cho phục vụ. Nội dung dành cho người từ 18 tuổi trở lên.
+Chọn **vang theo ly hay chai** không cần rành rượu, chỉ cần một phép tính ngắn và một câu hỏi cho phục vụ. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Tìm nhãn vang và hai cột giá trên wine list
 
@@ -30,14 +30,14 @@ Vì thế hãy hỏi thẳng phục vụ: "Một ly bên mình rót bao nhiêu m
 
 ## So giá ly và chai cùng một nhãn
 
-Phép tính chỉ có hai bước. Một, lấy giá chai chia cho giá một ly của đúng nhãn đó. Kết quả cho biết "chai bằng bao nhiêu ly". Hai, so kết quả với số ly cả bàn định uống. Nếu số ly định uống lớn hơn kết quả, cả chai có lợi; nếu nhỏ hơn, gọi ly có lợi.
+Phép tính có hai bước. Một, tính tiền gọi ly: số ly cả bàn định uống nhân với giá một ly. Hai, tính tiền gọi chai: lấy số ly đó chia cho số ly một chai rót được, làm tròn lên thành số chai nguyên, rồi nhân với giá chai. Tổng nào thấp hơn thì cách đó rẻ hơn cho đúng lượng bàn bạn cần.
 
 **Ví dụ giả định, không phải giá của quán nào:** cùng một nhãn, ly 150 ml giá 180.000 đồng, chai 750 ml giá 750.000 đồng.
 
-- Chai chia ly: 750.000 / 180.000 xấp xỉ 4,2. Tức là giá một chai bằng hơn 4 ly một chút.
+- Một chai rót được khoảng 5 ly. Năm ly gọi lẻ là 900.000 đồng, cao hơn giá một chai.
 - Hai người, mỗi người một ly: 2 ly là 360.000 đồng, rẻ hơn hẳn chai 750.000 đồng.
 - Bốn người, mỗi người một ly: 4 ly là 720.000 đồng, gần bằng giá chai, còn chai rót được khoảng 5 ly. Ở mức này hai cách ngang nhau, chọn theo nhu cầu.
-- Bốn người, mỗi người hai ly: 8 ly là 1.440.000 đồng, trong khi hai chai là 1.500.000 đồng và ra tới 10 ly. Chênh lệch nhỏ, và bạn đang mua nhiều hơn mức bàn định uống.
+- Bốn người, mỗi người hai ly: 8 ly là 1.440.000 đồng, trong khi hai chai là 1.500.000 đồng và ra tới 10 ly. Với đúng 8 ly thì gọi ly rẻ hơn, còn hai chai là mua nhiều hơn mức bàn định uống.
 
 Ví dụ thứ tư chỉ để cho thấy phép tính, không phải lý do gọi thêm. Rẻ hơn trên mỗi ly mà tổng bill lại cao hơn thì không có gì để mừng. Hãy tính theo số ly bàn thật sự muốn uống rồi dừng ở đó.
 
@@ -52,7 +52,7 @@ Bảng dưới là gợi ý lúc đứng trước menu, dựa trên [hướng d�
 | Tình huống của bàn | Thường hợp | Cần kiểm lại |
 |---|---|---|
 | Hai người, mỗi người một ly | Gọi theo ly | Dung tích một ly |
-| Ba người cùng thích một loại | Tính phép chia ở trên | Chai chia ly bằng mấy |
+| Ba người cùng thích một loại | Tính thử cả hai cách ở trên | Một chai rót được mấy ly |
 | Từ bốn người, hoặc ai cũng uống hai ly | Tính thử cả chai trước | Số ly thật sự cần |
 | Mỗi người một gu khác nhau | Mỗi người một ly | Nhãn nào có bán ly |
 | Ba người đỏ, một người trắng | Một chai đỏ và một ly trắng | Chai đỏ có hợp cả ba người |
@@ -95,7 +95,7 @@ Với mức rót phổ biến khoảng 150 ml, chừng 5 ly. Quán rót ít hơn
 
 ### Đi hai người thì nên gọi ly hay chai?
 
-Nếu mỗi người một ly thì gọi theo ly thường gọn hơn. Nếu cả hai đều định uống hai ly cùng một loại thì tính lại bằng phép chia giá chai cho giá ly, vì lúc đó chai có thể lợi hơn.
+Nếu mỗi người một ly thì gọi theo ly thường gọn hơn. Nếu cả hai đều định uống hai ly cùng một loại thì so tiền 4 ly với tiền một chai cùng nhãn, vì lúc đó hai cách có thể gần ngang nhau.
 
 ### Vì sao nhãn trong menu có ly nhưng nhãn khác chỉ có chai?
 

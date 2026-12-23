@@ -27,11 +27,11 @@ Ba thứ cần có trong tay trước khi nhắn cho quán:
 
 Vài mốc hay gặp, đổi sẵn sang giờ Việt Nam (lịch thật có thể khác, luôn xem lại lịch của đúng trận):
 
-| Giờ gốc | Mùa đông (khoảng tháng 11 đến tháng 3) | Mùa hè |
+| Giờ gốc | Khi nơi tổ chức dùng giờ tiêu chuẩn (kiểm tra theo ngày của trận) | Khi nơi tổ chức dùng giờ mùa hè |
 |---|---|---|
 | Ngoại hạng Anh, 15:00 thứ Bảy (giờ Anh) | 22:00 thứ Bảy | 21:00 thứ Bảy |
 | Champions League, 20:00 giữa tuần (giờ Anh) | 03:00 sáng hôm sau | 02:00 sáng hôm sau |
-| NFL, 13:00 Chủ nhật (giờ miền Đông Mỹ) | 01:00 sáng thứ Hai | 00:00 đêm Chủ nhật |
+| NFL, 13:00 Chủ nhật (giờ miền Đông Mỹ) | 01:00 sáng thứ Hai | 00:00 rạng sáng thứ Hai |
 
 Trận 3 giờ sáng thì câu hỏi đầu tiên không phải là màn hình, mà là quán có mở tới giờ đó không.
 

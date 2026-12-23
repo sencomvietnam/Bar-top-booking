@@ -41,7 +41,7 @@ Hai con số này quyết định gần hết việc còn lại, nên chốt s�
 
 ## Kiểm nội dung buổi học và những gì đã gồm
 
-Có nơi công bố khá rõ. Trang [lớp học pha chế cocktail của Sofitel Saigon Plaza](https://sofitel-saigon-plaza.com/vi/offers/lop-hoc-pha-che-cocktail/) (xem 23/12/2026) cho biết lớp diễn ra tại Boudoir Lounge, có phần xem trình diễn pha chế, tự thực hành sau quầy, thưởng thức và nghe chia sẻ bí quyết, rồi nâng ly chúc mừng. Giá trang này ghi là 800.000đ/khách, nhóm từ 6 khách là 700.000đ/khách. Trang không ghi lịch cụ thể, nên ngày và giá vẫn cần hỏi lại khách sạn.
+Có nơi công bố khá rõ. Trang [lớp học pha chế cocktail của Sofitel Saigon Plaza](https://sofitel-saigon-plaza.com/vi/offers/lop-hoc-pha-che-cocktail/) (xem 23/12/2026) cho biết lớp diễn ra tại Boudoir Lounge, có phần xem trình diễn pha chế, tự thực hành sau quầy, thưởng thức và nghe chia sẻ bí quyết, rồi nâng ly chúc mừng. Trang ghi giá 800.000đ net/khách; nhóm từ 6 khách trở lên là 700.000đ net/khách. Trang không ghi lịch cụ thể, nên ngày và giá vẫn cần hỏi lại khách sạn.
 
 Đó chỉ là một ví dụ để bạn biết một buổi có thể gồm những gì. Với nơi khác, hãy hỏi cụ thể:
 

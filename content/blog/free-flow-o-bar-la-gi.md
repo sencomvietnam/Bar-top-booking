@@ -18,7 +18,7 @@ author: "Ban biên tập TopChill"
 
 Chữ "free" làm nhiều người hiểu nhầm. Free flow không có nghĩa là miễn phí, mà là trả một lần rồi không bị đếm ly trong thời gian của gói. [Hoteljob](https://www.hoteljob.vn/tin-tuc/free-flow-la-gi-tat-tan-tat-ve-free-flow-trong-kinh-doanh-f-b-khach-san), trang việc làm ngành khách sạn, định nghĩa gọn: đồ uống không giới hạn trong một khoảng thời gian cố định, với mức giá trọn gói. Bài đó lấy ví dụ kiểu "299.000 đồng một người cho 2 giờ", và nhắc rằng cái khách hay hiểu sai nhất là tưởng free flow gồm mọi đồ uống, trong khi nó chỉ gồm đồ uống nằm trong chương trình.
 
-Còn vé vào cửa là quyền bước qua cửa, và đôi khi kèm vài thứ khác. Cách dễ thấy sự khác biệt là một sự kiện rooftop ban ngày ở Sài Gòn do [một khách sạn đăng thông tin](https://kinhotel.com/vi/discover/piu-piu-pool-party-saigon-hottest-rooftop-foam-pool-party) (xem 23/12/2026). Vé vào cửa ghi là gồm quyền vào toàn bộ khu bọt tuyết. Gói free flow 3 giờ, từ 12:00 đến 15:00, giá 499.000 đồng++ một khách, mua trực tiếp tại sự kiện, và trang ghi rõ gói này, cùng súng nước, không nằm trong vé. Nghĩa là có người trả vé, vào cửa, rồi mới đứng trước quầy hỏi giá gói. Nếu bạn lên kế hoạch ngân sách mà chỉ nhìn giá vé, bạn sẽ thiếu hẳn một khoản.
+Còn vé vào cửa là quyền bước qua cửa, và đôi khi kèm vài thứ khác. Ví dụ, thông báo [Piu Piu Pool Party ngày 27/12/2026 của KiN Hotel](https://kinhotel.com/vi/discover/piu-piu-pool-party-saigon-hottest-rooftop-foam-pool-party) (xem 23/12/2026) tách vé vào cửa khỏi gói free flow. Vé vào cửa ghi là gồm quyền vào toàn bộ khu bọt tuyết. Gói free flow 3 giờ, từ 12:00 đến 15:00, giá 499.000 đồng++ một khách, mua trực tiếp tại sự kiện, và trang ghi rõ gói này, cùng súng nước, không nằm trong vé. Nghĩa là có người trả vé, vào cửa, rồi mới đứng trước quầy hỏi giá gói. Nếu bạn lên kế hoạch ngân sách mà chỉ nhìn giá vé, bạn sẽ thiếu hẳn một khoản.
 
 Free flow cũng không giống refill. Refill thường là châm lại một loại đồ uống như nước lọc hay trà đá. Free flow có nhiều loại đồ uống trong cùng một gói.
 
@@ -40,7 +40,7 @@ Còn những câu nên hỏi trước khi trả tiền: món ngoài danh sách t
 
 ## Tách phụ phí khỏi phần đã gồm
 
-Dấu "++" sau giá, như trong ví dụ 499.000 đồng++, thường hiểu là giá chưa gồm phí phục vụ và thuế. Giá "nett" thì thường là giá đã gồm. Nếu quán ghi "++", hãy hỏi tổng tiền cuối cùng cho một người. Cách cộng từng bước có ví dụ thật trong bài [đi bar đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/).
+Dấu "++" sau giá, như trong ví dụ 499.000 đồng++, được một số nơi dùng để báo còn cộng thêm khoản khác. Giá "nett" thì thường là giá đã gồm. Nếu quán ghi "++", hãy hỏi tổng tiền cuối cùng cho một người. Cách cộng từng bước có ví dụ thật trong bài [đi bar đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/).
 
 Thêm vào đó có vé vào cửa (nếu bán riêng), món gọi ngoài gói, và lúc gói kết thúc thì chuyển sang tính theo menu. Ở bảng dưới, mỗi dòng là một chỗ tiền có thể nằm.
 
@@ -54,7 +54,7 @@ Thêm vào đó có vé vào cửa (nếu bán riêng), món gọi ngoài gói, 
 | Gói gồm đúng những đồ uống nào? | Gói thường chỉ là một phần thực đơn |
 | Gói chạy mấy tiếng, tính từ giờ nào? | Có nơi tính từ giờ khai tiệc, không phải giờ bạn đến |
 | Gọi ngoài gói hoặc sau giờ gói thì tính sao? | Hết khung giờ thì thường quay về giá menu |
-| Giá có "++" hay "nett", tổng cuối là bao nhiêu? | Phí phục vụ và thuế có thể làm tổng khác giá niêm yết |
+| Giá có "++" hay "nett", tổng cuối là bao nhiêu? | Đối chiếu tổng thanh toán với giá công khai; nếu gặp ký hiệu "++", nhờ quán giải thích từng khoản và tổng phải trả |
 | Gói tính theo người hay theo bàn, có bắt cả nhóm cùng mua không? | Tránh chốt xong mới phát hiện điều kiện nhóm |
 
 Nếu định đặt bàn cho cả nhóm, bạn có thể xem quán theo thành phố ở [bar Sài Gòn](/bar-sai-gon/) và [bar Hà Nội](/bar-ha-noi/), rồi gọi hỏi riêng từng quán về gói đang bán. Gói do quán hoặc khách sạn bán thì điều kiện theo quán. Định đi tiệc đếm ngược thì xem [countdown Sài Gòn](/blog/countdown-sai-gon/), còn bữa tiệc nhỏ của nhóm thì xem [thuê riêng bar hay đặt bàn VIP](/blog/thue-rieng-bar-hay-dat-ban-vip/). Dù chọn gói gì, uống xong đừng tự lái xe, gọi xe hoặc nhờ người không uống chở về.

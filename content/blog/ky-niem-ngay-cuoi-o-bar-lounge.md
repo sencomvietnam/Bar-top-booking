@@ -16,7 +16,7 @@ author: "Ban biên tập TopChill"
 
 ## Kỷ niệm ngày cưới khác Valentine và 31/12 ở đâu?
 
-Khác lớn nhất là ngày. Valentine và đêm 31/12 thì cả thành phố cùng ra đường, quán có chương trình và giá riêng. Ngày cưới của hai người lại thường rơi vào một tối bình thường trong tuần, nên bạn có quyền chọn: đi đúng ngày cho trọn ý, hay dời sang cuối tuần để không phải dậy sớm hôm sau.
+Khác lớn nhất là ngày. Valentine và đêm 31/12 có thể đông hơn, và một số quán áp dụng chương trình hoặc giá riêng. Hãy hỏi điều kiện của đúng ngày bạn định đến. Ngày cưới của hai người lại thường rơi vào một tối bình thường trong tuần, nên bạn có quyền chọn: đi đúng ngày cho trọn ý, hay dời sang cuối tuần để không phải dậy sớm hôm sau.
 
 - **Đúng ngày, giữa tuần:** nhiều quán vắng hơn, dễ xin chỗ yên. Đổi lại, một số nơi không có nhạc sống hay chương trình vào tối đó, nên hỏi trước.
 - **Dời sang cuối tuần:** không khí vui hơn, ở lại muộn thoải mái, nhưng phải đặt sớm và chấp nhận ồn hơn.

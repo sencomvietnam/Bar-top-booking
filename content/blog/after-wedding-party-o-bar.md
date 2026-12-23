@@ -37,7 +37,7 @@ Bạn tự thay mốc giờ theo tiệc của mình. Điều đáng làm là bá
 
 ## Ai đi tiếp: chốt số người và độ tuổi trước
 
-Số người quyết định gần hết lựa chọn chỗ ngồi. Nhóm nhỏ thường vừa một bàn sofa. Nhóm khoảng mười hai người trở lên cần ghép bàn hoặc một khu riêng, và việc này phải trao đổi trước với quán, đừng đợi đến nơi mới hỏi.
+Số người quyết định gần hết lựa chọn chỗ ngồi. Nhóm nhỏ thường vừa một bàn sofa. Với nhóm đông, hãy báo số người và hỏi quán có thể xếp cả nhóm ngồi cùng nhau không; việc ghép bàn hay dùng khu riêng phụ thuộc sức chứa thực tế.
 
 Ba điều nên hỏi bạn bè trước khi nhắn quán:
 

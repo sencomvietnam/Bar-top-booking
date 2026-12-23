@@ -17,7 +17,7 @@ author: "Ban biên tập TopChill"
 
 ## Listening bar là trải nghiệm gì?
 
-Cái tên và cách làm đều mượn từ Nhật Bản. Ở đó có những quán cà phê chuyên bật nhạc jazz thu sẵn, gọi là jazz kissa. Theo [bài về jazz kissa trên Wikipedia](https://en.wikipedia.org/wiki/Jazz_kissa), quán đầu tiên chỉ chơi jazz nhiều khả năng mở năm 1929. Nhạc ở đó không phải để làm nền: khách đến là để nghe. Về sau nhiều quán nới quy tắc, bật nhỏ tiếng hơn, cho phép trò chuyện và bắt đầu bán rượu. Các listening bar mở ngoài Nhật những năm gần đây chịu ảnh hưởng từ lối làm này.
+Mô hình listening bar chịu ảnh hưởng từ văn hóa [jazz kissa](https://en.wikipedia.org/wiki/Jazz_kissa) của Nhật Bản. Ở đó có những quán cà phê chuyên bật nhạc jazz thu sẵn, gọi là jazz kissa. Theo [bài về jazz kissa trên Wikipedia](https://en.wikipedia.org/wiki/Jazz_kissa), quán đầu tiên chỉ chơi jazz nhiều khả năng mở năm 1929. Nhạc ở đó không phải để làm nền: khách đến là để nghe. Về sau nhiều quán nới quy tắc, bật nhỏ tiếng hơn, cho phép trò chuyện và bắt đầu bán rượu. Các listening bar mở ngoài Nhật những năm gần đây chịu ảnh hưởng từ lối làm này.
 
 Tinh thần chung của kiểu quán này là: có người chọn nhạc, âm thanh được đặt lên hàng đầu, không gian thường được làm để dễ tập trung vào nhạc. Nhưng đừng hình dung đó luôn là một căn phòng im phăng phắc. Có đêm khách gật gù lắng nghe từng bản, có đêm quán đông, nhạc được mở lớn hơn và mọi người nói chuyện rộn ràng. Một quán gọi mình là listening bar chưa nói được gì về độ yên tĩnh của đúng tối bạn đến.
 
@@ -57,7 +57,7 @@ Vài thói quen giúp bạn chọn đúng đêm:
 
 Hai điều này quyết định buổi tối của bạn nhiều hơn thể loại nhạc.
 
-**Chỗ ngồi.** Ghế sát quầy thường nghe rõ và hợp người đi một hai người. Bàn nhóm xa loa dễ nói chuyện hơn nhưng nghe kém "đã" hơn. Nếu đi bốn người trở lên, hãy nói rõ để quán gợi ý khu phù hợp.
+**Chỗ ngồi.** Hãy hỏi quán vị trí nào nghe cân bằng và phù hợp số người trong nhóm. Nếu cần trò chuyện, hỏi thêm khu có âm lượng dễ chịu. Nếu đi bốn người trở lên, hãy nói rõ để quán gợi ý khu phù hợp.
 
 **Âm lượng.** Đây là câu mà nhiều người ngại hỏi nhưng nên hỏi: tối đó quán có bật lớn không, ngồi ở đâu thì vẫn nói chuyện được? Hỏi sớm sẽ tránh cảnh phải hét vào tai nhau suốt buổi, hoặc ngược lại, lỡ nói chuyện trong lúc cả quán đang im lặng nghe.
 

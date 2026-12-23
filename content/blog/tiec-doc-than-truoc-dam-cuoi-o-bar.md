@@ -33,7 +33,7 @@ Một buổi tiệc độc thân tốt là buổi mà người sắp cưới sá
 
 ## Chọn ngày và không gian cho cả nhóm
 
-**Ngày giờ.** Thường buổi này được tổ chức trước ngày cưới khoảng một đến hai tuần, để người sắp cưới kịp nghỉ ngơi. Gần đám cưới thì lịch của chú rể, cô dâu và cả gia đình dày lên, nên đừng dồn sát ngày. Hãy gửi vài phương án ngày vào nhóm chat và chọn ngày nhiều người đi được nhất, ưu tiên người sắp cưới và người ở xa về. Cuối tuần dễ đông hơn, nên đặt sớm hơn thường lệ.
+**Ngày giờ.** Bạn có thể cân nhắc tổ chức trước ngày cưới một đến hai tuần để có thời gian nghỉ ngơi, rồi điều chỉnh theo lịch của người sắp cưới và khách quan trọng. Gần đám cưới thì lịch của chú rể, cô dâu và cả gia đình dày lên, nên đừng dồn sát ngày. Hãy gửi vài phương án ngày vào nhóm chat và chọn ngày nhiều người đi được nhất, ưu tiên người sắp cưới và người ở xa về. Cuối tuần dễ đông hơn, nên đặt sớm hơn thường lệ.
 
 **Không gian.** Với một nhóm bạn thân muốn ngồi cạnh nhau, lounge thường dễ hợp hơn nơi quá ồn: có chỗ ngồi, có thể nói chuyện mà không phải hét. Nhưng đây là nhận xét chung, mỗi quán mỗi khác, và nhạc từng khung giờ cũng khác. Vài tiêu chí để so sánh:
 
@@ -93,7 +93,7 @@ Gọi 0838 000 222 hoặc để lại số, nói ngày, số người và kiểu
 
 ### Tiệc độc thân trước đám cưới là gì?
 
-Là buổi gặp riêng của người sắp cưới với nhóm bạn thân, thường trước hôn lễ một đến hai tuần. Mục đích là ngồi cùng nhau, ôn chuyện và chúc mừng, không phải một buổi hẹn hò hay mai mối.
+Là buổi gặp của người sắp cưới với nhóm bạn thân trước hôn lễ; thời điểm do cả nhóm thống nhất. Mục đích là ngồi cùng nhau, ôn chuyện và chúc mừng, không phải một buổi hẹn hò hay mai mối.
 
 ### Tiệc độc thân có nhất định phải ở bar không?
 

@@ -21,10 +21,10 @@ Khi cầm bill, đừng nhìn ngay con số cuối. Đọc lần lượt từ tr
 - **Tiền đồ uống, đồ ăn:** từng món, số lượng, đơn giá. Đây là chỗ nên đối chiếu với thực đơn bạn đã xem.
 - **Phí phục vụ (service charge):** có thể ghi theo phần trăm, có thể gộp sẵn trong giá. Nên hỏi trước khi gọi món.
 - **VAT (thuế giá trị gia tăng):** ghi thành dòng riêng hoặc đã nằm trong giá.
-- **Các khoản riêng của tối đó:** vé sự kiện, phí đặt bàn, mức chi tối thiểu của bàn. Mấy khoản này không phải lúc nào cũng nằm trong thực đơn đồ uống.
+- **Điều kiện riêng của tối đó:** kiểm tra vé sự kiện, phí đặt bàn và mức chi tối thiểu. Mức chi tối thiểu là ngưỡng chi tiêu; cần hỏi khoản nào được tính vào ngưỡng và cách xử lý nếu gọi chưa đủ.
 - **Khoản giảm (nếu có):** xem giảm tính trên tiền món hay trên tổng.
 
-Ở menu, bạn sẽ thấy giá có khi ghi kèm dấu "++". Dấu này thường nghĩa là ngoài giá món, khách còn trả thêm phí phục vụ và VAT. Thấy dấu đó thì cộng thêm trong đầu trước khi gọi, đừng đợi đến lúc thanh toán. Ví dụ với giá thật có trong bài [đi bar đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/).
+Ở menu, bạn sẽ thấy giá có khi ghi kèm dấu "++". Một số nơi dùng dấu này để báo còn cộng thêm khoản khác. Theo [Điều 29 Luật Giá](https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/19/469052-1773803880_v1_1773894429_signed.pdf#page=23), giá niêm yết phải bao gồm thuế, phí, lệ phí nếu có, nên hãy hỏi tổng thanh toán trước khi gọi món. Ví dụ với giá thật có trong bài [đi bar đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/).
 
 ## Tip và phí phục vụ: khác nhau ở đâu
 
@@ -69,7 +69,7 @@ Chọn quán ở trang [bar Hà Nội](/bar-ha-noi/) hoặc [bar Sài Gòn](/bar
 | VAT (giả định 10%) | 1.050.000 x 10% | 105.000 đ |
 | **Tổng thanh toán** | | **1.155.000 đ** |
 
-Cùng một thực đơn nhưng nếu quán thu theo cách khác (ví dụ VAT chỉ tính trên tiền món, hoặc giá đã gồm sẵn), tổng sẽ khác. Vì vậy hãy đọc từng dòng trên bill thật của bạn, đừng lấy ví dụ này làm khuôn. Tỷ lệ phí và thuế đúng là con số ghi trên bill của quán.
+Ví dụ trên chỉ minh họa phép tính với các giả định đã nêu. Khi áp dụng phương pháp khấu trừ, [giá tính VAT bao gồm khoản phụ thu và phí thu thêm](https://baochinhphu.vn/khoan-phu-phi-ghi-tren-hoa-don-the-nao-102260527162616501.htm) mà cơ sở kinh doanh được hưởng. Thuế suất thực tế phải theo quy định áp dụng cho hàng hóa, dịch vụ, nên thấy dòng nào chưa rõ trên bill thì cứ hỏi lại quán.
 
 Nếu bạn muốn tip, hãy quyết định sau khi đã biết tổng bill, không cộng vào số tiền bạn chưa hiểu.
 
@@ -114,7 +114,7 @@ Không. Phí phục vụ là khoản quán công bố và tính vào hóa đơn,
 
 ### Giá thực đơn ghi "++" nghĩa là gì?
 
-Thường nghĩa là giá chưa gồm VAT và phí phục vụ, hai khoản này cộng thêm khi thanh toán. Cách chắc chắn nhất là hỏi quán và xem dòng ghi chú trên thực đơn.
+Một số nơi dùng "++" để báo còn cộng thêm khoản khác khi thanh toán. Hãy yêu cầu quán nói rõ từng khoản và tổng phải trả; theo Luật Giá, giá niêm yết phải bao gồm thuế, phí, lệ phí nếu có.
 
 ### Mình thấy bill có dòng không hiểu thì sao?
 

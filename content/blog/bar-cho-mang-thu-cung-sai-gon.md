@@ -11,7 +11,7 @@ city: sg
 bars: [social-club-rooftop-bar, banana-mama-rooftop-bar-va-kitchen-saigon, chill-skybar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Có, nhưng không nhiều. Một hướng dẫn cập nhật tháng 11/2026 ghi 7 quán bar, pub ở Thảo Điền, Bình Thạnh và khu trung tâm cho dắt chó vào, có nơi chỉ ở sân ngoài. Chính sách có thể đổi, nên nhắn quán hỏi rõ khu ngồi trước khi đi.
+> **Trả lời nhanh:** Có, nhưng không nhiều. Bài này chọn 7 quán bar, pub từ hướng dẫn của Saigon Scene cập nhật tháng 11/2026. Điều kiện nhận chó và khu ngồi cần xác nhận với từng quán trước khi đi. Chính sách có thể đổi, nên nhắn quán hỏi rõ khu ngồi trước khi đi.
 
 Tìm **bar cho mang thú cưng ở Sài Gòn** thì đừng chỉ nhìn ảnh có con mèo trên quầy. Hỏi quán một câu trước khi đi sẽ đỡ phải quay về từ cửa. Nội dung dành cho người từ 18 tuổi trở lên.
 

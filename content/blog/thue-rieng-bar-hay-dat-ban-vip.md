@@ -18,15 +18,15 @@ author: "Ban biên tập TopChill"
 
 Thử hình dung: nhóm đặt "bàn VIP" để họp mặt bạn cũ, tới nơi mới thấy bàn nằm sát lối ra vào nhà vệ sinh, bên cạnh là bàn khách lạ đang nâng ly. Không ai nói sai, mỗi bên hiểu chữ VIP một kiểu. Muốn tránh hiểu nhầm, hãy tách ba mức ra.
 
-**Khu bàn.** Bạn có một bàn hoặc một góc sofa, thường được giữ cho nhóm mình. Xung quanh vẫn là khách khác, nhạc vẫn chung, nhân viên vẫn đi qua lại. Cái bạn có là chỗ ngồi chắc chắn và tầm nhìn tốt hơn, không phải sự tách biệt.
+**Khu bàn.** Bạn có một bàn hoặc một góc sofa, thường được giữ cho nhóm mình. Xung quanh vẫn là khách khác, nhạc vẫn chung, nhân viên vẫn đi qua lại. Bạn đang đặt một vị trí trong không gian chung; cần xác nhận bàn cụ thể, tầm nhìn và thời hạn giữ bàn.
 
 **Phòng kín.** Một khu được ngăn bằng vách, rèm dày hoặc cửa, có khi có âm thanh và đèn riêng. Khách ngoài không ngồi chung, nhưng quán bên ngoài vẫn mở bình thường. Loại này hợp khi bạn cần nói chuyện, chiếu hình, hát hoặc làm một màn bất ngờ mà không muốn bị nhìn.
 
-**Bao trọn địa điểm.** Cả quán, hoặc cả một tầng hay một khu có lối riêng, chỉ phục vụ nhóm bạn trong thời gian thỏa thuận. Bạn quyết định nhạc, bố trí bàn, lịch lên món, giờ mở và đóng cửa trong phạm vi quán cho phép. Đổi lại, quán phải nhường cả không gian, nên điều kiện thường chặt hơn hai mức trên.
+**Thuê riêng cả quán.** Toàn bộ quán chỉ phục vụ nhóm bạn trong thời gian thỏa thuận. Nếu chỉ thuê một tầng hoặc một khu, cần ghi rõ ranh giới thuê và phần nào vẫn đón khách khác. Bạn quyết định nhạc, bố trí bàn, lịch lên món, giờ mở và đóng cửa trong phạm vi quán cho phép. Đổi lại, quán phải nhường cả không gian, nên điều kiện thường chặt hơn hai mức trên.
 
 ## Xác định số khách và mục đích trước khi hỏi
 
-Hai con số quyết định gần hết lựa chọn của bạn: có bao nhiêu người chắc chắn đến, và buổi đó để làm gì.
+Hai việc cần chốt trước là số người chắc chắn đến và mục đích của buổi gặp.
 
 - **Dưới khoảng 8 người, chủ yếu nói chuyện:** khu bàn ở góc yên thường đủ. Nên hỏi vị trí bàn thay vì vội thuê cả khu. Nếu là sinh nhật, xem thêm [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/).
 - **Nhóm vừa, có phần phát biểu, tặng quà, chiếu ảnh:** nên tính tới phòng kín hoặc khu có vách. Cần một chỗ mà người nói còn nghe được tiếng nhau.
