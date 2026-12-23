@@ -178,13 +178,24 @@ if (HIDE_ADDR) {
 const PARTNER_OK = new Set(CFG.partnersConfirmed || []);
 const no9 = t => !/9\s*life/i.test(t);
 const ktvSeg = k => k.segment === 'Đối tác' && !PARTNER_OK.has(k.slug) && !PARTNER_OK.has(k.id) ? '' : (k.segment || '');
-const LIVE_BARS = DATA.bars.filter(b => !b.hidden).map(b => {
+/* Trạng thái quán (24/12/2026): trường "status" của quán trong content/data.json, cũng chỉnh được ở /quan-ly/.
+   Bỏ trống: đang nhận đặt bàn. "closed": đã ngừng hoạt động. "paused": tạm ngừng nhận đặt bàn.
+   Quán closed/paused chỉ còn trang riêng (offBarPage: dòng trạng thái + quán đang mở gần đó), không có trong BARS nên tự rời mọi danh sách,
+   số đếm, gợi ý và form chọn quán. Quán mở lại: xoá trường "status", mọi chỗ trở lại như cũ. */
+const BAR_STATUS = {
+  closed: { label: 'Đã ngừng hoạt động', title: 'đã ngừng hoạt động' },
+  paused: { label: 'Tạm ngừng nhận đặt bàn', title: 'tạm ngừng nhận đặt bàn' },
+};
+for (const b of DATA.bars) if (b.status && !BAR_STATUS[b.status]) throw new Error(`content/data.json: quán "${b.name}" có status "${b.status}", chỉ dùng ${Object.keys(BAR_STATUS).join(', ')} hoặc bỏ trống.`);
+const prepBar = b => {
   const x = { ...b };
   if (x.promoUntil && x.promoUntil < TODAY_ISO) { x.bonus = 'Ưu đãi mới đang cập nhật, chat tổng đài để hỏi'; x.bonusNote = ''; }
   x.images = (x.images || []).map(p => p.startsWith('/') ? (CFG.basePath.replace(/\/$/, '') + p) : p);
   x.tc = tcScore(x);
   return x;
-});
+};
+const LIVE_BARS = DATA.bars.filter(b => !b.hidden && !b.status).map(prepBar);
+const OFF_BARS = DATA.bars.filter(b => !b.hidden && b.status).map(prepBar);
 let APP = fs.readFileSync(path.join(ROOT, 'src/app.html'), 'utf8');
 { const a = APP.indexOf('const BARS=['), marker = APP.indexOf('const pad=', a), z = APP.lastIndexOf('];', marker);
   if (a < 0 || z < 0) throw new Error('Không tìm thấy BARS trong app.html');
@@ -314,7 +325,8 @@ function quickFacts(b, c) {
     <ul class="qfacts">${L.map(x => `<li>${x}</li>`).join('')}</ul>
     <p class="muted" style="font-size:12px">${b.guide ? '' : 'Mục ghi "ước tính" là TopChill ước lượng, không phải quán công bố. '}Thông tin có thể thay đổi, gọi ${esc(CFG.hotline)} để xác nhận.</p>`;
 }
-for (const b of BARS) {
+const ALL_BARS = [...BARS, ...OFF_BARS]; // cả quán đang ngừng: slug, chữ ảnh, nguồn ảnh
+for (const b of ALL_BARS) {
   if (!P(b)) { b.deal = 0; b.gpct = 0; b.bonus = ''; b.rating = null; b.reviews = 0; }
   const o = +b.hours.slice(0, 2); let c = +b.hours.slice(8, 10); if (c <= o) c += 24;
   b.gLabel = `${pad(o)}:00–${pad((o + 2) % 24)}:00`;
@@ -323,7 +335,7 @@ for (const b of BARS) {
 }
 for (const c of CITIES) { c.n = BARS.filter(b => b.city === c.id).length; c.slug = 'bar-' + slugify(c.name); c.path = c.slug + '/'; c.seo = CITY_SEO[c.id] || {}; }
 const cityOf = id => CITIES.find(c => c.id === id);
-for (const b of BARS) if (BARS.some(x => x !== b && slugify(x.name) === slugify(b.name))) { b.slug = slugify(b.name) + '-' + slugify(cityOf(b.city).name); b.path = `bar/${b.slug}/`; }
+for (const b of ALL_BARS) if (ALL_BARS.some(x => x !== b && slugify(x.name) === slugify(b.name))) { b.slug = slugify(b.name) + '-' + slugify(cityOf(b.city).name); b.path = `bar/${b.slug}/`; }
 APP = APP.replace('const SLUGS={};', 'const SLUGS=' + JSON.stringify(Object.fromEntries(BARS.map(b => [b.id, b.slug]))) + ';');
 const rankOrder = { top: 0, hot: 1, null: 2 };
 const pinOf = b => b.pin || 999;
@@ -640,7 +652,7 @@ let DUP_NAMES = null;
 function h1Name(b, c) {
   if (!DUP_NAMES) {
     const m = new Map();
-    for (const x of BARS) { const k = x.name.trim().toLowerCase(); m.set(k, (m.get(k) || new Set()).add(x.city)); }
+    for (const x of ALL_BARS) { const k = x.name.trim().toLowerCase(); m.set(k, (m.get(k) || new Set()).add(x.city)); }
     DUP_NAMES = new Set([...m].filter(([, v]) => v.size > 1).map(([k]) => k));
   }
   return DUP_NAMES.has(b.name.trim().toLowerCase()) && !b.name.toLowerCase().includes(c.name.toLowerCase()) ? `${b.name} ${c.name}` : b.name;
@@ -746,12 +758,12 @@ const headBook = o => {
   const c = o.active && !o.noindex && CITIES.find(x => x.path === o.active);
   return `href="${c ? href('kham-pha/') + '?tp=' + c.id : href('')}"`;
 };
-function header(active, book = `href="${href('')}"`) {
+function header(active, book = `href="${href('')}"`, cta = 'Đặt Bàn Ngay') {
   const links = NAV.map(([p, t]) => `<a href="${href(p)}"${active === p ? ' aria-current="page"' : ''}>${t}</a>`).join('');
   return `<header class="hdr"><div class="wrap hdr-in">
   <a class="logo" href="${href('')}" aria-label="TopChill trang chủ">${LOGO('')}</a>
   <nav class="nav" aria-label="Chính">${links}</nav>
-  <div class="hdr-cta"><a class="btn btn-gold" ${book}>Đặt Bàn Ngay</a></div>
+  <div class="hdr-cta"><a class="btn btn-gold" ${book}>${esc(cta)}</a></div>
 </div><div class="wrap subnav">${links}</div></header>`;
 }
 function footer() {
@@ -783,20 +795,20 @@ function lcpPreload(body) {
   if (set) return `<link rel="preload" as="image" imagesrcset="${set}" imagesizes="${sz}" fetchpriority="high">`;
   return src ? `<link rel="preload" as="image" href="${src}" fetchpriority="high">` : '';
 }
-function page(opts, body, { promo = true } = {}) {
+function page(opts, body, { promo = true, callBar = true } = {}) {
   return `<!doctype html>
 <html lang="vi">
 <head>
 ${headTags({ ...opts, preload: lcpPreload(body) })}
 </head>
 <body>
-${header(opts.active, headBook(opts))}
+${header(opts.active, headBook(opts), opts.cta)}
 <main>
 ${promo ? promoStrip() : ''}
 ${body}
 </main>
 ${footer()}
-${mctaBar()}
+${callBar ? mctaBar() : ''}
 ${CHAT_TAGS()}
 </body>
 </html>
@@ -1229,10 +1241,10 @@ const KTV = (DATA.ktv || []).filter(k => !k.hidden).map(k => ktvClean({ ...k, ar
 /* alt, title, chú thích riêng cho từng ảnh (src/anh-chu-thich.mjs). content/data.json đã có sẵn (scripts/seo-image-captions.mjs);
    đây là lưới an toàn khi quán mới hoặc ảnh mới thêm từ /quan-ly/ chưa có imageSeo khớp với images. */
 const seoReady = v => (v.imageSeo || []).length === (v.images || []).length && v.imageSeo.every((m, j) => m && m.src === v.images[j] && m.alt);
-for (const b of BARS) if (!seoReady(b)) b.imageSeo = buildImageSeo(b, { kind: 'bar', city: cityOf(b.city).name });
+for (const b of ALL_BARS) if (!seoReady(b)) b.imageSeo = buildImageSeo(b, { kind: 'bar', city: cityOf(b.city).name });
 for (const k of KTV) if (!seoReady(k)) k.imageSeo = buildImageSeo(k, { kind: 'ktv', city: 'Hà Nội' });
 const SRC_META = new Map(); // đường dẫn ảnh -> imageSeo của quán/karaoke (bài blog tra nguồn ảnh)
-for (const e of [...BARS, ...KTV]) (e.imageSeo || []).forEach((m, i) => { const s = (e.images || [])[i] || m.src; if (s && !SRC_META.has(relImg(s))) SRC_META.set(relImg(s), m); });
+for (const e of [...ALL_BARS, ...KTV]) (e.imageSeo || []).forEach((m, i) => { const s = (e.images || [])[i] || m.src; if (s && !SRC_META.has(relImg(s))) SRC_META.set(relImg(s), m); });
 const ktvAddr = k => HIDE_ADDR ? [k.ward, k.area].filter(Boolean).join(', ') : (k.addr && k.addr.toLowerCase().includes(k.area.toLowerCase())) ? k.addr : [k.addr, k.area].filter(Boolean).join(', ');
 const ktvPrice = k => k.price && k.price.length === 2 ? `${k.price[0]}k–${k.price[1]}k/giờ` : 'Gọi để lấy bàn ngay';
 /* Mốc thời gian của giờ, giá karaoke lấy từ nguồn ngoài (k.ref, 23/12/2026): luôn hiện kèm con số. */
@@ -1569,6 +1581,52 @@ ${Object.values(LAND).filter(x => x.city === c.id).length ? `<section class="sec
 
 /* ---------- 7. Trang bar ---------- */
 const GIU_TITLE = new Set(['barlab', 'oasis-bar', 'knight-beer-club', 'the-diners-club', 'the-s-hookah', 'kaizen-club', 'the-grand-anan-hotel-nightclub', 'nep-bar', 'ocean-bar-va-lounge', 'hop-sky-bar']);
+/* Trang quán đã ngừng hoạt động hoặc tạm ngừng nhận đặt bàn (BAR_STATUS): giữ URL và ảnh, không có nút, form, ưu đãi, giờ mở cửa, giá.
+   Title/meta viết tay của quán (bar-title-meta.json) tạm không dùng, có lại khi bỏ "status". */
+const KHONG_GOI_Y = new Set([...GIU_TITLE, 'heyla-cocktail-bar', 'habana-colorful-beach-bar', 'pavo-cuisine-va-mixology']); // chưa chắc còn mở (rà 23/12/2026)
+function offBarPage(b) {
+  const c = cityOf(b.city), st = BAR_STATUS[b.status], type = b.type.toLowerCase(), closed = b.status === 'closed';
+  const h1 = h1Name(b, c), full = b.name.includes(c.name) ? b.name : `${b.name} ${c.name}`;
+  const title = [`${full}: ${st.title}, quán đang mở gần đó`, `${full}: ${st.title}`].find(x => x.length <= 65) || clip(`${b.name}: ${st.title}`, 65);
+  const desc = clip(`${b.name}, ${type} ở ${b.area}, ${c.name}, ${closed ? 'đã ngừng hoạt động' : 'đang tạm ngừng nhận đặt bàn'}. Xem ảnh quán và các quán khác đang mở cùng khu vực.`, 160);
+  const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [b.name, b.path]];
+  // Gợi ý: cùng khu vực trước (cùng loại hình lên đầu), thiếu thì thêm quán cùng thành phố. Bỏ quán chưa xác minh còn mở.
+  const pool = ranked(BARS.filter(x => x.city === b.city && !x.verify && !KHONG_GOI_Y.has(x.slug)));
+  const same = pool.filter(x => x.area === b.area), near = [...same.filter(x => x.type === b.type), ...same.filter(x => x.type !== b.type)].slice(0, 6);
+  const more = near.length >= 3 ? [] : pool.filter(x => !near.includes(x)).slice(0, 3 - near.length);
+  const nearH2 = near.length && !more.length ? `Quán đang mở ở ${b.area}, ${c.name}` : `Quán đang mở ở ${c.name}`;
+  const line = closed ? `${b.name} đã ngừng hoạt động. TopChill không còn nhận đặt bàn tại quán này.`
+    : `TopChill đang tạm ngừng nhận đặt bàn tại ${b.name}. Trang này sẽ cập nhật khi TopChill nhận đặt bàn trở lại.`;
+  const faq = [{ q: closed ? `${b.name} còn mở cửa không?` : `${b.name} có đang nhận đặt bàn không?`, a: `${line} Quán khác đang mở ở ${more.length ? '' : b.area + ', '}${c.name}: ${[...near, ...more].slice(0, 3).map(x => x.name).join(', ')}.` }];
+  const main = mainImg(b), ord = mainFirst(b, main), capB = `${b.name} – ${b.type} ở ${b.area}, ${c.name}`;
+  const hero = imageSeo(b, ord.length ? ord[0] : 0, capB);
+  const links = AREAS.filter(A => A.city === b.city && new RegExp(A.pat, 'i').test(`${b.area} ${b.addr}`));
+  const body = `
+<div class="wrap${(b.images || []).length ? ' bhead' : ''}">${crumbsHtml(crumbs)}
+  <section class="phero">${img(main ? [main.src, ...barImgs(b).filter(x => x !== main.src)] : barImgs(b), 1400, hero.alt, { eager: true, title: hero.title, set: (b.images || []).length ? 'bar' : 'hero' })}
+    <div class="phero-in">
+      <span class="eyebrow">${esc(b.type)} · ${esc(b.area)}, ${esc(c.name)}</span>
+      <h1>${esc(h1)}</h1>
+      <p class="bar-off"><b>${esc(st.label)}</b></p>
+      <p class="lead">${esc(line)}</p>
+      <div class="hero-cta"><a class="btn btn-ghost" href="#quan-gan-do">Xem quán đang mở gần đó</a></div>
+    </div>
+  </section>
+  ${galleryHtml(ord.map(i => b.images[i]), j => imageSeo(b, ord[j], `${b.name} ${c.name} ảnh ${ord[j] + 1}`), b.name, true)}
+</div>
+<section class="sec" id="quan-gan-do"><div class="wrap"><h2>${esc(nearH2)}</h2><div class="cards">${[...near, ...more].map(barCardSmall).join('')}</div>
+  <p style="margin-top:16px">${links.map(A => `<a class="btn btn-ghost" href="${href(A.path)}">Bar ${esc(A.name)}</a> `).join('')}<a class="btn btn-ghost" href="${href(c.path)}">Xem tất cả bar ${esc(c.name)}</a></p></div></section>
+<section class="sec"><div class="wrap narrow"><h2>Giới thiệu ${esc(b.name)}</h2>
+  <div class="prose">${closed ? '<p class="muted">Thông tin TopChill ghi lại khi quán còn hoạt động:</p>' : ''}<p>${esc(b.desc)}</p></div>
+  <h2 style="margin-top:28px">Câu hỏi thường gặp về ${esc(b.name)}</h2>${faqHtml(faq)}</div></section>`;
+  const crops = main && ANH_LON.has(b.path) ? ratioCrops(main.src) : [];
+  const ldImgs = (main ? mainLdImages(b, main, crops, capB) : (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m, capB))).filter(x => !/unsplash/i.test(x.creditText || ''));
+  HUB_IMGS.set(b.path, [...crops.map(x => ({ src: x.src, alt: main.alt, title: main.title, caption: main.caption })), ...(b.imageSeo || [])]);
+  const biz = { '@context': 'https://schema.org', '@type': 'BarOrPub', '@id': url(b.path) + '#place', name: b.name, url: url(b.path), description: `${b.name}: ${st.title}.`, ...(ldImgs.length ? { image: ldImgs } : {}), address: placeAddr(b.ward, b.area, c.name) };
+  const ld = [breadcrumbLd(crumbs), main ? mainPageLd(b.path, full, main, capB, url(b.path) + '#place') : null, biz, faqLd(faq)];
+  LM_SIG.set(b.path, lmSig('bar-off', b)); LM_VKEY.set(b.path, 'bar:' + b.id);
+  write(b.path + 'index.html', page({ title, desc, pathRel: b.path, image: crops.length ? crops[0].src : main ? main.src : barImgs(b)[0], ld, active: c.path, cta: 'Tìm quán khác' }, body, { promo: false, callBar: false }));
+}
 function barPage(b) {
   const c = cityOf(b.city), p = P(b), hk = hoursOk(b), pk = b.priceKnown !== false;
   const ov = BAR_SEO[b.slug] || null;
@@ -2066,7 +2124,7 @@ function misc(pages) {
     console.log(`Noindex,follow (src/seo/noindex-s3.txt): ${NOINDEX_FOLLOW.size - miss.length}/${NOINDEX_FOLLOW.size} trang khớp${miss.length ? '. Không có trang: ' + miss.join(', ') : ''}.`); }
   { const keys = Object.keys(BAR_SEO), warn = [];
     for (const k of keys) {
-      const o = BAR_SEO[k], b = BARS.find(x => x.slug === k);
+      const o = BAR_SEO[k], b = ALL_BARS.find(x => x.slug === k);
       if (!b) { warn.push(`${k}: không có quán`); continue; }
       if (o.title && o.title.length > 65) warn.push(`${k}: title ${o.title.length} ký tự`);
       if (o.desc && o.desc.length > 160) warn.push(`${k}: meta ${o.desc.length} ký tự`);
@@ -2186,6 +2244,8 @@ ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
 sitemapPage(); pages.push({ path: 'so-do-web/', priority: '0.5' });
 if (KTV.length) { ktvListPage(); pages.push({ path: 'karaoke-ha-noi/', priority: '0.8' }); for (const k of KTV) { ktvPage(k); pages.push({ path: k.path, priority: '0.6', images: HUB_IMGS.get(k.path) || k.imageSeo || [] }); } }
 for (const b of BARS) { barPage(b); pages.push({ path: b.path, priority: '0.7', images: HUB_IMGS.get(b.path) || b.imageSeo || [] }); }
+for (const b of OFF_BARS) { offBarPage(b); pages.push({ path: b.path, priority: '0.3', images: HUB_IMGS.get(b.path) || b.imageSeo || [] }); }
+if (OFF_BARS.length) console.log(`Quán ngừng nhận đặt bàn (status trong content/data.json): ${OFF_BARS.map(b => `${b.name} [${b.status}]`).join(', ')}.`);
 blogIndex(); pages.push({ path: 'blog/', priority: '0.8' });
 const postImgs = p => { const seen = new Set(); const out = [];
   const add = (src, alt) => { src = (src || '').replace(/^https?:\/\/[^/]+/, '').replace(new RegExp('^' + BASE.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), '/'); if (!/^\/img\/(bars|ktv)\//.test(src) || seen.has(src)) return; seen.add(src); out.push({ src, alt, title: alt, caption: alt }); };
