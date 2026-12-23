@@ -89,7 +89,7 @@ Chúng tôi chưa thấy nguồn nêu chương trình, vé và giá tiệc tối
 **Quẩy club**
 - [APLUS HANOI](/bar/aplus-hanoi/), Ba Đình: nhạc EDM, Trance, Techno; hạng 43 DJ Mag Top 100 Clubs 2026, sức chứa khoảng 800 khách. Mở 21:00–03:00, mức chi 300.000–1.000.000đ/người.
 - [1900 Le Théâtre](/bar/1900-le-theatre/), Hoàn Kiếm: DJ quốc tế, live band, tiệc chủ đề; sức chứa 1.500 khách (DJ Mag 2024). Ngày thường, vé thứ Sáu và thứ Bảy là 200.000đ kèm 1 đồ uống; đêm Noel cần hỏi lại. Giờ mở cửa tham khảo khoảng 21:00–02:00 (các nguồn ghi khác nhau, gọi tổng đài xác nhận), mức chi 600.000–1.100.000đ/người.
-- [Hero Club](/bar/hero-club/), Ba Đình: nhạc deep house, hip-hop, R&B; có 2 tầng, nên đặt trước nếu muốn có bàn ở tầng 1. Giờ mở cửa gọi tổng đài xác nhận, mức chi 400.000–1.100.000đ/người.
+- [Hero Club](/bar/hero-club/), Ba Đình: nhạc EDM, big-room, open format; có 2 tầng, nên đặt trước nếu muốn có bàn ở tầng 1. Giờ mở cửa gọi tổng đài xác nhận, mức chi 400.000–1.100.000đ/người.
 - [Track 42](/bar/track-42/), Ba Đình: nhạc mainstream, EDM. Giờ mở cửa gọi tổng đài xác nhận, mức chi 500.000–1.200.000đ/người.
 
 **Lounge, rooftop ngồi chill**

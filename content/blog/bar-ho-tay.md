@@ -3,7 +3,7 @@ title: "Bar Hồ Tây, Trúc Bạch: 8 quán view hồ, club Yên Phụ nên đi
 description: "Bar Hồ Tây nào đáng đi? 8 quán quanh Hồ Tây, hồ Trúc Bạch: Top of Hanoi, The Summit, Workshop14, Standing Bar, club Yên Phụ kèm địa chỉ, giờ mở cửa, mức chi."
 keyword: "bar hồ tây"
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-24
 cover: /img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Bar Hồ Tây trên cao nhìn ra mặt hồ và thành phố lúc hoàng hôn"
 tags: [Hà Nội, Hồ Tây, Ba Đình]
@@ -73,7 +73,7 @@ Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [bia thủ công](
 Sau khi ngắm hồ, nhiều nhóm chuyển sang phố Yên Phụ ven hồ, nơi có ba club lớn cách nhau vài phút đi bộ:
 
 - [APLUS HANOI](/bar/aplus-hanoi/), 78 Yên Phụ: super club EDM, trance, techno, mở 19:00 – 04:00, từ 300.000đ/người.
-- [Hero Club](/bar/hero-club/), 42M Yên Phụ: deep house, hip-hop, R&B, quầy DJ đặt trong xe tải cũ, từ 400.000đ/người.
+- [Hero Club](/bar/hero-club/), Trúc Bạch, Ba Đình: EDM, big-room, open format, quầy DJ đặt trong xe tải cũ, từ 400.000đ/người.
 - [Track 42](/bar/track-42/), 42 Yên Phụ: mainstream, EDM, bàn SVIP và dịch vụ chai, từ 500.000đ/người.
 
 ![Sân khấu APLUS HANOI gần Hồ Tây, Hà Nội](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)

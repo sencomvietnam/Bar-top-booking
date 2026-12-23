@@ -3,7 +3,7 @@ title: "Ghép bàn đi bar: cách ghép bàn nam nữ an toàn, nhanh"
 description: "Ghép bàn đi bar là gì, ghép thế nào cho vui và an toàn? Hướng dẫn đăng bàn, xin vào bàn, duyệt và hẹn gặp trên TopChill, kèm club hợp đi nhóm đông."
 keyword: "ghép bàn"
 date: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-24
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "TopChill: không gian Blank Lounge, Sài Gòn"
 tags: [Ghép bàn, Kinh nghiệm, Club]
@@ -53,7 +53,7 @@ Ghép bàn hợp nhất ở club có sàn nhảy rộng, bàn VIP và DJ, nơi n
 ### Hà Nội
 
 - [APLUS HANOI](/bar/aplus-hanoi/), 78 Yên Phụ: super club EDM, trance, techno, mở 19:00 – 04:00.
-- [Hero Club](/bar/hero-club/), 42M Yên Phụ: deep house, hip-hop, R&B, không khí gần gũi.
+- [Hero Club](/bar/hero-club/), Trúc Bạch, Ba Đình: EDM, big-room, open format, không khí gần gũi.
 - [Cosmos Club](/bar/cosmos-club/), 21 Tràng Tiền: house, tech house, mái vòm LED, mở 21:00 – 04:00.
 
 ### Sài Gòn

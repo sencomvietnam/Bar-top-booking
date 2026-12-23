@@ -3,7 +3,7 @@ title: "Đặt bàn bar không cọc: cách gửi yêu cầu qua TopChill"
 description: "Đặt bàn bar không cọc qua TopChill: chọn quán, gửi yêu cầu trong app và nhận xác nhận bàn. Tìm hiểu mức chi, phụ phí và điều kiện đổi hoặc hủy trước khi đến."
 keyword: "đặt bàn bar không cọc"
 date: 2026-11-12
-updated: 2026-12-21
+updated: 2026-12-24
 cover: /img/bars/hn/87-the-alchemist-cocktail-bar/the-alchemist-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian The Alchemist Cocktail Bar, Hà Nội, quán đặt bàn bar không cọc qua TopChill"
 tags: [Đặt bàn, Kinh nghiệm]
@@ -49,7 +49,7 @@ Hai ví dụ dưới đây giúp bạn nhận diện đường đi từ trang qu
 
 ### Ví dụ với Hero Club
 
-[Hero Club](/bar/hero-club/) nằm tại 42M Yên Phụ, Trúc Bạch, Ba Đình, Hà Nội. Loại hình trong dữ liệu là club, với deep house, hip-hop và R&B. Bạn có thể [mở bảng đặt bàn Hero Club](/?dat=93), kiểm tra lại tên quán rồi chọn ngày, giờ và số khách của nhóm.
+[Hero Club](/bar/hero-club/) nằm ở Trúc Bạch, Ba Đình, Hà Nội. Loại hình trong dữ liệu là club, với EDM, big-room và open format. Bạn có thể [mở bảng đặt bàn Hero Club](/?dat=93), kiểm tra lại tên quán rồi chọn ngày, giờ và số khách của nhóm.
 
 Trong bảng đặt bàn, hãy đọc lựa chọn của đúng quán thay vì áp dụng mức chi hoặc loại bàn của quán khác. Nếu chưa rõ một mục, dùng nút gọi để hỏi trước khi gửi yêu cầu. Việc mở bảng hoặc bấm gửi chỉ bắt đầu quá trình liên hệ; bạn vẫn cần nhận xác nhận bàn cụ thể.
 
