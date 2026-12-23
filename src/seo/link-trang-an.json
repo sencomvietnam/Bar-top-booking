@@ -1,7 +1,7 @@
 {
  "_ghi_chu": "Trang ẩn (noindex) → trang đích đang index. Rỗng = chỉ bỏ khỏi /so-do-web/. Đọc ở build.mjs, hàm linkAn.",
  "bar-ninh-kieu/": "bar-can-tho/",
- "cocktail-bar-nha-trang/": "bar-nha-trang/",
+ "cocktail-bar-nha-trang/": "blog/cocktail-bar-nha-trang/",
  "club-binh-duong/": "bar-binh-duong/",
  "rooftop-bar-hai-phong/": "bar-hai-phong/",
  "rooftop-bar-hue/": "bar-hue/",

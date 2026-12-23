@@ -12,6 +12,8 @@ author: "Ban biên tập TopChill"
 ---
 **Whisky cho người mới** thường khiến nhiều người ngại vì cảm giác "khó uống": nồng, nóng cổ, nhiều loại và nhãn khó đọc. Thực ra bạn chỉ cần nắm vài ý: whisky có những phong cách khác nhau, có nhiều cách uống từ nhẹ đến nguyên chất, và ở bar bạn có thể gọi từng ly nhỏ để thử trước khi mua cả chai. Bài này giải thích ngắn gọn và dễ hiểu nhất.
 
+Đang ở Hà Nội và muốn chọn quán, xem [whisky bar Hà Nội: 5 quán theo số loại whisky](/blog/whisky-bar-ha-noi/).
+
 ## Whisky là gì?
 
 Whisky là rượu mạnh chưng cất từ ngũ cốc (lúa mạch, ngô, lúa mì, lúa mạch đen) rồi ủ trong thùng gỗ, thường là gỗ sồi. Chính thời gian ủ và loại thùng tạo ra màu hổ phách, mùi vani, caramel, gỗ, khói của whisky. Hầu hết whisky có nồng độ khoảng 40% cồn khi bán ra.

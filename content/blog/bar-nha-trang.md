@@ -19,6 +19,8 @@ author: "Ban biên tập TopChill"
 
 Đi dịp Tết Nguyên đán, xem [bar mở Tết Nha Trang 2027: cách kiểm lịch](/blog/bar-mo-tet-nha-trang-2027/).
 
+Muốn ngồi quầy pha chế thay vì rooftop, xem [cocktail bar Nha Trang](/blog/cocktail-bar-nha-trang/).
+
 ## Bar Nha Trang tập trung ở đâu?
 
 - **Đường Trần Phú (ven biển):** rooftop khách sạn, beach club và club lớn nằm gần nhau, đi bộ được giữa các quán.

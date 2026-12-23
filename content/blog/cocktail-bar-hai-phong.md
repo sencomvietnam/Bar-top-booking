@@ -60,7 +60,7 @@ Hợp ăn tối rồi ngồi luôn đến khuya.
 
 ## People Cocktail – đèn neon, hợp chụp ảnh
 
-[People Cocktail](/bar/people-cocktail/) ở 159 Quán Nam, Kênh Dương, Lê Chân, được giới trẻ Hải Phòng nhắc đến nhiều. Phong cách hiện đại, **ánh đèn neon**, thực đơn từ cocktail cổ điển đến công thức sáng tạo, trình bày bắt mắt.
+[People Cocktail](/bar/people-cocktail/) ở Kênh Dương, Lê Chân, được giới trẻ Hải Phòng nhắc đến nhiều. Phong cách hiện đại, **ánh đèn neon**, thực đơn từ cocktail cổ điển đến công thức sáng tạo, trình bày bắt mắt.
 
 - Hợp nhóm bạn trẻ gặp gỡ, chụp ảnh
 - Giờ mở cửa: gọi tổng đài để xác nhận
@@ -78,7 +78,7 @@ Hợp ăn tối rồi ngồi luôn đến khuya.
 | Eyeconic | 21A Trần Hưng Đạo, Hồng Bàng | Ngồi muộn | 20:30 – 02:30 | 400k–800k/người |
 | EYWA | Vinhomes Marina, Lê Chân | Ăn tối + cocktail | 18:00 – 02:00 | 300k–1.000k/người |
 | Insider | 80 Hoàng Văn Thụ, Hồng Bàng | Hẹn hò | Liên hệ | 350k–750k/người |
-| People Cocktail | 159 Quán Nam, Lê Chân | Nhóm trẻ, chụp ảnh | Liên hệ | 400k–900k/người |
+| People Cocktail | Lê Chân | Nhóm trẻ, chụp ảnh | Liên hệ | 400k–900k/người |
 | Sixsense Saloon | 100B Trần Nguyên Hãn | Cặp đôi, nhóm bạn | Liên hệ | Liên hệ |
 
 Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đổi.

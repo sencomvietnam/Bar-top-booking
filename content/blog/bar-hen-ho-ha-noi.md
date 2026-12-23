@@ -15,6 +15,8 @@ author: "Ban biên tập TopChill"
 
 Muốn xem thêm quán theo khu vực, bạn mở trang [bar Hà Nội](/bar-ha-noi/) hoặc [lounge Hà Nội](/lounge-ha-noi/).
 
+Hai người thích whisky hơn cocktail, xem [whisky bar Hà Nội](/blog/whisky-bar-ha-noi/).
+
 ## Chọn kiểu quán cho buổi hẹn
 
 - **Buổi hẹn đầu, muốn ấn tượng:** sky bar hoặc lounge trên cao, view đẹp tự tạo chủ đề trò chuyện.

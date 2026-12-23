@@ -22,7 +22,7 @@ Khác lớn nhất là ngày. Valentine và đêm 31/12 có thể đông hơn, v
 - **Dời sang cuối tuần:** không khí vui hơn, ở lại muộn thoải mái, nhưng phải đặt sớm và chấp nhận ồn hơn.
 - **Có con nhỏ hoặc phải về sớm:** hẹn từ lúc quán vừa mở, ngồi trọn hai tiếng rồi về vẫn hơn đến muộn mà cứ nhìn đồng hồ.
 
-Nếu ngày cưới của bạn rơi trúng dịp lễ, đọc bài riêng cho dịp đó: [đặt bàn Valentine](/blog/dat-ban-valentine/) hoặc [đêm 31/12 cho cặp đôi](/blog/dem-31-12-cho-cap-doi/).
+Nếu ngày cưới của bạn rơi trúng dịp lễ, đọc bài riêng cho dịp đó: [đặt bàn Valentine](/blog/dat-ban-valentine/) hoặc [đêm 31/12 cho cặp đôi](/blog/dem-31-12-cho-cap-doi/). Chưa cưới mà đang định ngỏ lời thì xem [cầu hôn ở rooftop bar Sài Gòn](/blog/cau-hon-rooftop-bar-sai-gon/).
 
 ## Bàn yên tĩnh hay bàn nhìn thấy chương trình
 

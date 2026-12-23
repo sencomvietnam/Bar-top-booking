@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Rooftop bar Nha Trang** gần như đều nằm dọc đường biển **Trần Phú**, nhìn thẳng ra vịnh Nha Trang. Có nơi là tổ hợp sky deck kiêm beach club trên tầng 45 với DJ quẩy khuya, có nơi là sân hiên yên tĩnh trên khách sạn 5 sao hợp hẹn hò. Bài này gom 5 rooftop có thật, kèm tầng cao, giờ mở cửa và mức chi tham khảo.
 
-Xem thêm [rooftop bar Nha Trang](/rooftop-bar-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/).
+Xem thêm [rooftop bar Nha Trang](/rooftop-bar-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/). Thích quầy pha chế nhỏ, xem [cocktail bar Nha Trang](/blog/cocktail-bar-nha-trang/).
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/): giờ pháo hoa ở Quảng trường 2 Tháng 4 và tiệc trên Skylight.
 

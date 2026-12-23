@@ -17,6 +17,8 @@ Dưới đây là 5 gợi ý kèm khu vực, gu nhạc và mức chi tham khảo
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/): phố đi bộ Nguyễn Huệ, điểm pháo hoa và tiệc trên Social Club Rooftop Bar.
 
+Định ngỏ lời trên sân thượng, xem [cầu hôn ở rooftop bar Sài Gòn](/blog/cau-hon-rooftop-bar-sai-gon/).
+
 ## 5 rooftop bar Sài Gòn view đẹp
 
 ### Chill Skybar – tầng 26–27 AB Tower, cách chợ Bến Thành vài phút đi bộ

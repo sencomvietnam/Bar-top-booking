@@ -22,7 +22,7 @@ author: "Ban biên tập TopChill"
 - **Quanh hồ Hoàn Kiếm, Hàng Mã:** Polite & Co, The Haflington, Angelina (Metropole).
 - **Tây Hồ:** Workshop14 trong ngõ Từ Hoa, gần Hồ Tây.
 
-Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [bar Hoàn Kiếm](/bar-hoan-kiem/).
+Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [bar Hoàn Kiếm](/bar-hoan-kiem/). Muốn uống whisky, xem [whisky bar Hà Nội](/blog/whisky-bar-ha-noi/).
 
 ## Cocktail mang hương vị Việt
 
