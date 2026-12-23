@@ -1988,6 +1988,8 @@ function sendBooking(req){
     'Ngày':req.date,'Giờ đến':req.time,'Số khách':String(req.guests),'Loại bàn':req.table,'Ghi chú':req.note||'','Gửi lúc':new Date(req.at).toLocaleString('vi-VN'),'Trang':location.href};
   return postForm(subject,f,'TopChill đặt bàn');
 }
+/* Đếm lượt gửi để đọc trong GA4. Chỉ ghi gửi được hay không, không kèm tên, số điện thoại. */
+function demGui(ten,ok){try{if(window.gtag)gtag('event',ten,{ket_qua:ok?'gui_duoc':'loi',page_path:location.pathname})}catch(e){}}
 /* Đường gửi chung về tổng đài: đặt bàn, đăng ký chủ bar, đổi điểm. Trả true chỉ khi máy chủ nhận. */
 function postForm(subject,f,from){
   if(!BOOKING)return Promise.resolve(true);
@@ -2024,7 +2026,7 @@ function renderPtsHist(){if(!PTS_HIST.length){document.getElementById('ptsHist')
     if(v<200){toast('Đổi tối thiểu 200 điểm (100.000đ).');return}
     if(v>USER.points){toast(`Bạn chỉ có ${fmt(USER.points)} điểm.`);return}
     const go=document.getElementById('rdGo');if(go.disabled)return;go.disabled=true;
-    postForm('Đổi điểm: '+(USER.name||'')+' · '+v+' điểm · '+(USER.phone||''),{'Tên khách':USER.name||'','Số điện thoại':USER.phone||'','Mã thành viên':USER.id||'','Số điểm':String(v),'Số tiền':fmt(v*PT)+'đ','Nhận qua':method,'Lưu ý':'Điểm lưu trên trình duyệt của khách, đối chiếu lịch sử đặt bàn trước khi chuyển tiền.'},'TopChill đổi điểm').then(ok=>{
+    postForm('Đổi điểm: '+(USER.name||'')+' · '+v+' điểm · '+(USER.phone||''),{'Tên khách':USER.name||'','Số điện thoại':USER.phone||'','Mã thành viên':USER.id||'','Số điểm':String(v),'Số tiền':fmt(v*PT)+'đ','Nhận qua':method,'Lưu ý':'Điểm lưu trên trình duyệt của khách, đối chiếu lịch sử đặt bàn trước khi chuyển tiền.'},'TopChill đổi điểm').then(ok=>{demGui('doi_diem',ok);
     go.disabled=false;
     if(!ok){toast('Chưa gửi được yêu cầu đổi điểm, điểm của bạn còn nguyên. Gọi '+CONTACT.show+' để được hỗ trợ.',5000);return}
     USER.points-=v;syncPts();PTS_HIST.unshift([`Đổi điểm về ${method}`,'Hôm nay',-v]);renderPtsHist();rd.hidden=true;document.getElementById('actCash').classList.remove('on');
@@ -2065,7 +2067,7 @@ document.getElementById('regForm').onsubmit=e=>{e.preventDefault();
   const city=ct.selectedOptions[0]?ct.selectedOptions[0].textContent.trim():'',f={'Tên quán':n,'Thành phố':city,'Số điện thoại':ph,'Gửi lúc':new Date().toLocaleString('vi-VN'),'Trang':location.href};
   if(regPlan)f['Gói quan tâm']=regPlan;
   btn.disabled=true;btn.textContent='Đang gửi…';
-  postForm('Đăng ký chủ bar: '+n+' · '+city+' · '+ph,f,'TopChill chủ bar').then(ok=>{
+  postForm('Đăng ký chủ bar: '+n+' · '+city+' · '+ph,f,'TopChill chủ bar').then(ok=>{demGui('dang_ky_chu_bar',ok);
     btn.disabled=false;btn.textContent=ok?'Gửi đăng ký':'Gửi lại đăng ký';
     if(!ok){out.innerHTML=failHtml('Chưa gửi được đăng ký.');return}
     out.innerHTML=`<div class="reg-ok">✅ Đã nhận đăng ký "<b>${escH(n)}</b>". TopChill sẽ gọi <b class="num">${ph}</b> xác nhận trong 24h.</div>`;
