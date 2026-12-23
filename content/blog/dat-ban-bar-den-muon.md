@@ -11,13 +11,13 @@ city: hn
 bars: [cloud-sky-bar, top-of-hanoi, social-club-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đặt bàn bar đến muộn còn chỗ hay không là do quán quyết định, theo điều kiện đã xác nhận với bạn. Đừng mặc định bàn được giữ đến giờ đóng cửa. Khi biết sẽ trễ, gọi 0838 000 222 hoặc đầu mối đã xác nhận bàn, báo giờ đến mới và hỏi lại bàn còn được giữ không. Phần lớn quán không công bố hạn giữ bàn, nên hãy hỏi ngay lúc đặt.
+> **Trả lời nhanh:** Đặt bàn bar đến muộn còn chỗ hay không là do quán quyết định, theo điều kiện đã xác nhận với bạn. Đừng mặc định bàn được giữ đến giờ đóng cửa. Khi biết sẽ trễ, gọi 0838 000 222 hoặc đầu mối đã xác nhận bàn, báo giờ đến mới và hỏi lại bàn còn được giữ không. Nhiều quán không công bố sẵn thời gian giữ bàn trên website, nên hãy hỏi rõ ngay lúc đặt.
 
 Nội dung dành cho người từ 18 tuổi trở lên. Mỗi quán có cách giữ bàn riêng; các bước dưới đây giúp bạn hỏi đúng việc và không lỡ buổi hẹn.
 
 ## Trước hết, kiểm tra bạn đã có bàn xác nhận chưa
 
-Mở lại tin nhắn và tìm tên quán, ngày đi, số khách, giờ nhận bàn cùng người xác nhận. Nếu mới gửi yêu cầu, hãy hỏi tình trạng xử lý trước khi thông báo trễ. Khi đặt qua TopChill, ví dụ ở trang [Cloud Sky Bar](/bar/cloud-sky-bar/), tổng đài sẽ gọi xác nhận với quán. Gửi yêu cầu xong mà chưa có xác nhận thì bạn chưa chắc có bàn.
+Mở lại tin nhắn và tìm tên quán, ngày đi, số khách, giờ nhận bàn cùng người xác nhận. Nếu mới gửi yêu cầu đặt chỗ, hãy hỏi xem quán đã xác nhận bàn chưa trước khi báo đến trễ. Khi đặt qua TopChill, ví dụ ở trang [Cloud Sky Bar](/bar/cloud-sky-bar/), tổng đài sẽ gọi xác nhận với quán. Gửi yêu cầu xong mà chưa có xác nhận thì bạn chưa chắc có bàn.
 
 Bạn nên hỏi rõ ba việc: mốc nhận bàn đã thống nhất, cách liên lạc khi trễ và phương án nếu quá mốc. Xin câu trả lời bằng tin nhắn để cả nhóm cùng biết. Nếu xác nhận không nói thời hạn giữ, đừng tự lấy một con số từ kinh nghiệm ở quán khác.
 

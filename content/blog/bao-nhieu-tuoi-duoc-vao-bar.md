@@ -11,7 +11,7 @@ city: sg
 bars: [social-club-rooftop-bar, cloud-sky-bar, top-of-hanoi]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Người chưa đủ 18 tuổi không được uống rượu bia; cơ sở không được cung cấp dịch vụ vũ trường cho người chưa đủ 18 tuổi. Với bar nhà hàng hoặc rooftop, cần kiểm tra đúng loại dịch vụ và nội quy quán. Đủ 18 tuổi cũng không bảo đảm được vào mọi sự kiện. Nên chuẩn bị giấy tờ chứng minh tuổi và hỏi trước khi đi.
+> **Trả lời nhanh:** Người chưa đủ 18 tuổi không được uống rượu bia; cơ sở không được cung cấp dịch vụ vũ trường cho người chưa đủ 18 tuổi. Với bar nhà hàng hoặc rooftop, cần kiểm tra đúng loại dịch vụ và nội quy quán. Đủ 18 tuổi cũng chưa chắc vào được mọi sự kiện, vì còn tuỳ trang phục, vé hoặc giới hạn tuổi riêng của nơi tổ chức. Nên chuẩn bị giấy tờ chứng minh tuổi và hỏi trước khi đi.
 
 **Bao nhiêu tuổi được vào bar** cần được trả lời theo ba câu hỏi: bạn dùng dịch vụ gì, gọi đồ uống gì và quán nhận khách theo điều kiện nào. Không nên gom tất cả địa điểm có chữ “bar” thành một trường hợp.
 
@@ -36,7 +36,7 @@ Khoản 5 Điều 32 của [Luật 44/2019/QH14](https://congbao.chinhphu.vn/van
 
 Tiện nhất là mang thẻ căn cước hoặc hộ chiếu còn giá trị. Hãy hỏi quán chấp nhận loại giấy tờ nào, có cần bản gốc không, có nhận giấy tờ điện tử không. Đừng trông vào ảnh chụp giấy tờ hoặc thẻ học sinh, vì không phải quán nào cũng nhận.
 
-Mỗi người nên tự chuẩn bị, không dùng giấy tờ người khác. Đừng đăng ảnh giấy tờ lên bình luận công khai chỉ để hỏi điều kiện vào cửa. Có thể hỏi trước danh mục giấy tờ rồi xuất trình trực tiếp khi được yêu cầu.
+Mỗi người nên tự mang giấy tờ chính chủ, và không đăng ảnh giấy tờ tuỳ thân lên bình luận công khai khi hỏi quán. Có thể hỏi trước danh mục giấy tờ rồi xuất trình trực tiếp khi được yêu cầu.
 
 ## Ba rooftop, ba quy định khác nhau
 
@@ -67,7 +67,7 @@ Gọi 0838 000 222 để kiểm tra yêu cầu. Chỉ chốt kế hoạch sau kh
 ### Đủ 18 tuổi có chắc chắn vào được mọi bar không?
 Chưa chắc. Bạn còn phải theo nội quy quán và điều kiện của chương trình hôm đó.
 
-### Dưới 18 tuổi đi cùng cha mẹ có được dùng dịch vụ vũ trường?
+### Dưới 18 tuổi đi cùng cha mẹ có được dùng dịch vụ vũ trường không?
 Không. Quy định nêu trên không có ngoại lệ đi cùng cha mẹ.
 
 ### Chỉ uống nước ngọt thì vào đâu cũng được?

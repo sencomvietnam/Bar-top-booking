@@ -8,7 +8,7 @@ cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-
 coverAlt: "Khách bên quầy Skylight Nha Trang dưới ánh đèn sân thượng về đêm"
 tags: [Nha Trang, Rooftop, So sánh]
 city: nt
-bars: [skylight-nha-trang, altitude-rooftop-bar, sky-21-bar-va-bistro]
+bars: [skylight-nha-trang, altitude-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Skylight đáng tìm hiểu nếu nhóm ưu tiên rooftop có DJ và không khí tiệc. Altitude đáng cân nhắc nếu bạn muốn ngồi uống cocktail, ngắm vịnh trong không gian bar khách sạn. Giờ thường lệ đang công bố lần lượt là 17:00–00:45 và 17:00–00:00. Giá vé, bàn và lịch 31/12 hoặc 1/1 hãy gọi hỏi trước.
@@ -20,7 +20,7 @@ Nội dung dành cho người từ 18 tuổi trở lên. Chọn **Skylight hay A
 | Tiêu chí | Skylight Nha Trang | Altitude Rooftop Bar |
 |---|---|---|
 | Hướng trải nghiệm | Rooftop Beach Club, DJ, không gian mở | Cocktail, âm nhạc tuyển chọn, nhìn ra vịnh |
-| Giờ thường lệ | 17:00–00:45 | 17:00–00:00 |
+| Giờ thường lệ | 17:00–00:45 (nên hỏi lại ngày mở trong tuần) | 17:00–00:00 (hằng ngày) |
 | Vé vào cửa | Giá thay đổi theo thời điểm, cần hỏi | Khách sạn chưa công bố, cần hỏi |
 | Hợp với | Nhóm muốn nghe DJ, có hoạt động | Cặp đôi hoặc nhóm muốn ngồi ngắm cảnh |
 | Lịch 31/12 và tối 1/1 | Gọi xác nhận từng ngày | Gọi xác nhận từng ngày |
@@ -35,7 +35,7 @@ Nếu muốn vừa ngắm cảnh vừa nghe nhạc, hỏi vị trí bàn, khu v�
 
 ![Toàn cảnh sân thượng và tháp Skylight Nha Trang lúc chạng vạng](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-02-topchill.webp)
 
-Bạn nên hỏi bàn được xác nhận cụ thể hay chỉ ghi nhận mong muốn vị trí; nhất là khi muốn nhìn sân khấu hoặc ngồi xa loa.
+Bạn nên hỏi rõ quán có giữ đúng vị trí bàn bạn chọn hay chỉ ghi chú yêu cầu, nhất là khi cần chỗ nhìn sân khấu hoặc ngồi xa loa.
 
 ## Altitude: cân nhắc cho buổi ngồi ngắm vịnh
 
@@ -59,7 +59,7 @@ Nhóm nên yêu cầu phân biệt khoản trả để vào cửa, khoản gọi
 
 Giờ trong bảng là giờ thường lệ, không thay lịch lễ. Nếu đến đêm 31/12/2026, hỏi chương trình đếm ngược và thời điểm nhận khách. Nếu đi buổi tối 1/1/2027, nói rõ đó là một buổi khác. Không tự suy ra có pháo hoa hoặc nhìn được pháo hoa từ bàn.
 
-Xem [bar Nha Trang](/bar-nha-trang/), [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/) và [countdown Nha Trang](/blog/countdown-nha-trang/). Nếu hành trình có Đà Nẵng, lưu thêm [Sky 21 Bar & Bistro](/bar/sky-21-bar-va-bistro/) để tìm hiểu cho chặng đó.
+Xem [bar Nha Trang](/bar-nha-trang/), [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/) và [countdown Nha Trang](/blog/countdown-nha-trang/).
 
 ## Mẫu hỏi để quyết định giữa hai quán
 

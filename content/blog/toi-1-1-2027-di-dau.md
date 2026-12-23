@@ -30,7 +30,7 @@ Những lựa chọn trong bảng không phải xếp hạng và không khẳng 
 
 ## Hà Nội: Cloud Sky Bar nếu muốn ngồi trên cao
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) giới thiệu trên [trang chính thức](https://cloudskybar.com/) không gian rooftop trong phố cổ, có phục vụ món Việt. Với nhu cầu vừa ăn nhẹ vừa ngắm cảnh, bạn nên hỏi khu bàn, khả năng phục vụ món và giờ nhận bếp của tối 1/1.
+[Cloud Sky Bar](/bar/cloud-sky-bar/) giới thiệu trên [trang chính thức](https://cloudskybar.com/) không gian rooftop trong phố cổ, có phục vụ món Việt. Với nhu cầu vừa ăn nhẹ vừa ngắm cảnh, bạn nên hỏi khu bàn, thực đơn còn phục vụ không và giờ bếp nhận món cuối tối 1/1.
 
 Quán có bàn cao, quầy và chỗ ngồi ngoài trời. Nếu cần ngồi lâu hoặc có người không thích ghế cao, hãy hỏi đúng kiểu ghế trước khi chốt. Nếu chọn bàn ngoài trời, nhờ quán giải thích phương án khi thời tiết không phù hợp.
 
@@ -54,9 +54,9 @@ Hỏi bàn bạn định đặt nằm trong nhà hay ngoài trời, có xác nh�
 
 ## Chốt lịch và chi phí cho đúng tối 1/1
 
-Khi nhận tư vấn, hãy nhắc đủ ngày, tháng, năm và chữ “buổi tối”. Hỏi giờ mở cửa, giờ nhận khách cuối, giờ nhận món cuối và giờ kết thúc chương trình. Đừng tự dùng lịch thứ Sáu thường lệ để điền những ô còn thiếu.
+Khi nhận tư vấn, hãy nhắc đủ ngày, tháng, năm và chữ “buổi tối”. Hỏi giờ mở cửa, giờ nhận khách cuối, giờ nhận món cuối và giờ kết thúc chương trình. Đừng lấy lịch tối thứ Sáu ngày thường để suy ra giờ mở cửa hay chương trình tối lễ 1/1.
 
-Xin thực đơn áp dụng cho ngày lễ, hỏi vé vào cửa, mức chi tối thiểu nếu có và tổng chi phí sau thuế, phí. Nhóm nên thống nhất người liên hệ, giờ gặp và cách về. Bài [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/) giúp chuẩn bị các câu hỏi chung.
+Xin thực đơn áp dụng cho ngày lễ, hỏi vé vào cửa, mức chi tối thiểu nếu có và tổng chi phí sau thuế, phí. Nhóm nên thống nhất người liên hệ, giờ gặp và cách về. Bài [kinh nghiệm đi bar lần đầu](/blog/kinh-nghiem-di-bar-lan-dau/) giúp chuẩn bị các câu hỏi chung. Nếu bạn lên kế hoạch cho cả kỳ nghỉ 1–3/1/2027, xem thêm [Tết Dương lịch 2027 đi chơi đêm ở đâu](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 
 ## Mẫu tin nhắn đặt bàn tối đầu năm
 

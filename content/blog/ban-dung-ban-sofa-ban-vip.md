@@ -18,16 +18,16 @@ Nội dung dành cho người từ 18 tuổi trở lên. Bài này giúp chọn 
 
 Hãy đếm số người cần ghế ngồi cùng lúc, rồi mới xem tổng số khách. Nhóm bốn người thích đứng nghe nhạc có thể cần bố trí khác nhóm bốn người muốn ngồi trò chuyện cả tối. Nếu có người dễ mỏi chân, hãy nói ngay khi đặt.
 
-Với nhóm hai đến ba người, hỏi bàn nhỏ hoặc chỗ ở quầy trước khi chọn cả khu sofa. Với nhóm bốn đến sáu, yêu cầu xác nhận đủ chỗ ngồi thực tế. Nhóm bảy người trở lên nên hỏi sơ đồ và khả năng bố trí cạnh nhau, đừng tự hiểu một bàn lớn sẽ vừa tất cả.
+Với nhóm 2–3 người, nên hỏi bàn nhỏ hoặc chỗ ngồi quầy trước khi chọn cả khu sofa. Với nhóm 4–6 người, hãy hỏi rõ số ghế thực tế. Nhóm từ 7 người trở lên nên xin sơ đồ bàn và hỏi có kê liền nhau được không, đừng mặc định một bàn lớn sẽ ngồi vừa hết. Cần kín đáo hơn khu chung thì xem [thuê riêng bar hay đặt bàn VIP](/blog/thue-rieng-bar-hay-dat-ban-vip/); muốn tham khảo mức giá thì xem [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/).
 
 | Lựa chọn | Khi nên hỏi | Cần xác nhận |
 |---|---|---|
 | Bàn đứng | Nhóm thích đi lại, nghe nhạc | Có ghế không, để đồ ở đâu |
-| Sofa | Muốn ngồi lâu, cùng trò chuyện | Bao nhiêu chỗ ngồi, bàn có tách không |
+| Sofa | Muốn ngồi lâu, cùng trò chuyện | Bao nhiêu chỗ ngồi, có phải ngồi ghép với nhóm khác không |
 | VIP | Cần một vị trí hoặc tiện ích cụ thể | Vị trí, quyền sử dụng, điều kiện chi |
 | Nhiều bàn gần nhau | Nhóm vượt sức chứa một bàn | Có bảo đảm liền kề và chung hóa đơn không |
 
-Một sofa không tự bảo đảm yên tĩnh; bàn đứng cũng chưa chắc gần sân khấu. Hãy mô tả điều cần đạt: nhìn DJ, dễ nói chuyện, có ghế cho mọi người hoặc tránh luồng người qua lại. Nhờ người nhận bàn trả lời theo nhu cầu đó.
+Một sofa không tự bảo đảm yên tĩnh; bàn đứng cũng chưa chắc gần sân khấu. Hãy nói rõ điều nhóm ưu tiên: nhìn rõ DJ, dễ nói chuyện, có đủ ghế ngồi hay tránh lối đi đông người. Nhờ người nhận bàn trả lời theo nhu cầu đó.
 
 ## Trả tiền theo bàn hay theo đồ uống?
 
@@ -66,7 +66,7 @@ Gọi 0838 000 222 để kiểm tra tình trạng và chờ xác nhận trước
 ### Bốn người có bắt buộc đặt sofa không?
 Không. Hãy chọn theo số người cần ngồi và cách nhóm muốn chơi.
 
-### VIP có nghĩa là phòng riêng?
+### VIP có nghĩa là phòng riêng không?
 Không hẳn. Có nơi VIP chỉ là vị trí bàn, nên hãy nhờ quán mô tả rõ.
 
 ### Mức chi tối thiểu có phải tiền thuê bàn?
