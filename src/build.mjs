@@ -1560,7 +1560,11 @@ function barPage(b) {
   const title0 = ov && ov.title ? ov.title : clip(p ? `${b.name} ${c.name}: giá, menu, đặt bàn giảm ${b.deal}%` : (`${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn`.length <= 65 ? `${b.name} ${c.name}: giá, địa chỉ, giờ mở cửa, đặt bàn` : `${b.name} ${c.name}: giá, địa chỉ, đặt bàn`), 65);
   // Quán chưa xác nhận giờ: không hứa "giờ mở cửa" ở title. Quán nghi đóng cửa hoặc đang chờ xác nhận giữ nguyên.
   const title = hk || GIU_TITLE.has(b.slug) ? title0 : title0.replace(/, giờ mở cửa(?=,)/, '');
-  const desc = ov && ov.desc ? ov.desc : clip(`${b.name}, ${b.type.toLowerCase()} ở ${b.area}, ${c.name}.${hk ? ` Mở ${b.hours}.` : ''}${pk ? ` ${b.price[0]}k–${b.price[1]}k/người.` : ''} ${p ? `Đặt qua TopChill giảm ${b.deal}%${b.gpct ? `, giờ vàng giảm thêm ${b.gpct}%` : ''}${b.bonus ? ', ' + b.bonus.toLowerCase() : ''}.` : `${b.desc} Đặt bàn nhanh qua tổng đài TopChill.`}`, 160);
+  // Mô tả ngắn hơn 120 ký tự: thêm dòng nhạc của quán và phần có trên trang, không đổi câu ưu đãi.
+  const moTa = x => (`${b.name}, ${b.type.toLowerCase()} ở ${b.area}, ${c.name}.${hk ? ` Mở ${b.hours}.` : ''}${pk ? ` ${b.price[0]}k–${b.price[1]}k/người.` : ''}${x} ${p ? `Đặt qua TopChill giảm ${b.deal}%${b.gpct ? `, giờ vàng giảm thêm ${b.gpct}%` : ''}${b.bonus ? ', ' + b.bonus.toLowerCase() : ''}.` : `${b.desc} Đặt bàn nhanh qua tổng đài TopChill.`}`);
+  const them = ov && ov.desc || GIU_TITLE.has(b.slug) ? [''] : ['', b.music && b.music.length <= 60 ? ` Nhạc: ${b.music.replace(/\.$/, '')}.` : '', ' Xem ảnh không gian và mức chi tham khảo.', ' Xem ảnh không gian.'];
+  const du = [them[0], (them[1] || '') + (them[2] || ''), them[1] || '', them[2] || '', them[3] || ''].find((x, i) => i ? x && moTa(x).length >= 110 && moTa(x).length <= 160 : moTa(x).length >= 120) ?? '';
+  const desc = ov && ov.desc ? ov.desc : clip(moTa(du), 160);
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [b.name, b.path]];
   const menu = [];
   const where = [b.addr || b.ward, b.addr && b.addr.includes(b.area) ? '' : b.area, b.area && b.area.includes(c.name) ? '' : c.name].filter(Boolean).join(', ');
