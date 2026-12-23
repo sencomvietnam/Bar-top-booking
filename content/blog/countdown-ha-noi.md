@@ -19,7 +19,7 @@ Ba quán này nằm quanh khu Hoàn Kiếm. Giờ và giá chỉ được nêu k
 
 | Quán | Khu vực | Loại hình | Chương trình / giờ / giá (theo nguồn) | Trang quán |
 |---|---|---|---|---|
-| Cloud Sky Bar (JM Marvel Hotel), tầng 9 | Hoàn Kiếm, Hà Nội | Rooftop bar | Countdown Fireworks Party 31/12/2026: DJ 21:00–23:00, bốc thăm may mắn 23:00–23:30, DJ 23:30–23:59, đếm ngược và mục "Firework Show" lúc 23:59–00:00 theo lịch trình quán đăng (nên hỏi quán là xem pháo hoa hồ Hoàn Kiếm hay có hiệu ứng riêng), DJ 00:00–01:30 ngày 01/01/2027; có buffet. Combo 2 người từ 3.199.000 đồng (1 chai vang đỏ, buffet, 2 nước khoáng); vé đứng 825.000 đồng (kèm 1 ly bia, tối đa 30 vé); combo bàn 3–4 người từ 5.799.000 đồng. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5% | [Xem trang quán](/bar/cloud-sky-bar/) |
+| Cloud Sky Bar (JM Marvel Hotel), tầng 9 | Hoàn Kiếm, Hà Nội | Rooftop bar | Countdown Fireworks Party 31/12/2026: DJ 21:00–23:00, bốc thăm may mắn 23:00–23:30, DJ 23:30–23:59, đếm ngược và mục "Firework Show" lúc 23:59–00:00, DJ 00:00–01:30 ngày 01/01/2027; có buffet. Combo 2 người từ 3.199.000 đồng (1 chai vang đỏ, buffet, 2 nước khoáng); vé đứng 825.000 đồng (kèm 1 ly bia, tối đa 30 vé); combo bàn 3–4 người từ 5.799.000 đồng. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5% | [Xem trang quán](/bar/cloud-sky-bar/) |
 | Le Club Bar (Sofitel Legend Metropole) | Hoàn Kiếm, Hà Nội | Bar khách sạn | Bữa tối giao thừa (không phải countdown): New Year's Eve Buffet Dinner từ 18:30; 4.600.000 đồng/khách, hoặc 5.700.000 đồng/khách kèm gói rượu vang theo công bố | [Xem trang quán](/bar/le-club-bar-sofitel-legend-metropole/) |
 | Angelina (Sofitel Legend Metropole) | Hoàn Kiếm, Hà Nội | Nhà hàng–bar trong khách sạn | Đêm 31/12 có hai mục công bố riêng. Bữa tối 6 món từ 18:00: 5.000.000 đồng/khách, hoặc 6.900.000 đồng/khách kèm gói rượu vang theo công bố. Countdown từ 22:30: bắt buộc đặt bàn, 6.600.000 đồng/gói bàn, gồm DJ trực tiếp, 1 chai champagne hoặc vang tự chọn, đĩa trái cây, đĩa charcuterie và phô mai | [Xem trang quán](/bar/angelina-sofitel-legend-metropole/) |
 
@@ -123,7 +123,7 @@ Mỗi quán có điều kiện giữ bàn đêm lễ khác nhau, nên bạn hãy
 
 ### Cloud Sky Bar có giờ và giá cho đêm 31/12 chưa?
 
-Có. Quán đã đăng giờ và giá trên trang sự kiện chính thức, dưới dạng ảnh: DJ từ 21:00, đếm ngược và mục "Firework Show" lúc 23:59–00:00 theo lịch trình quán đăng (nên hỏi quán là xem pháo hoa hồ Hoàn Kiếm hay có hiệu ứng riêng); combo 2 người từ 3.199.000 đồng, vé đứng 825.000 đồng, chưa gồm 10% VAT và 15% phí phục vụ. Trang không nêu điều kiện giữ bàn, nên bạn hãy hỏi khi đặt.
+Có. Quán đã đăng giờ và giá trên trang sự kiện chính thức, dưới dạng ảnh: DJ từ 21:00, đếm ngược và mục "Firework Show" lúc 23:59–00:00; combo 2 người từ 3.199.000 đồng, vé đứng 825.000 đồng, chưa gồm 10% VAT và 15% phí phục vụ. Trang không nêu điều kiện giữ bàn, nên bạn hãy hỏi khi đặt.
 
 ### Nên đặt bàn đêm 31/12 trước mấy ngày?
 

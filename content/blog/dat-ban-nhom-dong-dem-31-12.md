@@ -32,10 +32,10 @@ Một lưu ý về sức chứa: dữ liệu của TopChill không ghi sức ch�
 
 Chỉ một vài quán đã công bố giá cho đêm 31/12, và đơn vị tính khác nhau. Bạn đọc kỹ đơn vị trước khi chia:
 
-- **Cloud Sky Bar (Hà Nội):** combo bàn 3 đến 4 người từ 5.799.000 đồng; combo VIP 4 đến 6 người từ 14.099.000 đến 16.299.000 đồng; vé đứng 825.000 đồng/người, tối đa 30 vé. Giá chưa gồm 10% VAT và 15% phí phục vụ. Phí mở rượu mang vào là 500.000 đồng/chai. Bảng giá chỉ có combo cho 3 đến 6 người, nên nhóm đông hơn cần hỏi quán ghép bàn thế nào. Ví dụ nhóm 8 người lấy hai combo bàn 4 người là từ 11.598.000 đồng, chưa gồm phí và thuế.
-- **Angelina (Hà Nội):** gói bàn đếm ngược 6.600.000 đồng/gói, bắt buộc đặt bàn. Trang không nói một gói ngồi mấy người, nên đừng tự chia theo đầu người.
-- **Social Club Rooftop (Sài Gòn):** đặt bàn có mức chi tối thiểu 20.000.000++ đồng/bàn, trang không nói bàn ngồi mấy người.
-- **Horizon (Đà Nẵng):** 1.500.000 đồng nett/khách, tính theo người nên dễ chia nhất: nhóm 10 người là 15.000.000 đồng.
+- **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** combo bàn 3 đến 4 người từ 5.799.000 đồng; combo VIP 4 đến 6 người từ 14.099.000 đến 16.299.000 đồng; vé đứng 825.000 đồng/người, tối đa 30 vé. Giá chưa gồm 10% VAT và 15% phí phục vụ. Phí mở rượu mang vào là 500.000 đồng/chai. Bảng giá chỉ có combo cho 3 đến 6 người, nên nhóm đông hơn cần hỏi quán ghép bàn thế nào. Ví dụ nhóm 8 người lấy hai combo bàn 4 người là từ 11.598.000 đồng, chưa gồm phí và thuế.
+- **[Angelina](/bar/angelina-sofitel-legend-metropole/) (Hà Nội):** gói bàn đếm ngược 6.600.000 đồng/gói, chưa gồm 5% phí phục vụ và thuế, bắt buộc đặt bàn. Trang không nói một gói ngồi mấy người, nên đừng tự chia theo đầu người.
+- **[Social Club Rooftop](/bar/social-club-rooftop-bar/) (Sài Gòn):** đặt bàn có mức chi tối thiểu 20.000.000++ đồng/bàn, trang không nói bàn ngồi mấy người.
+- **[Horizon](/bar/horizon-bar/) (Đà Nẵng):** 1.500.000 đồng nett/khách, tính theo người nên dễ chia nhất: nhóm 10 người là 15.000.000 đồng.
 
 Nguồn (xem ngày 09/12/2026, mở lại 23/12/2026): [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/). Giá của Horizon (xem ngày 23/12/2026) lấy từ [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027), trang du lịch dẫn lại khách sạn.
 
@@ -80,7 +80,7 @@ Xem lịch từng thành phố ở [countdown Hà Nội](/blog/countdown-ha-noi/
 
 - [New Phương Đông](/bar/new-phuong-dong/), Hải Châu, club: mở 20:00 đến 03:00, mức chi tham khảo 450.000 đến 1.350.000 đồng/người.
 - [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/), beach club: mở 07:00 đến 02:00, DJ cuối tuần, mức chi tham khảo 450.000 đến 950.000 đồng/người. Đêm 31/12/2026 là thứ Năm, nên hãy hỏi quán có DJ không.
-- [Louisiane Brewhouse](/bar/louisiane-brewhouse/), Nha Trang, pub: mở 07:00 đến 01:00, nhạc sống tối thứ Sáu và thứ Bảy, mức chi tham khảo 350.000 đến 950.000 đồng/người. Lịch nhạc sống ngày thường không áp dụng cho thứ Năm 31/12.
+- [Louisiane Brewhouse](/bar/louisiane-brewhouse/), Nha Trang, pub: mở 07:00 đến 01:00, nhạc sống tối thứ Sáu và thứ Bảy, mức chi tham khảo 350.000 đến 950.000 đồng/người. Lịch nhạc sống cuối tuần không rơi vào thứ Năm 31/12, nên bạn gọi hỏi quán xem đêm lễ có ban nhạc không.
 - [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), Thắng Tam, Vũng Tàu, rooftop: mở 17:00 đến 02:00, DJ từ khoảng 22:00, mức chi tham khảo 400.000 đến 700.000 đồng/người.
 
 ![Không gian Sailing Club Nha Trang, beach club ở phường Nha Trang](/img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-01-topchill.webp)

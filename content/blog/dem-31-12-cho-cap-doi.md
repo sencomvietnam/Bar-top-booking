@@ -10,7 +10,7 @@ tags: [Cặp đôi, Countdown, Giao thừa]
 bars: [angelina-sofitel-legend-metropole, cloud-sky-bar, social-club-rooftop-bar, skylight-nha-trang, the-haflington, workshop14, the-rabbit-hole, drinking-va-healing]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Hai người muốn ngồi yên, nói chuyện được thì chọn kiểu tối trước, chọn quán sau. Muốn ăn tối rồi về trước giờ đếm ngược: [Angelina](/bar/angelina-sofitel-legend-metropole/) có bữa tối 6 món từ 18:00, 5.000.000 đồng/khách. Muốn ngồi rooftop chờ nửa đêm: [Cloud Sky Bar](/bar/cloud-sky-bar/) có combo 2 người từ 3.199.000 đồng, [Social Club Rooftop](/bar/social-club-rooftop-bar/) bán vé 3.500.000 đồng/người. Muốn tránh đám đông: các cocktail bar ngày thường, nhưng giờ đêm 31/12 phải gọi hỏi. Giữ bàn hai người: gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+> **Trả lời nhanh:** Hai người muốn ngồi yên, nói chuyện được thì chọn kiểu tối trước, chọn quán sau. Muốn ăn tối rồi về trước giờ đếm ngược: [Angelina](/bar/angelina-sofitel-legend-metropole/) có bữa tối 6 món từ 18:00, 5.000.000 đồng/khách (chưa phí, thuế). Muốn ngồi rooftop chờ nửa đêm: [Cloud Sky Bar](/bar/cloud-sky-bar/) có combo 2 người từ 3.199.000 đồng (chưa phí, thuế), [Social Club Rooftop](/bar/social-club-rooftop-bar/) bán vé 3.500.000 đồng nett/người. Muốn tránh đám đông: các cocktail bar ngày thường, nhưng giờ đêm 31/12 phải gọi hỏi. Giữ bàn hai người: gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Nếu bạn đang tìm **đêm 31/12 đi đâu cho cặp đôi**, đừng bắt đầu bằng tên quán. Hãy hỏi cả hai muốn gì: một bữa tối yên rồi về, ngồi trên cao đợi đồng hồ điểm 0 giờ, hay một ly cocktail ở chỗ ít người. Mỗi kiểu có một nhóm quán và một mức chi khác nhau.
 
@@ -61,7 +61,7 @@ Nguồn: [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-se
 
 Tầng 24 Hôtel des Arts Saigon (khu Quận 3 cũ). Countdown Party 2027 bắt đầu từ 21:00 đến khuya, có DJ và hiệu ứng hình ảnh. Vé vào cửa 3.500.000 đồng nett/người, gồm 2 đồ uống, đã có VAT và phí phục vụ. Hai người là 7.000.000 đồng. Bàn đặt riêng có mức chi tối thiểu 20.000.000++ đồng/bàn; ký hiệu "++" thường hiểu là chưa gồm phí phục vụ và thuế. Trang không nói bàn ngồi mấy người, nên cặp đôi hãy hỏi trước khi chọn bàn.
 
-- Giờ ngày thường (tham khảo): 15:00 đến 00:00
+- Giờ ngày thường (tham khảo): 15:00 đến 00:00 (thứ Sáu và thứ Bảy đến 01:00)
 - Mức chi ngày thường (tham khảo): 450.000 đến 1.350.000 đồng/người
 
 Nguồn: [Hôtel des Arts Saigon, festive season 2026](https://www.hoteldesartssaigon.com/festive-season-2026/), xem ngày 23/12/2026.
@@ -70,7 +70,7 @@ Nguồn: [Hôtel des Arts Saigon, festive season 2026](https://www.hoteldesartss
 
 ### Skylight Nha Trang, tầng 43
 
-Theo trang sự kiện của quán, đêm 31/12 Skylight mở từ 17:00 đến 01:00, có DJ, vũ công và đếm ngược lúc nửa đêm. Giá vé và chương trình chi tiết chưa thấy công bố tính đến 23/12/2026. Quán nói chương trình nhìn ra pháo hoa trên vịnh, nhưng pháo hoa ở Nha Trang theo báo chí là loại tầm thấp, nên hãy hỏi quán chỗ ngồi nào nhìn được. Khách dưới 18 tuổi không vào khu bar sau 21:00. Quán không nhận đồ bơi hay đồ ngủ.
+Theo trang sự kiện của quán, đêm 31/12 [Skylight](/bar/skylight-nha-trang/) mở từ 17:00 đến 01:00, có DJ, vũ công và đếm ngược lúc nửa đêm. Giá vé và chương trình chi tiết chưa thấy công bố tính đến 23/12/2026. Quán nói chương trình nhìn ra pháo hoa trên vịnh, nhưng pháo hoa ở Nha Trang theo báo chí là loại tầm thấp (xem [bài countdown Nha Trang](/blog/countdown-nha-trang/)), nên hãy hỏi quán chỗ ngồi nào nhìn được. Khách dưới 18 tuổi không vào khu bar sau 21:00. Quán không nhận đồ bơi hay đồ ngủ.
 
 Nguồn: [Skylight Nha Trang, Countdown 2027](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/), xem ngày 23/12/2026.
 

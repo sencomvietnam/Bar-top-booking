@@ -43,7 +43,7 @@ Xem toàn bộ danh sách tại trang [bar Hoàn Kiếm](/bar-hoan-kiem/) và [b
 
 ### Cloud Sky Bar
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) trên tầng 9 khách sạn JM Marvel, 16 Hàng Da, nhìn bao quát mái nhà phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp du khách lưu trú quanh phố cổ.
+[Cloud Sky Bar](/bar/cloud-sky-bar/) trên tầng 9 khách sạn JM Marvel, Hoàn Kiếm, nhìn bao quát mái nhà phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp du khách lưu trú quanh phố cổ.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -104,7 +104,7 @@ Xem thêm [club Hà Nội](/club-ha-noi/) và [jazz bar](/blog/jazz-bar/).
 |---|---|---|---|
 | Lighthouse Sky Bar | Sky bar | 27 Hàng Bè | Từ 500k/người |
 | Moonlight Sky Bar | Sky bar | 94 Mã Mây | Từ 400k/người |
-| Cloud Sky Bar | Sky bar | 16 Hàng Da | Từ 400k/người |
+| Cloud Sky Bar | Sky bar | JM Marvel Hotel, Hoàn Kiếm | Từ 400k/người |
 | Nê Cocktail Bar | Cocktail vị Việt | 3B Tống Duy Tân | Từ 300k/người |
 | The Black Sheep | Cocktail, DJ | 28 Tống Duy Tân | Từ 350k/người |
 | Bee'Znees | Speakeasy, jazz | 163 Phùng Hưng | Từ 300k/người |

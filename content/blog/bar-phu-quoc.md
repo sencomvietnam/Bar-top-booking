@@ -65,7 +65,7 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 
 [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) nằm trên tầng 19 của InterContinental Phu Quoc Long Beach Resort, nhìn toàn cảnh biển Bãi Trường và hoàng hôn. Nội thất theo chủ đề thần thoại biển cả. Thực đơn có cocktail đa dạng, danh sách Champagne cùng rượu ngâm tự làm, có DJ chơi trực tiếp.
 
-- Giờ mở cửa: 17:00 – 00:00
+- Giờ mở cửa: 17:00 – 23:00
 - Phù hợp: hẹn hò, gặp gỡ bạn bè
 - Mức chi tham khảo: từ 450.000đ/người
 

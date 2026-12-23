@@ -1512,7 +1512,7 @@ function barPage(b) {
   const menu = [];
   const where = [b.addr || b.ward, b.addr && b.addr.includes(b.area) ? '' : b.area, b.area && b.area.includes(c.name) ? '' : c.name].filter(Boolean).join(', ');
   const faq = [];
-  if (hk) faq.push({ q: `${b.name} mở cửa mấy giờ?`, a: `${b.name} mở cửa từ ${b.hours}.${b.gpct ? ` Giờ vàng ${b.gLabel} được giảm thêm ${b.gpct}% khi đặt bàn qua TopChill.` : ''} Giờ có thể thay đổi vào dịp lễ, nên gọi ${CFG.hotline} để xác nhận.` });
+  if (hk) faq.push({ q: `${b.name} mở cửa mấy giờ?`, a: `${b.name} mở cửa từ ${b.hours}${b.facts?.openDays ? ` (${b.facts.openDays})` : ''}.${b.gpct ? ` Giờ vàng ${b.gLabel} được giảm thêm ${b.gpct}% khi đặt bàn qua TopChill.` : ''} Giờ có thể thay đổi vào dịp lễ, nên gọi ${CFG.hotline} để xác nhận.` });
   // Quán chưa có trường hoursKnown: bỏ giờ mở cửa nhưng giữ nguyên câu giờ vàng đang có (không bỏ chữ khuyến mãi).
   else if (b.hoursKnown === undefined && b.gpct) faq.push({ q: `${b.name} mở cửa mấy giờ?`, a: `Giờ mở cửa của ${b.name} chưa được xác minh, nên gọi ${CFG.hotline} để xác nhận trước khi đi. Giờ vàng ${b.gLabel} được giảm thêm ${b.gpct}% khi đặt bàn qua TopChill.` });
   if (pk || menu.length) faq.push({ q: `Đi ${b.name} hết bao nhiêu tiền?`, a: `${pk ? `Mức chi tham khảo ${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ mỗi người.` : ''} ${menu.length ? `Đồ uống nổi bật: ${menu.map(m => `${m[0]} ${fmt(m[1])}.000đ`).join(', ')}.` : ''}${p ? ` Đặt qua TopChill được giảm ${b.deal}% tổng bill.` : ''}`.trim() });
@@ -1558,7 +1558,7 @@ function barPage(b) {
     <h2 style="margin-top:28px">Thông tin cần biết</h2>
     <table class="info"><tbody>
       <tr><th scope="row">${HIDE_ADDR ? 'Khu vực' : 'Địa chỉ'}</th><td>${esc(where)}${HIDE_ADDR ? ADDR_ASK : ''}</td></tr>
-      <tr><th scope="row">Giờ mở cửa</th><td>${esc(hoursTxt(b))}</td></tr>
+      <tr><th scope="row">Giờ mở cửa</th><td>${esc(hoursTxt(b))}${hk && b.facts?.openDays ? ` (${esc(b.facts.openDays)})` : ''}</td></tr>
       ${b.gpct ? `<tr><th scope="row">Giờ vàng</th><td>${b.gLabel}, giảm thêm ${b.gpct}%</td></tr>` : ''}
       <tr><th scope="row">Mức chi</th><td>${pk ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ / người${b.priceEst ? ' <small>(tham khảo)</small>' : ''}` : 'Gọi để giữ bàn'}<br><small><a href="tel:${TELN}"><i class="ic ic-call" aria-hidden="true"></i> Gọi để giữ bàn</a></small></td></tr>
       ${b.music ? `<tr><th scope="row">Nhạc</th><td>${esc(b.music)}</td></tr>` : ''}

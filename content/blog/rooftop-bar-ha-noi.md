@@ -48,7 +48,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 ### Cloud Sky Bar
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) nằm trên tầng 9 khách sạn JM Marvel, số 16 Hàng Da. Từ sân thượng bạn nhìn bao quát mái nhà và đường chân trời phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp ngồi lâu trò chuyện.
+[Cloud Sky Bar](/bar/cloud-sky-bar/) nằm trên tầng 9 khách sạn JM Marvel, Hoàn Kiếm. Từ sân thượng bạn nhìn bao quát mái nhà và đường chân trời phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp ngồi lâu trò chuyện.
 
 - Khu vực: Hoàn Kiếm, gần chợ Hàng Da
 - Phù hợp: nhóm bạn, du khách ở quanh phố cổ
@@ -107,7 +107,7 @@ Nếu muốn không khí sôi động hơn, xem thêm các club và bar có nh�
 
 ### Rooftop bar Hà Nội nào gần hồ Hoàn Kiếm?
 
-Lighthouse Sky Bar (27 Hàng Bè), Moonlight Sky Bar (94 Mã Mây) và Cloud Sky Bar (16 Hàng Da) đều nằm trong phố cổ, đi bộ ra hồ Hoàn Kiếm chỉ vài phút.
+Lighthouse Sky Bar (27 Hàng Bè), Moonlight Sky Bar (94 Mã Mây) và Cloud Sky Bar (khách sạn JM Marvel) đều nằm trong phố cổ, đi bộ ra hồ Hoàn Kiếm chỉ vài phút.
 
 ### Đi rooftop bar Hà Nội hết bao nhiêu tiền?
 
