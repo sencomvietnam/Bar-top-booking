@@ -240,6 +240,7 @@
         <div class="fld"><label for="f_rating">Điểm đánh giá</label><input id="f_rating" type="number" inputmode="decimal" min="1" max="5" step="0.1"></div>
         <div class="fld"><label for="f_reviews">Số đánh giá</label><input id="f_reviews" type="number" inputmode="numeric" min="0"></div>
       </div>
+      <div class="fld"><label for="f_status">Trạng thái quán</label><select id="f_status"><option value="">Đang nhận đặt bàn</option><option value="paused">Tạm ngừng nhận đặt bàn</option><option value="closed">Đã ngừng hoạt động</option></select><small class="help">Tạm ngừng hoặc đã ngừng: trang quán vẫn còn nhưng không có nút đặt bàn, và quán rời khỏi mọi danh sách.</small></div>
       <label class="chk"><input type="checkbox" id="f_hidden"> Ẩn bar này khỏi web (tạm ngưng hợp tác)</label>
 
       <div class="bar-acts">
@@ -285,7 +286,7 @@ function cityName(id){var c=D.cities.filter(function(x){return x.id===id})[0];re
 function renderList(){var q=slug($('q').value||'');
   $('list').innerHTML=data.bars.filter(function(b){return !q||slug(b.name+' '+b.area+' '+cityName(b.city)).indexOf(q)>=0}).map(function(b){
     var th=b.images&&b.images[0]?'<img src="'+esc(imgUrl(b.images[0]))+'" alt="">':'<span class="ph0"></span>';
-    var tg=b.hidden?'<span class="tag off">ẨN</span>':b.partner===false?'<span class="tag off">CHƯA HT</span>':b.pin?'<span class="tag top">TOP '+b.pin+'</span>':b.boost==='top'?'<span class="tag top">TOP</span>':b.boost==='hot'?'<span class="tag hot">HOT</span>':'';
+    var tg=b.hidden?'<span class="tag off">ẨN</span>':b.status?'<span class="tag off">'+(b.status==='closed'?'NGỪNG HĐ':'TẠM NGỪNG')+'</span>':b.partner===false?'<span class="tag off">CHƯA HT</span>':b.pin?'<span class="tag top">TOP '+b.pin+'</span>':b.boost==='top'?'<span class="tag top">TOP</span>':b.boost==='hot'?'<span class="tag hot">HOT</span>':'';
     return '<button type="button" class="it'+(cur&&cur.id===b.id?' on':'')+'" data-id="'+b.id+'">'+th+'<span><b>'+esc(b.name)+'</b><small>'+esc(cityName(b.city))+' · '+esc(b.type)+' · -'+b.deal+'%</small></span>'+tg+'</button>'}).join('')||'<p class="help">Không có bar nào khớp.</p>'}
 $('q').oninput=renderList;
 $('list').onclick=function(e){var b=e.target.closest('[data-id]');if(!b)return;if(dirty&&!confirmLeave())return;edit(+b.dataset.id);if(matchMedia('(max-width:900px)').matches)$('form').scrollIntoView({behavior:'smooth'})};
@@ -303,7 +304,7 @@ function edit(id){
   F.forEach(function(k){$('f_'+k).value=cur[k]==null?'':cur[k]});
   $('f_open').value=cur.hours.slice(0,5);$('f_close').value=cur.hours.slice(8,13);
   $('f_pmin').value=cur.price[0];$('f_pmax').value=cur.price[1];
-  $('f_note').value=cur.bonusNote||'';$('f_partner').checked=cur.partner!==false;$('f_nohours').checked=cur.hoursKnown===false;$('partnerHint').hidden=$('f_partner').checked;$('f_until').value=cur.promoUntil||'';$('f_boost').value=cur.boost||'';$('f_pin').value=cur.pin||'';$('f_hidden').checked=!!cur.hidden;
+  $('f_note').value=cur.bonusNote||'';$('f_partner').checked=cur.partner!==false;$('f_nohours').checked=cur.hoursKnown===false;$('partnerHint').hidden=$('f_partner').checked;$('f_until').value=cur.promoUntil||'';$('f_boost').value=cur.boost||'';$('f_pin').value=cur.pin||'';$('f_hidden').checked=!!cur.hidden;$('f_status').value=cur.status||'';
   pics=(cur.images||[]).map(function(p){return{path:p,url:imgUrl(p)}});
   renderPics();renderMenu();$('descC').textContent=($('f_desc').value.length)+'/400';
   say($('msg'),'');dirty=false;renderList();
@@ -360,7 +361,7 @@ $('form').onsubmit=function(e){e.preventDefault();
   var b={};F.forEach(function(k){b[k]=$('f_'+k).value.trim()});
   b.name=name;b.deal=deal;b.gpct=gp;b.rating=Math.max(1,Math.min(5,+b.rating||4.5));b.reviews=Math.max(0,parseInt(b.reviews)||0);
   b.hours=$('f_open').value+' – '+$('f_close').value;b.hoursKnown=!$('f_nohours').checked;b.price=[pmin,pmax||pmin];b.priceKnown=!!(pmin||pmax);b.partner=$('f_partner').checked;
-  b.bonusNote=$('f_note').value.trim();b.promoUntil=$('f_until').value||'';b.boost=$('f_boost').value||null;{const pn=parseInt($('f_pin').value,10);if(pn>0)b.pin=pn;else delete b.pin;}b.hidden=$('f_hidden').checked;
+  b.bonusNote=$('f_note').value.trim();b.promoUntil=$('f_until').value||'';b.boost=$('f_boost').value||null;{const pn=parseInt($('f_pin').value,10);if(pn>0)b.pin=pn;else delete b.pin;}b.hidden=$('f_hidden').checked;if(cur.status||$('f_status').value)b.status=$('f_status').value;
   b.menu=(cur.menu||[]).filter(function(m){return String(m[0]).trim()}).map(function(m){return[String(m[0]).trim(),+m[1]||0]});
   var isNew=!cur.id,sl=slug(name)||'bar',files=[],stamp=Date.now().toString(36);
   var btn=$('save');btn.disabled=true;say($('msg'),'Đang tải ảnh và đăng…','wait');
@@ -390,7 +391,7 @@ var evId=null;
 function todayVN(){return new Date(Date.now()+7*3600e3).toISOString().slice(0,10)}
 function barName(id){var b=(data.bars||[]).find(function(x){return x.id===id});return b?b.name:'(bar đã xoá)'}
 function renderEvents(){
-  var bars=(data.bars||[]).filter(function(b){return !b.hidden}).slice().sort(function(a,b){return a.name.localeCompare(b.name,'vi')});
+  var bars=(data.bars||[]).filter(function(b){return !b.hidden&&!b.status}).slice().sort(function(a,b){return a.name.localeCompare(b.name,'vi')});
   $('ev_bar').innerHTML=bars.map(function(b){return '<option value="'+b.id+'">'+esc(b.name)+' – '+esc(b.area||'')+'</option>'}).join('');
   var ev=(data.events||[]).slice().sort(function(a,b){return (a.date+a.start).localeCompare(b.date+b.start)}),t=todayVN();
   $('evList').innerHTML=ev.length?ev.map(function(e){var past=e.date<t;return '<div style="display:flex;gap:8px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:10px;'+(past?'opacity:.5':'')+'"><div style="flex:1;min-width:0"><b>'+esc(e.name)+'</b><br><small>'+e.date.split('-').reverse().join('/')+' · '+esc(e.start)+' · '+esc(barName(e.barId))+(past?' · đã qua':'')+'</small></div><button type="button" class="btn" data-evedit="'+e.id+'">Sửa</button><button type="button" class="btn" data-evdel="'+e.id+'">Xoá</button></div>'}).join(''):'<p class="help">Chưa có sự kiện nào.</p>';
@@ -419,7 +420,7 @@ $('evSave').onclick=function(){
 /* ---------- ghép bàn ---------- */
 var gbId=null;
 function gbWho(a,b){a=+a||0;b=+b||0;return [a?a+' nam':'',b?b+' nữ':''].filter(Boolean).join(' + ')||'—'}
-function gbBars(){var c=$('gb_city').value;$('gb_bar').innerHTML='<option value="">Chưa chọn quán</option>'+(data.bars||[]).filter(function(b){return !b.hidden&&b.city===c}).sort(function(a,b){return a.name.localeCompare(b.name,'vi')}).map(function(b){return '<option value="'+b.id+'">'+esc(b.name)+'</option>'}).join('')}
+function gbBars(){var c=$('gb_city').value;$('gb_bar').innerHTML='<option value="">Chưa chọn quán</option>'+(data.bars||[]).filter(function(b){return !b.hidden&&!b.status&&b.city===c}).sort(function(a,b){return a.name.localeCompare(b.name,'vi')}).map(function(b){return '<option value="'+b.id+'">'+esc(b.name)+'</option>'}).join('')}
 function renderGhep(){setTimeout(renderOk);setTimeout(gbKeyUI);
   if(!$('gb_city').options.length){var cs=(D&&D.cities)||[];$('gb_city').innerHTML=cs.map(function(c){return '<option value="'+c.id+'">'+esc(c.name)+'</option>'}).join('');$('gb_city').onchange=gbBars;gbBars();$('gb_date').value=todayVN()}
   var L=(data.ghepban||[]).slice().sort(function(a,b){return (a.date+a.time).localeCompare(b.date+b.time)}),t=todayVN();

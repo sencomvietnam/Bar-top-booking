@@ -4541,6 +4541,7 @@
         "/img/bars/dn/61-new-phuong-dong/new-phuong-dong-club-da-nang-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://vinwonders.com/vi/wonderpedia/news/bar-da-nang-review-20-quan-bar-hot-va-kinh-nghiem-di-bar-chi-tiet/",
@@ -6616,6 +6617,7 @@
         "/img/bars/hn/86-bee-znees/bee-znees-cocktail-bar-ha-noi-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "paused",
       "partner": false,
       "sources": [
         "https://vietcetera.com/en/vietnam-bar-week-2023-9-hidden-bars-for-unparalleled-experiences",
@@ -7220,9 +7222,9 @@
         1100
       ],
       "priceKnown": true,
-      "music": "Deep house, hip-hop, R&B",
+      "music": "EDM, big-room, open format",
       "dress": "",
-      "desc": "Hero Club là club tại 42M Yên Phụ, Trúc Bạch, Ba Đình, với nội thất phong cách công nghiệp, tranh tường siêu anh hùng và quầy DJ đặt trong một chiếc xe tải cũ. Âm nhạc chủ yếu là deep house, hip-hop và R&B, thường có DJ khách mời và sự kiện vào cuối tuần. Quán thu hút cả khách địa phương lẫn người nước ngoài, phù hợp với những ai thích không khí club gần gũi, cá tính.",
+      "desc": "Hero Club là club tại 42M Yên Phụ, Trúc Bạch, Ba Đình, với nội thất phong cách công nghiệp, tranh tường siêu anh hùng và quầy DJ đặt trong một chiếc xe tải cũ. Âm nhạc chủ yếu là EDM, big-room và open format, thường có DJ khách mời và sự kiện vào cuối tuần. Quán thu hút cả khách địa phương lẫn người nước ngoài, phù hợp với những ai thích không khí club gần gũi, cá tính.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -7341,7 +7343,7 @@
         "checked": "2026-12-23",
         "hoursNote": "các nguồn công khai ghi khác nhau, nên gọi hỏi trước khi đi",
         "notes": [
-          "Hero Club hợp người thích deep house, hip-hop và R&B hơn là EDM sân khấu lớn. Khách Việt và khách nước ngoài ngồi lẫn nhau, DJ khách mời ghé thường xuyên.",
+          "Hero Club hợp người thích EDM, big-room và open format. Khách Việt và khách nước ngoài ngồi lẫn nhau, DJ khách mời ghé thường xuyên.",
           "Quán có hai tầng. Muốn ngồi tầng 1 thì bạn báo ngay khi đặt."
         ],
         "price": "Khoảng 400.000đ–1.100.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
@@ -7353,6 +7355,10 @@
           {
             "n": "VinWonders",
             "u": "https://vinwonders.com/en/news/hanoi-night-clubs-top-11-choices"
+          },
+          {
+            "n": "Hero Club",
+            "u": "https://heroclubhanoi.com/"
           }
         ]
       }
@@ -16180,6 +16186,7 @@
         "/img/bars/vt/197-finno-messymood/finno-messymood-rooftop-vung-tau-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "paused",
       "partner": false,
       "sources": [
         "https://mytour.vn/en/blog/doi-song/top-6-famous-rooftop-bars-in-vung-tau-mytour.html",
@@ -16246,6 +16253,7 @@
         "/img/bars/vt/198-gazebo-beach-front-lounge-cafe/gazebo-beach-front-lounge-cafe-lounge-vung-tau-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://mia.vn/cam-nang-du-lich/top-beach-bar-vung-tau-19080",
