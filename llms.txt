@@ -18,7 +18,7 @@
 - [Hero Club](https://topchill.vn/bar/hero-club/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Ba Đình. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1100k/người. Nhạc: Deep house, hip-hop, R&B
 - [Track 42](https://topchill.vn/bar/track-42/): Club, Ba Đình. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1200k/người. Nhạc: Mainstream, EDM
 - [Maxx Bar & Lounge](https://topchill.vn/bar/maxx-bar-va-lounge/): Lounge, Hoàn Kiếm. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người. Nhạc: DJ, nhạc sàn
-- [Cosmos Club](https://topchill.vn/bar/cosmos-club/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Hoàn Kiếm. Giờ: 21:00 – 04:00. Khoảng 500k–1300k/người. Nhạc: House, tech house, EDM
+- [Cosmos Club](https://topchill.vn/bar/cosmos-club/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Hoàn Kiếm. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1300k/người. Nhạc: House, tech house, EDM
 - [Bauhaus](https://topchill.vn/bar/bauhaus/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Quận Hoàn Kiếm. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [FEIN](https://topchill.vn/bar/fein/) (Điểm TopChill 8.4/10, điểm biên tập): Club, Quận Hoàn Kiếm. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [House of Barbaard Hanoi](https://topchill.vn/bar/house-of-barbaard-hanoi/) (Điểm TopChill 8.4/10, điểm biên tập): Club, Quận Ba Đình. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
@@ -46,7 +46,7 @@
 - [Bar tổ chức sinh nhật Sài Gòn](https://topchill.vn/bar-sinh-nhat-sai-gon/): Khu 13 Sài Gòn, D-Rave Club SGN, CINÉ Saigon, District K, Weeknd SGN
 - [Bar cho nhóm đông Sài Gòn](https://topchill.vn/bar-nhom-dong-sai-gon/): Aplus Saigon, CINÉ Saigon, District K, Weeknd SGN, Khu 13 Sài Gòn
 - [Bar tiếp khách Sài Gòn](https://topchill.vn/bar-tiep-khach-sai-gon/): Fetti Social Club, Astrix Saigon, Ocean Bar & Lounge, Bam Bam, Hợp Sky Bar
-- [Canalis Club](https://topchill.vn/bar/canalis-club/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Quận 3. Giờ: 20:30 – 03:30. 500k–1200k/người. Nhạc: Vinahouse
+- [Canalis Club](https://topchill.vn/bar/canalis-club/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Quận 3. Giờ: Mở tối đến khuya, gọi xác nhận. 500k–1200k/người. Nhạc: Vinahouse
 - [Khu 13 Sài Gòn](https://topchill.vn/bar/khu-13-sai-gon/) (Điểm TopChill 8.6/10, điểm biên tập) (sức chứa ~200 khách, có khu VIP): Club, Quận 1. Giờ: Mở tối đến khuya, gọi xác nhận. 400k–1000k/người. Nhạc: Techno, House, Minimal, Underground, Hip-hop
 - [Frolic Bar](https://topchill.vn/bar/frolic-bar/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Quận 1. Giờ: 20:00 – 03:00. 300k–700k/người. Nhạc: DJ, drag show
 - [Carmen Bar](https://topchill.vn/bar/carmen-bar/): Jazz bar, Quận 1. Giờ: 19:00 – 01:00. 300k–800k/người. Nhạc: Latin, Flamenco, nhạc Pháp (live)
@@ -119,7 +119,7 @@
 - [Sailing Club Nha Trang](https://topchill.vn/bar/sailing-club-nha-trang/) (Điểm TopChill 8.5/10, điểm biên tập): Beach club, Phường Nha Trang (Lộc Thọ cũ). Giờ: 07:00 – 02:00. Khoảng 450k–950k/người. Nhạc: DJ cuối tuần
 - [Riviera Rooftop Bar & Restaurant](https://topchill.vn/bar/riviera-rooftop-bar-va-restaurant/) (Điểm TopChill 8.5/10, điểm biên tập): Rooftop, Phường Nha Trang (Lộc Thọ cũ). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–1050k/người. Nhạc: Nhạc hiện đại
 - [Altitude Rooftop Bar](https://topchill.vn/bar/altitude-rooftop-bar/) (Điểm TopChill 8.4/10, điểm biên tập): Rooftop, Phường Nha Trang (Lộc Thọ cũ). Giờ: 17:00 – 00:00. Khoảng 350k–1250k/người
-- [Louisiane Brewhouse](https://topchill.vn/bar/louisiane-brewhouse/) (Điểm TopChill 8.4/10, điểm biên tập): Pub, Phường Nha Trang (Lộc Thọ cũ). Giờ: 07:00 – 01:00. Khoảng 350k–950k/người. Nhạc: Nhạc sống tối thứ Sáu, thứ Bảy
+- [Louisiane Brewhouse](https://topchill.vn/bar/louisiane-brewhouse/) (Điểm TopChill 8.4/10, điểm biên tập): Pub, Phường Nha Trang (Lộc Thọ cũ). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–950k/người. Nhạc: Nhạc sống tối thứ Sáu, thứ Bảy
 - [Lunar Rooftop Bar & Grill](https://topchill.vn/bar/lunar-rooftop-bar-va-grill/) (Điểm TopChill 8.4/10, điểm biên tập): Rooftop, Phường Nha Trang (Lộc Thọ cũ). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–1050k/người
 - [Booze Cruise Sports Bar & Grill](https://topchill.vn/bar/booze-cruise-sports-bar-va-grill/) (Điểm TopChill 8.3/10, điểm biên tập): Pub, Phường Nha Trang (Lộc Thọ cũ). Giờ: 18:00 – 03:00. Khoảng 350k–950k/người. Nhạc: Nhạc sống tối thứ Tư, thứ Năm
 - [Z Beach](https://topchill.vn/bar/z-beach/) (Điểm TopChill 8.3/10, điểm biên tập): Beach club, Phường Nha Trang (Lộc Thọ cũ). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 450k–850k/người
@@ -160,12 +160,12 @@
 - [Woody Classic Bar](https://topchill.vn/bar/woody-classic-bar/) (Điểm TopChill 8.4/10, điểm biên tập): Cocktail bar, Phường 1 cũ, gần hồ Xuân Hương. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–800k/người. Nhạc: Jazz, acoustic
 - [On The Rocks Cocktail Bar](https://topchill.vn/bar/on-the-rocks-cocktail-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Cocktail bar, Trung tâm Đà Lạt. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–1200k/người
 - [Fox's Den](https://topchill.vn/bar/fox-s-den/) (Điểm TopChill 8.3/10, điểm biên tập): Cocktail bar, Trung tâm Đà Lạt. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người. Nhạc: Acoustic, indie
-- [Heyla Cocktail Bar](https://topchill.vn/bar/heyla-cocktail-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Cocktail bar, Trung tâm Đà Lạt. Giờ: 17:00 – 00:00. Khoảng 300k–1200k/người. Nhạc: Acoustic band
+- [Heyla Cocktail Bar](https://topchill.vn/bar/heyla-cocktail-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Cocktail bar, Trung tâm Đà Lạt. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–1200k/người. Nhạc: Acoustic band
 - [Envy Lounge Bar](https://topchill.vn/bar/envy-lounge-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Lounge, Trung tâm Đà Lạt. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–1250k/người. Nhạc: Nhạc nhẹ
 - [Rain Night Club](https://topchill.vn/bar/rain-night-club/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Trung tâm Đà Lạt. Giờ: 19:00 – 02:00. Khoảng 400k–900k/người. Nhạc: Nhạc dance
 - [The Escape Bar & Café](https://topchill.vn/bar/the-escape-bar-va-cafe/) (Điểm TopChill 8.3/10, điểm biên tập): Pub, Phường 2 cũ. Giờ: 14:00 – 23:45. Khoảng 300k–800k/người. Nhạc: Nhạc sống country, blues, rock 'n' roll, reggae
 - [The Fog Bar](https://topchill.vn/bar/the-fog-bar/) (Điểm TopChill 8.2/10, điểm biên tập): Cocktail bar, Trung tâm Đà Lạt. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–800k/người. Nhạc: DJ buổi tối
-- [B21 Bar](https://topchill.vn/bar/b21-bar/) (Điểm TopChill 8.2/10, điểm biên tập): Pub, Trung tâm Đà Lạt. Giờ: 15:00 – 01:00. Khoảng 400k–700k/người. Nhạc: Nhạc nhẹ ban ngày, EDM buổi tối
+- [B21 Bar](https://topchill.vn/bar/b21-bar/) (Điểm TopChill 8.2/10, điểm biên tập): Pub, Trung tâm Đà Lạt. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–700k/người. Nhạc: Nhạc nhẹ ban ngày, EDM buổi tối
 - [Léon Bar](https://topchill.vn/bar/leon-bar/) (Điểm TopChill 8.2/10, điểm biên tập): Cocktail bar, Trung tâm Đà Lạt. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–600k/người. Nhạc: Nhạc nhẹ
 - [Maze Bar (100 Roofs Café)](https://topchill.vn/bar/maze-bar-100-roofs-cafe/) (Điểm TopChill 8.1/10, điểm biên tập): Pub, Trung tâm, gần chợ Đà Lạt. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 
@@ -201,14 +201,14 @@
 - [UNIC Lounge](https://topchill.vn/bar/unic-lounge/): Lounge, Thành phố Vũng Tàu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Venus Lounge](https://topchill.vn/bar/venus-lounge/): Lounge, Thành phố Vũng Tàu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Habana Colorful Beach Bar](https://topchill.vn/bar/habana-colorful-beach-bar/) (Điểm TopChill 8.6/10, điểm biên tập): Beach club, Thắng Tam (Bãi Sau). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1400k/người. Nhạc: Tiệc, biểu diễn âm nhạc
-- [OASKY Restaurant & Lounge](https://topchill.vn/bar/oasky-restaurant-va-lounge/) (Điểm TopChill 8.5/10, điểm biên tập): Rooftop, Thắng Tam. Giờ: 17:00 – 02:00. Khoảng 400k–700k/người. Nhạc: DJ từ khoảng 22:00; acoustic mỗi tối thứ Bảy
+- [OASKY Restaurant & Lounge](https://topchill.vn/bar/oasky-restaurant-va-lounge/) (Điểm TopChill 8.5/10, điểm biên tập): Rooftop, Thắng Tam. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–700k/người. Nhạc: DJ từ khoảng 22:00; acoustic mỗi tối thứ Bảy
 - [On The Top Bar – ibis Styles](https://topchill.vn/bar/on-the-top-bar-ibis-styles/) (Điểm TopChill 8.5/10, điểm biên tập): Rooftop, Thắng Tam. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1300k/người. Nhạc: DJ
 - [Breeze Rooftop Bar](https://topchill.vn/bar/breeze-rooftop-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Rooftop, Phường 2. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–900k/người
 - [FINNO Messymood](https://topchill.vn/bar/finno-messymood/) (Điểm TopChill 8.3/10, điểm biên tập): Rooftop, Phường 1. Giờ: 16:30 – 00:00. Khoảng 400k–1100k/người
 - [No 21 Eatery & Bar](https://topchill.vn/bar/no-21-eatery-va-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Cocktail bar, Phường 1. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 100k–500k/người
 - [Anora Cocktail Bar](https://topchill.vn/bar/anora-cocktail-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Cocktail bar, TP. Vũng Tàu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 100k–300k/người. Nhạc: DJ tối thứ Sáu – Chủ nhật
 - [U.S Bar - The Art Of Mixology](https://topchill.vn/bar/u-s-bar-the-art-of-mixology/) (Điểm TopChill 8.3/10, điểm biên tập): Lounge, TP. Vũng Tàu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–1050k/người. Nhạc: Acoustic hoặc DJ cuối tuần
-- [Black Pearl Bar](https://topchill.vn/bar/black-pearl-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Phường 2. Giờ: 19:30 – 01:00. Khoảng 600k–1000k/người
+- [Black Pearl Bar](https://topchill.vn/bar/black-pearl-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Phường 2. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 600k–1000k/người
 - [TGT Disco Club](https://topchill.vn/bar/tgt-disco-club/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Phường 2. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1400k/người. Nhạc: Nhạc sàn
 - [Gazebo Beach Front Lounge & Cafe](https://topchill.vn/bar/gazebo-beach-front-lounge-va-cafe/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Phường 2. Giờ: 08:00 – 23:00. Khoảng 400k–700k/người
 - [Déjà Vu Cocktail Bar](https://topchill.vn/bar/deja-vu-cocktail-bar/) (Điểm TopChill 8.2/10, điểm biên tập): Cocktail bar, Phường 1. Giờ: 18:30 – 02:00. Khoảng 350k–650k/người
@@ -333,12 +333,15 @@
 - [Countdown Đà Lạt 2027: đêm 31/12 đi đâu, quán nào mở khuya](https://topchill.vn/blog/countdown-da-lat/): Countdown Đà Lạt 2027: chương trình chào năm mới ở Quảng trường Lâm Viên, pháo hoa chưa xác nhận, quán nhạc sống và quán mở khuya theo giờ ngày thường.
 - [Countdown Hạ Long 2027: đêm 31/12 ở Bãi Cháy hay Hồng Gai](https://topchill.vn/blog/countdown-ha-long/): Countdown Hạ Long 2027: chương trình 21h35 tại Quảng trường 30/10, pháo hoa dự kiến, quán ở Bãi Cháy và Hồng Gai theo giờ ngày thường, cách đặt bàn và đường về.
 - [Đi countdown không đặt bàn trước: còn vào được không?](https://topchill.vn/blog/countdown-khong-dat-ban-truoc/): Chưa đặt bàn mà vẫn muốn đi countdown đêm 31/12? Xem quán nào bắt buộc đặt trước, nơi có vé đứng, cách chọn giờ và gọi ai để hỏi chỗ phút chót.
+- [Đặt bàn bar trước bao lâu? Ngày thường, cuối tuần, ngày lễ](https://topchill.vn/blog/dat-ban-bar-truoc-bao-lau/): Đặt bàn bar trước bao lâu là vừa? Gợi ý theo ngày thường, cuối tuần, dịp lễ và cỡ nhóm, kèm các mốc 1/1, Tết, Valentine 2027 và quán nhỏ nên giữ bàn sớm.
 - [Đặt bàn nhóm đông đêm 31/12: cách chốt, mẫu tin nhắn](https://topchill.vn/blog/dat-ban-nhom-dong-dem-31-12/): Đặt bàn nhóm đông đêm 31/12 cho 6 đến 20 người: việc cần chốt theo cỡ nhóm, câu hỏi nên hỏi quán, cách chia tiền rõ ràng và mẫu tin nhắn đặt bàn chép dùng được.
 - [Đêm 31/12 đi đâu cho cặp đôi: 3 kiểu tối, quán gợi ý](https://topchill.vn/blog/dem-31-12-cho-cap-doi/): Đêm 31/12 đi đâu cho cặp đôi? So ba kiểu tối: ăn tối về sớm, rooftop chờ đếm ngược, cocktail yên tĩnh. Có giá công bố kèm nguồn và câu hỏi nên hỏi khi đặt bàn.
 - [Đêm 31/12 về bằng gì? Giờ metro, cấm đường, phạt cồn](https://topchill.vn/blog/dem-31-12-ve-bang-gi/): Uống xong đêm 31/12 về bằng gì? Metro số 1 chạy đến 23 giờ theo lịch đã duyệt, khu nào năm ngoái bị cấm đường, mức phạt nồng độ cồn và cách tính đường về.
 - [Đi bar đêm 31/12 hết bao nhiêu tiền? Giá 2027 có nguồn](https://topchill.vn/blog/di-bar-dem-31-12-het-bao-nhieu-tien/): Đi bar đêm 31/12 hết bao nhiêu tiền? Giá countdown 2027 đã công bố có nguồn, mức chi ngày thường để tham khảo, ví dụ cộng phí phục vụ và VAT cho từng mức chi.
 - [Mặc gì đi countdown 2027: đủ ấm, đủ lịch sự vào quán](https://topchill.vn/blog/mac-gi-di-countdown-2027/): Mặc gì đi countdown đêm 31/12 để không lạnh khi đứng ngoài trời và không bị chặn cửa? Gợi ý theo lớp áo, giày, quy định trang phục từng quán đã có nguồn.
 - [Rooftop xem pháo hoa Sài Gòn 2027: quán nào công bố?](https://topchill.vn/blog/rooftop-xem-phao-hoa-sai-gon-2027/): Rooftop xem pháo hoa Sài Gòn 2027: điểm bắn dự kiến, quán đã công bố tiệc đếm ngược có tầm nhìn pháo hoa, quán chưa công bố và 6 câu cần hỏi trước khi đặt.
+- [Tất niên công ty ở bar hay nhà hàng? So theo 5 tiêu chí](https://topchill.vn/blog/tat-nien-cong-ty-bar-hay-nha-hang/): Tất niên công ty nên chọn bar hay nhà hàng? So theo số người, ngân sách, độ ồn, giờ về và chương trình, kèm ví dụ tính tiền và câu cần hỏi trước khi chốt.
+- [Tết Dương lịch 2027 đi chơi đêm ở đâu: biển, Đà Lạt, phố](https://topchill.vn/blog/tet-duong-lich-2027-di-choi-dem-o-dau/): Tết Dương lịch 2027 đi chơi đêm ở đâu? Kỳ nghỉ 1–3/1 theo lịch đã kiểm, cách chọn biển, Đà Lạt hay ở lại thành phố, kèm giờ mở cửa tham khảo từng quán.
 - [Bar quận 3: 4 địa chỉ rooftop, whisky bar và club](https://topchill.vn/blog/bar-quan-3/): Bar quận 3 Sài Gòn có gì? Social Club Rooftop Bar, CoCo Dining, Canalis Club, Pocpoc Garden: khu vực, loại hình, giờ mở cửa và mức chi tham khảo.
 - [Pub Hạ Long: 5 quán ở Bãi Cháy và Sun World](https://topchill.vn/blog/pub-ha-long/): Pub Hạ Long nào đáng ghé? The Mine Bar, Brothers Pub, Hot Pub, Funky Bar, Sixteen Saloon: khu vực, nhạc, giờ mở cửa và mức chi tham khảo.
 - [Pub Huế: 5 quán bia, nhạc sống ở khu phố Tây](https://topchill.vn/blog/pub-hue/): Pub Huế nào đáng ghé? DMZ Bar có acoustic và DJ, Imperial Craft Bia 14 vòi bia, Century Beer Garden, Oasis Bar, Tà Vẹt: khu vực, giờ mở cửa, mức chi.
