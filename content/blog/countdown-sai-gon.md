@@ -87,7 +87,7 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/).
 
 - Nhóm nên chọn một người làm đầu mối liên hệ với quán, và hẹn trước một điểm gặp phòng khi lạc nhau ở khu đông.
-- Bạn nên đặt xe hoặc thống nhất cách về trước khi uống. Các nguồn chúng tôi đã đọc chưa nêu phương án phân luồng giao thông cụ thể, nên bạn hãy theo dõi thông báo chính thức.
+- Bạn nên đặt xe hoặc thống nhất cách về trước khi uống. Metro số 1 ngày 31/12 chạy từ 5 giờ đến 23 giờ theo [biểu đồ đã duyệt](https://www.sggp.org.vn/tuyen-metro-so-1-tang-chuyen-keo-dai-thoi-gian-hoat-dong-den-23-gio-post884640.html), tức nghỉ trước giờ pháo hoa. Phương án cấm đường năm nay chưa thấy công bố.
 - Bạn không nên lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm.
 
 ## Câu hỏi thường gặp
