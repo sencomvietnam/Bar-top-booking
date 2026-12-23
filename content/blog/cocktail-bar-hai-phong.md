@@ -15,6 +15,8 @@ author: "Ban biên tập TopChill"
 
 Xem đủ danh sách tại [cocktail bar Hải Phòng](/cocktail-bar-hai-phong/), [bar Hồng Bàng](/bar-hong-bang/) hoặc [bar Hải Phòng](/bar-hai-phong/).
 
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Hải Phòng](/blog/countdown-hai-phong/): đêm nhạc và pháo hoa ở Đồi Rồng, cách hỏi bàn quán nội thành.
+
 ## Atelier Cocktail Bar – pha chế như nghệ thuật
 
 [Atelier Cocktail Bar](/bar/atelier-cocktail-bar/) ở 9 Trần Nguyên Hãn, Lê Chân, thường góp mặt trong các danh sách quán bar đáng ghé ở Hải Phòng. Không gian mang **chất nghệ thuật, gọn gàng, thư thái**, nơi pha chế cocktail được xem như một môn nghệ thuật.

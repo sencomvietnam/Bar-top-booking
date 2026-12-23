@@ -13,6 +13,8 @@ author: "Ban biên tập TopChill"
 ---
 **Bar Hải Phòng** tập trung ở khu trung tâm Hồng Bàng và Lê Chân, cộng thêm vài điểm quẩy đêm quen thuộc trên trục Lạch Tray, Ngô Quyền. Thành phố cảng có đủ kiểu: rooftop hồ bơi nhìn toàn cảnh trung tâm, cocktail bar nhỏ yên tĩnh, pub bia thủ công và club nhạc house, EDM. Bài này gom 11 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo để bạn chọn nhanh.
 
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Hải Phòng](/blog/countdown-hai-phong/): đêm nhạc và pháo hoa ở Đồi Rồng, cách hỏi bàn quán nội thành.
+
 ## Bar Hải Phòng tập trung ở đâu?
 
 - **Hồng Bàng:** trung tâm thành phố, có rooftop khách sạn, cocktail bar, pub và club lâu năm.

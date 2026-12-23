@@ -15,6 +15,8 @@ author: "Ban biên tập TopChill"
 
 **Bar Cần Thơ** tập trung gần như hết ở quận Ninh Kiều, quanh các trục Trần Văn Khéo, Lê Lợi, Trần Phú và đường 30 Tháng 4, gần bến Ninh Kiều. Thành phố miền Tây có nhiều beer club và club lớn với DJ, ca sĩ khách mời, bên cạnh vài sky bar và quán cocktail yên tĩnh cho buổi tối nhẹ nhàng. Bài này gom 11 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
 
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Cần Thơ](/blog/countdown-can-tho/): nhạc hội và pháo hoa tại Công viên Sông Hậu, cách hỏi bàn rooftop và cocktail bar.
+
 ## Bar Cần Thơ tập trung ở đâu?
 
 - **Phường Cái Khế (Lê Lợi, Trần Phú, Trần Văn Khéo):** khu tập trung club và beer club lớn.

@@ -82,7 +82,7 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 3. Chờ xác nhận cụ thể, vì yêu cầu vừa gửi chưa phải là bàn đã xác nhận.
 4. Ngay khi được xác nhận, bạn hãy hỏi chi phí, thời gian giữ bàn và điều kiện đổi hoặc huỷ.
 
-Đi Hà Nội dịp này, xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/); đi biển gần Sài Gòn, xem [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/). Đi chơi đêm 24/12 thì xem bài [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Về trang phục, bạn có thể xem bài [dress code đi bar, club](/blog/dress-code-di-bar/).
+Đi Hà Nội dịp này, xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/); đi biển gần Sài Gòn, xem [Countdown 2027 Vũng Tàu](/blog/countdown-vung-tau/); về miền Tây, xem [Countdown 2027 Cần Thơ](/blog/countdown-can-tho/). Đi chơi đêm 24/12 thì xem bài [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/). Về trang phục, bạn có thể xem bài [dress code đi bar, club](/blog/dress-code-di-bar/).
 
 Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/), [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/), [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/), [rooftop xem pháo hoa Sài Gòn](/blog/rooftop-xem-phao-hoa-sai-gon-2027/).
 

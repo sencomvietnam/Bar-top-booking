@@ -84,7 +84,7 @@ Muốn xem rộng hơn, bạn mở [lounge Đà Nẵng](/lounge-da-nang/), [cock
 
 Còn lại ở [beach club Đà Nẵng](/beach-club-da-nang/).
 
-Xem thêm [bar Đà Nẵng](/bar-da-nang/). Đi thành phố khác dịp này, bạn có thể đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/) và [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/), hoặc [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/) cho dịp 24/12.
+Xem thêm [bar Đà Nẵng](/bar-da-nang/). Đi thành phố khác dịp này, bạn có thể đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/) và [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/), [Countdown 2027 Huế](/blog/countdown-hue/), hoặc [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/) cho dịp 24/12.
 
 Chuẩn bị cho đêm 31/12: [giá đi bar đêm 31/12 ở các quán đã công bố](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/), [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/), [đặt bàn cho nhóm đông](/blog/dat-ban-nhom-dong-dem-31-12/), [mặc gì đi countdown](/blog/mac-gi-di-countdown-2027/), [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/), [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/), [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/).
 

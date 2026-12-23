@@ -15,6 +15,8 @@ author: "Ban biên tập TopChill"
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Đà Nẵng](/blog/countdown-da-nang/): ba điểm đếm ngược và hai rooftop đã công bố tiệc.
 
+Đi dịp Tết Nguyên đán, xem [bar mở Tết Đà Nẵng 2027: cách kiểm lịch](/blog/bar-mo-tet-da-nang-2027/).
+
 ## Bar Đà Nẵng tập trung ở đâu?
 
 - **Hải Châu, ven sông Hàn (Bạch Đằng, Trần Phú, Nguyễn Chí Thanh):** rooftop nhìn sông, cocktail bar, pub và quán nhạc sống.

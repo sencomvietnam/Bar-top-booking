@@ -13,6 +13,8 @@ author: "Ban biên tập TopChill"
 ---
 **Bar Huế** không ồn ào như Hà Nội hay Sài Gòn, nhưng khu phố Tây quanh Phạm Ngũ Lão, Chu Văn An, Võ Thị Sáu và Lê Lợi vẫn sáng đèn đến khuya. Bạn có thể lên rooftop ngắm sông Hương lúc hoàng hôn, ngồi quán bia sân vườn, rồi ghé club nghe DJ sau khi tham quan cố đô cả ngày. Bài này gom 12 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
 
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Huế](/blog/countdown-hue/): nhạc hội ở Quảng trường Văn hóa Thể thao và tiệc trên Sky Bar La Vela.
+
 ## Bar Huế tập trung ở đâu?
 
 - **Phố Tây (Phạm Ngũ Lão, Chu Văn An, Võ Thị Sáu, Lê Lợi):** khu đông vui nhất, nhiều pub, club, bar nhỏ nằm sát nhau, đi bộ được.

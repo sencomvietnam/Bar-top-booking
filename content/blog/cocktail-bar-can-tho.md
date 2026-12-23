@@ -15,6 +15,8 @@ author: "Ban biên tập TopChill"
 
 Xem thêm [cocktail bar Cần Thơ](/cocktail-bar-can-tho/) và bài [bar Cần Thơ](/bar-can-tho/).
 
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Cần Thơ](/blog/countdown-can-tho/): nhạc hội và pháo hoa tại Công viên Sông Hậu, cách hỏi bàn rooftop và cocktail bar.
+
 ## Quán cocktail
 
 ### Hiraeth Cocktail Bar & Kitchen
