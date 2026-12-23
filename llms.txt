@@ -120,9 +120,9 @@
 - [Riviera Rooftop Bar & Restaurant](https://topchill.vn/bar/riviera-rooftop-bar-va-restaurant/) (Điểm TopChill 8.5/10, điểm biên tập): Rooftop, Phường Nha Trang (Lộc Thọ cũ). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–1050k/người. Nhạc: Nhạc hiện đại
 - [Altitude Rooftop Bar](https://topchill.vn/bar/altitude-rooftop-bar/) (Điểm TopChill 8.4/10, điểm biên tập): Rooftop, Phường Nha Trang (Lộc Thọ cũ). Giờ: 17:00 – 00:00. Khoảng 350k–1250k/người
 - [Louisiane Brewhouse](https://topchill.vn/bar/louisiane-brewhouse/) (Điểm TopChill 8.4/10, điểm biên tập): Pub, Phường Nha Trang (Lộc Thọ cũ). Giờ: Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi. Khoảng 350k–950k/người. Nhạc: Nhạc sống tối thứ Sáu, thứ Bảy
-- [Lunar Rooftop Bar & Grill](https://topchill.vn/bar/lunar-rooftop-bar-va-grill/) (Điểm TopChill 8.4/10, điểm biên tập): Rooftop, Phường Nha Trang (Lộc Thọ cũ). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–1050k/người
 - [Booze Cruise Sports Bar & Grill](https://topchill.vn/bar/booze-cruise-sports-bar-va-grill/) (Điểm TopChill 8.3/10, điểm biên tập): Pub, Phường Nha Trang (Lộc Thọ cũ). Giờ: 18:00 – 03:00. Khoảng 350k–950k/người. Nhạc: Nhạc sống tối thứ Tư, thứ Năm
 - [Z Beach](https://topchill.vn/bar/z-beach/) (Điểm TopChill 8.3/10, điểm biên tập): Beach club, Phường Nha Trang (Lộc Thọ cũ). Giờ: Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi. Khoảng 450k–1050k/người
+- [Lunar Rooftop Bar & Grill](https://topchill.vn/bar/lunar-rooftop-bar-va-grill/) (Điểm TopChill 8.3/10, điểm biên tập): Rooftop, Phường Nha Trang (Lộc Thọ cũ). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–1050k/người
 - [Hybrid Nha Trang](https://topchill.vn/bar/hybrid-nha-trang/) (Điểm TopChill 8.2/10, điểm biên tập): Cocktail bar, TP. Nha Trang. Giờ: Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi. Khoảng 300k–900k/người
 - [Oasis Bar & Restaurant](https://topchill.vn/bar/oasis-bar-va-restaurant/) (Điểm TopChill 8.2/10, điểm biên tập): Pub, Phường Nha Trang (Lộc Thọ cũ). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
 - [Aqualine Bar](https://topchill.vn/bar/aqualine-bar/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Phường Nha Trang (Lộc Thọ cũ). Giờ: 06:00 – 18:00. Khoảng 450k–850k/người
@@ -273,7 +273,7 @@
 - [QUẬN 1](https://topchill.vn/bar/quan-1/): Club, Thành phố Huế. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1000k/người
 - [Asta The Club](https://topchill.vn/bar/asta-the-club/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Thuận Hóa. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 450k–1150k/người
 - [Đông Bar](https://topchill.vn/bar/dong-bar/) (Điểm TopChill 8.4/10, điểm biên tập): Club, Thuận Hóa (khu phố Tây). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1000k/người. Nhạc: EDM, House, Tech-house; DJ
-- [Brown Eyes Bar](https://topchill.vn/bar/brown-eyes-bar/) (Điểm TopChill 8.4/10, điểm biên tập): Club, Thuận Hóa (khu phố Tây). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–800k/người. Nhạc: EDM
+- [Brown Eyes Bar](https://topchill.vn/bar/brown-eyes-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Thuận Hóa (khu phố Tây). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–800k/người. Nhạc: EDM
 - [DMZ Bar & Restaurant](https://topchill.vn/bar/dmz-bar-va-restaurant/) (Điểm TopChill 8.3/10, điểm biên tập): Pub, Thuận Hóa (khu phố Tây). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–800k/người. Nhạc: Acoustic live và DJ
 - [Xà Bần Bar](https://topchill.vn/bar/xa-ban-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Phú Nhuận. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 450k–850k/người. Nhạc: DJ, vũ công
 - [New DTV Bar](https://topchill.vn/bar/new-dtv-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Thuận Hóa (khu phố Tây). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 600k–1200k/người
@@ -297,7 +297,7 @@
 - [JD's Bar & Grill](https://topchill.vn/bar/jd-s-bar-va-grill/) (Điểm TopChill 8.1/10, điểm biên tập): Pub, Thủ Dầu Một (P. Chánh Nghĩa). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
 - [Nhà Xưởng Số 3 - Coffee & Beer Bar](https://topchill.vn/bar/nha-xuong-so-3-coffee-va-beer-bar/) (Điểm TopChill 8.1/10, điểm biên tập): Pub, Thủ Dầu Một (P. Chánh Nghĩa). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–700k/người
 - [Beer Zone - Vĩnh Phú 41](https://topchill.vn/bar/beer-zone-vinh-phu-41/) (Điểm TopChill 8.0/10, điểm biên tập): Pub, Thuận An (P. Lái Thiêu). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–800k/người
-- [Ngáo - Coffee & Beer](https://topchill.vn/bar/ngao-coffee-va-beer/) (Điểm TopChill 8.0/10, điểm biên tập): Pub, Dĩ An (P. Đông Hòa). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
+- [Ngáo - Coffee & Beer](https://topchill.vn/bar/ngao-coffee-va-beer/) (Điểm TopChill 7.9/10, điểm biên tập): Pub, Dĩ An (P. Đông Hòa). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
 
 ## Karaoke Hà Nội
 
