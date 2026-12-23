@@ -35,7 +35,7 @@ Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/).
 - Phù hợp: giới trẻ, nhóm tổ chức sinh nhật
 - Mức chi tham khảo: từ 600.000đ/người
 
-![INU Beer Club & Lounge trên đường Trần Phú, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-01-topchill.webp)
+![INU Beer Club & Lounge trên đường Trần Phú, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-04-topchill.webp)
 
 ### Golf Club
 

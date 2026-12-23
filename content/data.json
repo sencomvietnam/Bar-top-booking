@@ -1859,7 +1859,6 @@
       "menu": [],
       "images": [
         "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-beer-pub-binh-duong-khong-gian-01-topchill.webp",
-        "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-va-beer-pub-binh-duong-khong-gian-02-topchill.webp",
         "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-va-beer-pub-binh-duong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
@@ -1875,17 +1874,9 @@
       "imageSeo": [
         {
           "src": "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-beer-pub-binh-duong-khong-gian-01-topchill.webp",
-          "alt": "Ngáo - Coffee & Beer – Pub Dĩ An, Bình Dương: không gian ảnh 1/3",
-          "title": "Ngáo - Coffee & Beer – Pub Bình Dương – ảnh 1/3 | TopChill",
-          "caption": "Không gian Ngáo - Coffee & Beer, pub ở Dĩ An, Bình Dương – ảnh 1/3"
-        },
-        {
-          "src": "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-va-beer-pub-binh-duong-khong-gian-02-topchill.webp",
-          "alt": "Ảnh đại diện quán Ngáo - Coffee & Beer trên Foody, Bình Dương",
-          "title": "Ngáo - Coffee & Beer – Pub Bình Dương – ảnh 2/3 | TopChill",
-          "caption": "Không gian quán Ngáo - Coffee & Beer tại Dĩ An, Bình Dương",
-          "credit": "Foody.vn",
-          "source": "https://www.foody.vn/binh-duong/ngao-coffee-beer"
+          "alt": "Ngáo - Coffee & Beer – Pub Dĩ An, Bình Dương: không gian ảnh 1/1",
+          "title": "Ngáo - Coffee & Beer – Pub Bình Dương – ảnh 1/1 | TopChill",
+          "caption": "Không gian Ngáo - Coffee & Beer, pub ở Dĩ An, Bình Dương – ảnh 1/1"
         },
         {
           "src": "/img/bars/bd/27-ngao-coffee-beer/ngao-coffee-va-beer-pub-binh-duong-khong-gian-03-topchill.webp",
@@ -1924,10 +1915,8 @@
       "hue": 150,
       "menu": [],
       "images": [
-        "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-01-topchill.webp",
-        "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-02-topchill.webp",
-        "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-03-topchill.webp",
         "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-04-topchill.webp",
+        "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-03-topchill.webp",
         "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
@@ -1945,34 +1934,22 @@
       ],
       "imageSeo": [
         {
-          "src": "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-01-topchill.webp",
-          "alt": "INU Beer Club & Lounge – Club Ninh Kiều, Cần Thơ: không gian ảnh 1/5",
-          "title": "INU Beer Club & Lounge – Club Cần Thơ – ảnh 1/5 | TopChill",
-          "caption": "Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ – ảnh 1/5"
-        },
-        {
-          "src": "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-02-topchill.webp",
-          "alt": "INU Beer Club & Lounge – Club Ninh Kiều, Cần Thơ: không gian ảnh 2/5",
-          "title": "INU Beer Club & Lounge – Club Cần Thơ – ảnh 2/5 | TopChill",
-          "caption": "Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ – ảnh 2/5"
+          "src": "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-04-topchill.webp",
+          "alt": "INU Beer Club & Lounge – Club Ninh Kiều, Cần Thơ: không gian ảnh 1/3",
+          "title": "INU Beer Club & Lounge – Club Cần Thơ – ảnh 1/3 | TopChill",
+          "caption": "Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ – ảnh 1/3"
         },
         {
           "src": "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-03-topchill.webp",
-          "alt": "INU Beer Club & Lounge – Club Ninh Kiều, Cần Thơ: không gian ảnh 3/5",
-          "title": "INU Beer Club & Lounge – Club Cần Thơ – ảnh 3/5 | TopChill",
-          "caption": "Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ – ảnh 3/5"
-        },
-        {
-          "src": "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-04-topchill.webp",
-          "alt": "INU Beer Club & Lounge – Club Ninh Kiều, Cần Thơ: không gian ảnh 4/5",
-          "title": "INU Beer Club & Lounge – Club Cần Thơ – ảnh 4/5 | TopChill",
-          "caption": "Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ – ảnh 4/5"
+          "alt": "INU Beer Club & Lounge – Club Ninh Kiều, Cần Thơ: không gian ảnh 2/3",
+          "title": "INU Beer Club & Lounge – Club Cần Thơ – ảnh 2/3 | TopChill",
+          "caption": "Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ – ảnh 2/3"
         },
         {
           "src": "/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-05-topchill.webp",
-          "alt": "INU Beer Club & Lounge – Club Ninh Kiều, Cần Thơ: không gian ảnh 5/5",
-          "title": "INU Beer Club & Lounge – Club Cần Thơ – ảnh 5/5 | TopChill",
-          "caption": "Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ – ảnh 5/5"
+          "alt": "INU Beer Club & Lounge – Club Ninh Kiều, Cần Thơ: không gian ảnh 3/3",
+          "title": "INU Beer Club & Lounge – Club Cần Thơ – ảnh 3/3 | TopChill",
+          "caption": "Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ – ảnh 3/3"
         }
       ],
       "facts": {
@@ -2016,10 +1993,8 @@
       "hue": 58,
       "menu": [],
       "images": [
-        "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-01-topchill.webp",
-        "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-02-topchill.webp",
-        "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-03-topchill.webp",
         "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-04-topchill.webp",
+        "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-03-topchill.webp",
         "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
@@ -2037,34 +2012,22 @@
       ],
       "imageSeo": [
         {
-          "src": "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-01-topchill.webp",
-          "alt": "Golf Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 1/5",
-          "title": "Golf Club – Club Cần Thơ – ảnh 1/5 | TopChill",
-          "caption": "Không gian Golf Club, club ở Ninh Kiều, Cần Thơ – ảnh 1/5"
-        },
-        {
-          "src": "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-02-topchill.webp",
-          "alt": "Golf Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 2/5",
-          "title": "Golf Club – Club Cần Thơ – ảnh 2/5 | TopChill",
-          "caption": "Không gian Golf Club, club ở Ninh Kiều, Cần Thơ – ảnh 2/5"
+          "src": "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-04-topchill.webp",
+          "alt": "Golf Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 1/3",
+          "title": "Golf Club – Club Cần Thơ – ảnh 1/3 | TopChill",
+          "caption": "Không gian Golf Club, club ở Ninh Kiều, Cần Thơ – ảnh 1/3"
         },
         {
           "src": "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-03-topchill.webp",
-          "alt": "Golf Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 3/5",
-          "title": "Golf Club – Club Cần Thơ – ảnh 3/5 | TopChill",
-          "caption": "Không gian Golf Club, club ở Ninh Kiều, Cần Thơ – ảnh 3/5"
-        },
-        {
-          "src": "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-04-topchill.webp",
-          "alt": "Golf Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 4/5",
-          "title": "Golf Club – Club Cần Thơ – ảnh 4/5 | TopChill",
-          "caption": "Không gian Golf Club, club ở Ninh Kiều, Cần Thơ – ảnh 4/5"
+          "alt": "Golf Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 2/3",
+          "title": "Golf Club – Club Cần Thơ – ảnh 2/3 | TopChill",
+          "caption": "Không gian Golf Club, club ở Ninh Kiều, Cần Thơ – ảnh 2/3"
         },
         {
           "src": "/img/bars/ct/29-golf-club/golf-club-club-can-tho-khong-gian-05-topchill.webp",
-          "alt": "Golf Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 5/5",
-          "title": "Golf Club – Club Cần Thơ – ảnh 5/5 | TopChill",
-          "caption": "Không gian Golf Club, club ở Ninh Kiều, Cần Thơ – ảnh 5/5"
+          "alt": "Golf Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 3/3",
+          "title": "Golf Club – Club Cần Thơ – ảnh 3/3 | TopChill",
+          "caption": "Không gian Golf Club, club ở Ninh Kiều, Cần Thơ – ảnh 3/3"
         }
       ],
       "facts": {
@@ -2111,9 +2074,6 @@
         "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-07-topchill.webp",
         "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-01-topchill.webp",
         "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-02-topchill.webp",
-        "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-03-topchill.webp",
-        "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-04-topchill.webp",
-        "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-05-topchill.webp",
         "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-06-topchill.webp"
       ],
       "hidden": false,
@@ -2150,39 +2110,21 @@
         },
         {
           "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-01-topchill.webp",
-          "alt": "777 Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 1/6",
-          "title": "777 Club – Club Cần Thơ – ảnh 1/6 | TopChill",
-          "caption": "Không gian 777 Club, club ở Ninh Kiều, Cần Thơ – ảnh 1/6"
+          "alt": "777 Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 1/3",
+          "title": "777 Club – Club Cần Thơ – ảnh 1/3 | TopChill",
+          "caption": "Không gian 777 Club, club ở Ninh Kiều, Cần Thơ – ảnh 1/3"
         },
         {
           "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-02-topchill.webp",
-          "alt": "777 Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 2/6",
-          "title": "777 Club – Club Cần Thơ – ảnh 2/6 | TopChill",
-          "caption": "Không gian 777 Club, club ở Ninh Kiều, Cần Thơ – ảnh 2/6"
-        },
-        {
-          "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-03-topchill.webp",
-          "alt": "777 Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 3/6",
-          "title": "777 Club – Club Cần Thơ – ảnh 3/6 | TopChill",
-          "caption": "Không gian 777 Club, club ở Ninh Kiều, Cần Thơ – ảnh 3/6"
-        },
-        {
-          "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-04-topchill.webp",
-          "alt": "777 Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 4/6",
-          "title": "777 Club – Club Cần Thơ – ảnh 4/6 | TopChill",
-          "caption": "Không gian 777 Club, club ở Ninh Kiều, Cần Thơ – ảnh 4/6"
-        },
-        {
-          "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-05-topchill.webp",
-          "alt": "777 Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 5/6",
-          "title": "777 Club – Club Cần Thơ – ảnh 5/6 | TopChill",
-          "caption": "Không gian 777 Club, club ở Ninh Kiều, Cần Thơ – ảnh 5/6"
+          "alt": "777 Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 2/3",
+          "title": "777 Club – Club Cần Thơ – ảnh 2/3 | TopChill",
+          "caption": "Không gian 777 Club, club ở Ninh Kiều, Cần Thơ – ảnh 2/3"
         },
         {
           "src": "/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-06-topchill.webp",
-          "alt": "777 Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 6/6",
-          "title": "777 Club – Club Cần Thơ – ảnh 6/6 | TopChill",
-          "caption": "Không gian 777 Club, club ở Ninh Kiều, Cần Thơ – ảnh 6/6"
+          "alt": "777 Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 3/3",
+          "title": "777 Club – Club Cần Thơ – ảnh 3/3 | TopChill",
+          "caption": "Không gian 777 Club, club ở Ninh Kiều, Cần Thơ – ảnh 3/3"
         }
       ],
       "facts": {
@@ -2570,8 +2512,7 @@
       "images": [
         "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp",
         "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-02-topchill.webp",
-        "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-03-topchill.webp",
-        "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-04-topchill.webp"
+        "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -2587,29 +2528,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp",
-          "alt": "Holiday One Sky Bar – Rooftop bar Ninh Kiều, Cần Thơ: không gian ảnh 1/4",
-          "title": "Holiday One Sky Bar – Rooftop bar Cần Thơ – ảnh 1/4 | TopChill",
-          "caption": "Không gian Holiday One Sky Bar, rooftop bar ở Ninh Kiều, Cần Thơ – ảnh 1/4"
+          "alt": "Holiday One Sky Bar – Rooftop bar Ninh Kiều, Cần Thơ: không gian ảnh 1/3",
+          "title": "Holiday One Sky Bar – Rooftop bar Cần Thơ – ảnh 1/3 | TopChill",
+          "caption": "Không gian Holiday One Sky Bar, rooftop bar ở Ninh Kiều, Cần Thơ – ảnh 1/3"
         },
         {
           "src": "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-02-topchill.webp",
-          "alt": "Holiday One Sky Bar – Rooftop bar Ninh Kiều, Cần Thơ: không gian ảnh 2/4",
-          "title": "Holiday One Sky Bar – Rooftop bar Cần Thơ – ảnh 2/4 | TopChill",
-          "caption": "Không gian Holiday One Sky Bar, rooftop bar ở Ninh Kiều, Cần Thơ – ảnh 2/4"
+          "alt": "Holiday One Sky Bar – Rooftop bar Ninh Kiều, Cần Thơ: không gian ảnh 2/3",
+          "title": "Holiday One Sky Bar – Rooftop bar Cần Thơ – ảnh 2/3 | TopChill",
+          "caption": "Không gian Holiday One Sky Bar, rooftop bar ở Ninh Kiều, Cần Thơ – ảnh 2/3"
         },
         {
           "src": "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-03-topchill.webp",
-          "alt": "Holiday One Sky Bar – Rooftop bar Ninh Kiều, Cần Thơ: không gian ảnh 3/4",
-          "title": "Holiday One Sky Bar – Rooftop bar Cần Thơ – ảnh 3/4 | TopChill",
-          "caption": "Không gian Holiday One Sky Bar, rooftop bar ở Ninh Kiều, Cần Thơ – ảnh 3/4",
-          "credit": "galatravel.vn",
-          "source": "https://galatravel.vn/holiday-one-can-tho-hotel.htm"
-        },
-        {
-          "src": "/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-04-topchill.webp",
-          "alt": "Holiday One Sky Bar – Rooftop bar Ninh Kiều, Cần Thơ: không gian ảnh 4/4",
-          "title": "Holiday One Sky Bar – Rooftop bar Cần Thơ – ảnh 4/4 | TopChill",
-          "caption": "Không gian Holiday One Sky Bar, rooftop bar ở Ninh Kiều, Cần Thơ – ảnh 4/4",
+          "alt": "Holiday One Sky Bar – Rooftop bar Ninh Kiều, Cần Thơ: không gian ảnh 3/3",
+          "title": "Holiday One Sky Bar – Rooftop bar Cần Thơ – ảnh 3/3 | TopChill",
+          "caption": "Không gian Holiday One Sky Bar, rooftop bar ở Ninh Kiều, Cần Thơ – ảnh 3/3",
           "credit": "galatravel.vn",
           "source": "https://galatravel.vn/holiday-one-can-tho-hotel.htm"
         }
@@ -2643,9 +2576,7 @@
       "hue": 306,
       "menu": [],
       "images": [
-        "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-kitchen-cocktail-bar-can-tho-khong-gian-01-topchill.webp",
-        "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-va-kitchen-cocktail-bar-can-tho-khong-gian-02-topchill.webp",
-        "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-va-kitchen-cocktail-bar-can-tho-khong-gian-03-topchill.webp"
+        "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-kitchen-cocktail-bar-can-tho-khong-gian-01-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -2660,25 +2591,9 @@
       "imageSeo": [
         {
           "src": "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-kitchen-cocktail-bar-can-tho-khong-gian-01-topchill.webp",
-          "alt": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Ninh Kiều, Cần Thơ: không gian ảnh 1/3",
-          "title": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Cần Thơ – ảnh 1/3 | TopChill",
-          "caption": "Không gian Hiraeth Cocktail Bar & Kitchen, cocktail bar ở Ninh Kiều, Cần Thơ – ảnh 1/3"
-        },
-        {
-          "src": "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-va-kitchen-cocktail-bar-can-tho-khong-gian-02-topchill.webp",
-          "alt": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Ninh Kiều, Cần Thơ: không gian ảnh 2/3",
-          "title": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Cần Thơ – ảnh 2/3 | TopChill",
-          "caption": "Không gian Hiraeth Cocktail Bar & Kitchen, cocktail bar ở Ninh Kiều, Cần Thơ – ảnh 2/3",
-          "credit": "impresstravel.com",
-          "source": "https://impresstravel.com/?p=54991"
-        },
-        {
-          "src": "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-va-kitchen-cocktail-bar-can-tho-khong-gian-03-topchill.webp",
-          "alt": "Quầy bar với kệ rượu và trang trí tại Hiraeth Cocktail Bar & Kitchen, Cần Thơ",
-          "title": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Cần Thơ – ảnh 3/3 | TopChill",
-          "caption": "Khu vực quầy bar chính của Hiraeth Cocktail Bar & Kitchen, Cần Thơ",
-          "credit": "Impress Travel (ảnh nguồn TripAdvisor)",
-          "source": "https://impresstravel.com/?p=54991"
+          "alt": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Ninh Kiều, Cần Thơ: không gian quầy bar",
+          "title": "Hiraeth Cocktail Bar & Kitchen – Cocktail bar Cần Thơ | TopChill",
+          "caption": "Không gian Hiraeth Cocktail Bar & Kitchen, cocktail bar ở Ninh Kiều, Cần Thơ"
         }
       ]
     },
@@ -2711,7 +2626,6 @@
       "menu": [],
       "images": [
         "/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-01-topchill.webp",
-        "/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-02-topchill.webp",
         "/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-03-topchill.webp",
         "/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-04-topchill.webp"
       ],
@@ -2728,27 +2642,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-01-topchill.webp",
-          "alt": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Ninh Kiều, Cần Thơ: không gian ảnh 1/4",
-          "title": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Cần Thơ – ảnh 1/4 | TopChill",
-          "caption": "Không gian Déjà Vu - Cocktail & Wine Bar, cocktail bar ở Ninh Kiều, Cần Thơ – ảnh 1/4"
-        },
-        {
-          "src": "/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-02-topchill.webp",
-          "alt": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Ninh Kiều, Cần Thơ: không gian ảnh 2/4",
-          "title": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Cần Thơ – ảnh 2/4 | TopChill",
-          "caption": "Không gian Déjà Vu - Cocktail & Wine Bar, cocktail bar ở Ninh Kiều, Cần Thơ – ảnh 2/4"
+          "alt": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Ninh Kiều, Cần Thơ: không gian ảnh 1/3",
+          "title": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Cần Thơ – ảnh 1/3 | TopChill",
+          "caption": "Không gian Déjà Vu - Cocktail & Wine Bar, cocktail bar ở Ninh Kiều, Cần Thơ – ảnh 1/3"
         },
         {
           "src": "/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-03-topchill.webp",
-          "alt": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Ninh Kiều, Cần Thơ: không gian ảnh 3/4",
-          "title": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Cần Thơ – ảnh 3/4 | TopChill",
-          "caption": "Không gian Déjà Vu - Cocktail & Wine Bar, cocktail bar ở Ninh Kiều, Cần Thơ – ảnh 3/4"
+          "alt": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Ninh Kiều, Cần Thơ: không gian ảnh 2/3",
+          "title": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Cần Thơ – ảnh 2/3 | TopChill",
+          "caption": "Không gian Déjà Vu - Cocktail & Wine Bar, cocktail bar ở Ninh Kiều, Cần Thơ – ảnh 2/3"
         },
         {
           "src": "/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-04-topchill.webp",
-          "alt": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Ninh Kiều, Cần Thơ: không gian ảnh 4/4",
-          "title": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Cần Thơ – ảnh 4/4 | TopChill",
-          "caption": "Không gian Déjà Vu - Cocktail & Wine Bar, cocktail bar ở Ninh Kiều, Cần Thơ – ảnh 4/4"
+          "alt": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Ninh Kiều, Cần Thơ: không gian ảnh 3/3",
+          "title": "Déjà Vu - Cocktail & Wine Bar – Cocktail bar Cần Thơ – ảnh 3/3 | TopChill",
+          "caption": "Không gian Déjà Vu - Cocktail & Wine Bar, cocktail bar ở Ninh Kiều, Cần Thơ – ảnh 3/3"
         }
       ]
     },
@@ -3547,9 +3455,6 @@
         "/img/bars/dl/48-gemination-eatery-va-bar/gemination-eatery-va-bar-cocktail-bar-da-lat-khong-gian-09-topchill.webp",
         "/img/bars/dl/48-gemination-eatery-va-bar/gemination-eatery-va-bar-cocktail-bar-da-lat-khong-gian-10-topchill.webp",
         "/img/bars/dl/48-gemination-eatery-va-bar/gemination-eatery-va-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp",
-        "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp",
-        "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-03-topchill.webp",
-        "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-04-topchill.webp",
         "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-05-topchill.webp",
         "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-06-topchill.webp"
       ],
@@ -3603,39 +3508,21 @@
         },
         {
           "src": "/img/bars/dl/48-gemination-eatery-va-bar/gemination-eatery-va-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp",
-          "alt": "Gemination Eatery & Bar – Cocktail bar Trung tâm Đà Lạt: không gian ảnh 1/6",
-          "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt – ảnh 1/6 | TopChill",
-          "caption": "Không gian Gemination Eatery & Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 1/6"
-        },
-        {
-          "src": "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp",
-          "alt": "Gemination Eatery & Bar – Cocktail bar Trung tâm Đà Lạt: không gian ảnh 2/6",
-          "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt – ảnh 2/6 | TopChill",
-          "caption": "Không gian Gemination Eatery & Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 2/6"
-        },
-        {
-          "src": "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-03-topchill.webp",
-          "alt": "Gemination Eatery & Bar – Cocktail bar Trung tâm Đà Lạt: không gian ảnh 3/6",
-          "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt – ảnh 3/6 | TopChill",
-          "caption": "Không gian Gemination Eatery & Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 3/6"
-        },
-        {
-          "src": "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-04-topchill.webp",
-          "alt": "Gemination Eatery & Bar – Cocktail bar Trung tâm Đà Lạt: không gian ảnh 4/6",
-          "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt – ảnh 4/6 | TopChill",
-          "caption": "Không gian Gemination Eatery & Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 4/6"
+          "alt": "Gemination Eatery & Bar – Cocktail bar Trung tâm Đà Lạt: không gian ảnh 1/3",
+          "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt – ảnh 1/3 | TopChill",
+          "caption": "Không gian Gemination Eatery & Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 1/3"
         },
         {
           "src": "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-05-topchill.webp",
-          "alt": "Gemination Eatery & Bar – Cocktail bar Trung tâm Đà Lạt: không gian ảnh 5/6",
-          "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt – ảnh 5/6 | TopChill",
-          "caption": "Không gian Gemination Eatery & Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 5/6"
+          "alt": "Gemination Eatery & Bar – Cocktail bar Trung tâm Đà Lạt: không gian ảnh 2/3",
+          "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt – ảnh 2/3 | TopChill",
+          "caption": "Không gian Gemination Eatery & Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 2/3"
         },
         {
           "src": "/img/bars/dl/48-gemination-eatery-bar/gemination-eatery-bar-cocktail-bar-da-lat-khong-gian-06-topchill.webp",
-          "alt": "Gemination Eatery & Bar – Cocktail bar Trung tâm Đà Lạt: không gian ảnh 6/6",
-          "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt – ảnh 6/6 | TopChill",
-          "caption": "Không gian Gemination Eatery & Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 6/6"
+          "alt": "Gemination Eatery & Bar – Cocktail bar Trung tâm Đà Lạt: không gian ảnh 3/3",
+          "title": "Gemination Eatery & Bar – Cocktail bar Đà Lạt – ảnh 3/3 | TopChill",
+          "caption": "Không gian Gemination Eatery & Bar, cocktail bar ở Trung tâm Đà Lạt – ảnh 3/3"
         }
       ],
       "facts": {
@@ -4731,7 +4618,6 @@
         "/img/bars/dn/62-new-golden-pine-pub-va-club/new-golden-pine-pub-va-club-club-da-nang-khong-gian-08-topchill.webp",
         "/img/bars/dn/62-new-golden-pine-pub-va-club/new-golden-pine-pub-va-club-club-da-nang-khong-gian-09-topchill.webp",
         "/img/bars/dn/62-new-golden-pine-pub-va-club/new-golden-pine-pub-va-club-club-da-nang-khong-gian-01-topchill.webp",
-        "/img/bars/dn/62-new-golden-pine-pub-club/new-golden-pine-pub-club-club-da-nang-khong-gian-02-topchill.webp",
         "/img/bars/dn/62-new-golden-pine-pub-club/new-golden-pine-pub-club-club-da-nang-khong-gian-03-topchill.webp",
         "/img/bars/dn/62-new-golden-pine-pub-club/new-golden-pine-pub-club-club-da-nang-khong-gian-04-topchill.webp",
         "/img/bars/dn/62-new-golden-pine-pub-club/new-golden-pine-pub-club-club-da-nang-khong-gian-05-topchill.webp",
@@ -4779,39 +4665,33 @@
         },
         {
           "src": "/img/bars/dn/62-new-golden-pine-pub-va-club/new-golden-pine-pub-va-club-club-da-nang-khong-gian-01-topchill.webp",
-          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 1/6",
-          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 1/6 | TopChill",
-          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 1/6"
-        },
-        {
-          "src": "/img/bars/dn/62-new-golden-pine-pub-club/new-golden-pine-pub-club-club-da-nang-khong-gian-02-topchill.webp",
-          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 2/6",
-          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 2/6 | TopChill",
-          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 2/6"
+          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 1/5",
+          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 1/5 | TopChill",
+          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 1/5"
         },
         {
           "src": "/img/bars/dn/62-new-golden-pine-pub-club/new-golden-pine-pub-club-club-da-nang-khong-gian-03-topchill.webp",
-          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 3/6",
-          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 3/6 | TopChill",
-          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 3/6"
+          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 2/5",
+          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 2/5 | TopChill",
+          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 2/5"
         },
         {
           "src": "/img/bars/dn/62-new-golden-pine-pub-club/new-golden-pine-pub-club-club-da-nang-khong-gian-04-topchill.webp",
-          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 4/6",
-          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 4/6 | TopChill",
-          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 4/6"
+          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 3/5",
+          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 3/5 | TopChill",
+          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 3/5"
         },
         {
           "src": "/img/bars/dn/62-new-golden-pine-pub-club/new-golden-pine-pub-club-club-da-nang-khong-gian-05-topchill.webp",
-          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 5/6",
-          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 5/6 | TopChill",
-          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 5/6"
+          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 4/5",
+          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 4/5 | TopChill",
+          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 4/5"
         },
         {
           "src": "/img/bars/dn/62-new-golden-pine-pub-club/new-golden-pine-pub-club-club-da-nang-khong-gian-06-topchill.webp",
-          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 6/6",
-          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 6/6 | TopChill",
-          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 6/6"
+          "alt": "New Golden Pine Pub & Club – Club Sơn Trà, Đà Nẵng: không gian ảnh 5/5",
+          "title": "New Golden Pine Pub & Club – Club Đà Nẵng – ảnh 5/5 | TopChill",
+          "caption": "Không gian New Golden Pine Pub & Club, club ở Sơn Trà, Đà Nẵng – ảnh 5/5"
         }
       ],
       "facts": {
@@ -6377,14 +6257,14 @@
         "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp",
         "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-03-topchill.webp",
-        "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-04-topchill.webp",
-        "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-05-topchill.webp"
+        "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-04-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
       "sources": [
         "https://www.theworlds50best.com/stories/News/workshop14-hanoi-asias-50-best-bars-2025.html",
-        "https://joinpearl.co/bars/hanoi/workshop14"
+        "https://joinpearl.co/bars/hanoi/workshop14",
+        "https://e.vnexpress.net/news/travel/places/2-vietnamese-bars-ranked-among-50-best-in-asia-5102995.html"
       ],
       "priceEst": true,
       "photoSources": [
@@ -6396,37 +6276,27 @@
       "imageSeo": [
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 1/5",
-          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 1/5"
-        },
-        {
-          "n": "VnExpress International",
-          "u": "https://e.vnexpress.net/news/travel/places/2-vietnamese-bars-ranked-among-50-best-in-asia-5102995.html"
+          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 1/4",
+          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 1/4 | TopChill",
+          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 1/4"
         },
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 2/5",
-          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 2/5"
+          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 2/4",
+          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 2/4 | TopChill",
+          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 2/4"
         },
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-03-topchill.webp",
-          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 3/5",
-          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 3/5"
+          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 3/4",
+          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 3/4 | TopChill",
+          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 3/4"
         },
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 4/5",
-          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 4/5 | TopChill",
-          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 4/5"
-        },
-        {
-          "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-05-topchill.webp",
-          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 5/5",
-          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 5/5 | TopChill",
-          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 5/5"
+          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 4/4",
+          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 4/4 | TopChill",
+          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 4/4"
         }
       ],
       "guide": {
@@ -7211,7 +7081,6 @@
         "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-09-topchill.webp",
         "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-10-topchill.webp",
         "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-01-topchill.webp",
-        "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-03-topchill.webp",
         "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-04-topchill.webp",
         "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-05-topchill.webp",
@@ -7270,39 +7139,33 @@
         },
         {
           "src": "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 1/6",
-          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 1/6 | TopChill",
-          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 1/6"
-        },
-        {
-          "src": "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 2/6",
-          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 2/6 | TopChill",
-          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 2/6"
+          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 1/5",
+          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 1/5 | TopChill",
+          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 1/5"
         },
         {
           "src": "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-03-topchill.webp",
-          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 3/6",
-          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 3/6 | TopChill",
-          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 3/6"
+          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 2/5",
+          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 2/5 | TopChill",
+          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 2/5"
         },
         {
           "src": "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 4/6",
-          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 4/6 | TopChill",
-          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 4/6"
+          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 3/5",
+          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 3/5 | TopChill",
+          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 3/5"
         },
         {
           "src": "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-05-topchill.webp",
-          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 5/6",
-          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 5/6 | TopChill",
-          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 5/6"
+          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 4/5",
+          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 4/5 | TopChill",
+          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 4/5"
         },
         {
           "src": "/img/bars/hn/92-1900-le-theatre/1900-le-theatre-club-ha-noi-khong-gian-06-topchill.webp",
-          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 6/6",
-          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 6/6 | TopChill",
-          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 6/6"
+          "alt": "1900 Le Théâtre – Club Hoàn Kiếm, Hà Nội: không gian ảnh 5/5",
+          "title": "1900 Le Théâtre – Club Hà Nội – ảnh 5/5 | TopChill",
+          "caption": "Không gian 1900 Le Théâtre, club ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
       ],
       "facts": {
@@ -8327,7 +8190,6 @@
         "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-08-topchill.webp",
         "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-01-topchill.webp",
         "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-02-topchill.webp",
-        "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-03-topchill.webp",
         "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-04-topchill.webp",
         "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-05-topchill.webp"
       ],
@@ -8371,33 +8233,27 @@
         },
         {
           "src": "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-01-topchill.webp",
-          "alt": "Fleur d'Or Maison Bar – Club Hồng Bàng, Hải Phòng: không gian ảnh 1/5",
-          "title": "Fleur d'Or Maison Bar – Club Hải Phòng – ảnh 1/5 | TopChill",
-          "caption": "Không gian Fleur d'Or Maison Bar, club ở Hồng Bàng, Hải Phòng – ảnh 1/5"
+          "alt": "Fleur d'Or Maison Bar – Club Hồng Bàng, Hải Phòng: không gian ảnh 1/4",
+          "title": "Fleur d'Or Maison Bar – Club Hải Phòng – ảnh 1/4 | TopChill",
+          "caption": "Không gian Fleur d'Or Maison Bar, club ở Hồng Bàng, Hải Phòng – ảnh 1/4"
         },
         {
           "src": "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-02-topchill.webp",
-          "alt": "Fleur d'Or Maison Bar – Club Hồng Bàng, Hải Phòng: không gian ảnh 2/5",
-          "title": "Fleur d'Or Maison Bar – Club Hải Phòng – ảnh 2/5 | TopChill",
-          "caption": "Không gian Fleur d'Or Maison Bar, club ở Hồng Bàng, Hải Phòng – ảnh 2/5"
-        },
-        {
-          "src": "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-03-topchill.webp",
-          "alt": "Fleur d'Or Maison Bar – Club Hồng Bàng, Hải Phòng: không gian ảnh 3/5",
-          "title": "Fleur d'Or Maison Bar – Club Hải Phòng – ảnh 3/5 | TopChill",
-          "caption": "Không gian Fleur d'Or Maison Bar, club ở Hồng Bàng, Hải Phòng – ảnh 3/5"
+          "alt": "Fleur d'Or Maison Bar – Club Hồng Bàng, Hải Phòng: không gian ảnh 2/4",
+          "title": "Fleur d'Or Maison Bar – Club Hải Phòng – ảnh 2/4 | TopChill",
+          "caption": "Không gian Fleur d'Or Maison Bar, club ở Hồng Bàng, Hải Phòng – ảnh 2/4"
         },
         {
           "src": "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-04-topchill.webp",
-          "alt": "Fleur d'Or Maison Bar – Club Hồng Bàng, Hải Phòng: không gian ảnh 4/5",
-          "title": "Fleur d'Or Maison Bar – Club Hải Phòng – ảnh 4/5 | TopChill",
-          "caption": "Không gian Fleur d'Or Maison Bar, club ở Hồng Bàng, Hải Phòng – ảnh 4/5"
+          "alt": "Fleur d'Or Maison Bar – Club Hồng Bàng, Hải Phòng: không gian ảnh 3/4",
+          "title": "Fleur d'Or Maison Bar – Club Hải Phòng – ảnh 3/4 | TopChill",
+          "caption": "Không gian Fleur d'Or Maison Bar, club ở Hồng Bàng, Hải Phòng – ảnh 3/4"
         },
         {
           "src": "/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-05-topchill.webp",
-          "alt": "Fleur d'Or Maison Bar – Club Hồng Bàng, Hải Phòng: không gian ảnh 5/5",
-          "title": "Fleur d'Or Maison Bar – Club Hải Phòng – ảnh 5/5 | TopChill",
-          "caption": "Không gian Fleur d'Or Maison Bar, club ở Hồng Bàng, Hải Phòng – ảnh 5/5"
+          "alt": "Fleur d'Or Maison Bar – Club Hồng Bàng, Hải Phòng: không gian ảnh 4/4",
+          "title": "Fleur d'Or Maison Bar – Club Hải Phòng – ảnh 4/4 | TopChill",
+          "caption": "Không gian Fleur d'Or Maison Bar, club ở Hồng Bàng, Hải Phòng – ảnh 4/4"
         }
       ]
     },
@@ -8896,8 +8752,7 @@
       "menu": [],
       "images": [
         "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-01-topchill.webp",
-        "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp",
-        "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-03-topchill.webp"
+        "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -8922,14 +8777,6 @@
           "alt": "Nhóm khách quanh bàn cao trong Brown Eyes Bar, tường vẽ hình mèo, Huế",
           "title": "Brown Eyes Bar – Club Huế – ảnh 2/3 | TopChill",
           "caption": "Nhóm khách quanh bàn cao trong Brown Eyes Bar, tường vẽ hình mèo, Huế"
-        },
-        {
-          "src": "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-03-topchill.webp",
-          "alt": "Lối vào Brown Eyes Bar Huế, đèn mây tre và cây xanh phủ phía trên",
-          "title": "Brown Eyes Bar – Club Huế – ảnh 3/3 | TopChill",
-          "caption": "Lối vào Brown Eyes Bar Huế, đèn mây tre và cây xanh phủ phía trên",
-          "credit": "vnguide.vn",
-          "source": "https://vnguide.vn/restaurant/brown-eyes-bar"
         }
       ],
       "facts": {
@@ -9065,8 +8912,7 @@
       "menu": [],
       "images": [
         "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp",
-        "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-02-topchill.webp",
-        "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-03-topchill.webp"
+        "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -9091,14 +8937,6 @@
           "alt": "Bên trong Secret Lounge Hue: sofa da đỏ, bàn hoa văn, kệ trang trí",
           "title": "Secret Lounge Hue – Whisky bar Huế – ảnh 2/3 | TopChill",
           "caption": "Bên trong Secret Lounge Hue: sofa da đỏ, bàn hoa văn, kệ trang trí – Huế"
-        },
-        {
-          "src": "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-03-topchill.webp",
-          "alt": "Tảng đá phát sáng ghi tên nghệ sĩ cạnh bảng hiệu Secret Lounge Hue",
-          "title": "Secret Lounge Hue – Whisky bar Huế – ảnh 3/3 | TopChill",
-          "caption": "Tảng đá phát sáng ghi tên nghệ sĩ cạnh bảng hiệu Secret Lounge Hue – Huế",
-          "credit": "vnguide.vn",
-          "source": "https://vnguide.vn/restaurant/secret-lounge-hue"
         }
       ],
       "facts": {
@@ -9472,8 +9310,7 @@
       "menu": [],
       "images": [
         "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-01-topchill.webp",
-        "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-02-topchill.webp",
-        "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-03-topchill.webp"
+        "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -9489,23 +9326,15 @@
       "imageSeo": [
         {
           "src": "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-01-topchill.webp",
-          "alt": "Xà Bần Bar – Club Phú Nhuận, Huế: không gian ảnh 1/3",
-          "title": "Xà Bần Bar – Club Huế – ảnh 1/3 | TopChill",
-          "caption": "Không gian Xà Bần Bar, club ở Phú Nhuận, Huế – ảnh 1/3"
+          "alt": "Xà Bần Bar – Club Phú Nhuận, Huế: không gian ảnh 1/2",
+          "title": "Xà Bần Bar – Club Huế – ảnh 1/2 | TopChill",
+          "caption": "Không gian Xà Bần Bar, club ở Phú Nhuận, Huế – ảnh 1/2"
         },
         {
           "src": "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-02-topchill.webp",
-          "alt": "Xà Bần Bar – Club Phú Nhuận, Huế: không gian ảnh 2/3",
-          "title": "Xà Bần Bar – Club Huế – ảnh 2/3 | TopChill",
-          "caption": "Không gian Xà Bần Bar, club ở Phú Nhuận, Huế – ảnh 2/3"
-        },
-        {
-          "src": "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-03-topchill.webp",
-          "alt": "Xà Bần Bar – Club Phú Nhuận, Huế: không gian ảnh 3/3",
-          "title": "Xà Bần Bar – Club Huế – ảnh 3/3 | TopChill",
-          "caption": "Không gian Xà Bần Bar, club ở Phú Nhuận, Huế – ảnh 3/3",
-          "credit": "mytour.vn",
-          "source": "https://mytour.vn/vi/blog/bai-viet/xa-stress-cuoi-tuan-voi-5-quan-bar-dang-cap-tai-hue.html"
+          "alt": "Xà Bần Bar – Club Phú Nhuận, Huế: không gian ảnh 2/2",
+          "title": "Xà Bần Bar – Club Huế – ảnh 2/2 | TopChill",
+          "caption": "Không gian Xà Bần Bar, club ở Phú Nhuận, Huế – ảnh 2/2"
         }
       ]
     },
@@ -10159,7 +9988,6 @@
         "/img/bars/nt/127-hk-club/hk-club-nha-trang-club-nha-trang-khong-gian-07-topchill.webp",
         "/img/bars/nt/127-hk-club/hk-club-nha-trang-club-nha-trang-khong-gian-08-topchill.webp",
         "/img/bars/nt/127-hk-club/hk-club-nha-trang-club-nha-trang-khong-gian-09-topchill.webp",
-        "/img/bars/nt/127-hk-club/hk-club-club-nha-trang-khong-gian-01-topchill.webp",
         "/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-02-topchill.webp",
         "/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-03-topchill.webp",
         "/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-04-topchill.webp",
@@ -10208,40 +10036,34 @@
           "source": "https://vietnamguide.co.kr/place/나트랑-hk-club-havana-club/"
         },
         {
-          "src": "/img/bars/nt/127-hk-club/hk-club-club-nha-trang-khong-gian-01-topchill.webp",
-          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 1/6",
-          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 1/6 | TopChill",
-          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 1/6"
-        },
-        {
           "src": "/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-02-topchill.webp",
-          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 2/6",
-          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 2/6 | TopChill",
-          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 2/6"
+          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 1/5",
+          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 1/5 | TopChill",
+          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 1/5"
         },
         {
           "src": "/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-03-topchill.webp",
-          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 3/6",
-          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 3/6 | TopChill",
-          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 3/6"
+          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 2/5",
+          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 2/5 | TopChill",
+          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 2/5"
         },
         {
           "src": "/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-04-topchill.webp",
-          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 4/6",
-          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 4/6 | TopChill",
-          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 4/6"
+          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 3/5",
+          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 3/5 | TopChill",
+          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 3/5"
         },
         {
           "src": "/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-05-topchill.webp",
-          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 5/6",
-          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 5/6 | TopChill",
-          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 5/6"
+          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 4/5",
+          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 4/5 | TopChill",
+          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 4/5"
         },
         {
           "src": "/img/bars/nt/127-hk-club-nha-trang/hk-club-nha-trang-club-nha-trang-khong-gian-06-topchill.webp",
-          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 6/6",
-          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 6/6 | TopChill",
-          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 6/6"
+          "alt": "HK Club Nha Trang – Club Nha Trang: không gian ảnh 5/5",
+          "title": "HK Club Nha Trang – Club Nha Trang – ảnh 5/5 | TopChill",
+          "caption": "Không gian HK Club Nha Trang, club ở Nha Trang – ảnh 5/5"
         }
       ],
       "facts": {
@@ -10388,7 +10210,6 @@
       "menu": [],
       "images": [
         "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-grill-pub-nha-trang-khong-gian-01-topchill.webp",
-        "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-02-topchill.webp",
         "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
@@ -10404,23 +10225,15 @@
       "imageSeo": [
         {
           "src": "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-grill-pub-nha-trang-khong-gian-01-topchill.webp",
-          "alt": "Booze Cruise Sports Bar & Grill – Pub Nha Trang: không gian ảnh 1/3",
-          "title": "Booze Cruise Sports Bar & Grill – Pub Nha Trang – ảnh 1/3 | TopChill",
-          "caption": "Không gian Booze Cruise Sports Bar & Grill, pub ở Nha Trang – ảnh 1/3"
-        },
-        {
-          "src": "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-02-topchill.webp",
-          "alt": "Booze Cruise Sports Bar & Grill – Pub Nha Trang: không gian ảnh 2/3",
-          "title": "Booze Cruise Sports Bar & Grill – Pub Nha Trang – ảnh 2/3 | TopChill",
-          "caption": "Không gian Booze Cruise Sports Bar & Grill, pub ở Nha Trang – ảnh 2/3",
-          "credit": "bestpricetravel.com",
-          "source": "https://www.bestpricetravel.com/travel-guide/nha-trang-nightlife-2710.html"
+          "alt": "Booze Cruise Sports Bar & Grill – Pub Nha Trang: không gian ảnh 1/2",
+          "title": "Booze Cruise Sports Bar & Grill – Pub Nha Trang – ảnh 1/2 | TopChill",
+          "caption": "Không gian Booze Cruise Sports Bar & Grill, pub ở Nha Trang – ảnh 1/2"
         },
         {
           "src": "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-03-topchill.webp",
-          "alt": "Booze Cruise Sports Bar & Grill – Pub Nha Trang: không gian ảnh 3/3",
-          "title": "Booze Cruise Sports Bar & Grill – Pub Nha Trang – ảnh 3/3 | TopChill",
-          "caption": "Không gian Booze Cruise Sports Bar & Grill, pub ở Nha Trang – ảnh 3/3",
+          "alt": "Booze Cruise Sports Bar & Grill – Pub Nha Trang: không gian ảnh 2/2",
+          "title": "Booze Cruise Sports Bar & Grill – Pub Nha Trang – ảnh 2/2 | TopChill",
+          "caption": "Không gian Booze Cruise Sports Bar & Grill, pub ở Nha Trang – ảnh 2/2",
           "credit": "bestpricetravel.com",
           "source": "https://www.bestpricetravel.com/travel-guide/nha-trang-nightlife-2710.html"
         }
@@ -10885,8 +10698,7 @@
       "menu": [],
       "images": [
         "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-01-topchill.webp",
-        "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-02-topchill.webp",
-        "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-va-grill-rooftop-nha-trang-khong-gian-03-topchill.webp"
+        "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -10900,23 +10712,15 @@
       "imageSeo": [
         {
           "src": "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-01-topchill.webp",
-          "alt": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang: không gian ảnh 1/3",
-          "title": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang – ảnh 1/3 | TopChill",
-          "caption": "Không gian Lunar Rooftop Bar & Grill, rooftop bar ở Nha Trang – ảnh 1/3"
+          "alt": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang: không gian ảnh 1/2",
+          "title": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang – ảnh 1/2 | TopChill",
+          "caption": "Không gian Lunar Rooftop Bar & Grill, rooftop bar ở Nha Trang – ảnh 1/2"
         },
         {
           "src": "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-02-topchill.webp",
-          "alt": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang: không gian ảnh 2/3",
-          "title": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang – ảnh 2/3 | TopChill",
-          "caption": "Không gian Lunar Rooftop Bar & Grill, rooftop bar ở Nha Trang – ảnh 2/3"
-        },
-        {
-          "src": "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-va-grill-rooftop-nha-trang-khong-gian-03-topchill.webp",
-          "alt": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang: không gian ảnh 3/3",
-          "title": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang – ảnh 3/3 | TopChill",
-          "caption": "Không gian Lunar Rooftop Bar & Grill, rooftop bar ở Nha Trang – ảnh 3/3",
-          "credit": "foody.vn",
-          "source": "https://www.foody.vn/khanh-hoa/bar-pub-phu-hop-hen-ho"
+          "alt": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang: không gian ảnh 2/2",
+          "title": "Lunar Rooftop Bar & Grill – Rooftop bar Nha Trang – ảnh 2/2 | TopChill",
+          "caption": "Không gian Lunar Rooftop Bar & Grill, rooftop bar ở Nha Trang – ảnh 2/2"
         }
       ]
     },
@@ -12161,7 +11965,6 @@
       "menu": [],
       "images": [
         "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp",
-        "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp",
         "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
@@ -12179,14 +11982,6 @@
           "alt": "Luna Bar về đêm với tường kính sáng đèn vàng, kệ rượu và cây xanh",
           "title": "Luna Bar – Pub Phú Quốc – ảnh 1/3 | TopChill",
           "caption": "Luna Bar về đêm với tường kính sáng đèn vàng, kệ rượu và cây xanh – Phú Quốc"
-        },
-        {
-          "src": "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp",
-          "alt": "Khu ngồi ngoài trời Luna Bar ban đêm, tường kính nhìn vào quầy rượu",
-          "title": "Luna Bar – Pub Phú Quốc – ảnh 2/3 | TopChill",
-          "caption": "Khu ngồi ngoài trời Luna Bar ban đêm, tường kính nhìn vào quầy rượu – Phú Quốc",
-          "credit": "expatolife.com",
-          "source": "https://www.expatolife.com/bars-clubs-phu-quoc-vietnam/"
         },
         {
           "src": "/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-03-topchill.webp",
@@ -12929,8 +12724,7 @@
         "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-07-topchill.webp",
         "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-08-topchill.webp",
         "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-01-topchill.webp",
-        "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-02-topchill.webp",
-        "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-03-topchill.webp"
+        "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -12984,23 +12778,15 @@
         },
         {
           "src": "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-01-topchill.webp",
-          "alt": "Love Drunkery Cocktail Bar – Cocktail bar Hồng Gai, Hạ Long: không gian ảnh 1/3",
-          "title": "Love Drunkery Cocktail Bar – Cocktail bar Hạ Long – ảnh 1/3 | TopChill",
-          "caption": "Không gian Love Drunkery Cocktail Bar, cocktail bar ở Hồng Gai, Hạ Long – ảnh 1/3"
+          "alt": "Love Drunkery Cocktail Bar – Cocktail bar Hồng Gai, Hạ Long: không gian ảnh 1/2",
+          "title": "Love Drunkery Cocktail Bar – Cocktail bar Hạ Long – ảnh 1/2 | TopChill",
+          "caption": "Không gian Love Drunkery Cocktail Bar, cocktail bar ở Hồng Gai, Hạ Long – ảnh 1/2"
         },
         {
           "src": "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-02-topchill.webp",
-          "alt": "Love Drunkery Cocktail Bar – Cocktail bar Hồng Gai, Hạ Long: không gian ảnh 2/3",
-          "title": "Love Drunkery Cocktail Bar – Cocktail bar Hạ Long – ảnh 2/3 | TopChill",
-          "caption": "Không gian Love Drunkery Cocktail Bar, cocktail bar ở Hồng Gai, Hạ Long – ảnh 2/3"
-        },
-        {
-          "src": "/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-03-topchill.webp",
-          "alt": "Love Drunkery Cocktail Bar – Cocktail bar Hồng Gai, Hạ Long: không gian ảnh 3/3",
-          "title": "Love Drunkery Cocktail Bar – Cocktail bar Hạ Long – ảnh 3/3 | TopChill",
-          "caption": "Không gian Love Drunkery Cocktail Bar, cocktail bar ở Hồng Gai, Hạ Long – ảnh 3/3",
-          "credit": "9life.com.vn",
-          "source": "https://www.9life.com.vn/products/love-drunkery-cocktail-more-154-to-hien-thanh"
+          "alt": "Love Drunkery Cocktail Bar – Cocktail bar Hồng Gai, Hạ Long: không gian ảnh 2/2",
+          "title": "Love Drunkery Cocktail Bar – Cocktail bar Hạ Long – ảnh 2/2 | TopChill",
+          "caption": "Không gian Love Drunkery Cocktail Bar, cocktail bar ở Hồng Gai, Hạ Long – ảnh 2/2"
         }
       ]
     },
@@ -13705,7 +13491,6 @@
       "menu": [],
       "images": [
         "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-01-topchill.webp",
-        "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-02-topchill.webp",
         "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
@@ -13720,23 +13505,15 @@
       "imageSeo": [
         {
           "src": "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-01-topchill.webp",
-          "alt": "Brothers Pub – Pub Bãi Cháy, Hạ Long: không gian ảnh 1/3",
-          "title": "Brothers Pub – Pub Hạ Long – ảnh 1/3 | TopChill",
-          "caption": "Không gian Brothers Pub, pub ở Bãi Cháy, Hạ Long – ảnh 1/3"
-        },
-        {
-          "src": "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-02-topchill.webp",
-          "alt": "Brothers Pub – Pub Bãi Cháy, Hạ Long: không gian ảnh 2/3",
-          "title": "Brothers Pub – Pub Hạ Long – ảnh 2/3 | TopChill",
-          "caption": "Không gian Brothers Pub, pub ở Bãi Cháy, Hạ Long – ảnh 2/3",
-          "credit": "danhsach.vn",
-          "source": "https://danhsach.vn/quang-ninh/dia-diem-uy-tin/top-danh-sach-dia-diem-bar-bub-beer-club-dang-cap-chat-nhat-tai-ha-long-3832383264.html"
+          "alt": "Brothers Pub – Pub Bãi Cháy, Hạ Long: không gian ảnh 1/2",
+          "title": "Brothers Pub – Pub Hạ Long – ảnh 1/2 | TopChill",
+          "caption": "Không gian Brothers Pub, pub ở Bãi Cháy, Hạ Long – ảnh 1/2"
         },
         {
           "src": "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-03-topchill.webp",
-          "alt": "Brothers Pub – Pub Bãi Cháy, Hạ Long: không gian ảnh 3/3",
-          "title": "Brothers Pub – Pub Hạ Long – ảnh 3/3 | TopChill",
-          "caption": "Không gian Brothers Pub, pub ở Bãi Cháy, Hạ Long – ảnh 3/3",
+          "alt": "Brothers Pub – Pub Bãi Cháy, Hạ Long: không gian ảnh 2/2",
+          "title": "Brothers Pub – Pub Hạ Long – ảnh 2/2 | TopChill",
+          "caption": "Không gian Brothers Pub, pub ở Bãi Cháy, Hạ Long – ảnh 2/2",
           "credit": "danhsach.vn",
           "source": "https://danhsach.vn/quang-ninh/dia-diem-uy-tin/top-danh-sach-dia-diem-bar-bub-beer-club-dang-cap-chat-nhat-tai-ha-long-3832383264.html"
         }
@@ -15458,8 +15235,7 @@
       "menu": [],
       "images": [
         "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-kitchen-cocktail-bar-sai-gon-khong-gian-01-topchill.webp",
-        "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-02-topchill.webp",
-        "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-03-topchill.webp"
+        "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -15474,23 +15250,15 @@
       "imageSeo": [
         {
           "src": "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-kitchen-cocktail-bar-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Dot Bar Drinkery & Kitchen – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 1/3",
-          "title": "Dot Bar Drinkery & Kitchen – Cocktail bar Sài Gòn – ảnh 1/3 | TopChill",
-          "caption": "Không gian Dot Bar Drinkery & Kitchen, cocktail bar ở Quận 1, Sài Gòn – ảnh 1/3"
+          "alt": "Dot Bar Drinkery & Kitchen – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 1/2",
+          "title": "Dot Bar Drinkery & Kitchen – Cocktail bar Sài Gòn – ảnh 1/2 | TopChill",
+          "caption": "Không gian Dot Bar Drinkery & Kitchen, cocktail bar ở Quận 1, Sài Gòn – ảnh 1/2"
         },
         {
           "src": "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Dot Bar Drinkery & Kitchen – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 2/3",
-          "title": "Dot Bar Drinkery & Kitchen – Cocktail bar Sài Gòn – ảnh 2/3 | TopChill",
-          "caption": "Không gian Dot Bar Drinkery & Kitchen, cocktail bar ở Quận 1, Sài Gòn – ảnh 2/3",
-          "credit": "tatlerasia.com",
-          "source": "https://www.tatlerasia.com/lifestyle/travel/tatler-best-in-class-bar-vietnam-2025-bar"
-        },
-        {
-          "src": "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Dot Bar Drinkery & Kitchen – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 3/3",
-          "title": "Dot Bar Drinkery & Kitchen – Cocktail bar Sài Gòn – ảnh 3/3 | TopChill",
-          "caption": "Không gian Dot Bar Drinkery & Kitchen, cocktail bar ở Quận 1, Sài Gòn – ảnh 3/3",
+          "alt": "Dot Bar Drinkery & Kitchen – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 2/2",
+          "title": "Dot Bar Drinkery & Kitchen – Cocktail bar Sài Gòn – ảnh 2/2 | TopChill",
+          "caption": "Không gian Dot Bar Drinkery & Kitchen, cocktail bar ở Quận 1, Sài Gòn – ảnh 2/2",
           "credit": "tatlerasia.com",
           "source": "https://www.tatlerasia.com/lifestyle/travel/tatler-best-in-class-bar-vietnam-2025-bar"
         }
@@ -15885,8 +15653,7 @@
         "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-02-topchill.webp",
         "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-03-topchill.webp",
-        "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-04-topchill.webp",
-        "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-05-topchill.webp"
+        "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-04-topchill.webp"
       ],
       "hidden": false,
       "partner": true,
@@ -15905,33 +15672,27 @@
       "imageSeo": [
         {
           "src": "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Apocalypse Now – Club Quận 1, Sài Gòn: không gian ảnh 1/5",
-          "title": "Apocalypse Now – Club Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 1/5"
+          "alt": "Apocalypse Now – Club Quận 1, Sài Gòn: không gian ảnh 1/4",
+          "title": "Apocalypse Now – Club Sài Gòn – ảnh 1/4 | TopChill",
+          "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 1/4"
         },
         {
           "src": "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Apocalypse Now – Club Quận 1, Sài Gòn: không gian ảnh 2/5",
-          "title": "Apocalypse Now – Club Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 2/5"
+          "alt": "Apocalypse Now – Club Quận 1, Sài Gòn: không gian ảnh 2/4",
+          "title": "Apocalypse Now – Club Sài Gòn – ảnh 2/4 | TopChill",
+          "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 2/4"
         },
         {
           "src": "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Apocalypse Now – Club Quận 1, Sài Gòn: không gian ảnh 3/5",
-          "title": "Apocalypse Now – Club Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 3/5"
+          "alt": "Apocalypse Now – Club Quận 1, Sài Gòn: không gian ảnh 3/4",
+          "title": "Apocalypse Now – Club Sài Gòn – ảnh 3/4 | TopChill",
+          "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 3/4"
         },
         {
           "src": "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Apocalypse Now – Club Quận 1, Sài Gòn: không gian ảnh 4/5",
-          "title": "Apocalypse Now – Club Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 4/5"
-        },
-        {
-          "src": "/img/bars/sg/191-apocalypse-now/apocalypse-now-club-sai-gon-khong-gian-05-topchill.webp",
-          "alt": "Apocalypse Now – Club Quận 1, Sài Gòn: không gian ảnh 5/5",
-          "title": "Apocalypse Now – Club Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 5/5"
+          "alt": "Apocalypse Now – Club Quận 1, Sài Gòn: không gian ảnh 4/4",
+          "title": "Apocalypse Now – Club Sài Gòn – ảnh 4/4 | TopChill",
+          "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 4/4"
         }
       ]
     },
@@ -16647,8 +16408,7 @@
       "menu": [],
       "images": [
         "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-01-topchill.webp",
-        "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp",
-        "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-va-bar-cocktail-bar-vung-tau-khong-gian-03-topchill.webp"
+        "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -16671,14 +16431,6 @@
           "alt": "Bartender pha chế sau quầy bar ấm cúng của No 21 Eatery & Bar, Phường 1, Vũng Tàu",
           "title": "No 21 Eatery & Bar – Cocktail bar Vũng Tàu – ảnh 2/3 | TopChill",
           "caption": "Bartender pha chế sau quầy bar ấm cúng của No 21 Eatery & Bar, Phường 1, Vũng Tàu"
-        },
-        {
-          "src": "/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-va-bar-cocktail-bar-vung-tau-khong-gian-03-topchill.webp",
-          "alt": "Cocktail tại No 21 Eatery & Bar, phía sau là kệ rượu sáng đèn, Vũng Tàu",
-          "title": "No 21 Eatery & Bar – Cocktail bar Vũng Tàu – ảnh 3/3 | TopChill",
-          "caption": "Cocktail tại No 21 Eatery & Bar, phía sau là kệ rượu sáng đèn",
-          "credit": "mytour.vn",
-          "source": "https://mytour.vn/en/blog/bai-viet/top-7-popular-cocktail-bars-in-vung-tau-mytour.html"
         }
       ],
       "guide": {
@@ -17875,7 +17627,6 @@
         "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-08-topchill.webp",
         "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-09-topchill.webp",
         "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-01-topchill.webp",
-        "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-02-topchill.webp",
         "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-03-topchill.webp",
         "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-04-topchill.webp",
         "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-05-topchill.webp",
@@ -17926,39 +17677,33 @@
         },
         {
           "src": "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 1/6",
-          "title": "Canalis Club – Club Sài Gòn – ảnh 1/6 | TopChill",
-          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 1/6"
-        },
-        {
-          "src": "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 2/6",
-          "title": "Canalis Club – Club Sài Gòn – ảnh 2/6 | TopChill",
-          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 2/6"
+          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 1/5",
+          "title": "Canalis Club – Club Sài Gòn – ảnh 1/5 | TopChill",
+          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 1/5"
         },
         {
           "src": "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 3/6",
-          "title": "Canalis Club – Club Sài Gòn – ảnh 3/6 | TopChill",
-          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 3/6"
+          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 2/5",
+          "title": "Canalis Club – Club Sài Gòn – ảnh 2/5 | TopChill",
+          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 2/5"
         },
         {
           "src": "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 4/6",
-          "title": "Canalis Club – Club Sài Gòn – ảnh 4/6 | TopChill",
-          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 4/6"
+          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 3/5",
+          "title": "Canalis Club – Club Sài Gòn – ảnh 3/5 | TopChill",
+          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 3/5"
         },
         {
           "src": "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-05-topchill.webp",
-          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 5/6",
-          "title": "Canalis Club – Club Sài Gòn – ảnh 5/6 | TopChill",
-          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 5/6"
+          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 4/5",
+          "title": "Canalis Club – Club Sài Gòn – ảnh 4/5 | TopChill",
+          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 4/5"
         },
         {
           "src": "/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 6/6",
-          "title": "Canalis Club – Club Sài Gòn – ảnh 6/6 | TopChill",
-          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 6/6"
+          "alt": "Canalis Club – Club Quận 3, Sài Gòn: không gian ảnh 5/5",
+          "title": "Canalis Club – Club Sài Gòn – ảnh 5/5 | TopChill",
+          "caption": "Không gian Canalis Club, club ở Quận 3, Sài Gòn – ảnh 5/5"
         }
       ],
       "facts": {
@@ -18026,10 +17771,7 @@
         "/img/bars/sg/215-khu-13/khu-13-sai-gon-club-sai-gon-khong-gian-10-topchill.webp",
         "/img/bars/sg/215-khu-13/khu-13-club-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-02-topchill.webp",
-        "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-03-topchill.webp",
-        "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-04-topchill.webp",
-        "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-05-topchill.webp",
-        "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-06-topchill.webp"
+        "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
       "partner": true,
@@ -18083,39 +17825,21 @@
         },
         {
           "src": "/img/bars/sg/215-khu-13/khu-13-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Khu 13 Sài Gòn – Club Quận 1, Sài Gòn: không gian ảnh 1/6",
-          "title": "Khu 13 Sài Gòn – Club Sài Gòn – ảnh 1/6 | TopChill",
-          "caption": "Không gian Khu 13 Sài Gòn, club ở Quận 1, Sài Gòn – ảnh 1/6"
+          "alt": "Khu 13 Sài Gòn – Club Quận 1, Sài Gòn: không gian ảnh 1/3",
+          "title": "Khu 13 Sài Gòn – Club Sài Gòn – ảnh 1/3 | TopChill",
+          "caption": "Không gian Khu 13 Sài Gòn, club ở Quận 1, Sài Gòn – ảnh 1/3"
         },
         {
           "src": "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Khu 13 Sài Gòn – Club Quận 1, Sài Gòn: không gian ảnh 2/6",
-          "title": "Khu 13 Sài Gòn – Club Sài Gòn – ảnh 2/6 | TopChill",
-          "caption": "Không gian Khu 13 Sài Gòn, club ở Quận 1, Sài Gòn – ảnh 2/6"
-        },
-        {
-          "src": "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Khu 13 Sài Gòn – Club Quận 1, Sài Gòn: không gian ảnh 3/6",
-          "title": "Khu 13 Sài Gòn – Club Sài Gòn – ảnh 3/6 | TopChill",
-          "caption": "Không gian Khu 13 Sài Gòn, club ở Quận 1, Sài Gòn – ảnh 3/6"
-        },
-        {
-          "src": "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Khu 13 Sài Gòn – Club Quận 1, Sài Gòn: không gian ảnh 4/6",
-          "title": "Khu 13 Sài Gòn – Club Sài Gòn – ảnh 4/6 | TopChill",
-          "caption": "Không gian Khu 13 Sài Gòn, club ở Quận 1, Sài Gòn – ảnh 4/6"
+          "alt": "Khu 13 Sài Gòn – Club Quận 1, Sài Gòn: không gian ảnh 2/3",
+          "title": "Khu 13 Sài Gòn – Club Sài Gòn – ảnh 2/3 | TopChill",
+          "caption": "Không gian Khu 13 Sài Gòn, club ở Quận 1, Sài Gòn – ảnh 2/3"
         },
         {
           "src": "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-05-topchill.webp",
-          "alt": "Khu 13 Sài Gòn – Club Quận 1, Sài Gòn: không gian ảnh 5/6",
-          "title": "Khu 13 Sài Gòn – Club Sài Gòn – ảnh 5/6 | TopChill",
-          "caption": "Không gian Khu 13 Sài Gòn, club ở Quận 1, Sài Gòn – ảnh 5/6"
-        },
-        {
-          "src": "/img/bars/sg/215-khu-13-sai-gon/khu-13-sai-gon-club-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "Khu 13 Sài Gòn – Club Quận 1, Sài Gòn: không gian ảnh 6/6",
-          "title": "Khu 13 Sài Gòn – Club Sài Gòn – ảnh 6/6 | TopChill",
-          "caption": "Không gian Khu 13 Sài Gòn, club ở Quận 1, Sài Gòn – ảnh 6/6"
+          "alt": "Khu 13 Sài Gòn – Club Quận 1, Sài Gòn: không gian ảnh 3/3",
+          "title": "Khu 13 Sài Gòn – Club Sài Gòn – ảnh 3/3 | TopChill",
+          "caption": "Không gian Khu 13 Sài Gòn, club ở Quận 1, Sài Gòn – ảnh 3/3"
         }
       ],
       "facts": {
@@ -18252,7 +17976,6 @@
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-04-topchill.webp",
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-05-topchill.webp",
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-06-topchill.webp",
-        "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-02-topchill.webp",
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp"
       ],
@@ -18298,14 +18021,6 @@
           "caption": "Ban nhạc Latin chơi trống conga trước bức tường gạch có chữ neon Carmen và khung cửa sổ đèn nháy – Carmen Bar, Sài Gòn",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/Carmen+Bar/@10.7822867,106.7047354,17z/data=!4m6!3m5!1s0x31752f4946b98cc5:0x12e33fbeafc2e42e!8m2!3d10.7822867!4d106.7047354"
-        },
-        {
-          "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Không gian tầng trệt gạch mộc với đèn lồng và thùng rượu tại Carmen Bar Sài Gòn",
-          "title": "Carmen Bar – Jazz bar Sài Gòn – ảnh 2/3 | TopChill",
-          "caption": "Góc không gian ấm cúng với gạch mộc, đèn lồng và thùng gỗ trang trí tại Carmen Bar, Quận 1",
-          "credit": "Google Maps (ảnh đại diện doanh nghiệp)",
-          "source": "https://www.google.com/maps/search/Carmen+Bar+Qu%E1%BA%ADn+1+Saigon"
         },
         {
           "src": "/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-01-topchill.webp",
@@ -18693,11 +18408,8 @@
         "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-09-topchill.webp",
         "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-10-topchill.webp",
         "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-01-topchill.webp",
-        "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-02-topchill.webp",
-        "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-03-topchill.webp",
         "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-04-topchill.webp",
-        "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-05-topchill.webp",
-        "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-06-topchill.webp"
+        "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
       "partner": true,
@@ -18752,39 +18464,21 @@
         },
         {
           "src": "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "District K – Club Quận 1, Sài Gòn: không gian ảnh 1/6",
-          "title": "District K – Club Sài Gòn – ảnh 1/6 | TopChill",
-          "caption": "Không gian District K, club ở Quận 1, Sài Gòn – ảnh 1/6"
-        },
-        {
-          "src": "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "District K – Club Quận 1, Sài Gòn: không gian ảnh 2/6",
-          "title": "District K – Club Sài Gòn – ảnh 2/6 | TopChill",
-          "caption": "Không gian District K, club ở Quận 1, Sài Gòn – ảnh 2/6"
-        },
-        {
-          "src": "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "District K – Club Quận 1, Sài Gòn: không gian ảnh 3/6",
-          "title": "District K – Club Sài Gòn – ảnh 3/6 | TopChill",
-          "caption": "Không gian District K, club ở Quận 1, Sài Gòn – ảnh 3/6"
+          "alt": "District K – Club Quận 1, Sài Gòn: không gian ảnh 1/3",
+          "title": "District K – Club Sài Gòn – ảnh 1/3 | TopChill",
+          "caption": "Không gian District K, club ở Quận 1, Sài Gòn – ảnh 1/3"
         },
         {
           "src": "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "District K – Club Quận 1, Sài Gòn: không gian ảnh 4/6",
-          "title": "District K – Club Sài Gòn – ảnh 4/6 | TopChill",
-          "caption": "Không gian District K, club ở Quận 1, Sài Gòn – ảnh 4/6"
+          "alt": "District K – Club Quận 1, Sài Gòn: không gian ảnh 2/3",
+          "title": "District K – Club Sài Gòn – ảnh 2/3 | TopChill",
+          "caption": "Không gian District K, club ở Quận 1, Sài Gòn – ảnh 2/3"
         },
         {
           "src": "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-05-topchill.webp",
-          "alt": "District K – Club Quận 1, Sài Gòn: không gian ảnh 5/6",
-          "title": "District K – Club Sài Gòn – ảnh 5/6 | TopChill",
-          "caption": "Không gian District K, club ở Quận 1, Sài Gòn – ảnh 5/6"
-        },
-        {
-          "src": "/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "District K – Club Quận 1, Sài Gòn: không gian ảnh 6/6",
-          "title": "District K – Club Sài Gòn – ảnh 6/6 | TopChill",
-          "caption": "Không gian District K, club ở Quận 1, Sài Gòn – ảnh 6/6"
+          "alt": "District K – Club Quận 1, Sài Gòn: không gian ảnh 3/3",
+          "title": "District K – Club Sài Gòn – ảnh 3/3 | TopChill",
+          "caption": "Không gian District K, club ở Quận 1, Sài Gòn – ảnh 3/3"
         }
       ],
       "facts": {
@@ -18837,7 +18531,6 @@
         "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-08-topchill.webp",
         "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-09-topchill.webp",
         "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-01-topchill.webp",
-        "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-02-topchill.webp",
         "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-03-topchill.webp",
         "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-04-topchill.webp",
         "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-05-topchill.webp",
@@ -18888,39 +18581,33 @@
         },
         {
           "src": "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 1/6",
-          "title": "Weeknd SGN – Club Sài Gòn – ảnh 1/6 | TopChill",
-          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 1/6"
-        },
-        {
-          "src": "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 2/6",
-          "title": "Weeknd SGN – Club Sài Gòn – ảnh 2/6 | TopChill",
-          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 2/6"
+          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 1/5",
+          "title": "Weeknd SGN – Club Sài Gòn – ảnh 1/5 | TopChill",
+          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 1/5"
         },
         {
           "src": "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-03-topchill.webp",
-          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 3/6",
-          "title": "Weeknd SGN – Club Sài Gòn – ảnh 3/6 | TopChill",
-          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 3/6"
+          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 2/5",
+          "title": "Weeknd SGN – Club Sài Gòn – ảnh 2/5 | TopChill",
+          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 2/5"
         },
         {
           "src": "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 4/6",
-          "title": "Weeknd SGN – Club Sài Gòn – ảnh 4/6 | TopChill",
-          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 4/6"
+          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 3/5",
+          "title": "Weeknd SGN – Club Sài Gòn – ảnh 3/5 | TopChill",
+          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 3/5"
         },
         {
           "src": "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-05-topchill.webp",
-          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 5/6",
-          "title": "Weeknd SGN – Club Sài Gòn – ảnh 5/6 | TopChill",
-          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 5/6"
+          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 4/5",
+          "title": "Weeknd SGN – Club Sài Gòn – ảnh 4/5 | TopChill",
+          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 4/5"
         },
         {
           "src": "/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 6/6",
-          "title": "Weeknd SGN – Club Sài Gòn – ảnh 6/6 | TopChill",
-          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 6/6"
+          "alt": "Weeknd SGN – Club Quận 1, Sài Gòn: không gian ảnh 5/5",
+          "title": "Weeknd SGN – Club Sài Gòn – ảnh 5/5 | TopChill",
+          "caption": "Không gian Weeknd SGN, club ở Quận 1, Sài Gòn – ảnh 5/5"
         }
       ],
       "facts": {
@@ -21513,7 +21200,6 @@
         "/img/bars/dn/246-blank-lounge-va-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-12-topchill.webp",
         "/img/bars/dn/246-blank-lounge-va-bar/blank-lounge-va-bar-lounge-da-nang-khong-gian-01-topchill.webp",
         "/img/bars/dn/246-blank-lounge-and-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-02-topchill.webp",
-        "/img/bars/dn/246-blank-lounge-and-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-04-topchill.webp",
         "/img/bars/dn/246-blank-lounge-and-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-06-topchill.webp",
         "/img/bars/dn/246-blank-lounge-and-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-08-topchill.webp"
       ],
@@ -21561,39 +21247,31 @@
         },
         {
           "src": "/img/bars/dn/246-blank-lounge-va-bar/blank-lounge-va-bar-lounge-da-nang-khong-gian-01-topchill.webp",
-          "alt": "Blank Lounge And Bar – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 1/5",
-          "title": "Blank Lounge And Bar – Lounge Đà Nẵng – ảnh 1/5 | TopChill",
-          "caption": "Không gian Blank Lounge And Bar, lounge ở Sơn Trà, Đà Nẵng – ảnh 1/5"
+          "alt": "Blank Lounge And Bar – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 1/4",
+          "title": "Blank Lounge And Bar – Lounge Đà Nẵng – ảnh 1/4 | TopChill",
+          "caption": "Không gian Blank Lounge And Bar, lounge ở Sơn Trà, Đà Nẵng – ảnh 1/4"
         },
         {
           "src": "/img/bars/dn/246-blank-lounge-and-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-02-topchill.webp",
-          "alt": "Blank Lounge And Bar – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 2/5",
-          "title": "Blank Lounge And Bar – Lounge Đà Nẵng – ảnh 2/5 | TopChill",
-          "caption": "Không gian Blank Lounge And Bar, lounge ở Sơn Trà, Đà Nẵng – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/blank-lounge-and-bar-223-duong-dinh-nghe"
-        },
-        {
-          "src": "/img/bars/dn/246-blank-lounge-and-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-04-topchill.webp",
-          "alt": "Blank Lounge And Bar – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 3/5",
-          "title": "Blank Lounge And Bar – Lounge Đà Nẵng – ảnh 3/5 | TopChill",
-          "caption": "Không gian Blank Lounge And Bar, lounge ở Sơn Trà, Đà Nẵng – ảnh 3/5",
+          "alt": "Blank Lounge And Bar – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 2/4",
+          "title": "Blank Lounge And Bar – Lounge Đà Nẵng – ảnh 2/4 | TopChill",
+          "caption": "Không gian Blank Lounge And Bar, lounge ở Sơn Trà, Đà Nẵng – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/blank-lounge-and-bar-223-duong-dinh-nghe"
         },
         {
           "src": "/img/bars/dn/246-blank-lounge-and-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-06-topchill.webp",
-          "alt": "Blank Lounge And Bar – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 4/5",
-          "title": "Blank Lounge And Bar – Lounge Đà Nẵng – ảnh 4/5 | TopChill",
-          "caption": "Không gian Blank Lounge And Bar, lounge ở Sơn Trà, Đà Nẵng – ảnh 4/5",
+          "alt": "Blank Lounge And Bar – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 3/4",
+          "title": "Blank Lounge And Bar – Lounge Đà Nẵng – ảnh 3/4 | TopChill",
+          "caption": "Không gian Blank Lounge And Bar, lounge ở Sơn Trà, Đà Nẵng – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/blank-lounge-and-bar-223-duong-dinh-nghe"
         },
         {
           "src": "/img/bars/dn/246-blank-lounge-and-bar/blank-lounge-and-bar-lounge-da-nang-khong-gian-08-topchill.webp",
-          "alt": "Blank Lounge And Bar – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 5/5",
-          "title": "Blank Lounge And Bar – Lounge Đà Nẵng – ảnh 5/5 | TopChill",
-          "caption": "Không gian Blank Lounge And Bar, lounge ở Sơn Trà, Đà Nẵng – ảnh 5/5",
+          "alt": "Blank Lounge And Bar – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 4/4",
+          "title": "Blank Lounge And Bar – Lounge Đà Nẵng – ảnh 4/4 | TopChill",
+          "caption": "Không gian Blank Lounge And Bar, lounge ở Sơn Trà, Đà Nẵng – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/blank-lounge-and-bar-223-duong-dinh-nghe"
         }
@@ -21763,7 +21441,6 @@
         "/img/bars/sg/248-bodega/bodega-club-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/248-bodega-saigon/bodega-saigon-club-sai-gon-khong-gian-02-topchill.webp",
         "/img/bars/sg/248-bodega-saigon/bodega-saigon-club-sai-gon-khong-gian-04-topchill.webp",
-        "/img/bars/sg/248-bodega-saigon/bodega-saigon-club-sai-gon-khong-gian-06-topchill.webp",
         "/img/bars/sg/248-bodega-saigon/bodega-saigon-club-sai-gon-khong-gian-08-topchill.webp"
       ],
       "hidden": false,
@@ -21802,39 +21479,31 @@
         },
         {
           "src": "/img/bars/sg/248-bodega/bodega-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Bodega Saigon – Club Quận 1, Sài Gòn: không gian ảnh 1/5",
-          "title": "Bodega Saigon – Club Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Bodega Saigon, club ở Quận 1, Sài Gòn – ảnh 1/5"
+          "alt": "Bodega Saigon – Club Quận 1, Sài Gòn: không gian ảnh 1/4",
+          "title": "Bodega Saigon – Club Sài Gòn – ảnh 1/4 | TopChill",
+          "caption": "Không gian Bodega Saigon, club ở Quận 1, Sài Gòn – ảnh 1/4"
         },
         {
           "src": "/img/bars/sg/248-bodega-saigon/bodega-saigon-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Bodega Saigon – Club Quận 1, Sài Gòn: không gian ảnh 2/5",
-          "title": "Bodega Saigon – Club Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Bodega Saigon, club ở Quận 1, Sài Gòn – ảnh 2/5",
+          "alt": "Bodega Saigon – Club Quận 1, Sài Gòn: không gian ảnh 2/4",
+          "title": "Bodega Saigon – Club Sài Gòn – ảnh 2/4 | TopChill",
+          "caption": "Không gian Bodega Saigon, club ở Quận 1, Sài Gòn – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/bodega-saigon-2-thi-sach"
         },
         {
           "src": "/img/bars/sg/248-bodega-saigon/bodega-saigon-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Bodega Saigon – Club Quận 1, Sài Gòn: không gian ảnh 3/5",
-          "title": "Bodega Saigon – Club Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Bodega Saigon, club ở Quận 1, Sài Gòn – ảnh 3/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/bodega-saigon-2-thi-sach"
-        },
-        {
-          "src": "/img/bars/sg/248-bodega-saigon/bodega-saigon-club-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "Bodega Saigon – Club Quận 1, Sài Gòn: không gian ảnh 4/5",
-          "title": "Bodega Saigon – Club Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian Bodega Saigon, club ở Quận 1, Sài Gòn – ảnh 4/5",
+          "alt": "Bodega Saigon – Club Quận 1, Sài Gòn: không gian ảnh 3/4",
+          "title": "Bodega Saigon – Club Sài Gòn – ảnh 3/4 | TopChill",
+          "caption": "Không gian Bodega Saigon, club ở Quận 1, Sài Gòn – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/bodega-saigon-2-thi-sach"
         },
         {
           "src": "/img/bars/sg/248-bodega-saigon/bodega-saigon-club-sai-gon-khong-gian-08-topchill.webp",
-          "alt": "Bodega Saigon – Club Quận 1, Sài Gòn: không gian ảnh 5/5",
-          "title": "Bodega Saigon – Club Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian Bodega Saigon, club ở Quận 1, Sài Gòn – ảnh 5/5",
+          "alt": "Bodega Saigon – Club Quận 1, Sài Gòn: không gian ảnh 4/4",
+          "title": "Bodega Saigon – Club Sài Gòn – ảnh 4/4 | TopChill",
+          "caption": "Không gian Bodega Saigon, club ở Quận 1, Sài Gòn – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/bodega-saigon-2-thi-sach"
         }
@@ -22636,11 +22305,8 @@
         "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-10-topchill.webp",
         "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-11-topchill.webp",
         "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-12-topchill.webp",
-        "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-02-topchill.webp",
-        "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-04-topchill.webp",
-        "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-06-topchill.webp",
-        "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-08-topchill.webp"
+        "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-06-topchill.webp"
       ],
       "hidden": false,
       "partner": true,
@@ -22685,40 +22351,18 @@
           "source": "https://www.google.com/maps/place/Catwalk+Bar+%26+KTV/@10.7805427,106.7047872,17z/data=!3m1!4b1!4m6!3m5!1s0x31752f12bdbe1b6f:0x3f68e680c57ee0e4!8m2!3d10.7805427!4d106.7047872!16s%2Fg%2F11f66vg7zb"
         },
         {
-          "src": "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Catwalk Bar & KTV – Club Quận 1, Sài Gòn: không gian ảnh 1/5",
-          "title": "Catwalk Bar & KTV – Club Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Catwalk Bar & KTV, club ở Quận 1, Sài Gòn – ảnh 1/5"
-        },
-        {
           "src": "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Catwalk Bar & KTV – Club Quận 1, Sài Gòn: không gian ảnh 2/5",
-          "title": "Catwalk Bar & KTV – Club Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Catwalk Bar & KTV, club ở Quận 1, Sài Gòn – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/catwalk-bar-ktv-15b4-le-thanh-ton"
-        },
-        {
-          "src": "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Catwalk Bar & KTV – Club Quận 1, Sài Gòn: không gian ảnh 3/5",
-          "title": "Catwalk Bar & KTV – Club Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Catwalk Bar & KTV, club ở Quận 1, Sài Gòn – ảnh 3/5",
+          "alt": "Catwalk Bar & KTV – Club Quận 1, Sài Gòn: không gian ảnh 1/2",
+          "title": "Catwalk Bar & KTV – Club Sài Gòn – ảnh 1/2 | TopChill",
+          "caption": "Không gian Catwalk Bar & KTV, club ở Quận 1, Sài Gòn – ảnh 1/2",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/catwalk-bar-ktv-15b4-le-thanh-ton"
         },
         {
           "src": "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "Catwalk Bar & KTV – Club Quận 1, Sài Gòn: không gian ảnh 4/5",
-          "title": "Catwalk Bar & KTV – Club Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian Catwalk Bar & KTV, club ở Quận 1, Sài Gòn – ảnh 4/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/catwalk-bar-ktv-15b4-le-thanh-ton"
-        },
-        {
-          "src": "/img/bars/sg/256-catwalk-bar-va-ktv/catwalk-bar-va-ktv-club-sai-gon-khong-gian-08-topchill.webp",
-          "alt": "Catwalk Bar & KTV – Club Quận 1, Sài Gòn: không gian ảnh 5/5",
-          "title": "Catwalk Bar & KTV – Club Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian Catwalk Bar & KTV, club ở Quận 1, Sài Gòn – ảnh 5/5",
+          "alt": "Catwalk Bar & KTV – Club Quận 1, Sài Gòn: không gian ảnh 2/2",
+          "title": "Catwalk Bar & KTV – Club Sài Gòn – ảnh 2/2 | TopChill",
+          "caption": "Không gian Catwalk Bar & KTV, club ở Quận 1, Sài Gòn – ảnh 2/2",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/catwalk-bar-ktv-15b4-le-thanh-ton"
         }
@@ -23099,7 +22743,6 @@
         "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-12-topchill.webp",
         "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-01-topchill.webp",
         "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-02-topchill.webp",
-        "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-04-topchill.webp",
         "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-06-topchill.webp",
         "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-08-topchill.webp"
       ],
@@ -23139,39 +22782,31 @@
         },
         {
           "src": "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "Club Hibiki – Club Ba Đình, Hà Nội: không gian ảnh 1/5",
-          "title": "Club Hibiki – Club Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Không gian Club Hibiki, club ở Ba Đình, Hà Nội – ảnh 1/5"
+          "alt": "Club Hibiki – Club Ba Đình, Hà Nội: không gian ảnh 1/4",
+          "title": "Club Hibiki – Club Hà Nội – ảnh 1/4 | TopChill",
+          "caption": "Không gian Club Hibiki, club ở Ba Đình, Hà Nội – ảnh 1/4"
         },
         {
           "src": "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "Club Hibiki – Club Ba Đình, Hà Nội: không gian ảnh 2/5",
-          "title": "Club Hibiki – Club Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian Club Hibiki, club ở Ba Đình, Hà Nội – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/club-hibiki-ngo-36-phan-ke-binh"
-        },
-        {
-          "src": "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "Club Hibiki – Club Ba Đình, Hà Nội: không gian ảnh 3/5",
-          "title": "Club Hibiki – Club Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian Club Hibiki, club ở Ba Đình, Hà Nội – ảnh 3/5",
+          "alt": "Club Hibiki – Club Ba Đình, Hà Nội: không gian ảnh 2/4",
+          "title": "Club Hibiki – Club Hà Nội – ảnh 2/4 | TopChill",
+          "caption": "Không gian Club Hibiki, club ở Ba Đình, Hà Nội – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/club-hibiki-ngo-36-phan-ke-binh"
         },
         {
           "src": "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-06-topchill.webp",
-          "alt": "Club Hibiki – Club Ba Đình, Hà Nội: không gian ảnh 4/5",
-          "title": "Club Hibiki – Club Hà Nội – ảnh 4/5 | TopChill",
-          "caption": "Không gian Club Hibiki, club ở Ba Đình, Hà Nội – ảnh 4/5",
+          "alt": "Club Hibiki – Club Ba Đình, Hà Nội: không gian ảnh 3/4",
+          "title": "Club Hibiki – Club Hà Nội – ảnh 3/4 | TopChill",
+          "caption": "Không gian Club Hibiki, club ở Ba Đình, Hà Nội – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/club-hibiki-ngo-36-phan-ke-binh"
         },
         {
           "src": "/img/bars/hn/260-club-hibiki/club-hibiki-club-ha-noi-khong-gian-08-topchill.webp",
-          "alt": "Club Hibiki – Club Ba Đình, Hà Nội: không gian ảnh 5/5",
-          "title": "Club Hibiki – Club Hà Nội – ảnh 5/5 | TopChill",
-          "caption": "Không gian Club Hibiki, club ở Ba Đình, Hà Nội – ảnh 5/5",
+          "alt": "Club Hibiki – Club Ba Đình, Hà Nội: không gian ảnh 4/4",
+          "title": "Club Hibiki – Club Hà Nội – ảnh 4/4 | TopChill",
+          "caption": "Không gian Club Hibiki, club ở Ba Đình, Hà Nội – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/club-hibiki-ngo-36-phan-ke-binh"
         }
@@ -23509,7 +23144,6 @@
         "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-01-topchill.webp",
         "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-02-topchill.webp",
         "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-04-topchill.webp",
-        "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-06-topchill.webp",
         "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-08-topchill.webp"
       ],
       "hidden": false,
@@ -23548,39 +23182,31 @@
         },
         {
           "src": "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-01-topchill.webp",
-          "alt": "DG Lounge – Lounge Hạ Long: không gian ảnh 1/5",
-          "title": "DG Lounge – Lounge Hạ Long – ảnh 1/5 | TopChill",
-          "caption": "Không gian DG Lounge, lounge ở Hạ Long – ảnh 1/5"
+          "alt": "DG Lounge – Lounge Hạ Long: không gian ảnh 1/4",
+          "title": "DG Lounge – Lounge Hạ Long – ảnh 1/4 | TopChill",
+          "caption": "Không gian DG Lounge, lounge ở Hạ Long – ảnh 1/4"
         },
         {
           "src": "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-02-topchill.webp",
-          "alt": "DG Lounge – Lounge Hạ Long: không gian ảnh 2/5",
-          "title": "DG Lounge – Lounge Hạ Long – ảnh 2/5 | TopChill",
-          "caption": "Không gian DG Lounge, lounge ở Hạ Long – ảnh 2/5",
+          "alt": "DG Lounge – Lounge Hạ Long: không gian ảnh 2/4",
+          "title": "DG Lounge – Lounge Hạ Long – ảnh 2/4 | TopChill",
+          "caption": "Không gian DG Lounge, lounge ở Hạ Long – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/dg-lounge-pho-cot-5"
         },
         {
           "src": "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-04-topchill.webp",
-          "alt": "DG Lounge – Lounge Hạ Long: không gian ảnh 3/5",
-          "title": "DG Lounge – Lounge Hạ Long – ảnh 3/5 | TopChill",
-          "caption": "Không gian DG Lounge, lounge ở Hạ Long – ảnh 3/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/dg-lounge-pho-cot-5"
-        },
-        {
-          "src": "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-06-topchill.webp",
-          "alt": "DG Lounge – Lounge Hạ Long: không gian ảnh 4/5",
-          "title": "DG Lounge – Lounge Hạ Long – ảnh 4/5 | TopChill",
-          "caption": "Không gian DG Lounge, lounge ở Hạ Long – ảnh 4/5",
+          "alt": "DG Lounge – Lounge Hạ Long: không gian ảnh 3/4",
+          "title": "DG Lounge – Lounge Hạ Long – ảnh 3/4 | TopChill",
+          "caption": "Không gian DG Lounge, lounge ở Hạ Long – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/dg-lounge-pho-cot-5"
         },
         {
           "src": "/img/bars/ql/264-dg-lounge/dg-lounge-club-ha-long-khong-gian-08-topchill.webp",
-          "alt": "DG Lounge – Lounge Hạ Long: không gian ảnh 5/5",
-          "title": "DG Lounge – Lounge Hạ Long – ảnh 5/5 | TopChill",
-          "caption": "Không gian DG Lounge, lounge ở Hạ Long – ảnh 5/5",
+          "alt": "DG Lounge – Lounge Hạ Long: không gian ảnh 4/4",
+          "title": "DG Lounge – Lounge Hạ Long – ảnh 4/4 | TopChill",
+          "caption": "Không gian DG Lounge, lounge ở Hạ Long – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/dg-lounge-pho-cot-5"
         }
@@ -25665,10 +25291,8 @@
       "images": [
         "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-11-topchill.webp",
         "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-12-topchill.webp",
-        "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-09-topchill.webp",
         "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-10-topchill.webp",
         "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-01-topchill.webp",
-        "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-02-topchill.webp",
         "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-04-topchill.webp",
         "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-06-topchill.webp",
         "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-08-topchill.webp"
@@ -25700,14 +25324,6 @@
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x314a7b0b251a945d:0xebec9057c9696a6e"
         },
         {
-          "src": "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-09-topchill.webp",
-          "alt": "HMT Club Hải Phòng: không gian bên trong HMT Club: trần và tường gắn màn LED lục giác, đèn moving head, bàn đứng viền vàng quanh sàn",
-          "title": "HMT Club – Club Hải Phòng",
-          "caption": "Không gian bên trong HMT Club: trần và tường gắn màn LED lục giác, đèn moving head, bàn đứng viền vàng quanh sàn – HMT Club, Hải Phòng",
-          "credit": "Google Maps",
-          "source": "https://www.google.com/maps/place/?q=place_id:ChIJXZQaJQt7SjERbmppyVeQ7Os"
-        },
-        {
           "src": "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-10-topchill.webp",
           "alt": "HMT Club Hải Phòng: mặt tiền về đêm với chữ HMT Entertainment Paradise phát sáng, thảm đỏ trước lối vào",
           "title": "HMT Club – Club Hải Phòng",
@@ -25717,39 +25333,31 @@
         },
         {
           "src": "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-01-topchill.webp",
-          "alt": "HMT Club – Club Lê Chân, Hải Phòng: không gian ảnh 1/5",
-          "title": "HMT Club – Club Hải Phòng – ảnh 1/5 | TopChill",
-          "caption": "Không gian HMT Club, club ở Lê Chân, Hải Phòng – ảnh 1/5"
-        },
-        {
-          "src": "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-02-topchill.webp",
-          "alt": "HMT Club – Club Lê Chân, Hải Phòng: không gian ảnh 2/5",
-          "title": "HMT Club – Club Hải Phòng – ảnh 2/5 | TopChill",
-          "caption": "Không gian HMT Club, club ở Lê Chân, Hải Phòng – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/hmt-club-117-hoang-minh-thao"
+          "alt": "HMT Club – Club Lê Chân, Hải Phòng: không gian ảnh 1/4",
+          "title": "HMT Club – Club Hải Phòng – ảnh 1/4 | TopChill",
+          "caption": "Không gian HMT Club, club ở Lê Chân, Hải Phòng – ảnh 1/4"
         },
         {
           "src": "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-04-topchill.webp",
-          "alt": "HMT Club – Club Lê Chân, Hải Phòng: không gian ảnh 3/5",
-          "title": "HMT Club – Club Hải Phòng – ảnh 3/5 | TopChill",
-          "caption": "Không gian HMT Club, club ở Lê Chân, Hải Phòng – ảnh 3/5",
+          "alt": "HMT Club – Club Lê Chân, Hải Phòng: không gian ảnh 2/4",
+          "title": "HMT Club – Club Hải Phòng – ảnh 2/4 | TopChill",
+          "caption": "Không gian HMT Club, club ở Lê Chân, Hải Phòng – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/hmt-club-117-hoang-minh-thao"
         },
         {
           "src": "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-06-topchill.webp",
-          "alt": "HMT Club – Club Lê Chân, Hải Phòng: không gian ảnh 4/5",
-          "title": "HMT Club – Club Hải Phòng – ảnh 4/5 | TopChill",
-          "caption": "Không gian HMT Club, club ở Lê Chân, Hải Phòng – ảnh 4/5",
+          "alt": "HMT Club – Club Lê Chân, Hải Phòng: không gian ảnh 3/4",
+          "title": "HMT Club – Club Hải Phòng – ảnh 3/4 | TopChill",
+          "caption": "Không gian HMT Club, club ở Lê Chân, Hải Phòng – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/hmt-club-117-hoang-minh-thao"
         },
         {
           "src": "/img/bars/hp/284-hmt-club/hmt-club-club-hai-phong-khong-gian-08-topchill.webp",
-          "alt": "HMT Club – Club Lê Chân, Hải Phòng: không gian ảnh 5/5",
-          "title": "HMT Club – Club Hải Phòng – ảnh 5/5 | TopChill",
-          "caption": "Không gian HMT Club, club ở Lê Chân, Hải Phòng – ảnh 5/5",
+          "alt": "HMT Club – Club Lê Chân, Hải Phòng: không gian ảnh 4/4",
+          "title": "HMT Club – Club Hải Phòng – ảnh 4/4 | TopChill",
+          "caption": "Không gian HMT Club, club ở Lê Chân, Hải Phòng – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/hmt-club-117-hoang-minh-thao"
         }
@@ -25789,9 +25397,7 @@
         "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-11-topchill.webp",
         "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-01-topchill.webp",
         "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-02-topchill.webp",
-        "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-04-topchill.webp",
-        "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-06-topchill.webp",
-        "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-08-topchill.webp"
+        "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-06-topchill.webp"
       ],
       "hidden": false,
       "partner": true,
@@ -25829,39 +25435,23 @@
         },
         {
           "src": "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-01-topchill.webp",
-          "alt": "Home Lounge & Bar – Lounge Hải Châu, Đà Nẵng: không gian ảnh 1/5",
-          "title": "Home Lounge & Bar – Lounge Đà Nẵng – ảnh 1/5 | TopChill",
-          "caption": "Không gian Home Lounge & Bar, lounge ở Hải Châu, Đà Nẵng – ảnh 1/5"
+          "alt": "Home Lounge & Bar – Lounge Hải Châu, Đà Nẵng: không gian ảnh 1/3",
+          "title": "Home Lounge & Bar – Lounge Đà Nẵng – ảnh 1/3 | TopChill",
+          "caption": "Không gian Home Lounge & Bar, lounge ở Hải Châu, Đà Nẵng – ảnh 1/3"
         },
         {
           "src": "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-02-topchill.webp",
-          "alt": "Home Lounge & Bar – Lounge Hải Châu, Đà Nẵng: không gian ảnh 2/5",
-          "title": "Home Lounge & Bar – Lounge Đà Nẵng – ảnh 2/5 | TopChill",
-          "caption": "Không gian Home Lounge & Bar, lounge ở Hải Châu, Đà Nẵng – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/home-lounge-bar-34-nguyen-chi-thanh"
-        },
-        {
-          "src": "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-04-topchill.webp",
-          "alt": "Home Lounge & Bar – Lounge Hải Châu, Đà Nẵng: không gian ảnh 3/5",
-          "title": "Home Lounge & Bar – Lounge Đà Nẵng – ảnh 3/5 | TopChill",
-          "caption": "Không gian Home Lounge & Bar, lounge ở Hải Châu, Đà Nẵng – ảnh 3/5",
+          "alt": "Home Lounge & Bar – Lounge Hải Châu, Đà Nẵng: không gian ảnh 2/3",
+          "title": "Home Lounge & Bar – Lounge Đà Nẵng – ảnh 2/3 | TopChill",
+          "caption": "Không gian Home Lounge & Bar, lounge ở Hải Châu, Đà Nẵng – ảnh 2/3",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/home-lounge-bar-34-nguyen-chi-thanh"
         },
         {
           "src": "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-06-topchill.webp",
-          "alt": "Home Lounge & Bar – Lounge Hải Châu, Đà Nẵng: không gian ảnh 4/5",
-          "title": "Home Lounge & Bar – Lounge Đà Nẵng – ảnh 4/5 | TopChill",
-          "caption": "Không gian Home Lounge & Bar, lounge ở Hải Châu, Đà Nẵng – ảnh 4/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/home-lounge-bar-34-nguyen-chi-thanh"
-        },
-        {
-          "src": "/img/bars/dn/285-home-lounge-va-bar/home-lounge-va-bar-lounge-da-nang-khong-gian-08-topchill.webp",
-          "alt": "Home Lounge & Bar – Lounge Hải Châu, Đà Nẵng: không gian ảnh 5/5",
-          "title": "Home Lounge & Bar – Lounge Đà Nẵng – ảnh 5/5 | TopChill",
-          "caption": "Không gian Home Lounge & Bar, lounge ở Hải Châu, Đà Nẵng – ảnh 5/5",
+          "alt": "Home Lounge & Bar – Lounge Hải Châu, Đà Nẵng: không gian ảnh 3/3",
+          "title": "Home Lounge & Bar – Lounge Đà Nẵng – ảnh 3/3 | TopChill",
+          "caption": "Không gian Home Lounge & Bar, lounge ở Hải Châu, Đà Nẵng – ảnh 3/3",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/home-lounge-bar-34-nguyen-chi-thanh"
         }
@@ -27719,7 +27309,6 @@
         "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-11-topchill.webp",
         "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-02-topchill.webp",
-        "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-04-topchill.webp",
         "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-06-topchill.webp",
         "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-08-topchill.webp"
       ],
@@ -27759,39 +27348,31 @@
         },
         {
           "src": "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "M Sphinx – Lounge Quận 1, Sài Gòn: không gian ảnh 1/5",
-          "title": "M Sphinx – Lounge Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian M Sphinx, lounge ở Quận 1, Sài Gòn – ảnh 1/5"
+          "alt": "M Sphinx – Lounge Quận 1, Sài Gòn: không gian ảnh 1/4",
+          "title": "M Sphinx – Lounge Sài Gòn – ảnh 1/4 | TopChill",
+          "caption": "Không gian M Sphinx, lounge ở Quận 1, Sài Gòn – ảnh 1/4"
         },
         {
           "src": "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "M Sphinx – Lounge Quận 1, Sài Gòn: không gian ảnh 2/5",
-          "title": "M Sphinx – Lounge Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian M Sphinx, lounge ở Quận 1, Sài Gòn – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/m-sphinx-60-ton-that-thiep"
-        },
-        {
-          "src": "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "M Sphinx – Lounge Quận 1, Sài Gòn: không gian ảnh 3/5",
-          "title": "M Sphinx – Lounge Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian M Sphinx, lounge ở Quận 1, Sài Gòn – ảnh 3/5",
+          "alt": "M Sphinx – Lounge Quận 1, Sài Gòn: không gian ảnh 2/4",
+          "title": "M Sphinx – Lounge Sài Gòn – ảnh 2/4 | TopChill",
+          "caption": "Không gian M Sphinx, lounge ở Quận 1, Sài Gòn – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/m-sphinx-60-ton-that-thiep"
         },
         {
           "src": "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "M Sphinx – Lounge Quận 1, Sài Gòn: không gian ảnh 4/5",
-          "title": "M Sphinx – Lounge Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian M Sphinx, lounge ở Quận 1, Sài Gòn – ảnh 4/5",
+          "alt": "M Sphinx – Lounge Quận 1, Sài Gòn: không gian ảnh 3/4",
+          "title": "M Sphinx – Lounge Sài Gòn – ảnh 3/4 | TopChill",
+          "caption": "Không gian M Sphinx, lounge ở Quận 1, Sài Gòn – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/m-sphinx-60-ton-that-thiep"
         },
         {
           "src": "/img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-08-topchill.webp",
-          "alt": "M Sphinx – Lounge Quận 1, Sài Gòn: không gian ảnh 5/5",
-          "title": "M Sphinx – Lounge Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian M Sphinx, lounge ở Quận 1, Sài Gòn – ảnh 5/5",
+          "alt": "M Sphinx – Lounge Quận 1, Sài Gòn: không gian ảnh 4/4",
+          "title": "M Sphinx – Lounge Sài Gòn – ảnh 4/4 | TopChill",
+          "caption": "Không gian M Sphinx, lounge ở Quận 1, Sài Gòn – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/m-sphinx-60-ton-that-thiep"
         }
@@ -28011,8 +27592,7 @@
         "/img/bars/sg/306-malt-bar/malt-bar-club-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/306-malt-saigon-bar/malt-saigon-bar-club-sai-gon-khong-gian-02-topchill.webp",
         "/img/bars/sg/306-malt-saigon-bar/malt-saigon-bar-club-sai-gon-khong-gian-04-topchill.webp",
-        "/img/bars/sg/306-malt-saigon-bar/malt-saigon-bar-club-sai-gon-khong-gian-06-topchill.webp",
-        "/img/bars/sg/306-malt-saigon-bar/malt-saigon-bar-club-sai-gon-khong-gian-08-topchill.webp"
+        "/img/bars/sg/306-malt-saigon-bar/malt-saigon-bar-club-sai-gon-khong-gian-06-topchill.webp"
       ],
       "hidden": false,
       "partner": true,
@@ -28058,39 +27638,31 @@
         },
         {
           "src": "/img/bars/sg/306-malt-bar/malt-bar-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Malt Saigon Bar – Club Quận 1, Sài Gòn: không gian ảnh 1/5",
-          "title": "Malt Saigon Bar – Club Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Malt Saigon Bar, club ở Quận 1, Sài Gòn – ảnh 1/5"
+          "alt": "Malt Saigon Bar – Club Quận 1, Sài Gòn: không gian ảnh 1/4",
+          "title": "Malt Saigon Bar – Club Sài Gòn – ảnh 1/4 | TopChill",
+          "caption": "Không gian Malt Saigon Bar, club ở Quận 1, Sài Gòn – ảnh 1/4"
         },
         {
           "src": "/img/bars/sg/306-malt-saigon-bar/malt-saigon-bar-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Malt Saigon Bar – Club Quận 1, Sài Gòn: không gian ảnh 2/5",
-          "title": "Malt Saigon Bar – Club Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Malt Saigon Bar, club ở Quận 1, Sài Gòn – ảnh 2/5",
+          "alt": "Malt Saigon Bar – Club Quận 1, Sài Gòn: không gian ảnh 2/4",
+          "title": "Malt Saigon Bar – Club Sài Gòn – ảnh 2/4 | TopChill",
+          "caption": "Không gian Malt Saigon Bar, club ở Quận 1, Sài Gòn – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/malt-saigon-bar-46-48-mac-thi-buoi"
         },
         {
           "src": "/img/bars/sg/306-malt-saigon-bar/malt-saigon-bar-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Malt Saigon Bar – Club Quận 1, Sài Gòn: không gian ảnh 3/5",
-          "title": "Malt Saigon Bar – Club Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Malt Saigon Bar, club ở Quận 1, Sài Gòn – ảnh 3/5",
+          "alt": "Malt Saigon Bar – Club Quận 1, Sài Gòn: không gian ảnh 3/4",
+          "title": "Malt Saigon Bar – Club Sài Gòn – ảnh 3/4 | TopChill",
+          "caption": "Không gian Malt Saigon Bar, club ở Quận 1, Sài Gòn – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/malt-saigon-bar-46-48-mac-thi-buoi"
         },
         {
           "src": "/img/bars/sg/306-malt-saigon-bar/malt-saigon-bar-club-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "Malt Saigon Bar – Club Quận 1, Sài Gòn: không gian ảnh 4/5",
-          "title": "Malt Saigon Bar – Club Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian Malt Saigon Bar, club ở Quận 1, Sài Gòn – ảnh 4/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/malt-saigon-bar-46-48-mac-thi-buoi"
-        },
-        {
-          "src": "/img/bars/sg/306-malt-saigon-bar/malt-saigon-bar-club-sai-gon-khong-gian-08-topchill.webp",
-          "alt": "Malt Saigon Bar – Club Quận 1, Sài Gòn: không gian ảnh 5/5",
-          "title": "Malt Saigon Bar – Club Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian Malt Saigon Bar, club ở Quận 1, Sài Gòn – ảnh 5/5",
+          "alt": "Malt Saigon Bar – Club Quận 1, Sài Gòn: không gian ảnh 4/4",
+          "title": "Malt Saigon Bar – Club Sài Gòn – ảnh 4/4 | TopChill",
+          "caption": "Không gian Malt Saigon Bar, club ở Quận 1, Sài Gòn – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/malt-saigon-bar-46-48-mac-thi-buoi"
         }
@@ -29184,7 +28756,6 @@
         "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-09-topchill.webp",
         "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-10-topchill.webp",
         "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-01-topchill.webp",
-        "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-02-topchill.webp",
         "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-04-topchill.webp",
         "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-06-topchill.webp",
         "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-08-topchill.webp"
@@ -29233,39 +28804,31 @@
         },
         {
           "src": "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Natra Beer Garden – Club Tân Phú, Sài Gòn: không gian ảnh 1/5",
-          "title": "Natra Beer Garden – Club Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Natra Beer Garden, club ở Tân Phú, Sài Gòn – ảnh 1/5"
-        },
-        {
-          "src": "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Natra Beer Garden – Club Tân Phú, Sài Gòn: không gian ảnh 2/5",
-          "title": "Natra Beer Garden – Club Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Natra Beer Garden, club ở Tân Phú, Sài Gòn – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/natra-beer-garden-6-le-trong-tan"
+          "alt": "Natra Beer Garden – Club Tân Phú, Sài Gòn: không gian ảnh 1/4",
+          "title": "Natra Beer Garden – Club Sài Gòn – ảnh 1/4 | TopChill",
+          "caption": "Không gian Natra Beer Garden, club ở Tân Phú, Sài Gòn – ảnh 1/4"
         },
         {
           "src": "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Natra Beer Garden – Club Tân Phú, Sài Gòn: không gian ảnh 3/5",
-          "title": "Natra Beer Garden – Club Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Natra Beer Garden, club ở Tân Phú, Sài Gòn – ảnh 3/5",
+          "alt": "Natra Beer Garden – Club Tân Phú, Sài Gòn: không gian ảnh 2/4",
+          "title": "Natra Beer Garden – Club Sài Gòn – ảnh 2/4 | TopChill",
+          "caption": "Không gian Natra Beer Garden, club ở Tân Phú, Sài Gòn – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/natra-beer-garden-6-le-trong-tan"
         },
         {
           "src": "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "Natra Beer Garden – Club Tân Phú, Sài Gòn: không gian ảnh 4/5",
-          "title": "Natra Beer Garden – Club Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian Natra Beer Garden, club ở Tân Phú, Sài Gòn – ảnh 4/5",
+          "alt": "Natra Beer Garden – Club Tân Phú, Sài Gòn: không gian ảnh 3/4",
+          "title": "Natra Beer Garden – Club Sài Gòn – ảnh 3/4 | TopChill",
+          "caption": "Không gian Natra Beer Garden, club ở Tân Phú, Sài Gòn – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/natra-beer-garden-6-le-trong-tan"
         },
         {
           "src": "/img/bars/sg/317-natra-beer-garden/natra-beer-garden-club-sai-gon-khong-gian-08-topchill.webp",
-          "alt": "Natra Beer Garden – Club Tân Phú, Sài Gòn: không gian ảnh 5/5",
-          "title": "Natra Beer Garden – Club Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian Natra Beer Garden, club ở Tân Phú, Sài Gòn – ảnh 5/5",
+          "alt": "Natra Beer Garden – Club Tân Phú, Sài Gòn: không gian ảnh 4/4",
+          "title": "Natra Beer Garden – Club Sài Gòn – ảnh 4/4 | TopChill",
+          "caption": "Không gian Natra Beer Garden, club ở Tân Phú, Sài Gòn – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/natra-beer-garden-6-le-trong-tan"
         }
@@ -29649,8 +29212,7 @@
         "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-01-topchill.webp",
         "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-02-topchill.webp",
         "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-04-topchill.webp",
-        "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-06-topchill.webp",
-        "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-08-topchill.webp"
+        "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-06-topchill.webp"
       ],
       "hidden": false,
       "partner": true,
@@ -29696,39 +29258,31 @@
         },
         {
           "src": "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-01-topchill.webp",
-          "alt": "NEW MDM CLUB – Club Ngô Quyền, Hải Phòng: không gian ảnh 1/5",
-          "title": "NEW MDM CLUB – Club Hải Phòng – ảnh 1/5 | TopChill",
-          "caption": "Không gian NEW MDM CLUB, club ở Ngô Quyền, Hải Phòng – ảnh 1/5"
+          "alt": "NEW MDM CLUB – Club Ngô Quyền, Hải Phòng: không gian ảnh 1/4",
+          "title": "NEW MDM CLUB – Club Hải Phòng – ảnh 1/4 | TopChill",
+          "caption": "Không gian NEW MDM CLUB, club ở Ngô Quyền, Hải Phòng – ảnh 1/4"
         },
         {
           "src": "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-02-topchill.webp",
-          "alt": "NEW MDM CLUB – Club Ngô Quyền, Hải Phòng: không gian ảnh 2/5",
-          "title": "NEW MDM CLUB – Club Hải Phòng – ảnh 2/5 | TopChill",
-          "caption": "Không gian NEW MDM CLUB, club ở Ngô Quyền, Hải Phòng – ảnh 2/5",
+          "alt": "NEW MDM CLUB – Club Ngô Quyền, Hải Phòng: không gian ảnh 2/4",
+          "title": "NEW MDM CLUB – Club Hải Phòng – ảnh 2/4 | TopChill",
+          "caption": "Không gian NEW MDM CLUB, club ở Ngô Quyền, Hải Phòng – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/new-mdm-club-so-1-lo-26-duong-le-hong-phong"
         },
         {
           "src": "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-04-topchill.webp",
-          "alt": "NEW MDM CLUB – Club Ngô Quyền, Hải Phòng: không gian ảnh 3/5",
-          "title": "NEW MDM CLUB – Club Hải Phòng – ảnh 3/5 | TopChill",
-          "caption": "Không gian NEW MDM CLUB, club ở Ngô Quyền, Hải Phòng – ảnh 3/5",
+          "alt": "NEW MDM CLUB – Club Ngô Quyền, Hải Phòng: không gian ảnh 3/4",
+          "title": "NEW MDM CLUB – Club Hải Phòng – ảnh 3/4 | TopChill",
+          "caption": "Không gian NEW MDM CLUB, club ở Ngô Quyền, Hải Phòng – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/new-mdm-club-so-1-lo-26-duong-le-hong-phong"
         },
         {
           "src": "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-06-topchill.webp",
-          "alt": "NEW MDM CLUB – Club Ngô Quyền, Hải Phòng: không gian ảnh 4/5",
-          "title": "NEW MDM CLUB – Club Hải Phòng – ảnh 4/5 | TopChill",
-          "caption": "Không gian NEW MDM CLUB, club ở Ngô Quyền, Hải Phòng – ảnh 4/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/new-mdm-club-so-1-lo-26-duong-le-hong-phong"
-        },
-        {
-          "src": "/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-08-topchill.webp",
-          "alt": "NEW MDM CLUB – Club Ngô Quyền, Hải Phòng: không gian ảnh 5/5",
-          "title": "NEW MDM CLUB – Club Hải Phòng – ảnh 5/5 | TopChill",
-          "caption": "Không gian NEW MDM CLUB, club ở Ngô Quyền, Hải Phòng – ảnh 5/5",
+          "alt": "NEW MDM CLUB – Club Ngô Quyền, Hải Phòng: không gian ảnh 4/4",
+          "title": "NEW MDM CLUB – Club Hải Phòng – ảnh 4/4 | TopChill",
+          "caption": "Không gian NEW MDM CLUB, club ở Ngô Quyền, Hải Phòng – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/new-mdm-club-so-1-lo-26-duong-le-hong-phong"
         }
@@ -29864,7 +29418,6 @@
         "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-10-topchill.webp",
         "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-11-topchill.webp",
         "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-01-topchill.webp",
-        "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-04-topchill.webp",
         "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-06-topchill.webp",
         "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-08-topchill.webp"
@@ -29905,39 +29458,31 @@
         },
         {
           "src": "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "NOAh BEER – Club Đống Đa, Hà Nội: không gian ảnh 1/5",
-          "title": "NOAh BEER – Club Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Không gian NOAh BEER, club ở Đống Đa, Hà Nội – ảnh 1/5"
-        },
-        {
-          "src": "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "NOAh BEER – Club Đống Đa, Hà Nội: không gian ảnh 2/5",
-          "title": "NOAh BEER – Club Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian NOAh BEER, club ở Đống Đa, Hà Nội – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/noah-beer-159-thai-ha"
+          "alt": "NOAh BEER – Club Đống Đa, Hà Nội: không gian ảnh 1/4",
+          "title": "NOAh BEER – Club Hà Nội – ảnh 1/4 | TopChill",
+          "caption": "Không gian NOAh BEER, club ở Đống Đa, Hà Nội – ảnh 1/4"
         },
         {
           "src": "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "NOAh BEER – Club Đống Đa, Hà Nội: không gian ảnh 3/5",
-          "title": "NOAh BEER – Club Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian NOAh BEER, club ở Đống Đa, Hà Nội – ảnh 3/5",
+          "alt": "NOAh BEER – Club Đống Đa, Hà Nội: không gian ảnh 2/4",
+          "title": "NOAh BEER – Club Hà Nội – ảnh 2/4 | TopChill",
+          "caption": "Không gian NOAh BEER, club ở Đống Đa, Hà Nội – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/noah-beer-159-thai-ha"
         },
         {
           "src": "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-06-topchill.webp",
-          "alt": "NOAh BEER – Club Đống Đa, Hà Nội: không gian ảnh 4/5",
-          "title": "NOAh BEER – Club Hà Nội – ảnh 4/5 | TopChill",
-          "caption": "Không gian NOAh BEER, club ở Đống Đa, Hà Nội – ảnh 4/5",
+          "alt": "NOAh BEER – Club Đống Đa, Hà Nội: không gian ảnh 3/4",
+          "title": "NOAh BEER – Club Hà Nội – ảnh 3/4 | TopChill",
+          "caption": "Không gian NOAh BEER, club ở Đống Đa, Hà Nội – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/noah-beer-159-thai-ha"
         },
         {
           "src": "/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-08-topchill.webp",
-          "alt": "NOAh BEER – Club Đống Đa, Hà Nội: không gian ảnh 5/5",
-          "title": "NOAh BEER – Club Hà Nội – ảnh 5/5 | TopChill",
-          "caption": "Không gian NOAh BEER, club ở Đống Đa, Hà Nội – ảnh 5/5",
+          "alt": "NOAh BEER – Club Đống Đa, Hà Nội: không gian ảnh 4/4",
+          "title": "NOAh BEER – Club Hà Nội – ảnh 4/4 | TopChill",
+          "caption": "Không gian NOAh BEER, club ở Đống Đa, Hà Nội – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/noah-beer-159-thai-ha"
         }
@@ -31489,7 +31034,6 @@
         "/img/bars/sg/338-room-mate/room-mate-saigon-cocktail-bar-sai-gon-khong-gian-13-topchill.webp",
         "/img/bars/sg/338-room-mate/room-mate-cocktail-bar-sai-gon-khong-gian-01-topchill.webp",
         "/img/bars/sg/338-room-mate-saigon/room-mate-saigon-cocktail-bar-sai-gon-khong-gian-02-topchill.webp",
-        "/img/bars/sg/338-room-mate-saigon/room-mate-saigon-cocktail-bar-sai-gon-khong-gian-04-topchill.webp",
         "/img/bars/sg/338-room-mate-saigon/room-mate-saigon-cocktail-bar-sai-gon-khong-gian-06-topchill.webp",
         "/img/bars/sg/338-room-mate-saigon/room-mate-saigon-cocktail-bar-sai-gon-khong-gian-08-topchill.webp"
       ],
@@ -31545,39 +31089,31 @@
         },
         {
           "src": "/img/bars/sg/338-room-mate/room-mate-cocktail-bar-sai-gon-khong-gian-01-topchill.webp",
-          "alt": "Room Mate Saigon – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 1/5",
-          "title": "Room Mate Saigon – Cocktail bar Sài Gòn – ảnh 1/5 | TopChill",
-          "caption": "Không gian Room Mate Saigon, cocktail bar ở Quận 1, Sài Gòn – ảnh 1/5"
+          "alt": "Room Mate Saigon – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 1/4",
+          "title": "Room Mate Saigon – Cocktail bar Sài Gòn – ảnh 1/4 | TopChill",
+          "caption": "Không gian Room Mate Saigon, cocktail bar ở Quận 1, Sài Gòn – ảnh 1/4"
         },
         {
           "src": "/img/bars/sg/338-room-mate-saigon/room-mate-saigon-cocktail-bar-sai-gon-khong-gian-02-topchill.webp",
-          "alt": "Room Mate Saigon – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 2/5",
-          "title": "Room Mate Saigon – Cocktail bar Sài Gòn – ảnh 2/5 | TopChill",
-          "caption": "Không gian Room Mate Saigon, cocktail bar ở Quận 1, Sài Gòn – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/room-mate-saigon-125-hai-ba-trung"
-        },
-        {
-          "src": "/img/bars/sg/338-room-mate-saigon/room-mate-saigon-cocktail-bar-sai-gon-khong-gian-04-topchill.webp",
-          "alt": "Room Mate Saigon – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 3/5",
-          "title": "Room Mate Saigon – Cocktail bar Sài Gòn – ảnh 3/5 | TopChill",
-          "caption": "Không gian Room Mate Saigon, cocktail bar ở Quận 1, Sài Gòn – ảnh 3/5",
+          "alt": "Room Mate Saigon – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 2/4",
+          "title": "Room Mate Saigon – Cocktail bar Sài Gòn – ảnh 2/4 | TopChill",
+          "caption": "Không gian Room Mate Saigon, cocktail bar ở Quận 1, Sài Gòn – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/room-mate-saigon-125-hai-ba-trung"
         },
         {
           "src": "/img/bars/sg/338-room-mate-saigon/room-mate-saigon-cocktail-bar-sai-gon-khong-gian-06-topchill.webp",
-          "alt": "Room Mate Saigon – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 4/5",
-          "title": "Room Mate Saigon – Cocktail bar Sài Gòn – ảnh 4/5 | TopChill",
-          "caption": "Không gian Room Mate Saigon, cocktail bar ở Quận 1, Sài Gòn – ảnh 4/5",
+          "alt": "Room Mate Saigon – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 3/4",
+          "title": "Room Mate Saigon – Cocktail bar Sài Gòn – ảnh 3/4 | TopChill",
+          "caption": "Không gian Room Mate Saigon, cocktail bar ở Quận 1, Sài Gòn – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/room-mate-saigon-125-hai-ba-trung"
         },
         {
           "src": "/img/bars/sg/338-room-mate-saigon/room-mate-saigon-cocktail-bar-sai-gon-khong-gian-08-topchill.webp",
-          "alt": "Room Mate Saigon – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 5/5",
-          "title": "Room Mate Saigon – Cocktail bar Sài Gòn – ảnh 5/5 | TopChill",
-          "caption": "Không gian Room Mate Saigon, cocktail bar ở Quận 1, Sài Gòn – ảnh 5/5",
+          "alt": "Room Mate Saigon – Cocktail bar Quận 1, Sài Gòn: không gian ảnh 4/4",
+          "title": "Room Mate Saigon – Cocktail bar Sài Gòn – ảnh 4/4 | TopChill",
+          "caption": "Không gian Room Mate Saigon, cocktail bar ở Quận 1, Sài Gòn – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/room-mate-saigon-125-hai-ba-trung"
         }
@@ -31743,7 +31279,6 @@
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-10-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-11-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-09-topchill.webp",
-        "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-01-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-02-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-04-topchill.webp",
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-06-topchill.webp",
@@ -31784,40 +31319,34 @@
           "source": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x31421731c9e9b9bb:0x755b59a4fa1612bc"
         },
         {
-          "src": "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-01-topchill.webp",
-          "alt": "Rumor Lounge – Lounge Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 1/5",
-          "title": "Rumor Lounge – Lounge Đà Nẵng – ảnh 1/5 | TopChill",
-          "caption": "Không gian Rumor Lounge, lounge ở Ngũ Hành Sơn, Đà Nẵng – ảnh 1/5"
-        },
-        {
           "src": "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-02-topchill.webp",
-          "alt": "Rumor Lounge – Lounge Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 2/5",
-          "title": "Rumor Lounge – Lounge Đà Nẵng – ảnh 2/5 | TopChill",
-          "caption": "Không gian Rumor Lounge, lounge ở Ngũ Hành Sơn, Đà Nẵng – ảnh 2/5",
+          "alt": "Rumor Lounge – Lounge Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 1/4",
+          "title": "Rumor Lounge – Lounge Đà Nẵng – ảnh 1/4 | TopChill",
+          "caption": "Không gian Rumor Lounge, lounge ở Ngũ Hành Sơn, Đà Nẵng – ảnh 1/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/rumor-lounge-53-ngo-thi-si"
         },
         {
           "src": "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-04-topchill.webp",
-          "alt": "Rumor Lounge – Lounge Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 3/5",
-          "title": "Rumor Lounge – Lounge Đà Nẵng – ảnh 3/5 | TopChill",
-          "caption": "Không gian Rumor Lounge, lounge ở Ngũ Hành Sơn, Đà Nẵng – ảnh 3/5",
+          "alt": "Rumor Lounge – Lounge Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 2/4",
+          "title": "Rumor Lounge – Lounge Đà Nẵng – ảnh 2/4 | TopChill",
+          "caption": "Không gian Rumor Lounge, lounge ở Ngũ Hành Sơn, Đà Nẵng – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/rumor-lounge-53-ngo-thi-si"
         },
         {
           "src": "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-06-topchill.webp",
-          "alt": "Rumor Lounge – Lounge Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 4/5",
-          "title": "Rumor Lounge – Lounge Đà Nẵng – ảnh 4/5 | TopChill",
-          "caption": "Không gian Rumor Lounge, lounge ở Ngũ Hành Sơn, Đà Nẵng – ảnh 4/5",
+          "alt": "Rumor Lounge – Lounge Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 3/4",
+          "title": "Rumor Lounge – Lounge Đà Nẵng – ảnh 3/4 | TopChill",
+          "caption": "Không gian Rumor Lounge, lounge ở Ngũ Hành Sơn, Đà Nẵng – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/rumor-lounge-53-ngo-thi-si"
         },
         {
           "src": "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-08-topchill.webp",
-          "alt": "Rumor Lounge – Lounge Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 5/5",
-          "title": "Rumor Lounge – Lounge Đà Nẵng – ảnh 5/5 | TopChill",
-          "caption": "Không gian Rumor Lounge, lounge ở Ngũ Hành Sơn, Đà Nẵng – ảnh 5/5",
+          "alt": "Rumor Lounge – Lounge Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 4/4",
+          "title": "Rumor Lounge – Lounge Đà Nẵng – ảnh 4/4 | TopChill",
+          "caption": "Không gian Rumor Lounge, lounge ở Ngũ Hành Sơn, Đà Nẵng – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/rumor-lounge-53-ngo-thi-si"
         }
@@ -32866,7 +32395,6 @@
       "images": [
         "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-09-topchill.webp",
         "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-01-topchill.webp",
-        "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-04-topchill.webp",
         "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-06-topchill.webp",
         "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-08-topchill.webp"
@@ -32891,39 +32419,31 @@
         },
         {
           "src": "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "SKY BEER CLUB – Club Thanh Trì, Hà Nội: không gian ảnh 1/5",
-          "title": "SKY BEER CLUB – Club Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Không gian SKY BEER CLUB, club ở Thanh Trì, Hà Nội – ảnh 1/5"
-        },
-        {
-          "src": "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "SKY BEER CLUB – Club Thanh Trì, Hà Nội: không gian ảnh 2/5",
-          "title": "SKY BEER CLUB – Club Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian SKY BEER CLUB, club ở Thanh Trì, Hà Nội – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/sky-beer-club-20b-yen-xa"
+          "alt": "SKY BEER CLUB – Club Thanh Trì, Hà Nội: không gian ảnh 1/4",
+          "title": "SKY BEER CLUB – Club Hà Nội – ảnh 1/4 | TopChill",
+          "caption": "Không gian SKY BEER CLUB, club ở Thanh Trì, Hà Nội – ảnh 1/4"
         },
         {
           "src": "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "SKY BEER CLUB – Club Thanh Trì, Hà Nội: không gian ảnh 3/5",
-          "title": "SKY BEER CLUB – Club Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian SKY BEER CLUB, club ở Thanh Trì, Hà Nội – ảnh 3/5",
+          "alt": "SKY BEER CLUB – Club Thanh Trì, Hà Nội: không gian ảnh 2/4",
+          "title": "SKY BEER CLUB – Club Hà Nội – ảnh 2/4 | TopChill",
+          "caption": "Không gian SKY BEER CLUB, club ở Thanh Trì, Hà Nội – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/sky-beer-club-20b-yen-xa"
         },
         {
           "src": "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-06-topchill.webp",
-          "alt": "SKY BEER CLUB – Club Thanh Trì, Hà Nội: không gian ảnh 4/5",
-          "title": "SKY BEER CLUB – Club Hà Nội – ảnh 4/5 | TopChill",
-          "caption": "Không gian SKY BEER CLUB, club ở Thanh Trì, Hà Nội – ảnh 4/5",
+          "alt": "SKY BEER CLUB – Club Thanh Trì, Hà Nội: không gian ảnh 3/4",
+          "title": "SKY BEER CLUB – Club Hà Nội – ảnh 3/4 | TopChill",
+          "caption": "Không gian SKY BEER CLUB, club ở Thanh Trì, Hà Nội – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/sky-beer-club-20b-yen-xa"
         },
         {
           "src": "/img/bars/hn/351-sky-beer-club/sky-beer-club-club-ha-noi-khong-gian-08-topchill.webp",
-          "alt": "SKY BEER CLUB – Club Thanh Trì, Hà Nội: không gian ảnh 5/5",
-          "title": "SKY BEER CLUB – Club Hà Nội – ảnh 5/5 | TopChill",
-          "caption": "Không gian SKY BEER CLUB, club ở Thanh Trì, Hà Nội – ảnh 5/5",
+          "alt": "SKY BEER CLUB – Club Thanh Trì, Hà Nội: không gian ảnh 4/4",
+          "title": "SKY BEER CLUB – Club Hà Nội – ảnh 4/4 | TopChill",
+          "caption": "Không gian SKY BEER CLUB, club ở Thanh Trì, Hà Nội – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/sky-beer-club-20b-yen-xa"
         }
@@ -32959,7 +32479,6 @@
       "images": [
         "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-10-topchill.webp",
         "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-11-topchill.webp",
-        "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-01-topchill.webp",
         "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-02-topchill.webp",
         "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-04-topchill.webp",
         "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-06-topchill.webp",
@@ -32992,40 +32511,34 @@
           "source": "https://www.google.com/maps/place/Soje+Lounge/data=!4m7!3m6!1s0x3135abe8a11a06ad:0x47d3e8ee2fabe7d5!8m2!3d21.0346887!4d105.8521513!16s%2Fg%2F11vy2f04k0"
         },
         {
-          "src": "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "SOJE LOUNGE – Lounge Hoàn Kiếm, Hà Nội: không gian ảnh 1/5",
-          "title": "SOJE LOUNGE – Lounge Hà Nội – ảnh 1/5 | TopChill",
-          "caption": "Không gian SOJE LOUNGE, lounge ở Hoàn Kiếm, Hà Nội – ảnh 1/5"
-        },
-        {
           "src": "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "SOJE LOUNGE – Lounge Hoàn Kiếm, Hà Nội: không gian ảnh 2/5",
-          "title": "SOJE LOUNGE – Lounge Hà Nội – ảnh 2/5 | TopChill",
-          "caption": "Không gian SOJE LOUNGE, lounge ở Hoàn Kiếm, Hà Nội – ảnh 2/5",
+          "alt": "SOJE LOUNGE – Lounge Hoàn Kiếm, Hà Nội: không gian ảnh 1/4",
+          "title": "SOJE LOUNGE – Lounge Hà Nội – ảnh 1/4 | TopChill",
+          "caption": "Không gian SOJE LOUNGE, lounge ở Hoàn Kiếm, Hà Nội – ảnh 1/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/soje-lounge-7-ta-hien"
         },
         {
           "src": "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "SOJE LOUNGE – Lounge Hoàn Kiếm, Hà Nội: không gian ảnh 3/5",
-          "title": "SOJE LOUNGE – Lounge Hà Nội – ảnh 3/5 | TopChill",
-          "caption": "Không gian SOJE LOUNGE, lounge ở Hoàn Kiếm, Hà Nội – ảnh 3/5",
+          "alt": "SOJE LOUNGE – Lounge Hoàn Kiếm, Hà Nội: không gian ảnh 2/4",
+          "title": "SOJE LOUNGE – Lounge Hà Nội – ảnh 2/4 | TopChill",
+          "caption": "Không gian SOJE LOUNGE, lounge ở Hoàn Kiếm, Hà Nội – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/soje-lounge-7-ta-hien"
         },
         {
           "src": "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-06-topchill.webp",
-          "alt": "SOJE LOUNGE – Lounge Hoàn Kiếm, Hà Nội: không gian ảnh 4/5",
-          "title": "SOJE LOUNGE – Lounge Hà Nội – ảnh 4/5 | TopChill",
-          "caption": "Không gian SOJE LOUNGE, lounge ở Hoàn Kiếm, Hà Nội – ảnh 4/5",
+          "alt": "SOJE LOUNGE – Lounge Hoàn Kiếm, Hà Nội: không gian ảnh 3/4",
+          "title": "SOJE LOUNGE – Lounge Hà Nội – ảnh 3/4 | TopChill",
+          "caption": "Không gian SOJE LOUNGE, lounge ở Hoàn Kiếm, Hà Nội – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/soje-lounge-7-ta-hien"
         },
         {
           "src": "/img/bars/hn/352-soje-lounge/soje-lounge-lounge-ha-noi-khong-gian-08-topchill.webp",
-          "alt": "SOJE LOUNGE – Lounge Hoàn Kiếm, Hà Nội: không gian ảnh 5/5",
-          "title": "SOJE LOUNGE – Lounge Hà Nội – ảnh 5/5 | TopChill",
-          "caption": "Không gian SOJE LOUNGE, lounge ở Hoàn Kiếm, Hà Nội – ảnh 5/5",
+          "alt": "SOJE LOUNGE – Lounge Hoàn Kiếm, Hà Nội: không gian ảnh 4/4",
+          "title": "SOJE LOUNGE – Lounge Hà Nội – ảnh 4/4 | TopChill",
+          "caption": "Không gian SOJE LOUNGE, lounge ở Hoàn Kiếm, Hà Nội – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/soje-lounge-7-ta-hien"
         }
@@ -33234,7 +32747,6 @@
         "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-09-topchill.webp",
         "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-10-topchill.webp",
         "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-11-topchill.webp",
-        "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-01-topchill.webp",
         "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-02-topchill.webp",
         "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-04-topchill.webp",
         "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-06-topchill.webp",
@@ -33275,40 +32787,34 @@
           "source": "https://www.google.com/maps/place/Takara+Lounge/@16.0693441,108.2367632,17z/data=!3m1!4b1!4m6!3m5!1s0x314219dac713a1e5:0x286fc011e81f4d04!8m2!3d16.0693441!4d108.2367632!16s%2Fg%2F11sbbhtwxl"
         },
         {
-          "src": "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-01-topchill.webp",
-          "alt": "Takara Lounge – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 1/5",
-          "title": "Takara Lounge – Lounge Đà Nẵng – ảnh 1/5 | TopChill",
-          "caption": "Không gian Takara Lounge, lounge ở Sơn Trà, Đà Nẵng – ảnh 1/5"
-        },
-        {
           "src": "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-02-topchill.webp",
-          "alt": "Takara Lounge – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 2/5",
-          "title": "Takara Lounge – Lounge Đà Nẵng – ảnh 2/5 | TopChill",
-          "caption": "Không gian Takara Lounge, lounge ở Sơn Trà, Đà Nẵng – ảnh 2/5",
+          "alt": "Takara Lounge – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 1/4",
+          "title": "Takara Lounge – Lounge Đà Nẵng – ảnh 1/4 | TopChill",
+          "caption": "Không gian Takara Lounge, lounge ở Sơn Trà, Đà Nẵng – ảnh 1/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/takara-lounge-104-duong-dinh-nghe"
         },
         {
           "src": "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-04-topchill.webp",
-          "alt": "Takara Lounge – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 3/5",
-          "title": "Takara Lounge – Lounge Đà Nẵng – ảnh 3/5 | TopChill",
-          "caption": "Không gian Takara Lounge, lounge ở Sơn Trà, Đà Nẵng – ảnh 3/5",
+          "alt": "Takara Lounge – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 2/4",
+          "title": "Takara Lounge – Lounge Đà Nẵng – ảnh 2/4 | TopChill",
+          "caption": "Không gian Takara Lounge, lounge ở Sơn Trà, Đà Nẵng – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/takara-lounge-104-duong-dinh-nghe"
         },
         {
           "src": "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-06-topchill.webp",
-          "alt": "Takara Lounge – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 4/5",
-          "title": "Takara Lounge – Lounge Đà Nẵng – ảnh 4/5 | TopChill",
-          "caption": "Không gian Takara Lounge, lounge ở Sơn Trà, Đà Nẵng – ảnh 4/5",
+          "alt": "Takara Lounge – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 3/4",
+          "title": "Takara Lounge – Lounge Đà Nẵng – ảnh 3/4 | TopChill",
+          "caption": "Không gian Takara Lounge, lounge ở Sơn Trà, Đà Nẵng – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/takara-lounge-104-duong-dinh-nghe"
         },
         {
           "src": "/img/bars/dn/355-takara-lounge/takara-lounge-lounge-da-nang-khong-gian-08-topchill.webp",
-          "alt": "Takara Lounge – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 5/5",
-          "title": "Takara Lounge – Lounge Đà Nẵng – ảnh 5/5 | TopChill",
-          "caption": "Không gian Takara Lounge, lounge ở Sơn Trà, Đà Nẵng – ảnh 5/5",
+          "alt": "Takara Lounge – Lounge Sơn Trà, Đà Nẵng: không gian ảnh 4/4",
+          "title": "Takara Lounge – Lounge Đà Nẵng – ảnh 4/4 | TopChill",
+          "caption": "Không gian Takara Lounge, lounge ở Sơn Trà, Đà Nẵng – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/takara-lounge-104-duong-dinh-nghe"
         }
@@ -34023,7 +33529,6 @@
         "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-09-topchill.webp",
         "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-10-topchill.webp",
         "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-11-topchill.webp",
-        "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-01-topchill.webp",
         "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-02-topchill.webp",
         "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-04-topchill.webp",
         "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-06-topchill.webp",
@@ -34064,40 +33569,34 @@
           "source": "https://www.google.com/maps/place/The+Trip+66/@16.0398021,108.2492857,17z/data=!3m1!4b1!4m6!3m5!1s0x3142175cb2b2f863:0x28d99106e3f08016!8m2!3d16.0398021!4d108.2492857!16s%2Fg%2F11h555m1bp"
         },
         {
-          "src": "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-01-topchill.webp",
-          "alt": "The Trip 66 – Pub Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 1/5",
-          "title": "The Trip 66 – Pub Đà Nẵng – ảnh 1/5 | TopChill",
-          "caption": "Không gian The Trip 66, pub ở Ngũ Hành Sơn, Đà Nẵng – ảnh 1/5"
-        },
-        {
           "src": "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-02-topchill.webp",
-          "alt": "The Trip 66 – Pub Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 2/5",
-          "title": "The Trip 66 – Pub Đà Nẵng – ảnh 2/5 | TopChill",
-          "caption": "Không gian The Trip 66, pub ở Ngũ Hành Sơn, Đà Nẵng – ảnh 2/5",
+          "alt": "The Trip 66 – Pub Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 1/4",
+          "title": "The Trip 66 – Pub Đà Nẵng – ảnh 1/4 | TopChill",
+          "caption": "Không gian The Trip 66, pub ở Ngũ Hành Sơn, Đà Nẵng – ảnh 1/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/the-trip-66-456-vo-nguyen-giap"
         },
         {
           "src": "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-04-topchill.webp",
-          "alt": "The Trip 66 – Pub Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 3/5",
-          "title": "The Trip 66 – Pub Đà Nẵng – ảnh 3/5 | TopChill",
-          "caption": "Không gian The Trip 66, pub ở Ngũ Hành Sơn, Đà Nẵng – ảnh 3/5",
+          "alt": "The Trip 66 – Pub Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 2/4",
+          "title": "The Trip 66 – Pub Đà Nẵng – ảnh 2/4 | TopChill",
+          "caption": "Không gian The Trip 66, pub ở Ngũ Hành Sơn, Đà Nẵng – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/the-trip-66-456-vo-nguyen-giap"
         },
         {
           "src": "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-06-topchill.webp",
-          "alt": "The Trip 66 – Pub Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 4/5",
-          "title": "The Trip 66 – Pub Đà Nẵng – ảnh 4/5 | TopChill",
-          "caption": "Không gian The Trip 66, pub ở Ngũ Hành Sơn, Đà Nẵng – ảnh 4/5",
+          "alt": "The Trip 66 – Pub Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 3/4",
+          "title": "The Trip 66 – Pub Đà Nẵng – ảnh 3/4 | TopChill",
+          "caption": "Không gian The Trip 66, pub ở Ngũ Hành Sơn, Đà Nẵng – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/the-trip-66-456-vo-nguyen-giap"
         },
         {
           "src": "/img/bars/dn/362-the-trip-66/the-trip-66-pub-da-nang-khong-gian-08-topchill.webp",
-          "alt": "The Trip 66 – Pub Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 5/5",
-          "title": "The Trip 66 – Pub Đà Nẵng – ảnh 5/5 | TopChill",
-          "caption": "Không gian The Trip 66, pub ở Ngũ Hành Sơn, Đà Nẵng – ảnh 5/5",
+          "alt": "The Trip 66 – Pub Ngũ Hành Sơn, Đà Nẵng: không gian ảnh 4/4",
+          "title": "The Trip 66 – Pub Đà Nẵng – ảnh 4/4 | TopChill",
+          "caption": "Không gian The Trip 66, pub ở Ngũ Hành Sơn, Đà Nẵng – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/the-trip-66-456-vo-nguyen-giap"
         }
@@ -34136,7 +33635,6 @@
         "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-11-topchill.webp",
         "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-01-topchill.webp",
         "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-02-topchill.webp",
-        "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-04-topchill.webp",
         "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-06-topchill.webp",
         "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-08-topchill.webp"
       ],
@@ -34176,39 +33674,31 @@
         },
         {
           "src": "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-01-topchill.webp",
-          "alt": "Tiara Bar & Lounge – Lounge Hải Châu, Đà Nẵng: không gian ảnh 1/5",
-          "title": "Tiara Bar & Lounge – Lounge Đà Nẵng – ảnh 1/5 | TopChill",
-          "caption": "Không gian Tiara Bar & Lounge, lounge ở Hải Châu, Đà Nẵng – ảnh 1/5"
+          "alt": "Tiara Bar & Lounge – Lounge Hải Châu, Đà Nẵng: không gian ảnh 1/4",
+          "title": "Tiara Bar & Lounge – Lounge Đà Nẵng – ảnh 1/4 | TopChill",
+          "caption": "Không gian Tiara Bar & Lounge, lounge ở Hải Châu, Đà Nẵng – ảnh 1/4"
         },
         {
           "src": "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-02-topchill.webp",
-          "alt": "Tiara Bar & Lounge – Lounge Hải Châu, Đà Nẵng: không gian ảnh 2/5",
-          "title": "Tiara Bar & Lounge – Lounge Đà Nẵng – ảnh 2/5 | TopChill",
-          "caption": "Không gian Tiara Bar & Lounge, lounge ở Hải Châu, Đà Nẵng – ảnh 2/5",
-          "credit": "9Life",
-          "source": "https://www.9life.com.vn/products/tiara-bar-lounge-31-nguyen-du"
-        },
-        {
-          "src": "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-04-topchill.webp",
-          "alt": "Tiara Bar & Lounge – Lounge Hải Châu, Đà Nẵng: không gian ảnh 3/5",
-          "title": "Tiara Bar & Lounge – Lounge Đà Nẵng – ảnh 3/5 | TopChill",
-          "caption": "Không gian Tiara Bar & Lounge, lounge ở Hải Châu, Đà Nẵng – ảnh 3/5",
+          "alt": "Tiara Bar & Lounge – Lounge Hải Châu, Đà Nẵng: không gian ảnh 2/4",
+          "title": "Tiara Bar & Lounge – Lounge Đà Nẵng – ảnh 2/4 | TopChill",
+          "caption": "Không gian Tiara Bar & Lounge, lounge ở Hải Châu, Đà Nẵng – ảnh 2/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/tiara-bar-lounge-31-nguyen-du"
         },
         {
           "src": "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-06-topchill.webp",
-          "alt": "Tiara Bar & Lounge – Lounge Hải Châu, Đà Nẵng: không gian ảnh 4/5",
-          "title": "Tiara Bar & Lounge – Lounge Đà Nẵng – ảnh 4/5 | TopChill",
-          "caption": "Không gian Tiara Bar & Lounge, lounge ở Hải Châu, Đà Nẵng – ảnh 4/5",
+          "alt": "Tiara Bar & Lounge – Lounge Hải Châu, Đà Nẵng: không gian ảnh 3/4",
+          "title": "Tiara Bar & Lounge – Lounge Đà Nẵng – ảnh 3/4 | TopChill",
+          "caption": "Không gian Tiara Bar & Lounge, lounge ở Hải Châu, Đà Nẵng – ảnh 3/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/tiara-bar-lounge-31-nguyen-du"
         },
         {
           "src": "/img/bars/dn/363-tiara-bar-va-lounge/tiara-bar-va-lounge-lounge-da-nang-khong-gian-08-topchill.webp",
-          "alt": "Tiara Bar & Lounge – Lounge Hải Châu, Đà Nẵng: không gian ảnh 5/5",
-          "title": "Tiara Bar & Lounge – Lounge Đà Nẵng – ảnh 5/5 | TopChill",
-          "caption": "Không gian Tiara Bar & Lounge, lounge ở Hải Châu, Đà Nẵng – ảnh 5/5",
+          "alt": "Tiara Bar & Lounge – Lounge Hải Châu, Đà Nẵng: không gian ảnh 4/4",
+          "title": "Tiara Bar & Lounge – Lounge Đà Nẵng – ảnh 4/4 | TopChill",
+          "caption": "Không gian Tiara Bar & Lounge, lounge ở Hải Châu, Đà Nẵng – ảnh 4/4",
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/tiara-bar-lounge-31-nguyen-du"
         }
