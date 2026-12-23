@@ -565,6 +565,9 @@ const PILLAR = {
 };
 const postBySlug = slug => POSTS.find(p => p.slug === slug);
 /* Bài đang lên web và đang index: có trong POSTS (không nháp, không hẹn ngày, không bị tạm dừng) và không có trong src/seo/noindex-s3.txt. */
+/* Mùa Countdown 2027: link về bài countdown cùng thành phố ở bài viết, trang quán, trang chủ. Tự tắt từ 02/01/2027. */
+const COUNTDOWN_ON = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10) <= '2027-01-01';
+const countdownOf = c => { const p = COUNTDOWN_ON && c ? postBySlug('countdown-' + slugify(c.name)) : null; return postIndexed(p) ? p : null; };
 const postIndexed = p => !!p && POSTS.includes(p) && !NOINDEX_FOLLOW.has(p.path);
 /* Ngày trong JSON-LD bài viết: ISO 8601 có múi giờ Việt Nam. Frontmatter chỉ có ngày thì lấy giờ cố định 08:00; ngày giữ nguyên. */
 const ldDate = d => { const m = String(d).match(/^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2})(:\d{2})?)?$/); return m ? `${m[1]}T${m[2] || '08:00'}${m[3] || ':00'}+07:00` : d; };
@@ -1523,7 +1526,9 @@ function barPage(b) {
   faq.push(...story.extraFaq);
   if (b.guide?.faq) faq.unshift(...b.guide.faq);
   const others = ranked(BARS.filter(x => x.city === b.city && x.id !== b.id)).slice(0, 3);
-  const morePosts = POSTS.filter(x => x.bars.includes(b.slug) || x.city === b.city).concat(POSTS).filter((x, i, arr) => arr.indexOf(x) === i).slice(0, 3);
+  // Quán có mặt trong bài countdown của thành phố: bài đó đứng đầu.
+  const cdBar = countdownOf(c);
+  const morePosts = (cdBar && cdBar.bars.includes(b.slug) ? [cdBar] : []).concat(POSTS.filter(x => x.bars.includes(b.slug) || x.city === b.city), POSTS).filter((x, i, arr) => arr.indexOf(x) === i).slice(0, 3);
   const offers = p ? `<h2>Ưu đãi khi đặt qua TopChill</h2>
     <div class="perkbox">
       <div class="perk"><b class="v">-${b.deal}%</b><div><b>Giảm thẳng vào bill</b><small>Quét mã QR tại quầy khi thanh toán.</small></div></div>
@@ -1625,6 +1630,9 @@ function postPage(p, idx) {
   const barsIn = p.bars.map(s => BARS.find(b => b.slug === s)).filter(Boolean);
   const related = POSTS.filter(x => x !== p).sort((a, b) => (b.tags.filter(t => p.tags.includes(t)).length - a.tags.filter(t => p.tags.includes(t)).length)).slice(0, 3);
   const shareUrl = encodeURIComponent(url(p.path));
+  // Bài gắn một thành phố mà thân bài chưa dẫn về bài countdown của thành phố đó.
+  const cdCity = p.city ? cityOf(p.city) : null, cd0 = countdownOf(cdCity);
+  const cdPost = cd0 && cd0 !== p && !p.html.includes('/' + cd0.path) ? cd0 : null;
   const body = `
 <article>
 <div class="wrap">${crumbsHtml(crumbs)}
@@ -1636,7 +1644,8 @@ function postPage(p, idx) {
   </header>
   <div class="cover">${img([p.cover, POOL.cocktail[0]], 1400, p.coverAlt, { eager: true, ratio: [16, 8], set: 'hero' })}</div>
   <div class="post-grid">
-    <div class="prose">${p.html}
+    <div class="prose">${p.html}${cdPost ? `
+      <p><b>Đi chơi đêm 31/12 ở ${esc(cdCity.name)}?</b> Xem <a href="${href(cdPost.path)}">${esc(cdPost.title)}</a>.</p>` : ''}
       <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, đặt bàn không cần cọc, hạng thành viên giảm đến 10% bill.</p><a class="btn btn-gold" href="${href('')}">Đặt Bàn Ngay</a></aside>
       ${p.tags.length ? `<div class="tags">${p.tags.map(t => `<a href="${href('blog/')}#${slugify(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
       <div class="share">Chia sẻ:
@@ -1834,8 +1843,9 @@ function homePage() {
   body = body.replace(/<title>[^<]*<\/title>\n?/, '');
   const citiesWithBars = CITIES.filter(c => BARS.some(b => b.city === c.id));
   // Bài trụ cột theo thành phố (bảng PILLAR): chỉ bài đang lên web và đang index.
-  /* Bài Countdown theo thành phố: đang index mới hiện. Hết mùa thì bỏ hàng chip này. */
-  const countdownLinks = CITIES.map(c => ({ c, p: postBySlug('countdown-' + slugify(c.name)) })).filter(x => postIndexed(x.p));
+  /* Bài Countdown theo thành phố: thẻ ảnh nhỏ có chú thích, tải sau. Tự ẩn từ 02/01/2027. */
+  const countdownLinks = CITIES.map(c => ({ c, p: countdownOf(c) })).filter(x => x.p);
+  const cdFig = x => { const ss = imgSet(x.p.cover, 'list'), th = ss ? ss.srcset.split(', ')[0].split(' ')[0] : UNS(x.p.cover, 400); return `<a href="${href(x.p.path)}" style="text-decoration:none;color:inherit"><figure style="margin:0"><img src="${esc(th)}" alt="${esc(x.p.coverAlt)}" width="400" height="225" loading="lazy" decoding="async" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block"><figcaption style="padding:8px 2px 0;font-weight:700;font-size:14px">Countdown 2027 ${esc(x.c.name)}</figcaption></figure></a>`; };
   const pillarLinks = Object.entries(PILLAR).map(([id, slug]) => ({ c: cityOf(id), p: postBySlug(slug) })).filter(x => x.c && postIndexed(x.p));
   /* Hỏi đáp trang chủ (21/12/2026): chỉ dùng sự thật đã in trên trang chủ (số quán, số thành phố, khu vực, loại hình, cách đặt bàn,
      tổng đài 24/7). Không có chữ nào về cọc, giảm giá. FAQPage chỉ ở trang chủ: các trang app (APP_ROUTES) chép HTML trang chủ nên bỏ JSON-LD này. */
@@ -1854,7 +1864,7 @@ function homePage() {
     <h3 style="margin:22px 0 10px;font-size:17px">Cẩm nang bar theo thành phố</h3>
     <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}${countdownLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Countdown 2027: đêm 31/12 đi đâu</h3>
-    <div class="rail" style="flex-wrap:wrap">${countdownLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Countdown 2027 ${esc(x.c.name)}</a>`).join('')}</div>` : ''}
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px">${countdownLinks.map(cdFig).join('')}</div>` : ''}
   </div></section>` : '') + `
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Đặt bàn bar toàn quốc</div><h2>Bar Hà Nội, Sài Gòn và 12 thành phố</h2></div></div>
