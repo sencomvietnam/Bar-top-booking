@@ -44,7 +44,7 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 
 ### Workshop14 (Tây Hồ)
 
-[Workshop14](/bar/workshop14/) chỉ khoảng 14 chỗ, ẩn sau cánh cổng gỗ trong ngõ 5 Từ Hoa, Quảng An, gần chùa Kim Liên. Quán do bartender Rich McDonough sáng lập, **xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025** và nhận giải Campari One To Watch.
+[Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ trong ngõ 5 Từ Hoa, Quảng An, gần chùa Kim Liên. Quán do bartender Rich McDonough sáng lập, **xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025** và nhận giải Campari One To Watch.
 
 - Giờ mở cửa: 16:00 – 00:30
 - Mức chi tham khảo: từ 350.000đ/người

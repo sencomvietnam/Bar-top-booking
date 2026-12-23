@@ -1290,7 +1290,7 @@
         "checked": "2026-12-23",
         "hoursNote": "Techno Airlines ghi 21:00 – 03:00 hằng đêm, có thể đổi vào đêm sự kiện",
         "notes": [
-          "APLUS kiểm giấy tờ bản gốc ở cửa, không nhận ảnh chụp hay bản photo. Dép tông, áo ba lỗ, đồ bơi và áo đấu thể thao bị từ chối; quán không có chỗ gửi túi lớn.",
+          "APLUS kiểm giấy tờ bản gốc ở cửa, không nhận ảnh chụp hay bản photo. Dép tông, áo ba lỗ, đồ bơi và áo đấu thể thao bị từ chối; quán không nhận balo hay túi lớn.",
           "Ngày thường không cần vé vào cửa, một số đêm DJ khách có bán vé. Bạn xem lịch trước khi chọn ngày."
         ],
         "price": "Khoảng 300.000đ–1.000.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
@@ -4182,7 +4182,7 @@
         "checked": "2026-12-23",
         "hoursNote": "The Rooftop Guide (2023) ghi 18:00 – 02:00; bài review tháng 8/2026 chỉ ghi mở từ khoảng 18:00",
         "notes": [
-          "Sky36 chia ba khu: ngoài trời, lounge trong nhà và khu VIP. Quán đông nhất từ 20:00 đến 22:00; đến sớm hơn thì dễ chọn chỗ nhìn sông Hàn.",
+          "Sky36 chia ba khu: ngoài trời, lounge trong nhà và khu VIP. Quán đông nhất từ 20:00 đến sau 22:00; đến sớm hơn thì dễ chọn chỗ nhìn sông Hàn.",
           "Giá trên menu thường chưa gồm VAT và phí dịch vụ, cộng thêm khoảng 10–15%. Cuối tuần và ngày lễ có thể có mức chi tối thiểu cho chỗ đẹp."
         ],
         "link": [
@@ -6362,7 +6362,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Workshop14 là quán cocktail nhỏ khoảng 14 chỗ ngồi, ẩn sau một cánh cổng gỗ truyền thống trong ngõ 5 Từ Hoa, Quảng An, Tây Hồ, gần chùa Kim Liên ven Hồ Tây. Quán do bartender Rich McDonough sáng lập, xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025 và nhận giải Campari One To Watch. Không gian tối giản, yên tĩnh, hợp với người yêu cocktail; nên đặt chỗ trước.",
+      "desc": "Workshop14 là quán cocktail nhỏ, ẩn sau một cánh cổng gỗ truyền thống trong ngõ 5 Từ Hoa, Quảng An, Tây Hồ, gần chùa Kim Liên ven Hồ Tây. Quán do bartender Rich McDonough sáng lập, xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025, nhận giải Campari One To Watch và lên hạng 34 năm 2026. Không gian tối giản, yên tĩnh, hợp với người yêu cocktail; nên đặt chỗ trước.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -6400,6 +6400,10 @@
           "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 1/5 | TopChill",
           "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 1/5"
         },
+    {
+      "n": "VnExpress International",
+      "u": "https://e.vnexpress.net/news/travel/places/2-vietnamese-bars-ranked-among-50-best-in-asia-5102995.html"
+    },
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp",
           "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 2/5",
@@ -6429,8 +6433,8 @@
         "checked": "2026-12-23",
         "hoursNote": "các nguồn ghi khác nhau và có nguồn ghi nghỉ thứ Hai, nên gọi hỏi trước khi đi",
         "notes": [
-          "Quán chỉ khoảng 14 chỗ nên đi hai hoặc ba người là vừa, nhóm đông khó ngồi cạnh nhau. Không gian vốn là một xưởng kiến trúc cũ, khá yên.",
-          "Workshop14 nhận giải Campari One To Watch của Asia's 50 Best Bars 2025. Tối cuối tuần bạn nên giữ chỗ trước."
+          "Không gian quán vốn là một xưởng kiến trúc cũ, thiết kế tối giản và khá yên, hợp đi hai hoặc ba người muốn ngồi trò chuyện nhẹ nhàng.",
+          "Workshop14 nhận giải Campari One To Watch của Asia's 50 Best Bars 2025, sang năm 2026 đứng hạng 34 châu Á. Tối cuối tuần bạn nên giữ chỗ trước."
         ],
         "price": "Khoảng 350.000đ–1.050.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
         "src": [
@@ -6440,7 +6444,7 @@
           },
           {
             "n": "Asia's 50 Best Bars",
-            "u": "https://www.theworlds50best.com/bars/asia/awards/one-to-watch.html"
+            "u": "https://www.the50.com/stories/News/workshop14-hanoi-asias-50-best-bars-2025.html"
           }
         ]
       }
@@ -15792,7 +15796,7 @@
         "checked": "2026-12-23",
         "hoursNote": "các nguồn ghi khác nhau: Mia.vn (2023) 15:00 – 03:00, Wanderlog 16:00 – 00:00; nên gọi hỏi cả ngày mở cửa",
         "notes": [
-          "Một khách viết tháng 10/2025 rằng quán chỉ mở cuối tuần. Nếu bạn đi ngày thường, hãy gọi hỏi trước.",
+          "Có đánh giá khách trên Wanderlog nhắc quán chỉ mở cuối tuần. Nếu bạn đi ngày thường, hãy gọi hỏi trước.",
           "Quán có combo sashimi và combo nướng cho 3–4 người, tiện cho nhóm muốn ăn tối ngắm biển. Hoàng hôn là lúc đẹp nhất."
         ],
         "link": [
@@ -17357,7 +17361,7 @@
         1300
       ],
       "hue": 200,
-      "desc": "Cosmos Club nằm ở 21 Tràng Tiền, Hoàn Kiếm, cách hồ Hoàn Kiếm vài phút đi bộ. Club tập trung vào house, tech house và EDM, nổi bật với mái vòm LED và màn hình LED cong 360 độ bao quanh sân khấu. Mở cửa từ 21:00 đến 04:00, hợp nhóm bạn muốn quẩy khuya ngay trung tâm phố cổ.",
+      "desc": "Cosmos Club nằm ở 21 Tràng Tiền, Hoàn Kiếm, cách hồ Hoàn Kiếm vài phút đi bộ. Club tập trung vào house, tech house và EDM, nổi bật với mái vòm LED và màn hình LED cong 360 độ bao quanh sân khấu. Hợp nhóm bạn muốn quẩy khuya ngay trung tâm phố cổ.",
       "sources": [
         "https://cosmosclubhanoi.com/",
         "https://vietnamnightlife.com/cosmos-club-ha-noi-991-15.html"
@@ -17428,17 +17432,15 @@
       },
       "guide": {
         "checked": "2026-12-23",
-        "ld": [
-          "Tu-Su 21:00-04:00"
-        ],
+        "hoursNote": "một trang giới thiệu quán ghi 21:00 – 04:00, nghỉ thứ Hai; TopChill chưa xác nhận được với quán, nên gọi hỏi trước khi đi",
         "notes": [
           "Bốt DJ đặt giữa sàn nên khách đứng vây quanh, sát người chơi nhạc. Quán đông nhất sau 0 giờ; đến lúc 21:00 thì dễ chọn chỗ và chụp ảnh trần LED hơn.",
-          "Có bàn đứng, bàn sát bốt DJ và hai cỡ sofa. Quán nghỉ thứ Hai."
+          "Có bàn đứng, bàn sát bốt DJ và hai cỡ sofa. Trang giới thiệu quán ghi nghỉ thứ Hai, bạn gọi hỏi lại nếu định đi đầu tuần."
         ],
-        "price": "Khoảng 500.000đ–1.300.000đ mỗi người là ước tính của TopChill. Web quán ghi mức tối thiểu đổi theo đêm và khu bàn, chưa gồm VAT và phí dịch vụ.",
+        "price": "Khoảng 500.000đ–1.300.000đ mỗi người là ước tính của TopChill. Một trang giới thiệu Cosmos Club ghi mức chi tối thiểu đổi theo đêm và khu bàn, chưa gồm VAT và phí dịch vụ; bạn nên gọi tổng đài xác nhận lại.",
         "src": [
           {
-            "n": "trang web Cosmos Club Hà Nội",
+            "n": "trang giới thiệu Cosmos Club Hà Nội (không phải trang chính chủ)",
             "u": "https://cosmosclubhanoi.com/"
           }
         ]
@@ -35226,7 +35228,7 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "chưa có giờ do quán công bố mà TopChill đọc được, nên gọi hỏi quán có mở không trước khi đi",
+        "hoursNote": "TopChill chưa tìm thấy giờ mở cửa do quán công bố, bạn gọi hỏi quán có đang mở không trước khi đi",
         "notes": [
           "Volume Club nằm ở tầng hầm một tòa nhà trong khu đô thị phía Nam Từ Liêm, xa khu bar phố cổ. Nếu bạn đi từ trung tâm, nên tính trước tiền xe lượt về.",
           "TopChill chưa tìm thấy trang chính thức hay bài viết độc lập về quán. Bạn nên gọi xác nhận quán đang mở và hỏi mức chi trước khi rủ cả nhóm."
