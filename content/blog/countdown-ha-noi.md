@@ -48,7 +48,7 @@ Vivu Sky Bar ở tầng 16 khách sạn Grand Mercure Hanoi, phường Ô Chợ 
 
 Nguồn: [Grand Mercure Hanoi – Tiệc Countdown 2027](https://www.grandmercurehanoi.com/vi/offers/tiec-countdown-2027/), xem ngày 23/12/2026. Vé do khách sạn bán và quán chưa có trang trên TopChill, nên bạn đặt trực tiếp với khách sạn. Trang không nói quán có nhìn thấy pháo hoa hay không.
 
-## Chương trình của thành phố: mới ở mức dự kiến
+## Chương trình của thành phố: Mỹ Đình đã có nghệ sĩ, pháo hoa còn dự kiến
 
 Theo bài của Báo điện tử Chính phủ đăng 06/12/2026, Hà Nội dự kiến tổ chức Countdown 2027 theo hình thức xã hội hóa tại Quảng trường Đông Kinh Nghĩa Thục, không gian đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm).
 
@@ -126,7 +126,7 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 3. Chờ xác nhận cụ thể, vì yêu cầu vừa gửi chưa phải là bàn đã xác nhận.
 4. Ngay khi được xác nhận, bạn hãy hỏi chi phí, thời gian giữ bàn và điều kiện đổi hoặc huỷ.
 
-- Quanh hồ Hoàn Kiếm có thể có sự kiện của thành phố, nên bạn hãy chừa thêm thời gian di chuyển. Chúng tôi chưa thấy thông tin phân luồng giao thông, nên bạn hãy theo dõi thông báo chính thức.
+- Quanh hồ Hoàn Kiếm và khu đường đua F1 Mỹ Đình có thể có sự kiện, nên bạn hãy chừa thêm thời gian di chuyển. Chúng tôi chưa thấy thông báo cấm đường quanh hai khu này cho đêm 31/12, nên bạn hãy theo dõi thông báo chính thức.
 - Bạn hãy thống nhất cách về nhà trước khi uống, và không lái xe sau khi uống rượu bia.
 - Hãy uống có trách nhiệm.
 
