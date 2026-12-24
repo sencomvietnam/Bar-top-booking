@@ -150,7 +150,7 @@ const cellLoc = row => {
 /* Giữ nguyên tên quán và tiêu đề bài blog (thẻ bài, link chân trang, JSON-LD headline); năm trước tên thành phố không phải số nhà.
    Hai danh sách đọc ở lần ghi trang đầu tiên, lúc đã có POSTS và CITIES. */
 /* Tên riêng bắt đầu bằng số, không có trong data.json nhưng được nhắc trong bài: không phải số nhà. */
-const TEN_CO_SO = ['7 Bridges Brewing', '7 Bridges', '7 Thao Dien', '3 Cô Tiên'];
+const TEN_CO_SO = ['7 Bridges Brewing', '7 Bridges', '7 Thao Dien', '3 Cô Tiên', 'The 50 Discovery'];
 const anSoNha = HIDE_ADDR ? makeAnSoNha(() => [...TEN_CO_SO.flatMap(n => [n, esc(n)]), ...[...(DATA.bars || []), ...(DATA.ktv || [])].map(b => b.name).flatMap(n => [n, esc(n)]),
   ...POSTS.map(p => p.title).flatMap(t => [t, esc(t), JSON.stringify(t).slice(1, -1)])], AN_LOG, cellLoc, () => CITIES.map(c => c.name)) : (t => t);
 /* Địa chỉ gốc chỉ giữ trong bộ nhớ để xếp quán vào trang khu vực theo tuyến biển (Mỹ Khê); không in ra trang nào. */
