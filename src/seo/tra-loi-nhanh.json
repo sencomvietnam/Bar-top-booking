@@ -106,7 +106,7 @@
     "desc": "Bar Cần Thơ: {n} quán, phần lớn ở Ninh Kiều, gồm club, cocktail bar và sky bar khách sạn. Xem mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
     "khu": "Các quán tập trung ở quận Ninh Kiều",
     "chon": [
-      { "nhu": "Uống cocktail, rượu vang", "quan": ["deja-vu-cocktail-va-wine-bar"], "trang": ["cocktail-bar-can-tho/", "Cocktail bar Cần Thơ"] },
+      { "nhu": "Uống cocktail, rượu vang", "quan": ["deja-vu-cocktail-va-wine-bar"] },
       { "nhu": "Ngắm thành phố từ trên cao", "quan": ["iris-sky-bar", "holiday-one-sky-bar"] },
       { "nhu": "Nghe DJ, xem ca sĩ khách mời", "quan": ["777-club"], "trang": ["club-can-tho/", "Club Cần Thơ"] },
       { "nhu": "Uống bia, đi nhóm", "quan": ["thon-yang-ky"] }
