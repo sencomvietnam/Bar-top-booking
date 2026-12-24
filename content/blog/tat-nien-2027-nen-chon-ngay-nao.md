@@ -5,7 +5,7 @@ keyword: "tất niên 2027 nên chọn ngày nào"
 date: 2026-12-31
 updated: 2026-12-24
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Sân thượng và quầy tròn tại Cloud Sky Bar, Hà Nội lúc chiều tối"
+coverAlt: "Sân thượng và cụm sofa tròn tại Cloud Sky Bar, Hà Nội lúc chiều tối"
 tags: [Tất niên, Lịch Tết, Đặt bàn]
 city: hn
 bars: [cloud-sky-bar, social-club-rooftop-bar, skylight-nha-trang]
@@ -44,7 +44,7 @@ Nhận định để lên kế hoạch: các tối cuối tuần trong nửa cu�
 
 ## Ghép ngày đã chọn với kiểu buổi gặp
 
-![Sân thượng, bàn ngoài trời và quầy tròn tại Cloud Sky Bar, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
+![Sân thượng, bàn ngoài trời và cụm sofa tròn tại Cloud Sky Bar, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 *Cloud Sky Bar, Hà Nội.*
 
 [Cloud Sky Bar](/bar/cloud-sky-bar/) là lựa chọn để hỏi chỗ ngồi chiều tối ở Hoàn Kiếm. Nhóm thích ngắm mái nhà phố cổ nên thống nhất giờ đến từ đầu, thay vì mỗi người ghé một lúc.

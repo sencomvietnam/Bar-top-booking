@@ -45,7 +45,7 @@ Danh sách đầy đủ nằm ở trang [bar Đà Nẵng](/bar-da-nang/). Ở đ
 
 ## Muốn chân chạm cát? Chọn beach club
 
-![Ghế xếp và ô che trên bãi cát ở Esco Beach Bar, Lounge & Restaurant, Sơn Trà, Đà Nẵng](/img/bars/dn/74-esco-beach-bar-lounge-restaurant/esco-beach-bar-lounge-restaurant-beach-club-da-nang-khong-gian-05-topchill.webp)
+![Ghế xếp, ghế lười và ô che sát bãi cát ở Esco Beach Bar, Lounge & Restaurant, Sơn Trà, Đà Nẵng](/img/bars/dn/74-esco-beach-bar-lounge-restaurant/esco-beach-bar-lounge-restaurant-beach-club-da-nang-khong-gian-05-topchill.webp)
 *Esco Beach Bar, Lounge & Restaurant (ảnh TopChill).*
 
 [Esco Beach Bar, Lounge & Restaurant](/bar/esco-beach-bar-lounge-va-restaurant/) nằm dọc bãi biển Mỹ Khê, mở từ cuối năm 2020. Chỗ ngồi sát bãi cát, buổi tối có nhạc sống của nghệ sĩ địa phương và các màn múa lửa. Thực đơn thiên về món Âu như pizza, pasta, thêm vài món Việt. Đây là chỗ dễ đi cùng nhiều kiểu người: gia đình, cặp đôi hay nhóm bạn.
@@ -54,7 +54,7 @@ Danh sách đầy đủ nằm ở trang [bar Đà Nẵng](/bar-da-nang/). Ở đ
 
 [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/) là phiên bản mới của Golden Pine, quán pub quen thuộc với khách quốc tế ở Hải Châu, nay đã chuyển sang Sơn Trà. Nhạc là pop thương mại, hip-hop và throwback, thường có DJ. Hợp với ai muốn kéo cuộc vui qua nửa đêm.
 
-[YOKO Bar & Lounge](/bar/yoko-bar-va-lounge/) là lounge ở phường An Hải Bắc, hợp nhóm nhỏ đi buổi tối. Trước khi qua, hãy gọi tổng đài hỏi quán còn bàn không.
+[YOKO Bar & Lounge](/bar/yoko-bar-va-lounge/) nằm ở phường An Hải Bắc; nên gọi tổng đài 0838 000 222 hỏi rõ mô hình phục vụ và bàn trống trước khi qua.
 
 ## Bảng so sánh nhanh
 
@@ -65,7 +65,7 @@ Danh sách đầy đủ nằm ở trang [bar Đà Nẵng](/bar-da-nang/). Ở đ
 | The Top Bar | Rooftop | Muốn món nhẹ, ngồi thư giãn | 350 – 1.050 | Gọi xác nhận |
 | Esco Beach | Beach club | Muốn ngồi sát cát, có nhạc | 350 – 1.250 | Gọi xác nhận |
 | New Golden Pine | Club | Muốn nhạc DJ, đi khuya | 450 – 750 | Gọi xác nhận |
-| YOKO | Lounge | Nhóm nhỏ, buổi tối | Gọi xác nhận | Gọi xác nhận |
+| YOKO | Lounge | Hỏi rõ mô hình phục vụ trước khi qua | Gọi xác nhận | Gọi xác nhận |
 
 Mức chi là ước tính của TopChill, không phải bảng giá của quán.
 

@@ -1,6 +1,6 @@
 ---
 title: "Bar mở Tết Đà Nẵng 2027: kiểm lịch từng ngày trước khi đặt"
-description: "Bar mở Tết Đà Nẵng 2027: quán bên sông Hàn và bên biển, ADM Club nêu mở cả lễ Tết, thứ tự gọi hỏi theo khu và mẫu tin nhắn hỏi bàn."
+description: "Bar mở Tết Đà Nẵng 2027: quán bên sông Hàn và phía biển, ADM Club nêu mở cả lễ Tết, thứ tự gọi hỏi theo khu và mẫu tin nhắn hỏi lịch bàn."
 keyword: "bar mở Tết Đà Nẵng 2027"
 date: 2026-12-23
 updated: 2026-12-24
@@ -32,7 +32,7 @@ Cả ba quán nằm ở Hải Châu, khu trung tâm.
 ![Không gian ADM Club Đà Nẵng, club ở Hải Châu](/img/bars/dn/230-adm-club/adm-club-da-nang-club-da-nang-khong-gian-10-topchill.webp)
 *ADM Club Đà Nẵng (ảnh TopChill).*
 
-[On The Radio Bar](/bar/on-the-radio-bar/) là pub, giờ ngày thường 19:30 – 02:00. [Sky36](/bar/sky36/) là rooftop, mở từ khoảng 18:00; giờ đóng cửa nên gọi hỏi lại trước khi đi.
+[On The Radio Bar](/bar/on-the-radio-bar/) là pub, giờ ngày thường trên Google Maps là 19:30 – 02:00. [Sky36](/bar/sky36/) là rooftop, mở từ khoảng 18:00; giờ đóng cửa nên gọi hỏi lại trước khi đi.
 
 ![Không gian Sky36, rooftop ở Hải Châu, Đà Nẵng](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
 *Sky36 (ảnh TopChill).*

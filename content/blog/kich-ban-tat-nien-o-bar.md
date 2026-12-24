@@ -45,7 +45,7 @@ Gửi lịch này vào nhóm trước buổi gặp. Người đến muộn có t
 
 ## Chọn chỗ rồi mới chốt cách dẫn
 
-![Toàn cảnh quầy tròn và bàn ngoài trời tại Cloud Sky Bar, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
+![Toàn cảnh cụm sofa tròn và bàn ngoài trời tại Cloud Sky Bar, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 *Cloud Sky Bar, Hà Nội.*
 
 Với [Cloud Sky Bar](/bar/cloud-sky-bar/), hãy hỏi phương án trong nhà khi trời mưa và vị trí tập trung chụp ảnh. Đừng đặt phần trao quà ở một lối đi chỉ vì góc đó có cảnh đẹp.
