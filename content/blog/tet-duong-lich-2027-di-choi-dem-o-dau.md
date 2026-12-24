@@ -7,7 +7,7 @@ updated: 2026-12-24
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Skylight Nha Trang, rooftop bar ở phố biển Nha Trang"
 tags: [Tết Dương lịch, Kỳ nghỉ, Đi chơi đêm]
-bars: [skylight-nha-trang, sailing-club-nha-trang, oasky-restaurant-va-lounge, b21-bar, the-escape-bar-va-cafe, ocsen-beach-bar-va-club, ink-360-rooftop-bar]
+bars: [skylight-nha-trang, sailing-club-nha-trang, oasky-restaurant-va-lounge, rain-night-club, woody-classic-bar, ocsen-beach-bar-va-club, ink-360-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Tết Dương lịch 2027 có kỳ nghỉ ba ngày từ thứ Sáu 1/1 đến Chủ nhật 3/1 với người nghỉ cả thứ Bảy, Chủ nhật. Ba ngày đủ cho một chuyến ngắn: chọn biển (Vũng Tàu, Nha Trang, Phú Quốc) nếu muốn đêm sôi động, Đà Lạt nếu thích ngồi quán nhỏ, hoặc ở lại thành phố nếu ngại di chuyển. Bạn nên chốt chỗ ở trước, rồi gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán để giữ bàn.
@@ -57,7 +57,7 @@ Muốn xem thêm quán, mở trang [bar Vũng Tàu](/bar-vung-tau/).
 
 ### Phú Quốc: hoàng hôn rồi mới tính đêm
 
-[OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/) nằm sát biển Bãi Trường, có chỗ ngồi hướng ra biển và biểu diễn múa lửa buổi tối. Giờ ngày thường 16:00 – 00:00, mức chi tham khảo 350.000đ – 950.000đ.
+[OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/) nằm sát biển Bãi Trường, có chỗ ngồi hướng ra biển và biểu diễn múa lửa buổi tối. Giờ ngày thường 16:00 – 01:00, mức chi tham khảo 350.000đ – 950.000đ.
 
 ![Không gian OCSEN Beach Bar & Club, beach club ở Bãi Trường, Phú Quốc](/img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
 
@@ -65,11 +65,11 @@ Muốn xem thêm quán, mở trang [bar Vũng Tàu](/bar-vung-tau/).
 
 ## Đà Lạt: quán nhỏ, đêm dài
 
-Ở Đà Lạt, bạn không cần quán lớn để có một đêm ra dáng. [B21 Bar](/bar/b21-bar/) là bar phong cách châu Âu ở trung tâm, ban ngày nhạc nhẹ, tối chuyển sang EDM. Theo trang quán, buổi tối thường kín bàn nên nhóm đông nên đặt trước. Giờ mở cửa chưa được quán xác nhận, gọi 0838 000 222 để hỏi trước khi đi; mức chi tham khảo 400.000đ – 700.000đ.
+Ở Đà Lạt, bạn không cần quán lớn để có một đêm ra dáng. [Woody Classic Bar](/bar/woody-classic-bar/) gần hồ Xuân Hương là quán cocktail kiểu cổ điển, mở nhạc jazz và acoustic, hợp cặp đôi hoặc nhóm nhỏ. Giờ mở cửa chưa được quán xác nhận, gọi 0838 000 222 để hỏi trước khi đi; mức chi tham khảo 300.000đ – 800.000đ.
 
-![Quầy bar và kệ rượu nhiều tầng tại B21 Bar, Đà Lạt](/img/bars/dl/43-b21-bar/b21-bar-pub-da-lat-khong-gian-06-topchill.webp)
+![Mặt tiền ấm đèn của Woody Classic Bar, quán cocktail ở Đà Lạt](/img/bars/dl/44-woody-classic-bar/woody-classic-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
 
-[The Escape Bar & Café](/bar/the-escape-bar-va-cafe/) hợp hơn nếu bạn thích nhạc sống: buổi tối có ban nhạc chơi country, blues, rock 'n' roll và reggae, thêm bàn bi-a và sân hiên. Giờ ngày thường 14:00 – 23:45, mức chi tham khảo 300.000đ – 800.000đ. Xem thêm [bar Đà Lạt](/bar-da-lat/) và bài [cocktail bar Đà Lạt](/blog/cocktail-bar-da-lat/).
+Muốn nhảy thì có [Rain Night Club](/bar/rain-night-club/) ở trung tâm, không gian rộng, nhạc dance. Giờ ngày thường 20:00 – 02:00, mức chi tham khảo 400.000đ – 900.000đ. Xem thêm [bar Đà Lạt](/bar-da-lat/) và bài [cocktail bar Đà Lạt](/blog/cocktail-bar-da-lat/).
 
 ## Chia ba đêm 1, 2, 3/1 thế nào?
 

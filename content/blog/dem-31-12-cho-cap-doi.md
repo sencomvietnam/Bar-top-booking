@@ -3,11 +3,11 @@ title: "Đêm 31/12 đi đâu cho cặp đôi: 3 kiểu tối, quán gợi ý"
 description: "Đêm 31/12 đi đâu cho cặp đôi? So ba kiểu tối: ăn tối về sớm, rooftop chờ đếm ngược, cocktail yên tĩnh. Có giá công bố kèm nguồn và câu hỏi nên hỏi khi đặt bàn."
 keyword: "đêm 31/12 đi đâu cho cặp đôi"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: Cloud Sky Bar, rooftop ở Hoàn Kiếm, Hà Nội, cho cặp đôi đêm 31/12"
 tags: [Cặp đôi, Countdown, Giao thừa]
-bars: [angelina-sofitel-legend-metropole, cloud-sky-bar, social-club-rooftop-bar, skylight-nha-trang, the-haflington, workshop14, the-rabbit-hole, drinking-va-healing]
+bars: [angelina-sofitel-legend-metropole, cloud-sky-bar, social-club-rooftop-bar, skylight-nha-trang, the-haflington, workshop14, drinking-va-healing]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Hai người muốn ngồi yên, nói chuyện được thì chọn kiểu tối trước, chọn quán sau. Muốn ăn tối rồi về trước giờ đếm ngược: [Angelina](/bar/angelina-sofitel-legend-metropole/) có bữa tối 6 món từ 18:00, 5.000.000 đồng/khách (chưa phí, thuế). Muốn ngồi rooftop chờ nửa đêm: [Cloud Sky Bar](/bar/cloud-sky-bar/) có combo 2 người từ 3.199.000 đồng (chưa phí, thuế), [Social Club Rooftop](/bar/social-club-rooftop-bar/) bán vé 3.500.000 đồng nett/người. Muốn tránh đám đông: các cocktail bar ngày thường, nhưng giờ đêm 31/12 phải gọi hỏi. Giữ bàn hai người: gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
@@ -22,7 +22,7 @@ Giá và chương trình đêm 31/12 dưới đây chỉ lấy từ trang chính
 |---|---|---|---|
 | Ăn tối rồi về trước giờ đếm ngược | Muốn yên, không thức khuya | Angelina (Hà Nội) | Bữa tối 6 món từ 18:00, 5.000.000 đồng/khách |
 | Ngồi rooftop chờ đếm ngược | Muốn có không khí tiệc, có DJ | Cloud Sky Bar, Social Club Rooftop, Skylight Nha Trang | Cloud: combo 2 người từ 3.199.000 đồng. Social Club: 3.500.000 đồng/người. Skylight: chưa thấy giá |
-| Cocktail yên tĩnh, tránh đám đông | Muốn nói chuyện lâu, chi vừa phải | The Haflington, Workshop14, Drinking & Healing, The Rabbit Hole | Chưa có chương trình hay giá 31/12, gọi hỏi |
+| Cocktail yên tĩnh, tránh đám đông | Muốn nói chuyện lâu, chi vừa phải | The Haflington, Workshop14, Drinking & Healing | Chưa có chương trình hay giá 31/12, gọi hỏi |
 
 ## Kiểu 1: ăn tối rồi về trước giờ đếm ngược
 
@@ -36,7 +36,7 @@ Phần đếm ngược của Angelina bắt đầu từ 22:30, bắt buộc đ�
 
 - Khu vực: Hoàn Kiếm, Hà Nội
 - Loại hình: whisky bar trong khách sạn
-- Mức chi ngày thường (tham khảo): 400.000 đến 1.100.000 đồng/người; giờ ngày thường 11:00 đến 01:00, không phải giờ đêm 31/12
+- Mức chi ngày thường (tham khảo): 400.000 đến 1.100.000 đồng/người; giờ ngày thường 11:30 đến 01:00, không phải giờ đêm 31/12
 
 Nguồn (xem ngày 09/12/2026, mở lại 23/12/2026): [Sofitel Legend Metropole, chương trình lễ hội 2026](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/).
 
@@ -80,12 +80,9 @@ Lịch từng thành phố: [countdown Hà Nội](/blog/countdown-ha-noi/), [Sà
 
 Các quán dưới đây chưa công bố chương trình hay giá riêng cho đêm 31/12. TopChill không có dữ liệu về độ ồn hay độ đông của đêm đó, nên chúng tôi không hứa quán nào "yên".
 
-- [The Haflington](/bar/the-haflington/), Hoàn Kiếm, cocktail bar: ngày thường mở 15:00 đến 01:00, mức chi tham khảo 300.000 đến 700.000 đồng/người.
-- [Workshop14](/bar/workshop14/), Tây Hồ, cocktail bar: ngày thường mở 16:00 đến 00:30, mức chi tham khảo 350.000 đến 1.050.000 đồng/người.
-- [Drinking & Healing](/bar/drinking-va-healing/), Quận 1, cocktail bar: ngày thường mở 18:00 đến 01:00, mức chi tham khảo 300.000 đến 1.000.000 đồng/người.
-- [The Rabbit Hole](/bar/the-rabbit-hole/), Quận 1 (phường Bến Nghé), jazz bar: ngày thường mở 18:00 đến 02:00, mức chi tham khảo 400.000 đến 1.300.000 đồng/người.
-
-Riêng The Rabbit Hole có jazz sống vào tối thứ Hai, thứ Tư và Chủ nhật, 20:00 đến 23:00. Đêm 31/12/2026 rơi vào thứ Năm, nên không nằm trong lịch đó. Nếu bạn muốn nghe nhạc sống, hãy hỏi quán có thêm chương trình không.
+- [The Haflington](/bar/the-haflington/), Hoàn Kiếm, cocktail bar: ngày thường mở 15:00 đến 00:00, mức chi tham khảo 300.000 đến 700.000 đồng/người.
+- [Workshop14](/bar/workshop14/), Tây Hồ, cocktail bar: ngày thường mở 16:00 đến 00:30, thứ Năm đến Chủ nhật đến 01:00, mức chi tham khảo 350.000 đến 1.050.000 đồng/người.
+- [Drinking & Healing](/bar/drinking-va-healing/), Quận 1, cocktail bar: ngày thường mở 17:00 đến 02:00, mức chi tham khảo 300.000 đến 1.000.000 đồng/người.
 
 Hai người chi gấp đôi con số mỗi người ở trên; đêm lễ quán có thể bán theo gói hoặc đặt mức chi tối thiểu, nên hãy hỏi trước.
 

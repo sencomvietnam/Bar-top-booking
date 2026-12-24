@@ -73,7 +73,7 @@ Rooftop ở Phú Quốc đóng cửa khá sớm: INK 360 và Chuồn Chuồn đ�
 
 ### Beach club và bar ven biển
 
-- [OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/), Bãi Trường: ghế lười nhìn ra biển, tối có biểu diễn múa lửa. Mở 16:00 đến 00:00, mức chi 350.000đ đến 950.000đ mỗi người.
+- [OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/), Bãi Trường: ghế lười nhìn ra biển, tối có biểu diễn múa lửa. Mở 16:00 đến 01:00, mức chi 350.000đ đến 950.000đ mỗi người.
 - [Sunset Sanato Beach Club](/bar/sunset-sanato-beach-club/), Bãi Trường: tổ hợp beach club, nhà hàng và quầy bar, nổi bật với các tác phẩm điêu khắc và cầu gỗ ra biển. Mở 08:00 đến 22:00, mức chi 500.000đ đến 1.100.000đ mỗi người.
 - [Sailing Club Phu Quoc](/bar/sailing-club-phu-quoc/), Bãi Trường: có hồ bơi vô cực, lounge bar ven biển, tối có múa lửa và DJ theo mô tả của quán. Mức chi 400.000đ đến 800.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 
@@ -125,7 +125,7 @@ Sự kiện lớn nhất là Phu Quoc Mega Countdown 2027 ở Thị trấn Hoàn
 
 ### Quán nào ở Phú Quốc mở muộn nhất?
 
-Đêm 31/12, OCSEN có lịch đến 06:00 sáng 01/01 nhưng vé online đã hết; Sailing Club có DJ đến 03:00. Ngày thường, OCSEN mở đến 00:00; Luna Bar thì bạn gọi hỏi giờ trước.
+Đêm 31/12, OCSEN có lịch đến 06:00 sáng 01/01 nhưng vé online đã hết; Sailing Club có DJ đến 03:00. Ngày thường, OCSEN mở đến 01:00; Luna Bar thì bạn gọi hỏi giờ trước.
 
 ### Có rooftop nào ở Phú Quốc xem được pháo hoa không?
 
