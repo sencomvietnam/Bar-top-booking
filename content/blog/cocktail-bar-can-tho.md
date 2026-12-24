@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 **Cocktail bar Cần Thơ** không nhiều như Sài Gòn nhưng có những quán rất đáng ghé: quán vang yên tĩnh bên hồ và sky bar nhìn thành phố về đêm. Bài này gom 3 quán có thật, kèm địa chỉ và mức chi tham khảo.
 
-Xem thêm [cocktail bar Cần Thơ](/cocktail-bar-can-tho/) và bài [bar Cần Thơ](/bar-can-tho/).
+Xem thêm trang [bar Cần Thơ](/bar-can-tho/).
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Cần Thơ](/blog/countdown-can-tho/): nhạc hội và pháo hoa tại Công viên Sông Hậu, cách hỏi bàn rooftop và cocktail bar.
 
