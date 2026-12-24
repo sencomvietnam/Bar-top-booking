@@ -23,7 +23,7 @@ Xem thêm danh sách [bar Phú Quốc](/bar-phu-quoc/) và [beach club Phú Qu�
 
 ![Không gian INK 360 Rooftop Bar, Phú Quốc](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp)
 
-- Giờ mở cửa: 17:00 – 00:00
+- Giờ mở cửa: 17:00 – 23:00
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Chuồn Chuồn Bistro & Skybar
