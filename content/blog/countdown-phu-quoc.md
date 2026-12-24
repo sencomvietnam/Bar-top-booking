@@ -85,7 +85,7 @@ Danh sách đầy đủ ở [beach club Phú Quốc](/beach-club-phu-quoc/).
 
 ### Pub và bar nhạc sống ở Dương Đông
 
-- [Luna Bar](/bar/luna-bar/), Dương Đông: có khu sân vườn, bi-a và nhạc sống. Mở 20:00 đến 03:00, mức chi 400.000đ đến 1.300.000đ mỗi người.
+- [Luna Bar](/bar/luna-bar/), Dương Đông: có khu sân vườn, bi-a và nhạc sống. Mức chi tham khảo 300.000đ đến 800.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 - [Happy Bear Beer Bar](/bar/happy-bear-beer-bar/), Dương Đông: quán bia thủ công, có nhạc sống, cuối tuần có DJ theo mô tả của quán, có khu vui chơi trẻ em nên hợp cả nhóm đi cùng gia đình. Mức chi 350.000đ đến 1.050.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 
 ![Không gian Happy Bear Beer Bar, pub ở Dương Đông, Phú Quốc](/img/bars/pq/151-happy-bear-beer-bar/happy-bear-beer-bar-pub-phu-quoc-khong-gian-01-topchill.webp)
@@ -95,7 +95,7 @@ Xem thêm [pub Phú Quốc](/pub-phu-quoc/). TopChill hiện chưa có trang clu
 ## Chọn theo nhóm
 
 - **Cặp đôi:** INK 360 hoặc Chuồn Chuồn để ngồi ngắm trời tối, nhưng hỏi giờ đóng cửa trước.
-- **Nhóm bạn:** Luna Bar nếu muốn ngồi muộn, mở đến 03:00 vào ngày thường.
+- **Nhóm bạn:** Luna Bar nếu thích sân vườn và bi-a, nhớ hỏi giờ đóng cửa trước.
 - **Gia đình có người lớn đi cùng:** Happy Bear có khu vui chơi trẻ em. Trẻ em không uống rượu bia; nội dung quầy bar chỉ dành cho người từ 18 tuổi trở lên.
 
 Xem thêm [bar Phú Quốc](/bar-phu-quoc/). Nếu còn cân nhắc điểm đến, bạn có thể đọc [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/) và [bar Noel Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc](/blog/bar-noel-sai-gon-ha-noi/).
@@ -125,7 +125,7 @@ Sự kiện lớn nhất là Phu Quoc Mega Countdown 2027 ở Thị trấn Hoàn
 
 ### Quán nào ở Phú Quốc mở muộn nhất?
 
-Đêm 31/12, OCSEN có lịch đến 06:00 sáng 01/01 nhưng vé online đã hết; Sailing Club có DJ đến 03:00. Ngày thường, theo trang quán, Luna Bar mở đến 03:00 và OCSEN đến 00:00.
+Đêm 31/12, OCSEN có lịch đến 06:00 sáng 01/01 nhưng vé online đã hết; Sailing Club có DJ đến 03:00. Ngày thường, OCSEN mở đến 00:00; Luna Bar thì bạn gọi hỏi giờ trước.
 
 ### Có rooftop nào ở Phú Quốc xem được pháo hoa không?
 
