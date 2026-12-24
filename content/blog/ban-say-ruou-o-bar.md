@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Bạn say rượu thì ngừng đưa thêm đồ uống có cồn, cho nhấp nước, ngồi cạnh và không để họ đi một mình. Nghi ngộ độc rượu (lú lẫn, nôn, co giật, thở chậm hoặc không đều, da tái xanh, không đánh thức được) thì gọi cấp cứu 115 ngay, đừng đợi đủ dấu hiệu.
 
-**Bạn say rượu ở bar phải làm gì** là chuyện không ai muốn gặp, nhưng đêm tiệc cuối năm nào cũng có nhóm gặp phải. Bài này chỉ dựa trên hướng dẫn của cơ quan y tế đã mở đọc và không bàn mẹo giải rượu truyền miệng. Nó không thay thế bác sĩ: nghi ngờ nặng thì gọi cấp cứu. Nội dung dành cho người từ 18 tuổi trở lên.
+**Bạn say rượu ở bar phải làm gì** là chuyện không ai muốn gặp, nhưng đêm tiệc cuối năm nào cũng có nhóm gặp phải. Bài này chỉ dựa trên hướng dẫn của cơ quan y tế đã mở đọc và không bàn mẹo giải rượu truyền miệng. Nó không thay thế bác sĩ: nghi ngộ độc rượu thì gọi cấp cứu ngay. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Khi nào nên dừng uống?
 
@@ -42,11 +42,11 @@ Không cho uống thêm rượu, không cho ăn, không cho cà phê hay đồ c
 
 ## Dấu hiệu nào phải gọi 115?
 
-Theo NHS, chỉ cần nghi ai đó ngộ độc rượu là gọi cấp cứu ngay, không cần đợi đủ dấu hiệu. Có người co giật, mất ý thức hoặc ngừng thở thì cũng gọi ngay.
+Theo NHS, chỉ cần nghi ai đó ngộ độc rượu là gọi cấp cứu ngay. NIAAA cũng dặn đừng đợi đủ triệu chứng. Có người co giật, mất ý thức hoặc ngừng thở thì cũng gọi ngay.
 
 NHS là cơ quan y tế của Anh nên họ nêu số 999. Ở Việt Nam bạn gọi 115. Từ ngày 01/11/2026, đầu số 113 cũng tiếp nhận yêu cầu cấp cứu y tế ([Sài Gòn Giải Phóng](https://www.sggp.org.vn/quy-dinh-moi-ve-tiep-nhan-dieu-phoi-cap-cuu-ngoai-vien-qua-dau-so-113-post879531.html)), nên gọi 115 chưa được thì gọi 113.
 
-Các triệu chứng NHS liệt kê:
+Các dấu hiệu NHS nêu:
 
 | Dấu hiệu | Ghi chú |
 |---|---|
@@ -54,10 +54,10 @@ Các triệu chứng NHS liệt kê:
 | Không đứng hoặc đi được, mất phối hợp | Đỡ họ ngồi xuống, đừng để tự đi |
 | Tiểu tiện, đại tiện không tự chủ | Đừng coi là chuyện để trêu |
 | Nôn | Người say nôn khi mất ý thức có thể sặc |
-| Thở chậm hoặc thở không đều | Cần ở cạnh để theo dõi |
+| Thở chậm hoặc thở không đều | Gọi cấp cứu ngay, ở cạnh theo dõi nhịp thở |
 | Da tái hoặc xanh tím | Với da sẫm màu, xem trong môi, nướu và dưới móng tay |
 | Co giật | Gọi cấp cứu ngay |
-| Mất ý thức, không đánh thức được | Không để ngủ cho qua |
+| Mất ý thức, không đánh thức được | Gọi cấp cứu ngay, đặt nằm nghiêng và kiểm tra nhịp thở |
 | Ngừng thở | Gọi cấp cứu ngay |
 
 Trong lúc chờ xe, theo NHS: người còn tỉnh thì cho ngồi dậy; người đã bất tỉnh thì đặt tư thế hồi phục, tức nằm nghiêng, và kiểm tra nhịp thở. Ở cạnh họ vì nguy cơ sặc khi nôn hoặc ngừng thở.

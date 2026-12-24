@@ -45,7 +45,7 @@ Mức chi là **mức chi tham khảo** do TopChill ước tính. Giờ mở c�
 ### Gallery Bespoke: nhóm nhỏ, ngồi sofa
 
 ![Dãy sofa da bên tường treo tranh, đối diện quầy bar ở Gallery Bespoke, Hà Nội](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-03-topchill.webp)
-*Khu sofa da ở Gallery Bespoke, Hoàn Kiếm.*
+*Dãy sofa da và quầy bar ở Gallery Bespoke, Hoàn Kiếm.*
 
 Quán nằm sau một phòng trưng bày nhỏ ở Hoàn Kiếm, có cocktail pha theo yêu cầu, rượu vang, bia thủ công và đồ uống không cồn. Dữ liệu không ghi số chỗ, nên hãy hỏi có ngồi vừa 6 người một bàn không.
 
