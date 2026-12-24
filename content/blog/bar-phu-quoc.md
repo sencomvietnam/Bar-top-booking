@@ -42,9 +42,9 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Sailing Club Phu Quoc bên bờ Bãi Trường, Phú Quốc, hồ bơi vô cực và hàng dừa nhìn ra biển](/img/bars/pq/143-sailing-club-phu-quoc/sailing-club-phu-quoc-beach-club-phu-quoc-khong-gian-05-topchill.webp)
+![Sailing Club Phú Quốc bên bờ Bãi Trường, Phú Quốc, hồ bơi vô cực và hàng dừa nhìn ra biển](/img/bars/pq/143-sailing-club-phu-quoc/sailing-club-phu-quoc-beach-club-phu-quoc-khong-gian-05-topchill.webp)
 
-*Hồ bơi vô cực và hàng dừa ở Sailing Club Phu Quoc.*
+*Hồ bơi vô cực và hàng dừa ở Sailing Club Phú Quốc.*
 
 ### Sunset Sanato Beach Club
 
