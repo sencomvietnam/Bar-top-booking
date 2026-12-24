@@ -5372,7 +5372,7 @@
       "area": "Ngũ Hành Sơn",
       "addr": "290 Võ Nguyên Giáp",
       "type": "Beach club",
-      "hours": "08:00 – 01:00",
+      "hours": "07:00 – 01:00",
       "hoursKnown": true,
       "price": [
         500,
@@ -5403,7 +5403,8 @@
       "partner": false,
       "sources": [
         "https://www.toplist.vn/top-list/quan-bar-bai-bien-da-nang-view-dep-nhac-hay-check-in-cuc-chat-66868.htm",
-        "https://www.pullman-danang.com/vi/kham-pha/kinh-nghiem-du-lich/bar-bien-da-nang/"
+        "https://www.pullman-danang.com/vi/kham-pha/kinh-nghiem-du-lich/bar-bien-da-nang/",
+        "https://maiabeachbar.com/"
       ],
       "priceEst": true,
       "photoSources": [
@@ -11245,7 +11246,7 @@
       "area": "Đồi Sao Mai, Dương Đông",
       "addr": "69 Trần Hưng Đạo",
       "type": "Rooftop",
-      "hours": "07:30 – 22:30",
+      "hours": "07:30 – 23:00",
       "hoursKnown": true,
       "price": [
         450,
@@ -11315,9 +11316,10 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
-          "https://visitphuquoc.com.vn/en/chuon-chuon-bistro-skybar-767"
+          "https://visitphuquoc.com.vn/en/chuon-chuon-bistro-skybar-767",
+          "https://chuonchuonbistrobar.com/"
         ],
         "highlights": [
           "Nằm trên đồi, view toàn cảnh thị trấn Dương Đông và biển",
@@ -12198,6 +12200,7 @@
         "/img/bars/pq/152-night-beach/night-beach-beach-club-phu-quoc-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "paused",
       "partner": false,
       "sources": [
         "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/goi-y-top-10-quan-bar-phu-quoc-chill-cho-du-khach-20367"
@@ -12263,6 +12266,7 @@
         "/img/bars/pq/153-shri-beach-club-bar/shri-beach-club-bar-beach-club-phu-quoc-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "renamed",
       "partner": false,
       "sources": [
         "https://vinwonders.com/vi/wonderpedia/news/review-chi-tiet-15-quan-bar-phu-quoc-cuc-chat-de-chay-het-dem/"
@@ -12880,7 +12884,7 @@
       "area": "Bãi Cháy",
       "addr": "Citadines Marina Hạ Long, đường Hoàng Quốc Việt",
       "type": "Rooftop",
-      "hours": "16:00 – 00:00",
+      "hours": "16:00 – 23:00",
       "hoursKnown": true,
       "price": [
         500,
@@ -12939,7 +12943,19 @@
           "credit": "Website chính thức Citadines/Ascott (discoverasr.com)",
           "source": "https://www.discoverasr.com/en/citadines-halong"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://www.google.com/maps/place/On+The+Rocks+Halong/@20.95381,107.0130725,17z"
+        ],
+        "openDays": "thứ Sáu và thứ Bảy đến 00:00",
+        "ld": [
+          "Mo-Th 16:00-23:00",
+          "Fr-Sa 16:00-00:00",
+          "Su 16:00-23:00"
+        ]
+      }
     },
     {
       "id": 161,

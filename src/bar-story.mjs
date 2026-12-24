@@ -116,7 +116,7 @@ export const COMMON_TIPS = [
 const sentences = t => String(t || '').replace(/\s+/g, ' ').split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
 
 export function barStory(b, ctx) {
-  const { esc, fmt, land, areas, c, href, hotline, bars, P, pk, hk, mapUrl } = ctx;
+  const { esc, fmt, land, areas, c, href, hotline, bars, P, pk, hk, mapUrl, hoursFull } = ctx;
   const T = TYPE[b.type] || TYPE['Lounge'];
   const seed = b.id;
   const where = [b.addr, b.addr && b.addr.includes(b.area) ? '' : b.area, b.area && b.area.includes(c.name) ? '' : c.name].filter(Boolean).join(', ');
@@ -148,7 +148,7 @@ export function barStory(b, ctx) {
     <h2 style="margin-top:28px">${esc(b.name)} phù hợp với ai?</h2>
     <div class="prose"><p>Kiểu ${esc(T.label)} như ${esc(b.name)} thường hợp với ${esc(T.who)}. Nếu bạn đi nhóm đông hoặc có dịp đặc biệt như sinh nhật, hãy báo trước số người khi đặt bàn để tổng đài sắp xếp chỗ ngồi phù hợp.</p></div>
     <h2 style="margin-top:28px">Thời điểm nên đến</h2>
-    <div class="prose"><p>Với ${esc(T.label)}, thời điểm thường được chọn là ${esc(T.best)}. ${hk ? `${esc(b.name)} mở cửa ${esc(b.hours)}, tuy nhiên giờ có thể thay đổi theo mùa hoặc sự kiện nên bạn vẫn nên xác nhận trước.` : `Giờ mở cửa của ${esc(b.name)} chưa được xác nhận, bạn gọi ${esc(hotline)} để biết chính xác.`}</p></div>
+    <div class="prose"><p>Với ${esc(T.label)}, thời điểm thường được chọn là ${esc(T.best)}. ${hk ? `${esc(b.name)} mở cửa ${esc(hoursFull)}, tuy nhiên giờ có thể thay đổi theo mùa hoặc sự kiện nên bạn vẫn nên xác nhận trước.` : `Giờ mở cửa của ${esc(b.name)} chưa được xác nhận, bạn gọi ${esc(hotline)} để biết chính xác.`}</p></div>
     <h2 style="margin-top:28px">Mức chi tại ${esc(b.name)}</h2>
     <div class="prose">${priceNote}</div>
     <h2 style="margin-top:28px">Lưu ý khi đi</h2>
@@ -170,7 +170,7 @@ export function barStory(b, ctx) {
   const extraFaq = [
     { q: `Có cần đặt bàn trước khi đến ${b.name} không?`, a: `Nên đặt trước, nhất là tối thứ 6, thứ 7 và dịp lễ, khi chỗ ngồi đẹp hết nhanh. Bạn gọi ${hotline}, nhắn Zalo hoặc để lại số trên TopChill, tổng đài sẽ giữ bàn và gọi xác nhận, không cần đặt cọc.` },
     { q: `${b.name} phù hợp đi cùng ai?`, a: `Kiểu ${T.label} như ${b.name} thường hợp với ${T.who}.` },
-    { q: `Nên đến ${b.name} vào lúc nào?`, a: `Thời điểm thường được chọn là ${T.best}. ${hk ? `Quán mở cửa ${b.hours}, bạn nên xác nhận lại trước khi đi.` : `Gọi ${hotline} để xác nhận giờ mở cửa.`}` },
+    { q: `Nên đến ${b.name} vào lúc nào?`, a: `Thời điểm thường được chọn là ${T.best}. ${hk ? `Quán mở cửa ${hoursFull}, bạn nên xác nhận lại trước khi đi.` : `Gọi ${hotline} để xác nhận giờ mở cửa.`}` },
   ];
   return { html, extraFaq: g ? extraFaq.slice(0, 1) : extraFaq };
 }

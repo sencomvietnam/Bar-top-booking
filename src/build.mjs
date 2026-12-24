@@ -180,11 +180,13 @@ const no9 = t => !/9\s*life/i.test(t);
 const ktvSeg = k => k.segment === 'Đối tác' && !PARTNER_OK.has(k.slug) && !PARTNER_OK.has(k.id) ? '' : (k.segment || '');
 /* Trạng thái quán (24/12/2026): trường "status" của quán trong content/data.json, cũng chỉnh được ở /quan-ly/.
    Bỏ trống: đang nhận đặt bàn. "closed": đã ngừng hoạt động. "paused": tạm ngừng nhận đặt bàn.
-   Quán closed/paused chỉ còn trang riêng (offBarPage: dòng trạng thái + quán đang mở gần đó), không có trong BARS nên tự rời mọi danh sách,
+   "renamed": quán đã đổi tên, TopChill ngừng nhận đặt bàn (không ghi quán đóng cửa).
+   Quán có status chỉ còn trang riêng (offBarPage: dòng trạng thái + quán đang mở gần đó), không có trong BARS nên tự rời mọi danh sách,
    số đếm, gợi ý và form chọn quán. Quán mở lại: xoá trường "status", mọi chỗ trở lại như cũ. */
 const BAR_STATUS = {
   closed: { label: 'Đã ngừng hoạt động', title: 'đã ngừng hoạt động' },
   paused: { label: 'Tạm ngừng nhận đặt bàn', title: 'tạm ngừng nhận đặt bàn' },
+  renamed: { label: 'Quán đã đổi tên, TopChill ngừng nhận đặt bàn tại đây', title: 'TopChill ngừng nhận đặt bàn' },
 };
 for (const b of DATA.bars) if (b.status && !BAR_STATUS[b.status]) throw new Error(`content/data.json: quán "${b.name}" có status "${b.status}", chỉ dùng ${Object.keys(BAR_STATUS).join(', ')} hoặc bỏ trống.`);
 const prepBar = b => {
@@ -249,6 +251,8 @@ const pad = n => String(n).padStart(2, '0');
 const P = b => b.partner !== false;
 /* Giờ mở cửa chỉ in khi đã xác minh (hoursKnown === true), giống JSON-LD. Quán chưa xác minh (false hoặc chưa có trường) hiện câu gọi xác nhận. */
 const hoursOk = b => b.hoursKnown === true;
+/* Giờ khác nhau theo ngày: facts.openDays ghi phần khác, facts.ld là openingHours cho JSON-LD (vd On The Rocks). */
+const hoursFull = b => b.facts?.ld && b.facts.openDays ? `${b.hours} (${b.facts.openDays})` : b.hours;
 const hoursTxt = b => hoursOk(b) ? b.hours : b.guide?.hoursCell || (b.guide?.hoursNote ? 'Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi' : 'Mở tối đến khuya, gọi xác nhận');
 /* Điểm TopChill: điểm biên tập (src/score.mjs), không phải đánh giá của khách */
 const tcBadge = b => b.tc ? `<span class="tcsc" title="Điểm TopChill: điểm biên tập theo không gian, âm nhạc, giá, vị trí"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</span>` : '';
@@ -1585,10 +1589,10 @@ const GIU_TITLE = new Set(['barlab', 'oasis-bar', 'knight-beer-club', 'the-diner
    Title/meta viết tay của quán (bar-title-meta.json) tạm không dùng, có lại khi bỏ "status". */
 const KHONG_GOI_Y = new Set([...GIU_TITLE, 'heyla-cocktail-bar', 'habana-colorful-beach-bar', 'pavo-cuisine-va-mixology']); // chưa chắc còn mở (rà 23/12/2026)
 function offBarPage(b) {
-  const c = cityOf(b.city), st = BAR_STATUS[b.status], type = b.type.toLowerCase(), closed = b.status === 'closed';
+  const c = cityOf(b.city), st = BAR_STATUS[b.status], type = b.type.toLowerCase(), closed = b.status === 'closed', renamed = b.status === 'renamed';
   const h1 = h1Name(b, c), full = b.name.includes(c.name) ? b.name : `${b.name} ${c.name}`;
   const title = [`${full}: ${st.title}, quán đang mở gần đó`, `${full}: ${st.title}`].find(x => x.length <= 65) || clip(`${b.name}: ${st.title}`, 65);
-  const desc = clip(`${b.name}, ${type} ở ${b.area}, ${c.name}, ${closed ? 'đã ngừng hoạt động' : 'đang tạm ngừng nhận đặt bàn'}. Xem ảnh quán và các quán khác đang mở cùng khu vực.`, 160);
+  const desc = clip(`${b.name}, ${type} ở ${b.area}, ${c.name}, ${closed ? 'đã ngừng hoạt động' : renamed ? 'đã đổi tên, TopChill ngừng nhận đặt bàn' : 'đang tạm ngừng nhận đặt bàn'}. ${renamed ? 'Xem ảnh quán và quán khác gần đó.' : 'Xem ảnh quán và các quán khác đang mở cùng khu vực.'}`, 160);
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [b.name, b.path]];
   // Gợi ý: cùng khu vực trước (cùng loại hình lên đầu), thiếu thì thêm quán cùng thành phố. Bỏ quán chưa xác minh còn mở.
   const pool = ranked(BARS.filter(x => x.city === b.city && !x.verify && !KHONG_GOI_Y.has(x.slug)));
@@ -1596,8 +1600,9 @@ function offBarPage(b) {
   const more = near.length >= 3 ? [] : pool.filter(x => !near.includes(x)).slice(0, 3 - near.length);
   const nearH2 = near.length && !more.length ? `Quán đang mở ở ${b.area}, ${c.name}` : `Quán đang mở ở ${c.name}`;
   const line = closed ? `${b.name} đã ngừng hoạt động. TopChill không còn nhận đặt bàn tại quán này.`
+    : renamed ? `Địa điểm này không còn mang tên ${b.name}. TopChill đã ngừng nhận đặt bàn tại đây.`
     : `TopChill đang tạm ngừng nhận đặt bàn tại ${b.name}. Trang này sẽ cập nhật khi TopChill nhận đặt bàn trở lại.`;
-  const faq = [{ q: closed ? `${b.name} còn mở cửa không?` : `${b.name} có đang nhận đặt bàn không?`, a: `${line} Quán khác đang mở ở ${more.length ? '' : b.area + ', '}${c.name}: ${[...near, ...more].slice(0, 3).map(x => x.name).join(', ')}.` }];
+  const faq = [{ q: closed ? `${b.name} còn mở cửa không?` : `${b.name} có đang nhận đặt bàn không?`, a: `${line} Quán khác đang mở ở ${more.length ? '' : b.area + ', '}${c.name}: ${[...near, ...more].slice(0, 3).map(x => x.name).join(', ')}.`.replace(/\.\.$/, '.') }];
   const main = mainImg(b), ord = mainFirst(b, main), capB = `${b.name} – ${b.type} ở ${b.area}, ${c.name}`;
   const hero = imageSeo(b, ord.length ? ord[0] : 0, capB);
   const links = AREAS.filter(A => A.city === b.city && new RegExp(A.pat, 'i').test(`${b.area} ${b.addr}`));
@@ -1617,7 +1622,7 @@ function offBarPage(b) {
 <section class="sec" id="quan-gan-do"><div class="wrap"><h2>${esc(nearH2)}</h2><div class="cards">${[...near, ...more].map(barCardSmall).join('')}</div>
   <p style="margin-top:16px">${links.map(A => `<a class="btn btn-ghost" href="${href(A.path)}">Bar ${esc(A.name)}</a> `).join('')}<a class="btn btn-ghost" href="${href(c.path)}">Xem tất cả bar ${esc(c.name)}</a></p></div></section>
 <section class="sec"><div class="wrap narrow"><h2>Giới thiệu ${esc(b.name)}</h2>
-  <div class="prose">${closed ? '<p class="muted">Thông tin TopChill ghi lại khi quán còn hoạt động:</p>' : ''}<p>${esc(b.desc)}</p></div>
+  <div class="prose">${closed ? '<p class="muted">Thông tin TopChill ghi lại khi quán còn hoạt động:</p>' : renamed ? `<p class="muted">Thông tin TopChill ghi lại khi quán còn mang tên ${esc(b.name)}:</p>` : ''}<p>${esc(b.desc)}</p></div>
   <h2 style="margin-top:28px">Câu hỏi thường gặp về ${esc(b.name)}</h2>${faqHtml(faq)}</div></section>`;
   const crops = main && ANH_LON.has(b.path) ? ratioCrops(main.src) : [];
   const ldImgs = (main ? mainLdImages(b, main, crops, capB) : (b.imageSeo || []).map((m, i) => ldImage(b.images[i], m, capB))).filter(x => !/unsplash/i.test(x.creditText || ''));
@@ -1634,7 +1639,7 @@ function barPage(b) {
   // Quán chưa xác nhận giờ: không hứa "giờ mở cửa" ở title. Quán nghi đóng cửa hoặc đang chờ xác nhận giữ nguyên.
   const title = hk || GIU_TITLE.has(b.slug) ? title0 : title0.replace(/, giờ mở cửa(?=,)/, '');
   // Mô tả ngắn hơn 120 ký tự: thêm dòng nhạc của quán và phần có trên trang, không đổi câu ưu đãi.
-  const moTa = x => (`${b.name}, ${b.type.toLowerCase()} ở ${b.area}, ${c.name}.${hk ? ` Mở ${b.hours}.` : ''}${pk ? ` ${b.price[0]}k–${b.price[1]}k/người.` : ''}${x} ${p ? `Đặt qua TopChill giảm ${b.deal}%${b.gpct ? `, giờ vàng giảm thêm ${b.gpct}%` : ''}${b.bonus ? ', ' + b.bonus.toLowerCase() : ''}.` : `${b.desc} Đặt bàn nhanh qua tổng đài TopChill.`}`);
+  const moTa = x => (`${b.name}, ${b.type.toLowerCase()} ở ${b.area}, ${c.name}.${hk ? ` Mở ${hoursFull(b)}.` : ''}${pk ? ` ${b.price[0]}k–${b.price[1]}k/người.` : ''}${x} ${p ? `Đặt qua TopChill giảm ${b.deal}%${b.gpct ? `, giờ vàng giảm thêm ${b.gpct}%` : ''}${b.bonus ? ', ' + b.bonus.toLowerCase() : ''}.` : `${b.desc} Đặt bàn nhanh qua tổng đài TopChill.`}`);
   const them = ov && ov.desc || GIU_TITLE.has(b.slug) ? [''] : ['', b.music && b.music.length <= 60 ? ` Nhạc: ${b.music.replace(/\.$/, '')}.` : '', ' Xem ảnh không gian và mức chi tham khảo.', ' Xem ảnh không gian.'];
   const du = [them[0], (them[1] || '') + (them[2] || ''), them[1] || '', them[2] || '', them[3] || ''].find((x, i) => i ? x && moTa(x).length >= 110 && moTa(x).length <= 160 : moTa(x).length >= 120) ?? '';
   const desc = ov && ov.desc ? ov.desc : clip(moTa(du), 160);
@@ -1649,7 +1654,7 @@ function barPage(b) {
   if (b.dress || b.music) faq.push({ q: `${b.name} có dress code không?`, a: `${b.dress ? `Dress code: ${b.dress}.` : 'Nên mặc lịch sự, smart casual.'}${b.music ? ` Nhạc: ${b.music}.` : ''}` });
   faq.push({ q: `${b.name} ở đâu?`, a: HIDE_ADDR ? `${b.name} nằm ở khu vực ${where}. Gọi ${CFG.hotline} hoặc nhắn Zalo để nhận địa chỉ chính xác và giữ bàn.` : `${b.name} nằm tại ${where}.` });
   const mapUrl = HIDE_ADDR ? '' : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([b.name, b.addr, b.area, c.name].filter(Boolean).join(', '));
-  const story = barStory(b, { esc, fmt, land: LAND[b.city + '|' + b.type], areas: areasOf(b), c, href, hotline: CFG.hotline, bars: ranked(BARS.filter(x => !NOINDEX_FOLLOW.has(x.path))), P, pk, hk, mapUrl });
+  const story = barStory(b, { esc, fmt, land: LAND[b.city + '|' + b.type], areas: areasOf(b), c, href, hotline: CFG.hotline, bars: ranked(BARS.filter(x => !NOINDEX_FOLLOW.has(x.path))), P, pk, hk, mapUrl, hoursFull: hoursFull(b) });
   faq.push(...story.extraFaq);
   if (b.guide?.faq) {   // guide đã có câu "<tên quán> ở đâu?" thì bỏ câu tự sinh trùng
     const co = new Set(b.guide.faq.map(x => x.q)), i = faq.findIndex(x => co.has(x.q));
@@ -1721,7 +1726,7 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
     address: placeAddr(b.ward, b.area, c.name),
     potentialAction: { '@type': 'ReserveAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + bookHref(b), inLanguage: 'vi-VN' }, provider: { '@id': SITE + '/#org' } } };
   // Giờ mở cửa chỉ khi đã xác minh (hoursKnown === true), không đưa giờ ước tính vào schema.
-  if (b.hoursKnown === true) biz.openingHours = b.guide?.ld || `Mo-Su ${b.hours.replace(/\s/g, '').replace('–', '-')}`;
+  if (b.hoursKnown === true) biz.openingHours = b.guide?.ld || b.facts?.ld || `Mo-Su ${b.hours.replace(/\s/g, '').replace('–', '-')}`;
   if (pk && !(b.priceEst && b.guide)) biz.priceRange = `${fmt(b.price[0] * 1000)}đ–${fmt(b.price[1] * 1000)}đ`;
   { const f = b.facts || {};
     if (f.capacity) biz.maximumAttendeeCapacity = f.capacity;
