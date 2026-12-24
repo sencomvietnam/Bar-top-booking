@@ -2,7 +2,7 @@
 title: "Skylight hay Altitude Nha Trang: chọn rooftop nào?"
 description: "So Skylight và Altitude Nha Trang về giờ thường lệ, vé vào cửa, không khí và chỗ ngồi; mẫu hỏi riêng đêm 31/12 hoặc tối 1/1 trước khi đặt."
 keyword: "Skylight hay Altitude Nha Trang"
-date: 2026-12-25
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Khách bên quầy Skylight Nha Trang dưới ánh đèn sân thượng về đêm"
