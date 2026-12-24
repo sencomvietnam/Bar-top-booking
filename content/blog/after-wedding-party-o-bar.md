@@ -7,7 +7,7 @@ updated: 2026-12-23
 cover: /img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "2 Lam Son, lounge Sài Gòn: sofa da nâu và bàn gỗ giữa các vách ngăn đục hoa văn"
 tags: [Tiệc cưới, Đặt bàn, Lounge]
-bars: [2-lam-son, eon-heli-bar, fetti-social-club]
+bars: [2-lam-son, saigon-saigon-rooftop-bar, fetti-social-club]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** After-wedding party là buổi gặp nhỏ sau tiệc cưới chính, dành cho bạn thân và người thân gần. Nên hẹn ở bar muộn hơn giờ tan tiệc khoảng một tiếng rưỡi, chọn khu sofa đủ yên để nói chuyện, và báo quán giờ trễ nhất nhóm có thể tới.
@@ -35,6 +35,8 @@ Một ví dụ **giả định** để thấy cách tính ngược:
 
 Bạn tự thay mốc giờ theo tiệc của mình. Điều đáng làm là báo quán giờ đến dự kiến và giờ nhóm có thể đến muộn, để quán không giữ bàn theo một giờ cứng rồi cả hai bên cùng lúng túng. Cũng nên hỏi quán nhận khách đến mấy giờ và ngày hôm đó có sự kiện nào khiến không gian đông hơn bình thường không.
 
+![The Enigma Mansion, cocktail bar ở Sài Gòn: dãy ghế da có vách ngăn, bàn tròn thắp nến](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
+
 ## Ai đi tiếp: chốt số người và độ tuổi trước
 
 Số người quyết định gần hết lựa chọn chỗ ngồi. Nhóm nhỏ thường vừa một bàn sofa. Với nhóm đông, hãy báo số người và hỏi quán có thể xếp cả nhóm ngồi cùng nhau không; việc ghép bàn hay dùng khu riêng phụ thuộc sức chứa thực tế.
@@ -45,7 +47,7 @@ Ba điều nên hỏi bạn bè trước khi nhắn quán:
 - **Có ai chưa đủ tuổi hay là người lớn tuổi không?** Một số quán có quy định về tuổi hoặc kiểm giấy tờ ở cửa. Hãy hỏi quán, đừng đoán.
 - **Có ai không uống không?** Sau một ngày dài, nhiều người chỉ muốn nước hoặc đồ uống không cồn. Hỏi trước xem menu có đủ lựa chọn không. Cả nhóm cũng nên chọn trước người lái hoặc đặt xe về, và không ai lái xe sau khi đã uống.
 
-![EON Heli Bar, lounge ở Sài Gòn: bàn cao, ghế đệm đỏ, cửa kính nhìn thành phố, hợp nhóm đứng ngồi linh hoạt](/img/bars/sg/177-eon-heli-bar/eon-heli-bar-lounge-sai-gon-khong-gian-01-topchill.webp)
+![Saigon Saigon Rooftop Bar, Sài Gòn: các cụm ghế gỗ có nệm quanh quầy bar, hợp nhóm nhỏ ngồi lại sau tiệc](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp)
 
 ## Riêng tư thế nào là đủ?
 

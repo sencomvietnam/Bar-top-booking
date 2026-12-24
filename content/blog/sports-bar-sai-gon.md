@@ -56,6 +56,8 @@ Trên TopChill có [Station Sport Bar](/bar/station-sport-bar/) ở Quận 1. �
 
 Dù là quán nào, gọi mình là sports bar vẫn có thể không phát đúng trận bạn muốn. Câu trả lời chắc chắn chỉ có từ quán, cho đúng ngày bạn đi.
 
+![Station Sport Bar, Sài Gòn: ban nhạc chơi trên sân khấu tường gạch có biển đèn STATION](/img/bars/sg/353-station-sport-bar/station-sport-bar-club-sai-gon-khong-gian-10-topchill.webp)
+
 ## So màn hình, âm thanh và vị trí bàn
 
 Vào đúng đêm có trận, chỗ ngồi quyết định bạn xem được hay chỉ ngồi nghe tiếng người xung quanh. Khi nhắn hoặc gọi, hãy hỏi về mấy việc sau.

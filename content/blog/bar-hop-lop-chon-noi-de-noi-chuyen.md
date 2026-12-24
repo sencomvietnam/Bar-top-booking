@@ -36,6 +36,8 @@ Nếu phần lớn là "ngồi lâu, nói chuyện", chọn pub, cocktail bar ha
 - **Chọn quán mở sớm nếu muốn có người ngồi trước.** Giờ mở khác nhau rất nhiều: có pub mở từ 11:00, có speakeasy mở từ 18:00 hoặc 19:00. Người đến sớm sẽ phải đợi ở ngoài nếu quán chưa mở.
 - **Cho phép "ở lại ngắn".** Đặt bàn gần cửa hoặc khu dễ ra vào để người ghé một lát không phải đi xuyên cả quán.
 
+![Saigon Saigon Rooftop Bar, Sài Gòn: sân thượng có nhiều bàn gỗ, lối đi rộng, nhìn ra thành phố lúc hoàng hôn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
+
 ## Chọn nơi đủ nói chuyện: ba ví dụ
 
 ### Heart of Darkness Craft Brewery: pub rộng, mở từ trưa (Sài Gòn)
@@ -46,13 +48,13 @@ Nếu phần lớn là "ngồi lâu, nói chuyện", chọn pub, cocktail bar ha
 
 [Drinking & Healing](/bar/drinking-va-healing/) là cocktail bar kiểu speakeasy trên tầng 2 một tòa nhà Pháp cổ ở Quận 1, lối lên là cầu thang hẹp không biển hiệu. Quán nổi bật với các biến tấu gin tonic và cocktail cổ điển. Giờ 18:00 – 01:00, mức chi tham khảo 300.000đ – 1.000.000đ mỗi người. Quán nhỏ, trang quán khuyên tối cuối tuần nên giữ bàn trước. Hợp nhóm nhỏ muốn ngồi sát nhau, không hợp cả lớp đông.
 
-![TopChill: quầy bar kệ chai và bàn ánh nến, Drinking & Healing, Sài Gòn](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+![Quầy bar kệ chai và bàn ánh nến, Drinking & Healing, Sài Gòn](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### Cloud Sky Bar: sân thượng phố cổ (Hà Nội)
 
 [Cloud Sky Bar](/bar/cloud-sky-bar/) ở tầng 9 khách sạn JM Marvel Hotel & Spa, Hoàn Kiếm, nhìn ra mái nhà phố cổ, đẹp nhất lúc hoàng hôn. Phong cách thoải mái, có đồ uống và đồ ăn nhẹ. Các nguồn đang ghi giờ đóng cửa khác nhau, nên hãy hỏi lại giờ của đúng tối bạn định đi.
 
-![TopChill: nhóm bạn ngồi bên lan can sân thượng Cloud Sky Bar, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-03-topchill.webp)
+![Nhóm bạn ngồi bên lan can sân thượng Cloud Sky Bar, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-03-topchill.webp)
 
 Xem thêm quán ở [lounge Sài Gòn](/lounge-sai-gon/) và [lounge Hà Nội](/lounge-ha-noi/). Chúng tôi không khẳng định quán nào yên tĩnh ở mọi khung giờ, vì âm nhạc thay đổi theo đêm.
 

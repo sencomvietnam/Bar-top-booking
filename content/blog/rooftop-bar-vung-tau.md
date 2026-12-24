@@ -42,6 +42,8 @@ Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và bài [bar Vũng T
 - Giờ mở cửa: 15:30 – 23:00
 - Mức chi tham khảo: từ 400.000đ/người
 
+![Hồ bơi trên tầng thượng nhìn ra biển tại On The Top Bar – ibis Styles, Vũng Tàu](/img/bars/vt/196-on-the-top-bar-ibis-styles/on-the-top-bar-ibis-styles-rooftop-vung-tau-khong-gian-02-topchill.webp)
+
 ## So sánh nhanh
 
 | Rooftop | Tầng | Điểm nhấn | Giờ mở cửa | Mức chi tham khảo |

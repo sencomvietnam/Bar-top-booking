@@ -46,6 +46,8 @@ Giờ đến ảnh hưởng nhiều đến cảm giác cả buổi. Nhiều nơi
 
 Một cách sắp xếp hay dùng: đến sớm hơn giờ chương trình bắt đầu, ngồi uống ly đầu, nói chuyện lâu nhất có thể. Nếu muốn ở lại xem phần sau thì ở lại, còn không thì về trước khi quán đông.
 
+![Social Club Rooftop Bar, Sài Gòn: sân thượng buổi tối, hồ bơi và khu bàn nhìn ra thành phố](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp)
+
 ## Hỏi menu và chuyện ăn tối
 
 Đây là phần dễ bị quên. Nhiều bar chỉ có đồ ăn nhẹ, nhiều lounge có thực đơn ăn tối đầy đủ. Nếu hai người muốn ăn tối ở đó, hãy hỏi trước:

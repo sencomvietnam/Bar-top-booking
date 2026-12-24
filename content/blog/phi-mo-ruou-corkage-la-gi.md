@@ -30,6 +30,8 @@ Vì vậy thứ tự hỏi nên là:
 
 Có [trang giới thiệu quán](https://topgo.vn/cinebar-cocktail-wine/) còn ghi thẳng kiểu "Không khuyến khích mang đồ bên ngoài vào, nếu có đem cần liên hệ trước" (xem 23/12/2026). Đó là chính sách của riêng quán đó, không nên suy ra cho các quán khác. Cách an toàn nhất vẫn là hỏi đúng quán, đúng ngày bạn đi.
 
+![STIR, cocktail bar ở Sài Gòn: quầy gỗ, đèn chùm và kệ rượu cao sát trần](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+
 ## Cách tính phí: theo chai, theo người hay theo bàn
 
 Khi quán đã nhận chai ngoài, hãy hỏi cách tính. Các cách thường gặp, theo thông lệ chung chứ không phải quy định của quán nào:
