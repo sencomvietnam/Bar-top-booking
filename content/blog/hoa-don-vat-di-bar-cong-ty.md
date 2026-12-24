@@ -66,7 +66,7 @@ Một số quán tính mức chi tối thiểu theo bàn. [District K](/bar/dist
 
 Với nhóm nhỏ hơn có [Standing Bar](/bar/standing-bar/), [Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-bar/) và [The Haflington](/bar/the-haflington/) ở Hà Nội. Bạn hỏi trước từng quán có xuất hoá đơn cho công ty không. Giờ mở cửa: gọi 0838 000 222 để xác nhận.
 
-![Mặt tiền có ban công của Standing Bar ở Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+![Quầy bar tường gạch và bảng menu bia ở Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
 *Standing Bar, Hà Nội: quán bia thủ công, nhóm nhỏ.*
 
 ![Sofa da và tranh tường ở Gallery Bespoke Cocktail Bar, Hà Nội](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)

@@ -74,7 +74,7 @@ Xem trang quán: [Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-ba
 
 Standing Bar ở Ba Đình, có ban công nhìn ra hồ Trúc Bạch và gần 20 vòi bia từ các nhà nấu bia độc lập khắp Việt Nam. Quán thường tổ chức tap takeover với các xưởng bia khách mời. Đồ ăn chủ yếu là xiên nướng kiểu yakitori và tapas. Hợp nhóm bạn thích bia thủ công muốn tất niên nhẹ nhàng bên hồ. Xem thêm các quán cùng kiểu ở [pub Hà Nội](/pub-ha-noi/).
 
-![Mặt tiền và ban công cây xanh của Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+![Mặt tiền Standing Bar, Hà Nội: ban công cây xanh, quầy bia sáng đèn phía dưới](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-06-topchill.webp)
 
 Xem trang quán: [Standing Bar](/bar/standing-bar/).
 
