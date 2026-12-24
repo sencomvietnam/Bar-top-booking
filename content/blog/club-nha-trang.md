@@ -1,6 +1,6 @@
 ---
 title: "Club Nha Trang: 4 club ven biển và trung tâm đi đêm"
-description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana, Paradise Club hơn 1.000 m² ven biển, DOM industrial, Yasaka Club kèm giờ mở cửa, mức chi."
+description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana, Paradise Club hơn 1.000 m² ven biển, DOM industrial, Yasaka Club kèm mức chi tham khảo."
 keyword: "club nha trang"
 date: 2026-12-03
 updated: 2026-12-24
@@ -36,7 +36,7 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 - Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi tham khảo: 450.000đ – 850.000đ/người
 
-![HK Club Nha Trang, Nha Trang: toàn cảnh sân khấu và hệ đèn phủ trần trong sảnh](/img/bars/nt/127-hk-club/hk-club-nha-trang-club-nha-trang-khong-gian-08-topchill.webp)
+![HK Club Nha Trang: toàn cảnh sân khấu và hệ đèn phủ trần trong sảnh](/img/bars/nt/127-hk-club/hk-club-nha-trang-club-nha-trang-khong-gian-08-topchill.webp)
 *HK Club Nha Trang: sân khấu và hệ đèn trong sảnh.*
 
 ## DOM – club phong cách industrial
@@ -51,7 +51,7 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 
 [Yasaka Club](/bar/yasaka-club/) ở 18 Trần Phú, Lộc Thọ, cùng dải ven biển. Chưa có giờ mở cửa và giá công bố rõ, **gọi tổng đài để xác nhận** trước khi đi.
 
-![Yasaka Club, Nha Trang: sân khấu tròn, bàn ghế và đèn chiếu trong nhà](/img/bars/nt/386-yasaka-club/yasaka-club-club-nha-trang-khong-gian-09-topchill.webp)
+![Yasaka Club, Nha Trang: sân khấu tròn có người biểu diễn, bàn ghế cao và đèn chiếu trong nhà](/img/bars/nt/386-yasaka-club/yasaka-club-club-nha-trang-khong-gian-09-topchill.webp)
 *Yasaka Club: khu sân khấu và bàn ghế.*
 
 ## So sánh nhanh

@@ -25,7 +25,7 @@ Nội dung dành cho người từ 18 tuổi trở lên. Chọn **Skylight hay A
 | Hợp với | Nhóm muốn nghe DJ, có hoạt động | Cặp đôi hoặc nhóm muốn ngồi ngắm cảnh |
 | Lịch 31/12 và tối 1/1 | Gọi xác nhận từng ngày | Gọi xác nhận từng ngày |
 
-Khác biệt về giờ thường lệ không đủ để quyết định cả tối. Hãy hỏi giờ nhận khách cuối và khung chương trình bạn quan tâm, vì việc quán còn mở chưa bảo đảm mọi dịch vụ vẫn phục vụ.
+Giờ thường lệ không đủ để quyết định cả tối. Hãy hỏi giờ nhận khách cuối và khung chương trình bạn quan tâm, vì việc quán còn mở chưa bảo đảm mọi dịch vụ vẫn phục vụ.
 
 ## Skylight: ưu tiên khi muốn rooftop có DJ
 
@@ -36,7 +36,7 @@ Nếu muốn vừa ngắm cảnh vừa nghe nhạc, hỏi vị trí bàn, khu v�
 ![Toàn cảnh sân thượng và tháp Skylight Nha Trang lúc chạng vạng](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-02-topchill.webp)
 *Toàn cảnh sân thượng và tháp Skylight Nha Trang lúc chạng vạng.*
 
-![Skylight Nha Trang, Nha Trang: toàn cảnh quầy ngoài trời và tháp sáng đèn ban đêm](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
+![Skylight Nha Trang: quầy ngoài trời đông khách, tháp sáng đèn và tia laser ban đêm](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 *Skylight Nha Trang: khu quầy ngoài trời về đêm.*
 
 Bạn nên hỏi rõ quán có giữ đúng vị trí bàn bạn chọn hay chỉ ghi chú yêu cầu, nhất là khi cần chỗ nhìn sân khấu hoặc ngồi xa loa.
