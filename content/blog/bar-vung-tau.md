@@ -86,7 +86,7 @@ Danh sách đầy đủ có ở trang [bar Vũng Tàu](/bar-vung-tau/).
 
 ### Fang Pub
 
-[Fang Pub](/bar/fang-pub/) ở phường 1, có ban nhạc biểu diễn và hay được chọn để tổ chức sinh nhật. Hợp nhóm bạn muốn nghe nhạc sống, uống bia và giao lưu.
+[Fang Pub](/bar/fang-pub/) ở phường 1, có ban nhạc biểu diễn và hay được chọn để tổ chức sinh nhật. Hợp nhóm bạn muốn nghe nhạc sống, uống bia và giao lưu. Trước khi đi, gọi 0838 000 222 xác nhận lịch.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -130,11 +130,11 @@ OASKY Restaurant & Lounge (tầng 36) và Breeze Rooftop Bar (tầng 20, có h�
 
 ### Đi bar ở Vũng Tàu hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên cho 2–3 ly, tuỳ quán và đồ uống.
+Mức chi tham khảo khoảng 100.000đ–600.000đ mỗi người trở lên cho 2–3 ly, tuỳ quán và đồ uống.
 
 ### Bar nhạc sống ở Vũng Tàu ở đâu?
 
-Fang Pub ở khu trung tâm được mô tả có ban nhạc biểu diễn. Hãy hỏi lịch của đúng tối bạn đi, không mặc định ngày nào cũng có nhạc sống.
+Fang Pub ở phường 1 có ban nhạc biểu diễn theo mô tả của quán. Hãy hỏi lịch đúng tối bạn đi, không mặc định ngày nào cũng có nhạc sống.
 
 ### Đặt bàn bar Vũng Tàu qua TopChill có cần cọc không?
 
