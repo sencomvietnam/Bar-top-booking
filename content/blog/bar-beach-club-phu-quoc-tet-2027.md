@@ -20,7 +20,7 @@ Còn chưa đầy hai tháng nữa là tới Tết Nguyên đán. Nếu bạn đ
 
 ## Lịch Tết 2027 và việc cần biết trước
 
-Theo lịch, mùng 1 Tết Đinh Mùi là thứ Bảy 06/02/2027, mùng 2 là Chủ nhật 07/02, mùng 3 là thứ Hai 08/02. Tối giao thừa là thứ Sáu 05/02.
+Theo lịch, mùng Một Tết Đinh Mùi là thứ Bảy 06/02/2027, mùng 2 là Chủ nhật 07/02, mùng 3 là thứ Hai 08/02. Tối giao thừa là thứ Sáu 05/02.
 
 | Ngày | Dương lịch |
 |---|---|
@@ -69,7 +69,7 @@ Dương Đông còn nhiều quán đường phố khác, xem bài [bar Dương �
 
 ### An Thới: Times Corner
 
-[Times Corner Sky Bar](/bar/times-corner-sky-bar/) ở khu Sunset Town, An Thới, có mức chi tham khảo khoảng 500.000–800.000đ mỗi người. Nếu bạn ở phía nam đảo, đây là điểm gần nhất.
+[Times Corner Sky Bar](/bar/times-corner-sky-bar/) ở khu Sunset Town, An Thới, có mức chi tham khảo khoảng 500.000–800.000đ mỗi người. Nếu bạn ở phía nam đảo, đây là quán trong bài nằm cùng khu.
 
 ![Quầy bar và sảnh ở Times Corner Sky Bar, Phú Quốc](/img/bars/pq/147-times-corner-sky-bar/times-corner-sky-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp)
 *Times Corner Sky Bar, An Thới: quầy bar và sảnh.*
@@ -77,7 +77,7 @@ Dương Đông còn nhiều quán đường phố khác, xem bài [bar Dương �
 ## Beach club hay bar: chọn theo ngày
 
 - **Giao thừa và đêm đó:** TopChill chưa có thông tin từng quán. Hãy hỏi tổng đài về giờ, vé, mức chi và việc có đổi thực đơn hay không.
-- **Mùng 1, mùng 2 (thứ Bảy, Chủ nhật):** beach club có tiệc hồ bơi và DJ thường rơi vào cuối tuần. Hợp nhóm bạn thích âm nhạc.
+- **Mùng 1, mùng 2 (thứ Bảy, Chủ nhật):** ngày thường Sailing Club có tiệc hồ bơi thứ Sáu và thứ Bảy, không có Chủ nhật. Chưa rõ dịp Tết quán có giữ lịch này không, hãy hỏi trước.
 - **Mùng 3 (thứ Hai):** hợp nhóm muốn ngồi yên ngắm hoàng hôn ở rooftop.
 - **Đi với người lớn tuổi hoặc trẻ nhỏ:** ưu tiên quán có chỗ ngồi thoáng ban ngày như skybar hoặc pub có khu trẻ em.
 
@@ -96,8 +96,8 @@ TopChill chưa có lịch mở cửa Tết do quán công bố, nên chưa thể
 ### Ở Bãi Trường thì nên chọn beach club hay bar?
 Ở Bãi Trường, beach club và rooftop như Sailing Club, Sunset Sanato hay INK 360 gần nhất. Nếu muốn nhạc sống và đồ uống kiểu pub, bạn di chuyển sang Dương Đông.
 
-### Mùng 1 Tết 2027 là ngày nào?
-Mùng 1 Tết Đinh Mùi rơi vào thứ Bảy 06/02/2027. Mùng 2 là Chủ nhật 07/02 và mùng 3 là thứ Hai 08/02.
+### Mùng Một Tết 2027 là ngày nào?
+Mùng Một Tết Đinh Mùi rơi vào thứ Bảy 06/02/2027. Mùng 2 là Chủ nhật 07/02 và mùng 3 là thứ Hai 08/02.
 
 ### Đi Phú Quốc dịp Tết có cần đặt bàn trước không?
 Nên. TopChill không có số liệu về mức đông khách, nhưng đặt trước cho nhóm đông luôn an toàn hơn. Tổng đài giữ bàn, không cần cọc.

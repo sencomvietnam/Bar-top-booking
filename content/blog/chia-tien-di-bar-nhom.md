@@ -61,7 +61,7 @@ Cộng lại: 300 + 300 + 180 + 180 + 240 + 100 = 1.300 nghìn đồ uống, c�
 | F | 100.000đ | 60.000đ | 160.000đ |
 | Tổng | 1.300.000đ | 360.000đ | 1.660.000đ |
 
-Ba cột đều cộng khớp với hoá đơn. Cách này công bằng nhất, đổi lại cần một người ghi chép.
+Tổng ba cột đều cộng đúng, và cột cuối khớp hoá đơn 1.660.000đ. Cách này công bằng nhất, đổi lại cần một người ghi chép.
 
 ### Cách 3: góp quỹ trước
 
@@ -72,7 +72,7 @@ Mỗi người đưa người giữ quỹ 300.000đ, tổng 1.800.000đ. Hoá đ
 - **Người đến muộn:** tính theo ly họ gọi, cộng phần đồ ăn chung nếu họ có ăn. Họ không phải trả cho những ly đã uống trước khi họ đến.
 - **Người không uống:** đừng chia đều đồ uống cho họ. Cho họ tính riêng đồ họ gọi, còn đồ ăn chia chung nếu cùng ăn.
 - **Người về sớm:** thanh toán phần của mình ngay lúc về, đừng để dồn lại cuối buổi.
-- **Chai chung:** nếu cả bàn cùng uống một chai thì chia chai theo số người uống. Phép tính chi tiết nằm trong bài [gọi chai hay gọi ly](/blog/goi-chai-hay-goi-ly/).
+- **Chai chung:** nếu cả bàn cùng uống một chai thì chia chai theo số người uống. Muốn biết khi nào gọi chai lợi hơn gọi ly, đọc bài [gọi chai hay gọi ly](/blog/goi-chai-hay-goi-ly/).
 
 ## Quán nào dễ chia tiền theo nhóm
 
@@ -85,7 +85,7 @@ Quán gọi theo ly dễ chia hơn quán gọi theo chai. Vài gợi ý để b�
 
 [Heart of Darkness Craft Brewery](/bar/heart-of-darkness-craft-brewery/) ở Sài Gòn là taproom bia tự nấu với hơn 30 loại bia. Mức chi tham khảo khoảng 300.000–600.000đ mỗi người, hợp nhóm muốn mỗi người thử một loại riêng.
 
-Nhóm ngồi bàn có mức chi tối thiểu thì cần tính theo cả bàn. [District K](/bar/district-k/) ở Sài Gòn là ví dụ: theo thông tin quán công bố trên districtk.com.vn (TopChill kiểm ngày 03/12/2026), mức chi tối thiểu là 300.000đ ở khu bar, 1,5 triệu ở Sofa Standard, 4,5 triệu ở Sofa Premium và 10 triệu ở VIP Private, chưa gồm VAT 10% và phí dịch vụ 5%. Với bàn như vậy, nên góp quỹ trước cho dễ theo dõi.
+Nhóm ngồi bàn có mức chi tối thiểu thì cần tính theo cả bàn. [District K](/bar/district-k/) ở Sài Gòn là ví dụ: theo trang của quán (TopChill xem ngày 24/12/2026), mức chi tối thiểu tính theo bàn và khác nhau theo khu, theo đêm. Hãy hỏi mức của đúng bàn bạn chọn trước khi rủ nhóm. Với bàn như vậy, nên góp quỹ trước cho dễ theo dõi.
 
 ![Sảnh đông khách với đèn laser ở District K, Sài Gòn](/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-07-topchill.webp)
 *District K, Sài Gòn: club có khu sofa tính mức chi tối thiểu theo bàn.*

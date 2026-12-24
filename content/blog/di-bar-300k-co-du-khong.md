@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 
 Bạn rủ nhau đi bar, ví chỉ còn khoảng 300 nghìn và đang tự hỏi **đi bar 300k có đủ không**. Câu trả lời ngắn: đủ cho một buổi tối ngày thường nếu chọn quán đúng tầm và biết gọi vừa phải. Không đủ nếu bạn nhắm tới ghế sofa, chai hoặc quán có mức chi tối thiểu cao.
 
-> **Trả lời nhanh:** 300.000đ mỗi người đủ cho khoảng 2–3 ly cùng một món ăn nhẹ ở các quán pub, taproom và cocktail bar nhỏ, vào ngày thường. Hãy hỏi trước giá đã gồm thuế, phí dịch vụ hay chưa, vì khoản này có thể đẩy tổng tiền lên cao hơn mức bạn đặt.
+> **Trả lời nhanh:** Với giá tự đặt trong bài (cocktail 110.000–130.000đ, bia 70.000đ), 300.000đ mỗi người gọi được khoảng 2–3 ly cùng một món ăn nhẹ. Giá thật tuỳ quán. Hãy hỏi trước giá đã gồm thuế, phí dịch vụ hay chưa, vì khoản này có thể đẩy tổng tiền lên cao hơn mức bạn đặt.
 
 *Nội dung dành cho khách từ 18 tuổi. Các phép tính dưới đây là ví dụ tự đặt ra, không phải giá của quán nào.*
 
@@ -44,10 +44,10 @@ Cả ba dòng đều cộng đúng 300.000đ. Nếu quán tính thêm VAT hoặc
 
 ## Hà Nội: cocktail bar nhỏ trong phố cổ
 
-[The Haflington](/bar/the-haflington/) nằm ở khu phố cổ, nổi bật với quầy bar và bộ xương khủng long trong không gian. Giờ mở cửa: gọi 0838 000 222 để xác nhận.
+[The Haflington](/bar/the-haflington/) nằm ở khu phố cổ, nổi bật với quầy bar và bộ xương khủng long trong không gian. Giờ thông thường 15:00–00:00.
 
-![Quầy bar có bộ xương khủng long ở The Haflington, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
-*The Haflington, Hà Nội: quầy bar trong phố cổ.*
+![Bộ xương khủng long treo trên trần gỗ ở The Haflington, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
+*Bộ xương khủng long trên trần gỗ của The Haflington.*
 
 [Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-bar/) cũng ở phố cổ, nội thất sofa da và tranh tường. Quán hợp cặp đôi hoặc nhóm nhỏ ngồi nói chuyện. Giờ mở cửa: gọi 0838 000 222 để xác nhận.
 
@@ -67,7 +67,7 @@ Xem thêm các quán ở thành phố này trên trang [bar Sài Gòn](/bar-sai-
 
 ## Phú Quốc: pub ở Dương Đông
 
-[The Cheeky Traveller English Pub & Bar](/bar/the-cheeky-traveller-english-pub-va-bar/) là pub kiểu Anh ở Dương Đông, có mức chi tham khảo bắt đầu từ 300.000đ mỗi người. Với dân đi du lịch, đây là kiểu quán dễ vào, không cần ăn mặc cầu kỳ. Trang [bar Phú Quốc](/bar-phu-quoc/) có thêm nhiều quán khác để so.
+[The Cheeky Traveller English Pub & Bar](/bar/the-cheeky-traveller-english-pub-va-bar/) là pub kiểu Anh ở Dương Đông, có mức chi tham khảo bắt đầu từ 300.000đ mỗi người. Với dân đi du lịch, đây là kiểu quán dễ vào, không cần ăn mặc cầu kỳ. Quán không mở tất cả các ngày trong tuần, gọi 0838 000 222 trước khi đi. Trang [bar Phú Quốc](/bar-phu-quoc/) có thêm nhiều quán khác để so.
 
 ![Mặt tiền có biển tên của The Cheeky Traveller ở Phú Quốc](/img/bars/pq/150-the-cheeky-traveller-english-pub-bar/the-cheeky-traveller-english-pub-bar-pub-phu-quoc-khong-gian-02-topchill.webp)
 *The Cheeky Traveller English Pub & Bar, Phú Quốc: pub ở Dương Đông.*
