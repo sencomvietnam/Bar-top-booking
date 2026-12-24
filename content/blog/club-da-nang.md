@@ -85,7 +85,7 @@ Hợp khách du lịch muốn kéo dài cuộc vui sau nửa đêm. Xem thêm [b
 | ADM Club | Hải Châu | Cyber city, mini-game | 19:30 – 03:00 | 500k–1.100k/người |
 | New Golden Pine | Sơn Trà | Ladies' night, bi-a | 20:00 – 04:00 | 450k–750k/người |
 | Koto Club | Sơn Trà | Tiện cho khách ở Sơn Trà | Liên hệ | 500k–1.100k/người |
-| Airdrop Club | Hải Châu | Club trung tâm | Liên hệ | 500k–1.100k/người |
+| Airdrop Club | Hải Châu | Club trung tâm | Đến 4h sáng theo Google Maps, gọi xác nhận | 500k–1.100k/người |
 | For You Club | Hải Châu | Club trung tâm | Liên hệ | 500k–1.100k/người |
 | Black Hole Bar | Ngũ Hành Sơn | Gần khu Ngũ Hành Sơn | Liên hệ | 500k–1.100k/người |
 
