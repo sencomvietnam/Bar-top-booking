@@ -1,17 +1,17 @@
 ---
-title: "Ngắm hoàng hôn Phú Quốc: 9 bar, beach club đẹp nhất"
-description: "Ngắm hoàng hôn Phú Quốc ở đâu đẹp? 9 sky bar, beach club Bãi Trường, Dương Đông, Sunset Town: INK 360, Chuồn Chuồn, Sunset Sanato, OCSEN kèm địa chỉ, mức chi."
+title: "Ngắm hoàng hôn Phú Quốc: 8 bar, beach club đẹp nhất"
+description: "Ngắm hoàng hôn Phú Quốc ở đâu đẹp? 8 sky bar, beach club Bãi Trường, Dương Đông, Sunset Town: INK 360, Chuồn Chuồn, Sunset Sanato, OCSEN kèm địa chỉ, mức chi."
 keyword: "ngắm hoàng hôn phú quốc"
 date: 2026-11-29
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Sunset Sanato Beach Club, Phú Quốc"
 tags: [Phú Quốc, Hoàng hôn, Beach club]
 city: pq
-bars: [ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, sunset-sanato-beach-club, ocsen-beach-bar-va-club, sailing-club-phu-quoc, shri-beach-club-va-bar, sunset-beach-bar-va-restaurant, sim-bar-vinpearl-resort-va-spa-phu-quoc]
+bars: [ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, sunset-sanato-beach-club, ocsen-beach-bar-va-club, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, sim-bar-vinpearl-resort-va-spa-phu-quoc]
 author: "Ban biên tập TopChill"
 ---
-**Ngắm hoàng hôn Phú Quốc** là trải nghiệm đáng giá nhất trên đảo: bờ Tây quay thẳng ra biển, mặt trời lặn xuống nước mỗi chiều. Bạn có thể ngồi sky bar trên tầng 19 nhìn toàn cảnh Bãi Trường, lên đồi Sao Mai nhìn xuống Dương Đông, hay ngả lưng trên ghế lười sát mép sóng ở beach club. Bài này gom 9 quán có thật, chia theo khu vực, kèm địa chỉ và mức chi tham khảo.
+**Ngắm hoàng hôn Phú Quốc** là trải nghiệm đáng giá nhất trên đảo: bờ Tây quay thẳng ra biển, mặt trời lặn xuống nước mỗi chiều. Bạn có thể ngồi sky bar trên tầng 19 nhìn toàn cảnh Bãi Trường, lên đồi Sao Mai nhìn xuống Dương Đông, hay ngả lưng trên ghế lười sát mép sóng ở beach club. Bài này gom 8 quán có thật, chia theo khu vực, kèm địa chỉ và mức chi tham khảo.
 
 Xem thêm danh sách [bar Phú Quốc](/bar-phu-quoc/) và [beach club Phú Quốc](/beach-club-phu-quoc/).
 
@@ -30,7 +30,7 @@ Xem thêm danh sách [bar Phú Quốc](/bar-phu-quoc/) và [beach club Phú Qu�
 
 [Chuồn Chuồn](/bar/chuon-chuon-bistro-va-skybar/) trên **đồi Sao Mai**, 69 Trần Hưng Đạo, nhìn xuống thị trấn Dương Đông và bờ biển. Ban ngày là bistro món Việt và Âu, chiều tối thành điểm uống nước ngắm hoàng hôn.
 
-- Giờ mở cửa: 07:30 – 22:30
+- Giờ mở cửa: 07:30 – 23:00
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Times Corner Sky Bar (Sunset Town)
@@ -56,13 +56,13 @@ Xem thêm danh sách [bar Phú Quốc](/bar-phu-quoc/) và [beach club Phú Qu�
 - Giờ mở cửa: 16:00 – 00:00
 - Mức chi tham khảo: từ 350.000đ/người
 
-### Sailing Club Phu Quoc và Shri Beach Club
+### Sailing Club Phu Quoc
 
-[Sailing Club](/bar/sailing-club-phu-quoc/) ở Phu Quoc Marina có **hồ bơi vô cực với quầy bar dưới nước**, tối có múa lửa và DJ. [Shri Beach Club](/bar/shri-beach-club-va-bar/) ở khu Dương Tơ, mở 10:00 – 22:00, có nhạc sống, hợp ngồi cả ngày đến chiều tà.
+[Sailing Club](/bar/sailing-club-phu-quoc/) ở Phu Quoc Marina có **hồ bơi vô cực với quầy bar dưới nước**, tối có múa lửa và DJ.
 
 ![Không gian Sailing Club Phu Quoc, beach club ở Bãi Trường, Phú Quốc](/img/bars/pq/143-sailing-club-phu-quoc/sailing-club-phu-quoc-beach-club-phu-quoc-khong-gian-01-topchill.webp)
 
-- Mức chi tham khảo: từ 400.000–450.000đ/người
+- Mức chi tham khảo: từ 400.000đ/người
 
 ## Dương Đông và Bãi Dài
 
