@@ -37,7 +37,7 @@
   document.head.appendChild(css);
 
   var bar = document.createElement('div'); bar.className = 'tci'; bar.hidden = true; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Cài app TopChill');
-  bar.innerHTML = '<img src="/icon-192.png" alt=""><span class="t"><b>Dùng TopChill như app</b><small></small></span>' +
+  bar.innerHTML = '<img src="/icon-192.png" alt="" loading="lazy"><span class="t"><b>Dùng TopChill như app</b><small></small></span>' +
     '<button type="button" class="fs" hidden aria-label="Toàn màn hình" title="Toàn màn hình">⛶</button><button type="button" class="go">Cài app</button><button type="button" class="x" aria-label="Ẩn gợi ý">✕</button>';
   var sheet = document.createElement('div'); sheet.className = 'tcs'; sheet.hidden = true;
   sheet.innerHTML = '<div role="dialog" aria-label="Cài TopChill trên iPhone"><h3>Cài TopChill lên màn hình chính</h3><ol>' +
