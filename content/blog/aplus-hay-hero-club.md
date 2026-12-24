@@ -2,8 +2,8 @@
 title: "APLUS hay Hero Club: nhóm bạn hợp club nào?"
 description: "APLUS sân khấu lớn, khoảng 800 khách, hay có DJ quốc tế; Hero Club gọn hơn, EDM mỗi đêm, có bàn cho 2–12 người. So nhạc, bàn và trang phục."
 keyword: "APLUS hay Hero Club"
-date: 2026-12-27
-updated: 2026-12-23
+date: 2026-12-24
+updated: 2026-12-24
 cover: /img/bars/hn/19-aplus/aplus-hanoi-club-ha-noi-khong-gian-07-topchill.webp
 coverAlt: "Sân khấu sáng đèn và khách trong một đêm diễn ở APLUS HANOI, Hà Nội"
 tags: [Hà Nội, Club, So sánh]

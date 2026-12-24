@@ -2,7 +2,7 @@
 title: "Tất niên 2027 nên chọn ngày nào? Lịch tháng 1 đến Tết"
 description: "Tất niên 2027 nên chọn ngày nào để nhóm dễ đủ mặt? Xem lịch từng tuần đến 04/02, cách chọn hai ngày dự phòng và ba rooftop để hỏi bàn."
 keyword: "tất niên 2027 nên chọn ngày nào"
-date: 2026-12-31
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Sân thượng và cụm sofa tròn tại Cloud Sky Bar, Hà Nội lúc chiều tối"

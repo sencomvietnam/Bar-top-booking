@@ -2,7 +2,7 @@
 title: "Quán bar mở cửa buổi chiều: 11 quán mở trước 17 giờ"
 description: "Quán bar mở cửa buổi chiều ở Sài Gòn, Hà Nội, Đà Nẵng, Nha Trang, Phú Quốc, Hạ Long: bảng giờ mở đã kiểm chứng cho ai muốn ngồi từ 15–17 giờ."
 keyword: "quán bar mở cửa buổi chiều"
-date: 2026-12-28
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "TopChill: Social Club Rooftop Bar, rooftop mở từ 15:00 ở Sài Gòn"

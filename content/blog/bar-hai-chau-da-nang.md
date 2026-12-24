@@ -1,31 +1,30 @@
 ---
 title: "Tối nay ở Hải Châu đi bar nào? Chọn theo giờ mở"
-description: "Đang ở Hải Châu, Đà Nẵng: 17:00 uống bia ở Bamboo 2, 18:30 nghe jazz ở The 1920's, 19:00 có Linger, On The Radio. Chọn quán theo giờ và kiểu tối."
+description: "Đang ở Hải Châu, Đà Nẵng: 17:00 uống bia ở Bamboo 2, tối nghe jazz ở The 1920's, từ 19:00 có On The Radio và Tê. Chọn quán theo giờ và kiểu tối."
 keyword: "tối đi bar nào ở Hải Châu"
-date: 2026-12-27
-updated: 2026-12-23
-cover: /img/bars/dn/67-linger-cocktail-on-da-trolley/linger-cocktail-on-da-trolley-cocktail-bar-da-nang-khong-gian-01-topchill.webp
-coverAlt: "Khách ngồi trò chuyện quanh quầy bar Linger ở Hải Châu, Đà Nẵng"
+date: 2026-12-24
+updated: 2026-12-24
+cover: /img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp
+coverAlt: "Quầy bar dài và tủ rượu sáng đèn ở Tê Cocktail Bar, Hải Châu, Đà Nẵng"
 tags: [Đà Nẵng, Hải Châu, Nhạc sống]
 city: dn
-bars: [bamboo-2-bar, brilliant-top-bar, united-bar-danang, the-1920-s-lounge, on-the-radio-bar, linger-cocktail-on-da-trolley, te-cocktail-bar]
+bars: [bamboo-2-bar, brilliant-top-bar, united-bar-danang, the-1920-s-lounge, on-the-radio-bar, te-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Rảnh từ 17:00 thì ghé Bamboo 2 uống bia, hoặc lên Brilliant Top Bar ăn tối. Thích jazz thì tới The 1920's Lounge, mở 18:30. Thích ban nhạc rock, ballad thì đợi 19:00 vào On The Radio. Muốn nói chuyện bên ly cocktail thì chọn Linger hoặc Tê, cũng mở 19:00. Muốn ngồi khuya thì On The Radio mở tới 02:00.
+> **Trả lời nhanh:** Rảnh từ 17:00 thì ghé Bamboo 2 uống bia, hoặc lên Brilliant Top Bar ăn tối. Thích jazz thì tới The 1920's Lounge, mở khoảng 18:30–19:00. Thích ban nhạc rock, ballad thì đợi 19:00 vào On The Radio. Muốn nói chuyện bên ly cocktail thì chọn United Bar từ 18:30 hoặc Tê từ 19:00. Muốn ngồi khuya thì On The Radio mở tới 02:00.
 
 Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nhưng mở lệch giờ nhau. Xem giờ trước rồi mới chọn kiểu quán, bạn sẽ không đứng trước cửa quán chưa mở.
 
-## Giờ mở của bảy quán
+## Giờ mở của sáu quán
 
 | Quán | Giờ ngày thường | Hợp với |
 |---|---|---|
 | Brilliant Top Bar | 16:00–23:00 | Ăn tối ngắm cầu Rồng |
 | Bamboo 2 Bar | 17:00–01:00 (có hôm mở sớm hơn) | Bia, xem thể thao |
 | United Bar | 18:30–01:00 | Cocktail, quán ẩn mình |
-| The 1920's Lounge | 18:30–01:30 | Jazz, acoustic, ballad |
+| The 1920's Lounge | 18:30 hoặc 19:00–01:30 | Jazz, acoustic, ballad |
 | On The Radio Bar | 19:00–02:00 | Ban nhạc rock, ballad |
 | Tê Cocktail Bar | 19:00–01:30 | Cocktail, vang, nhóm nhỏ |
-| Linger | 19:00–01:00 | Cocktail, hẹn hò |
 
 Đây là giờ ngày thường. TopChill chưa có giờ đêm 31/12 của các quán, gọi 0838 000 222 để hỏi giúp.
 
@@ -56,12 +55,10 @@ On The Radio sôi hơn. Quán lấy chủ đề radio cổ, ban nhạc chơi roc
 
 [United Bar](/bar/united-bar-danang/) mở sớm nhất trong nhóm cocktail, khoảng 18:30. Mặt tiền nhỏ như một xe bánh mì, bên trong là tường gạch, gác gỗ, tông màu tối ấm cúng. Quán nhỏ, nên đi hai đến bốn người là vừa.
 
-[Linger](/bar/linger-cocktail-on-da-trolley/) mở từ 19:00, nằm khuất trong khu trung tâm, trang trí như một góc phố có vườn cây. Không khí nhẹ, ăn mặc thoải mái. Đi hai người thì ngồi quầy cho vui, xem bartender pha luôn.
+[Tê](/bar/te-cocktail-bar/) ở tầng 3, kín đáo, mạnh về cocktail và rượu vang. Lần đầu tới dễ đi quá, nhớ hỏi rõ lối lên khi đặt bàn. Đi hai người thì ngồi quầy, vừa nói chuyện vừa xem bartender pha. Quán hợp cặp đôi hoặc nhóm nhỏ hơn là đi đoàn đông.
 
-[Tê](/bar/te-cocktail-bar/) ở tầng 3, kín đáo, mạnh về cocktail và rượu vang. Lần đầu tới dễ đi quá, nhớ hỏi rõ lối lên khi đặt bàn. Quán hợp cặp đôi hoặc nhóm nhỏ hơn là đi đoàn đông.
-
-![Khách ngồi trò chuyện quanh quầy bar Linger ở Hải Châu, Đà Nẵng](/img/bars/dn/67-linger-cocktail-on-da-trolley/linger-cocktail-on-da-trolley-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
-*Quầy bar ở Linger.*
+![Khách ngồi dọc quầy bar trước tủ rượu ở Tê Cocktail Bar, Đà Nẵng](/img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-04-topchill.webp)
+*Khách ngồi dọc quầy bar ở Tê.*
 
 ## Hai lịch đi gọn trong một tối
 
@@ -82,10 +79,10 @@ Xem hết quán trong khu ở [bar Hải Châu](/bar-hai-chau/), cả thành ph�
 Có. Bamboo 2 đón khách từ 17:00, Brilliant Top Bar từ 16:00 ngày thường.
 
 ### Quán nào mở muộn nhất?
-On The Radio, tới 02:00 ngày thường. Bamboo 2 và Linger đóng khoảng 01:00–02:00, định ngồi khuya thì gọi hỏi trước.
+On The Radio, tới 02:00 ngày thường. Bamboo 2 đóng khoảng 01:00–02:00, định ngồi khuya thì gọi hỏi trước.
 
 ### Muốn nghe jazz thì tới đâu?
-The 1920's Lounge, mở từ 18:30. Hỏi trước giờ ban nhạc lên sân khấu.
+The 1920's Lounge, mở khoảng 18:30–19:00. Hỏi trước giờ ban nhạc lên sân khấu.
 
 ### Tới sát giờ đóng cửa còn được nhận không?
 Không chắc. Nhiều quán ngừng nhận khách trước giờ đóng, nên tới sớm hơn ít nhất một tiếng.
