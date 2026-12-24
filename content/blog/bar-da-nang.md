@@ -3,7 +3,7 @@ title: "Bar Đà Nẵng: 14 rooftop sông Hàn, beach bar Mỹ Khê, cocktail"
 description: "Bar Đà Nẵng nào đáng đi? 14 rooftop nhìn sông Hàn, beach bar biển Mỹ Khê, cocktail bar và quán nhạc sống Hải Châu kèm địa chỉ, mức chi, đặt bàn không cọc."
 keyword: "bar đà nẵng"
 date: 2026-11-13
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Bar Đà Nẵng trên cao nhìn ra sông Hàn về đêm"
 tags: [Đà Nẵng, Rooftop, Beach club]
@@ -98,7 +98,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Nẵng](/bar-da-nang/), [bar H�
 
 ### Tê Cocktail Bar và Vấn Cocktail Bar
 
-[Tê Cocktail Bar](/bar/te-cocktail-bar/) trên tầng 3, 39–41 Nguyễn Thái Học, kín đáo, chuyên cocktail và rượu vang. [Vấn Cocktail Bar](/bar/van-cocktail-bar/) trên tầng 3, 180–182 Nguyễn Chí Thanh, pha chế dựa trên tequila, whisky, rum, vodka với nguyên liệu tự nhiên mang hương vị Việt.
+[Tê Cocktail Bar](/bar/te-cocktail-bar/) trên tầng 3, 39–41 Nguyễn Thái Học, kín đáo, chuyên cocktail và rượu vang. [Vấn Cocktail Bar](/bar/van-cocktail-bar/) nay ở khu Sơn Trà, pha chế dựa trên tequila, whisky, rum, vodka với nguyên liệu tự nhiên mang hương vị Việt.
 
 - Mức chi tham khảo: từ 300.000đ–400.000đ/người
 

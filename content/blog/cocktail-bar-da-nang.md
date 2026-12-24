@@ -1,9 +1,9 @@
 ---
 title: "Cocktail bar Đà Nẵng: 5 quán speakeasy, hidden bar"
-description: "Cocktail bar Đà Nẵng nào đáng thử? United Bar sau xe bánh mì, Linger hidden bar, Tê, Vấn cocktail vị Việt ở Hải Châu, The Craftsman gần biển Mỹ Khê."
+description: "Cocktail bar Đà Nẵng nào đáng thử? United Bar sau xe bánh mì, Linger hidden bar, Tê, Vấn cocktail vị Việt ở Sơn Trà, The Craftsman gần biển Mỹ Khê."
 keyword: "cocktail bar đà nẵng"
 date: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-24
 cover: /img/bars/dn/68-united-bar-danang/united-bar-danang-cocktail-bar-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Không gian United Bar Danang kiểu speakeasy, cocktail bar Đà Nẵng ở Hải Châu"
 tags: [Đà Nẵng, Cocktail bar, Speakeasy]
@@ -11,7 +11,7 @@ city: dn
 bars: [united-bar-danang, linger-cocktail-on-da-trolley, te-cocktail-bar, van-cocktail-bar, the-craftsman-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-**Cocktail bar Đà Nẵng** phần lớn là quán nhỏ, kín đáo, nằm trên tầng cao hoặc ẩn sau một mặt tiền không ngờ tới ở **quận Hải Châu**, cùng một quán speakeasy gần **biển Mỹ Khê**. Đây là kiểu quán hợp hẹn hò, nhóm nhỏ hoặc đi một mình. Bài này chọn 5 quán có thông tin rõ trong dữ liệu TopChill, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
+**Cocktail bar Đà Nẵng** phần lớn là quán nhỏ, kín đáo, nằm trên tầng cao hoặc ẩn sau một mặt tiền không ngờ tới ở **quận Hải Châu**, cùng một quán bên **Sơn Trà** và một quán speakeasy gần **biển Mỹ Khê**. Đây là kiểu quán hợp hẹn hò, nhóm nhỏ hoặc đi một mình. Bài này chọn 5 quán có thông tin rõ trong dữ liệu TopChill, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
 
 Xem đủ danh sách tại [cocktail bar Đà Nẵng](/cocktail-bar-da-nang/), [bar Hải Châu](/bar-hai-chau/) hoặc [bar Đà Nẵng](/bar-da-nang/).
 
@@ -48,13 +48,13 @@ Muốn đi thêm các quán kiểu này ở thành phố khác, xem [speakeasy V
 
 ## Vấn Cocktail Bar – cocktail nguyên liệu vị Việt
 
-[Vấn Cocktail Bar](/bar/van-cocktail-bar/) trên **tầng 3, 180–182 Nguyễn Chí Thanh**, Hải Châu, không gian ấm cúng, thanh lịch, cùng con đường với United Bar.
+[Vấn Cocktail Bar](/bar/van-cocktail-bar/) nay ở khu **Sơn Trà**, bên kia sông Hàn so với trung tâm Hải Châu, không gian ấm cúng, thanh lịch.
 
 - Cocktail nền tequila, whisky, rum, vodka, dùng **nguyên liệu tự nhiên mang hương vị Việt**
-- Giờ mở cửa: 18:00 – 02:00, muộn nhất trong danh sách
+- Giờ mở cửa: 19:00 – 02:00, muộn nhất trong danh sách
 - Mức chi tham khảo: 300.000đ – 900.000đ/người
 
-Có thể ghé United Bar trước rồi đi bộ sang Vấn.
+Quán đã chuyển khỏi địa chỉ cũ ở Hải Châu, nên xem lại vị trí trên trang quán trước khi đi. Từ United Bar sang đây phải qua sông, nên đi xe.
 
 ## The Craftsman Cocktail Bar – speakeasy gần biển Mỹ Khê
 
@@ -76,7 +76,7 @@ Có thể ghé United Bar trước rồi đi bộ sang Vấn.
 | United Bar | 02 Nguyễn Chí Thanh | Speakeasy sau xe bánh mì | 18:00 – 01:00 | 300k–900k/người |
 | Linger | 19 Phan Kế Bính | Hidden bar, đồ thoải mái | 19:00 – 01:00 | 300k–900k/người |
 | Tê | Tầng 3, 39–41 Nguyễn Thái Học | Cocktail và vang | 19:00 – 01:30 | 400k–800k/người |
-| Vấn | Tầng 3, 180–182 Nguyễn Chí Thanh | Nguyên liệu vị Việt | 18:00 – 02:00 | 300k–900k/người |
+| Vấn | Khu Sơn Trà | Nguyên liệu vị Việt | 19:00 – 02:00 | 300k–900k/người |
 | The Craftsman | Khu An Thượng, Ngũ Hành Sơn | Một gian phòng, gần biển | 19:30 – 01:30 (nghỉ T3) | 400k–1.100k/người |
 
 Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đổi.

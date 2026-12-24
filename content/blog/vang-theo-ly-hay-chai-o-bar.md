@@ -5,9 +5,9 @@ keyword: "vang theo ly hay chai"
 date: 2026-12-23
 updated: 2026-12-23
 cover: /img/bars/hn/370-two-schmucks/two-schmucks-hanoi-lounge-ha-noi-khong-gian-10-topchill.webp
-coverAlt: "Ly cocktail và cuốn menu trên quầy gỗ tại Two Schmucks Hanoi, kệ chai có đèn phía sau"
+coverAlt: "Ly cocktail và cuốn menu trên quầy gỗ tại Two Schmucks ở Hà Nội, kệ chai có đèn phía sau"
 tags: [Rượu vang, Đồ uống, Chi phí]
-bars: [two-schmucks-hanoi, pavo-cuisine-va-mixology]
+bars: [two-schmucks-hanoi, stir, the-enigma-mansion]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Hai người, mỗi người một ly thì gọi theo ly thường gọn hơn. Từ bốn người, hoặc ai cũng định uống hai ly, hãy tính thử cả chai. Cách chắc nhất là so tổng tiền số ly bàn định uống với tổng tiền số chai nguyên đủ rót chừng đó ly, cùng một nhãn.
@@ -45,7 +45,7 @@ Ví dụ thứ tư chỉ để cho thấy phép tính, không phải lý do gọ
 
 Một điều nữa: giá trên menu có thể chưa gồm phí phục vụ hoặc VAT. Hãy hỏi quán giá đã gồm chưa, để hai con số bạn so cùng một mặt bằng. Cách đọc các dòng này có trong bài [tip và phí phục vụ ở bar](/blog/tien-tip-phi-phuc-vu-di-bar/).
 
-![Two Schmucks Hanoi: phòng bar ốp gỗ, sofa da sát tường và quầy dài](/img/bars/hn/370-two-schmucks/two-schmucks-hanoi-lounge-ha-noi-khong-gian-09-topchill.webp)
+![Two Schmucks, lounge ở Hà Nội: phòng bar ốp gỗ, sofa da sát tường và quầy dài](/img/bars/hn/370-two-schmucks/two-schmucks-hanoi-lounge-ha-noi-khong-gian-09-topchill.webp)
 
 ## Chọn theo nhu cầu của bàn
 

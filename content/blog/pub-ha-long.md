@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 Nếu bạn muốn tìm **pub Hạ Long** để ngồi bia, nghe nhạc sau một ngày đi vịnh, quán tập trung ở Bãi Cháy và vài điểm bên phía Hồng Gai. Bài này giới thiệu 4 quán: Sixteen Saloon Hạ Long, Chill Beach Bar, Pirates Club và Love Drunkery Cocktail Bar, kèm khu vực, nhạc, giờ mở cửa và mức chi tham khảo. Trong 4 quán chỉ Sixteen Saloon tự nhận là pub, các quán còn lại là bar ngồi lâu, nghe nhạc, hợp nhu cầu tương tự.
 
-Xem thêm tại trang [pub Hạ Long](/pub-ha-long/), [bar Hạ Long](/bar-ha-long/) hoặc bài [tổng hợp bar Hạ Long](/blog/bar-ha-long/).
+Xem thêm tại trang [bar Hạ Long](/bar-ha-long/) hoặc bài [tổng hợp bar Hạ Long](/blog/bar-ha-long/).
 
 ## Pub Hạ Long tập trung ở đâu?
 

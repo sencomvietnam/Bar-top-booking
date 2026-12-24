@@ -59,6 +59,9 @@ Cả bốn quán đều ở khu trung tâm ven biển. Cách hỏi lịch Tết 
 ![Không gian Sailing Club Nha Trang, beach club ở Nha Trang](/img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-01-topchill.webp)
 *Sailing Club Nha Trang (ảnh TopChill).*
 
+![Lối vào Louisiane Brewhouse ở Nha Trang: mái lá, vườn cây và chồng thùng bia gỗ mang tên quán](/img/bars/nt/128-louisiane-brewhouse/louisiane-brewhouse-pub-nha-trang-khong-gian-01-topchill.webp)
+*Louisiane Brewhouse (ảnh TopChill).*
+
 Các quán khác nằm ở [trang bar Nha Trang](/bar-nha-trang/); nhiều quán chưa có giờ đã kiểm chứng nên bài không liệt kê.
 
 ## Nếu quán bạn chọn đóng cửa

@@ -70,7 +70,7 @@ Còn lại ở [lounge Nha Trang](/lounge-nha-trang/) và [cocktail bar Nha Tran
 
 ![Quầy bar với biển hiệu neon 'Z BEACH' nổi bật về đêm tại Phường Nha Trang (Lộc Thọ cũ)](/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-01-topchill.webp)
 
-Xem thêm [beach club Nha Trang](/beach-club-nha-trang/) và [pub Nha Trang](/pub-nha-trang/).
+Xem thêm [beach club Nha Trang](/beach-club-nha-trang/) và [bar Nha Trang](/bar-nha-trang/).
 
 ## Chọn theo nhóm
 

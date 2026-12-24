@@ -148,7 +148,7 @@ Hạ Long chưa có bài riêng, bạn xem danh sách ở trang [cocktail bar H�
 
 - Giờ mở cửa: 18:00 – 00:00. Mức chi tham khảo: từ 300k/người
 
-Xem thêm [bài gợi ý quán cocktail Cần Thơ](/blog/cocktail-bar-can-tho/) và trang [cocktail bar Cần Thơ](/cocktail-bar-can-tho/).
+Xem thêm [bài gợi ý quán cocktail Cần Thơ](/blog/cocktail-bar-can-tho/) và trang [bar Cần Thơ](/bar-can-tho/).
 
 ## Cocktail bar Nha Trang
 
