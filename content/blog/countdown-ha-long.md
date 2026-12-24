@@ -1,23 +1,23 @@
 ---
 title: "Countdown Hạ Long 2027: đêm 31/12 ở Bãi Cháy hay Hồng Gai"
-description: "Countdown Hạ Long 2027: chương trình 21h35 tại Quảng trường 30/10, pháo hoa dự kiến, quán ở Bãi Cháy và Hồng Gai theo giờ ngày thường, cách đặt bàn và đường về."
+description: "Countdown Hạ Long 2027: chương trình 21h35 tại Quảng trường 30/10, pháo hoa dự kiến, tiệc On The Rocks vé 250.000đ, quán Bãi Cháy, Hồng Gai và đường về."
 keyword: "countdown hạ long 2027"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-01-topchill.webp
 coverAlt: "Countdown Hạ Long 2027: không gian On The Rocks ở Bãi Cháy, Hạ Long"
 tags: [Countdown, Giao thừa, Hạ Long]
 city: ql
-bars: [on-the-rocks, the-mine-bar, new-square-bar, love-drunkery-cocktail-bar, circle-mixology-va-bar]
+bars: [on-the-rocks, new-square-bar, love-drunkery-cocktail-bar, circle-mixology-va-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Theo kế hoạch của UBND thành phố Quảng Ninh, Countdown 2027 diễn ra tại Quảng trường 30/10, phường Hạ Long, từ 21h35 ngày 31/12/2026 đến 0h05 ngày 01/01/2027, quy mô khoảng 30.000 người, có pháo hoa nổ tầm cao (dự kiến). Các nguồn chưa nêu vị trí bắn pháo hoa, vé hay cấm đường. Quán ở Bãi Cháy và Hồng Gai trên TopChill chưa thấy công bố chương trình riêng; bạn gọi 0838 000 222 để hỏi giờ mở cửa và giữ bàn.
+> **Trả lời nhanh:** Theo kế hoạch của UBND tỉnh Quảng Ninh, Countdown 2027 diễn ra tại Quảng trường 30/10, phường Hạ Long, từ 21h35 ngày 31/12/2026 đến 0h05 ngày 01/01/2027, quy mô khoảng 30.000 người, có pháo hoa nổ tầm cao (dự kiến). Các nguồn chưa nêu vị trí bắn pháo hoa, vé hay cấm đường. Muốn ngồi quán, On The Rocks ở Bãi Cháy có tiệc đếm ngược 20:00 – 00:00, vé 250.000 đồng/khách; các quán khác trong bài chưa thấy công bố, bạn gọi 0838 000 222 để hỏi.
 
-Muốn tìm **countdown Hạ Long 2027** thì có một tin chắc hơn nhiều so với tin của quán: thành phố đã có kế hoạch sự kiện công cộng cụ thể, với địa điểm và giờ. Phần còn lại, quán nào mở và mở đến mấy giờ, chưa có nguồn công bố. Bài này tách rõ hai phần đó. Nội dung dành cho người từ 18 tuổi trở lên.
+Muốn tìm **countdown Hạ Long 2027** thì có một tin chắc hơn nhiều so với tin của quán: thành phố đã có kế hoạch sự kiện công cộng cụ thể, với địa điểm và giờ. Về phía quán, đến ngày 24/12/2026 chúng tôi mới thấy On The Rocks công bố tiệc riêng. Bài này tách rõ hai phần đó. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Đêm 31/12 ở Hạ Long có gì?
 
-Theo VTV (12/12/2026), Báo Văn Hóa (08/12/2026) và VOV (08/12/2026), UBND thành phố Quảng Ninh tổ chức chương trình nghệ thuật chào năm mới 2027 tại Quảng trường 30/10, phường Hạ Long. Các báo nêu:
+Theo VTV (12/12/2026), Báo Văn Hóa (08/12/2026) và VOV (08/12/2026), UBND tỉnh Quảng Ninh tổ chức chương trình nghệ thuật chào năm mới 2027 tại Quảng trường 30/10, phường Hạ Long. Các báo nêu:
 
 - **Thời gian:** từ 21h35 ngày 31/12/2026 đến 0h05 ngày 01/01/2027, kéo dài khoảng 150 phút.
 - **Quy mô:** khoảng 30.000 người, gồm đại biểu, người dân và du khách.
@@ -38,28 +38,26 @@ Các quán Hạ Long trên TopChill tập trung ở hai khu Bãi Cháy và Hồn
 
 | Quán | Khu | Giờ đóng ngày thường | So với mốc 0h05 |
 |---|---|---|---|
-| On The Rocks | Bãi Cháy | 00:00 | Đóng trước khi chương trình kết thúc |
+| On The Rocks | Bãi Cháy | 23:00 (thứ Sáu, thứ Bảy 00:00) | Đóng trước khi chương trình kết thúc; đêm 31/12 có tiệc đến 00:00 |
 | New Square Bar | Bãi Cháy | 00:00 | Đóng trước khi chương trình kết thúc |
-| The Mine Bar | Bãi Cháy | 01:00 | Mở thêm khoảng một tiếng |
-| Circle Mixology & Bar | Hồng Gai | 01:00 | Mở thêm khoảng một tiếng |
+| Circle Mixology & Bar | Hồng Gai | Gọi xác nhận | Hỏi giờ đêm 31/12 trước khi đi |
 | Love Drunkery | Hồng Gai | 02:00 | Mở thêm khoảng hai tiếng |
 
 Đây là giờ ngày thường. Giờ đêm 31/12 do quán quyết định, bạn gọi 0838 000 222 để xác nhận.
 
 ### Khu Bãi Cháy
 
-- [On The Rocks](/bar/on-the-rocks/), rooftop: mở 16:00 – 00:00 ngày thường, mức chi tham khảo 500.000–1.400.000đ/người.
+- [On The Rocks](/bar/on-the-rocks/), rooftop: mở 16:00 – 23:00, thứ Sáu và thứ Bảy đến 00:00, mức chi tham khảo 500.000–1.400.000đ/người.
 - [New Square Bar](/bar/new-square-bar/), club: mở 20:00 – 00:00 ngày thường, mức chi tham khảo 550.000–1.050.000đ/người.
-- [The Mine Bar](/bar/the-mine-bar/), pub: mở 19:00 – 01:00 ngày thường, mức chi tham khảo 350.000–650.000đ/người.
 
 ![Không gian New Square Bar, club ở khu Bãi Cháy, Hạ Long](/img/bars/ql/163-new-square-bar/new-square-bar-club-ha-long-khong-gian-06-topchill.webp)
 
-![Không gian The Mine Bar, pub ở khu Bãi Cháy, Hạ Long](/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-01-topchill.webp)
+![Không gian On The Rocks nhìn ra vịnh lúc hoàng hôn, rooftop ở Bãi Cháy, Hạ Long](/img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-02-topchill.webp)
 
 ### Khu Hồng Gai
 
 - [Love Drunkery Cocktail Bar](/bar/love-drunkery-cocktail-bar/), cocktail bar: mở 20:00 – 02:00 ngày thường, mức chi tham khảo 300.000–600.000đ/người.
-- [Circle Mixology & Bar](/bar/circle-mixology-va-bar/), cocktail bar: mở 20:00 – 01:00 ngày thường, mức chi tham khảo 400.000–900.000đ/người.
+- [Circle Mixology & Bar](/bar/circle-mixology-va-bar/), cocktail bar: giờ mở cửa gọi 0838 000 222 để xác nhận (đừng nhầm với Circle Social Club cũng ở Hồng Gai), mức chi tham khảo 400.000–900.000đ/người.
 
 ![Không gian Love Drunkery Cocktail Bar, quán cocktail ở khu Hồng Gai, Hạ Long](/img/bars/ql/158-love-drunkery-cocktail-bar/love-drunkery-cocktail-bar-cocktail-bar-ha-long-khong-gian-04-topchill.webp)
 
@@ -67,7 +65,17 @@ Tất cả là giờ ngày thường, không phải giờ đêm 31/12. Mức chi
 
 ## Quán đã công bố chương trình 31/12 chưa?
 
-Chúng tôi chưa tìm thấy trang chính thức hay bài báo nào nêu vé, combo hoặc lịch diễn riêng của quán bar ở Hạ Long cho đêm 31/12/2026. Vì vậy bài này không hứa quán nào có DJ, show hay tầm nhìn pháo hoa. Nếu bạn thấy một tờ vé hay lời mời "countdown tại quán", hãy kiểm tra nó đến từ trang hoặc kênh chính thức của quán.
+Có một quán: [On The Rocks](/bar/on-the-rocks/) ở Bãi Cháy. Trang chính thức của quán đăng tiệc Countdown to 2027:
+
+| Mục | Giờ | Giá quán đăng |
+|---|---|---|
+| Vé Countdown, gồm 1 đồ uống và 1 ly sparkling | 20:00 – 00:00 ngày 31/12/2026, có Live DJ | 250.000đ NET/khách |
+| BBQ Buffet, tặng vé Countdown (không gồm welcome drink) và 1 ly sparkling | 18:00 – 21:30 | 999.000đ NET/khách |
+| Canapé Set | 20:00 – 00:00 | 199.000đ NET/khách |
+
+Nguồn: [trang On The Rocks](https://sc-foodieshalong.com/on-the-rocks/), xem ngày 24/12/2026. Vé do quán bán, điều kiện thanh toán theo quán. Trang không nói chỗ ngồi có nhìn thấy pháo hoa hay không, bạn nên hỏi trước.
+
+Các quán khác trong bài chưa có trang chính thức hay bài báo nào nêu vé hoặc lịch diễn đêm 31/12/2026, nên chúng tôi không hứa quán nào có DJ hay show. Nếu bạn thấy một tờ vé hay lời mời "countdown tại quán", hãy kiểm tra nó đến từ trang hoặc kênh chính thức của quán.
 
 ## Lên kế hoạch cho một đêm có 30.000 người
 
@@ -108,4 +116,4 @@ Ba nguồn báo chí chúng tôi đọc không nêu vé. Một số trang sự k
 
 ### Quán bar Hạ Long nào mở khuya?
 
-Theo dữ liệu ngày thường, Love Drunkery mở đến 02:00, Circle Mixology và The Mine Bar đến 01:00. Giờ đêm 31/12 chưa có, bạn gọi 0838 000 222 để hỏi.
+Theo dữ liệu ngày thường, Love Drunkery mở đến 02:00. Đêm 31/12, tiệc của On The Rocks kết thúc lúc 00:00; giờ các quán khác bạn gọi 0838 000 222 để hỏi.

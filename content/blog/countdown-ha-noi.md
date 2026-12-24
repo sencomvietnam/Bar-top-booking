@@ -100,8 +100,8 @@ Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mứ
 
 ### Club có DJ
 
-- [APLUS HANOI](/bar/aplus-hanoi/), Ba Đình: nhạc EDM, Trance, Techno; hạng 43 DJ Mag Top 100 Clubs 2026, sức chứa khoảng 800 khách. Mở 21:00–03:00, mức chi 300.000–1.000.000đ/người.
-- [1900 Le Théâtre](/bar/1900-le-theatre/), Hoàn Kiếm: DJ quốc tế, live band, tiệc chủ đề; sức chứa 1.500 khách (DJ Mag 2024). Ngày thường, vé thứ Sáu và thứ Bảy là 200.000đ kèm 1 đồ uống; đêm 31/12 giá vé thế nào cần hỏi tổng đài. Giờ mở cửa tham khảo khoảng 21:00–02:00 (các nguồn ghi khác nhau, gọi tổng đài xác nhận), mức chi 600.000–1.100.000đ/người.
+- [APLUS HANOI](/bar/aplus-hanoi/), Ba Đình: nhạc EDM, Trance, Techno; hạng 43 DJ Mag Top 100 Clubs 2026, sức chứa khoảng 800 khách. Mở 21:30–03:00, mức chi 300.000–1.000.000đ/người.
+- [1900 Le Théâtre](/bar/1900-le-theatre/), Hoàn Kiếm: DJ quốc tế, live band, tiệc chủ đề; sức chứa 1.500 khách (DJ Mag 2024). Ngày thường, vé thứ Sáu và thứ Bảy là 200.000đ kèm 1 đồ uống; đêm 31/12 giá vé thế nào cần hỏi tổng đài. Giờ mở cửa ngày thường 21:00–03:00, mức chi 600.000–1.100.000đ/người.
 - [Cosmos Club](/bar/cosmos-club/), Hoàn Kiếm: nhạc house, tech house, EDM. Mở 21:00–04:00, mức chi 500.000–1.300.000đ/người.
 - [Track 42](/bar/track-42/), Ba Đình: nhạc mainstream, EDM. Giờ mở cửa gọi tổng đài xác nhận, mức chi 500.000–1.200.000đ/người.
 
@@ -154,4 +154,4 @@ Chúng tôi không có số liệu, nên không thể nói chắc cần đặt t
 
 ### Muốn nhảy qua nửa đêm ở Hà Nội thì chọn quán nào?
 
-Theo dữ liệu TopChill, APLUS HANOI (21:00–03:00) và Cosmos Club (21:00–04:00) mở qua nửa đêm vào ngày thường; với Track 42, bạn gọi tổng đài xác nhận giờ mở cửa. Chúng tôi chưa thấy nguồn nêu chương trình đêm 31/12 của các quán này, nên bạn hãy gọi 0838 000 222 để hỏi.
+Theo dữ liệu TopChill, APLUS HANOI (21:30–03:00) và Cosmos Club (21:00–04:00) mở qua nửa đêm vào ngày thường; với Track 42, bạn gọi tổng đài xác nhận giờ mở cửa. Chúng tôi chưa thấy nguồn nêu chương trình đêm 31/12 của các quán này, nên bạn hãy gọi 0838 000 222 để hỏi.
