@@ -12,13 +12,15 @@ const PRE = `(?:[Đđ]ường|[Pp]hố|[Đđ]ại[ \\u00a0]+lộ|[Qq]uốc[ \\u0
 const NUM = `\\d{1,4}(?:bis|[A-Za-z])?(?:[ \\u00a0]?[\\/–-][ \\u00a0]?\\d{1,4}[A-Za-z]?)*`;
 const SP = '[ \\u00a0]+';
 // Từ đầu sau con số mà là danh từ thường gặp (không phải tên đường): "3 Quán", "12 Thành phố", "50 Best Bars"
-const STOP = 'Quán|Bars?|Clubs?|Pub|Lounge|Karaoke|KTV|Trang|Bài|Sao|Người|Khách|Phòng|Giờ|Ngày|Tháng|Năm|Món|Loại|Điểm|Bàn|Lượt|Đêm|Khu|Tỉnh|Huyện|Quận|Phường|Ảnh|Hình|Top|Mẫu|Vé|Combo|Set|Chai|Tầng|Lầu|Phút|Tiếng|Gói|Thẻ|Câu|Bước|Cách|Mức|Nơi|Kiểu|Nhóm|Chỗ|Không|Ưu|Giảm|Sinh|Tiếp|Hội|Buổi|Tuần|Cuối|Chủ|Thứ|Lần|Đồ|Khung|Bạn|Best|Thành|Cocktail|Rooftop|Beach|Jazz|Whisky|Bia|Rượu|Ly|Shot|Hạng|Hãng|Mùa|Tập|Phần|Kỳ|Lý do';
+const STOP = 'Quán|Bars?|Clubs?|Pub|Lounge|Karaoke|KTV|Trang|Bài|Sao|Người|Khách|Phòng|Giờ|Ngày|Tháng|Năm|Món|Loại|Điểm|Bàn|Lượt|Đêm|Khu|Tỉnh|Huyện|Quận|Phường|Ảnh|Hình|Top|Mẫu|Vé|Combo|Set|Chai|Tầng|Lầu|Phút|Tiếng|Gói|Thẻ|Câu|Bước|Cách|Mức|Nơi|Kiểu|Nhóm|Chỗ|Không|Ưu|Giảm|Sinh|Tiếp|Hội|Buổi|Tuần|Cuối|Chủ|Thứ|Lần|Đồ|Khung|Bạn|Best|Thành|Cocktail|Rooftop|Beach|Jazz|Whisky|Bia|Rượu|Ly|Shot|Hạng|Hãng|Mùa|Tập|Phần|Kỳ|Lý do' +
+  // ngày Tết, trích luật, trình diễn 3D: "mùng 3 Tết", "1/1 Dương lịch", "khoản 5 Điều 32", "khoản 2 Nghị định…", "3D Mapping"
+  '|Tết|Âm lịch|Dương lịch|Điều|Khoản|Nghị định|Thông tư|Luật|Mapping|Noel|Giáng sinh';
 export const ADDR_RE = new RegExp(
   `(?<![\\p{L}\\p{N}_.,:/#'’&@=+%\\\\-])(?:[Tt]hửa${SP}\\d{1,4}[ \\u00a0]*,[ \\u00a0]*)?(?:(?:[Ss]ố(?:${SP}nhà)?|[Nn]gõ|[Nn]gách|[Hh]ẻm|[Kk]iệt|[Ll]ô)${SP})?${NUM}${SP}` +
   `(?:${PRE}${SP}(?:[Ss]ố${SP})?(?:${CODE}|${WORDX})|(?!(?:${STOP})(?![${LL}]))${WORD1})` +
   `(?:${SP}(?:${PRE}(?![${LL}])|${CODE}(?![${LL}\\p{Lu}])|${WORDX}(?![\\p{N}])))*`, 'gu');
 // Từ đứng ngay trước con số cho biết đó không phải số nhà: tầng 3, top 10, hạng 44, đường 30 Tháng 4, khu 13...
-const GUARD = /(?:^|[^\p{L}])(tầng|lầu|top|hạng|best|khu|quận|q\.|phường|p\.|thứ|năm|ngày|tháng|lúc|hơn|gần|khoảng|đường|phố|ô|bàn|phòng|asia's|asia’s|world's|world’s|mag|kỳ|mùa|vol\.|no\.|tòa|toà|block|sảnh|cổng|km|quốc lộ|tỉnh lộ|đại lộ|mất|cách|chỉ|có|với|từ|đến|tới|và|đêm|tối|điều|level)\s*$/iu;
+const GUARD = /(?:^|[^\p{L}])(tầng|lầu|top|hạng|best|khu|quận|q\.|phường|p\.|thứ|năm|ngày|tháng|lúc|hơn|gần|khoảng|đường|phố|ô|bàn|phòng|asia's|asia’s|world's|world’s|mag|kỳ|mùa|vol\.|no\.|tòa|toà|block|sảnh|cổng|km|quốc lộ|tỉnh lộ|đại lộ|mất|cách|chỉ|có|với|từ|đến|tới|và|đêm|tối|điều|khoản|mùng|mồng|level)\s*$/iu;
 
 /* Phường/xã/thị trấn trong địa chỉ gốc. Trả { full: 'Phường Cổ Nhuế', name: 'Cổ Nhuế' } hoặc null. */
 export function wardOf(addr) {
@@ -136,7 +138,8 @@ export function scrubVenue(b, cityName = '') {
 
 /* Năm (1900–2099) đứng ngay trước địa danh là năm, không phải số nhà: "Countdown 2027 Sài Gòn", "Bar Noel 2026 Sài Gòn".
    Địa danh = tên thành phố build truyền vào (places) cùng danh sách dưới. Trước 18/12/2026 lưới an toàn cắt mất
-   "2027 Đà Nẵng"… ở tiêu đề thẻ bài, link chân trang, mô tả (2.907 chỗ, 719 trang). Dữ liệu quán không có số nhà 19xx/20xx. */
+   "2027 Đà Nẵng"… ở tiêu đề thẻ bài, link chân trang, mô tả (2.907 chỗ, 719 trang). Dữ liệu quán không có số nhà 19xx/20xx.
+   Ngày lễ 24/12, 25/12, 31/12 trước địa danh cũng vậy: "Countdown 31/12 Sài Gòn". */
 const DIA_DANH_THEM = ['Việt Nam', 'Hồ Chí Minh'];
 
 /* Lưới an toàn cho chữ đầu ra. protect: tên quán có chữ số (giữ nguyên, ví dụ "Karaoke Point 33 Nguyễn Khang", "86 Phố Tây")
@@ -152,7 +155,7 @@ export function makeAnSoNha(protect = [], log = null, cellLoc = null, places = [
     const names = [...new Set(list(protect).filter(n => n && /\d/.test(n)).flatMap(alias))].sort((a, b) => b.length - a.length);
     nameRe = names.length ? new RegExp(names.map(reEsc).join('|'), 'g') : null;
     const pl = [...new Set([...list(places), ...DIA_DANH_THEM].filter(Boolean))].sort((a, b) => b.length - a.length);
-    yearRe = new RegExp(`^(?:19|20)\\d{2}${SP}(?:${pl.map(p => reEsc(p).replace(/\s+/g, SP)).join('|')})(?![\\p{L}\\p{N}])`, 'u');
+    yearRe = new RegExp(`^(?:(?:19|20)\\d{2}|(?:24|25|31)\\/12)${SP}(?:${pl.map(p => reEsc(p).replace(/\s+/g, SP)).join('|')})(?![\\p{L}\\p{N}])`, 'u');
     ready = true;
   };
   const keepRe = /<title>[\s\S]*?<\/title>|<h1\b[^>]*>[\s\S]*?<\/h1>|<meta (?:property|name)="(?:og|twitter):title" content="[^"]*"/g;
