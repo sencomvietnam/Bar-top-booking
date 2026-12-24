@@ -881,7 +881,10 @@ function barCardSmall(b) {
 /* Quán chưa xác nhận còn mở: không nêu là quán mở muộn nhất. Xoá khỏi đây khi đã có xác nhận. */
 const CHUA_CHAC = new Set(['pavo-cuisine-va-mixology', 'habana-colorful-beach-bar',
   // Google Maps ngày 24/12/2026 ghi đã đóng, tạm đóng, đổi chỗ hoặc không còn hồ sơ
-  'booze-cruise-sports-bar-va-grill', 'the-escape-bar-va-cafe', 'anchor-bar-thuy-van', 'tgt-disco-club', 'fleur-d-or-maison-bar', 'the-mine-bar', 'b21-bar', 'heyla-cocktail-bar', 'eywa-cocktail-va-eatery', 'legi-cocktails-va-dining', 'hiraeth-cocktail-bar-va-kitchen', 'royal-disco', 'cat-ba-sky-bar', 'barlab', 'teatro-club', 'sky21-bar-va-lounge', 'fom-club', 'van-cocktail-bar', 'xk-club', 'inu-beer-club-va-lounge']);
+  'booze-cruise-sports-bar-va-grill', 'the-escape-bar-va-cafe', 'anchor-bar-thuy-van', 'tgt-disco-club', 'fleur-d-or-maison-bar', 'the-mine-bar', 'b21-bar', 'heyla-cocktail-bar', 'eywa-cocktail-va-eatery', 'legi-cocktails-va-dining', 'hiraeth-cocktail-bar-va-kitchen', 'royal-disco', 'cat-ba-sky-bar', 'barlab', 'teatro-club', 'sky21-bar-va-lounge', 'fom-club', 'van-cocktail-bar', 'xk-club', 'inu-beer-club-va-lounge',
+  'the-black-sheep', 'the-fog-bar', 'brothers-pub', 'funky-bar-halong', 'mode-dj-lounge', 'leon-bar', 'chill-pub', 'hot-pub-cafe-va-lounge', 'pineapple-beach-bar', 'envy-lounge-bar', 'oasis-bar-va-restaurant', 'the-s-hookah', 'nep-bar', 'rumor-lounge',
+  // địa chỉ trên web nay là quán khác, hoặc hồ sơ gần đúng đã ghi đóng
+  'golf-club', 'karma-night-club-da-nang', 'century-pub-va-beer-garden', 'imperial-dragon-lounge', 'ocean-bar-va-lounge', 'top-beach-club', 'the-grand-anan-hotel-nightclub', 'oasis-bar', 'sax-n-art-jazz-club', 'vita-club', 'tiem-bia-nha-an']);
 /* Kèm ngày mở cửa nếu quán không mở cả tuần (vd Weeknd Hanoi: Thứ Năm – Chủ nhật). */
 const gioNgay = b => b.facts?.openDays ? `${b.hours} (${b.facts.openDays})` : b.hours;
 const gioDong = b => +b.hours.slice(8, 10) + (+b.hours.slice(8, 10) < 12 ? 24 : 0) + +b.hours.slice(11, 13) / 60;
@@ -1329,7 +1332,7 @@ const HERO_TIERS = [[1200, 1.25], [800, 1.25], [800, 1], [800, 0]];
 function pickHero(list) {
   const first = pickHero.first || (pickHero.first = new Set([...BARS, ...KTV].flatMap(x => [(x.images || [])[0], (mainImg(x) || {}).src]).filter(Boolean)));
   for (const reuse of [false, true]) for (const [w, r] of HERO_TIERS) for (const b of list) {
-    const m = realImgs(b, w, r).find(x => !HERO_USED.has(x.src) && (reuse || !first.has(x.src)));
+    const m = realImgs(b, w, r).find(x => !HERO_USED.has(x.src) && !HUB_BO.has(x.src) && (reuse || !first.has(x.src)));
     if (m) return m;
   }
   for (const b of list) { const m = realImgs(b, 800, 0)[0] || realImgs(b, 0, 0)[0]; if (m) return m; }
@@ -1338,14 +1341,15 @@ function pickHero(list) {
 // Ảnh không đưa vào bộ ảnh trang tổng hợp: trùng ảnh khác của cùng quán, cận ly, cận dọc (24/12/2026). Trang quán vẫn giữ.
 const HUB_BO = new Set(seoList('anh-khong-vao-bo-anh.txt'));
 function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel) } = {}) {
-  let hero = pickHero(bars);
+  // Ảnh chính ưu tiên quán chắc còn mở; không quán nào có ảnh hợp lệ thì mới lấy như cũ.
+  let hero = pickHero(bars.filter(b => !b.status && !CHUA_CHAC.has(b.slug))) || pickHero(bars);
   if (hero) HERO_USED.add(hero.src);
   // Alt/chú thích của trang quán ghi "không gian ảnh 2/5": trên trang tổng hợp đổi thành "không gian quán".
   const tidy = m => m && ({ ...m, ...Object.fromEntries(['alt', 'title', 'caption'].filter(k => m[k]).map(k => [k, String(m[k]).replace(/:\s*không gian ảnh \d+\/\d+\s*$/i, ': không gian quán')])) });
   hero = tidy(hero);
   const gal = [];
   const used = new Set([hero && hero.src, ...HUB_BO]);
-  // Bộ ảnh chỉ lấy quán chắc còn mở; ảnh chính giữ cách chọn cũ.
+  // Bộ ảnh chỉ lấy quán chắc còn mở.
   bars = bars.filter(b => !b.status && !CHUA_CHAC.has(b.slug));
   if (gallery) {
     for (const b of bars) { if (gal.length >= 5) break; if (hero && b === hero.b) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
