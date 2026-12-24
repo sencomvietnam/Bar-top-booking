@@ -106,7 +106,7 @@ Năm quán dưới đây là lựa chọn TopChill có đủ thông tin cơ bả
 - [Sky36](/bar/sky36/), Hải Châu: rooftop có DJ và tiệc theo chủ đề, smart casual. Mở 18:00–02:00, mức chi 300.000–700.000đ/người.
 - [Horizon Bar](/bar/horizon-bar/), Sơn Trà: rooftop, ban nhạc sống vào một số ngày trong tuần. Giờ mở cửa gọi tổng đài xác nhận, mức chi 500.000–1.200.000đ/người.
 - [The Top Bar – A La Carte Da Nang Beach](/bar/the-top-bar-a-la-carte-da-nang-beach/), Sơn Trà: rooftop, giờ mở cửa gọi tổng đài xác nhận, mức chi 350.000–1.050.000đ/người.
-- [On The Radio Bar](/bar/on-the-radio-bar/), Hải Châu: nhạc sống, mở 19:00–02:00, mức chi 350.000–1.250.000đ/người.
+- [On The Radio Bar](/bar/on-the-radio-bar/), Hải Châu: nhạc sống, mở 19:30–02:00, mức chi 350.000–1.250.000đ/người.
 
 Ăn tối đêm Noel ở Đà Nẵng có thêm buffet "A Christmas Feast" 18:30–22:00 tại nhà hàng The Eatery, khách sạn Four Points, cùng khách sạn với Horizon Bar nhưng không phải chương trình của quầy bar. Nguồn: [Danang FantastiCity](https://danangfantasticity.com/en/discovery/christmas-2026-new-year-2027-2), xem ngày 23/12/2026.
 

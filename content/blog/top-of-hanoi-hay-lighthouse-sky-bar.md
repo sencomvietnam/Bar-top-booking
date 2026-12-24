@@ -2,8 +2,8 @@
 title: "Top of Hanoi hay Lighthouse Sky Bar: chọn view nào?"
 description: "Top of Hanoi nhìn toàn cảnh từ nóc Lotte, mở 17:00–00:00; Lighthouse ở tầng 10–11 giữa phố cổ. So cảnh, trang phục, mức chi và ai hợp chỗ nào."
 keyword: "Top of Hanoi hay Lighthouse Sky Bar"
-date: 2026-12-26
-updated: 2026-12-23
+date: 2026-12-24
+updated: 2026-12-24
 cover: /img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar cong ngoài trời của Top of Hanoi nhìn toàn cảnh thành phố Hà Nội"
 tags: [Hà Nội, Rooftop, So sánh]

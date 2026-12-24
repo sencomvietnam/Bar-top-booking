@@ -2,7 +2,7 @@
 title: "Louisiane hay Sailing Club Nha Trang: chọn quán nào?"
 description: "Louisiane hay Sailing Club Nha Trang: bia thủ công cạnh biển hay beach club có DJ? So sánh giờ mở cửa, đồ ăn, nhạc, nhóm đi và mẫu tin nhắn đặt bàn."
 keyword: "Louisiane hay Sailing Club Nha Trang"
-date: 2026-12-29
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/nt/128-louisiane-brewhouse/louisiane-brewhouse-pub-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Lối vào Louisiane Brewhouse với thùng bia gỗ lớn, Nha Trang"

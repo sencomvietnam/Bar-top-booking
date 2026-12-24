@@ -39,7 +39,7 @@ Trong ảnh có cả ghế sofa lẫn bàn tròn nhỏ. Nếu đi hẹn hò, hã
 ![Dãy ghế sofa và bàn tròn trong The Enigma Mansion, Quận 1, Sài Gòn – TopChill](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
 *Khu ghế sofa và bàn tròn của quán.*
 
-Giờ mở cửa trên Google Maps khác với dữ liệu TopChill đang có, nên hãy gọi 0838 000 222 xác nhận giờ trước khi đi. Lưu ý 31/12/2026 là thứ Năm và 1/1/2027 là thứ Sáu. TopChill chưa có chương trình riêng của quán cho hai ngày này.
+Giờ mở cửa có thể thay đổi, hãy gọi 0838 000 222 xác nhận giờ trước khi đi. Lưu ý 31/12/2026 là thứ Năm và 1/1/2027 là thứ Sáu. TopChill chưa có chương trình riêng của quán cho hai ngày này.
 
 ## Bến Thành: STIR cho buổi tối tập trung vào cocktail
 

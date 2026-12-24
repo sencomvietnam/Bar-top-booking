@@ -2,13 +2,13 @@
 title: "Gọi chai hay gọi ly: nhóm mấy người mới lợi?"
 description: "Gọi chai rượu mạnh hay gọi ly: chia tổng tiền chai cho giá một ly để ra số ly hòa vốn, có ví dụ nhóm 4, 6, 7 người và mẫu hỏi giá trước khi đặt."
 keyword: "gọi chai hay gọi ly"
-date: 2026-12-26
-updated: 2026-12-23
+date: 2026-12-24
+updated: 2026-12-24
 cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar và tủ rượu cao ở Angelina, Hà Nội"
 tags: [Rượu mạnh, Kinh nghiệm, Chi phí]
 city: hn
-bars: [angelina-sofitel-legend-metropole, atelier-cocktail-bar, linger-cocktail-on-da-trolley]
+bars: [angelina-sofitel-legend-metropole, atelier-cocktail-bar, te-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Lấy tổng tiền chai chia cho giá một ly, ra số ly hòa vốn. Cả nhóm uống nhiều hơn số đó thì gọi chai lợi hơn. Ví dụ giả định: chai trọn gói 2.400.000 đồng, ly 180.000 đồng thì từ ly thứ 14 chai mới rẻ hơn, tức 7 người, mỗi người 2 ly. Ít hơn thì gọi ly.
@@ -59,15 +59,15 @@ Khi nhóm chưa biết mình thích loại nào. [Angelina](/bar/angelina-sofite
 ![Quầy bar và tủ rượu cao ở Angelina, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
 *Tủ rượu ở Angelina, Hà Nội.*
 
-Khi tới quán mạnh về cocktail. [Atelier](/bar/atelier-cocktail-bar/) ở Lê Chân, Hải Phòng gọn gàng, yên tĩnh, coi việc pha chế như làm nghệ thuật. [Linger](/bar/linger-cocktail-on-da-trolley/) ở Hải Châu, Đà Nẵng cũng là quán chuyên cocktail. Gọi chai ở những chỗ này là bỏ qua món ngon nhất của quán.
+Khi tới quán mạnh về cocktail. [Atelier](/bar/atelier-cocktail-bar/) ở Lê Chân, Hải Phòng gọn gàng, yên tĩnh, coi việc pha chế như làm nghệ thuật. [Tê](/bar/te-cocktail-bar/) ở Hải Châu, Đà Nẵng cũng mạnh về cocktail và rượu vang. Gọi chai ở những chỗ này là bỏ qua món ngon nhất của quán.
 
-![Ly cocktail màu cam cài lát cam khô ở Atelier Cocktail Bar, Hải Phòng](/img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-03-topchill.webp)
-*Một ly cocktail ở Atelier, Hải Phòng.*
+![Ghế da nâu, tường gạch và cây leo trong Atelier Cocktail Bar, Hải Phòng](/img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-04-topchill.webp)
+*Góc ghế da bên tường gạch ở Atelier, Hải Phòng.*
 
 Khi nhóm có người về sớm hoặc phải dậy sớm. Gọi ly thì dừng lúc nào cũng được.
 
-![Bartender pha chế trước mặt khách ở Linger, Đà Nẵng](/img/bars/dn/67-linger-cocktail-on-da-trolley/linger-cocktail-on-da-trolley-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
-*Ngồi quầy ở Linger, Đà Nẵng.*
+![Hai khách ngồi quầy trước tủ rượu ở Tê Cocktail Bar, Đà Nẵng](/img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-05-topchill.webp)
+*Ngồi quầy ở Tê, Đà Nẵng.*
 
 ## Khi nào gọi chai hợp lý?
 

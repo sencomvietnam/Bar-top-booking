@@ -2,8 +2,8 @@
 title: "Ở khách sạn Bãi Sau Vũng Tàu, tối đi bar nào gần?"
 description: "Nghỉ ở Bãi Sau Vũng Tàu: lên OASKY tầng 36, ngồi cạnh hồ bơi On The Top hay ăn hải sản ở La Sirena. So kiểu quán và khi nào nên sang Bãi Trước."
 keyword: "bar gần khách sạn Bãi Sau Vũng Tàu"
-date: 2026-12-27
-updated: 2026-12-23
+date: 2026-12-24
+updated: 2026-12-24
 cover: /img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar OASKY Restaurant & Lounge Vũng Tàu dưới ánh đèn xanh tím"
 tags: [Vũng Tàu, Bãi Sau, Rooftop]

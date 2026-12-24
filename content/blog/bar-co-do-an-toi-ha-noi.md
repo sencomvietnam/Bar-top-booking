@@ -2,7 +2,7 @@
 title: "Bar có đồ ăn tối Hà Nội: chọn quán, canh giờ bếp"
 description: "Tìm bar có đồ ăn tối Hà Nội với bốn lựa chọn có thực đơn hoặc giờ bếp chính thức; so giờ nhận món, cách chọn bữa và mẫu tin nhắn đặt bàn."
 keyword: "bar có đồ ăn tối Hà Nội"
-date: 2026-12-30
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar với ghế xanh và tủ rượu cao ở Angelina, Hà Nội"

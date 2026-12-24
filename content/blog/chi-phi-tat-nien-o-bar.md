@@ -2,7 +2,7 @@
 title: "Chi phí tất niên ở bar: tính cho 10, 20 và 30 người"
 description: "Chi phí tất niên ở bar cho 10, 20, 30 người: bảng tính theo mức chi ngày thường, cách tách tiền ăn uống, phí phục vụ, VAT và tiền xe về."
 keyword: "chi phí tất niên ở bar"
-date: 2026-12-31
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Sân thượng có sofa trắng và bàn ngoài trời tại Banana Mama, Sài Gòn"

@@ -2,7 +2,7 @@
 title: "Gửi rượu ở bar: hỏi gì trước khi gửi chai chưa uống hết"
 description: "Gửi rượu ở bar: chai chưa uống hết có gửi lại được không, giữ bao lâu? 7 câu cần hỏi quán trước khi gọi chai, kèm bảng tóm tắt và mẫu tin nhắn."
 keyword: "gửi rượu ở bar"
-date: 2026-12-28
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: quầy bar và tủ rượu cao ở Angelina, whisky bar ở Hà Nội"

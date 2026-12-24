@@ -2,8 +2,8 @@
 title: "Bao nhiêu tuổi được vào bar? Luật và nội quy quán"
 description: "Bao nhiêu tuổi được vào bar, club? Xem luật về tuổi uống rượu bia, nội quy ba rooftop ở Sài Gòn, Hà Nội và giấy tờ nên mang khi đi cùng gia đình."
 keyword: "bao nhiêu tuổi được vào bar"
-date: 2026-12-25
-updated: 2026-12-23
+date: 2026-12-24
+updated: 2026-12-24
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Bàn ghế ngoài trời Social Club Rooftop Bar, Sài Gòn ban ngày"
 tags: [Độ tuổi, Đi bar, Giấy tờ]
@@ -42,17 +42,22 @@ Mỗi người nên tự mang giấy tờ chính chủ và không đăng ảnh g
 
 [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) tại Sài Gòn ghi trên [trang khách sạn](https://www.hoteldesartssaigon.com/restaurants-bars/social-club-rooftop-bar/) rằng khách dưới 18 tuổi được đón đến 21:00. Đây là chính sách của địa điểm, không phải quy tắc áp dụng cho mọi rooftop và không cho phép khách nhỏ tuổi uống rượu bia.
 
+![Quầy bar ngoài trời Social Club Rooftop Bar, Sài Gòn lúc hoàng hôn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-05-topchill.webp)
+*Quầy bar Social Club lúc hoàng hôn.*
+
 ### Cloud Sky Bar: công bố kiểm tra tuổi khi gọi đồ uống
 
 [Cloud Sky Bar](/bar/cloud-sky-bar/) tại Hà Nội nêu trong [chính sách phục vụ](https://cloudskybar.com/policy.html) rằng khách có thể được yêu cầu xuất trình giấy tờ trước khi gọi đồ uống tại quầy. Hãy hỏi thêm điều kiện của đêm cụ thể nếu nhóm đi cùng gia đình.
 
 ![Quầy và bàn cao Cloud Sky Bar, Hà Nội lúc chiều tà](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
+*Quầy và bàn cao ở Cloud Sky Bar.*
 
 ### Top of Hanoi: có nội quy riêng với trẻ nhỏ
 
 [Top of Hanoi](/bar/top-of-hanoi/) được [Lotte Center giới thiệu](https://www.lottecenter.com.vn/top-of-hn/) là không mở cho trẻ dưới 12 tuổi. Nhóm có khách từ 12 đến dưới 18 tuổi vẫn nên hỏi lại khi đặt, nhất là đêm có chương trình.
 
 ![Quầy cong Top of Hanoi, Hà Nội nhìn ra thành phố lúc hoàng hôn](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
+*Quầy cong ở Top of Hanoi lúc hoàng hôn.*
 
 ## Mẫu hỏi trước khi đặt bàn
 

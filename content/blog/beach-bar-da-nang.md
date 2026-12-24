@@ -3,7 +3,7 @@ title: "Beach bar Đà Nẵng: quán bar sát biển Mỹ Khê, Non Nước"
 description: "Beach bar Đà Nẵng nào đáng đi? Esco sát biển Mỹ Khê có múa lửa, Maia Beach Bar DJ tối, Vive Océane bãi Non Nước, The Trip 66: khu vực, giờ mở, mức chi."
 keyword: "beach bar đà nẵng"
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-24
 cover: /img/bars/dn/74-esco-beach-bar-lounge-restaurant/esco-beach-bar-lounge-restaurant-beach-club-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Không gian Esco Beach Bar sát bãi biển Mỹ Khê, beach bar Đà Nẵng"
 tags: [Đà Nẵng, Beach club]
@@ -66,7 +66,7 @@ Muốn hiểu thêm về loại hình này, đọc [beach club là gì](/blog/be
 Muốn đổi không khí sau khi ở biển, đi taxi khoảng 10–15 phút qua bờ tây sông Hàn:
 
 - [Bamboo 2 Bar](/bar/bamboo-2-bar/): pub ba tầng góc Bạch Đằng – Thái Phiên, trang trí bằng tre, **tầng trên nhìn ra sông Hàn và cầu Rồng**, có chiếu thể thao. Mở 17:00 – 01:00.
-- [On The Radio Bar](/bar/on-the-radio-bar/): bar nhạc sống trên Thái Phiên, chủ đề radio cổ, ban nhạc chơi rock, ballad, có đêm open mic. Mở 19:00 – 02:00.
+- [On The Radio Bar](/bar/on-the-radio-bar/): bar nhạc sống trên Thái Phiên, chủ đề radio cổ, ban nhạc chơi rock, ballad, có đêm open mic. Mở 19:30 – 02:00.
 
 Xem thêm [bar nhạc sống](/blog/bar-nhac-song/).
 
@@ -81,7 +81,7 @@ Xem thêm [bar nhạc sống](/blog/bar-nhac-song/).
 | Vive Océane | Trường Sa, Non Nước | Khu Hyatt, ẩm thực Pháp | 11:00 – 23:00 | 350k–650k/người |
 | The Trip 66 | Võ Nguyên Giáp, Khuê Mỹ | Pub gần biển | Liên hệ | Gọi tổng đài |
 | Bamboo 2 Bar | Bạch Đằng, Hải Châu | View sông Hàn, thể thao | 17:00 – 01:00 | 400k–800k/người |
-| On The Radio Bar | Thái Phiên, Hải Châu | Nhạc sống, open mic | 19:00 – 02:00 | 350k–1.250k/người |
+| On The Radio Bar | Thái Phiên, Hải Châu | Nhạc sống, open mic | 19:30 – 02:00 | 350k–1.250k/người |
 
 Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đổi theo mùa du lịch.
 

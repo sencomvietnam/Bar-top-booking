@@ -2,7 +2,7 @@
 title: "Bar Sơn Trà Đà Nẵng: chọn rooftop hay beach club?"
 description: "Bar Sơn Trà Đà Nẵng: cách chọn giữa rooftop khách sạn, beach club và club, khác gì bar Hải Châu, kèm bảng so sánh, mức chi và mẫu tin nhắn đặt bàn."
 keyword: "bar Sơn Trà Đà Nẵng"
-date: 2026-12-29
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/dn/59-sky-21-bar-bistro/sky-21-bar-bistro-rooftop-da-nang-khong-gian-02-topchill.webp
 coverAlt: "Sân hiên rooftop Sky 21 Bar & Bistro nhìn ra biển, Sơn Trà, Đà Nẵng"

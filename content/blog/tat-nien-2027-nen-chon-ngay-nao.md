@@ -2,7 +2,7 @@
 title: "Tất niên 2027 nên chọn ngày nào? Lịch tháng 1 đến Tết"
 description: "Tất niên 2027 nên chọn ngày nào để nhóm dễ đủ mặt? Xem lịch từng tuần đến 04/02, cách chọn hai ngày dự phòng và ba rooftop để hỏi bàn."
 keyword: "tất niên 2027 nên chọn ngày nào"
-date: 2026-12-31
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Sân thượng và cụm sofa tròn tại Cloud Sky Bar, Hà Nội lúc chiều tối"
@@ -11,7 +11,7 @@ city: hn
 bars: [cloud-sky-bar, social-club-rooftop-bar, skylight-nha-trang]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Nếu nhóm chưa chốt lịch, hãy đưa hai phương án trong khoảng 11–24/01/2027 để mọi người chọn. Đây là gợi ý sắp xếp, không phải ngày tốt theo tuổi. Mùng 1 Tết là thứ Bảy 06/02/2027; giao thừa vào thứ Sáu 05/02. Muốn gặp đủ đồng nghiệp, hỏi lịch về quê trước khi chọn quán.
+> **Trả lời nhanh:** Nếu nhóm chưa chốt lịch, hãy đưa hai phương án trong khoảng 11–24/01/2027 để mọi người chọn. Đây là gợi ý sắp xếp, không phải ngày tốt theo tuổi. Mùng Một Tết là thứ Bảy 06/02/2027; giao thừa vào thứ Sáu 05/02. Muốn gặp đủ đồng nghiệp, hỏi lịch về quê trước khi chọn quán.
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -67,7 +67,7 @@ Bạn có thể lọc thêm [bar Hà Nội](/bar-ha-noi/). Khi đã có ngày, x
 
 ## Câu hỏi thường gặp
 
-### Mùng 1 Tết 2027 là ngày nào?
+### Mùng Một Tết 2027 là ngày nào?
 06/02/2027, thứ Bảy. Đêm giao thừa là tối thứ Sáu 05/02/2027.
 
 ### Có bắt buộc tổ chức đúng tuần cuối tháng 1 không?

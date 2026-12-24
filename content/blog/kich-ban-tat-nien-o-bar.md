@@ -2,7 +2,7 @@
 title: "Kịch bản tất niên ở bar: lịch 3 giờ chép dùng ngay"
 description: "Kịch bản tất niên ở bar trong 3 giờ: đón khách, phát biểu, trao quà, trò chơi và ra về, kèm việc hỏi quán trước và phân công người phụ trách."
 keyword: "kịch bản tất niên ở bar"
-date: 2026-12-31
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Quầy dài sáng màu và cửa kính tại Altitude Rooftop Bar, Nha Trang"
