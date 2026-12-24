@@ -25,7 +25,7 @@
       { "nhu": "Ngắm phố cổ, Hồ Tây từ trên cao", "quan": ["cloud-sky-bar", "lighthouse-sky-bar", "top-of-hanoi", "the-summit-pan-pacific-hanoi"], "trang": ["rooftop-bar-ha-noi/", "Rooftop bar Hà Nội"] },
       { "nhu": "Uống cocktail, ngồi nói chuyện", "quan": ["ne-cocktail-bar", "the-haflington", "workshop14"], "trang": ["cocktail-bar-ha-noi/", "Cocktail bar Hà Nội"] },
       { "nhu": "Nhảy, nghe DJ", "quan": ["aplus-hanoi", "hero-club", "1900-le-theatre", "weeknd-hanoi"], "trang": ["club-ha-noi/", "Club Hà Nội"] },
-      { "nhu": "Nghe jazz sống", "quan": ["binh-minh-jazz-club"], "trang": ["blog/jazz-bar-ha-noi/", "Jazz bar Hà Nội"] },
+      { "nhu": "Nghe jazz sống", "quan": ["binh-minh-jazz-club"], "trang": ["jazz-bar-ha-noi/", "Jazz bar Hà Nội"] },
       { "nhu": "Bia thủ công, ngồi thoải mái", "quan": ["turtle-lake-brewing-company"], "trang": ["pub-ha-noi/", "Pub Hà Nội"] },
       { "nhu": "Tiếp khách, đi nhóm công ty", "quan": ["angelina-sofitel-legend-metropole"], "trang": ["bar-tiep-khach-ha-noi/", "Bar tiếp khách Hà Nội"] }
     ],
@@ -38,16 +38,16 @@
   "bar-da-nang/": {
     "title": "Bar Đà Nẵng: {n} quán rooftop, beach club, cocktail ({nam})",
     "desc": "Bar Đà Nẵng: {n} quán gồm rooftop Sơn Trà, cocktail bar Hải Châu, beach club Ngũ Hành Sơn. Xem mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
-    "khu": "Cocktail bar ở Hải Châu, rooftop ở Sơn Trà, beach club ở Ngũ Hành Sơn",
+    "khu": "Cocktail bar tập trung ở Hải Châu, rooftop nhiều ở Sơn Trà và Hải Châu, beach club ở Ngũ Hành Sơn",
     "chon": [
       { "nhu": "Ngắm sông Hàn, biển Mỹ Khê", "quan": ["endless-summer-rooftop-bar-va-lounge-da-nang", "sky-21-bar-va-bistro", "horizon-bar"], "trang": ["rooftop-bar-da-nang/", "Rooftop bar Đà Nẵng"] },
       { "nhu": "Ngồi sát biển", "quan": ["vive-oceane-beach-club", "maia-beach-bar"], "trang": ["beach-club-da-nang/", "Beach club Đà Nẵng"] },
-      { "nhu": "Uống cocktail, ngồi nói chuyện", "quan": ["te-cocktail-bar", "linger-cocktail-on-da-trolley", "van-cocktail-bar"], "trang": ["cocktail-bar-da-nang/", "Cocktail bar Đà Nẵng"] },
-      { "nhu": "Nghe nhạc sống, jazz", "quan": ["on-the-radio-bar", "the-1920-s-lounge"], "trang": ["pub-da-nang/", "Pub Đà Nẵng"] },
+      { "nhu": "Uống cocktail, ngồi nói chuyện", "quan": ["te-cocktail-bar", "linger-cocktail-on-da-trolley"], "trang": ["cocktail-bar-da-nang/", "Cocktail bar Đà Nẵng"] },
+      { "nhu": "Nghe nhạc sống, jazz", "quan": ["on-the-radio-bar", "the-1920-s-lounge"] },
       { "nhu": "Nhảy, nghe DJ", "quan": ["new-golden-pine-pub-va-club", "sky36"], "trang": ["club-da-nang/", "Club Đà Nẵng"] }
     ],
     "faq": [
-      { "q": "Bar nào ở Đà Nẵng mở đến 2 giờ sáng?", "a": "On The Radio Bar mở {gio:on-the-radio-bar} và có nhạc sống, Vấn Cocktail Bar mở {gio:van-cocktail-bar}. Cả hai ở Hải Châu. Giờ có thể đổi vào ngày lễ, bạn gọi 0838 000 222 để hỏi lại." },
+      { "q": "Bar nào ở Đà Nẵng mở đến 2 giờ sáng?", "a": "On The Radio Bar ở Hải Châu mở {gio:on-the-radio-bar} và có nhạc sống. Giờ có thể đổi vào ngày lễ, bạn gọi 0838 000 222 để hỏi lại." },
       { "q": "Rooftop nào ở Đà Nẵng mở từ chiều để ngắm hoàng hôn?", "a": "Endless Summer trên tầng 25 mở {gio:endless-summer-rooftop-bar-va-lounge-da-nang}, nhìn ra sông Hàn. Sky 21 Bar & Bistro trên tầng 21 mở {gio:sky-21-bar-va-bistro}, hướng ra biển Mỹ Khê." },
       { "q": "Muốn ngồi bar sát biển Đà Nẵng thì đi đâu?", "a": "Khu Ngũ Hành Sơn có hai lựa chọn: Maia Beach Bar mở {gio:maia-beach-bar}, Vive Océane Beach Club mở {gio:vive-oceane-beach-club}. Maia hợp nếu bạn muốn ở lại khuya hơn." }
     ]
@@ -60,10 +60,10 @@
       { "nhu": "Ngắm vịnh từ trên cao", "quan": ["skylight-nha-trang", "altitude-rooftop-bar"], "trang": ["rooftop-bar-nha-trang/", "Rooftop bar Nha Trang"] },
       { "nhu": "Ngồi trên bãi biển", "quan": ["sailing-club-nha-trang", "louisiane-brewhouse"] },
       { "nhu": "Nhảy, nghe DJ", "quan": ["hk-club-nha-trang", "paradise-club"], "trang": ["club-nha-trang/", "Club Nha Trang"] },
-      { "nhu": "Xem thể thao, nghe ban nhạc", "quan": ["booze-cruise-sports-bar-va-grill"], "trang": ["pub-nha-trang/", "Pub Nha Trang"] }
+      { "nhu": "Pub, uống bia", "quan": [], "trang": ["pub-nha-trang/", "Pub Nha Trang"] }
     ],
     "faq": [
-      { "q": "Bar nào ở Nha Trang mở khuya nhất?", "a": "Trong các quán đã xác nhận giờ, Booze Cruise mở {gio:booze-cruise-sports-bar-va-grill}, Sailing Club mở {gio:sailing-club-nha-trang}. Booze Cruise là pub thể thao, Sailing Club nằm ngay trên bãi biển." },
+      { "q": "Bar nào ở Nha Trang mở khuya nhất?", "a": "Trong các quán đã xác nhận giờ, Sailing Club mở {gio:sailing-club-nha-trang}. Ban ngày đây là chỗ ăn uống trên bãi biển, buổi tối chuyển sang nhạc DJ." },
       { "q": "Nên chọn Skylight hay Altitude ở Nha Trang?", "a": "Skylight mở {gio:skylight-nha-trang}, có DJ và nhạc EDM, hợp nhóm muốn sôi động. Altitude trên tầng 28 khách sạn Sheraton mở {gio:altitude-rooftop-bar}, hợp ngồi ngắm vịnh." },
       { "q": "Quán nào ở Nha Trang có bia tự nấu?", "a": "Louisiane Brewhouse là nhà hàng kiêm xưởng bia thủ công sát biển, bia nấu tại chỗ. Tối thứ Sáu và thứ Bảy quán có nhạc sống.", "can": ["louisiane-brewhouse"] }
     ]
@@ -71,15 +71,15 @@
   "bar-vung-tau/": {
     "title": "Bar Vũng Tàu: {n} quán rooftop, cocktail, pub ({nam})",
     "desc": "Bar Vũng Tàu: {n} quán gồm rooftop nhìn ra Bãi Sau, cocktail bar gần Bãi Trước, club. Xem mức chi, khu vực, đặt bàn không cần cọc qua TopChill.",
-    "khu": "Pub và rooftop gần Bãi Sau, cocktail bar gần Bãi Trước",
+    "khu": "Nhiều pub và rooftop gần Bãi Sau, nhiều cocktail bar gần Bãi Trước",
     "chon": [
       { "nhu": "Ngắm biển từ trên cao", "quan": ["oasky-restaurant-va-lounge", "breeze-rooftop-bar", "on-the-top-bar-ibis-styles"], "trang": ["rooftop-bar-vung-tau/", "Rooftop bar Vũng Tàu"] },
       { "nhu": "Uống cocktail, ngồi nói chuyện", "quan": ["no-21-eatery-va-bar", "deja-vu-cocktail-bar", "anora-cocktail-bar"], "trang": ["cocktail-bar-vung-tau/", "Cocktail bar Vũng Tàu"] },
-      { "nhu": "Pub gần Bãi Sau", "quan": ["anchor-bar-thuy-van", "la-sirena-bar-va-grill"], "trang": ["bar-bai-sau/", "Bar Bãi Sau"] },
-      { "nhu": "Nhảy, nhạc sàn", "quan": ["tgt-disco-club"], "trang": ["club-vung-tau/", "Club Vũng Tàu"] }
+      { "nhu": "Pub gần Bãi Sau", "quan": ["la-sirena-bar-va-grill"], "trang": ["bar-bai-sau/", "Bar Bãi Sau"] },
+      { "nhu": "Nhảy, nhạc sàn", "quan": [], "trang": ["club-vung-tau/", "Club Vũng Tàu"] }
     ],
     "faq": [
-      { "q": "Đi bar ở Vũng Tàu nên chọn Bãi Sau hay Bãi Trước?", "a": "Bãi Sau hợp nếu bạn ở khách sạn gần biển và thích pub hoặc rooftop, như Anchor Bar, OASKY. Gần Bãi Trước có nhiều quán cocktail nhỏ hơn, như No 21 Eatery & Bar và Déjà Vu.", "can": ["anchor-bar-thuy-van", "oasky-restaurant-va-lounge", "no-21-eatery-va-bar", "deja-vu-cocktail-bar"] },
+      { "q": "Đi bar ở Vũng Tàu nên chọn Bãi Sau hay Bãi Trước?", "a": "Bãi Sau hợp nếu bạn ở khách sạn gần biển và thích pub hoặc rooftop, như La Sirena, OASKY. Gần Bãi Trước có nhiều quán cocktail nhỏ hơn, như No 21 Eatery & Bar và Déjà Vu.", "can": ["la-sirena-bar-va-grill", "oasky-restaurant-va-lounge", "no-21-eatery-va-bar", "deja-vu-cocktail-bar"] },
       { "q": "Cocktail bar nào ở Vũng Tàu mở sau nửa đêm?", "a": "Déjà Vu Cocktail Bar mở {gio:deja-vu-cocktail-bar}. Các quán khác chưa có giờ xác nhận, bạn gọi 0838 000 222 để hỏi trước khi đi." },
       { "q": "Quán nào ở Vũng Tàu có mức chi thấp?", "a": "Trong danh sách, Anora Cocktail Bar có mức chi tham khảo khoảng 100.000đ–300.000đ, No 21 Eatery & Bar khoảng 100.000đ–500.000đ mỗi người.", "can": ["anora-cocktail-bar", "no-21-eatery-va-bar"] }
     ]
@@ -89,32 +89,32 @@
     "desc": "Bar Hải Phòng: {n} quán gồm cocktail bar Lê Chân, pub và club Hồng Bàng, quán ở Cát Bà. Xem mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
     "khu": "Đông quán nhất: Hồng Bàng và Lê Chân, có thêm quán ở Cát Bà",
     "chon": [
-      { "nhu": "Uống cocktail", "quan": ["atelier-cocktail-bar", "eyeconic-cocktail-club", "eywa-cocktail-va-eatery"], "trang": ["cocktail-bar-hai-phong/", "Cocktail bar Hải Phòng"] },
-      { "nhu": "Bia thủ công, pub", "quan": ["t-pub-craft-beer-station", "buzz-pub", "guzzle-pub-va-cafe"], "trang": ["pub-hai-phong/", "Pub Hải Phòng"] },
+      { "nhu": "Uống cocktail", "quan": ["atelier-cocktail-bar", "eyeconic-cocktail-club"], "trang": ["cocktail-bar-hai-phong/", "Cocktail bar Hải Phòng"] },
+      { "nhu": "Bia thủ công, pub", "quan": ["t-pub-craft-beer-station", "buzz-pub"], "trang": ["pub-hai-phong/", "Pub Hải Phòng"] },
       { "nhu": "Ngắm thành phố từ trên cao", "quan": ["endless-summer-rooftop-bar-va-lounge-hai-phong"] },
-      { "nhu": "Đi chơi đêm, nhảy", "quan": ["fleur-d-or-maison-bar", "royal-disco"], "trang": ["club-hai-phong/", "Club Hải Phòng"] },
-      { "nhu": "Đang ở Cát Bà", "quan": ["cat-ba-sky-bar", "oasis-bar-cat-ba"] }
+      { "nhu": "Đi chơi đêm, nhảy", "quan": [], "trang": ["club-hai-phong/", "Club Hải Phòng"] },
+      { "nhu": "Đang ở Cát Bà", "quan": ["oasis-bar-cat-ba"] }
     ],
     "faq": [
-      { "q": "Cocktail bar nào ở Hải Phòng mở đến 2 giờ sáng?", "a": "Atelier Cocktail Bar mở {gio:atelier-cocktail-bar}, EYWA Cocktail & Eatery mở {gio:eywa-cocktail-va-eatery}, cả hai ở Lê Chân. Eyeconic Cocktail Club ở Hồng Bàng mở {gio:eyeconic-cocktail-club}." },
-      { "q": "Hải Phòng có rooftop bar không?", "a": "Có. Endless Summer nằm trên tầng 22 khách sạn Wink, Hồng Bàng, nhìn toàn thành phố. Ở Cát Bà có Cat Ba Sky Bar trên tầng mái khách sạn Sea Pearl.", "can": ["endless-summer-rooftop-bar-va-lounge-hai-phong", "cat-ba-sky-bar"] },
-      { "q": "Đi bar ở Cát Bà thì chọn quán nào?", "a": "Danh sách TopChill có Cat Ba Sky Bar và Oasis Bar Cát Bà, đều ở thị trấn Cát Bà. Hai quán chưa có giờ xác nhận, bạn gọi trước khi ra đảo.", "can": ["cat-ba-sky-bar", "oasis-bar-cat-ba"] }
+      { "q": "Cocktail bar nào ở Hải Phòng mở đến 2 giờ sáng?", "a": "Atelier Cocktail Bar ở Lê Chân mở {gio:atelier-cocktail-bar}. Eyeconic Cocktail Club ở Hồng Bàng mở {gio:eyeconic-cocktail-club}." },
+      { "q": "Hải Phòng có rooftop bar không?", "a": "Có. Endless Summer nằm trên tầng 22 khách sạn Wink, Hồng Bàng, nhìn toàn thành phố. Giờ mở cửa chưa có nguồn xác nhận, bạn gọi trước khi đi.", "can": ["endless-summer-rooftop-bar-va-lounge-hai-phong"] },
+      { "q": "Đi bar ở Cát Bà thì chọn quán nào?", "a": "Oasis Bar Cát Bà nằm ở thị trấn Cát Bà, hợp ghé sau ngày đi vịnh. Quán chưa có giờ xác nhận, bạn gọi trước khi đi.", "can": ["oasis-bar-cat-ba"] }
     ]
   },
   "bar-can-tho/": {
     "title": "Bar Cần Thơ: {n} quán club, cocktail, sky bar ({nam})",
     "desc": "Bar Cần Thơ: {n} quán, phần lớn ở Ninh Kiều, gồm club, cocktail bar và sky bar khách sạn. Xem mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
-    "khu": "Hầu hết quán ở Ninh Kiều, một quán cocktail ở Bình Thủy",
+    "khu": "Các quán tập trung ở quận Ninh Kiều",
     "chon": [
-      { "nhu": "Uống cocktail, rượu vang", "quan": ["deja-vu-cocktail-va-wine-bar", "hiraeth-cocktail-bar-va-kitchen", "legi-cocktails-va-dining"], "trang": ["cocktail-bar-can-tho/", "Cocktail bar Cần Thơ"] },
+      { "nhu": "Uống cocktail, rượu vang", "quan": ["deja-vu-cocktail-va-wine-bar"], "trang": ["cocktail-bar-can-tho/", "Cocktail bar Cần Thơ"] },
       { "nhu": "Ngắm thành phố từ trên cao", "quan": ["iris-sky-bar", "holiday-one-sky-bar"] },
-      { "nhu": "Nghe DJ, xem ca sĩ khách mời", "quan": ["xk-club", "inu-beer-club-va-lounge", "777-club"], "trang": ["club-can-tho/", "Club Cần Thơ"] },
-      { "nhu": "Uống bia, đi nhóm", "quan": ["tiem-bia-nha-an", "thon-yang-ky"] }
+      { "nhu": "Nghe DJ, xem ca sĩ khách mời", "quan": ["777-club"], "trang": ["club-can-tho/", "Club Cần Thơ"] },
+      { "nhu": "Uống bia, đi nhóm", "quan": ["thon-yang-ky"] }
     ],
     "faq": [
-      { "q": "Bar nào ở Cần Thơ yên tĩnh để nói chuyện?", "a": "Déjà Vu - Cocktail & Wine Bar ở Ninh Kiều có không gian yên tĩnh, mở {gio:deja-vu-cocktail-va-wine-bar}. LEGI Cocktails & Dining ở Bình Thủy kết hợp ăn tối và cocktail, mở {gio:legi-cocktails-va-dining}." },
+      { "q": "Bar nào ở Cần Thơ yên tĩnh để nói chuyện?", "a": "Déjà Vu - Cocktail & Wine Bar ở Ninh Kiều có không gian yên tĩnh, mở {gio:deja-vu-cocktail-va-wine-bar}." },
       { "q": "Cần Thơ có sky bar không?", "a": "Có hai sky bar khách sạn ở Ninh Kiều: Iris Sky Bar trên sân thượng khách sạn Iris và Holiday One Sky Bar ở tầng 15 khách sạn Holiday One.", "can": ["iris-sky-bar", "holiday-one-sky-bar"] },
-      { "q": "Đi club ở Cần Thơ chọn quán nào?", "a": "XK Club và INU Beer Club & Lounge đều ở Ninh Kiều, có DJ và nghệ sĩ khách mời. Lịch diễn thay đổi theo đêm, bạn hỏi tổng đài trước khi chọn ngày.", "can": ["xk-club", "inu-beer-club-va-lounge"] }
+      { "q": "Đi club ở Cần Thơ chọn quán nào?", "a": "777 Club ở Ninh Kiều có ca sĩ, DJ và vũ đoàn biểu diễn. Lịch diễn thay đổi theo đêm, bạn hỏi tổng đài trước khi chọn ngày.", "can": ["777-club"] }
     ]
   },
   "bar-da-lat/": {
@@ -123,44 +123,41 @@
     "khu": "Gần như tất cả quán nằm ở trung tâm, quanh chợ và hồ Xuân Hương",
     "chon": [
       { "nhu": "Cocktail bar nhỏ, kín đáo", "quan": ["fox-s-den", "on-the-rocks-cocktail-bar", "the-balcony-speakeasy-bar"], "trang": ["cocktail-bar-da-lat/", "Cocktail bar Đà Lạt"] },
-      { "nhu": "Nghe acoustic, jazz", "quan": ["woody-classic-bar", "heyla-cocktail-bar"] },
-      { "nhu": "Pub, nhạc sống", "quan": ["the-escape-bar-va-cafe", "b21-bar"], "trang": ["pub-da-lat/", "Pub Đà Lạt"] },
+      { "nhu": "Nghe acoustic, jazz", "quan": ["woody-classic-bar"] },
       { "nhu": "Nhảy đến khuya", "quan": ["rain-night-club"], "trang": ["club-da-lat/", "Club Đà Lạt"] }
     ],
     "faq": [
-      { "q": "Bar ở Đà Lạt có mở khuya không?", "a": "Có, nhưng ít. Trong các quán đã xác nhận giờ, Rain Night Club mở {gio:rain-night-club}, còn The Escape Bar & Café mở {gio:the-escape-bar-va-cafe}." },
-      { "q": "Bar nào ở Đà Lạt hợp đi hai người?", "a": "Fox's Den nằm dưới tầng hầm trong hẻm trung tâm, quầy nhỏ, nhạc acoustic và indie. Woody Classic Bar gần hồ Xuân Hương mang phong cách cổ điển, có jazz và acoustic.", "can": ["fox-s-den", "woody-classic-bar"] },
-      { "q": "Đi bar Đà Lạt buổi chiều được không?", "a": "Được. The Escape Bar & Café mở {gio:the-escape-bar-va-cafe}, có nhạc sống country, blues và rock. Bạn gọi trước để hỏi giờ ban nhạc chơi." }
+      { "q": "Bar ở Đà Lạt có mở khuya không?", "a": "Có, nhưng ít. Trong các quán đã xác nhận giờ, Rain Night Club mở {gio:rain-night-club}." },
+      { "q": "Bar nào ở Đà Lạt hợp đi hai người?", "a": "Fox's Den nằm dưới tầng hầm trong hẻm trung tâm, quầy nhỏ, nhạc acoustic và indie. Woody Classic Bar gần hồ Xuân Hương mang phong cách cổ điển, có jazz và acoustic.", "can": ["fox-s-den", "woody-classic-bar"] }
     ]
   },
   "bar-hue/": {
-    "title": "Bar Huế: {n} quán phố Tây, pub, rooftop ({nam})",
+    "title": "Bar Huế: {n} quán phố Tây, pub, rooftop, đặt bàn ({nam})",
     "desc": "Bar Huế: {n} quán, phần lớn quanh phố Tây, gồm pub, club, bia thủ công và rooftop khách sạn. Xem mức chi, giờ mở và đặt bàn bar Huế qua TopChill.",
     "khu": "Phần lớn quán ở khu phố Tây, phường Thuận Hóa",
     "chon": [
-      { "nhu": "Ngắm thành phố từ trên cao", "quan": ["zenith-bar", "barlab"] },
-      { "nhu": "Bia thủ công, bia sân vườn", "quan": ["imperial-craft-bia-brewpub", "century-pub-va-beer-garden"], "trang": ["pub-hue/", "Pub Huế"] },
+      { "nhu": "Ngắm thành phố từ trên cao", "quan": ["zenith-bar"] },
+      { "nhu": "Bia thủ công", "quan": ["imperial-craft-bia-brewpub"], "trang": ["pub-hue/", "Pub Huế"] },
       { "nhu": "Nhảy, nghe DJ", "quan": ["brown-eyes-bar", "dong-bar"], "trang": ["club-hue/", "Club Huế"] },
       { "nhu": "Pub phố Tây, nhạc acoustic", "quan": ["dmz-bar-va-restaurant", "ta-vet-coffee-va-pub"], "trang": ["bar-pho-tay-hue/", "Bar phố Tây Huế"] }
     ],
     "faq": [
-      { "q": "Phố Tây Huế có những bar nào?", "a": "Khu này có DMZ Bar & Restaurant, Brown Eyes Bar, Đông Bar, Tà Vẹt Coffee & Pub và Century Pub & Beer Garden. Các quán cùng khu nên bạn có thể ghé hai quán trong một tối.", "can": ["dmz-bar-va-restaurant", "brown-eyes-bar", "dong-bar", "ta-vet-coffee-va-pub", "century-pub-va-beer-garden"] },
+      { "q": "Phố Tây Huế có những bar nào?", "a": "Khu này có DMZ Bar & Restaurant, Brown Eyes Bar, Đông Bar và Tà Vẹt Coffee & Pub. Các quán cùng khu nên bạn có thể ghé hai quán trong một tối.", "can": ["dmz-bar-va-restaurant", "brown-eyes-bar", "dong-bar", "ta-vet-coffee-va-pub"] },
       { "q": "Rooftop bar nào ở Huế cao nhất?", "a": "Trong danh sách TopChill là Zenith Bar trên tầng 34 khách sạn Meliá Vinpearl Hue, mở {gio:zenith-bar}. Đến trước hoàng hôn thì nhìn được cả lúc thành phố lên đèn." },
       { "q": "Uống bia thủ công ở Huế thì đi đâu?", "a": "Imperial Craft Bia Brewpub ở trung tâm Huế có 14 vòi bia, phần lớn nấu tại chỗ, mở {gio:imperial-craft-bia-brewpub}." }
     ]
   },
   "bar-phu-quoc/": {
     "title": "Bar Phú Quốc: {n} beach bar, rooftop, club ({nam})",
-    "desc": "Bar Phú Quốc: {n} quán gồm beach bar Bãi Trường, rooftop ngắm hoàng hôn, club Sunset Town. Xem mức chi, giờ mở, đặt bàn bar Phú Quốc không cần cọc.",
+    "desc": "Bar Phú Quốc: {n} quán gồm beach bar Bãi Trường, rooftop ngắm hoàng hôn, quán ở Dương Đông. Xem mức chi, giờ mở, đặt bàn bar Phú Quốc không cần cọc.",
     "khu": "Ba cụm chính: Bãi Trường, Dương Đông và Sunset Town (An Thới)",
     "chon": [
       { "nhu": "Ngắm hoàng hôn từ trên cao", "quan": ["ink-360-rooftop-bar", "chuon-chuon-bistro-va-skybar", "times-corner-sky-bar"], "trang": ["rooftop-bar-phu-quoc/", "Rooftop bar Phú Quốc"] },
       { "nhu": "Ngồi trên bãi biển", "quan": ["ocsen-beach-bar-va-club", "sailing-club-phu-quoc", "sunset-beach-bar-va-restaurant"], "trang": ["beach-club-phu-quoc/", "Beach club Phú Quốc"] },
-      { "nhu": "Uống cocktail, bia thủ công", "quan": ["bittersweet-va-co", "happy-bear-beer-bar"], "trang": ["pub-phu-quoc/", "Pub Phú Quốc"] },
-      { "nhu": "Nhảy, nghe DJ", "quan": ["teatro-club"] }
+      { "nhu": "Uống cocktail, bia thủ công", "quan": ["bittersweet-va-co", "happy-bear-beer-bar"] }
     ],
     "faq": [
-      { "q": "Đi bar ở Phú Quốc nên chọn khu nào?", "a": "Chọn theo chỗ bạn ở. Bãi Trường có OCSEN và INK 360, Dương Đông có Sunset Beach Bar và Chuồn Chuồn, phía nam đảo có Teatro Club và Times Corner Sky Bar ở Sunset Town. Các khu cách xa nhau nên khó đi hai khu trong một tối.", "can": ["ocsen-beach-bar-va-club", "ink-360-rooftop-bar", "sunset-beach-bar-va-restaurant", "chuon-chuon-bistro-va-skybar", "teatro-club", "times-corner-sky-bar"] },
+      { "q": "Đi bar ở Phú Quốc nên chọn khu nào?", "a": "Chọn theo chỗ bạn ở. Bãi Trường có OCSEN và INK 360, Dương Đông có Sunset Beach Bar và Chuồn Chuồn, phía nam đảo có Times Corner Sky Bar ở Sunset Town. Các khu cách xa nhau nên khó đi hai khu trong một tối.", "can": ["ocsen-beach-bar-va-club", "ink-360-rooftop-bar", "sunset-beach-bar-va-restaurant", "chuon-chuon-bistro-va-skybar", "times-corner-sky-bar"] },
       { "q": "Bar nào ở Phú Quốc mở sau 23h?", "a": "Sunset Beach Bar & Restaurant ở Dương Đông mở {gio:sunset-beach-bar-va-restaurant}, OCSEN Beach Bar & Club ở Bãi Trường mở {gio:ocsen-beach-bar-va-club}." },
       { "q": "Rooftop nào ở Phú Quốc ngắm hoàng hôn?", "a": "INK 360 trên tầng 19 khách sạn InterContinental ở Bãi Trường mở {gio:ink-360-rooftop-bar}. Chuồn Chuồn trên đồi Sao Mai, Dương Đông mở {gio:chuon-chuon-bistro-va-skybar}, hợp nếu bạn muốn đến từ sớm." }
     ]
@@ -170,14 +167,14 @@
     "desc": "Bar Hạ Long: {n} quán gồm club, beach club Bãi Cháy và cocktail bar Hồng Gai. Xem mức chi, giờ mở, đặt bàn bar Hạ Long không cần cọc qua TopChill.",
     "khu": "Club, pub, beach club ở Bãi Cháy; cocktail bar ở Hồng Gai",
     "chon": [
-      { "nhu": "Ngắm vịnh từ trên cao", "quan": ["on-the-rocks", "sky21-bar-va-lounge", "skylight-restaurant-va-pool-bar"], "trang": ["rooftop-bar-ha-long/", "Rooftop bar Hạ Long"] },
+      { "nhu": "Ngắm vịnh từ trên cao", "quan": ["on-the-rocks"], "trang": ["rooftop-bar-ha-long/", "Rooftop bar Hạ Long"] },
       { "nhu": "Uống cocktail, ngồi nói chuyện", "quan": ["love-drunkery-cocktail-bar", "circle-mixology-va-bar"], "trang": ["cocktail-bar-ha-long/", "Cocktail bar Hạ Long"] },
-      { "nhu": "Nhảy, nghe DJ", "quan": ["h-club", "new-square-bar", "fom-club"], "trang": ["club-ha-long/", "Club Hạ Long"] },
+      { "nhu": "Nhảy, nghe DJ", "quan": ["h-club", "new-square-bar"], "trang": ["club-ha-long/", "Club Hạ Long"] },
       { "nhu": "Ngồi sát bãi biển", "quan": ["valley-beach-club", "chill-beach-bar"], "trang": ["bar-bai-chay/", "Bar Bãi Cháy"] }
     ],
     "faq": [
       { "q": "Đi bar ở Hạ Long nên chọn Bãi Cháy hay Hồng Gai?", "a": "Bãi Cháy có nhiều club, pub và beach club, gần khu khách sạn. Hồng Gai ở bên kia cầu Bãi Cháy, hợp nếu bạn tìm cocktail bar như Love Drunkery hoặc Circle Mixology & Bar.", "can": ["love-drunkery-cocktail-bar", "circle-mixology-va-bar"] },
-      { "q": "Bar nào ở Hạ Long mở sau nửa đêm?", "a": "Love Drunkery Cocktail Bar mở {gio:love-drunkery-cocktail-bar}, Circle Mixology & Bar mở {gio:circle-mixology-va-bar}, đều ở Hồng Gai. Ở Bãi Cháy có The Mine Bar mở {gio:the-mine-bar}." },
+      { "q": "Bar nào ở Hạ Long mở sau nửa đêm?", "a": "Love Drunkery Cocktail Bar mở {gio:love-drunkery-cocktail-bar}, Circle Mixology & Bar mở {gio:circle-mixology-va-bar}, đều ở Hồng Gai." },
       { "q": "Club nào ở Hạ Long hợp nhóm đông?", "a": "H Club ở Bãi Cháy có sức chứa khoảng 1.200 khách. Nhóm từ 10 người nên gọi trước để tổng đài hỏi bàn ngồi chung.", "can": ["h-club"] }
     ]
   },
@@ -222,7 +219,7 @@
       { "nhu": "Đêm diễn lớn, live band", "quan": ["1900-le-theatre"], "trang": ["bar-vip-ha-noi/", "Bar có bàn VIP Hà Nội"] }
     ],
     "faq": [
-      { "q": "Club nào ở Hà Nội chơi hip-hop?", "a": "Weeknd Hanoi ở Hoàn Kiếm chơi hip-hop, R&B và trap, mở {gio:weeknd-hanoi}." },
+      { "q": "Đi club Hà Nội đầu tuần thì chọn quán nào?", "a": "Bạn nên gọi hỏi trước vì vài club nghỉ đầu tuần. Weeknd Hanoi chỉ mở từ Thứ Năm đến Chủ nhật, Cosmos Club nghỉ thứ Hai. Tổng đài 0838 000 222 hỏi giúp quán nào mở đúng đêm bạn đi.", "can": ["weeknd-hanoi", "cosmos-club"] },
       { "q": "Đi club Hà Nội có cần mang giấy tờ không?", "a": "Nên mang CCCD bản gốc. APLUS HANOI chỉ nhận khách từ 18 tuổi và kiểm giấy tờ ở cửa, không nhận ảnh chụp hay bản photo.", "can": ["aplus-hanoi"] },
       { "q": "Club nào ở Hà Nội rộng nhất?", "a": "Theo sức chứa đã công bố trong danh sách, 1900 Le Théâtre ở Hoàn Kiếm khoảng 1.500 khách, APLUS HANOI ở Ba Đình khoảng 800 khách.", "can": ["1900-le-theatre", "aplus-hanoi"] }
     ]
@@ -247,16 +244,16 @@
   "rooftop-bar-sai-gon/": {
     "title": "Rooftop bar Sài Gòn: {n} quán Quận 1, Quận 3 ({nam})",
     "desc": "Rooftop bar Sài Gòn: {n} quán có view trung tâm như Social Club, Chill Skybar, Saigon Saigon. So sánh mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
-    "khu": "Phần lớn ở Quận 1, Social Club ở Quận 3",
+    "khu": "Phần lớn ở Quận 1, hai quán ở Quận 3",
     "chon": [
       { "nhu": "Đến từ chiều, ngắm hoàng hôn", "quan": ["social-club-rooftop-bar", "banana-mama-rooftop-bar-va-kitchen-saigon"] },
       { "nhu": "Sôi động, có DJ", "quan": ["chill-skybar"] },
-      { "nhu": "Có ban nhạc", "quan": ["saigon-saigon-rooftop-bar", "rooftop-garden-bar-rex-hotel"] },
+      { "nhu": "Có ban nhạc", "quan": ["saigon-saigon-rooftop-bar"] },
       { "nhu": "Gần phố Tây", "quan": ["the-view-rooftop-bar"], "trang": ["bar-quan-1/", "Bar Quận 1"] }
     ],
     "faq": [
-      { "q": "Rooftop nào ở Sài Gòn có nhạc sống?", "a": "Saigon Saigon Rooftop Bar trên khách sạn Caravelle có ban nhạc. Rooftop Garden Bar ở tầng 5 khách sạn Rex có nhạc sống mỗi tối, thường là nhạc xưa. Bạn hỏi giờ ban nhạc chơi khi đặt bàn.", "can": ["saigon-saigon-rooftop-bar", "rooftop-garden-bar-rex-hotel"] },
-      { "q": "Rooftop Sài Gòn nào mở cửa sớm?", "a": "Social Club Rooftop Bar ở Quận 3 mở {gio:social-club-rooftop-bar}. Các rooftop khác trong danh sách chưa có giờ xác nhận, bạn gọi trước nếu muốn đến trước 18h." }
+      { "q": "Rooftop nào ở Sài Gòn có nhạc sống?", "a": "Saigon Saigon Rooftop Bar trên khách sạn Caravelle có ban nhạc. Bạn cũng có thể xem Rooftop Garden Bar ở tầng 5 khách sạn Rex, quán sân vườn trên cao có nhạc sống mỗi tối. Bạn hỏi giờ ban nhạc chơi khi đặt bàn.", "can": ["saigon-saigon-rooftop-bar", "rooftop-garden-bar-rex-hotel"] },
+      { "q": "Quận 3 có rooftop bar nào?", "a": "Social Club Rooftop Bar trên tầng 24 Hôtel des Arts Saigon mở {gio:social-club-rooftop-bar}. Hợp Sky Bar cũng ở Quận 3 nhưng chưa có giờ xác nhận, bạn gọi trước khi đi.", "can": ["hop-sky-bar"] }
     ]
   },
   "bar-hoan-kiem/": {
