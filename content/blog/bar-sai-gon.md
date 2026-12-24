@@ -3,21 +3,21 @@ title: "Bar Sài Gòn: 15 rooftop, speakeasy, jazz bar nên đi"
 description: "Bar Sài Gòn nào đáng đi? 15 rooftop, lounge Landmark 81, speakeasy, jazz bar và club Quận 1 kèm địa chỉ, mức chi, đặt bàn không cần cọc."
 keyword: "bar sài gòn"
 date: 2026-11-14
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Bar Sài Gòn trên sân thượng nhìn ra trung tâm Quận 1 về đêm"
 tags: [Sài Gòn, Rooftop, Speakeasy]
 city: sg
-bars: [saigon-saigon-rooftop-bar, chill-skybar, social-club-rooftop-bar, banana-mama-rooftop-bar-va-kitchen-saigon, blank-lounge, rooftop-garden-bar-rex-hotel, 2-lam-son, stir, snuffbox-speakeasy, the-rabbit-hole, drinking-va-healing, firkin-bar, sax-n-art-jazz-club, apocalypse-now, heart-of-darkness-craft-brewery]
+bars: [saigon-saigon-rooftop-bar, chill-skybar, social-club-rooftop-bar, banana-mama-rooftop-bar-va-kitchen-saigon, blank-lounge, rooftop-garden-bar-rex-hotel, 2-lam-son, stir, snuffbox-speakeasy, the-enigma-mansion, drinking-va-healing, firkin-bar, carmen-bar, apocalypse-now, heart-of-darkness-craft-brewery]
 author: "Ban biên tập TopChill"
 ---
-**Bar Sài Gòn** đa dạng nhất cả nước: rooftop khách sạn nhìn ra Nhà hát Thành phố, lounge trên tầng 75 Landmark 81, speakeasy ẩn sau bốt điện thoại hay cầu thang không biển hiệu, jazz club có nhạc sống mỗi tối và club mở tới gần sáng. Phần lớn quán nằm trong Quận 1, đi bộ hoặc đi xe vài phút là tới. Bài này gom 15 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+**Bar Sài Gòn** đa dạng nhất cả nước: rooftop khách sạn nhìn ra Nhà hát Thành phố, lounge trên tầng 75 Landmark 81, speakeasy ẩn trong tòa nhà cũ hay sau cầu thang không biển hiệu, quán nhạc sống mỗi tối và club mở tới gần sáng. Phần lớn quán nằm trong Quận 1, đi bộ hoặc đi xe vài phút là tới. Bài này gom 15 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/): phố đi bộ Nguyễn Huệ, điểm pháo hoa và tiệc trên Social Club Rooftop Bar.
 
 ## Bar Sài Gòn tập trung ở đâu?
 
-- **Quanh Công trường Lam Sơn, Nguyễn Huệ, Lê Lợi:** rooftop khách sạn cổ điển, lounge sang trọng và jazz club.
+- **Quanh Công trường Lam Sơn, Nguyễn Huệ, Lê Lợi:** rooftop khách sạn cổ điển và lounge sang trọng.
 - **Quanh chợ Bến Thành, Lê Thánh Tôn, Tôn Thất Đạm:** nhiều cocktail bar và speakeasy nhỏ.
 - **Phố Tây Bùi Viện, Phạm Ngũ Lão:** rooftop giá mềm, quán đông khách du lịch.
 - **Bình Thạnh, Thảo Điền:** Landmark 81 và các quán cocktail yên tĩnh hơn.
@@ -33,6 +33,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 - Mức chi tham khảo: từ 450.000đ/người
 
 ![Saigon Saigon Rooftop Bar trên sân thượng khách sạn Caravelle, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
+*Sân thượng của Saigon Saigon Rooftop Bar.*
 
 ### Chill Skybar
 
@@ -44,7 +45,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) trên tầng 24 khách sạn Hôtel des Arts Saigon, 76-78 Nguyễn Thị Minh Khai, sang trọng với bàn cao, ghế bành và tầm nhìn rộng ra đường chân trời thành phố.
 
-- Giờ mở cửa: 15:00 – 00:00
+- Giờ mở cửa: 15:00 – 00:00, gọi 0838 000 222 xác nhận giờ từng ngày
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Banana Mama Rooftop Bar & Kitchen
@@ -60,6 +61,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 - Mức chi tham khảo: từ 350.000đ/người
 
 ![Blank Lounge trên tầng 75 Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp)
+*Blank Lounge trên tầng 75 Landmark 81.*
 
 ### Rooftop Garden Bar – Rex Hotel
 
@@ -87,14 +89,15 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-### The Rabbit Hole
+### The Enigma Mansion
 
-[The Rabbit Hole](/bar/the-rabbit-hole/) là bar ngầm ở tầng hầm 138 Nam Kỳ Khởi Nghĩa, lối vào đi qua một bốt điện thoại. Ánh sáng mờ, ghế nệm êm, có jazz sống tối thứ Hai, thứ Tư và Chủ nhật từ 20:00 đến 23:00.
+[The Enigma Mansion](/bar/the-enigma-mansion/) là cocktail bar ở phường Bến Nghé, nội thất theo phong cách châu Âu cổ điển. Thực đơn do các bartender từng dự cuộc thi World Class xây dựng, lấy cảm hứng từ văn hóa và nguyên liệu Việt Nam. Năm 2025 quán trở lại bảng Asia's 50 Best Bars 51–100, ở vị trí 93.
 
-- Giờ mở cửa: 18:00 – 02:00
-- Mức chi tham khảo: từ 400.000đ/người
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
+- Mức chi tham khảo: từ 350.000đ/người
 
-![Lối vào bar ngầm The Rabbit Hole, Sài Gòn](/img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp)
+![Sảnh chính The Enigma Mansion với quầy bar, kệ rượu và dãy bàn ghế, Quận 1, Sài Gòn – TopChill](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+*Sảnh chính của The Enigma Mansion.*
 
 ### Drinking & Healing
 
@@ -113,11 +116,15 @@ Nếu muốn thêm vài lựa chọn khác ở Quận 1: [Zion Sky Lounge & Dini
 
 ## Jazz, club và bia thủ công
 
-### Sax n' Art Jazz Club
+### Carmen Bar
 
-[Sax n' Art Jazz Club](/bar/sax-n-art-jazz-club/) là câu lạc bộ jazz lâu năm ở 28 Lê Lợi, do nghệ sĩ saxophone Trần Mạnh Tuấn làm chủ. Có nhạc sống mỗi tối, các set thường bắt đầu khoảng 20–21 giờ và kéo dài qua nửa đêm.
+[Carmen Bar](/bar/carmen-bar/) là quán nhạc sống lâu năm ở Quận 1, hoạt động từ đầu những năm 2000. Ban nhạc thường trực biểu diễn hằng đêm từ khoảng 21:00 với nhạc Latin, Flamenco và nhạc Pháp. Không gian đậm chất Tây Ban Nha, khách thường đứng dậy nhảy theo nhạc.
 
+- Giờ mở cửa: 19:00 – 01:00
 - Mức chi tham khảo: từ 300.000đ/người
+
+![Tầng lửng gỗ với đèn lồng và ánh đỏ ấm trong Carmen Bar, Quận 1, Sài Gòn – TopChill](/img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-02-topchill.webp)
+*Không gian gỗ và gạch thô của Carmen Bar.*
 
 ### Apocalypse Now
 
@@ -144,9 +151,9 @@ Muốn xem biểu diễn trực tiếp ở Bến Nghé thì có [Mirage Bar & Lo
 | Banana Mama | Rooftop | 102 Cống Quỳnh | Từ 450k/người |
 | 2 Lam Son | Lounge khách sạn | Park Hyatt, Lam Sơn | Từ 400k/người |
 | Stir | Cocktail bar | 136 Lê Thánh Tôn | Từ 300k/người |
-| The Rabbit Hole | Speakeasy, jazz | 138 Nam Kỳ Khởi Nghĩa | Từ 400k/người |
+| The Enigma Mansion | Cocktail bar cổ điển | Bến Nghé, Quận 1 | Từ 350k/người |
 | Firkin Bar | Whisky bar | 20 Mạc Thị Bưởi | Từ 350k/người |
-| Sax n' Art | Jazz club | 28 Lê Lợi | Từ 300k/người |
+| Carmen Bar | Nhạc sống, jazz bar | Quận 1 | Từ 300k/người |
 | Apocalypse Now | Club | 2B Thi Sách | Từ 550k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa và lịch nhạc có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
@@ -183,7 +190,7 @@ Mức chi tham khảo khoảng 300.000đ–550.000đ mỗi người trở lên c
 
 ### Sài Gòn có quán jazz nhạc sống không?
 
-Có. Sax n' Art Jazz Club (28 Lê Lợi) có nhạc sống mỗi tối, The Rabbit Hole có jazz sống tối thứ Hai, thứ Tư và Chủ nhật, Rooftop Garden Bar Rex có nhạc sống hằng đêm.
+Có. Carmen Bar có ban nhạc biểu diễn hằng đêm từ khoảng 21:00, Rooftop Garden Bar Rex có nhạc sống hằng đêm, Snuffbox Speakeasy có nhạc sống vào một số tối trong tuần.
 
 ### Đặt bàn bar Sài Gòn qua TopChill có cần cọc không?
 

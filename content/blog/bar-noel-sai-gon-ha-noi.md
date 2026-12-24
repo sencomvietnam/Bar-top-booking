@@ -7,12 +7,10 @@ updated: 2026-12-24
 cover: /img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Le Club Bar (Sofitel Legend Metropole), Hà Nội"
 tags: [Noel, Giáng sinh, Sài Gòn, Hà Nội, Đà Nẵng, Phú Quốc, Nha Trang]
-bars: [le-club-bar-sofitel-legend-metropole, angelina-sofitel-legend-metropole, ocsen-beach-bar-va-club, sailing-club-nha-trang, times-corner-sky-bar, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, cloud-sky-bar, social-club-rooftop-bar, canalis-club, cine-saigon, fetti-social-club, district-k, chill-skybar, saigon-saigon-rooftop-bar, eon-heli-bar, aplus-hanoi, 1900-le-theatre, hero-club, track-42, top-of-hanoi, the-summit-pan-pacific-hanoi, adm-club-da-nang, sky36, horizon-bar, the-top-bar-a-la-carte-da-nang-beach, on-the-radio-bar]
+bars: [le-club-bar-sofitel-legend-metropole, angelina-sofitel-legend-metropole, ocsen-beach-bar-va-club, sailing-club-nha-trang, times-corner-sky-bar, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, cloud-sky-bar, social-club-rooftop-bar, canalis-club, cine-saigon, fetti-social-club, district-k, chill-skybar, saigon-saigon-rooftop-bar, 2-lam-son, aplus-hanoi, 1900-le-theatre, hero-club, track-42, top-of-hanoi, the-summit-pan-pacific-hanoi, adm-club-da-nang, sky36, horizon-bar, the-top-bar-a-la-carte-da-nang-beach, on-the-radio-bar]
 author: "Ban biên tập TopChill"
 ---
 **Trả lời nhanh:** Đêm Noel 24/12/2026 (thứ Năm), bảy quán trên TopChill đã có chương trình. Hà Nội có [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) (Sofitel Legend Metropole). Phú Quốc có [OCSEN](/bar/ocsen-beach-bar-va-club/), [Sailing Club](/bar/sailing-club-phu-quoc/), [Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/) và [Times Corner Sky Bar](/bar/times-corner-sky-bar/). Nha Trang có [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/). Với các bar Sài Gòn và Đà Nẵng trong bài, đến ngày 23/12/2026 TopChill chưa tìm thấy nguồn nào nêu chương trình Noel riêng. Để giữ bàn, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
-
-![Không gian Le Club Bar (Sofitel Legend Metropole), jazz bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-02-topchill.webp)
 
 Bài này chỉ nêu giờ và giá khi có nguồn, kèm link ngay dưới bảng; ô nào chưa có nguồn, chúng tôi ghi "chưa xác minh". Lịch Phú Quốc lấy từ một trang tổng hợp sự kiện chép lại bài đăng của quán, nên bạn hãy gọi xác nhận trước khi đi. Từ mục "Chọn quán theo nhu cầu" trở xuống, giờ mở cửa, mức chi và loại nhạc là dữ liệu tham khảo của TopChill cho ngày thường, không phải chương trình đêm Noel. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -80,7 +78,7 @@ Chúng tôi chưa thấy nguồn nêu chương trình, vé và giá tiệc tối
 **Lounge, rooftop ngồi chill**
 - [Chill Skybar](/bar/chill-skybar/), Quận 1: có DJ, giờ mở cửa gọi tổng đài xác nhận, mức chi 350.000–1.250.000đ/người. Smart casual, không áo ba lỗ, không dép lê.
 - [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/), Quận 1: ban nhạc thường trú chơi nhạc sống. Giờ mở cửa gọi tổng đài xác nhận, mức chi 450.000–1.150.000đ/người.
-- [EON Heli Bar](/bar/eon-heli-bar/), Quận 1: ban nhạc sống và acoustic đầu tối, DJ về khuya. Giờ mở cửa gọi tổng đài xác nhận, mức chi 400.000–800.000đ/người.
+- [2 Lam Son](/bar/2-lam-son/), Quận 1: quầy bar ở tầng sảnh khách sạn Park Hyatt Sài Gòn, ánh sáng ấm, hợp để ngồi lâu và nói chuyện. Giờ mở cửa gọi tổng đài xác nhận.
 
 **Nhóm đông, công ty:** CINÉ Saigon (800 chỗ) và District K (khoảng 400 chỗ) là hai nơi có sức chứa ghi trong dữ liệu.
 
@@ -113,8 +111,6 @@ Năm quán dưới đây là lựa chọn TopChill có đủ thông tin cơ bả
 Ăn tối đêm Noel ở Đà Nẵng có thêm buffet "A Christmas Feast" 18:30–22:00 tại nhà hàng The Eatery, khách sạn Four Points, cùng khách sạn với Horizon Bar nhưng không phải chương trình của quầy bar. Nguồn: [Danang FantastiCity](https://danangfantasticity.com/en/discovery/christmas-2026-new-year-2027-2), xem ngày 23/12/2026.
 
 ![Không gian Sky36, Đà Nẵng](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
-
-![Không gian On The Radio Bar, pub ở Hải Châu, Đà Nẵng](/img/bars/dn/65-on-the-radio-bar/on-the-radio-bar-pub-da-nang-khong-gian-01-topchill.webp)
 
 ## Chọn quán theo nhóm đi
 

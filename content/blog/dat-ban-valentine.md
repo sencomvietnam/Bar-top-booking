@@ -3,14 +3,14 @@ title: "Đặt bàn Valentine 2027 ở bar Hà Nội và Sài Gòn"
 description: "Đặt bàn Valentine 2027 ở bar Hà Nội và Sài Gòn: chọn quán theo kiểu hẹn, mức chi tham khảo, hỏi gì trước khi đặt. Đặt qua TopChill không cần cọc."
 keyword: "đặt bàn valentine"
 date: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-24
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "Sân ngoài trời trên cao lúc chạng vạng tại Blank Lounge, Sài Gòn"
 tags: [Valentine, Hẹn hò, Hà Nội, Sài Gòn]
-bars: [cloud-sky-bar, the-haflington, ne-cocktail-bar, gallery-bespoke-cocktail-bar, binh-minh-jazz-club, angelina-sofitel-legend-metropole, blank-lounge, eon-heli-bar, saigon-saigon-rooftop-bar, sax-n-art-jazz-club, snuffbox-speakeasy, 2-lam-son, zion-sky-lounge-va-dining]
+bars: [cloud-sky-bar, the-haflington, ne-cocktail-bar, gallery-bespoke-cocktail-bar, binh-minh-jazz-club, angelina-sofitel-legend-metropole, blank-lounge, the-view-rooftop-bar, saigon-saigon-rooftop-bar, carmen-bar, snuffbox-speakeasy, 2-lam-son, zion-sky-lounge-va-dining]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Chọn quán theo kiểu hẹn: ngắm thành phố trên cao thì tìm rooftop hoặc sky lounge, thích nhạc sống thì chọn jazz bar, muốn yên tĩnh thì chọn cocktail bar hoặc speakeasy, muốn sang trọng thì chọn bar khách sạn. Valentine 2027 (14/02) rơi vào Chủ nhật, tức mùng Chín Tết Đinh Mùi, nên hãy gọi hỏi quán đã mở lại sau Tết và có chương trình gì chưa. Đặt bàn qua TopChill không cần cọc, tổng đài giữ bàn 24/7 ở số 0838 000 222.
+> **Trả lời nhanh:** Chọn theo kiểu hẹn: rooftop ngắm phố như Cloud Sky Bar, The View Rooftop Bar; nhạc sống ở Binh Minh Jazz Club, Carmen Bar; cocktail yên tĩnh ở The Haflington, Snuffbox. Valentine 2027 (14/02) rơi vào Chủ nhật, mùng Chín Tết, nên hãy hỏi quán đã mở lại chưa. Đặt qua TopChill không cần cọc, gọi 0838 000 222.
 
 Valentine 2027 rơi vào ngày 14/02/2027, một ngày Chủ nhật. Mùng Một Tết Đinh Mùi là 06/02/2027, nên Valentine rơi đúng mùng Chín, ngay sau kỳ nghỉ Tết. TopChill chưa nhận được thông tin chương trình Valentine của quán nào trong bài này, vì vậy hãy gọi hỏi sớm.
 
@@ -18,9 +18,9 @@ Theo kinh nghiệm chung (không phải số liệu của từng quán), dịp n
 
 ## Chọn kiểu quán theo kiểu hẹn
 
-**Ngắm thành phố từ trên cao.** Có Cloud Sky Bar (Hà Nội) cùng Blank Lounge, EON Heli Bar, Saigon Saigon Rooftop Bar và Zion Sky Lounge & Dining (Sài Gòn). Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
+**Ngắm thành phố từ trên cao.** Có Cloud Sky Bar (Hà Nội) cùng Blank Lounge, The View Rooftop Bar, Saigon Saigon Rooftop Bar và Zion Sky Lounge & Dining (Sài Gòn). Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
 
-**Nghe jazz sống.** Có Binh Minh Jazz Club (Hà Nội) và Sax n' Art Jazz Club (Sài Gòn). Đọc thêm [jazz bar](/blog/jazz-bar/).
+**Nghe nhạc sống.** Có Binh Minh Jazz Club (Hà Nội) và Carmen Bar (Sài Gòn, nhạc Latin, Flamenco). Đọc thêm [jazz bar](/blog/jazz-bar/).
 
 **Cocktail bar yên tĩnh, kiểu speakeasy.** Có The Haflington, Nê Cocktail Bar, Gallery Bespoke Cocktail Bar (Hà Nội) và Snuffbox Speakeasy (Sài Gòn). Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/), [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [speakeasy ở Việt Nam](/blog/speakeasy-viet-nam/).
 
@@ -37,9 +37,9 @@ Theo kinh nghiệm chung (không phải số liệu của từng quán), dịp n
 | Binh Minh Jazz Club | Hà Nội – Hoàn Kiếm | Jazz bar | Nghe jazz sống | 300.000đ – 1.200.000đ | [Xem quán](/bar/binh-minh-jazz-club/) |
 | Angelina (Sofitel Legend Metropole) | Hà Nội – Hoàn Kiếm | Whisky bar | Whisky, không gian sang trọng | 400.000đ – 1.100.000đ | [Xem quán](/bar/angelina-sofitel-legend-metropole/) |
 | Blank Lounge | Sài Gòn – Bình Thạnh | Lounge | Hoàng hôn trên cao | 350.000đ – 1.050.000đ | [Xem quán](/bar/blank-lounge/) |
-| EON Heli Bar | Sài Gòn – Quận 1 | Lounge | Ngắm toàn cảnh, nhạc sống | 400.000đ – 800.000đ | [Xem quán](/bar/eon-heli-bar/) |
+| The View Rooftop Bar | Sài Gòn – Quận 1 | Rooftop | Ngắm phố, đèn lồng, không khí thư thái | 500.000đ – 900.000đ | [Xem quán](/bar/the-view-rooftop-bar/) |
 | Saigon Saigon Rooftop Bar | Sài Gòn – Quận 1 | Rooftop | Nhạc sống, không gian xưa | 450.000đ – 1.150.000đ | [Xem quán](/bar/saigon-saigon-rooftop-bar/) |
-| Sax n' Art Jazz Club | Sài Gòn – Quận 1 (Bến Nghé) | Jazz bar | Nghe jazz sống | 300.000đ – 600.000đ | [Xem quán](/bar/sax-n-art-jazz-club/) |
+| Carmen Bar | Sài Gòn – Quận 1 | Bar nhạc sống | Nghe nhạc sống Latin, Flamenco | 300.000đ – 800.000đ | [Xem quán](/bar/carmen-bar/) |
 | Snuffbox Speakeasy | Sài Gòn – Quận 1 | Cocktail bar | Speakeasy, cocktail thủ công | 300.000đ – 800.000đ | [Xem quán](/bar/snuffbox-speakeasy/) |
 | 2 Lam Son | Sài Gòn – Quận 1 | Lounge | Bar khách sạn sang trọng | 400.000đ – 1.300.000đ | [Xem quán](/bar/2-lam-son/) |
 | Zion Sky Lounge & Dining | Sài Gòn – Quận 1 | Lounge | Ngắm view lúc hoàng hôn | Gọi tổng đài | [Xem quán](/bar/zion-sky-lounge-va-dining/) |
@@ -54,6 +54,8 @@ Cloud Sky Bar ở tầng 9 khách sạn JM Marvel Hotel & Spa, ngay trong khu ph
 
 ![Sân thượng chạng vạng, có trăng, biển tên Cloud Sky Bar, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
+*Sân thượng Cloud Sky Bar lúc chạng vạng.*
+
 Xem trang quán: [Cloud Sky Bar](/bar/cloud-sky-bar/).
 
 ### The Haflington – speakeasy giữa phố cổ
@@ -61,6 +63,8 @@ Xem trang quán: [Cloud Sky Bar](/bar/cloud-sky-bar/).
 The Haflington là quán cocktail kiểu speakeasy trên tầng trên của một ngôi nhà cũ giữa phố cổ. Không gian lấy cảm hứng từ các bảo tàng châu Âu, nổi bật với bộ xương khủng long cỡ lớn treo trên quầy bar. Quán tách biệt khỏi sự ồn ào bên ngoài.
 
 ![Bộ xương khủng long treo trên quầy bar The Haflington, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
+
+*Quầy bar The Haflington với bộ xương khủng long phía trên.*
 
 Xem trang quán: [The Haflington](/bar/the-haflington/).
 
@@ -78,6 +82,8 @@ Binh Minh Jazz Club là câu lạc bộ jazz lâu năm của Hà Nội, do ngh�
 
 ![Ban nhạc jazz chơi saxophone và piano tại Binh Minh Jazz Club, Hà Nội](/img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-02-topchill.webp)
 
+*Ban nhạc trên sân khấu Binh Minh Jazz Club.*
+
 Xem trang quán: [Binh Minh Jazz Club](/bar/binh-minh-jazz-club/).
 
 ### Angelina – whisky bar trong Sofitel Legend Metropole
@@ -90,9 +96,13 @@ Angelina là bar kiêm whisky lounge và nhà hàng ở tầng trệt khách s�
 
 Blank Lounge ở tầng 75–76 tòa Landmark 81, Bình Thạnh, được giới thiệu là nơi ngắm hoàng hôn Sài Gòn từ trên cao. Khu ngoài trời ở tầng 75 có vách kính nhô ra khỏi tòa nhà, cho tầm nhìn gần như toàn cảnh thành phố. Quán phục vụ cocktail và món ăn nhẹ; nên đặt chỗ trước nếu muốn ngồi vào giờ hoàng hôn. Xem trang quán: [Blank Lounge](/bar/blank-lounge/).
 
-### EON Heli Bar – lounge tầng 52 tòa Bitexco
+### The View Rooftop Bar – rooftop hai tầng giữa phố Tây
 
-EON Heli Bar ở tầng 52 tòa Bitexco Financial Tower, cùng tòa với nhà hàng EON51. Từ độ cao này có thể ngắm toàn cảnh trung tâm Sài Gòn khi uống bia, rượu mạnh hay cocktail. Đầu tối thường có ban nhạc sống, acoustic, về khuya chuyển sang nhạc sôi động với DJ. Xem trang quán: [EON Heli Bar](/bar/eon-heli-bar/).
+The View Rooftop Bar ở tầng 8–9 khách sạn Đức Vượng, Quận 1, là rooftop hai tầng lấy cảm hứng từ Hội An, có đèn neon, đèn lồng và tầm nhìn ra khu trung tâm. Không khí thư thái, hợp buổi hẹn muốn ngồi lâu. Giờ mở cửa: gọi 0838 000 222 xác nhận giờ. Xem trang quán: [The View Rooftop Bar](/bar/the-view-rooftop-bar/).
+
+![Sân thượng với giàn đèn lồng đỏ hình trái tim và bàn ghế tại The View Rooftop Bar, Quận 1, Sài Gòn](/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
+
+*Sân thượng The View về đêm, đèn lồng đỏ phía sau bàn ghế.*
 
 ### Saigon Saigon Rooftop Bar – bar sân thượng khách sạn Caravelle
 
@@ -100,15 +110,13 @@ Bar sân thượng của khách sạn Caravelle, gần Nhà hát Thành phố, h
 
 ![Sân thượng lúc hoàng hôn, bàn ghế gỗ tại Saigon Saigon Rooftop Bar, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 
+*Sân thượng Saigon Saigon lúc hoàng hôn.*
+
 Xem trang quán: [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/).
 
-### Sax n' Art Jazz Club – jazz giữa trung tâm
+### Carmen Bar – nhạc sống Latin, Flamenco
 
-Câu lạc bộ jazz lâu năm ở Quận 1, do nghệ sĩ saxophone Trần Mạnh Tuấn làm chủ. Quán có nhạc sống mỗi tối, các set thường bắt đầu khoảng 20–21 giờ và kéo dài qua nửa đêm, với những bản jazz kinh điển được ban nhạc thể hiện theo cách riêng.
-
-![Sân khấu rèm đỏ, ban nhạc tại Sax n' Art Jazz Club, Sài Gòn](/img/bars/sg/190-sax-n-art-jazz-club/sax-n-art-jazz-club-jazz-bar-sai-gon-khong-gian-03-topchill.webp)
-
-Xem trang quán: [Sax n' Art Jazz Club](/bar/sax-n-art-jazz-club/).
+Carmen Bar là quán bar nhạc sống lâu năm ở Quận 1, hoạt động từ đầu những năm 2000. Ban nhạc thường trực chơi từ khoảng 21:00 các bài Latin, Flamenco và nhạc Pháp (không phải jazz). Không gian ấm, đậm chất Tây Ban Nha. Giờ mở cửa: 19:00 – 01:00. Xem trang quán: [Carmen Bar](/bar/carmen-bar/).
 
 ### Snuffbox Speakeasy – speakeasy thập niên 1920
 
@@ -117,8 +125,6 @@ Snuffbox Speakeasy ở Quận 1, hoạt động từ năm 2015, tập trung vào
 ### 2 Lam Son – quầy bar tầng sảnh Park Hyatt Saigon
 
 2 Lam Son là quầy bar tầng sảnh khách sạn Park Hyatt Saigon, đối diện Nhà hát Thành phố, quen thuộc với khách lâu năm dưới tên Martini Bar. Nội thất gỗ tối màu, ánh sáng ấm, có tầng lửng riêng tư hơn. Quán có đêm whisky thứ Năm, các đêm DJ và bộ cocktail lấy cảm hứng từ cảnh sắc Việt Nam. Dress code lịch sự.
-
-![Trần nhiều đèn tròn ánh vàng trong phòng tối tại 2 Lam Son, Sài Gòn](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-02-topchill.webp)
 
 Xem trang quán: [2 Lam Son](/bar/2-lam-son/). Về trang phục, đọc thêm [dress code đi bar](/blog/dress-code-di-bar/).
 

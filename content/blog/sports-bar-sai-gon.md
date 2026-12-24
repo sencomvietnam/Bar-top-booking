@@ -3,7 +3,7 @@ title: "Sports bar Sài Gòn: chọn chỗ xem trận theo lịch thật"
 description: "Sports bar Sài Gòn nào hợp để xem trận? 7 quán theo khu vực, giờ Ngoại hạng Anh và Champions League theo giờ Việt Nam, câu cần hỏi trước khi giữ bàn."
 keyword: "sports bar sài gòn"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/sg/353-station-sport-bar/station-sport-bar-club-sai-gon-khong-gian-09-topchill.webp
 coverAlt: "Station Sport Bar, Quận 1: khách xem bóng đá trên nhiều màn hình, ban nhạc chơi bên trái"
 tags: [Sài Gòn, Thể thao, Bia]
@@ -48,7 +48,7 @@ Danh sách dưới đây lấy từ [bài chọn chỗ xem thể thao của Saig
 | Evita Sports Bar | Thảo Điền | Quán lâu năm, nhiều khách quen |
 | 7 Thao Dien | Thảo Điền | Nhiều màn hình, sân vườn; có rugby và cricket bên cạnh bóng đá |
 
-Nguồn lưu ý hai chi nhánh The Rabbit Hole có thể chiếu trận khác nhau, nên hỏi đúng chi nhánh bạn định tới. Quán này cũng không phải bar ngầm The Rabbit Hole ở Quận 1.
+Nguồn lưu ý hai chi nhánh The Rabbit Hole Irish Sports Bar có thể chiếu trận khác nhau, nên hỏi đúng chi nhánh bạn định tới.
 
 Phatty's có sẵn [lịch thể thao trên trang của quán](https://www.phattysbar.vn/sports-schedules). Trang chủ của họ kể AFL, NRL, rugby, F1, UFC và boxing, không nhắc riêng bóng đá, nên đi vì một trận bóng đá thì vẫn phải hỏi.
 
