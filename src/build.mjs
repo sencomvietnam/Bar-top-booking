@@ -2244,6 +2244,8 @@ for (const N of NEEDS) { needPage(N); pages.push({ path: N.path, priority: '0.8'
 for (const A of AREAS) { areaPage(A); pages.push({ path: A.path, priority: '0.8', images: HUB_IMGS.get(A.path) }); }
 { const none = [...HUB_POSTS].filter(([, n]) => !n).map(([p]) => p); console.log(`Cẩm nang liên quan: ${HUB_POSTS.size - none.length}/${HUB_POSTS.size} trang hub có bài${none.length ? '. Không có bài phù hợp: ' + none.join(', ') : ''}.`); }
 for (const A of AREA_ALL) if (A.to && !AREAS.includes(A)) areaRedirect(A);
+// Trang loại hình từng có, nay thành phố còn dưới 2 quán loại đó: URL cũ chuyển hướng về trang thành phố. Đủ 2 quán thì trang tự trở lại.
+for (const [p, city] of [['pub-da-lat/', 'dl']]) if (!Object.values(LAND).some(L => L.path === p)) areaRedirect({ path: p, city, to: true });
 { const ni = eventsPage(); pages.push({ path: 'su-kien/', priority: '0.7', noindex: ni }); }
 ghepPage(); pages.push({ path: 'ghep-ban/', priority: '0.7' });
 sitemapPage(); pages.push({ path: 'so-do-web/', priority: '0.5' });

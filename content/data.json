@@ -2693,11 +2693,13 @@
         "/img/bars/ct/39-legi-cocktails-dining/legi-cocktails-va-dining-cocktail-bar-can-tho-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://kupi.com/en-ae/explore/vietnam/can-tho/legi-cocktails-and-dining",
         "https://evendo.com/locations/vietnam/can-tho/bar/legi-cocktails-dining",
-        "https://wanderlog.com/place/details/10838113/legi-cocktails--dining"
+        "https://wanderlog.com/place/details/10838113/legi-cocktails--dining",
+        "https://www.google.com/maps/search/LEGI+Cocktails+%26+Dining+Can+Tho"
       ],
       "priceEst": true,
       "photoSources": [
@@ -2984,10 +2986,12 @@
         "/img/bars/dl/43-b21-bar/b21-bar-pub-da-lat-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://mytour.vn/en/blog/bai-viet/top-7-most-prestigious-cocktail-bars-in-da-lat-lam-dong-mytour.html",
-        "https://www.fodors.com/world/asia/vietnam/the-south-central-coasts-and-highlands/dalat/things-to-do/nightlife"
+        "https://www.fodors.com/world/asia/vietnam/the-south-central-coasts-and-highlands/dalat/things-to-do/nightlife",
+        "https://www.google.com/maps/search/B21+Bar+Da+Lat"
       ],
       "priceEst": true,
       "photoSources": [
@@ -3858,7 +3862,7 @@
       "area": "Trung tâm Đà Lạt",
       "addr": "1 Lê Hồng Phong",
       "type": "Club",
-      "hours": "19:00 – 02:00",
+      "hours": "20:00 – 02:00",
       "hoursKnown": true,
       "price": [
         400,
@@ -3914,7 +3918,13 @@
           "credit": "toplist.vn",
           "source": "https://toplist.vn/top-list/quan-bar-noi-tieng-nhat-o-lam-dong-22859.htm"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://www.google.com/maps/search/Rain+Night+Club+Da+Lat"
+        ]
+      }
     },
     {
       "id": 54,
@@ -3950,6 +3960,7 @@
         "/img/bars/dl/54-the-escape-bar-cafe/the-escape-bar-cafe-pub-da-lat-khong-gian-04-topchill.webp"
       ],
       "hidden": false,
+      "status": "paused",
       "partner": false,
       "sources": [
         "https://uk.hotels.com/go/vietnam/best-nightlife-da-lat",
@@ -4871,7 +4882,7 @@
       "area": "Hải Châu",
       "addr": "76 Thái Phiên",
       "type": "Pub",
-      "hours": "19:00 – 02:00",
+      "hours": "19:30 – 02:00",
       "hoursKnown": true,
       "price": [
         350,
@@ -4933,7 +4944,13 @@
           "title": "On The Radio Bar – Pub Đà Nẵng – ảnh 4/4 | TopChill",
           "caption": "Không gian On The Radio Bar, pub ở Hải Châu, Đà Nẵng – ảnh 4/4"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://www.google.com/maps/search/On+The+Radio+Bar+Da+Nang"
+        ]
+      }
     },
     {
       "id": 66,
@@ -5301,7 +5318,7 @@
       "area": "Ngũ Hành Sơn (khu An Thượng)",
       "addr": "",
       "type": "Cocktail bar",
-      "hours": "19:30 – 01:30",
+      "hours": "19:00 – 01:00",
       "hoursKnown": true,
       "price": [
         400,
@@ -5363,7 +5380,17 @@
           "title": "The Craftsman Cocktail Bar – Cocktail bar Đà Nẵng – ảnh 4/4 | TopChill",
           "caption": "Không gian The Craftsman Cocktail Bar, cocktail bar ở Ngũ Hành Sơn, Đà Nẵng – ảnh 4/4"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://www.google.com/maps/search/The+Craftsman+Cocktail+Bar+Da+Nang"
+        ],
+        "openDays": "nghỉ thứ Hai",
+        "ld": [
+          "Tu-Su 19:00-01:00"
+        ]
+      }
     },
     {
       "id": 72,
@@ -6138,8 +6165,8 @@
       "area": "Hoàn Kiếm",
       "addr": "94 Hàng Mã, Hoàn Kiếm",
       "type": "Cocktail bar",
-      "hours": "15:00 – 01:00",
-      "hoursKnown": false,
+      "hours": "15:00 – 00:00",
+      "hoursKnown": true,
       "price": [
         300,
         700
@@ -6210,7 +6237,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "VnExpress (2024) ghi 15:00 – 01:00, TopChill chưa xác nhận được với quán",
         "notes": [
           "Bộ xương khủng long dài khoảng 3 m treo ngay trên quầy bar, xung quanh là hóa thạch và kệ sách cũ. Quán từng vào danh sách Asia's 50 Best Bars.",
           "Thực đơn cocktail minh họa có tên The Jungle Book, gồm món cổ điển và món riêng của quán."
@@ -6226,6 +6252,12 @@
             "u": "https://www.the50.com/discovery/Establishments/Vietnam/Hanoi/The-Haflington.html"
           }
         ]
+      },
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://www.google.com/maps/search/The+Haflington+Hanoi"
+        ]
       }
     },
     {
@@ -6236,7 +6268,7 @@
       "addr": "6 Ngõ 5 Từ Hoa, Quảng An, Tây Hồ",
       "type": "Cocktail bar",
       "hours": "16:00 – 00:30",
-      "hoursKnown": false,
+      "hoursKnown": true,
       "price": [
         350,
         1050
@@ -6303,7 +6335,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau và có nguồn ghi nghỉ thứ Hai, nên gọi hỏi trước khi đi",
         "notes": [
           "Không gian quán vốn là một xưởng kiến trúc cũ, thiết kế tối giản và khá yên, hợp đi hai hoặc ba người muốn ngồi trò chuyện nhẹ nhàng.",
           "Workshop14 nhận giải Campari One To Watch của Asia's 50 Best Bars 2025, sang năm 2026 đứng hạng 34 châu Á. Tối cuối tuần bạn nên giữ chỗ trước."
@@ -6318,6 +6349,17 @@
             "n": "Asia's 50 Best Bars",
             "u": "https://www.the50.com/stories/News/workshop14-hanoi-asias-50-best-bars-2025.html"
           }
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://www.google.com/maps/search/Workshop14+Hanoi"
+        ],
+        "openDays": "thứ Năm đến Chủ nhật đến 01:00",
+        "ld": [
+          "Mo-We 16:00-00:30",
+          "Th-Su 16:00-01:00"
         ]
       }
     },
@@ -7614,7 +7656,7 @@
       "area": "Lê Chân",
       "addr": "9 Trần Nguyên Hãn, Lê Chân",
       "type": "Cocktail bar",
-      "hours": "18:00 – 02:00",
+      "hours": "19:30 – 02:00",
       "hoursKnown": true,
       "price": [
         300,
@@ -7684,7 +7726,13 @@
           "title": "Atelier Cocktail Bar – Cocktail bar Hải Phòng – ảnh 5/5 | TopChill",
           "caption": "Không gian Atelier Cocktail Bar, cocktail bar ở Lê Chân, Hải Phòng – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://www.google.com/maps/search/Atelier+Cocktail+Bar+Hai+Phong"
+        ]
+      }
     },
     {
       "id": 98,
@@ -7693,7 +7741,7 @@
       "area": "Hồng Bàng",
       "addr": "21A Trần Hưng Đạo",
       "type": "Cocktail bar",
-      "hours": "20:30 – 02:30",
+      "hours": "21:30 – 02:30",
       "hoursKnown": true,
       "price": [
         400,
@@ -7761,7 +7809,13 @@
           "title": "Eyeconic Cocktail Club – Cocktail bar Hải Phòng – ảnh 5/5 | TopChill",
           "caption": "Không gian Eyeconic Cocktail Club, cocktail bar ở Hồng Bàng, Hải Phòng – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://www.google.com/maps/search/Eyeconic+Cocktail+Club+Hai+Phong"
+        ]
+      }
     },
     {
       "id": 99,
@@ -7796,10 +7850,12 @@
         "/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-01-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://www.toplist.vn/top-list/quan-cocktail-hai-phong-hot-trend-gioi-tre-khong-the-bo-lo-66768.htm",
-        "https://wink-hotels.com/?p=6053"
+        "https://wink-hotels.com/?p=6053",
+        "https://www.google.com/maps/search/EYWA+Cocktail+Hai+Phong"
       ],
       "priceEst": true,
       "photoSources": [
@@ -9972,7 +10028,7 @@
       "area": "Phường Nha Trang (Lộc Thọ cũ)",
       "addr": "38 Trần Phú",
       "type": "Club",
-      "hours": "21:00 – 02:00",
+      "hours": "20:00 – 02:00",
       "price": [
         450,
         850
@@ -10074,18 +10130,21 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
           "https://vinwonders.com/vi/wonderpedia/news/top-quan-bar-nha-trang-quay-xuyen-man-dem-hot/",
-          "https://pk.trip.com/toplist/tripbest/nha-trang-best-clubs-100900005351/"
+          "https://pk.trip.com/toplist/tripbest/nha-trang-best-clubs-100900005351/",
+          "https://www.google.com/maps/search/HK+Club+Nha+Trang"
         ],
         "minSpend": "Miễn phí vé vào cửa",
         "highlights": [
           "Club dưới lòng đất, tầng hầm khách sạn Havana",
           "Trần phủ đèn LED 3D",
           "Tên cũ Havana Club"
-        ]
-      }
+        ],
+        "hoursNote": "Chủ nhật đến 03:00"
+      },
+      "hoursKnown": true
     },
     {
       "id": 128,
@@ -10094,8 +10153,8 @@
       "area": "Phường Nha Trang (Lộc Thọ cũ)",
       "addr": "Lô 29 Trần Phú",
       "type": "Pub",
-      "hours": "07:00 – 01:00",
-      "hoursKnown": false,
+      "hours": "07:00 – 00:00",
+      "hoursKnown": true,
       "price": [
         350,
         950
@@ -10170,7 +10229,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "web quán chưa đăng giờ; Trip.com ghi 07:00 – 01:00, TopChill chưa xác nhận được với quán",
         "notes": [
           "Bia nấu tại chỗ từ mạch nha Úc và hoa bia New Zealand. Hồ bơi miễn phí cho khách, mở từ 07:00 đến 16:00.",
           "Tối thứ Sáu và thứ Bảy có ban nhạc sống từ 20:30. Quán cũng có lớp nấu ăn, cần đặt trước ít nhất 48 giờ."
@@ -10185,6 +10243,12 @@
             "n": "Trip.com",
             "u": "https://ae.trip.com/restaurant/vietnam/nha%20trang/detail/Lousiane%20Brewhouse-17535852"
           }
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://www.google.com/maps/search/Louisiane+Brewhouse+Nha+Trang"
         ]
       }
     },
@@ -10366,7 +10430,7 @@
       "area": "Phường Nha Trang (Lộc Thọ cũ)",
       "addr": "Công viên Bốn Mùa, 38 Trần Phú",
       "type": "Club",
-      "hours": "20:00 – 02:00",
+      "hours": "20:00 – 03:00",
       "price": [
         500,
         900
@@ -10493,18 +10557,21 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
           "https://vinwonders.com/vi/wonderpedia/news/top-quan-bar-nha-trang-quay-xuyen-man-dem-hot/",
-          "https://pk.trip.com/toplist/tripbest/nha-trang-best-clubs-100900005351/"
+          "https://pk.trip.com/toplist/tripbest/nha-trang-best-clubs-100900005351/",
+          "https://www.google.com/maps/search/Paradise+Club+Nha+Trang"
         ],
         "vip": "Có khu sofa VIP và Super VIP",
         "highlights": [
           "Diện tích hơn 1.000 m²",
           "Loa McCauley, laser, khói CO2",
           "Màn LED 3D lớn trên sân khấu"
-        ]
-      }
+        ],
+        "hoursNote": "mở từ 15:00"
+      },
+      "hoursKnown": true
     },
     {
       "id": 132,
@@ -10708,9 +10775,11 @@
         "/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
-        "https://www.foody.vn/khanh-hoa/bar-pub-phu-hop-hen-ho"
+        "https://www.foody.vn/khanh-hoa/bar-pub-phu-hop-hen-ho",
+        "https://www.google.com/maps/search/Lunar+Rooftop+Bar+%26+Grill+Nha+Trang"
       ],
       "priceEst": true,
       "photoSources": [
@@ -11163,7 +11232,7 @@
       "area": "Bãi Trường – Dương Tơ",
       "addr": "124 Trần Hưng Đạo",
       "type": "Beach club",
-      "hours": "16:00 – 00:00",
+      "hours": "16:00 – 01:00",
       "hoursKnown": true,
       "price": [
         350,
@@ -11228,10 +11297,11 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
           "https://visitphuquoc.com.vn/en/ocsen-beach-bar-club-771",
-          "https://vinpearl.com/en/best-bars-in-phu-quoc"
+          "https://vinpearl.com/en/best-bars-in-phu-quoc",
+          "https://www.google.com/maps/search/OCSEN+Beach+Bar+Club+Phu+Quoc"
         ],
         "highlights": [
           "Bãi biển hướng hoàng hôn",
@@ -13443,10 +13513,12 @@
         "/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://www.foody.vn/quang-ninh/bar-pub",
-        "https://mia.vn/cam-nang-du-lich/pho-co-bai-chay-17327"
+        "https://mia.vn/cam-nang-du-lich/pho-co-bai-chay-17327",
+        "https://www.google.com/maps/search/6S+The+Mine+Bar+Bai+Chay"
       ],
       "priceEst": true,
       "photoSources": [
@@ -14426,10 +14498,12 @@
         "/img/bars/sg/177-eon-heli-bar/eon-heli-bar-lounge-sai-gon-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://vietnam-concierge.webnode.vn/news/eon-51-heli-bar/",
-        "https://vietfuntravel.com/blog/eon-heli-bar-saigon.html"
+        "https://vietfuntravel.com/blog/eon-heli-bar-saigon.html",
+        "https://www.google.com/maps/search/Bar+Eon+52+Heli+Bitexco"
       ],
       "priceEst": true,
       "photoSources": [
@@ -14856,7 +14930,7 @@
       "area": "Quận 1",
       "addr": "Tầng 2, 25 Hồ Tùng Mậu",
       "type": "Cocktail bar",
-      "hours": "18:00 – 01:00",
+      "hours": "17:00 – 02:00",
       "hoursKnown": true,
       "price": [
         300,
@@ -14927,7 +15001,13 @@
           "title": "Drinking & Healing – Cocktail bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Quầy bar ốp đá và kệ rượu nhiều tầng của Drinking & Healing, Quận 1"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-24",
+        "sources": [
+          "https://booking.drinkinghealing.com/"
+        ]
+      }
     },
     {
       "id": 183,
@@ -15510,10 +15590,12 @@
         "/img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "paused",
       "partner": false,
       "sources": [
         "https://thesmartlocal.com/vietnam/saigon-bars-and-pubs/amp/",
-        "https://www.drinkmagazine.asia/?p=30212"
+        "https://www.drinkmagazine.asia/?p=30212",
+        "https://www.google.com/maps/search/Rabbit+Hole+138+Nam+Ky+Khoi+Nghia"
       ],
       "priceEst": true,
       "photoSources": [
@@ -15882,8 +15964,8 @@
       "area": "Thắng Tam",
       "addr": "Tầng 36 tòa Oasky (Sơn Thịnh 2), 02 Lê Hồng Phong",
       "type": "Rooftop",
-      "hours": "17:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "16:00 – 00:00",
+      "hoursKnown": true,
       "price": [
         400,
         700
@@ -15953,21 +16035,20 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
           "https://mia.vn/cam-nang-du-lich/ngam-canh-ngoan-muc-tren-tang-cao-oasky-restaurant-lounge-vung-tau-1263",
-          "https://toplist.vn/top-list/quan-rooftop-bar-noi-tieng-o-vung-tau-56885.htm"
+          "https://toplist.vn/top-list/quan-rooftop-bar-noi-tieng-o-vung-tau-56885.htm",
+          "https://www.google.com/maps/search/OASKY+Restaurant+Lounge+Vung+Tau"
         ],
         "highlights": [
           "Tầng 36 tòa Sơn Thịnh 2, view biển – thành phố",
           "DJ biểu diễn từ khoảng 22:00",
           "Nhạc acoustic tối thứ Bảy"
-        ],
-        "hoursNote": "15:00 – 03:00"
+        ]
       },
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "các nguồn ghi khác nhau: Mia.vn (2023) 15:00 – 03:00, Wanderlog 16:00 – 00:00; nên gọi hỏi cả ngày mở cửa",
         "notes": [
           "Có đánh giá khách trên Wanderlog nhắc quán chỉ mở cuối tuần. Nếu bạn đi ngày thường, hãy gọi hỏi trước.",
           "Quán có combo sashimi và combo nướng cho 3–4 người, tiện cho nhóm muốn ăn tối ngắm biển. Hoàng hôn là lúc đẹp nhất."
@@ -15996,7 +16077,7 @@
       "area": "Phường 2",
       "addr": "Tầng 20, Fusion Suites, 2 Trương Công Định",
       "type": "Rooftop",
-      "hours": "10:00 – 23:00",
+      "hours": "07:30 – 23:00",
       "price": [
         500,
         900
@@ -16067,17 +16148,19 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
           "https://toplist.vn/top-list/quan-rooftop-bar-noi-tieng-o-vung-tau-56885.htm",
-          "https://vietnamcoracle.com/fusion-suites-vung-tau-review"
+          "https://vietnamcoracle.com/fusion-suites-vung-tau-review",
+          "https://www.google.com/maps/search/Breeze+Rooftop+Bar+Fusion+Suites+Vung+Tau"
         ],
         "highlights": [
           "Hồ bơi vô cực trên tầng thượng",
           "Chòi nghỉ có rèm cạnh hồ bơi",
           "View hoàng hôn Bãi Trước"
         ]
-      }
+      },
+      "hoursKnown": true
     },
     {
       "id": 196,
@@ -16774,10 +16857,12 @@
         "/img/bars/vt/204-black-pearl-bar/black-pearl-bar-club-vung-tau-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://mytour.vn/en/blog/bai-viet/top-9-famous-bars-in-vung-tau.html",
-        "https://theculturetrip.com/asia/vietnam/articles/the-5-best-bars-in-vung-tau-vietnam"
+        "https://theculturetrip.com/asia/vietnam/articles/the-5-best-bars-in-vung-tau-vietnam",
+        "https://www.google.com/maps/search/Black+Pearl+Bar+Vung+Tau"
       ],
       "priceEst": true,
       "photoSources": [
@@ -18069,7 +18154,7 @@
       "area": "Quận 1",
       "addr": "11-21 Hàm Nghi",
       "type": "Club",
-      "hours": "22:00 – 03:00",
+      "hours": "22:00 – 04:00",
       "price": [
         400,
         1000
@@ -18143,10 +18228,11 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
           "https://vibessaigon.com/projects/d-rave-club-sgn-ham-nghi-quan-1/",
-          "https://chillvietnam.com/d-rave-club-rave-till-dawn-giua-trung-tam-quan-1/"
+          "https://chillvietnam.com/d-rave-club-rave-till-dawn-giua-trung-tam-quan-1/",
+          "https://www.google.com/maps/search/D-Rave+Club+11+Ham+Nghi"
         ],
         "capacity": 200,
         "vip": "Có khu VIP Sofa riêng cho nhóm lớn/sự kiện",
@@ -18157,7 +18243,8 @@
           "Sức chứa khoảng 200 khách",
           "Lady Night thứ Tư, Special Guest Night thứ Sáu"
         ]
-      }
+      },
+      "hoursKnown": true
     },
     {
       "id": 219,
@@ -18378,9 +18465,10 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
-          "https://cineclubsaigon.com/en/faq"
+          "https://cineclubsaigon.com/en/faq",
+          "https://cineclubsaigon.com/"
         ],
         "capacity": 800,
         "vip": "Có hạng bàn VIP Sofa",
@@ -18390,8 +18478,10 @@
           "Sức chứa 800 chỗ",
           "Nằm trên nền rạp Thăng Long cũ",
           "Lọt DJ Mag Top 100 Clubs"
-        ]
-      }
+        ],
+        "hoursNote": "giờ đóng cửa từ 02:00 đến 05:00 tuỳ ngày"
+      },
+      "hoursKnown": true
     },
     {
       "id": 221,
@@ -19383,7 +19473,7 @@
       "area": "Quận Hải Châu",
       "addr": "Lô 1, A9.4, Khu Công Viên Bắc Đài Tưởng Niệm, Phường Hòa Cường Bắc, Quận Hải Châu",
       "type": "Club",
-      "hours": "20:00 – 04:00",
+      "hours": "19:30 – 05:00",
       "price": [
         0,
         0
@@ -19495,17 +19585,20 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
           "https://danangfantasticity.com/en/bar-en/adm-club-new-club-but-is-a-stormar-club-that-was-crowded-nightly",
-          "https://vinpearl.com/en/da-nang-clubs"
+          "https://vinpearl.com/en/da-nang-clubs",
+          "https://admclub.vn/en/"
         ],
         "highlights": [
           "Hệ thống ánh sáng hiện đại, kiến trúc thực tế ảo chủ đề cyber city",
           "Phục vụ rượu cao cấp và champagne",
           "Mini-game có thưởng"
-        ]
-      }
+        ],
+        "hoursNote": "giờ đóng cửa khác nhau theo ngày"
+      },
+      "hoursKnown": true
     },
     {
       "id": 231,
@@ -23116,7 +23209,7 @@
       "area": "Thành phố Nha Trang",
       "addr": "51A Vân Đồn, Phường Phước Hòa, Thành phố Nha Trang, Khánh Hòa",
       "type": "Club",
-      "hours": "20:00 – 02:00",
+      "hours": "20:30 – 04:00",
       "price": [
         0,
         0
@@ -23219,14 +23312,16 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-24",
         "sources": [
-          "https://waytovietnam.com/travel-guides/Entertainment/night-clubs-entertainment-in-nha-trang.htm"
+          "https://waytovietnam.com/travel-guides/Entertainment/night-clubs-entertainment-in-nha-trang.htm",
+          "https://www.google.com/maps/search/DOM+Nha+Trang+51A+Van+Don"
         ],
         "highlights": [
           "Nội thất phong cách industrial: quầy bar trung tâm, tường gạch thô, đèn neon"
         ]
-      }
+      },
+      "hoursKnown": true
     },
     {
       "id": 266,
