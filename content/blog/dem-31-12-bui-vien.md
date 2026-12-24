@@ -11,7 +11,7 @@ city: sg
 bars: [the-view-rooftop-bar, station-sport-bar, banana-mama-rooftop-bar-va-kitchen-saigon, chill-skybar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đến ngày 24/12/2026, chúng tôi chưa tìm thấy thông báo chính thức về cấm đường hay phân luồng riêng cho khu Bùi Viện đêm 31/12. Muốn đỡ chen, hãy vào sớm, chọn chỗ ngồi cố định trước khi phố đông, và chốt lối ra, điểm đón xe từ đầu. Giữ đồ bằng cách để túi trước người, không để điện thoại trên bàn sát lối đi.
+> **Trả lời nhanh:** Đến ngày 24/12/2026, chúng tôi chưa tìm thấy thông báo chính thức về cấm đường hay phân luồng riêng cho khu Bùi Viện đêm 31/12. Muốn đỡ chen, hãy vào sớm, chọn chỗ ngồi cố định trước khi phố đông, và chốt lối ra, điểm đón xe từ đầu. Để túi trước người.
 
 **Đêm 31/12 ở Bùi Viện** khác hẳn một tối thứ Bảy bình thường: người đông hơn, đứng lâu hơn, và ai cũng rời quán cùng một lúc quanh nửa đêm. Bài này không nhắc lại danh sách quán đã có ở bài [bar Bùi Viện](/blog/bar-bui-vien/), mà đi vào ba câu hỏi: vào lúc nào, ngồi kiểu chỗ nào, về lối nào. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -19,7 +19,7 @@ author: "Ban biên tập TopChill"
 
 Chưa. Chúng tôi tìm tin về cấm đường, phố đi bộ hay giờ giới nghiêm riêng cho khu Bùi Viện – Phạm Ngũ Lão đêm 31/12/2026 và không thấy thông báo chính thức nào tính đến 24/12/2026. Các tuyến đường bị cấm năm ngoái và cách tính đường về nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/) và chương trình các quán ở bài [countdown Sài Gòn](/blog/countdown-sai-gon/).
 
-Vì chưa có thông báo, bài này không ghi giờ cấm xe, không ghi giờ pháo hoa. Quyết định phân luồng thường ra sát ngày, bạn xem lại tin vào sáng 31/12.
+Vì chưa có thông báo, bài này không ghi giờ cấm xe. Pháo hoa của TP.HCM dự kiến bắn từ 0 giờ đến 0 giờ 15, các điểm bắn nằm ở bài countdown Sài Gòn vừa dẫn. Quyết định phân luồng thường ra sát ngày, bạn xem lại tin vào sáng 31/12.
 
 ## Nên vào lúc nào?
 
@@ -50,8 +50,8 @@ Nếu bạn muốn ngồi yên, ít bị chen, rooftop là lựa chọn dễ ki�
 
 [The View Rooftop Bar](/bar/the-view-rooftop-bar/) là rooftop hai tầng trên một khách sạn ngay giữa phố Tây, với không gian lấy cảm hứng từ Hội An và đèn neon. Mức chi tham khảo 500.000–900.000đ mỗi người. Giờ mở cửa: gọi 0838 000 222 để xác nhận.
 
-![Hai tầng rooftop của The View Rooftop Bar ở phố Bùi Viện, Sài Gòn](/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
-*The View Rooftop Bar, Sài Gòn: sân rooftop đèn lồng nhìn xuống khu phố Tây.*
+![Sân thượng The View Rooftop Bar với bàn đứng, chậu hoa và đèn lồng đỏ về đêm, Sài Gòn](/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
+*The View Rooftop Bar, Sài Gòn: bàn đứng, chậu hoa và đèn lồng đỏ.*
 
 ### Station Sport Bar
 

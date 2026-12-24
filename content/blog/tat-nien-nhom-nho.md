@@ -40,11 +40,11 @@ Các quán còn lại không có số chỗ trong dữ liệu, nên bài không 
 | [Banana Mama](/bar/banana-mama-rooftop-bar-va-kitchen-saigon/) | Sài Gòn | Bàn dài cho nhóm đông, sofa | 450.000đ – 950.000đ |
 | [B40](/bar/b40/) | Sài Gòn | Món ăn chung, có thể hỏi phòng riêng | Gọi tổng đài |
 
-Mức chi là **mức chi tham khảo** của ngày thường. Giờ mở của năm quán này chưa được xác nhận trong dữ liệu, hãy gọi hỏi giờ và lịch dịp cuối năm.
+Mức chi là **mức chi tham khảo** do TopChill ước tính. Giờ mở của năm quán này chưa được xác nhận trong dữ liệu, hãy gọi hỏi giờ và lịch dịp cuối năm.
 
 ### Gallery Bespoke: nhóm nhỏ, ngồi sofa
 
-![Bàn sofa da và tường gạch treo tranh ở Gallery Bespoke, Hà Nội](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
+![Dãy sofa da bên tường treo tranh, đối diện quầy bar ở Gallery Bespoke, Hà Nội](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-03-topchill.webp)
 *Khu sofa da ở Gallery Bespoke, Hoàn Kiếm.*
 
 Quán nằm sau một phòng trưng bày nhỏ ở Hoàn Kiếm, có cocktail pha theo yêu cầu, rượu vang, bia thủ công và đồ uống không cồn. Dữ liệu không ghi số chỗ, nên hãy hỏi có ngồi vừa 6 người một bàn không.
@@ -109,4 +109,4 @@ Nếu quán có khu riêng và mức chi tối thiểu hợp lý thì chọn khu
 
 ### Tất niên nhóm nhỏ hết bao nhiêu?
 
-Mức chi tham khảo ngày thường của các quán trong bài từ 300.000đ đến 1.300.000đ mỗi người, tuỳ quán và đồ uống. Giá dịp cuối năm có thể khác, hãy hỏi trước khi chốt. Uống có trách nhiệm, không lái xe sau khi uống.
+Mức chi tham khảo (TopChill ước tính) của các quán trong bài từ 300.000đ đến 1.300.000đ mỗi người, tuỳ quán và đồ uống. Giá dịp cuối năm có thể khác, hãy hỏi trước khi chốt. Uống có trách nhiệm, không lái xe sau khi uống.

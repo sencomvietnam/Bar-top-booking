@@ -60,7 +60,7 @@ Giờ dưới đây là giờ ngày thường. Mức chi là mức chi tham kh�
 
 [Tadioto](/bar/tadioto/) là bar-cafe phong cách bohemian, tường treo tranh đương đại Việt Nam, vài tối mỗi tuần có buổi nghe đĩa than jazz, đọc sách hoặc triển lãm. Bạn nên hỏi đêm 31/12 có buổi nào không, và đó là nhạc nghe hay nhạc để nhảy.
 
-![Hành lang gạch trần và ghế bành ở Tadioto, lounge ở Hoàn Kiếm, Hà Nội](/img/bars/hn/91-tadioto/tadioto-lounge-ha-noi-khong-gian-03-topchill.webp)
+![Phòng ngồi tường gạch trần và ghế bành ở Tadioto, lounge ở Hoàn Kiếm, Hà Nội](/img/bars/hn/91-tadioto/tadioto-lounge-ha-noi-khong-gian-03-topchill.webp)
 *Tadioto, Hà Nội: gạch trần, ghế bành và tranh treo tường.*
 
 ### Drinking & Healing, Quận 1

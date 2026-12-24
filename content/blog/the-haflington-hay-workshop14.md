@@ -36,8 +36,8 @@ Thực đơn cocktail có tên The Jungle Book, gồm món cổ điển và món
 
 [Workshop14](/bar/workshop14/) nằm ở Quảng An, Tây Hồ, gần Hồ Tây, ẩn sau một cánh cổng gỗ truyền thống. Không gian vốn là một xưởng kiến trúc cũ, thiết kế tối giản và khá yên, hợp đi hai hoặc ba người muốn ngồi trò chuyện nhẹ nhàng.
 
-![Dãy ghế da và bàn dài trước tủ rượu ở Workshop14, Hà Nội](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-03-topchill.webp)
-*Workshop14, khu bàn dài (ảnh TopChill).*
+![Phòng ngồi ốp gỗ, ghế gỗ và đèn bàn ở Workshop14, Hà Nội](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
+*Workshop14, góc bàn gỗ (ảnh TopChill).*
 
 Workshop14 xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025, nhận giải Campari One To Watch và lên hạng 34 năm 2026. Giờ mở cửa: thứ Hai đến thứ Tư 16:00 – 00:30, thứ Năm đến Chủ nhật 16:00 – 01:00. Tối cuối tuần nên giữ chỗ trước. Mức chi tham khảo 350 – 1.050 nghìn đồng mỗi người, là ước tính của TopChill, quán chưa công bố bảng giá.
 

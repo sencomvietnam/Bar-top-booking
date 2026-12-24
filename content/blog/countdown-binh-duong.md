@@ -1,6 +1,6 @@
 ---
 title: "Countdown 2027 ở Bình Dương: ở lại hay lên Sài Gòn?"
-description: "Countdown 2027 Bình Dương: chưa thấy chương trình chính thức. Bài so sánh ở lại hay lên Sài Gòn, kiểu quán nên chọn, câu cần hỏi quán và cách tính đường về."
+description: "Countdown 2027 Bình Dương: pháo hoa dự kiến 0 giờ ở Trung tâm thành phố mới, nhạc từ 19 giờ 30. So sánh ở lại hay lên Sài Gòn, cách chọn quán và đường về."
 keyword: "countdown 2027 bình dương"
 date: 2026-12-24
 updated: 2026-12-24
@@ -11,23 +11,28 @@ city: bd
 bars: [social-club-rooftop-bar, carmen-bar, fetti-social-club]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đến ngày 24/12/2026, chúng tôi chưa tìm thấy chương trình đếm ngược chính thức nào ở Thủ Dầu Một, Thuận An hay Dĩ An. Ở lại thì chọn quán gần chỗ ở và gọi xác nhận chương trình đêm 31/12. Lên Sài Gòn thì tính đường về trước, vì metro chạy đến 23 giờ.
+> **Trả lời nhanh:** Theo kế hoạch, Trung tâm thành phố mới (phường Bình Dương) có chương trình nghệ thuật lúc 19 giờ 30 ngày 31/12 và pháo hoa tầm cao từ 0 giờ đến 0 giờ 15. Ở lại thì gọi quán xác nhận giờ mở. Lên Sài Gòn thì tính đường về trước, vì metro chạy đến 23 giờ.
 
 **Countdown 2027 ở Bình Dương** là câu hỏi nhiều người ở khu này đang loay hoay: đêm cuối năm ở lại gần nhà, hay chạy lên Sài Gòn cho có không khí? Bài này không đưa ra một tên quán chắc chắn, vì dữ liệu quán Bình Dương hiện chưa đủ chắc để nêu tên. Thay vào đó là cách chọn, câu cần hỏi và đường về. Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Đêm 31/12 ở Bình Dương đã có chương trình gì chưa?
 
-Chưa có gì chắc chắn. Chúng tôi tìm tin về pháo hoa, sân khấu hay đếm ngược chào năm 2027 ở Thủ Dầu Một, Thuận An, Dĩ An và không thấy thông báo nào tính đến ngày 24/12/2026. Kết quả tìm được chỉ là tin của các năm trước hoặc của thành phố khác, không áp dụng cho Bình Dương năm nay.
+Đã có kế hoạch. Theo kế hoạch đón Tết Dương lịch của UBND TP.HCM ([Thanh Niên](https://thanhnien.vn/tphcm-ban-phao-hoa-tam-cao-tai-3-diem-cung-loat-su-kien-don-nam-moi-2027-185261203124539668.htm), 03/12/2026), Bình Dương có hai hoạt động ở khu Trung tâm thành phố mới, phường Bình Dương:
 
-Vì vậy bài này không ghi giờ, không ghi sân khấu, không ghi lệnh cấm đường cho Bình Dương. Thông báo cấm đường thường ra sát ngày, bạn nên xem lại tin địa phương vào sáng 31/12. Với toàn bộ chuyện về nhà sau khi uống, đọc thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+- **19 giờ 30 ngày 31/12:** chương trình nghệ thuật ngoài trời tại công viên Trung tâm thành phố mới.
+- **0 giờ đến 0 giờ 15 ngày 01/01/2027:** pháo hoa tầm cao, một trong ba điểm bắn tầm cao của TP.HCM.
 
-Về cách gọi, trang [bar Bình Dương](/bar-binh-duong/) của TopChill dùng tên Bình Dương kèm tên khu như Thủ Dầu Một, Thuận An, Dĩ An, nên bài này gọi giống như vậy.
+Đây là kế hoạch, giờ có thể đổi sát ngày. Đến 24/12/2026, chúng tôi chưa thấy thông báo sân khấu hay đếm ngược riêng cho Thủ Dầu Một, Thuận An, Dĩ An.
+
+Chúng tôi cũng chưa thấy lệnh cấm đường cho khu này. Thông báo cấm đường thường ra sát ngày, bạn nên xem lại tin địa phương vào sáng 31/12. Với toàn bộ chuyện về nhà sau khi uống, đọc thêm [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
+
+Về cách gọi, trang [bar Bình Dương](/bar-binh-duong/) của TopChill dùng tên Bình Dương kèm tên khu như Thủ Dầu Một, Thuận An, Dĩ An, nên bài này gọi giống như vậy. Phường Bình Dương trong kế hoạch ở trên nay thuộc TP.HCM.
 
 ## Ở lại hay lên Sài Gòn: so sánh nhanh
 
 | Tiêu chí | Ở lại Bình Dương | Lên Sài Gòn |
 |---|---|---|
-| Không khí đêm giao thừa | Tuỳ quán, chưa có chương trình công bố | Nhiều quán, nhiều lựa chọn hơn |
+| Không khí đêm giao thừa | Nhạc và pháo hoa ở Trung tâm thành phố mới (dự kiến); chương trình ở quán thì phải hỏi | Đếm ngược ở phố đi bộ Nguyễn Huệ, nhiều quán hơn |
 | Đường về | Gần, tự sắp xếp xe | Xa, phải tính cấm đường và xe đông |
 | Chốt kế hoạch | Gọi quán xác nhận giờ, chương trình | Gọi quán, tính cả giờ metro |
 | Hợp với | Nhóm bạn cùng khu, người ngại đông | Nhóm muốn không khí lớn, chấp nhận về muộn |
@@ -74,7 +79,7 @@ Ba quán ở Sài Gòn dưới đây để bạn hình dung các kiểu không k
 
 [Fetti Social Club](/bar/fetti-social-club/) là lounge kết hợp club ở Quận 1, sức chứa khoảng 200 khách, nhạc EDM, hip-hop, house. Mức chi tham khảo 400.000–1.000.000đ mỗi người. Giờ mở cửa: gọi 0838 000 222 để xác nhận, vì các nguồn chúng tôi đối chiếu ghi giờ không khớp nhau.
 
-![Khu lounge ánh đèn đỏ của Fetti Social Club, Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
+![Khu lounge ánh đèn tím đỏ của Fetti Social Club, Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
 *Fetti Social Club, Sài Gòn: lounge pha club, hợp nhóm thích nhạc sôi động.*
 
 Ví dụ tự tính, không phải giá của quán nào: một nhóm 4 người đi Carmen Bar, theo mức chi tham khảo thì 4 × 300.000đ = 1.200.000đ ở mức thấp và 4 × 800.000đ = 3.200.000đ ở mức cao. Tiền xe hoặc vé metro chưa tính. Danh sách đầy đủ ở trang [bar Sài Gòn](/bar-sai-gon/); chương trình từng quán xem bài [countdown Sài Gòn](/blog/countdown-sai-gon/).
@@ -90,7 +95,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cầ
 
 ### Bình Dương có countdown chào năm 2027 không?
 
-Chúng tôi chưa tìm thấy chương trình chính thức nào ở Thủ Dầu Một, Thuận An hay Dĩ An tính đến 24/12/2026. Bạn xem lại tin địa phương vào những ngày cuối tháng.
+Theo kế hoạch của TP.HCM, công viên Trung tâm thành phố mới (phường Bình Dương) có chương trình nghệ thuật lúc 19 giờ 30 ngày 31/12, và khu này bắn pháo hoa tầm cao từ 0 giờ đến 0 giờ 15 ngày 01/01/2027. Giờ có thể đổi, bạn xem lại tin vào sáng 31/12.
 
 ### Từ Bình Dương lên Sài Gòn bằng metro được không?
 

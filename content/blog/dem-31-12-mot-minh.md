@@ -81,7 +81,7 @@ Muốn đi countdown mà chưa đặt bàn, xem [đi countdown không đặt bà
 
 1. Nhắn cho một người thân tên quán và giờ dự kiến về.
 2. Chốt phương tiện về trước ly đầu tiên. Đã uống thì không lái xe.
-3. Đặt xe sớm hơn giờ cao điểm và hẹn điểm đón cách quán một đoạn, vì đêm lễ nhiều đường bị cấm xe.
+3. Đặt xe sớm hơn giờ cao điểm và hẹn điểm đón cách quán một đoạn, vì đêm lễ có thể cấm xe ở khu trung tâm.
 4. Không rời mắt khỏi ly, không nhận đồ uống từ người lạ.
 
 Giờ metro, khu cấm đường của năm ngoái và mức phạt nồng độ cồn có đủ trong bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/). Hãy xem lại thông báo mới nhất vào sáng 31/12.

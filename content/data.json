@@ -6283,7 +6283,6 @@
       "images": [
         "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp",
         "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp",
-        "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-03-topchill.webp",
         "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-04-topchill.webp"
       ],
       "hidden": false,
@@ -6303,27 +6302,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp",
-          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 1/4",
-          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 1/4 | TopChill",
-          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 1/4"
+          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 1/3",
+          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 1/3 | TopChill",
+          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 1/3"
         },
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp",
-          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 2/4",
-          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 2/4 | TopChill",
-          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 2/4"
-        },
-        {
-          "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-03-topchill.webp",
-          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 3/4",
-          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 3/4 | TopChill",
-          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 3/4"
+          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 2/3",
+          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 2/3 | TopChill",
+          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 2/3"
         },
         {
           "src": "/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-04-topchill.webp",
-          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 4/4",
-          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 4/4 | TopChill",
-          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 4/4"
+          "alt": "Workshop14 – Cocktail bar Tây Hồ, Hà Nội: không gian ảnh 3/3",
+          "title": "Workshop14 – Cocktail bar Hà Nội – ảnh 3/3 | TopChill",
+          "caption": "Không gian Workshop14, cocktail bar ở Tây Hồ, Hà Nội – ảnh 3/3"
         }
       ],
       "guide": {

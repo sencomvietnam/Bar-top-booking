@@ -33,7 +33,9 @@ Mỗi nhà một lệ cúng, nên đây là khung gợi ý, không phải lịch
 
 Điểm chính: nếu gia đình cúng giao thừa tại nhà, khung dễ làm nhất là ngồi sau bữa cơm và về trước 0 giờ. Muốn ngồi đúng khoảnh khắc sang năm mới thì cần quán xác nhận mở qua nửa đêm, và TopChill chưa có xác nhận ấy.
 
-Pháo hoa và đường phố đêm giao thừa: tính đến cuối ngày 24/12/2026, TopChill chưa thấy thông báo chính thức về điểm bắn pháo hoa hay cấm đường cho đêm 05/02. Đường về đêm 31/12 có bài riêng ở [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/), nhưng đó là đêm dương lịch, đừng lấy nguyên cho đêm Tết.
+**Pháo hoa và đường phố đêm giao thừa.** Theo báo chí, tính đến 24/12/2026: [Gia Lai](https://congly.vn/gia-lai-se-ban-phao-hoa-tai-2-quang-truong-dem-giao-thua-tet-dinh-mui-2027-552962.html) sẽ bắn pháo hoa ở hai quảng trường (Quy Nhơn và Pleiku), [Vĩnh Long](https://www.vietnam.vn/vinh-long-to-chuc-nhieu-hoat-dong-mung-dang-mung-xuan-dinh-mui-2027) dự kiến ba điểm, [TP.HCM](https://1thegioi.vn/tp-hcm-du-kien-to-chuc-7-diem-ban-phao-hoa-dem-giao-thua-mo-cua-duong-hoa-nguyen-hue-9-ngay-263094.html) dự kiến bảy điểm. TopChill chưa thấy danh sách điểm bắn của TP.HCM và Hà Nội, cũng chưa thấy thông báo cấm đường đêm 05/02 ở hai nơi này.
+
+Đường về đêm 31/12 có bài riêng ở [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/), nhưng đó là đêm dương lịch, đừng lấy nguyên cho đêm Tết.
 
 ## Quán nào để gọi hỏi? Chỉ là gợi ý, chưa phải quán mở
 
@@ -106,4 +108,4 @@ Không nên. Đêm đó quán có thể nghỉ, đóng sớm hoặc có menu ri�
 
 ### Đêm giao thừa có bị cấm đường hay bắn pháo hoa không?
 
-TopChill chưa thấy thông báo chính thức cho đêm 05/02. Khi có, hãy đọc từ cơ quan địa phương trước khi lên lộ trình.
+Một số nơi đã báo có pháo hoa: Gia Lai hai quảng trường, Vĩnh Long dự kiến ba điểm, TP.HCM dự kiến bảy điểm. Đến 24/12/2026, TopChill chưa thấy danh sách điểm của TP.HCM và Hà Nội, cũng chưa thấy thông báo cấm đường ở hai nơi này. Hãy xem lại tin địa phương trước khi lên lộ trình.

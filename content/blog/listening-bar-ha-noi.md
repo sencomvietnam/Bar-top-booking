@@ -4,8 +4,8 @@ description: "Listening bar là gì, khác club và bar nhạc sống ra sao, H�
 keyword: "listening bar hà nội"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-03-topchill.webp
-coverAlt: "Workshop14, cocktail bar Hà Nội: bàn gỗ dài, ghế da nâu, kệ rượu dưới vòm gạch"
+cover: /img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp
+coverAlt: "Workshop14, cocktail bar Hà Nội: phòng ốp gỗ, bàn ghế gỗ và đèn bàn ánh vàng"
 tags: [Hà Nội, Âm nhạc, Cocktail bar]
 city: hn
 bars: [workshop14, the-player-cocktail-bar, the-tramp-cocktail-va-wine-bar, cosmos-club]

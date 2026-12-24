@@ -50,7 +50,7 @@ Bảng chỉ nhân tiền ăn uống dự kiến theo đầu người. Số 20 h
 
 Bạn có thể tự dành thêm 20% tiền ăn uống làm quỹ dự phòng. Với dòng 10 người ở Heart of Darkness, 4.000.000 × 20% = 800.000đ; tổng tạm giữ là 4.800.000đ, chưa gồm xe. Đây là lựa chọn quản lý tiền, không phải mức thuế hay phí của quán.
 
-![Không gian bàn dài và quầy với tủ chai phía sau tại Workshop14, Hà Nội](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-03-topchill.webp)
+![Phòng ngồi ốp gỗ với bàn dài và đèn bàn tại Workshop14, Hà Nội](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 *Workshop14, Hà Nội.*
 
 ## Chốt tiền trước, kiểm bill trong buổi
