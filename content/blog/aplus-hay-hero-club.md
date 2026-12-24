@@ -23,7 +23,7 @@ Chỉ dành cho khách từ 18 tuổi. Mang CCCD bản gốc, vì APLUS không n
 | Không gian | Super club, khoảng 800 khách | Kiểu công nghiệp, gọn hơn |
 | Điểm nhớ nhất | Sân khấu và dàn âm thanh lớn | Quầy DJ trong cabin xe tải cũ |
 | Mức chi một người | 300.000–1.000.000 đồng | 400.000–1.100.000 đồng |
-| Giờ mở | Gọi xác nhận | 21:00–03:00 hằng đêm |
+| Giờ mở | Gọi xác nhận | Khoảng 21:00–03:00, gọi xác nhận |
 
 Lịch DJ của hai club đổi theo từng đêm. Gọi 0838 000 222 để hỏi giúp đúng tối bạn đi, kể cả đêm 31/12.
 
@@ -82,7 +82,7 @@ Xem thêm club khác ở [club Hà Nội](/blog/club-ha-noi/), danh sách theo k
 Chủ yếu big-room EDM, trance và techno. Từng đêm khác nhau theo DJ.
 
 ### Hero Club chơi nhạc gì, mở tới mấy giờ?
-Big-room EDM và open format mỗi đêm, từ 21:00 tới 03:00. Đêm 31/12 nên gọi hỏi lại.
+Big-room EDM và open format mỗi đêm. Giờ tham khảo 21:00–03:00, các nguồn ghi khác nhau nên gọi hỏi trước, nhất là đêm 31/12.
 
 ### Đi dép tông vào APLUS được không?
 Không. Áo ba lỗ và áo đấu thể thao cũng bị từ chối.

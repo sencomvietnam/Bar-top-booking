@@ -1,6 +1,6 @@
 ---
-title: "Bar phố cổ Hà Nội: 11 quán rooftop, cocktail, club nên đi"
-description: "Bar phố cổ Hà Nội nào đáng đi? 11 quán: sky bar Hàng Bè, Mã Mây, cocktail bar Tống Duy Tân, jazz Tràng Tiền, club Tạ Hiện kèm địa chỉ, giờ mở cửa, mức chi."
+title: "Bar phố cổ Hà Nội: 10 quán rooftop, cocktail, club nên đi"
+description: "Bar phố cổ Hà Nội nào đáng đi? 10 quán: sky bar Hàng Bè, Mã Mây, cocktail bar Tống Duy Tân, jazz Tràng Tiền, club Tạ Hiện kèm địa chỉ, giờ mở cửa, mức chi."
 keyword: "bar phố cổ hà nội"
 date: 2026-11-23
 updated: 2026-12-24
@@ -8,10 +8,10 @@ cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khon
 coverAlt: "Lighthouse Sky Bar, bar phố cổ Hà Nội trên sân thượng về đêm"
 tags: [Hà Nội, Phố cổ, Hoàn Kiếm]
 city: hn
-bars: [lighthouse-sky-bar, moonlight-sky-bar, cloud-sky-bar, ne-cocktail-bar, the-black-sheep, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, binh-minh-jazz-club, 1900-le-theatre, cosmos-club]
+bars: [lighthouse-sky-bar, moonlight-sky-bar, cloud-sky-bar, ne-cocktail-bar, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, binh-minh-jazz-club, 1900-le-theatre, cosmos-club]
 author: "Ban biên tập TopChill"
 ---
-**Bar phố cổ Hà Nội** gói gọn trong vài con phố quanh hồ Hoàn Kiếm, đi bộ là tới. Bạn có thể lên sky bar ở Hàng Bè, Mã Mây, Hàng Da ngắm mái nhà phố cổ lúc chiều tối, rẽ sang Tống Duy Tân, Phùng Hưng uống cocktail, nghe jazz ở Tràng Tiền rồi kết thúc ở club Tạ Hiện. Bài này gom 11 quán theo lộ trình một tối, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
+**Bar phố cổ Hà Nội** gói gọn trong vài con phố quanh hồ Hoàn Kiếm, đi bộ là tới. Bạn có thể lên sky bar ở Hàng Bè, Mã Mây, Hàng Da ngắm mái nhà phố cổ lúc chiều tối, rẽ sang Tống Duy Tân, Phùng Hưng uống cocktail, nghe jazz ở Tràng Tiền rồi kết thúc ở club Tạ Hiện. Bài này gom 10 quán theo lộ trình một tối, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
 
 ## Bar phố cổ tập trung ở đâu?
 
@@ -51,11 +51,11 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 ## Chặng 2: cocktail bar và speakeasy
 
-### Nê Cocktail Bar và The Black Sheep (Tống Duy Tân)
+### Nê Cocktail Bar (Tống Duy Tân)
 
-[Nê Cocktail Bar](/bar/ne-cocktail-bar/) ở 3B Tống Duy Tân nổi tiếng với **cocktail Phở** và các ly dùng nguyên liệu Việt. Cách vài bước, [The Black Sheep](/bar/the-black-sheep/) ở 28 Tống Duy Tân theo concept nhà hát cocktail tông đen rèm đỏ, có DJ sau 22 giờ.
+[Nê Cocktail Bar](/bar/ne-cocktail-bar/) ở 3B Tống Duy Tân nổi tiếng với **cocktail Phở** và các ly dùng nguyên liệu Việt.
 
-- Mức chi tham khảo: từ 300.000đ/người (Nê), 350.000đ/người (The Black Sheep)
+- Mức chi tham khảo: từ 300.000đ/người
 
 ![Quầy bar Nê Cocktail Bar, Hoàn Kiếm, Hà Nội](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
@@ -106,7 +106,6 @@ Xem thêm [club Hà Nội](/club-ha-noi/) và [jazz bar](/blog/jazz-bar/).
 | Moonlight Sky Bar | Sky bar | 94 Mã Mây | Từ 400k/người |
 | Cloud Sky Bar | Sky bar | JM Marvel Hotel, Hoàn Kiếm | Từ 400k/người |
 | Nê Cocktail Bar | Cocktail vị Việt | 3B Tống Duy Tân | Từ 300k/người |
-| The Black Sheep | Cocktail, DJ | 28 Tống Duy Tân | Từ 350k/người |
 | The Haflington | Cocktail | 94 Hàng Mã | Từ 300k/người |
 | Binh Minh Jazz Club | Jazz sống | 1 Tràng Tiền | Từ 300k/người |
 | 1900 Le Théâtre | Club | 8B Tạ Hiện | Từ 600k/người |

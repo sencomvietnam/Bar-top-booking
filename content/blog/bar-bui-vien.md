@@ -3,12 +3,12 @@ title: "Bar Bùi Viện: đi đâu ở phố Tây Sài Gòn về đêm"
 description: "Bar Bùi Viện nào đáng ghé? Rooftop The View, club underground Khu 13, Frolic Bar có drag show, các quán dọc phố Tây Quận 1, kèm mẹo đi an toàn."
 keyword: "bar bùi viện"
 date: 2026-12-05
-updated: 2026-12-20
+updated: 2026-12-24
 cover: /img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Không gian The View Rooftop Bar trên phố Bùi Viện, bar Bùi Viện Quận 1"
 tags: [Sài Gòn, Club, Phố Tây]
 city: sg
-bars: [the-view-rooftop-bar, khu-13-sai-gon, frolic-bar, cabana-club, hair-of-the-dog-club-saigon, ocean-bar-va-lounge, station-sport-bar, loco-complex]
+bars: [the-view-rooftop-bar, khu-13-sai-gon, frolic-bar, cabana-club, hair-of-the-dog-club-saigon, station-sport-bar, loco-complex]
 author: "Ban biên tập TopChill"
 ---
 **Bar Bùi Viện** là cách gọi chung các quán bar, club, pub dọc **phố Tây Bùi Viện** và mấy con đường quanh đó như Phạm Ngũ Lão, Đề Thám ở Quận 1. Phố đi bộ về đêm đông khách du lịch, nhạc từ các quán vang ra tận lòng đường. Bài này tách ra vài kiểu quán có thông tin rõ ràng: rooftop để ngắm phố, club underground, bar LGBTQ+, cùng các quán ngay mặt phố để bạn chọn đúng gu.
@@ -70,7 +70,6 @@ TopChill có thêm các quán dưới đây ngay trên phố Bùi Viện và khu
 - [CABANA CLUB](/bar/cabana-club/): 136 Bùi Viện
 - [Hair Of The Dog Club Saigon](/bar/hair-of-the-dog-club-saigon/): 194 Bùi Viện
 - [Station Sport Bar](/bar/station-sport-bar/): 135–139 Bùi Viện
-- [Ocean Bar & Lounge](/bar/ocean-bar-va-lounge/): 45 Bùi Viện
 - [LOCO Complex](/bar/loco-complex/): cocktail bar ở 11 Nam Quốc Cang, cách Bùi Viện vài phút đi bộ
 
 ![CABANA CLUB Sài Gòn: mặt tiền Cabana Bar trên phố Bùi Viện về đêm, biển chữ CABANA xanh ngọc và BAR đỏ giữa khung đèn neon chéo](/img/bars/sg/252-cabana-club/cabana-club-club-sai-gon-khong-gian-09-topchill.webp)

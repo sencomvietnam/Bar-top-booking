@@ -3,11 +3,11 @@ title: "Đặt bàn tất niên ở bar, lounge, club Hà Nội và Sài Gòn"
 description: "Đặt bàn tất niên ở bar, lounge, club Hà Nội và Sài Gòn: chọn quán theo quy mô nhóm, mức chi tham khảo, thời điểm đặt bàn. Đặt qua TopChill không cần cọc."
 keyword: "đặt bàn tất niên"
 date: 2026-12-18
-updated: 2026-12-20
+updated: 2026-12-24
 cover: /img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Sân thượng ban ngày, ghế trắng và gối sọc tại Banana Mama, Sài Gòn"
 tags: [Tất niên, Hà Nội, Sài Gòn]
-bars: [1900-le-theatre, track-42, maxx-bar-va-lounge, the-black-sheep, standing-bar, banana-mama-rooftop-bar-va-kitchen-saigon, district-k, b40, papi, empire-club, astrix-saigon]
+bars: [1900-le-theatre, track-42, maxx-bar-va-lounge, gallery-bespoke-cocktail-bar, standing-bar, banana-mama-rooftop-bar-va-kitchen-saigon, district-k, b40, papi, empire-club, astrix-saigon]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Muốn đặt bàn tất niên ở bar, hãy chọn kiểu quán theo nhóm: cần ăn và nói chuyện thì chọn quán có bếp hoặc chỗ ngồi thoải mái, ngồi uống thì chọn lounge hoặc cocktail bar, muốn quẩy thì chọn club. Cuối năm quán đông, nên chốt quán và số người sớm. Đặt bàn qua TopChill không cần cọc, tổng đài giữ bàn 24/7 ở số 0838 000 222.
@@ -33,7 +33,7 @@ Trước khi chọn quán, trả lời ba câu hỏi: nhóm bao nhiêu người,
 | 1900 Le Théâtre | Hà Nội – Hoàn Kiếm | Club | Nhóm đông muốn quẩy, tiệc chủ đề | 600.000đ – 1.100.000đ | [Xem quán](/bar/1900-le-theatre/) |
 | Track 42 | Hà Nội – Ba Đình | Club | Nhóm bạn quẩy nhạc mainstream, EDM | 500.000đ – 1.200.000đ | [Xem quán](/bar/track-42/) |
 | Maxx Bar & Lounge | Hà Nội – Hoàn Kiếm | Lounge | Tụ tập bạn bè, đặt bàn theo nhóm | 400.000đ – 1.000.000đ | [Xem quán](/bar/maxx-bar-va-lounge/) |
-| The Black Sheep | Hà Nội – Hoàn Kiếm | Cocktail bar | Nhóm nhỏ thích cocktail, không khí ấm | 350.000đ – 1.050.000đ | [Xem quán](/bar/the-black-sheep/) |
+| Gallery Bespoke Cocktail Bar | Hà Nội – Hoàn Kiếm | Cocktail bar | Nhóm nhỏ thích cocktail pha riêng, không khí ấm | 300.000đ – 700.000đ | [Xem quán](/bar/gallery-bespoke-cocktail-bar/) |
 | Standing Bar | Hà Nội – Ba Đình | Pub | Nhóm bạn thích bia thủ công | 400.000đ – 1.300.000đ | [Xem quán](/bar/standing-bar/) |
 | Banana Mama Rooftop Bar & Kitchen Saigon | Sài Gòn – Quận 1 (Phạm Ngũ Lão) | Rooftop | Nhóm đông, vừa ăn vừa uống trên cao | 450.000đ – 950.000đ | [Xem quán](/bar/banana-mama-rooftop-bar-va-kitchen-saigon/) |
 | District K | Sài Gòn – Quận 1 | Club | Nhóm bạn thích chơi game, DJ | 300.000đ – 800.000đ | [Xem quán](/bar/district-k/) |
@@ -62,13 +62,13 @@ Track 42 theo phong cách "mainstream luxury", cùng khu vực Ba Đình với n
 
 Maxx Bar & Lounge (còn gọi New Fame Bar) ở Hoàn Kiếm, gần khu trung tâm và hồ Hoàn Kiếm. Quán theo phong cách bar lounge có DJ, đặt bàn theo nhóm, hợp các buổi tụ tập bạn bè hoặc sinh nhật buổi tối. Với tất niên nhóm bạn, quán hợp kiểu ngồi theo bàn lounge có DJ và nhạc sàn thay vì sân khấu club quy mô lớn. Đặt qua TopChill được giảm 5% bill. Xem trang quán: [Maxx Bar & Lounge](/bar/maxx-bar-va-lounge/). Nếu nhóm có người sinh nhật gần Tết, đọc thêm [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/).
 
-### The Black Sheep – cocktail bar kiểu nhà hát thu nhỏ
+### Gallery Bespoke Cocktail Bar – cocktail pha riêng sau phòng tranh
 
-The Black Sheep là quán cocktail ẩn mình ở Hoàn Kiếm, theo concept nhà hát cocktail thu nhỏ: tông đen chủ đạo, tấm rèm đỏ ở cửa, cảm giác như bước lên sân khấu. Quán có DJ về khuya và mở muộn vào cuối tuần. Hợp nhóm nhỏ thích không khí sôi động nhưng vẫn ấm cúng.
+Gallery Bespoke nằm phía sau một phòng trưng bày nghệ thuật nhỏ ở Hoàn Kiếm, quán anh em với Jigger. Sàn gỗ, tường gạch thô và sofa da êm tạo không khí ấm. Quán nổi bật với cocktail pha theo yêu cầu và Bespoke Bottles, ngoài ra có cocktail signature, cổ điển, rượu vang, bia thủ công và đồ uống không cồn. Hợp nhóm nhỏ muốn ngồi nói chuyện, mỗi người một khẩu vị. Giờ mở cửa: gọi 0838 000 222 xác nhận giờ.
 
-![The Black Sheep Hà Nội: quầy bar nhìn qua khung vòm, đèn lồng đồng treo trần, kệ rượu sáng đèn](/img/bars/hn/83-the-black-sheep/the-black-sheep-cocktail-bar-ha-noi-khong-gian-05-topchill.webp)
+![Gallery Bespoke Cocktail Bar Hà Nội: sofa da và tường gạch treo tranh dưới ánh đèn vàng, sàn gỗ xương cá, khách ngồi quanh các bàn nhỏ](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
-Xem trang quán: [The Black Sheep](/bar/the-black-sheep/). Danh sách quán cùng loại: [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
+Xem trang quán: [Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-bar/). Danh sách quán cùng loại: [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
 
 ### Standing Bar – quán bia thủ công bên hồ Trúc Bạch
 
@@ -156,4 +156,4 @@ Nên đặt sớm hơn ngày thường, nhất là cuối tuần và các tuần
 
 ### Quán nào được giảm khi đặt qua TopChill?
 
-Một số quán đối tác hiện được giảm 5% bill khi đặt qua TopChill: 1900 Le Théâtre, Track 42, Maxx Bar & Lounge, District K, B40, Papi, Empire Club và Astrix Saigon. The Black Sheep, Standing Bar và Banana Mama chưa có ưu đãi này, nhưng đặt qua TopChill vẫn không cần cọc.
+Một số quán đối tác hiện được giảm 5% bill khi đặt qua TopChill: 1900 Le Théâtre, Track 42, Maxx Bar & Lounge, District K, B40, Papi, Empire Club và Astrix Saigon. Gallery Bespoke, Standing Bar và Banana Mama chưa có ưu đãi này, nhưng đặt qua TopChill vẫn không cần cọc.

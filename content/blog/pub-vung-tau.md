@@ -1,17 +1,17 @@
 ---
-title: "Pub Vũng Tàu: 7 quán pub, bar nhỏ Bãi Sau, Bãi Trước"
-description: "Pub Vũng Tàu nào chill? Anchor Bar, La Sirena Bãi Sau, Fang Pub nhạc sống, Summer Wine, No 21, Anora, Pineapple Beach Bar kèm khu vực, mức chi tham khảo."
+title: "Pub Vũng Tàu: 6 quán pub, bar nhỏ Bãi Sau, Bãi Trước"
+description: "Pub Vũng Tàu nào chill? Anchor Bar và La Sirena ở Bãi Sau, Fang Pub nhạc sống, Summer Wine, No 21, Anora hidden bar kèm khu vực, mức chi tham khảo."
 keyword: "pub vũng tàu"
 date: 2026-12-02
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/vt/208-fang-pub/fang-pub-pub-vung-tau-khong-gian-01-topchill.webp
 coverAlt: "Fang Pub, pub Vũng Tàu có ban nhạc sống ở phường 1, gần Bãi Trước"
 tags: [Vũng Tàu, Pub, Cocktail bar]
 city: vt
-bars: [fang-pub, anchor-bar-thuy-van, la-sirena-bar-va-grill, summer-wine-corner-bar, no-21-eatery-va-bar, anora-cocktail-bar, pineapple-beach-bar]
+bars: [fang-pub, anchor-bar-thuy-van, la-sirena-bar-va-grill, summer-wine-corner-bar, no-21-eatery-va-bar, anora-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-**Pub Vũng Tàu** tập trung ở hai khu: **Bãi Sau** (Thắng Tam), tiện ghé sau khi tắm biển, và **khu phường 1 gần Bãi Trước** với nhiều quán bar nhỏ kiểu phương Tây. Bài này gom 7 quán pub, bar nhỏ có thật, kèm khu vực và mức chi tham khảo, khác với các rooftop khách sạn trong bài [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/).
+**Pub Vũng Tàu** gom ở hai khu: Bãi Sau có Anchor Bar, La Sirena (mức chi tham khảo từ 300.000đ–400.000đ/người), còn khu phường 1 gần Bãi Trước có Fang Pub, Summer Wine, No 21 và Anora. Bài này gom 6 quán, khác với các rooftop khách sạn trong bài [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/).
 
 Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-tau/).
 
@@ -23,7 +23,9 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Anchor Bar sát biển, khu Bãi Sau Vũng Tàu](/img/bars/vt/206-anchor-bar-thuy-van/anchor-bar-thuy-van-pub-vung-tau-khong-gian-01-topchill.webp)
+![Lối vào Anchor Bar khu Bãi Sau Vũng Tàu, bảng hiệu và mái lá dưới ánh đèn vàng](/img/bars/vt/206-anchor-bar-thuy-van/anchor-bar-thuy-van-pub-vung-tau-khong-gian-01-topchill.webp)
+
+*Lối vào Anchor Bar buổi tối, mái lá và đèn vàng.*
 
 ### La Sirena Bar & Grill
 
@@ -31,7 +33,9 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![La Sirena Bar & Grill ở Bãi Sau, Vũng Tàu](/img/bars/vt/207-la-sirena-bar-grill/la-sirena-bar-grill-pub-vung-tau-khong-gian-01-topchill.webp)
+![Phòng ăn rộng với bàn ghế gỗ và quạt trần ở La Sirena Bar & Grill, Bãi Sau, Vũng Tàu](/img/bars/vt/207-la-sirena-bar-grill/la-sirena-bar-grill-pub-vung-tau-khong-gian-01-topchill.webp)
+
+*Sảnh chính của La Sirena, nhiều ánh sáng tự nhiên.*
 
 ## Khu phường 1, gần Bãi Trước
 
@@ -40,6 +44,10 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 [Fang Pub](/bar/fang-pub/) ở phường 1, giữa khu nhiều quán bar trung tâm, **có ban nhạc biểu diễn**, hay được chọn tổ chức sinh nhật.
 
 - Mức chi tham khảo: từ 300.000đ/người
+
+![Ban nhạc biểu diễn trước bức tường vẽ tay tại Fang Pub, phường 1, Vũng Tàu](/img/bars/vt/208-fang-pub/fang-pub-pub-vung-tau-khong-gian-03-topchill.webp)
+
+*Sân khấu nhỏ trước bức tường vẽ của Fang Pub.*
 
 ### Summer Wine Corner Bar
 
@@ -53,21 +61,22 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-![Ban công No 21 Eatery & Bar ở phường 1, Vũng Tàu](/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-01-topchill.webp)
+![Bartender đứng sau quầy nhỏ ở No 21 Eatery & Bar, phường 1, Vũng Tàu](/img/bars/vt/200-no-21-eatery-bar/no-21-eatery-bar-cocktail-bar-vung-tau-khong-gian-02-topchill.webp)
 
-## Cocktail kín đáo, view biển
+*Quầy bar nhỏ của No 21.*
+
+## Cocktail kín đáo: Anora
 
 ### Anora Cocktail Bar
 
 [Anora](/bar/anora-cocktail-bar/) là **hidden bar ở TP. Vũng Tàu**, riêng tư, tối thứ Sáu đến Chủ nhật có DJ. Hợp cặp đôi, nhóm nhỏ muốn tránh ồn.
 
 - Mức chi tham khảo: từ 300.000đ/người
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 
-### Pineapple Beach Bar
+![Khu bàn cao và quầy bar dưới trần đỏ ở Anora Cocktail Bar, Vũng Tàu](/img/bars/vt/202-anora-cocktail-bar/anora-cocktail-bar-cocktail-bar-vung-tau-khong-gian-01-topchill.webp)
 
-[Pineapple Beach Bar](/bar/pineapple-beach-bar/) là quán nhỏ được khen cocktail, có **chỗ ngồi vỉa hè và tầng thượng nhìn ra biển**, giản dị, hợp ghé một ly sau ngày dạo biển.
-
-- Mức chi tham khảo: từ 350.000đ/người
+*Phòng chính của Anora, đèn tối và trần đỏ.*
 
 ## So sánh nhanh
 
@@ -79,7 +88,6 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 | Summer Wine | Phường 1 | Vang, quán góc phố | Từ 350k/người |
 | No 21 | Phường 1 | Ban công hướng Bãi Trước | Từ 100k/người |
 | Anora | TP. Vũng Tàu | Hidden bar, DJ cuối tuần | Từ 100k/người |
-| Pineapple | TP. Vũng Tàu | Tầng thượng view biển | Từ 350k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
 

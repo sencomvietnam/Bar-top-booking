@@ -35,7 +35,7 @@ Xem thêm [bar Sài Gòn](/bar-sai-gon/).
 - **[Angelina (Sofitel Legend Metropole)](/bar/angelina-sofitel-legend-metropole/)**, mở từ 11:00 đến 01:00. Whisky bar với hơn 200 loại whisky.
 - **[Cloud Sky Bar](/bar/cloud-sky-bar/)**, mở từ 16:00 đến 00:00. Sân thượng khách sạn trong khu phố cổ, đẹp nhất lúc hoàng hôn.
 
-Thích cocktail trong phố cổ thì có thêm [The Haflington](/bar/the-haflington/), giờ mở gọi xác nhận. Xem thêm [bar Hà Nội](/bar-ha-noi/).
+Thích cocktail trong phố cổ thì có thêm [The Haflington](/bar/the-haflington/), mở từ 15:00 đến 00:00. Xem thêm [bar Hà Nội](/bar-ha-noi/).
 
 ## Đà Nẵng
 
