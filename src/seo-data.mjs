@@ -65,11 +65,11 @@ export const CITY_SEO = {
   },
   hp: {
     description: 'Bar Hải Phòng: pub, beer club, lounge khu Lê Lợi, Ngô Quyền. Xem địa chỉ, giá tham khảo và đặt bàn bar Hải Phòng không cần cọc qua TopChill.',
-    intro: 'Bar Hải Phòng có ba nhóm chính: cocktail bar ở Lê Chân và Hồng Bàng, pub bia thủ công trong các khu đô thị mới, club và vũ trường ở nội thành. Nếu ra Cát Bà, bạn có thêm bar ở thị trấn đảo.',
+    intro: 'Bar Hải Phòng có ba nhóm chính: cocktail bar ở Lê Chân và Hồng Bàng, pub bia thủ công trong các khu đô thị mới, club ở nội thành. Nếu ra Cát Bà, bạn có thêm bar ở thị trấn đảo.',
     areas: [
-      ['Hồng Bàng', 'Khu trung tâm, có rooftop khách sạn, pub bia thủ công, cocktail bar và điểm chơi đêm lâu năm.'],
-      ['Lê Chân', 'Có Atelier và EYWA cho người thích cocktail, thêm pub trong khu đô thị ven sông.'],
-      ['Cát Bà', 'Vài quán bar ở thị trấn đảo, hợp ghé sau ngày đi vịnh Lan Hạ.'],
+      ['Hồng Bàng', 'Khu trung tâm, có rooftop khách sạn, pub bia thủ công và cocktail bar.'],
+      ['Lê Chân', 'Có Atelier cho người thích cocktail, cùng một số quán bar ở khu đô thị ven sông.'],
+      ['Cát Bà', 'Có quán bar ở thị trấn đảo, hợp ghé sau ngày đi vịnh Lan Hạ.'],
     ],
     tips: ['Đặt bàn sớm vào tối cuối tuần và tối có trận bóng lớn.', 'Quán ở Cát Bà không cùng khu với nội thành, nên chọn quán theo chỗ bạn ở.'],
   },

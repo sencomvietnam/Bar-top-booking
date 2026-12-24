@@ -879,7 +879,11 @@ function barCardSmall(b) {
 
 /* ---------- 6. Trang thành phố ---------- */
 /* Quán chưa xác nhận còn mở: không nêu là quán mở muộn nhất. Xoá khỏi đây khi đã có xác nhận. */
-const CHUA_CHAC = new Set(['pavo-cuisine-va-mixology', 'habana-colorful-beach-bar']);
+const CHUA_CHAC = new Set(['pavo-cuisine-va-mixology', 'habana-colorful-beach-bar',
+  // Google Maps ngày 24/12/2026 ghi đã đóng, tạm đóng, đổi chỗ hoặc không còn hồ sơ
+  'booze-cruise-sports-bar-va-grill', 'the-escape-bar-va-cafe', 'anchor-bar-thuy-van', 'tgt-disco-club', 'fleur-d-or-maison-bar', 'the-mine-bar', 'b21-bar', 'heyla-cocktail-bar', 'eywa-cocktail-va-eatery', 'legi-cocktails-va-dining', 'hiraeth-cocktail-bar-va-kitchen', 'royal-disco', 'cat-ba-sky-bar', 'barlab', 'teatro-club', 'sky21-bar-va-lounge', 'fom-club', 'van-cocktail-bar', 'xk-club', 'inu-beer-club-va-lounge']);
+/* Kèm ngày mở cửa nếu quán không mở cả tuần (vd Weeknd Hanoi: Thứ Năm – Chủ nhật). */
+const gioNgay = b => b.facts?.openDays ? `${b.hours} (${b.facts.openDays})` : b.hours;
 const gioDong = b => +b.hours.slice(8, 10) + (+b.hours.slice(8, 10) < 12 ? 24 : 0) + +b.hours.slice(11, 13) / 60;
 /* Quán đóng trước 0h thì không gọi là mở khuya nhất: thành phố đó còn quán khuya hơn nhưng chưa xác nhận giờ (vd Huế). */
 const moMuon = bars => bars.filter(b => hoursOk(b) && !CHUA_CHAC.has(b.slug) && gioDong(b) >= 24).sort((a, b) => gioDong(b) - gioDong(a))[0];
@@ -895,14 +899,14 @@ function nhanh(pathRel, bars, cho) {
   const dong = [
     loai.length > 1 ? `${bars.length} quán: ${loai.slice(0, 3).map(([t, k]) => `${k} ${(TYPE[t] || {}).label || t.toLowerCase()}`).join(', ')}${loai.length > 3 ? ' và loại khác' : ''}` : `${bars.length} quán trong danh sách`,
     priced.length > 2 ? `Mức chi tham khảo: ${fmt(Math.min(...priced.map(b => b.price[0])) * 1000)}đ–${fmt(Math.max(...priced.map(b => b.price[1])) * 1000)}đ mỗi người` : '',
-    late ? `Mở khuya nhất, đã xác nhận giờ: <a href="${href(late.path)}">${esc(late.name)}</a>, ${late.hours}` : '',
+    late ? `Mở khuya nhất, đã xác nhận giờ: <a href="${href(late.path)}">${esc(late.name)}</a>, ${gioNgay(late)}` : '',
     N.khu ? esc(N.khu) : '',
   ].filter(Boolean);
   const hang = (N.chon || []).map(r => ({ nhu: r.nhu, q: r.quan.map(bySlug).filter(Boolean), t: r.trang })).filter(r => r.q.length || r.t);
   const link = r => [...r.q.map(b => `<a href="${href(b.path)}">${esc(b.name)}</a>`), ...(r.t ? [`<a href="${href(r.t[0])}">Xem tất cả: ${esc(r.t[1])}</a>`] : [])].join(', ');
   const faq = (N.faq || []).map(f => {
     let ok = (f.can || []).every(bySlug);
-    const a = f.a.replace(/\{gio:([^}]+)\}/g, (_, s) => { const b = bySlug(s); if (!b || !hoursOk(b)) { ok = false; return ''; } return b.hours; });
+    const a = f.a.replace(/\{gio:([^}]+)\}/g, (_, s) => { const b = bySlug(s); if (!b || !hoursOk(b)) { ok = false; return ''; } return gioNgay(b); });
     if (!ok) console.log(`tra-loi-nhanh.json (${pathRel}): ẩn câu "${f.q}" vì có quán không còn đủ dữ liệu.`);
     return ok ? { q: f.q, a } : null;
   }).filter(Boolean);
@@ -919,13 +923,13 @@ const DEM_3112 = [['di-bar-dem-31-12-het-bao-nhieu-tien', 'Đi bar đêm 31/12 h
 const dem3112 = cid => COUNTDOWN_ON ? DEM_3112.filter(x => !x[2] || !cid || x[2] === cid).map(x => ({ p: postBySlug(x[0]), t: x[1] })).filter(x => postIndexed(x.p)) : [];
 const dem3112Html = (cid, cls) => dem3112(cid).map(x => `<a${cls ? ` class="${cls}"` : ''} href="${href(x.p.path)}">${esc(x.t)}</a>`).join('');
 
-function cityFaq(c, bars) {
+function cityFaq(c, bars, coGio) {
   if (!bars.length) return [];
   const priced = bars.filter(b => b.priceKnown !== false), partners = bars.filter(P), golds = partners.filter(b => b.gpct);
   const out = [];
   if (priced.length) out.push({ q: `Giá đi bar ở ${c.name} khoảng bao nhiêu?`, a: `Mức chi phổ biến tại các bar trong danh sách ở ${c.name} từ ${fmt(Math.min(...priced.map(b => b.price[0])) * 1000)}đ đến ${fmt(Math.max(...priced.map(b => b.price[1])) * 1000)}đ mỗi người. Bàn VIP thường có mức chi tối thiểu cao hơn.${partners.length ? ` Đặt qua TopChill tại bar đối tác được giảm thẳng vào bill.` : ''}` });
   const late = moMuon(bars);
-  if (late) out.push({ q: `Bar ở ${c.name} mở cửa đến mấy giờ?`, a: `Phần lớn bar ở ${c.name} mở từ chiều tối đến khuya. Trong các quán đã xác nhận giờ, ${late.name} mở muộn nhất, khung giờ ${late.hours}.` });
+  if (late && !coGio) out.push({ q: `Bar ở ${c.name} mở cửa đến mấy giờ?`, a: `Phần lớn bar ở ${c.name} mở từ chiều tối đến khuya. Trong các quán đã xác nhận giờ, ${late.name} mở muộn nhất, khung giờ ${gioNgay(late)}.` });
   out.push({ q: `Đặt bàn bar ${c.name} qua TopChill như thế nào?`, a: `Chọn bar, chọn ngày giờ và số khách rồi gửi yêu cầu. Tổng đài TopChill gọi lại xác nhận. Có thể gọi hoặc nhắn Zalo ${CFG.hotline} để đặt nhanh.` });
   if (golds.length) { const g = golds.slice().sort((a, b) => b.gpct - a.gpct)[0]; out.push({ q: `Giờ vàng ở bar ${c.name} là gì?`, a: `Giờ vàng là 2 giờ đầu sau khi bar đối tác mở cửa. Đến trong khung này được giảm thêm. Hiện ${g.name} giảm giờ vàng ${g.gpct}% từ ${g.gLabel}.` }); }
   return out;
@@ -1575,7 +1579,7 @@ function cityPage(c) {
   const title = N.title ? N.title : bars.length ? clip(`Bar ${c.name}: ${bars.length} bar, lounge, club nổi bật, đặt bàn nhanh (${new Date().getFullYear()})`, 65) : `Bar ${c.name}: đặt bàn bar, lounge, club giảm giá`;
   const desc = N.desc || S.description || `Danh sách bar ${c.name} nổi bật: rooftop, lounge, club. Xem giá, giờ mở cửa, giá tham khảo và đặt bàn không cần cọc qua TopChill.`;
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path]];
-  const faq = [...(N.faq || []), ...cityFaq(c, bars)];
+  const faq = [...(N.faq || []), ...cityFaq(c, bars, (N.faq || []).some(f => /mở khuya|có mở khuya|sau nửa đêm|sau 23h|giờ sáng/.test(f.q)))]; // đã có câu giờ khuya viết tay thì bỏ câu tự sinh
   const lead = esc(S.intro || `Tổng hợp bar, lounge, club ở ${c.name} được khách đặt nhiều nhất trên TopChill.`), dem = bars.length ? dem3112Html(c.id) : '';
   /* Cẩm nang đi bar: 6 bài đang index. Bài trụ cột (PILLAR) đứng đầu, rồi bài countdown-<thành phố> và club-<thành phố> nếu có, rồi bài cùng thành phố mới nhất trước.
      Chưa đủ 6 thì thêm bài chung (không gắn thành phố, không gắn tag thành phố khác), mới nhất trước. */
