@@ -1,6 +1,6 @@
 ---
 title: "Tối nay ở Hải Châu đi bar nào? Chọn theo giờ mở"
-description: "Đang ở Hải Châu, Đà Nẵng: 17:00 uống bia ở Bamboo 2, tối nghe jazz ở The 1920's, từ 19:00 có On The Radio và Tê. Chọn quán theo giờ và kiểu tối."
+description: "Đang ở Hải Châu, Đà Nẵng: 17:00 uống bia ở Bamboo 2, tối nghe jazz ở The 1920's, 19:00 có Tê, 19:30 có On The Radio. Chọn quán theo giờ và kiểu tối."
 keyword: "tối đi bar nào ở Hải Châu"
 date: 2026-12-24
 updated: 2026-12-24
@@ -11,7 +11,7 @@ city: dn
 bars: [bamboo-2-bar, brilliant-top-bar, united-bar-danang, the-1920-s-lounge, on-the-radio-bar, te-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Rảnh từ 17:00 thì ghé Bamboo 2 uống bia, hoặc lên Brilliant Top Bar ăn tối. Thích jazz thì tới The 1920's Lounge, mở khoảng 18:30–19:00. Thích ban nhạc rock, ballad thì đợi 19:00 vào On The Radio. Muốn nói chuyện bên ly cocktail thì chọn United Bar từ 18:30 hoặc Tê từ 19:00. Muốn ngồi khuya thì On The Radio mở tới 02:00.
+> **Trả lời nhanh:** Rảnh từ 17:00 thì ghé Bamboo 2 uống bia, hoặc lên Brilliant Top Bar ăn tối. Thích jazz thì tới The 1920's Lounge, mở khoảng 18:30–19:00. Thích ban nhạc rock, ballad thì đợi 19:30 vào On The Radio. Muốn nói chuyện bên ly cocktail thì chọn United Bar từ 18:30 hoặc Tê từ 19:00. Muốn ngồi khuya thì On The Radio mở tới 02:00.
 
 Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nhưng mở lệch giờ nhau. Xem giờ trước rồi mới chọn kiểu quán, bạn sẽ không đứng trước cửa quán chưa mở.
 
@@ -23,7 +23,7 @@ Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nh�
 | Bamboo 2 Bar | 17:00–01:00 (có hôm mở sớm hơn) | Bia, xem thể thao |
 | United Bar | 18:30–01:00 | Cocktail, quán ẩn mình |
 | The 1920's Lounge | 18:30 hoặc 19:00–01:30 | Jazz, acoustic, ballad |
-| On The Radio Bar | 19:00–02:00 | Ban nhạc rock, ballad |
+| On The Radio Bar | 19:30–02:00 | Ban nhạc rock, ballad |
 | Tê Cocktail Bar | 19:00–01:30 | Cocktail, vang, nhóm nhỏ |
 
 Đây là giờ ngày thường. TopChill chưa có giờ đêm 31/12 của các quán, gọi 0838 000 222 để hỏi giúp.
@@ -79,7 +79,7 @@ Xem hết quán trong khu ở [bar Hải Châu](/bar-hai-chau/), cả thành ph�
 Có. Bamboo 2 đón khách từ 17:00, Brilliant Top Bar từ 16:00 ngày thường.
 
 ### Quán nào mở muộn nhất?
-On The Radio, tới 02:00 ngày thường. Bamboo 2 đóng khoảng 01:00–02:00, định ngồi khuya thì gọi hỏi trước.
+On The Radio, tới 02:00 ngày thường. Bamboo 2 có nguồn ghi tới 01:00, có nguồn ghi cuối tuần tới 03:00, nên gọi hỏi trước nếu định ngồi khuya.
 
 ### Muốn nghe jazz thì tới đâu?
 The 1920's Lounge, mở khoảng 18:30–19:00. Hỏi trước giờ ban nhạc lên sân khấu.
