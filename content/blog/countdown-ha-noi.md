@@ -3,7 +3,7 @@ title: "Countdown 2027 Hà Nội: đi đâu, đặt bàn bar rooftop"
 description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặc bữa tối giao thừa đã công bố, rooftop và club có DJ theo nhu cầu, pháo hoa dự kiến, cách đặt bàn."
 keyword: "countdown 2027 hà nội"
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Cloud Sky Bar, Hà Nội"
 tags: [Countdown, Giao thừa, Hà Nội]
@@ -11,7 +11,7 @@ city: hn
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, top-of-hanoi, lighthouse-sky-bar, moonlight-sky-bar, aplus-hanoi, 1900-le-theatre, cosmos-club, track-42, the-summit-pan-pacific-hanoi]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn ngồi quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [The Summit](/bar/the-summit-pan-pacific-hanoi/) bên hồ Tây có tiệc Midnight Rouge; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Kiểm lại ngày 23/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết. Để giữ bàn đêm 31/12, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn ngồi quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [The Summit](/bar/the-summit-pan-pacific-hanoi/) bên hồ Tây có tiệc Midnight Rouge; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Lễ hội đếm ngược ở đường đua F1 Mỹ Đình đã công bố dàn nghệ sĩ, có Sơn Tùng M-TP và DJ Dimitri Vegas. Kiểm lại ngày 24/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết. Để giữ bàn đêm 31/12, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Cloud Sky Bar, Angelina và Le Club Bar nằm quanh khu Hoàn Kiếm, The Summit ở Ba Đình. Giờ và giá chỉ được nêu khi có nguồn, kèm link; riêng The Summit lấy theo báo. Phần chọn quán theo nhu cầu ở dưới dùng dữ liệu tham khảo của TopChill. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -54,9 +54,11 @@ Theo bài của Báo điện tử Chính phủ đăng 06/12/2026, Hà Nội dự
 
 Ngoài ra, lúc 20:00 ngày 31/12/2026, các đơn vị nghệ thuật của thành phố tổ chức 4 chương trình tại Quảng trường phía Đông hồ Hoàn Kiếm và các xã Dân Hòa, Thượng Phúc, Ứng Hòa. Đây là giờ bắt đầu biểu diễn, không phải giờ đếm ngược.
 
-Với pháo hoa dịp Tết Dương lịch, Bộ Tư lệnh Thủ đô cùng Sở Văn hóa, Thể thao và Du lịch dự kiến 4 trận địa: hồ Hoàn Kiếm và hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến ngày 23/12/2026, các nguồn chúng tôi kiểm chưa nêu giờ bắn chi tiết và chưa có phương án cấm đường.
+**Mỹ Đình đã có dàn nghệ sĩ.** Theo VTV ngày 23/12/2026, Heineken Countdown Hanoi 2027 diễn ra đêm 31/12/2026 tại khu đường đua F1 Mỹ Đình. Các tên đã công bố gồm Sơn Tùng M-TP, DJ Dimitri Vegas, Dương Domic, Chi Pu, GREY D, Da LAB, Vương Bình và Pháp Kiều. Định vào nội thành ngồi quán sau khi xem ở Mỹ Đình, bạn hãy báo trước giờ đến muộn cho quán.
 
-Nguồn: [Báo điện tử Chính phủ, 06/12/2026](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), xem ngày 09/12/2026; [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm), xem ngày 23/12/2026.
+Với pháo hoa dịp Tết Dương lịch, Bộ Tư lệnh Thủ đô cùng Sở Văn hóa, Thể thao và Du lịch dự kiến 4 trận địa: hồ Hoàn Kiếm và hồ Tây (tầm cao kết hợp tầm thấp và hỏa thuật), khu đường đua F1 và hồ Văn Quán, Hà Đông (tầm cao kết hợp tầm thấp). Đến ngày 24/12/2026, các nguồn chúng tôi kiểm chưa nêu giờ bắn chi tiết và chưa có phương án cấm đường.
+
+Nguồn: [Báo điện tử Chính phủ, 06/12/2026](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), xem ngày 09/12/2026; [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm), xem ngày 23/12/2026; [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm), xem ngày 24/12/2026.
 
 Vì điểm và giờ bắn còn dự kiến, chúng tôi không xác nhận thay quán nào nhìn được pháo hoa. Riêng Cloud Sky Bar, trang JM Marvel Hotel tự giới thiệu chương trình có view pháo hoa nhìn ra hồ Hoàn Kiếm và phố cổ. Đây là mô tả của quán, chưa phải xác nhận điểm bắn hay chỗ ngồi cụ thể. Bạn hãy hỏi thẳng quán về tầm nhìn và chỗ ngồi gần cửa sổ hoặc lan can.
 
@@ -136,7 +138,7 @@ Tính đến 23/12/2026, Cloud Sky Bar và Angelina có chương trình đếm n
 
 ### Pháo hoa đêm giao thừa dương lịch ở Hà Nội bắn ở đâu, lúc mấy giờ?
 
-Theo Báo điện tử Chính phủ ngày 06/12/2026, dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Đến ngày 23/12/2026, các nguồn chúng tôi kiểm chưa nêu giờ bắn chi tiết.
+Theo Báo điện tử Chính phủ ngày 06/12/2026, dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Đến ngày 24/12/2026, các nguồn chúng tôi kiểm chưa nêu giờ bắn chi tiết.
 
 ### Đặt bàn countdown ở Hà Nội có phải đặt cọc không?
 
