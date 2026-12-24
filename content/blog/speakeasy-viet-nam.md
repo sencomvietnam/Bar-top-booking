@@ -1,19 +1,19 @@
 ---
-title: "Speakeasy Việt Nam: 13 bar ẩn mình Hà Nội, Sài Gòn nên thử"
-seoTitle: "Speakeasy là gì? 13 speakeasy bar ẩn mình ở Hà Nội, Sài Gòn"
-description: "Speakeasy là bar giấu lối vào sau bốt điện thoại, xe bánh mì, tiệm sô-cô-la. 13 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc, mức chi từ 300k/người, giữ chỗ không cọc."
+title: "Speakeasy Việt Nam: 12 bar ẩn mình Hà Nội, Sài Gòn nên thử"
+seoTitle: "Speakeasy là gì? 12 speakeasy bar ẩn mình ở Hà Nội, Sài Gòn"
+description: "Speakeasy là bar giấu lối vào sau quán cà phê, xe bánh mì, tiệm sô-cô-la. 12 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc, mức chi từ 300k/người, giữ chỗ không cọc."
 keyword: "speakeasy"
 date: 2026-11-19
 updated: 2026-12-24
-cover: /img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp
+cover: /img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quán bar speakeasy ánh đèn mờ, ẩn mình trong thành phố"
 tags: [Speakeasy, Cocktail bar, Hà Nội, Sài Gòn]
-bars: [the-haflington, the-alchemist-cocktail-bar, polite-va-co, the-rabbit-hole, snuffbox-speakeasy, madam-kew, drinking-va-healing, dram-bar, united-bar-danang, the-craftsman-cocktail-bar, hybrid-nha-trang, bittersweet-va-co, the-balcony-speakeasy-bar]
+bars: [the-haflington, the-alchemist-cocktail-bar, polite-va-co, snuffbox-speakeasy, madam-kew, drinking-va-healing, dram-bar, united-bar-danang, the-craftsman-cocktail-bar, hybrid-nha-trang, bittersweet-va-co, the-balcony-speakeasy-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Speakeasy là quán bar giấu lối vào, sau bốt điện thoại, quán cà phê hay một cửa hàng nhỏ; bên trong đèn mờ, nhạc nhẹ và cocktail là trọng tâm. Ở Hà Nội có The Haflington, The Alchemist, Polite & Co trong phố cổ Hoàn Kiếm; ở Sài Gòn có The Rabbit Hole, Madam Kew, Drinking & Healing ở Quận 1 và Dram Bar ở Thảo Điền. Mức chi tham khảo từ khoảng 300.000đ mỗi người; quán thường nhỏ nên gọi 0838 000 222 giữ chỗ trước, không cần cọc.
+> **Trả lời nhanh:** Speakeasy là quán bar giấu lối vào, sau quán cà phê, cầu thang hay một cửa hàng nhỏ; bên trong đèn mờ, nhạc nhẹ và cocktail là trọng tâm. Ở Hà Nội có The Haflington, The Alchemist, Polite & Co trong phố cổ Hoàn Kiếm; ở Sài Gòn có Madam Kew, Drinking & Healing ở Quận 1 và Dram Bar ở Thảo Điền. Mức chi tham khảo từ khoảng 300.000đ mỗi người; quán thường nhỏ nên gọi 0838 000 222 giữ chỗ trước, không cần cọc.
 
-**Speakeasy** là cách gọi các quán bar ẩn mình. Tên gọi bắt nguồn từ các quán rượu lén lút ở Mỹ thời cấm rượu thập niên 1920. Ở Việt Nam, speakeasy nhiều nhất ở phố cổ Hà Nội và Quận 1 Sài Gòn, rải rác ở Đà Nẵng, Nha Trang, Phú Quốc, Đà Lạt. Bài này gom 13 quán kèm địa chỉ và mức chi tham khảo.
+**Speakeasy** là cách gọi các quán bar ẩn mình. Tên gọi bắt nguồn từ các quán rượu lén lút ở Mỹ thời cấm rượu thập niên 1920. Ở Việt Nam, speakeasy nhiều nhất ở phố cổ Hà Nội và Quận 1 Sài Gòn, rải rác ở Đà Nẵng, Nha Trang, Phú Quốc, Đà Lạt. Bài này gom 12 quán kèm địa chỉ và mức chi tham khảo.
 
 ## Speakeasy khác cocktail bar thường thế nào?
 
@@ -50,15 +50,6 @@ Phần lớn nằm trong phố cổ Hoàn Kiếm. Xem thêm [cocktail bar Hà N�
 ## Speakeasy Sài Gòn
 
 Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài Gòn](/bar-sai-gon/).
-
-### The Rabbit Hole
-
-[The Rabbit Hole](/bar/the-rabbit-hole/) ở tầng hầm 138 Nam Kỳ Khởi Nghĩa, lối vào đi qua một **bốt điện thoại**. Ánh sáng mờ, ghế nệm êm, có jazz sống tối thứ Hai, thứ Tư và Chủ nhật từ 20:00 đến 23:00.
-
-- Giờ mở cửa: 18:00 – 02:00
-- Mức chi tham khảo: từ 400.000đ/người
-
-![Lối vào bốt điện thoại của The Rabbit Hole, Sài Gòn](/img/bars/sg/189-the-rabbit-hole/the-rabbit-hole-jazz-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ### Snuffbox Speakeasy
 
@@ -130,7 +121,6 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 |---|---|---|---|
 | The Haflington | Hà Nội | Tầng trên nhà cũ, Hàng Mã | Từ 300k/người |
 | The Alchemist | Hà Nội | Qua quán cà phê | Từ 350k/người |
-| The Rabbit Hole | Sài Gòn | Bốt điện thoại | Từ 400k/người |
 | Madam Kew | Sài Gòn | Phía trên Quince | Từ 300k/người |
 | Drinking & Healing | Sài Gòn | Cầu thang không biển hiệu | Từ 300k/người |
 | Dram Bar | Sài Gòn | Cửa ẩn, Thảo Điền | Từ 300k/người |
@@ -166,7 +156,7 @@ Phần lớn trong phố cổ Hoàn Kiếm: The Haflington, The Alchemist, Polit
 
 ### Speakeasy ở Sài Gòn ở đâu?
 
-Chủ yếu ở Quận 1: The Rabbit Hole (138 Nam Kỳ Khởi Nghĩa), Snuffbox (14 Tôn Thất Đạm), Madam Kew (37bis Ký Con), Drinking & Healing (25 Hồ Tùng Mậu). Ở Thảo Điền có Dram Bar.
+Chủ yếu ở Quận 1: Snuffbox (14 Tôn Thất Đạm), Madam Kew (37bis Ký Con), Drinking & Healing (25 Hồ Tùng Mậu). Ở Thảo Điền có Dram Bar.
 
 ### Đi speakeasy hết bao nhiêu tiền?
 

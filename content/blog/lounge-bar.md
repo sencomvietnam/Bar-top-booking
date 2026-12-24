@@ -1,16 +1,16 @@
 ---
-title: "Lounge bar là gì? 12 lounge đẹp ở Hà Nội, Sài Gòn, Đà Nẵng"
-description: "Lounge bar là gì, khác bar và club thế nào? 12 lounge từ Landmark 81, Park Hyatt, Pan Pacific đến lounge DJ ở Đà Nẵng, Cần Thơ, Vũng Tàu kèm địa chỉ, mức chi."
+title: "Lounge bar là gì? 9 lounge đẹp ở Hà Nội, Sài Gòn, Đà Nẵng"
+description: "Lounge bar là gì, khác bar và club thế nào? 9 lounge từ Landmark 81, Park Hyatt, Pan Pacific đến lounge ở Đà Nẵng, Bình Dương, Vũng Tàu kèm địa chỉ, mức chi."
 keyword: "lounge bar"
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-24
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Lounge bar trên cao nhìn toàn cảnh thành phố về đêm"
 tags: [Lounge, Hà Nội, Sài Gòn]
-bars: [blank-lounge, 2-lam-son, fetti-social-club, the-summit-pan-pacific-hanoi, tadioto, maxx-bar-va-lounge, pavo-cuisine-va-mixology, mode-dj-lounge, vita-club, imperial-dragon-lounge, u-s-bar-the-art-of-mixology, envy-lounge-bar]
+bars: [blank-lounge, 2-lam-son, fetti-social-club, the-summit-pan-pacific-hanoi, tadioto, maxx-bar-va-lounge, pavo-cuisine-va-mixology, vita-club, u-s-bar-the-art-of-mixology]
 author: "Ban biên tập TopChill"
 ---
-**Lounge bar** là kiểu quán ở giữa bar và club: ghế sofa êm, bàn thấp, ánh sáng ấm, nhạc vừa đủ để vẫn trò chuyện được, có quán thêm DJ hoặc ca sĩ về khuya. Lounge hợp hẹn hò, tiếp khách, sinh nhật nhóm nhỏ hay đơn giản là ngồi lâu với bạn bè. Bài này giải thích lounge khác bar, club thế nào và gợi ý 12 lounge có thật từ Hà Nội, Sài Gòn đến Đà Nẵng, Cần Thơ, Bình Dương, Vũng Tàu, Đà Lạt.
+**Lounge bar** là kiểu quán ở giữa bar và club: ghế sofa êm, bàn thấp, ánh sáng ấm, nhạc vừa đủ để vẫn trò chuyện được, có quán thêm DJ hoặc ca sĩ về khuya. Lounge hợp hẹn hò, tiếp khách, sinh nhật nhóm nhỏ hay đơn giản là ngồi lâu với bạn bè. Bài này giải thích lounge khác bar, club thế nào và gợi ý 9 lounge có thật từ Hà Nội, Sài Gòn đến Đà Nẵng, Bình Dương, Vũng Tàu.
 
 Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội](/lounge-ha-noi/), [lounge Sài Gòn](/lounge-sai-gon/) và [lounge Đà Nẵng](/lounge-da-nang/).
 
@@ -79,27 +79,15 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 ![Quầy bar 360 độ tại Pavo Cuisine & Mixology, Đà Nẵng](/img/bars/dn/70-pavo-cuisine-mixology/pavo-cuisine-mixology-lounge-da-nang-khong-gian-01-topchill.webp)
 
-### Mode DJ Lounge (Cần Thơ)
+### Vita Club (Bình Dương)
 
-[Mode DJ Lounge](/bar/mode-dj-lounge/) ở 354 đường 30 Tháng 4, Ninh Kiều, âm thanh ánh sáng tốt, nhạc DJ mạnh, có shisha, đôi khi có ca sĩ từ Sài Gòn về biểu diễn.
+[Vita Club](/bar/vita-club/) trên tầng 4 Becamex Tower, 230 Đại lộ Bình Dương, sang trọng, có ca sĩ khách mời và DJ về khuya.
 
-- Mức chi tham khảo: từ 350.000đ/người
-
-### Vita Club và Imperial Dragon Lounge (Bình Dương)
-
-[Vita Club](/bar/vita-club/) trên tầng 4 Becamex Tower, 230 Đại lộ Bình Dương, sang trọng, có ca sĩ khách mời và DJ về khuya. [Imperial Dragon Lounge](/bar/imperial-dragon-lounge/) ở 25 Nguyễn Đình Chiểu, có ca sĩ và DJ cuối tuần, hay được chọn tổ chức sinh nhật.
-
-- Mức chi tham khảo: từ 350.000–400.000đ/người
+- Mức chi tham khảo: từ 400.000đ/người
 
 ### U.S Bar – The Art Of Mixology (Vũng Tàu)
 
 [U.S Bar](/bar/u-s-bar-the-art-of-mixology/) ở 120 Ba Cu, phong cách lounge phương Tây tông đen đỏ, cocktail và mocktail nhiều màu sắc, cuối tuần có acoustic hoặc DJ.
-
-- Mức chi tham khảo: từ 350.000đ/người
-
-### Envy Lounge Bar (Đà Lạt)
-
-[Envy Lounge Bar](/bar/envy-lounge-bar/) ở 1 Lê Đại Hành, trung tâm Đà Lạt, lounge nhỏ ấm cúng, nhạc nhẹ, hợp cặp đôi muốn tránh không khí ồn ào.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
@@ -113,7 +101,6 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 | The Summit | Hà Nội | Tầng 20, nhìn Hồ Tây | Từ 450k/người |
 | Tadioto | Hà Nội | Bohemian, đĩa than jazz | Từ 450k/người |
 | Pavo | Đà Nẵng | Quầy bar 360 độ | Từ 350k/người |
-| Mode DJ Lounge | Cần Thơ | DJ, shisha | Từ 350k/người |
 | Vita Club | Bình Dương | Ca sĩ, DJ | Từ 400k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.

@@ -1,18 +1,18 @@
 ---
-title: "Bar nhạc sống: 12 quán có ban nhạc, acoustic nên ghé"
-description: "Bar nhạc sống nào hay? 12 quán có ban nhạc rock, acoustic, nhạc xưa ở Sài Gòn, Đà Nẵng, Đà Lạt, Nha Trang, Phú Quốc, Vũng Tàu, Hạ Long kèm khu vực, mức chi."
+title: "Bar nhạc sống: 7 quán có ban nhạc, acoustic nên ghé"
+description: "Bar nhạc sống nào hay? 7 quán có ban nhạc, nhạc xưa, nhạc sống ở Sài Gòn, Đà Nẵng, Phú Quốc, Vũng Tàu kèm khu vực, giờ mở cửa, mức chi."
 keyword: "bar nhạc sống"
 date: 2026-11-28
 updated: 2026-12-24
 cover: /img/bars/dn/65-on-the-radio-bar/on-the-radio-bar-pub-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Bar nhạc sống với ban nhạc biểu diễn trên sân khấu đèn vàng"
 tags: [Nhạc sống, Acoustic, Pub]
-bars: [saigon-saigon-rooftop-bar, rooftop-garden-bar-rex-hotel, on-the-radio-bar, esco-beach-bar-lounge-va-restaurant, heyla-cocktail-bar, the-escape-bar-va-cafe, booze-cruise-sports-bar-va-grill, the-cheeky-traveller-english-pub-va-bar, luna-bar, black-pearl-bar, fang-pub, funky-bar-halong]
+bars: [saigon-saigon-rooftop-bar, rooftop-garden-bar-rex-hotel, on-the-radio-bar, esco-beach-bar-lounge-va-restaurant, the-cheeky-traveller-english-pub-va-bar, luna-bar, fang-pub]
 author: "Ban biên tập TopChill"
 ---
-**Bar nhạc sống** là nơi bạn vừa uống vừa nghe ban nhạc chơi ngay trước mặt: rock, ballad, nhạc xưa, acoustic hay country, khác hẳn không khí DJ ở club. Bài này gom 12 quán có nhạc sống theo thông tin quán công bố, từ rooftop khách sạn ở Sài Gòn đến pub phố Tây Nha Trang, Phú Quốc, Vũng Tàu, kèm khu vực và mức chi tham khảo. Muốn nghe jazz thì xem riêng bài [jazz bar](/blog/jazz-bar/).
+**Bar nhạc sống** là nơi bạn vừa uống vừa nghe ban nhạc chơi ngay trước mặt: rock, ballad, nhạc xưa, acoustic hay country, khác hẳn không khí DJ ở club. Bài này gom 7 quán có nhạc sống theo thông tin quán công bố, từ rooftop khách sạn ở Sài Gòn đến pub ở Phú Quốc, Vũng Tàu, kèm khu vực và mức chi tham khảo. Muốn nghe jazz thì xem riêng bài [jazz bar](/blog/jazz-bar/).
 
-Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-sai-gon/), [bar Đà Nẵng](/bar-da-nang/) hoặc [bar Đà Lạt](/bar-da-lat/).
+Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-sai-gon/), [bar Đà Nẵng](/bar-da-nang/) hoặc [bar Vũng Tàu](/bar-vung-tau/).
 
 ## Sài Gòn
 
@@ -47,32 +47,7 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-## Đà Lạt
-
-### Heyla Cocktail Bar
-
-[Heyla](/bar/heyla-cocktail-bar/) ở trung tâm Đà Lạt, **ban nhạc acoustic biểu diễn hằng đêm**, tầng trên có trò chơi cổ điển.
-
-- Giờ mở cửa: 17:00 – 00:00
-- Mức chi tham khảo: từ 300.000đ/người
-
-### The Escape Bar & Café
-
-[The Escape](/bar/the-escape-bar-va-cafe/) ở tầng 1 khách sạn Golf Valley, Phường 2 cũ, phong cách thập niên 1970, buổi tối có ban nhạc chơi **country, blues, rock 'n' roll và reggae**, có bàn bi-a.
-
-- Giờ mở cửa: 14:00 – 23:45
-- Mức chi tham khảo: từ 300.000đ/người
-
-![The Escape Bar & Café phong cách thập niên 1970 ở Đà Lạt](/img/bars/dl/54-the-escape-bar-cafe/the-escape-bar-cafe-pub-da-lat-khong-gian-01-topchill.webp)
-
-## Nha Trang và Phú Quốc
-
-### Booze Cruise Sports Bar & Grill (Nha Trang)
-
-[Booze Cruise](/bar/booze-cruise-sports-bar-va-grill/) ở khu phố Tây, chiếu thể thao quốc tế, món Mỹ, **giữa tuần có nhạc sống**, mở đến khuya.
-
-- Giờ mở cửa: 18:00 – 03:00
-- Mức chi tham khảo: từ 350.000đ/người
+## Phú Quốc
 
 ### The Cheeky Traveller (Phú Quốc)
 
@@ -87,14 +62,9 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 - Giờ mở cửa: 20:00 – 03:00
 - Mức chi tham khảo: từ 400.000đ/người
 
-## Vũng Tàu và Hạ Long
+![Khu sân vườn Luna Bar, pub Phú Quốc về đêm](/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp)
 
-### Black Pearl Bar (Vũng Tàu)
-
-[Black Pearl Bar](/bar/black-pearl-bar/) ở Bãi Trước, phường 2, ca sĩ, **ban nhạc rock** và DJ thay phiên biểu diễn.
-
-- Giờ mở cửa: 19:30 – 01:00
-- Mức chi tham khảo: từ 600.000đ/người
+## Vũng Tàu
 
 ### Fang Pub (Vũng Tàu)
 
@@ -102,11 +72,7 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-### Funky Bar Halong (Hạ Long)
-
-[Funky Bar Halong](/bar/funky-bar-halong/) ở Bãi Cháy, gần các khách sạn ven biển, **có nhạc sống**, đi bộ ra từ khách sạn được.
-
-- Mức chi tham khảo: từ 350.000đ/người
+![Quầy bar và bàn ghế trong Fang Pub, pub Vũng Tàu](/img/bars/vt/208-fang-pub/fang-pub-pub-vung-tau-khong-gian-04-topchill.webp)
 
 ## So sánh nhanh
 
@@ -115,11 +81,7 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 | Saigon Saigon | Sài Gòn | Ban nhạc thường trú | Từ 450k/người |
 | Rex Garden Bar | Sài Gòn | Nhạc xưa, acoustic | Từ 350k/người |
 | On The Radio Bar | Đà Nẵng | Rock, ballad, open mic | Từ 350k/người |
-| Heyla | Đà Lạt | Acoustic hằng đêm | Từ 300k/người |
-| The Escape | Đà Lạt | Country, blues, rock | Từ 300k/người |
-| Booze Cruise | Nha Trang | Nhạc sống giữa tuần | Từ 350k/người |
 | The Cheeky Traveller | Phú Quốc | Nhạc sống mỗi tối | Từ 300k/người |
-| Black Pearl Bar | Vũng Tàu | Rock, ca sĩ, DJ | Từ 600k/người |
 
 Lịch nhạc theo thông tin quán công bố, có thể thay đổi. Gọi tổng đài để xác nhận tối nay có ban nhạc trước khi đi.
 
@@ -148,7 +110,7 @@ Saigon Saigon Rooftop Bar (khách sạn Caravelle) có ban nhạc thường trú
 
 ### Đi bar nhạc sống hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người cho 2–3 đồ uống. Một số quán có phụ thu nhạc sống, nên hỏi trước.
+Mức chi tham khảo khoảng 300.000đ–450.000đ mỗi người cho 2–3 đồ uống. Một số quán có phụ thu nhạc sống, nên hỏi trước.
 
 ### Đặt bàn bar nhạc sống qua TopChill có cần cọc không?
 

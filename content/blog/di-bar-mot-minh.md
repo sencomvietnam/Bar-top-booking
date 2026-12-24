@@ -1,16 +1,16 @@
 ---
 title: "Đi bar một mình: chọn quán, ngồi đâu, gọi gì cho thoải mái"
-description: "Đi bar một mình có kỳ không? Cách chọn quán có quầy bar, giờ nên đi, gọi đồ uống gì, giữ an toàn, kèm 5 quán hợp đi một mình ở Hải Phòng, Đà Lạt, Huế."
+description: "Đi bar một mình có kỳ không? Cách chọn quán có quầy bar, giờ nên đi, gọi đồ uống gì, giữ an toàn, kèm 5 quán hợp đi một mình ở Hải Phòng, Phú Quốc, Huế, Sài Gòn."
 keyword: "đi bar một mình"
 date: 2026-12-04
-updated: 2026-12-04
-cover: /img/bars/dl/42-the-fog-bar/the-fog-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian The Fog Bar, Đà Lạt"
+updated: 2026-12-24
+cover: /img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-01-topchill.webp
+coverAlt: "TopChill: không gian Bittersweet & Co., cocktail bar Phú Quốc"
 tags: [Kinh nghiệm, Cocktail bar, Pub]
-bars: [buzz-pub, the-fog-bar, bittersweet-va-co, imperial-craft-bia-brewpub, secret-lounge-hue, 2-lam-son]
+bars: [buzz-pub, bittersweet-va-co, imperial-craft-bia-brewpub, secret-lounge-hue, 2-lam-son]
 author: "Ban biên tập TopChill"
 ---
-**Đi bar một mình** không hề kỳ lạ: ở nhiều quán, khách ngồi quầy một mình là chuyện bình thường, bartender cũng quen trò chuyện với khách lẻ. Quan trọng là chọn đúng kiểu quán, ngồi đúng chỗ và biết giữ an toàn. Bài này gom kinh nghiệm thực tế cùng 6 quán có quầy bar hoặc không khí yên tĩnh trong dữ liệu TopChill.
+**Đi bar một mình** không hề kỳ lạ: ở nhiều quán, khách ngồi quầy một mình là chuyện bình thường, bartender cũng quen trò chuyện với khách lẻ. Quan trọng là chọn đúng kiểu quán, ngồi đúng chỗ và biết giữ an toàn. Bài này gom kinh nghiệm thực tế cùng 5 quán có quầy bar hoặc không khí yên tĩnh trong dữ liệu TopChill.
 
 ## Có nên đi bar một mình không?
 
@@ -30,7 +30,7 @@ Không nên đi một mình vào club lớn đêm cuối tuần nếu bạn chư
 3. **Pub, brewpub bia thủ công:** không khí thoải mái, gọi từng ly nhỏ để thử.
 4. **Lounge, bar khách sạn:** yên tĩnh, lịch sự, hợp người thích ngồi lâu.
 
-## 6 quán hợp đi bar một mình
+## 5 quán hợp đi bar một mình
 
 ### Buzz Pub – quầy bar dài kiểu pub Ireland (Hải Phòng)
 
@@ -41,17 +41,6 @@ Không nên đi một mình vào club lớn đêm cuối tuần nếu bạn chư
 - Giờ mở cửa: 15:00 – 02:00
 - Mức chi tham khảo: 300.000đ – 600.000đ/người
 - Đặt qua TopChill: giảm 5% bill
-
-### The Fog Bar – cocktail và DJ ở trung tâm Đà Lạt
-
-[The Fog Bar](/bar/the-fog-bar/) ở 76 Trương Công Định, ngay trung tâm Đà Lạt. Quán nhỏ, đèn neon, tường vẽ graffiti và **những chai rượu treo ngược trên trần**. Tối nào cũng có DJ, thiên về EDM và nhạc Âu Mỹ.
-
-![Không gian The Fog Bar, cocktail bar ở Trung tâm Đà Lạt](/img/bars/dl/42-the-fog-bar/the-fog-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
-
-- Giờ mở cửa: 19:30 – 00:00
-- Mức chi tham khảo: 400.000đ – 800.000đ/người
-
-Hợp người đi một mình muốn có chút không khí sôi động. Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/).
 
 ### Bittersweet & Co. – speakeasy pha theo yêu cầu (Phú Quốc)
 
