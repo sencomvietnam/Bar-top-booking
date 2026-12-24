@@ -29,7 +29,7 @@ Với nhóm 2–3 người, nên hỏi bàn nhỏ hoặc chỗ ngồi quầy tr�
 
 Một sofa không tự bảo đảm yên tĩnh; bàn đứng cũng chưa chắc gần sân khấu. Hãy nói rõ điều nhóm ưu tiên: nhìn rõ DJ, dễ nói chuyện, có đủ ghế ngồi hay tránh lối đi đông người. Nhờ người nhận bàn trả lời theo nhu cầu đó.
 
-![EON Heli Bar, lounge ở Sài Gòn: bàn cao và ghế đẩu nệm đỏ, kiểu chỗ hợp nhóm đứng ngồi linh hoạt](/img/bars/sg/177-eon-heli-bar/eon-heli-bar-lounge-sai-gon-khong-gian-01-topchill.webp)
+![Saigon Saigon Rooftop Bar, Sài Gòn: các cụm bàn ghế gỗ có tựa lưng quanh quầy bar, kiểu chỗ ngồi hợp nhóm muốn nói chuyện](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp)
 
 ## Trả tiền theo bàn hay theo đồ uống?
 
@@ -45,9 +45,9 @@ Nếu quán đưa một mức chi tối thiểu, hỏi khoản đó được tí
 
 ![Khách đứng xem biểu diễn trước sân khấu Rain Night Club, Đà Lạt](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp)
 
-[Fleur d'Or Maison Bar](/bar/fleur-d-or-maison-bar/) là club ở Hồng Bàng, Hải Phòng. Với nhu cầu xem biểu diễn, hãy xin xác nhận khu vực ngồi và hướng nhìn, thay vì chỉ yêu cầu “bàn VIP”.
+[Karma Night Club Đà Nẵng](/bar/karma-night-club-da-nang/) là club ở Hải Châu, Đà Nẵng. Với nhu cầu xem biểu diễn, hãy xin xác nhận khu vực ngồi và hướng nhìn, thay vì chỉ yêu cầu “bàn VIP”.
 
-![Lối vào Fleur d'Or Maison Bar, Hải Phòng với đèn đỏ và cầu gương](/img/bars/hp/104-fleur-d-or-maison-bar/fleur-d-or-maison-bar-club-hai-phong-khong-gian-06-topchill.webp)
+![Karma Night Club, Đà Nẵng: quầy bar giữa sảnh dưới giàn đèn đỏ, khách ngồi quanh quầy](/img/bars/dn/294-karma-night-club/karma-night-club-da-nang-club-da-nang-khong-gian-11-topchill.webp)
 
 ## Đặt cho đêm 31/12 cần thêm bước nào?
 

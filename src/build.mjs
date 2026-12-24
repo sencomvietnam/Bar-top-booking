@@ -1298,7 +1298,7 @@ const seoReady = v => (v.imageSeo || []).length === (v.images || []).length && v
 for (const b of ALL_BARS) if (!seoReady(b)) b.imageSeo = buildImageSeo(b, { kind: 'bar', city: cityOf(b.city).name });
 for (const k of KTV) if (!seoReady(k)) k.imageSeo = buildImageSeo(k, { kind: 'ktv', city: 'Hà Nội' });
 /* Alt ảnh quán phải có tên thành phố (24/12/2026): thiếu thì thêm vào cuối, trước đuôi ", TopChill" nếu có. */
-{ const coTp = (alt, tp) => alt.toLowerCase().includes(tp.toLowerCase()) || (tp === 'Sài Gòn' && /hồ chí minh|tp\.? ?hcm|saigon/i.test(alt));
+{ const coTp = (alt, tp) => alt.toLowerCase().includes(tp.toLowerCase()) || (tp === 'Sài Gòn' && /hồ chí minh|tp\.? ?hcm|saigon/i.test(alt)) || (tp === 'Hạ Long' && /quảng ninh|móng cái|uông bí|quảng yên|cẩm phả/i.test(alt));
   const them = (e, tp) => (e.imageSeo || []).forEach(m => { if (m.alt && !coTp(m.alt, tp)) m.alt = /,\s*TopChill\s*$/i.test(m.alt) ? m.alt.replace(/,\s*TopChill\s*$/i, `, ${tp}, TopChill`) : `${m.alt.replace(/[\s.]+$/, '')}, ${tp}`; });
   for (const b of ALL_BARS) them(b, cityOf(b.city).name);
   for (const k of KTV) them(k, 'Hà Nội'); }
@@ -1335,6 +1335,8 @@ function pickHero(list) {
   for (const b of list) { const m = realImgs(b, 800, 0)[0] || realImgs(b, 0, 0)[0]; if (m) return m; }
   return null;
 }
+// Ảnh không đưa vào bộ ảnh trang tổng hợp: trùng ảnh khác của cùng quán, cận ly, cận dọc (24/12/2026). Trang quán vẫn giữ.
+const HUB_BO = new Set(seoList('anh-khong-vao-bo-anh.txt'));
 function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel) } = {}) {
   let hero = pickHero(bars);
   if (hero) HERO_USED.add(hero.src);
@@ -1342,7 +1344,9 @@ function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel) 
   const tidy = m => m && ({ ...m, ...Object.fromEntries(['alt', 'title', 'caption'].filter(k => m[k]).map(k => [k, String(m[k]).replace(/:\s*không gian ảnh \d+\/\d+\s*$/i, ': không gian quán')])) });
   hero = tidy(hero);
   const gal = [];
-  const used = new Set([hero && hero.src]);
+  const used = new Set([hero && hero.src, ...HUB_BO]);
+  // Bộ ảnh chỉ lấy quán chắc còn mở; ảnh chính giữ cách chọn cũ.
+  bars = bars.filter(b => !b.status && !CHUA_CHAC.has(b.slug));
   if (gallery) {
     for (const b of bars) { if (gal.length >= 5) break; if (hero && b === hero.b) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
     // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 5 (lưới .gal 5 ô).

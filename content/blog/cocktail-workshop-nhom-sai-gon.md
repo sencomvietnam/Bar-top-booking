@@ -30,7 +30,7 @@ Cần phân biệt hai thứ dễ nhầm:
 
 Nếu bạn chỉ muốn một tối vui khác thường, workshop trải nghiệm là đủ. Đừng kỳ vọng ra về là bartender, và cũng đừng chọn khóa nghề cho một nhóm chỉ muốn đi chơi.
 
-![STIR, cocktail bar ở Sài Gòn: quầy gỗ dài với một hàng ghế (ảnh không gian quán, không phải buổi workshop)](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+![STIR, cocktail bar ở Sài Gòn: quầy gỗ dài với một hàng ghế (ảnh minh hoạ không gian quán, không phải buổi workshop)](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
 
 ## Xác định số người và thời lượng trước khi tìm
 
@@ -40,7 +40,7 @@ Hai con số này quyết định gần hết việc còn lại, nên chốt s�
 - **Thời lượng:** hỏi buổi kéo dài bao lâu và bắt đầu lúc mấy giờ. Buổi chiều khác buổi tối ở chỗ cả nhóm còn tỉnh táo để nghe hướng dẫn, và dễ sắp xếp chuyện về nhà hơn.
 - **Ai cùng đi:** có người không uống rượu bia không? Có người dị ứng nguyên liệu nào không? Hãy nói trước, đừng để đến lúc cầm dụng cụ mới báo.
 
-![The Enigma Mansion, cocktail bar ở Sài Gòn: chim vàng treo trần, sofa da, quầy dài (ảnh không gian quán, không phải buổi workshop)](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+![The Enigma Mansion, cocktail bar ở Sài Gòn: chim vàng treo trần, sofa da, quầy dài (ảnh minh hoạ không gian quán, không phải buổi workshop)](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
 
 ## Kiểm nội dung buổi học và những gì đã gồm
 
@@ -67,7 +67,7 @@ Có ba kiểu nơi thường tổ chức, và mỗi kiểu cho cảm giác khác
 
 Điều kiện tham gia cũng nên hỏi một lượt: độ tuổi, số người tối thiểu hoặc tối đa của một buổi, thời hạn phải báo trước, và quy định khi nhóm đổi giờ hoặc đổi số người. Mỗi nơi một khác, và thông tin có thể thay đổi, nên hãy xác nhận đúng ngày bạn định đi.
 
-![Drinking & Healing, cocktail bar ở Sài Gòn: đèn ống treo, bàn cao và ghế đẩu (ảnh không gian quán, không phải buổi workshop)](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+![Drinking & Healing, cocktail bar ở Sài Gòn: đèn ống treo, bàn cao và ghế đẩu (ảnh minh hoạ không gian quán, không phải buổi workshop)](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ## Hỏi nhận đặt nhóm và xin xác nhận bằng văn bản
 

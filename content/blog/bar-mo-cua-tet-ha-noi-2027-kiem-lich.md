@@ -42,7 +42,7 @@ Bảng dưới chỉ ghi thông tin ngày thường từ trang quán TopChill đ
 | [Angelina](/bar/angelina-sofitel-legend-metropole/) | Whisky bar, nhà hàng trong Sofitel Legend Metropole, Hoàn Kiếm | 11:00 – 01:00, DJ thứ Ba đến thứ Bảy | Chưa xác nhận |
 | [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) | Sky bar tầng 10–11 khách sạn La Siesta Premium Hàng Bè, Hoàn Kiếm | Hỏi tổng đài (chưa có nguồn chính thức) | Chưa xác nhận |
 
-![TopChill: ghế sofa trắng và chữ LOVE trên sân thượng Top of Hanoi, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-02-topchill.webp)
+![Ghế sofa trắng và chữ LOVE trên sân thượng Top of Hanoi, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-02-topchill.webp)
 
 ## Quán trong khách sạn và quán nhỏ phố cổ: hỏi khác nhau
 
@@ -59,7 +59,7 @@ Với nhóm này, hãy hỏi:
 - Có yêu cầu đặt bàn trước hoặc chi tiêu tối thiểu cho ngày đó không?
 - Nếu quán là một phần của nhà hàng khách sạn, nhận món cuối lúc mấy giờ?
 
-![TopChill: bàn ăn bày ly pha lê trong nhà hàng Angelina, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-02-topchill.webp)
+![Bàn ăn bày ly pha lê trong nhà hàng Angelina, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-02-topchill.webp)
 
 ### Với quán nhỏ phố cổ
 
@@ -67,7 +67,7 @@ Với quán nhỏ, hãy hỏi chính xác ngày mở cửa, giờ hoạt động
 
 Nếu muốn xem thêm quán, hãy mở trang [bar Hà Nội](/bar-ha-noi/) và [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/). Đi biển dịp Tết, xem cách kiểm lịch ở [Đà Nẵng](/blog/bar-mo-tet-da-nang-2027/).
 
-![TopChill: sân thượng nhiều tầng, sofa xanh và cây cảnh lúc hoàng hôn ở Lighthouse Sky Bar, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
+![Sân thượng nhiều tầng, sofa xanh và cây cảnh lúc hoàng hôn ở Lighthouse Sky Bar, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ## Phụ thu, menu và điều kiện giữ bàn
 
