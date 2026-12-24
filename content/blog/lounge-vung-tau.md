@@ -54,7 +54,7 @@ U.S Bar là lounge phong cách phương Tây ở trung tâm thành phố Vũng T
 
 [UNIC Lounge](/bar/unic-lounge/) ở khu Thắng Tam (Bãi Sau) và [Venus Lounge](/bar/venus-lounge/) ở khu Phường 1 đều hợp các buổi gặp gỡ, sinh nhật và tụ tập nhóm vào buổi tối. TopChill chưa có mức giá và giờ mở cửa chính xác của hai quán này, nên bạn gọi tổng đài 0838 000 222 để xác nhận giờ, lịch nhạc và mức chi trước khi đến.
 
-![Không gian UNIC Lounge ở khu Thắng Tam, Vũng Tàu – TopChill](/img/bars/vt/371-unic-lounge/unic-lounge-lounge-vung-tau-khong-gian-01-topchill.webp)
+![Bên trong UNIC Lounge ở khu Thắng Tam, Vũng Tàu, trần lục giác và dải đèn tím](/img/bars/vt/371-unic-lounge/unic-lounge-lounge-vung-tau-khong-gian-09-topchill.webp)
 
 Nếu bạn muốn pub thay vì lounge, [Anchor Bar – Thùy Vân](/bar/anchor-bar-thuy-van/) là pub gần biển ở khu Bãi Sau, mức chi tham khảo 400.000đ – 1.100.000đ/người.
 

@@ -1,6 +1,6 @@
 ---
-title: "Cocktail bar Hà Nội: 8 quán cocktail ngon phố cổ, Tây Hồ"
-description: "Cocktail bar Hà Nội nào ngon? Nê, Workshop14, The Black Sheep, Gallery Bespoke, Haflington, Angelina… 8 quán phố cổ, Tây Hồ kèm địa chỉ, món nổi bật, mức chi."
+title: "Cocktail bar Hà Nội: 7 quán cocktail ngon phố cổ, Tây Hồ"
+description: "Cocktail bar Hà Nội nào ngon? Nê, Workshop14, Gallery Bespoke, Haflington, Angelina, Polite & Co… 7 quán phố cổ, Tây Hồ kèm địa chỉ, món nổi bật, mức chi."
 keyword: "cocktail bar hà nội"
 date: 2026-11-21
 updated: 2026-12-24
@@ -8,16 +8,16 @@ cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong
 coverAlt: "Quầy cocktail bar ở phố cổ Hà Nội về đêm"
 tags: [Hà Nội, Cocktail bar, Phố cổ]
 city: hn
-bars: [ne-cocktail-bar, workshop14, the-black-sheep, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, the-alchemist-cocktail-bar, angelina-sofitel-legend-metropole, turtle-lake-brewing-company]
+bars: [ne-cocktail-bar, workshop14, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, the-alchemist-cocktail-bar, angelina-sofitel-legend-metropole, turtle-lake-brewing-company]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Cocktail bar Hà Nội tập trung ở phố cổ Hoàn Kiếm, thêm một điểm nhỏ yên tĩnh ở Tây Hồ. Muốn thử cocktail vị Việt thì đến Nê Cocktail Bar (có cocktail Phở); muốn quán có xếp hạng quốc tế thì có Workshop14, hạng 83 danh sách mở rộng Asia's 50 Best Bars 2025; muốn được pha theo khẩu vị riêng thì có Gallery Bespoke. Mức chi tham khảo khoảng 300.000đ–400.000đ mỗi người trở lên cho 2 ly, gọi 0838 000 222 để giữ chỗ, không cần cọc.
 
-**Cocktail bar Hà Nội** tập trung trong phố cổ Hoàn Kiếm, nhất là hai con phố **Tống Duy Tân** và **Phùng Hưng**, cùng vài quán nhỏ yên tĩnh ở **Tây Hồ**. Có quán đưa hương vị Việt vào ly như cocktail Phở, có quán lọt danh sách mở rộng Asia's 50 Best Bars, có quán pha riêng theo khẩu vị từng khách. Bài này gom 8 quán kèm địa chỉ, điểm nổi bật và mức chi tham khảo.
+**Cocktail bar Hà Nội** tập trung trong phố cổ Hoàn Kiếm, nhất là hai con phố **Tống Duy Tân** và **Phùng Hưng**, cùng vài quán nhỏ yên tĩnh ở **Tây Hồ**. Có quán đưa hương vị Việt vào ly như cocktail Phở, có quán lọt danh sách mở rộng Asia's 50 Best Bars, có quán pha riêng theo khẩu vị từng khách. Bài này gom 7 quán kèm địa chỉ, điểm nổi bật và mức chi tham khảo.
 
 ## Cocktail bar Hà Nội tập trung ở đâu?
 
-- **Tống Duy Tân, Hàng Bông:** Nê Cocktail Bar, The Black Sheep.
+- **Tống Duy Tân, Hàng Bông:** Nê Cocktail Bar.
 - **Phùng Hưng:** Gallery Bespoke.
 - **Quanh hồ Hoàn Kiếm, Hàng Mã:** Polite & Co, The Haflington, Angelina (Metropole).
 - **Tây Hồ:** Workshop14 trong ngõ Từ Hoa, gần Hồ Tây.
@@ -67,17 +67,11 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 
 ![Không gian tường gạch, sofa da tại Gallery Bespoke Cocktail Bar, Hà Nội](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
-### The Black Sheep
-
-[The Black Sheep](/bar/the-black-sheep/) ở 28 Tống Duy Tân, concept **nhà hát cocktail thu nhỏ**, tông đen và rèm đỏ. Có DJ sau 22 giờ, mở muộn vào cuối tuần.
-
-- Mức chi tham khảo: từ 350.000đ/người
-
 ### The Haflington
 
 [The Haflington](/bar/the-haflington/) ở 94 Hàng Mã, không gian như bảo tàng châu Âu với **bộ xương khủng long** treo trên quầy bar.
 
-- Giờ mở cửa: 15:00 – 01:00
+- Giờ mở cửa: 15:00 – 00:00, gọi 0838 000 222 xác nhận trước khi đi
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### Angelina – Sofitel Legend Metropole
@@ -94,7 +88,6 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 | Workshop14 | Asia's 50 Best mở rộng #83 (2025) | Ngõ 5 Từ Hoa, Tây Hồ | Từ 350k/người |
 | Polite & Co | Cocktail kinh điển, từ 1995 | 5B Bảo Khánh | Từ 400k/người |
 | Gallery Bespoke | Pha theo yêu cầu | 95 Phùng Hưng | Từ 300k/người |
-| The Black Sheep | Nhà hát cocktail, DJ sau 22h | 28 Tống Duy Tân | Từ 350k/người |
 | The Haflington | Bộ xương khủng long | 94 Hàng Mã | Từ 300k/người |
 | Angelina | Whisky, xì gà | 15 Ngô Quyền | Từ 400k/người |
 

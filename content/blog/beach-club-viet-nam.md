@@ -101,7 +101,7 @@ Xem thêm [beach club Nha Trang](/beach-club-nha-trang/) và bài [bar Nha Trang
 - Giờ mở cửa: 08:00 – 02:00
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Valley Beach Club trên bãi tắm Bãi Cháy, Hạ Long](/img/bars/ql/156-valley-beach-club/valley-beach-club-beach-club-ha-long-khong-gian-02-topchill.webp)
+![Khu bàn ngoài trời hướng về sân khấu sáng đèn tại Valley Beach Club, Bãi Cháy, Hạ Long](/img/bars/ql/156-valley-beach-club/valley-beach-club-beach-club-ha-long-khong-gian-08-topchill.webp)
 
 ### Chill Beach Bar
 

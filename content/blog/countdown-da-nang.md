@@ -60,7 +60,7 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/).
 - [ADM Club Đà Nẵng](/bar/adm-club-da-nang/), Hải Châu: mở 19:30 đến 03:00, mức chi 500.000đ đến 1.100.000đ mỗi người.
 - [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/), Sơn Trà: thường có DJ, mở 20:00 đến 04:00, mức chi 450.000đ đến 750.000đ mỗi người.
 
-![Không gian ADM Club Đà Nẵng, club ở Hải Châu](/img/bars/dn/230-adm-club-da-nang/adm-club-da-nang-club-da-nang-khong-gian-02-topchill.webp)
+![Sân khấu và dàn đèn chùm tia vàng tại ADM Club, Hải Châu, Đà Nẵng](/img/bars/dn/230-adm-club/adm-club-da-nang-club-da-nang-khong-gian-09-topchill.webp)
 
 Danh sách đầy đủ ở [club Đà Nẵng](/club-da-nang/).
 

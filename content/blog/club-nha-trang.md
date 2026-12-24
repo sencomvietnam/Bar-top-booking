@@ -1,21 +1,21 @@
 ---
 title: "Club Nha Trang: 4 club ven biển và trung tâm đi đêm"
-description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana, Paradise Club hơn 1.000 m² ven biển, DOM industrial, Yasaka Club kèm giờ mở cửa, mức chi."
+description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana, Paradise Club hơn 1.000 m² ven biển, DOM industrial, Yasaka Club kèm mức chi tham khảo."
 keyword: "club nha trang"
 date: 2026-12-03
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-03-topchill.webp
 coverAlt: "Sailing Club, beach club ven biển Nha Trang về đêm"
 tags: [Nha Trang, Club, Đi chơi khuya]
 city: nt
-bars: [paradise-club, hk-club-nha-trang, dom, yasaka-club, booze-cruise-sports-bar-va-grill]
+bars: [paradise-club, hk-club-nha-trang, dom, yasaka-club]
 author: "Ban biên tập TopChill"
 ---
-**Club Nha Trang** tập trung ở **khu ven biển trung tâm**, đi bộ được từ các khách sạn lân cận, nên rất tiện cho khách du lịch muốn quẩy sau bữa tối hải sản. Bài này gom 4 club có thật, kèm khu vực, giờ mở cửa và mức chi tham khảo, thông tin kiểm tra từ nguồn công khai, cập nhật ngày 17/12/2026.
+> **Trả lời nhanh:** Club Nha Trang có Paradise, HK Club, DOM và Yasaka để so sánh. HK Club có mức chi ngày thường tham khảo 450.000–850.000đ/người. Giờ các nguồn đang lệch, gọi 0838 000 222 xác nhận giờ; đêm 31/12 cần hỏi riêng chương trình, phí và chỗ ngồi trước khi chốt.
 
 Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-trang/). Muốn chỗ yên hơn, xem [cocktail bar Nha Trang](/blog/cocktail-bar-nha-trang/).
 
-**Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/): giờ pháo hoa ở Quảng trường 2 Tháng 4 và tiệc trên Skylight.
+**Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/), rồi gọi xác nhận chương trình, giờ nhận khách và phí của quán bạn chọn. Bài này không cam kết quán mở xuyên đêm lễ.
 
 ## Paradise Club – club lớn ven biển
 
@@ -24,7 +24,7 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 - **Diện tích hơn 1.000 m²**, loa McCauley, laser, khói CO2, màn LED 3D trên sân khấu
 - Có **khu sofa VIP và Super VIP** cho nhóm
 - Nhạc: EDM, hip-hop, đông khách quốc tế
-- Giờ mở cửa: 20:00 – 02:00
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi tham khảo: 500.000đ – 900.000đ/người
 
 ## HK Club – dưới hầm khách sạn Havana
@@ -33,36 +33,34 @@ Xem thêm [club Nha Trang](/club-nha-trang/) và bài [bar Nha Trang](/bar-nha-t
 
 - **Trần phủ đèn LED 3D**, DJ chơi đến khuya
 - **Miễn phí vé vào cửa** (theo nguồn công khai)
-- Giờ mở cửa: 21:00 – 02:00
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi tham khảo: 450.000đ – 850.000đ/người
+
+![HK Club Nha Trang: toàn cảnh sân khấu và hệ đèn phủ trần trong sảnh](/img/bars/nt/127-hk-club/hk-club-nha-trang-club-nha-trang-khong-gian-08-topchill.webp)
+*HK Club Nha Trang: sân khấu và hệ đèn trong sảnh.*
 
 ## DOM – club phong cách industrial
 
 [DOM](/bar/dom/) là club theo **phong cách industrial**: quầy bar trung tâm, tường gạch thô, đèn neon.
 
 - Nhạc: Vinahouse, EDM, deep house
-- Giờ mở cửa: 20:00 – 02:00
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi: chưa có giá công bố, gọi tổng đài để hỏi
 
 ## Yasaka Club – Lộc Thọ, gần biển
 
 [Yasaka Club](/bar/yasaka-club/) ở 18 Trần Phú, Lộc Thọ, cùng dải ven biển. Chưa có giờ mở cửa và giá công bố rõ, **gọi tổng đài để xác nhận** trước khi đi.
 
-## Đi tiếp sau 2h sáng
-
-Các club trên thường đóng khoảng 2h. Muốn ngồi tiếp thì [Booze Cruise](/bar/booze-cruise-sports-bar-va-grill/) ở 110 Nguyễn Thiện Thuật, phố Tây, là pub thể thao mở đến 03:00, có burger, pizza.
-
-![Không gian Booze Cruise Sports Bar & Grill, pub ở Nha Trang](/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-grill-pub-nha-trang-khong-gian-01-topchill.webp)
-
-![Booze Cruise Sports Bar & Grill nhìn từ một góc khác, Nha Trang](/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-03-topchill.webp)
+![Yasaka Club, Nha Trang: sân khấu tròn có người biểu diễn, bàn ghế cao và đèn chiếu trong nhà](/img/bars/nt/386-yasaka-club/yasaka-club-club-nha-trang-khong-gian-09-topchill.webp)
+*Yasaka Club: khu sân khấu và bàn ghế.*
 
 ## So sánh nhanh
 
 | Club | Địa chỉ | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
-| Paradise Club | Công viên Bốn Mùa, Trần Phú | >1.000 m², VIP, Super VIP | 20:00 – 02:00 | 500k–900k/người |
-| HK Club | Trần Phú (hầm, nối KS Havana) | Trần LED 3D, vào cửa miễn phí | 21:00 – 02:00 | 450k–850k/người |
-| DOM | Gọi tổng đài | Industrial, Vinahouse | 20:00 – 02:00 | Liên hệ |
+| Paradise Club | Công viên Bốn Mùa, Trần Phú | >1.000 m², VIP, Super VIP | Gọi xác nhận | 500k–900k/người |
+| HK Club | Trần Phú (hầm, nối KS Havana) | Trần LED 3D, vào cửa miễn phí | Gọi xác nhận | 450k–850k/người |
+| DOM | Gọi tổng đài | Industrial, Vinahouse | Gọi xác nhận | Liên hệ |
 | Yasaka Club | 18 Trần Phú | Gần biển | Liên hệ | Liên hệ |
 
 Giờ mở cửa và mức chi là thông tin tham khảo, có thể thay đổi theo mùa du lịch.
@@ -72,7 +70,10 @@ Giữ bàn club Nha Trang tối nay
 Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
 :::
 
+Nếu thích khung cảnh trên cao trước khi đi club, xem thêm [Skylight Nha Trang](/bar/skylight-nha-trang/) và hỏi giờ hoạt động của ngày bạn đến.
+
 ![Skylight Nha Trang, rooftop bar ở Nha Trang: quầy bar đông khách dưới các luồng đèn xanh trên sân thượng](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
+*Skylight Nha Trang, rooftop bar ở Nha Trang: quầy bar đông khách dưới các luồng đèn xanh trên sân thượng.*
 
 ## Kinh nghiệm đi club Nha Trang
 
@@ -92,7 +93,7 @@ Paradise Club trong Công viên Bốn Mùa trên đường Trần Phú, diện t
 
 ### Club Nha Trang mở cửa đến mấy giờ?
 
-Paradise Club, HK Club và DOM thường mở đến khoảng 2h sáng. Booze Cruise trên Nguyễn Thiện Thuật mở đến 3h.
+Giờ của Paradise Club, HK Club, DOM và Yasaka cần hỏi lại. Gọi 0838 000 222 xác nhận giờ, nhất là khi đi đêm 31/12; giờ ngày thường không thay cho lịch lễ.
 
 ### Đi club Nha Trang có mất vé vào cửa không?
 

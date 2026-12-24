@@ -76,7 +76,7 @@ Sau khi ngắm hồ, nhiều nhóm chuyển sang phố Yên Phụ ven hồ, nơi
 - [Hero Club](/bar/hero-club/), Trúc Bạch, Ba Đình: EDM, big-room, open format, quầy DJ đặt trong xe tải cũ, từ 400.000đ/người.
 - [Track 42](/bar/track-42/), 42 Yên Phụ: mainstream, EDM, bàn SVIP và dịch vụ chai, từ 500.000đ/người.
 
-![Sân khấu APLUS HANOI gần Hồ Tây, Hà Nội](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
+![Sân khấu APLUS HANOI có nghệ sĩ đu vòng, khói và pháo giấy, gần Hồ Tây, Hà Nội](/img/bars/hn/19-aplus/aplus-hanoi-club-ha-noi-khong-gian-07-topchill.webp)
 
 Xem thêm [club Hà Nội](/club-ha-noi/).
 
