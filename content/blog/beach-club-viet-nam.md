@@ -1,16 +1,16 @@
 ---
-title: "Beach club Việt Nam: 12 beach bar ven biển nên ghé"
-description: "Beach club Việt Nam nào đáng đi? 12 beach club, beach bar ở Phú Quốc, Đà Nẵng, Nha Trang, Hạ Long, Vũng Tàu kèm địa chỉ, giờ mở cửa, mức chi tham khảo."
+title: "Beach club Việt Nam: 11 beach bar ven biển nên ghé"
+description: "Beach club Việt Nam nào đáng đi? 11 beach club, beach bar ở Phú Quốc, Đà Nẵng, Nha Trang, Hạ Long, Vũng Tàu kèm địa chỉ, giờ mở cửa, mức chi tham khảo."
 keyword: "beach club"
 date: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-24
 cover: /img/bars/pq/143-sailing-club-phu-quoc/sailing-club-phu-quoc-beach-club-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "Beach club ven biển Việt Nam lúc hoàng hôn"
 tags: [Beach club, Phú Quốc, Đà Nẵng]
-bars: [sailing-club-phu-quoc, ocsen-beach-bar-va-club, sunset-sanato-beach-club, shri-beach-club-va-bar, sunset-beach-bar-va-restaurant, maia-beach-bar, vive-oceane-beach-club, esco-beach-bar-lounge-va-restaurant, sailing-club-nha-trang, valley-beach-club, chill-beach-bar, habana-colorful-beach-bar]
+bars: [sailing-club-phu-quoc, ocsen-beach-bar-va-club, sunset-sanato-beach-club, sunset-beach-bar-va-restaurant, maia-beach-bar, vive-oceane-beach-club, esco-beach-bar-lounge-va-restaurant, sailing-club-nha-trang, valley-beach-club, chill-beach-bar, habana-colorful-beach-bar]
 author: "Ban biên tập TopChill"
 ---
-**Beach club** là kiểu quán đặt ngay trên bãi biển: ban ngày nằm ghế tắm nắng, gọi cocktail, chiều ngắm hoàng hôn, tối nghe DJ hoặc xem múa lửa. Ở Việt Nam, beach club tập trung ở Phú Quốc, Đà Nẵng, Nha Trang, Hạ Long và Vũng Tàu. Bài này gom 12 quán theo từng thành phố, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
+**Beach club** là kiểu quán đặt ngay trên bãi biển: ban ngày nằm ghế tắm nắng, gọi cocktail, chiều ngắm hoàng hôn, tối nghe DJ hoặc xem múa lửa. Ở Việt Nam, beach club tập trung ở Phú Quốc, Đà Nẵng, Nha Trang, Hạ Long và Vũng Tàu. Bài này gom 11 quán theo từng thành phố, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
 
 ## Beach club khác bar thường thế nào?
 
@@ -45,13 +45,6 @@ Phú Quốc có nhiều beach club nhất, phần lớn nằm dọc Bãi Trườ
 - Mức chi tham khảo: từ 500.000đ/người
 
 ![Sunset Sanato Beach Club với tác phẩm điêu khắc trên bãi biển Phú Quốc](/img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
-
-### Shri Beach Club & Bar
-
-[Shri Beach Club & Bar](/bar/shri-beach-club-va-bar/) ở khu Dương Tơ, mở từ sáng đến tối, không gian mở ra biển và có nhạc sống, hợp ai muốn dành cả ngày trên bãi biển.
-
-- Giờ mở cửa: 10:00 – 22:00
-- Mức chi tham khảo: từ 450.000đ/người
 
 ### Sunset Beach Bar & Restaurant
 
@@ -135,7 +128,6 @@ Xem thêm bài [bar Vũng Tàu](/bar-vung-tau/).
 | Sailing Club Phu Quoc | Phú Quốc | Phu Quoc Marina, Bãi Trường | Từ 400k/người |
 | OCSEN Beach Bar & Club | Phú Quốc | 124 Trần Hưng Đạo | Từ 350k/người |
 | Sunset Sanato | Phú Quốc | Đường Bào, Dương Tơ | Từ 500k/người |
-| Shri Beach Club | Phú Quốc | Dương Tơ | Từ 450k/người |
 | Maia Beach Bar | Đà Nẵng | 290 Võ Nguyên Giáp | Từ 500k/người |
 | Vive Océane | Đà Nẵng | Hyatt Regency, 5 Trường Sa | Từ 350k/người |
 | Esco Beach | Đà Nẵng | Lô 12 Võ Nguyên Giáp | Từ 350k/người |
