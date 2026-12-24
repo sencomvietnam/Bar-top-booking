@@ -38,7 +38,7 @@ Muốn biết thành phần từng ly, xem bài [các loại cocktail phổ bi�
 
 ![Không gian The Haflington, cocktail bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 
-![Không gian Standing Bar, pub ở Ba Đình, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+![Quầy bar với dãy vòi bia thủ công ở Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
 
 ![Một góc khác tại Dram Bar, Sài Gòn](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-03-topchill.webp)
 

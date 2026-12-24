@@ -80,7 +80,7 @@ Quán gọi theo ly dễ chia hơn quán gọi theo chai. Vài gợi ý để b�
 
 [Standing Bar](/bar/standing-bar/) ở Hà Nội có gần 20 vòi bia thủ công, mỗi người gọi ly của mình nên cuối buổi dễ tính riêng. Mức chi tham khảo khoảng 400.000–1.300.000đ mỗi người, giờ mở cửa: gọi 0838 000 222 để xác nhận.
 
-![Mặt tiền có ban công của Standing Bar ở Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+![Quầy bia tường gạch, ghế cao ở Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
 *Standing Bar, Hà Nội: quán bia thủ công bên hồ Trúc Bạch, hợp nhóm gọi theo ly.*
 
 [Heart of Darkness Craft Brewery](/bar/heart-of-darkness-craft-brewery/) ở Sài Gòn là taproom bia tự nấu với hơn 30 loại bia. Mức chi tham khảo khoảng 300.000–600.000đ mỗi người, hợp nhóm muốn mỗi người thử một loại riêng.

@@ -56,8 +56,8 @@ Giờ là giờ ngày thường; mức chi là mức chi tham khảo, không ph�
 
 [Standing Bar](/bar/standing-bar/) là quán bia thủ công bên hồ Trúc Bạch, Ba Đình, có gần 20 vòi bia từ các nhà nấu bia độc lập. Gọi theo ly nhỏ nên khách lẻ thử được nhiều loại mà không phải gọi cả chai hay cả bàn. Mức chi tham khảo 400.000 đến 1.300.000 đồng, giờ mở cửa: gọi 0838 000 222.
 
-![Mặt tiền có ban công nhiều cây của Standing Bar, hồ Trúc Bạch, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
-*Standing Bar, Hà Nội: ban công nhìn ra hồ Trúc Bạch.*
+![Ghế cao cạnh quầy bia của Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
+*Quầy bia ở Standing Bar, Hà Nội.*
 
 ### Carmen Bar, Quận 1, Sài Gòn
 
