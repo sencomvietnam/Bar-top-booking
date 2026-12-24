@@ -253,7 +253,7 @@
     ],
     "faq": [
       { "q": "Rooftop nào ở Sài Gòn có nhạc sống?", "a": "Saigon Saigon Rooftop Bar trên khách sạn Caravelle có ban nhạc. Bạn cũng có thể xem Rooftop Garden Bar ở tầng 5 khách sạn Rex, quán sân vườn trên cao có nhạc sống mỗi tối. Bạn hỏi giờ ban nhạc chơi khi đặt bàn.", "can": ["saigon-saigon-rooftop-bar", "rooftop-garden-bar-rex-hotel"] },
-      { "q": "Quận 3 có rooftop bar nào?", "a": "Social Club Rooftop Bar trên tầng 24 Hôtel des Arts Saigon mở {gio:social-club-rooftop-bar}. Hợp Sky Bar cũng ở Quận 3 nhưng chưa có giờ xác nhận, bạn gọi trước khi đi.", "can": ["hop-sky-bar"] }
+      { "q": "Quận 3 có rooftop bar nào?", "a": "Social Club Rooftop Bar trên tầng 24 Hôtel des Arts Saigon mở {gio:social-club-rooftop-bar}. Bạn gọi trước để hỏi chỗ ngồi còn trống.", "can": ["social-club-rooftop-bar"] }
     ]
   },
   "bar-hoan-kiem/": {
