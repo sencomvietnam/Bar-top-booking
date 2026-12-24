@@ -2171,8 +2171,7 @@
       "images": [
         "/img/bars/ct/31-xk-club/xk-club-club-can-tho-khong-gian-01-topchill.webp",
         "/img/bars/ct/31-xk-club/xk-club-club-can-tho-khong-gian-02-topchill.webp",
-        "/img/bars/ct/31-xk-club/xk-club-club-can-tho-khong-gian-03-topchill.webp",
-        "/img/bars/ct/31-xk-club/xk-club-club-can-tho-khong-gian-04-topchill.webp"
+        "/img/bars/ct/31-xk-club/xk-club-club-can-tho-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
       "partner": false,
@@ -2204,12 +2203,6 @@
           "alt": "XK Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 3/4",
           "title": "XK Club – Club Cần Thơ – ảnh 3/4 | TopChill",
           "caption": "Không gian XK Club, club ở Ninh Kiều, Cần Thơ – ảnh 3/4"
-        },
-        {
-          "src": "/img/bars/ct/31-xk-club/xk-club-club-can-tho-khong-gian-04-topchill.webp",
-          "alt": "XK Club – Club Ninh Kiều, Cần Thơ: không gian ảnh 4/4",
-          "title": "XK Club – Club Cần Thơ – ảnh 4/4 | TopChill",
-          "caption": "Không gian XK Club, club ở Ninh Kiều, Cần Thơ – ảnh 4/4"
         }
       ],
       "verify": "closed?"
@@ -8837,6 +8830,7 @@
       "menu": [],
       "images": [
         "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-01-topchill.webp",
+        "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-04-topchill.webp",
         "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
@@ -8856,6 +8850,14 @@
           "alt": "Mặt tiền Brown Eyes Bar về đêm với biển đèn neon tím, khu phố Tây Huế",
           "title": "Brown Eyes Bar – Club Huế – ảnh 1/3 | TopChill",
           "caption": "Mặt tiền Brown Eyes Bar về đêm với biển đèn neon tím, khu phố Tây Huế"
+        },
+        {
+          "src": "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-04-topchill.webp",
+          "alt": "Góc quán nhiều đá, cây xanh và gỗ lũa dưới biển vàng Brown Eyes Bar",
+          "title": "Brown Eyes Bar – Huế | TopChill",
+          "caption": "Góc quán nhiều đá, cây xanh và gỗ lũa dưới biển vàng Brown Eyes Bar – Huế",
+          "credit": "Brown Eyes Bar",
+          "source": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIABIhBlLiQ0jOvY2LhdY170HtOE!2e10?hl=en"
         },
         {
           "src": "/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp",
@@ -8997,6 +8999,7 @@
       "menu": [],
       "images": [
         "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp",
+        "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-04-topchill.webp",
         "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
@@ -9016,6 +9019,14 @@
           "alt": "Khối đá ghi tên nhiều ban nhạc trước cổng Secret Lounge Hue về đêm",
           "title": "Secret Lounge Hue – Whisky bar Huế – ảnh 1/3 | TopChill",
           "caption": "Khối đá ghi tên nhiều ban nhạc trước cổng Secret Lounge Hue về đêm – Huế"
+        },
+        {
+          "src": "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-04-topchill.webp",
+          "alt": "Phòng trần cao tường gạch, quầy bar cuối phòng ở Secret Lounge Hue",
+          "title": "Secret Lounge Hue – Huế | TopChill",
+          "caption": "Phòng trần cao tường gạch, quầy bar cuối phòng ở Secret Lounge Hue – Huế",
+          "credit": "Secret Lounge Hue",
+          "source": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIABIhD4HtV6ZL1TcYLkBbXF7W-l!2e10?hl=en"
         },
         {
           "src": "/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-02-topchill.webp",
@@ -9396,6 +9407,7 @@
       "hue": 208,
       "menu": [],
       "images": [
+        "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-04-topchill.webp",
         "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-01-topchill.webp",
         "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-02-topchill.webp"
       ],
@@ -9411,6 +9423,14 @@
         "https://luhanhvietnam.com.vn/du-lich/checklist-nhung-quan-ngon-khu-pho-tay-hue.html"
       ],
       "imageSeo": [
+        {
+          "src": "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-04-topchill.webp",
+          "alt": "Mặt tiền Xà Bần Bar buổi tối, cây trước cửa quấn đèn",
+          "title": "Xà Bần Bar – Huế | TopChill",
+          "caption": "Mặt tiền Xà Bần Bar buổi tối, cây trước cửa quấn đèn – Huế",
+          "credit": "Xà Bần Bar",
+          "source": "https://www.facebook.com/photo/?fbid=502069498588543&set=a.502069481921878"
+        },
         {
           "src": "/img/bars/hue/119-xa-ban-bar/xa-ban-bar-club-hue-khong-gian-01-topchill.webp",
           "alt": "Xà Bần Bar – Club Phú Nhuận, Huế: không gian ảnh 1/2",
@@ -24513,6 +24533,7 @@
       "menu": [],
       "images": [
         "/img/bars/dn/277-god-bar-lounge/god-bar-lounge-lounge-da-nang-khong-gian-09-topchill.webp",
+        "/img/bars/dn/277-god-bar-lounge/god-bar-lounge-lounge-da-nang-khong-gian-11-topchill.webp",
         "/img/bars/dn/277-god-bar-lounge/god-bar-lounge-lounge-da-nang-khong-gian-10-topchill.webp",
         "/img/bars/dn/277-god-bar-lounge/god-bar-lounge-lounge-da-nang-khong-gian-01-topchill.webp",
         "/img/bars/dn/277-god-bar-lounge/god-bar-lounge-lounge-da-nang-khong-gian-02-topchill.webp",
@@ -24537,6 +24558,14 @@
           "caption": "Quầy bar mặt đá đen bóng xếp chai champagne, whisky Hibiki, kệ rượu gỗ chiếu sáng phía sau – GOD Bar Lounge, Đà Nẵng",
           "credit": "Google Maps",
           "source": "https://www.google.com/maps/place/GOD+Bar+Lounge/@16.0661887,108.2444833,17z/data=!3m1!4b1!4m6!3m5!1s0x314217d30871b385:0x8ee7d872836ff0b7!8m2!3d16.0661887!4d108.2444833!16s%2Fg%2F11y8g_n9yn"
+        },
+        {
+          "src": "/img/bars/dn/277-god-bar-lounge/god-bar-lounge-lounge-da-nang-khong-gian-11-topchill.webp",
+          "alt": "Quầy bar ánh tím và dãy ghế cao ở GOD Bar Lounge",
+          "title": "GOD Bar Lounge – Đà Nẵng | TopChill",
+          "caption": "Quầy bar ánh tím và dãy ghế cao ở GOD Bar Lounge – Đà Nẵng",
+          "credit": "GOD Bar Lounge",
+          "source": "https://www.godbarlounge.com/"
         },
         {
           "src": "/img/bars/dn/277-god-bar-lounge/god-bar-lounge-lounge-da-nang-khong-gian-10-topchill.webp",
@@ -29641,6 +29670,7 @@
       "hue": 202,
       "menu": [],
       "images": [
+        "/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-11-topchill.webp",
         "/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-10-topchill.webp",
         "/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-01-topchill.webp",
         "/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-02-topchill.webp",
@@ -29658,6 +29688,14 @@
       ],
       "source9lifeId": "1056698870",
       "imageSeo": [
+        {
+          "src": "/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-11-topchill.webp",
+          "alt": "Mặt tiền Omega buổi tối với màn LED lớn ở góc phố",
+          "title": "Omega – Đà Lạt | TopChill",
+          "caption": "Mặt tiền Omega buổi tối với màn LED lớn ở góc phố – Đà Lạt",
+          "credit": "Omega",
+          "source": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIABIhBq0DJF9-sc3261FzIArk2p!2e10?hl=en"
+        },
         {
           "src": "/img/bars/dl/326-omega/omega-club-da-lat-khong-gian-10-topchill.webp",
           "alt": "Mặt tiền Omega về đêm với khối tường bo cong và đèn LED đỏ",
@@ -36709,6 +36747,8 @@
       ],
       "images": [
         "/img/ktv/karaoke-top-one-ktv-ngoc-khanh/karaoke-top-one-ktv-ngoc-khanh-khong-gian-karaoke-ha-noi-topchill.webp",
+        "/img/ktv/karaoke-top-one-ktv-ngoc-khanh/karaoke-top-one-ktv-ngoc-khanh-khong-gian-karaoke-ha-noi-10-topchill.webp",
+        "/img/ktv/karaoke-top-one-ktv-ngoc-khanh/karaoke-top-one-ktv-ngoc-khanh-khong-gian-karaoke-ha-noi-12-topchill.webp",
         "/img/ktv/karaoke-top-one-ktv-ngoc-khanh/karaoke-top-one-ktv-ngoc-khanh-khong-gian-karaoke-ha-noi-02-topchill.webp",
         "/img/ktv/karaoke-top-one-ktv-ngoc-khanh/karaoke-top-one-ktv-ngoc-khanh-khong-gian-karaoke-ha-noi-04-topchill.webp",
         "/img/ktv/karaoke-top-one-ktv-ngoc-khanh/karaoke-top-one-ktv-ngoc-khanh-khong-gian-karaoke-ha-noi-06-topchill.webp",
@@ -36723,6 +36763,22 @@
           "alt": "Karaoke Top One KTV - Ngọc Khánh – Karaoke Ba Đình, Hà Nội: không gian ảnh 1/5",
           "title": "Karaoke Top One KTV - Ngọc Khánh – Karaoke Hà Nội – ảnh 1/5 | TopChill",
           "caption": "Ảnh tham khảo: không gian Karaoke Top One KTV - Ngọc Khánh, karaoke ở Ba Đình, Hà Nội – ảnh 1/5"
+        },
+        {
+          "src": "/img/ktv/karaoke-top-one-ktv-ngoc-khanh/karaoke-top-one-ktv-ngoc-khanh-khong-gian-karaoke-ha-noi-10-topchill.webp",
+          "alt": "Phòng hát lớn với dãy sofa hồng viền vàng và đèn chùm tại Karaoke Top One KTV - Ngọc Khánh",
+          "title": "Karaoke Top One KTV - Ngọc Khánh – Hà Nội | TopChill",
+          "caption": "Phòng hát lớn với dãy sofa hồng viền vàng và đèn chùm tại Karaoke Top One KTV - Ngọc Khánh – Hà Nội",
+          "credit": "Karaoke Top One KTV - Ngọc Khánh",
+          "source": "https://www.karaoketopone.com/"
+        },
+        {
+          "src": "/img/ktv/karaoke-top-one-ktv-ngoc-khanh/karaoke-top-one-ktv-ngoc-khanh-khong-gian-karaoke-ha-noi-12-topchill.webp",
+          "alt": "Phòng hát sofa tím và bàn đá vàng tại Karaoke Top One KTV - Ngọc Khánh",
+          "title": "Karaoke Top One KTV - Ngọc Khánh – Hà Nội | TopChill",
+          "caption": "Phòng hát sofa tím và bàn đá vàng tại Karaoke Top One KTV - Ngọc Khánh – Hà Nội",
+          "credit": "Karaoke Top One KTV - Ngọc Khánh",
+          "source": "https://www.karaoketopone.com/"
         },
         {
           "src": "/img/ktv/karaoke-top-one-ktv-ngoc-khanh/karaoke-top-one-ktv-ngoc-khanh-khong-gian-karaoke-ha-noi-02-topchill.webp",
@@ -37655,6 +37711,8 @@
       ],
       "images": [
         "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-topchill.webp",
+        "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-10-topchill.webp",
+        "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-12-topchill.webp",
         "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-02-topchill.webp",
         "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-04-topchill.webp",
         "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-06-topchill.webp",
@@ -37669,6 +37727,22 @@
           "alt": "Phòng hát sofa da đỏ tía, màn hình và trần tranh vẽ tại Karaoke Magic",
           "title": "Karaoke Magic – Karaoke Hà Nội – ảnh 1/5 | TopChill",
           "caption": "Phòng hát sofa da đỏ tía, màn hình và trần tranh vẽ tại Karaoke Magic – Hà Nội"
+        },
+        {
+          "src": "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-10-topchill.webp",
+          "alt": "Sảnh chờ xanh đậm, sofa và tranh hoa lớn tại Karaoke Magic",
+          "title": "Karaoke Magic – Hà Nội | TopChill",
+          "caption": "Sảnh chờ xanh đậm, sofa và tranh hoa lớn tại Karaoke Magic – Hà Nội",
+          "credit": "Karaoke Magic",
+          "source": "https://www.facebook.com/photo.php?fbid=1315726307225623"
+        },
+        {
+          "src": "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-12-topchill.webp",
+          "alt": "Mặt tiền toà nhà Karaoke Magic buổi tối",
+          "title": "Karaoke Magic – Hà Nội | TopChill",
+          "caption": "Mặt tiền toà nhà Karaoke Magic buổi tối – Hà Nội",
+          "credit": "Karaoke Magic",
+          "source": "https://www.facebook.com/photo.php?fbid=1315726300558957"
         },
         {
           "src": "/img/ktv/karaoke-magic/karaoke-magic-khong-gian-karaoke-ha-noi-02-topchill.webp",
