@@ -2245,6 +2245,7 @@
         "/img/bars/ct/32-the-grand-anan-hotel-nightclub/the-grand-anan-hotel-nightclub-club-can-tho-khong-gian-01-topchill.webp"
       ],
       "hidden": false,
+      "status": "renamed",
       "partner": false,
       "sources": [
         "https://kupi.com/en-ae/explore/vietnam/can-tho/the-grand-anan-hotel-nightclub"
@@ -20938,6 +20939,7 @@
         "/img/bars/sg/242-bestie-b-lounge/bestie-b-lounge-club-sai-gon-khong-gian-10-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": true,
       "sources": [
         "https://www.9life.com.vn/products/bestie-b-lounge-128-nguyen-trai"
@@ -29535,6 +29537,7 @@
         "/img/bars/sg/325-ocean-bar-va-lounge/ocean-bar-va-lounge-lounge-sai-gon-khong-gian-08-topchill.webp"
       ],
       "hidden": false,
+      "status": "renamed",
       "partner": true,
       "sources": [
         "https://www.9life.com.vn/products/ocean-bar-lounge-45-bui-vien"
@@ -35692,6 +35695,7 @@
         "/img/bars/sg/383-xor-lounge/xor-lounge-lounge-sai-gon-khong-gian-08-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": true,
       "sources": [
         "https://www.9life.com.vn/products/xor-lounge-5-nguyen-dinh-chieu"
