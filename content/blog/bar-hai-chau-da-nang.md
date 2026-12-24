@@ -11,7 +11,7 @@ city: dn
 bars: [bamboo-2-bar, brilliant-top-bar, united-bar-danang, the-1920-s-lounge, on-the-radio-bar, te-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Rảnh từ 17:00 thì ghé Bamboo 2 uống bia, hoặc lên Brilliant Top Bar ăn tối. Thích jazz thì tới The 1920's Lounge, mở khoảng 18:30–19:00. Thích ban nhạc rock, ballad thì đợi 19:30 vào On The Radio. Muốn nói chuyện bên ly cocktail thì chọn United Bar từ 18:30 hoặc Tê từ 19:00. Muốn ngồi khuya thì On The Radio mở tới 02:00.
+> **Trả lời nhanh:** Rảnh từ 17:00 thì ghé Bamboo 2 uống bia, hoặc lên Brilliant Top Bar ăn tối. Thích jazz thì tới The 1920's Lounge, mở khoảng 18:30–19:00. Thích ban nhạc rock, ballad thì đợi 19:30 vào On The Radio. Muốn nói chuyện bên ly cocktail thì chọn Tê từ 19:00 hoặc United Bar (gọi 0838 000 222 xác nhận giờ). Muốn ngồi khuya thì On The Radio mở tới 02:00.
 
 Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nhưng mở lệch giờ nhau. Xem giờ trước rồi mới chọn kiểu quán, bạn sẽ không đứng trước cửa quán chưa mở.
 
@@ -21,7 +21,7 @@ Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nh�
 |---|---|---|
 | Brilliant Top Bar | 16:00–23:00 | Ăn tối ngắm cầu Rồng |
 | Bamboo 2 Bar | 17:00–01:00 (có hôm mở sớm hơn) | Bia, xem thể thao |
-| United Bar | 18:30–01:00 | Cocktail, quán ẩn mình |
+| United Bar | Gọi 0838 000 222 xác nhận giờ | Cocktail, quán ẩn mình |
 | The 1920's Lounge | 18:30 hoặc 19:00–01:30 | Jazz, acoustic, ballad |
 | On The Radio Bar | 19:30–02:00 | Ban nhạc rock, ballad |
 | Tê Cocktail Bar | 19:00–01:30 | Cocktail, vang, nhóm nhỏ |
@@ -51,9 +51,9 @@ On The Radio sôi hơn. Quán lấy chủ đề radio cổ, ban nhạc chơi roc
 ![Ca sĩ trên sân khấu và khách giơ tay hát theo ở On The Radio Bar Đà Nẵng](/img/bars/dn/65-on-the-radio-bar/on-the-radio-bar-pub-da-nang-khong-gian-02-topchill.webp)
 *Sân khấu On The Radio.*
 
-## Từ 18:30–19:00: cocktail và nói chuyện
+## Từ 19:00: cocktail và nói chuyện
 
-[United Bar](/bar/united-bar-danang/) mở sớm nhất trong nhóm cocktail, khoảng 18:30. Mặt tiền nhỏ như một xe bánh mì, bên trong là tường gạch, gác gỗ, tông màu tối ấm cúng. Quán nhỏ, nên đi hai đến bốn người là vừa.
+[United Bar](/bar/united-bar-danang/) là quán cocktail kiểu ẩn mình, giờ mở cửa các nguồn ghi khác nhau nên gọi 0838 000 222 xác nhận giờ trước khi đi. Mặt tiền nhỏ như một xe bánh mì, bên trong là tường gạch, gác gỗ, tông màu tối ấm cúng. Quán nhỏ, nên đi hai đến bốn người là vừa.
 
 [Tê](/bar/te-cocktail-bar/) ở tầng 3, kín đáo, mạnh về cocktail và rượu vang. Lần đầu tới dễ đi quá, nhớ hỏi rõ lối lên khi đặt bàn. Đi hai người thì ngồi quầy, vừa nói chuyện vừa xem bartender pha. Quán hợp cặp đôi hoặc nhóm nhỏ hơn là đi đoàn đông.
 

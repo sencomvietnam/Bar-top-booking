@@ -5095,7 +5095,7 @@
       "addr": "02 Nguyễn Chí Thanh",
       "type": "Cocktail bar",
       "hours": "18:00 – 01:00",
-      "hoursKnown": true,
+      "hoursKnown": false,
       "price": [
         300,
         900
