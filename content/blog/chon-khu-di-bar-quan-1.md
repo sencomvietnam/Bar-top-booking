@@ -2,7 +2,7 @@
 title: "Chọn khu đi bar Quận 1: Bến Nghé, Bến Thành hay phố Tây?"
 description: "Chọn khu đi bar Quận 1 giữa Bến Nghé, Bến Thành và phố Tây: chọn cocktail, bar cổ điển hay rooftop, hỏi lịch đêm 31/12 và 1/1 trước khi đặt."
 keyword: "chọn khu đi bar Quận 1"
-date: 2026-12-25
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Quầy gỗ, kệ chai và đèn chùm tại STIR, Sài Gòn"

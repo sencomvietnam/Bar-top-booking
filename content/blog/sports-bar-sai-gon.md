@@ -48,7 +48,7 @@ Danh sách dưới đây lấy từ [bài chọn chỗ xem thể thao của Saig
 | Evita Sports Bar | Thảo Điền | Quán lâu năm, nhiều khách quen |
 | 7 Thao Dien | Thảo Điền | Nhiều màn hình, sân vườn; có rugby và cricket bên cạnh bóng đá |
 
-Nguồn lưu ý hai chi nhánh The Rabbit Hole có thể chiếu trận khác nhau, nên hỏi đúng chi nhánh bạn định tới.
+Nguồn lưu ý hai chi nhánh The Rabbit Hole Irish Sports Bar có thể chiếu trận khác nhau, nên hỏi đúng chi nhánh bạn định tới.
 
 Phatty's có sẵn [lịch thể thao trên trang của quán](https://www.phattysbar.vn/sports-schedules). Trang chủ của họ kể AFL, NRL, rugby, F1, UFC và boxing, không nhắc riêng bóng đá, nên đi vì một trận bóng đá thì vẫn phải hỏi.
 

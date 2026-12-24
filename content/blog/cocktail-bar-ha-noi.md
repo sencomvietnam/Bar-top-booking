@@ -71,7 +71,7 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 
 [The Haflington](/bar/the-haflington/) ở 94 Hàng Mã, không gian như bảo tàng châu Âu với **bộ xương khủng long** treo trên quầy bar.
 
-- Giờ mở cửa: 15:00 – 01:00
+- Giờ mở cửa: 15:00 – 00:00, gọi 0838 000 222 xác nhận trước khi đi
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### Angelina – Sofitel Legend Metropole

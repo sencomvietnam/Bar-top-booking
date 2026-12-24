@@ -11,13 +11,13 @@ city: sg
 bars: [saigon-saigon-rooftop-bar, chill-skybar, social-club-rooftop-bar, banana-mama-rooftop-bar-va-kitchen-saigon, blank-lounge, rooftop-garden-bar-rex-hotel, 2-lam-son, stir, snuffbox-speakeasy, the-enigma-mansion, drinking-va-healing, firkin-bar, carmen-bar, apocalypse-now, heart-of-darkness-craft-brewery]
 author: "Ban biên tập TopChill"
 ---
-**Bar Sài Gòn** đa dạng nhất cả nước: rooftop khách sạn nhìn ra Nhà hát Thành phố, lounge trên tầng 75 Landmark 81, speakeasy ẩn trong tòa nhà cũ hay sau cầu thang không biển hiệu, jazz club có nhạc sống mỗi tối và club mở tới gần sáng. Phần lớn quán nằm trong Quận 1, đi bộ hoặc đi xe vài phút là tới. Bài này gom 15 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+**Bar Sài Gòn** đa dạng nhất cả nước: rooftop khách sạn nhìn ra Nhà hát Thành phố, lounge trên tầng 75 Landmark 81, speakeasy ẩn trong tòa nhà cũ hay sau cầu thang không biển hiệu, quán nhạc sống mỗi tối và club mở tới gần sáng. Phần lớn quán nằm trong Quận 1, đi bộ hoặc đi xe vài phút là tới. Bài này gom 15 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/): phố đi bộ Nguyễn Huệ, điểm pháo hoa và tiệc trên Social Club Rooftop Bar.
 
 ## Bar Sài Gòn tập trung ở đâu?
 
-- **Quanh Công trường Lam Sơn, Nguyễn Huệ, Lê Lợi:** rooftop khách sạn cổ điển, lounge sang trọng và jazz club.
+- **Quanh Công trường Lam Sơn, Nguyễn Huệ, Lê Lợi:** rooftop khách sạn cổ điển và lounge sang trọng.
 - **Quanh chợ Bến Thành, Lê Thánh Tôn, Tôn Thất Đạm:** nhiều cocktail bar và speakeasy nhỏ.
 - **Phố Tây Bùi Viện, Phạm Ngũ Lão:** rooftop giá mềm, quán đông khách du lịch.
 - **Bình Thạnh, Thảo Điền:** Landmark 81 và các quán cocktail yên tĩnh hơn.

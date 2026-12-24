@@ -32,7 +32,7 @@ Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/loung
 - Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi: chưa có mức công bố, gọi tổng đài để được báo
 
-![Sân thượng Zion Sky Lounge & Dining lúc hoàng hôn, bàn ghế trong suốt và khung đèn vòng nhìn ra các tòa nhà Quận 1, Sài Gòn](/img/bars/sg/391-zion-sky-lounge-va-dining/zion-sky-lounge-va-dining-lounge-sai-gon-khong-gian-02-topchill.webp)
+![Dãy bàn tròn ngoài trời, cây xanh và đèn vàng buổi tối tại Zion Sky Lounge & Dining, Quận 1, Sài Gòn](/img/bars/sg/391-zion-sky-lounge-va-dining/zion-sky-lounge-va-dining-lounge-sai-gon-khong-gian-11-topchill.webp)
 
 ## Blank Lounge – tầng 75 Landmark 81
 

@@ -77,14 +77,14 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 
 [HK Club Nha Trang](/bar/hk-club-nha-trang/) (trước đây là Havana Club) ở số 38 Trần Phú, nằm dưới tầng hầm đối diện và kết nối với khách sạn Havana. Club hoạt động từ năm 2014, nổi bật với DJ và không khí sôi động đến khuya.
 
-- Giờ mở cửa: 21:00 – 02:00
+- Giờ mở cửa: các nguồn đang lệch, gọi 0838 000 222 xác nhận
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Paradise Club
 
 [Paradise Club](/bar/paradise-club/) là club ven biển trong khu Công viên Bốn Mùa trên đường Trần Phú, thuộc nhóm club hoạt động lâu năm của thành phố. Quán được biết đến với nhạc EDM và các đêm hip-hop, thu hút nhiều khách quốc tế.
 
-- Giờ mở cửa: 20:00 – 02:00
+- Giờ mở cửa: các nguồn đang lệch, gọi 0838 000 222 xác nhận
 - Mức chi tham khảo: từ 500.000đ/người
 
 ### Why Not Bar
@@ -167,7 +167,7 @@ Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người trở lên c
 
 ### Quán nào ở Nha Trang mở khuya nhất?
 
-Paradise Club, HK Club và Sailing Club đều mở đến 02:00. Why Not Bar cũng nổi tiếng mở rất khuya, bạn nên gọi tổng đài xác nhận giờ trước khi đi.
+Sailing Club mở đến 02:00. Paradise Club, HK Club và Why Not Bar cũng là các quán mở khuya, bạn nên gọi tổng đài xác nhận giờ trước khi đi.
 
 ### Đặt bàn bar Nha Trang qua TopChill có cần cọc không?
 
