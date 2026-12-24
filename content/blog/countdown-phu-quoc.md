@@ -3,12 +3,12 @@ title: "Countdown 2027 Phú Quốc: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Phú Quốc đêm 31/12/2026: Mega Countdown ở Thị trấn Hoàng Hôn, giá vé, pháo hoa 0 giờ, tiệc ở INK 360, OCSEN, Sailing Club, AURA và cách đặt bàn."
 keyword: "countdown 2027 phú quốc"
 date: 2026-12-11
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian INK 360 Rooftop Bar, Phú Quốc"
 tags: [Countdown, Giao thừa, Phú Quốc]
 city: pq
-bars: [ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, ocsen-beach-bar-va-club, sunset-sanato-beach-club, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, night-beach, luna-bar, happy-bear-beer-bar]
+bars: [ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, ocsen-beach-bar-va-club, sunset-sanato-beach-club, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, luna-bar, happy-bear-beer-bar]
 author: "Ban biên tập TopChill"
 ---
 **Trả lời nhanh:** Countdown 2027 Phú Quốc lớn nhất là Phu Quoc Mega Countdown 2027 tại Thị trấn Hoàng Hôn (Sunset Town). Khán đài mở từ 22:00 ngày 31/12/2026, pháo hoa bắn lúc 0 giờ và kéo dài khoảng 15 phút, vé online từ 970.000 đồng. Muốn dự tiệc ở bar, [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/), [OCSEN](/bar/ocsen-beach-bar-va-club/) (đã hết vé online), [Sailing Club](/bar/sailing-club-phu-quoc/), [Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/) và AURA Beach Club (Mövenpick) có chương trình đêm này. Giữ bàn bar trên đảo, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
@@ -64,19 +64,18 @@ Phú Quốc chia thành vài khu rõ rệt: Bãi Trường phía Tây, thị tr�
 ### Rooftop ngắm hoàng hôn
 
 - [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/), Bãi Trường: bar trên mái InterContinental Phu Quoc Long Beach Resort, tầm nhìn ra biển và hoàng hôn, có DJ chơi trực tiếp theo trang của quán. Mở 17:00 đến 23:00, mức chi 450.000đ đến 1.050.000đ mỗi người.
-- [Chuồn Chuồn Bistro & Skybar](/bar/chuon-chuon-bistro-va-skybar/), đồi Sao Mai, Dương Đông: nhìn xuống thị trấn Dương Đông và bờ biển. Mở 07:30 đến 22:30, mức chi 450.000đ đến 1.150.000đ mỗi người.
+- [Chuồn Chuồn Bistro & Skybar](/bar/chuon-chuon-bistro-va-skybar/), đồi Sao Mai, Dương Đông: nhìn xuống thị trấn Dương Đông và bờ biển. Mở 07:30 đến 23:00, mức chi 450.000đ đến 1.150.000đ mỗi người.
 - [Times Corner Sky Bar](/bar/times-corner-sky-bar/), Sunset Town, An Thới: quán ở trên cao, trang quán mô tả có thể ngắm hoàng hôn và pháo hoa của thị trấn vào buổi tối. Mức chi 500.000đ đến 800.000đ mỗi người; giờ mở cửa gọi tổng đài 0838 000 222 để xác nhận.
 
 ![Một góc khác tại INK 360 Rooftop Bar, Phú Quốc](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-02-topchill.webp)
 
-Rooftop ở Phú Quốc đóng cửa khá sớm: INK 360 lúc 23:00, Chuồn Chuồn lúc 22:30. Riêng đêm 31/12, INK 360 có tiệc đếm ngược từ 21:00; với Chuồn Chuồn, bạn hỏi trước xem quán có mở muộn không. Xem thêm [rooftop bar Phú Quốc](/rooftop-bar-phu-quoc/).
+Rooftop ở Phú Quốc đóng cửa khá sớm: INK 360 và Chuồn Chuồn đều lúc 23:00. Riêng đêm 31/12, INK 360 có tiệc đếm ngược từ 21:00; với Chuồn Chuồn, bạn hỏi trước xem quán có mở muộn không. Xem thêm [rooftop bar Phú Quốc](/rooftop-bar-phu-quoc/).
 
 ### Beach club và bar ven biển
 
 - [OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/), Bãi Trường: ghế lười nhìn ra biển, tối có biểu diễn múa lửa. Mở 16:00 đến 00:00, mức chi 350.000đ đến 950.000đ mỗi người.
 - [Sunset Sanato Beach Club](/bar/sunset-sanato-beach-club/), Bãi Trường: tổ hợp beach club, nhà hàng và quầy bar, nổi bật với các tác phẩm điêu khắc và cầu gỗ ra biển. Mở 08:00 đến 22:00, mức chi 500.000đ đến 1.100.000đ mỗi người.
 - [Sailing Club Phu Quoc](/bar/sailing-club-phu-quoc/), Bãi Trường: có hồ bơi vô cực, lounge bar ven biển, tối có múa lửa và DJ theo mô tả của quán. Mức chi 400.000đ đến 800.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
-- [Night Beach](/bar/night-beach/), Dương Đông: ghế lounge kê sát mép nước. Mức chi 500.000đ đến 1.400.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
 
 ![Không gian OCSEN Beach Bar & Club, beach club ở Bãi Trường – Dương Tơ, Phú Quốc](/img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
 
