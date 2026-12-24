@@ -3,7 +3,7 @@ title: "Bar cho mang thú cưng ở Sài Gòn: kiểm điều kiện trước"
 description: "Bar nào ở Sài Gòn cho mang chó vào? 7 quán ở Thảo Điền, Bình Thạnh và khu trung tâm có nguồn công bố, câu cần hỏi và mẫu tin nhắn trước khi đi."
 keyword: "bar cho mang thú cưng sài gòn"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Sofa dọc ban công sân thượng Social Club Rooftop Bar, Sài Gòn. Ảnh minh hoạ, chưa có thông tin về thú cưng"
 tags: [Sài Gòn, Thú cưng, Kinh nghiệm]
@@ -45,8 +45,6 @@ Danh sách này lấy từ [hướng dẫn quán thân thiện với chó của 
 
 - **7 Bridges Brewing:** quán bia thủ công có bếp, ăn tối được.
 - **MixTape Drinks:** quán bia thủ công và taco gần chợ Bến Thành.
-
-The Rabbit Hole ở đây không phải [bar ngầm The Rabbit Hole ở Quận 1](/bar/the-rabbit-hole/). Hai quán khác nhau, và bài này không có thông tin về chính sách thú cưng của quán ngầm.
 
 Với các quán khác trong [danh sách bar Sài Gòn](/bar-sai-gon/), hãy xem như chưa xác nhận cho đến khi quán trả lời.
 

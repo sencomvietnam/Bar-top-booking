@@ -1,17 +1,17 @@
 ---
 title: "Lounge Sài Gòn: 4 lounge view cao, sang trọng ở Quận 1"
-description: "Lounge Sài Gòn nào đáng đi? EON Heli Bar tầng 52 Bitexco, Blank Lounge tầng 75 Landmark 81, 2 Lam Son Park Hyatt, Fetti Social Club: địa chỉ, mức chi."
+description: "Lounge Sài Gòn nào đáng đi? Zion Sky Lounge tầng 14, Blank Lounge tầng 75 Landmark 81, 2 Lam Son Park Hyatt, Fetti Social Club: địa chỉ, mức chi."
 keyword: "lounge sài gòn"
 date: 2026-12-04
-updated: 2026-12-04
-cover: /img/bars/sg/177-eon-heli-bar/eon-heli-bar-lounge-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Không gian EON Heli Bar tầng 52 Bitexco, lounge Sài Gòn ở Quận 1"
+updated: 2026-12-24
+cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp
+coverAlt: "Khu ngoài trời Blank Lounge trên tầng 75 Landmark 81, lounge Sài Gòn lúc chạng vạng"
 tags: [Sài Gòn, Lounge, Hẹn hò]
 city: sg
-bars: [eon-heli-bar, blank-lounge, 2-lam-son, fetti-social-club]
+bars: [zion-sky-lounge-va-dining, blank-lounge, 2-lam-son, fetti-social-club]
 author: "Ban biên tập TopChill"
 ---
-**Lounge Sài Gòn** là lựa chọn ở giữa quán cocktail yên tĩnh và club ồn ào: ghế sofa, nhạc vừa đủ để nói chuyện, đồ uống chỉn chu. Bài này chọn 4 lounge có thông tin rõ ràng, từ tầng 52 Bitexco, tầng 75 Landmark 81 đến quầy bar khách sạn Park Hyatt, kèm địa chỉ và mức chi tham khảo.
+**Lounge Sài Gòn** là lựa chọn ở giữa quán cocktail yên tĩnh và club ồn ào: ghế sofa, nhạc vừa đủ để nói chuyện, đồ uống chỉn chu. Bài này chọn 4 lounge có thông tin rõ ràng, từ sân thượng tầng 14 ở Quận 1, tầng 75 Landmark 81 đến quầy bar khách sạn Park Hyatt, kèm địa chỉ và mức chi tham khảo.
 
 Xem đủ danh sách tại [lounge Sài Gòn](/lounge-sai-gon/) hoặc [bar Quận 1](/bar-quan-1/).
 
@@ -23,14 +23,16 @@ Xem đủ danh sách tại [lounge Sài Gòn](/lounge-sai-gon/) hoặc [bar Qu�
 
 Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/lounge-bar/).
 
-## EON Heli Bar – tầng 52 Bitexco
+## Zion Sky Lounge & Dining – sân thượng tầng 14
 
-[EON Heli Bar](/bar/eon-heli-bar/) ở **tầng 52 tòa Bitexco Financial Tower**, Quận 1, cùng tòa với nhà hàng EON51 ở tầng dưới. Từ độ cao này bạn ngắm được toàn cảnh trung tâm Sài Gòn trong lúc uống bia, rượu mạnh hay cocktail.
+[Zion Sky Lounge & Dining](/bar/zion-sky-lounge-va-dining/) nằm trên **tầng 14 một tòa nhà ở Quận 1**. Từ khu ghế thư giãn bạn nhìn thấy tháp Bitexco, sông Sài Gòn, Thủ Thiêm và cả mái đỏ chợ Bến Thành, đẹp nhất lúc hoàng hôn khi đèn thành phố bắt đầu lên.
 
-- **Đầu tối có ban nhạc sống, acoustic**, về khuya chuyển sang DJ
-- Hợp cả buổi hẹn lẫn nhóm bạn
-- Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
-- Mức chi tham khảo: 400.000đ – 800.000đ/người
+- Sân thượng mở, có ghế thoải mái lẫn bàn ăn kín đáo; khu ghế cao dành cho nhóm gọi chai hoặc shisha
+- DJ chơi các bản mới và set mix riêng; có chương trình **Mellow Dusk** (house vào giờ hoàng hôn) và đêm ladies' night thứ Tư
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
+- Mức chi: chưa có mức công bố, gọi tổng đài để được báo
+
+![Sân thượng Zion Sky Lounge & Dining lúc hoàng hôn, bàn ghế trong suốt và khung đèn vòng nhìn ra các tòa nhà Quận 1, Sài Gòn](/img/bars/sg/391-zion-sky-lounge-va-dining/zion-sky-lounge-va-dining-lounge-sai-gon-khong-gian-02-topchill.webp)
 
 ## Blank Lounge – tầng 75 Landmark 81
 
@@ -76,12 +78,12 @@ Chi tiết từng hạng bàn có trong bài [giá bàn VIP club Sài Gòn](/blo
 
 | Lounge | Vị trí | Hợp với | Mức chi tham khảo |
 |---|---|---|---|
-| EON Heli Bar | Tầng 52 Bitexco, Q1 | Hẹn hò, nhóm bạn, nhạc sống | 400k–800k/người |
+| Zion Sky Lounge & Dining | Tầng 14, Q1 | Hoàng hôn, nhóm bạn, DJ | Gọi tổng đài |
 | Blank Lounge | Tầng 75–76 Landmark 81 | Ngắm hoàng hôn, chụp ảnh | 350k–1.050k/người |
 | 2 Lam Son | Sảnh Park Hyatt, Q1 | Tiếp khách, whisky | 400k–1.300k/người |
 | Fetti Social Club | 20 Nguyễn Công Trứ, Q1 | Nhóm bạn, tiệc, DJ | 400k–1.000k/người |
 
-Mức chi của EON Heli Bar, Blank Lounge và 2 Lam Son là **giá tham khảo**, có thể thay đổi theo đêm sự kiện.
+Mức chi của Blank Lounge, 2 Lam Son và Fetti Social Club là **giá tham khảo**, có thể thay đổi theo đêm sự kiện.
 
 ## Thêm vài lounge Quận 1 có trên TopChill
 
@@ -105,7 +107,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ng
 
 ### Lounge nào ở Sài Gòn có view cao nhất?
 
-Blank Lounge ở tầng 75–76 Landmark 81, Bình Thạnh. Ở Quận 1 có EON Heli Bar trên tầng 52 Bitexco.
+Blank Lounge ở tầng 75–76 Landmark 81, Bình Thạnh. Ở Quận 1 có Zion Sky Lounge & Dining trên tầng 14, nhìn ra tháp Bitexco và sông Sài Gòn.
 
 ### Đi lounge Sài Gòn hết bao nhiêu tiền?
 

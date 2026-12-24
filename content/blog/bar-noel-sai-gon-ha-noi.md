@@ -7,7 +7,7 @@ updated: 2026-12-24
 cover: /img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Le Club Bar (Sofitel Legend Metropole), Hà Nội"
 tags: [Noel, Giáng sinh, Sài Gòn, Hà Nội, Đà Nẵng, Phú Quốc, Nha Trang]
-bars: [le-club-bar-sofitel-legend-metropole, angelina-sofitel-legend-metropole, ocsen-beach-bar-va-club, sailing-club-nha-trang, times-corner-sky-bar, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, cloud-sky-bar, social-club-rooftop-bar, canalis-club, cine-saigon, fetti-social-club, district-k, chill-skybar, saigon-saigon-rooftop-bar, eon-heli-bar, aplus-hanoi, 1900-le-theatre, hero-club, track-42, top-of-hanoi, the-summit-pan-pacific-hanoi, adm-club-da-nang, sky36, horizon-bar, the-top-bar-a-la-carte-da-nang-beach, on-the-radio-bar]
+bars: [le-club-bar-sofitel-legend-metropole, angelina-sofitel-legend-metropole, ocsen-beach-bar-va-club, sailing-club-nha-trang, times-corner-sky-bar, sailing-club-phu-quoc, sunset-beach-bar-va-restaurant, cloud-sky-bar, social-club-rooftop-bar, canalis-club, cine-saigon, fetti-social-club, district-k, chill-skybar, saigon-saigon-rooftop-bar, 2-lam-son, aplus-hanoi, 1900-le-theatre, hero-club, track-42, top-of-hanoi, the-summit-pan-pacific-hanoi, adm-club-da-nang, sky36, horizon-bar, the-top-bar-a-la-carte-da-nang-beach, on-the-radio-bar]
 author: "Ban biên tập TopChill"
 ---
 **Trả lời nhanh:** Đêm Noel 24/12/2026 (thứ Năm), bảy quán trên TopChill đã có chương trình. Hà Nội có [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) (Sofitel Legend Metropole). Phú Quốc có [OCSEN](/bar/ocsen-beach-bar-va-club/), [Sailing Club](/bar/sailing-club-phu-quoc/), [Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/) và [Times Corner Sky Bar](/bar/times-corner-sky-bar/). Nha Trang có [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/). Với các bar Sài Gòn và Đà Nẵng trong bài, đến ngày 23/12/2026 TopChill chưa tìm thấy nguồn nào nêu chương trình Noel riêng. Để giữ bàn, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
@@ -80,7 +80,7 @@ Chúng tôi chưa thấy nguồn nêu chương trình, vé và giá tiệc tối
 **Lounge, rooftop ngồi chill**
 - [Chill Skybar](/bar/chill-skybar/), Quận 1: có DJ, giờ mở cửa gọi tổng đài xác nhận, mức chi 350.000–1.250.000đ/người. Smart casual, không áo ba lỗ, không dép lê.
 - [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/), Quận 1: ban nhạc thường trú chơi nhạc sống. Giờ mở cửa gọi tổng đài xác nhận, mức chi 450.000–1.150.000đ/người.
-- [EON Heli Bar](/bar/eon-heli-bar/), Quận 1: ban nhạc sống và acoustic đầu tối, DJ về khuya. Giờ mở cửa gọi tổng đài xác nhận, mức chi 400.000–800.000đ/người.
+- [2 Lam Son](/bar/2-lam-son/), Quận 1: quầy bar ở tầng sảnh khách sạn Park Hyatt Sài Gòn, ánh sáng ấm, hợp để ngồi lâu và nói chuyện. Giờ mở cửa gọi tổng đài xác nhận.
 
 **Nhóm đông, công ty:** CINÉ Saigon (800 chỗ) và District K (khoảng 400 chỗ) là hai nơi có sức chứa ghi trong dữ liệu.
 

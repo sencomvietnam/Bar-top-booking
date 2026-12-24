@@ -1,6 +1,6 @@
 ---
-title: "Bar Phú Quốc: 11 beach club, rooftop, speakeasy nên ghé"
-description: "Bar Phú Quốc nào đáng đi? 11 beach club ngắm hoàng hôn, rooftop, speakeasy và pub Dương Đông, Bãi Trường, Sunset Town kèm địa chỉ, mức chi và cách đặt bàn."
+title: "Bar Phú Quốc: 10 beach club, rooftop, speakeasy nên ghé"
+description: "Bar Phú Quốc nào đáng đi? 10 beach club ngắm hoàng hôn, rooftop, speakeasy và pub Dương Đông, Bãi Trường, Sunset Town kèm địa chỉ, mức chi và cách đặt bàn."
 keyword: "bar phú quốc"
 date: 2026-11-08
 updated: 2026-12-24
@@ -8,10 +8,10 @@ cover: /img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu
 coverAlt: "Bar Phú Quốc sát biển Bãi Trường lúc hoàng hôn"
 tags: [Phú Quốc, Beach club, Rooftop]
 city: pq
-bars: [ocsen-beach-bar-va-club, sailing-club-phu-quoc, sunset-sanato-beach-club, ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, teatro-club, bittersweet-va-co, luna-bar, the-cheeky-traveller-english-pub-va-bar, happy-bear-beer-bar]
+bars: [ocsen-beach-bar-va-club, sailing-club-phu-quoc, sunset-sanato-beach-club, ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, bittersweet-va-co, luna-bar, the-cheeky-traveller-english-pub-va-bar, happy-bear-beer-bar]
 author: "Ban biên tập TopChill"
 ---
-**Bar Phú Quốc** gắn với hai thứ: biển và hoàng hôn. Phần lớn quán nằm dọc đường Trần Hưng Đạo ở Dương Đông và Bãi Trường, một nhóm khác ở khu Sunset Town phía nam đảo và các khu nghỉ dưỡng Bãi Dài. Bạn có thể ngồi beach club sát bờ biển lúc chiều tà, lên rooftop ngắm cả đảo, rồi tìm một quán speakeasy hay pub nhạc sống cho buổi khuya. Bài này gom 11 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+**Bar Phú Quốc** gắn với hai thứ: biển và hoàng hôn. Phần lớn quán nằm dọc đường Trần Hưng Đạo ở Dương Đông và Bãi Trường, một nhóm khác ở khu Sunset Town phía nam đảo và các khu nghỉ dưỡng Bãi Dài. Bạn có thể ngồi beach club sát bờ biển lúc chiều tà, lên rooftop ngắm cả đảo, rồi tìm một quán speakeasy hay pub nhạc sống cho buổi khuya. Bài này gom 10 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Phú Quốc](/blog/countdown-phu-quoc/): vé Mega Countdown và tiệc ở các bar trên đảo.
 
@@ -19,7 +19,7 @@ author: "Ban biên tập TopChill"
 
 - **Dương Đông, đường Trần Hưng Đạo:** trục chính của đời sống về đêm, có pub, cocktail bar, quán nhạc sống và nhiều beach bar nhỏ.
 - **Bãi Trường:** bờ biển phía tây, nơi có beach club, rooftop khách sạn và hoàng hôn đẹp nhất đảo.
-- **Sunset Town, An Thới (phía nam):** khu phức hợp có club và sky bar, thường có biểu diễn, pháo hoa buổi tối.
+- **Sunset Town, An Thới (phía nam):** khu phức hợp có sky bar, buổi tối có thể ngắm pháo hoa của thị trấn.
 - **Bãi Dài, Gành Dầu:** quầy bar trong các khu nghỉ dưỡng, hợp khách lưu trú.
 
 Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
@@ -41,6 +41,10 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 [Sailing Club Phu Quoc](/bar/sailing-club-phu-quoc/) là beach club bên bờ Bãi Trường, thuộc khu phức hợp Phu Quoc Marina, cạnh InterContinental. Quán có hồ bơi vô cực với quầy bar dưới nước, ghế tắm nắng và lounge bar ven biển, phục vụ cả đồ ăn châu Á. Khi đêm xuống có múa lửa và DJ.
 
 - Mức chi tham khảo: từ 400.000đ/người
+
+![Sailing Club Phu Quoc bên bờ Bãi Trường, Phú Quốc, hồ bơi vô cực và hàng dừa nhìn ra biển](/img/bars/pq/143-sailing-club-phu-quoc/sailing-club-phu-quoc-beach-club-phu-quoc-khong-gian-05-topchill.webp)
+
+*Hồ bơi vô cực và hàng dừa ở Sailing Club Phu Quoc.*
 
 ### Sunset Sanato Beach Club
 
@@ -73,19 +77,17 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 - Phù hợp: cặp đôi, gia đình, nhóm bạn
 - Mức chi tham khảo: từ 450.000đ/người
 
+![Chuồn Chuồn Bistro & Skybar trên đồi Sao Mai, Dương Đông, Phú Quốc, sàn gỗ nhìn ra thị trấn](/img/bars/pq/141-chuon-chuon-bistro-skybar/chuon-chuon-bistro-skybar-rooftop-phu-quoc-khong-gian-01-topchill.webp)
+
+*Sàn gỗ nhìn xuống Dương Đông lúc chiều tà ở Chuồn Chuồn Skybar.*
+
 ### Times Corner Sky Bar
 
 [Times Corner Sky Bar](/bar/times-corner-sky-bar/) là quầy bar trên cao ở 52 Amalfi, Sunset Town, An Thới. Từ đây có thể ngắm hoàng hôn trên biển và màn pháo hoa của thị trấn vào buổi tối.
 
 - Mức chi tham khảo: từ 500.000đ/người
 
-## Club, speakeasy và pub nhạc sống
-
-### Teatro Club
-
-[Teatro Club](/bar/teatro-club/) ở CV1B Sunset Town, An Thới, phía nam đảo, có DJ thường trú và khách mời chơi EDM, house, hip-hop. Cạnh club là Teatro Sky Bar mở 360 độ hướng biển.
-
-- Mức chi tham khảo: từ 550.000đ/người
+## Speakeasy và pub nhạc sống
 
 ### Bittersweet & Co.
 
@@ -99,7 +101,7 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 
 [Luna Bar](/bar/luna-bar/) ở số 100 Trần Hưng Đạo, Dương Đông, hoạt động từ tối đến gần sáng. Quán có khu sân vườn, bàn bi-a và nhạc sống, ấm cúng nhưng vẫn sôi động, hợp đi chơi khuya sau bữa tối.
 
-- Giờ mở cửa: 20:00 – 03:00
+- Giờ mở cửa: 20:00 – 03:00 (gọi 0838 000 222 xác nhận giờ)
 - Mức chi tham khảo: từ 400.000đ/người
 
 ### The Cheeky Traveller English Pub & Bar
@@ -124,7 +126,6 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 | INK 360 Rooftop Bar | Rooftop | Bãi Trường | Từ 450k/người |
 | Chuồn Chuồn Skybar | Rooftop | Dương Đông | Từ 450k/người |
 | Times Corner Sky Bar | Rooftop | Sunset Town | Từ 500k/người |
-| Teatro Club | Club | Sunset Town | Từ 550k/người |
 | Bittersweet & Co. | Cocktail bar | Dương Tơ | Từ 300k/người |
 | Luna Bar | Pub | Dương Đông | Từ 400k/người |
 | Happy Bear Beer Bar | Pub bia thủ công | Dương Đông | Từ 350k/người |
@@ -151,7 +152,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 ### Bar Phú Quốc ở đâu?
 
-Phần lớn bar nằm dọc đường Trần Hưng Đạo ở Dương Đông và Bãi Trường (phía tây đảo). Khu Sunset Town ở An Thới phía nam có club và sky bar, còn Bãi Dài, Gành Dầu có quầy bar trong các khu nghỉ dưỡng.
+Phần lớn bar nằm dọc đường Trần Hưng Đạo ở Dương Đông và Bãi Trường (phía tây đảo). Khu Sunset Town ở An Thới phía nam có sky bar, còn Bãi Dài, Gành Dầu có quầy bar trong các khu nghỉ dưỡng.
 
 ### Ngắm hoàng hôn ở Phú Quốc nên ngồi quán nào?
 
@@ -159,7 +160,7 @@ Beach club ven Bãi Trường như OCSEN, Sailing Club, Sunset Sanato, và rooft
 
 ### Đi bar ở Phú Quốc hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 300.000đ–550.000đ mỗi người trở lên cho 2–3 đồ uống, tuỳ quán. Rooftop, beach club và club thường cao hơn pub.
+Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người trở lên cho 2–3 đồ uống, tuỳ quán. Rooftop và beach club thường cao hơn pub.
 
 ### Phú Quốc có bar nhạc sống không?
 

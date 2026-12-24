@@ -1,19 +1,19 @@
 ---
-title: "Bar Nha Trang: 12 quán rooftop, beach club, phố Tây nên đi"
-description: "Bar Nha Trang nào đáng đi? 12 rooftop ngắm vịnh, beach club Trần Phú, club, cocktail bar phố Tây kèm địa chỉ, mức chi tham khảo, đặt bàn không cần cọc."
+title: "Bar Nha Trang: 10 quán rooftop, beach club, phố Tây nên đi"
+description: "Bar Nha Trang nào đáng đi? 10 quán rooftop ngắm vịnh, beach club Trần Phú, club, cocktail bar kèm khu vực, mức chi tham khảo, đặt bàn không cần cọc."
 keyword: "bar nha trang"
 date: 2026-11-07
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Bar Nha Trang trên cao nhìn ra vịnh về đêm"
 tags: [Nha Trang, Rooftop, Beach club]
 city: nt
-bars: [skylight-nha-trang, altitude-rooftop-bar, lunar-rooftop-bar-va-grill, riviera-rooftop-bar-va-restaurant, sailing-club-nha-trang, hk-club-nha-trang, paradise-club, why-not-bar, louisiane-brewhouse, booze-cruise-sports-bar-va-grill, hybrid-nha-trang, wolpertinger-cocktail-vault]
+bars: [skylight-nha-trang, altitude-rooftop-bar, riviera-rooftop-bar-va-restaurant, sailing-club-nha-trang, hk-club-nha-trang, paradise-club, why-not-bar, louisiane-brewhouse, hybrid-nha-trang, wolpertinger-cocktail-vault]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Bar Nha Trang phần lớn nằm dọc con đường ven biển, nhìn thẳng ra vịnh. Beachfront bar sát bãi cát thì có Sailing Club, mở trên bãi biển từ năm 1994. Muốn ngắm biển từ trên cao thì có Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton, Skylight trên nóc khách sạn Premier Havana và Lunar Rooftop có khu ngoài trời nhìn ra biển. Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người trở lên, gọi 0838 000 222 để giữ bàn, không cần cọc.
+> **Trả lời nhanh:** Bar Nha Trang phần lớn nằm dọc đường ven biển. Sát bãi cát có Sailing Club, mở từ năm 1994. Muốn ngắm biển từ trên cao thì có Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton và Skylight trên nóc khách sạn Premier Havana. Mức chi từ 300.000đ–500.000đ mỗi người; gọi 0838 000 222 để giữ bàn, không cần cọc.
 
-**Bar Nha Trang** gắn với biển: phần lớn quán nằm dọc đường Trần Phú nhìn ra vịnh, cộng với khu phố Tây quanh Nguyễn Thiện Thuật và Trần Quang Khải. Bạn có thể ngắm hoàng hôn trên rooftop, ngồi beach club sát bãi biển hoặc đi tiếp sang club đến khuya. Bài này gom 12 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo để bạn chọn nhanh.
+**Bar Nha Trang** gắn với biển: phần lớn quán nằm dọc đường Trần Phú nhìn ra vịnh, cộng với khu phố Tây quanh Nguyễn Thiện Thuật và Trần Quang Khải. Bạn có thể ngắm hoàng hôn trên rooftop, ngồi beach club sát bãi biển hoặc đi tiếp sang club đến khuya. Bài này gom 10 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo để bạn chọn nhanh.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/): giờ pháo hoa ở Quảng trường 2 Tháng 4 và tiệc trên Skylight.
 
@@ -35,11 +35,12 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 
 [Skylight Nha Trang](/bar/skylight-nha-trang/) là tổ hợp giải trí trên nóc khách sạn Premier Havana, số 38 Trần Phú, gồm Skydeck 360°, Skywalk và Rooftop Beach Club. Ban ngày là điểm tham quan, khi đêm xuống chuyển thành sân thượng sôi động với DJ và nhạc EDM. Khu sàn nhảy không nhận khách dưới 18 tuổi sau 21h.
 
-- Giờ mở cửa: 17:00 – 00:45 (Rooftop Beach Club)
+- Giờ mở cửa: 17:00 – 00:45 (Rooftop Beach Club), gọi 0838 000 222 xác nhận giờ từng ngày
 - Phù hợp: nhóm bạn, khách du lịch muốn ngắm toàn cảnh thành phố
 - Mức chi tham khảo: từ 350.000đ/người
 
 ![Skylight Nha Trang trên nóc khách sạn Premier Havana](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
+*Skylight trên nóc khách sạn Premier Havana.*
 
 ### Altitude Rooftop Bar
 
@@ -48,13 +49,8 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 - Giờ mở cửa: 17:00 – 00:00
 - Mức chi tham khảo: từ 350.000đ/người
 
-### Lunar Rooftop Bar & Grill
-
-[Lunar Rooftop Bar & Grill](/bar/lunar-rooftop-bar-va-grill/) nằm trên tầng 4 trung tâm thương mại Nha Trang Center, số 20 Trần Phú. Quán có tông màu tím và trắng, nhiều khu vực như lounge rượu vang, sân khấu biểu diễn, bếp mở và khu ngoài trời nhìn ra biển bên hồ bơi. Không gian rộng, hợp nhóm bạn hoặc buổi tụ tập đông người.
-
-- Mức chi tham khảo: từ 350.000đ/người
-
-![Lunar Rooftop Bar & Grill trên tầng thượng Nha Trang Center](/img/bars/nt/134-lunar-rooftop-bar-grill/lunar-rooftop-bar-grill-rooftop-nha-trang-khong-gian-01-topchill.webp)
+![Quầy bar trắng xanh sát cửa kính nhìn ra vịnh tại Altitude Rooftop Bar, Nha Trang – TopChill](/img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp)
+*Quầy bar sát cửa kính của Altitude.*
 
 ### Riviera Rooftop Bar & Restaurant
 
@@ -73,6 +69,7 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 - Mức chi tham khảo: từ 450.000đ/người
 
 ![Sailing Club Nha Trang trên bãi biển Trần Phú](/img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-01-topchill.webp)
+*Sailing Club trên bãi biển Trần Phú.*
 
 ## Club quẩy đêm
 
@@ -104,14 +101,7 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-### Booze Cruise Sports Bar & Grill
-
-[Booze Cruise Sports Bar & Grill](/bar/booze-cruise-sports-bar-va-grill/) là pub thể thao kiêm quán nướng ở số 110 Nguyễn Thiện Thuật, cách biển Trần Phú khoảng 10 phút đi bộ. Quán chiếu các sự kiện thể thao quốc tế, phục vụ burger, pizza, sandwich kiểu Mỹ cùng nhiều loại bia, mở đến 03:00. Giữa tuần có nhạc sống.
-
-- Giờ mở cửa: 18:00 – 03:00
-- Mức chi tham khảo: từ 350.000đ/người
-
-Nếu muốn vừa ăn tối vừa uống ở phố Tây, [Oasis Bar & Restaurant](/bar/oasis-bar-va-restaurant/) là bar kiêm nhà hàng gần biển. Ra đảo Hòn Tre thì có [The S Hookah](/bar/the-s-hookah/), lounge shisha ở Vinpearl Harbour. Danh sách club đi đêm có trong bài [club Nha Trang](/blog/club-nha-trang/).
+Danh sách club đi đêm có trong bài [club Nha Trang](/blog/club-nha-trang/).
 
 ## Cocktail bar kín đáo
 
@@ -120,6 +110,9 @@ Nếu muốn vừa ăn tối vừa uống ở phố Tây, [Oasis Bar & Restauran
 [Hybrid Nha Trang](/bar/hybrid-nha-trang/) là speakeasy cocktail đương đại nằm khuất trong một con hẻm ở khu Lộc Thọ. Không gian ấm cúng, sức chứa khoảng 40 khách, hợp người mê cocktail muốn tìm quán kín đáo, tinh tế.
 
 - Mức chi tham khảo: từ 300.000đ/người
+
+![Trần uốn sóng và quầy bar tối màu trong Hybrid Nha Trang – TopChill](/img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-02-topchill.webp)
+*Trần uốn sóng của Hybrid Nha Trang.*
 
 ### Wolpertinger Cocktail Vault
 
@@ -133,13 +126,11 @@ Nếu muốn vừa ăn tối vừa uống ở phố Tây, [Oasis Bar & Restauran
 |---|---|---|---|
 | Skylight Nha Trang | Rooftop | Trần Phú | Từ 350k/người |
 | Altitude Rooftop Bar | Rooftop | Trần Phú | Từ 350k/người |
-| Lunar Rooftop Bar & Grill | Rooftop | Trần Phú | Từ 350k/người |
 | Sailing Club | Beach club | Trần Phú | Từ 450k/người |
 | HK Club | Club | Trần Phú | Từ 450k/người |
 | Paradise Club | Club | Trần Phú | Từ 500k/người |
 | Why Not Bar | Club | Trần Quang Khải | Từ 400k/người |
 | Louisiane Brewhouse | Pub, bia thủ công | Trần Phú | Từ 350k/người |
-| Booze Cruise | Pub thể thao | Nguyễn Thiện Thuật | Từ 350k/người |
 | Hybrid Nha Trang | Cocktail bar | Lộc Thọ | Từ 300k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể đổi theo mùa và sự kiện, gọi tổng đài để xác nhận trước khi đi.
@@ -168,7 +159,7 @@ Phần lớn bar Nha Trang nằm dọc đường Trần Phú ven biển và khu 
 
 ### Bar nào ở Nha Trang nhìn ra biển?
 
-Ngồi sát bãi biển thì có Sailing Club, beach club ngay trên bãi cát. Ngắm biển từ trên cao thì có Skylight Nha Trang (trên nóc khách sạn Premier Havana), Altitude Rooftop Bar (tầng 28 Sheraton) và Lunar Rooftop Bar & Grill (tầng 4 Nha Trang Center), cả ba đều nhìn ra vịnh và thành phố.
+Ngồi sát bãi biển thì có Sailing Club, beach club ngay trên bãi cát. Ngắm biển từ trên cao thì có Skylight Nha Trang (trên nóc khách sạn Premier Havana) và Altitude Rooftop Bar (tầng 28 Sheraton), cả hai đều nhìn ra vịnh và thành phố.
 
 ### Đi bar ở Nha Trang hết bao nhiêu tiền?
 
@@ -176,7 +167,7 @@ Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người trở lên c
 
 ### Quán nào ở Nha Trang mở khuya nhất?
 
-Booze Cruise Sports Bar & Grill mở đến 03:00, Paradise Club đến 02:00, HK Club và Sailing Club đến 02:00. Why Not Bar cũng nổi tiếng mở rất khuya, bạn nên gọi tổng đài xác nhận giờ trước khi đi.
+Paradise Club, HK Club và Sailing Club đều mở đến 02:00. Why Not Bar cũng nổi tiếng mở rất khuya, bạn nên gọi tổng đài xác nhận giờ trước khi đi.
 
 ### Đặt bàn bar Nha Trang qua TopChill có cần cọc không?
 
