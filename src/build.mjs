@@ -1375,15 +1375,15 @@ const ANH_TIEN_ICH = {
   'ghep-ban/': [
     '/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-04-topchill.webp',
     '/img/bars/ql/161-h-club/h-club-club-ha-long-khong-gian-09-topchill.webp',
-    '/img/bars/nt/131-paradise-club/paradise-club-club-nha-trang-khong-gian-09-topchill.webp',
+    '/img/bars/vt/202-anora-cocktail-bar/anora-cocktail-bar-cocktail-bar-vung-tau-khong-gian-03-topchill.webp',
     '/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-07-topchill.webp',
     '/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-09-topchill.webp'],
   'diem-topchill/': [
     '/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-07-topchill.webp',
     '/img/bars/hn/370-two-schmucks/two-schmucks-hanoi-lounge-ha-noi-khong-gian-09-topchill.webp',
     '/img/bars/dl/315-monaco-bar-restaurant/monaco-bar-restaurant-club-da-lat-khong-gian-09-topchill.webp',
-    '/img/bars/sg/238-bam-bam/bam-bam-lounge-sai-gon-khong-gian-12-topchill.webp',
-    '/img/bars/dn/230-adm-club/adm-club-da-nang-club-da-nang-khong-gian-09-topchill.webp'],
+    '/img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-02-topchill.webp',
+    '/img/bars/dn/297-koto-club/koto-club-da-nang-club-da-nang-khong-gian-11-topchill.webp'],
 };
 const tienIchImages = pathRel => pageImages(pathRel, null, { gallery: true, chon: ANH_TIEN_ICH[pathRel] });
 /* og:image + primaryImageOfPage/image cho trang đó: thêm nút WebPage riêng, hoặc gộp vào nút trang đã có (into). Không có ảnh sạch: giữ ảnh cũ (fallback). */
