@@ -93,7 +93,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Nẵng](/bar-da-nang/), [bar H�
 
 [United Bar Danang](/bar/united-bar-danang/) ở 02 Nguyễn Chí Thanh, kiểu speakeasy ẩn sau mặt tiền nhỏ như một xe bánh mì. Bên trong tường gạch, gác gỗ, tông màu tối gợi nhớ quán speakeasy Mỹ thập niên 1920.
 
-- Giờ mở cửa: 18:00 – 01:00
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### Tê Cocktail Bar và Vấn Cocktail Bar

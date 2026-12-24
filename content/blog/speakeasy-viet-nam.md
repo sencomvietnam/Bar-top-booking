@@ -84,7 +84,7 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 
 [United Bar](/bar/united-bar-danang/) ở 02 Nguyễn Chí Thanh, Hải Châu, ẩn sau mặt tiền nhỏ như **một xe bánh mì**. Tường gạch, gác gỗ, tông tối gợi nhớ speakeasy Mỹ thập niên 1920.
 
-- Giờ mở cửa: 18:00 – 01:00
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### The Craftsman Cocktail Bar (Đà Nẵng)

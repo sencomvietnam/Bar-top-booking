@@ -20,7 +20,7 @@ Xem đủ danh sách tại [cocktail bar Đà Nẵng](/cocktail-bar-da-nang/), [
 [United Bar Danang](/bar/united-bar-danang/) ở 02 Nguyễn Chí Thanh, Hải Châu, **ẩn sau mặt tiền nhỏ như một xe bánh mì**. Bên trong nhỏ nhưng ấm cúng: tường gạch, gác gỗ, tông màu tối gợi nhớ quán speakeasy Mỹ thập niên 1920.
 
 - Hợp người thích khám phá quán ẩn mình
-- Giờ mở cửa: 18:00 – 01:00
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
 - Mức chi tham khảo: 300.000đ – 900.000đ/người
 
 Muốn đi thêm các quán kiểu này ở thành phố khác, xem [speakeasy Việt Nam](/blog/speakeasy-viet-nam/).
@@ -73,7 +73,7 @@ Quán đã chuyển khỏi địa chỉ cũ ở Hải Châu, nên xem lại vị
 
 | Quán | Địa chỉ | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
-| United Bar | 02 Nguyễn Chí Thanh | Speakeasy sau xe bánh mì | 18:00 – 01:00 | 300k–900k/người |
+| United Bar | 02 Nguyễn Chí Thanh | Speakeasy sau xe bánh mì | Gọi 0838 000 222 xác nhận giờ | 300k–900k/người |
 | Linger | 19 Phan Kế Bính | Hidden bar, đồ thoải mái | 19:00 – 01:00 | 300k–900k/người |
 | Tê | Tầng 3, 39–41 Nguyễn Thái Học | Cocktail và vang | 19:00 – 01:30 | 400k–800k/người |
 | Vấn | Khu Sơn Trà | Nguyên liệu vị Việt | 19:00 – 02:00 | 300k–900k/người |

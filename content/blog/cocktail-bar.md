@@ -86,7 +86,7 @@ Các quán ở Đà Nẵng tập trung quanh khu Hải Châu, thêm một quán 
 
 [United Bar Danang](/bar/united-bar-danang/) là speakeasy ẩn sau mặt tiền nhỏ như một xe bánh mì. Bên trong có tường gạch, gác gỗ và tông tối gợi các quán Mỹ thập niên 1920.
 
-- Giờ mở cửa: 18:00 – 01:00. Mức chi tham khảo: từ 300k/người
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ. Mức chi tham khảo: từ 300k/người
 
 ![Không gian United Bar Danang, cocktail bar speakeasy ở Hải Châu, Đà Nẵng](/img/bars/dn/68-united-bar-danang/united-bar-danang-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
 
