@@ -50,6 +50,8 @@ const LAND_AREAS = (() => { const p = path.join(ROOT, 'src/seo/landing-areas.jso
   return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(([k]) => !k.startsWith('_'))); })();
 /* Nội dung viết tay cho trang loại hình hoặc khu vực (src/seo/hub-seo.json, khoá = đường dẫn trang): title, desc, intro, faq và danh sách quán. */
 const HUB_SEO = (() => { const p = path.join(ROOT, 'src/seo/hub-seo.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; })();
+/* Khối trả lời nhanh (src/seo/tra-loi-nhanh.json, 24/12/2026): title, desc, dòng ✓ dưới H1, bảng chọn nhanh và FAQ riêng cho trang thành phố, loại hình, khu vực. */
+const NHANH = (() => { const p = path.join(ROOT, 'src/seo/tra-loi-nhanh.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; })();
 const hubBars = o => { const q = HUB_SEO[o.path]?.quan; return q ? q.map(s => BARS.find(b => b.path === `bar/${s}/`) || (() => { throw new Error(`hub-seo.json: không có quán ${s}`); })()) : o.bars; };
 const href = p => BASE + p.replace(/^\//, '');              // đường dẫn trong site
 const UNS = (id, w) => /^(https?:|\/)/.test(id) ? id : `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w || 800}&q=70`;
@@ -876,13 +878,58 @@ function barCardSmall(b) {
 }
 
 /* ---------- 6. Trang thành phố ---------- */
-function cityFaq(c, bars) {
+/* Quán chưa xác nhận còn mở: không nêu là quán mở muộn nhất. Xoá khỏi đây khi đã có xác nhận. */
+const CHUA_CHAC = new Set(['pavo-cuisine-va-mixology', 'habana-colorful-beach-bar',
+  // Google Maps ngày 24/12/2026 ghi đã đóng, tạm đóng, đổi chỗ hoặc không còn hồ sơ
+  'booze-cruise-sports-bar-va-grill', 'the-escape-bar-va-cafe', 'anchor-bar-thuy-van', 'tgt-disco-club', 'fleur-d-or-maison-bar', 'the-mine-bar', 'b21-bar', 'heyla-cocktail-bar', 'eywa-cocktail-va-eatery', 'legi-cocktails-va-dining', 'hiraeth-cocktail-bar-va-kitchen', 'royal-disco', 'cat-ba-sky-bar', 'barlab', 'teatro-club', 'sky21-bar-va-lounge', 'fom-club', 'van-cocktail-bar', 'xk-club', 'inu-beer-club-va-lounge']);
+/* Kèm ngày mở cửa nếu quán không mở cả tuần (vd Weeknd Hanoi: Thứ Năm – Chủ nhật). */
+const gioNgay = b => b.facts?.openDays ? `${b.hours} (${b.facts.openDays})` : b.hours;
+const gioDong = b => +b.hours.slice(8, 10) + (+b.hours.slice(8, 10) < 12 ? 24 : 0) + +b.hours.slice(11, 13) / 60;
+/* Quán đóng trước 0h thì không gọi là mở khuya nhất: thành phố đó còn quán khuya hơn nhưng chưa xác nhận giờ (vd Huế). */
+const moMuon = bars => bars.filter(b => hoursOk(b) && !CHUA_CHAC.has(b.slug) && gioDong(b) >= 24).sort((a, b) => gioDong(b) - gioDong(a))[0];
+/* Trả về phần dùng chung của một trang có trong NHANH: { title, desc, tick (ul dưới H1), chon (bảng chọn nhanh), faq }. Trang không có thì trả {}. */
+function nhanh(pathRel, bars, cho) {
+  const N = NHANH[pathRel];
+  if (!N) return {};
+  const bySlug = s => { const b = ALL_BARS.find(x => x.slug === s); if (!b) throw new Error(`tra-loi-nhanh.json (${pathRel}): không có quán ${s}`); return BARS.includes(b) && !b.status && !CHUA_CHAC.has(s) ? b : null; };
+  const thay = x => x.replaceAll('{n}', bars.length).replaceAll('{nam}', TODAY.slice(0, 4));
+  const dem = {}; for (const b of bars) dem[b.type] = (dem[b.type] || 0) + 1;
+  const loai = Object.entries(dem).sort((a, b) => b[1] - a[1]);
+  const priced = bars.filter(b => b.priceKnown !== false && b.price && b.price[1] > 0), late = moMuon(bars);
+  const dong = [
+    loai.length > 1 ? `${bars.length} quán: ${loai.slice(0, 3).map(([t, k]) => `${k} ${(TYPE[t] || {}).label || t.toLowerCase()}`).join(', ')}${loai.length > 3 ? ' và loại khác' : ''}` : `${bars.length} quán trong danh sách`,
+    priced.length > 2 ? `Mức chi tham khảo: ${fmt(Math.min(...priced.map(b => b.price[0])) * 1000)}đ–${fmt(Math.max(...priced.map(b => b.price[1])) * 1000)}đ mỗi người` : '',
+    late ? `Mở khuya nhất, đã xác nhận giờ: <a href="${href(late.path)}">${esc(late.name)}</a>, ${gioNgay(late)}` : '',
+    N.khu ? esc(N.khu) : '',
+  ].filter(Boolean);
+  const hang = (N.chon || []).map(r => ({ nhu: r.nhu, q: r.quan.map(bySlug).filter(Boolean), t: r.trang })).filter(r => r.q.length || r.t);
+  const link = r => [...r.q.map(b => `<a href="${href(b.path)}">${esc(b.name)}</a>`), ...(r.t ? [`<a href="${href(r.t[0])}">Xem tất cả: ${esc(r.t[1])}</a>`] : [])].join(', ');
+  const faq = (N.faq || []).map(f => {
+    let ok = (f.can || []).every(bySlug);
+    const a = f.a.replace(/\{gio:([^}]+)\}/g, (_, s) => { const b = bySlug(s); if (!b || !hoursOk(b)) { ok = false; return ''; } return gioNgay(b); });
+    if (!ok) console.log(`tra-loi-nhanh.json (${pathRel}): ẩn câu "${f.q}" vì có quán không còn đủ dữ liệu.`);
+    return ok ? { q: f.q, a } : null;
+  }).filter(Boolean);
+  return { title: N.title && thay(N.title), desc: N.desc && thay(N.desc), faq,
+    tick: `<ul class="nhanh">${dong.map(x => `<li>${x}</li>`).join('')}</ul>`,
+    chon: lead => hang.length ? `<section class="sec"><div class="wrap narrow">
+  <h2>Chọn nhanh ${esc(cho)} theo nhu cầu</h2>
+  <div class="prose chon"><div class="tbl"><table><thead><tr><th>Bạn muốn</th><th>Quán gợi ý</th></tr></thead><tbody>${hang.map(r => `<tr><td>${esc(r.nhu)}</td><td>${link(r)}</td></tr>`).join('')}</tbody></table></div>
+  <p>${lead}</p></div>
+</div></section>` : '' };
+}
+/* Bài chuẩn bị cho đêm 31/12 không gắn thành phố: link từ trang chủ và trang thành phố, tự ẩn từ 02/01/2027. */
+const DEM_3112 = [['di-bar-dem-31-12-het-bao-nhieu-tien', 'Đi bar đêm 31/12 hết bao nhiêu tiền'], ['countdown-khong-dat-ban-truoc', 'Chưa đặt bàn thì làm gì'], ['dat-ban-nhom-dong-dem-31-12', 'Đặt bàn cho nhóm đông'], ['dem-31-12-cho-cap-doi', 'Đêm 31/12 cho cặp đôi'], ['mac-gi-di-countdown-2027', 'Mặc gì đi countdown'], ['dem-31-12-ve-bang-gi', 'Về bằng gì sau nửa đêm'], ['tet-duong-lich-2027-di-choi-dem-o-dau', 'Tết Dương lịch đi chơi đêm ở đâu'], ['rooftop-xem-phao-hoa-sai-gon-2027', 'Rooftop xem pháo hoa Sài Gòn', 'sg']];
+const dem3112 = cid => COUNTDOWN_ON ? DEM_3112.filter(x => !x[2] || !cid || x[2] === cid).map(x => ({ p: postBySlug(x[0]), t: x[1] })).filter(x => postIndexed(x.p)) : [];
+const dem3112Html = (cid, cls) => dem3112(cid).map(x => `<a${cls ? ` class="${cls}"` : ''} href="${href(x.p.path)}">${esc(x.t)}</a>`).join('');
+
+function cityFaq(c, bars, coGio) {
   if (!bars.length) return [];
-  const priced = bars.filter(b => b.priceKnown !== false), timed = bars.filter(hoursOk), partners = bars.filter(P), golds = partners.filter(b => b.gpct);
-  const close = b => +b.hours.slice(8, 10) + (+b.hours.slice(8, 10) < 12 ? 24 : 0);
+  const priced = bars.filter(b => b.priceKnown !== false), partners = bars.filter(P), golds = partners.filter(b => b.gpct);
   const out = [];
   if (priced.length) out.push({ q: `Giá đi bar ở ${c.name} khoảng bao nhiêu?`, a: `Mức chi phổ biến tại các bar trong danh sách ở ${c.name} từ ${fmt(Math.min(...priced.map(b => b.price[0])) * 1000)}đ đến ${fmt(Math.max(...priced.map(b => b.price[1])) * 1000)}đ mỗi người. Bàn VIP thường có mức chi tối thiểu cao hơn.${partners.length ? ` Đặt qua TopChill tại bar đối tác được giảm thẳng vào bill.` : ''}` });
-  if (timed.length) { const late = timed.slice().sort((a, b) => close(b) - close(a))[0]; out.push({ q: `Bar ở ${c.name} mở cửa đến mấy giờ?`, a: `Phần lớn bar ở ${c.name} mở từ chiều tối đến khuya. ${late.name} mở muộn nhất trong danh sách, khung giờ ${late.hours}.` }); }
+  const late = moMuon(bars);
+  if (late && !coGio) out.push({ q: `Bar ở ${c.name} mở cửa đến mấy giờ?`, a: `Phần lớn bar ở ${c.name} mở từ chiều tối đến khuya. Trong các quán đã xác nhận giờ, ${late.name} mở muộn nhất, khung giờ ${gioNgay(late)}.` });
   out.push({ q: `Đặt bàn bar ${c.name} qua TopChill như thế nào?`, a: `Chọn bar, chọn ngày giờ và số khách rồi gửi yêu cầu. Tổng đài TopChill gọi lại xác nhận. Có thể gọi hoặc nhắn Zalo ${CFG.hotline} để đặt nhanh.` });
   if (golds.length) { const g = golds.slice().sort((a, b) => b.gpct - a.gpct)[0]; out.push({ q: `Giờ vàng ở bar ${c.name} là gì?`, a: `Giờ vàng là 2 giờ đầu sau khi bar đối tác mở cửa. Đến trong khung này được giảm thêm. Hiện ${g.name} giảm giờ vàng ${g.gpct}% từ ${g.gLabel}.` }); }
   return out;
@@ -890,7 +937,7 @@ function cityFaq(c, bars) {
 
 /* ---------- 7b. Trang loại hình × thành phố (pub-ha-noi, rooftop-bar-sai-gon...) ---------- */
 function landingPage(L) {
-  const c = cityOf(L.city), t = L.type, T = TYPE[t], bars = hubBars(L), n = bars.length, X = HUB_SEO[L.path] || {};
+  const c = cityOf(L.city), t = L.type, T = TYPE[t], bars = hubBars(L), n = bars.length, X = HUB_SEO[L.path] || {}, N = nhanh(L.path, bars, L.name);
   const seed = c.n + t.length + n;
   const label = typeName(t);
   const H = hubImages(L.path, bars);
@@ -900,8 +947,8 @@ function landingPage(L) {
   const areas = [...new Set(bars.map(b => b.area))];
   const names = bars.slice(0, 3).map(b => b.name);
   const areaTxt = LAND_AREAS[L.path];
-  const title = X.title || clip(`${L.name}: ${n} quán nổi bật, địa chỉ, giá tham khảo`, 65);
-  const desc = X.desc || clip(`${L.name}: ${n} quán ở ${areaTxt || areas.slice(0, 3).join(', ')}. Xem địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''} và đặt bàn không cần cọc qua TopChill.`, 158);
+  const title = N.title || X.title || clip(`${L.name}: ${n} quán nổi bật, địa chỉ, giá tham khảo`, 65);
+  const desc = N.desc || X.desc || clip(`${L.name}: ${n} quán ở ${areaTxt || areas.slice(0, 3).join(', ')}. Xem địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''} và đặt bàn không cần cọc qua TopChill.`, 158);
   const intro = X.intro || `${n} ${T.label} ở ${c.name} được TopChill tổng hợp, nằm ở ${areaTxt || areas.slice(0, 3).join(', ') + (areas.length > 3 ? ' và các khu khác' : '')}.${lo ? ` Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người.` : ''} Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn, không cần cọc.`;
   const coNhac = bars.some(b => b.music); // không quán nào có dữ liệu nhạc: thay cột trống bằng loại hình
   const rowTable = `<div class="tbl"><table><thead><tr><th>Quán</th><th>Khu vực</th><th>${coNhac ? 'Âm nhạc' : 'Loại hình'}</th><th>Mức chi tham khảo</th></tr></thead><tbody>${bars.map(b => `<tr><td><a href="${href(b.path)}">${esc(b.name)}</a></td><td>${esc(b.area)}</td><td>${esc(coNhac ? b.music || '–' : b.type)}</td><td>${b.priceKnown !== false && b.price[1] > 0 ? `${fmt(b.price[0] * 1000)}đ – ${fmt(b.price[1] * 1000)}đ` : 'Liên hệ'}</td></tr>`).join('')}</tbody></table></div>`;
@@ -909,23 +956,24 @@ function landingPage(L) {
   const others = Object.values(LAND).filter(x => x.city === L.city && x !== L);
   const sameType = Object.values(LAND).filter(x => x.type === t && x.city !== L.city);
   const tips = [...T.tips, COMMON_TIPS[seed % COMMON_TIPS.length], COMMON_TIPS[1], COMMON_TIPS[4]].filter((x, i, a) => a.indexOf(x) === i).slice(0, 5);
-  const faq = X.faq || [
+  const faq = [...(N.faq || []), ...X.faq || [
     { q: `${L.name} nào đáng đi?`, a: `${names.join(', ')} là những quán đang nằm đầu danh sách ${L.name} trên TopChill. Bạn chọn theo khu vực và mức chi, rồi gọi ${CFG.hotline} để tổng đài giữ bàn.` },
     ...(lo ? [{ q: `Đi ${T.label} ở ${c.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người cho 2–3 đồ uống. Đây là giá tham khảo, giá thực tế tuỳ đồ uống và ngày đi.` }] : []),
     { q: `Có cần đặt bàn trước khi đi ${T.label} ở ${c.name} không?`, a: `Nên đặt trước vào tối thứ 6, thứ 7 và dịp lễ. Đặt qua TopChill không cần cọc: bạn gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số, tổng đài gọi lại xác nhận.` },
     { q: `Nên đi ${T.label} ở ${c.name} vào lúc nào?`, a: `Thời điểm thường được chọn là ${T.best}.` },
-  ];
+  ]];
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
   <section class="phero">${heroImg(H, cityImgs(c), `${L.name} về đêm`)}
     <div class="phero-in">
       <span class="eyebrow">${n} quán · cập nhật ${fmtDate(TODAY)}</span>
       <h1>${esc(L.name)}</h1>
-      <p class="lead">${esc(intro)}</p>
+      ${N.tick || `<p class="lead">${esc(intro)}</p>`}
       <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></div>
     </div>
   </section>
 </div>
+${N.chon ? N.chon(esc(intro)) : ''}
 <section class="sec"><div class="wrap">
   <h2>${n} ${esc(T.label)} ${esc(c.name)} nổi bật</h2>
   <p class="lead-p" style="margin-bottom:18px">Thông tin tổng hợp từ nguồn công khai và có thể thay đổi. Gọi ${esc(CFG.hotline)} để xác nhận giờ mở cửa và giữ bàn.</p>
@@ -1079,14 +1127,14 @@ function areaRedirect(A) {
 `);
 }
 function areaPage(A) {
-  const c = cityOf(A.city), bars = hubBars(A), n = bars.length, X = HUB_SEO[A.path] || {};
+  const c = cityOf(A.city), bars = hubBars(A), n = bars.length, X = HUB_SEO[A.path] || {}, N = nhanh(A.path, bars, `bar ${A.name}`);
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path], [`Bar ${A.name}`, A.path]];
   const priced = bars.filter(b => b.priceKnown !== false && b.price && b.price[1] > 0);
   const lo = priced.length ? Math.min(...priced.map(b => b.price[0])) : 0, hi = priced.length ? Math.max(...priced.map(b => b.price[1])) : 0;
   const types = [...new Set(bars.map(b => b.type))];
   const cityTag = A.name.includes(c.name) ? '' : `, ${c.name}`;
-  const title = X.title || clip(`Bar ${A.name}${cityTag}: ${n} quán, địa chỉ, giá tham khảo`, 65);
-  const desc = X.desc || clip(`Bar ${A.name}${cityTag}: ${n} quán ${types.slice(0, 3).map(t => t.toLowerCase()).join(', ')}. Địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''}, đặt bàn không cần cọc qua TopChill.`, 158);
+  const title = N.title || X.title || clip(`Bar ${A.name}${cityTag}: ${n} quán, địa chỉ, giá tham khảo`, 65);
+  const desc = N.desc || X.desc || clip(`Bar ${A.name}${cityTag}: ${n} quán ${types.slice(0, 3).map(t => t.toLowerCase()).join(', ')}. Địa chỉ, ảnh, mức chi${lo ? ` ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ` : ''}, đặt bàn không cần cọc qua TopChill.`, 158);
   const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`bar ${A.name}, ${c.name}`);
   const early = bars.filter(b => /Rooftop|Cocktail bar|Lounge|Whisky bar|Jazz bar|Garden bar|Beach club/.test(b.type)).slice(0, 2);
   const late = bars.filter(b => /Club|Pub/.test(b.type)).slice(0, 2);
@@ -1098,22 +1146,24 @@ function areaPage(A) {
   const lands = Object.values(LAND).filter(x => x.city === A.city);
   const evs = EVENTS.filter(e => bars.includes(e.bar));
   const H = hubImages(A.path, bars);
-  const faq = X.faq || [
+  const faq = [...(N.faq || []), ...X.faq || [
     { q: `Bar ${A.name} nào đáng đi?`, a: `${bars.slice(0, 3).map(b => b.name).join(', ')} là những quán đang ở đầu danh sách bar ${A.name} trên TopChill. Gọi ${CFG.hotline} để tổng đài tư vấn và giữ bàn.` },
     ...(lo ? [{ q: `Đi bar ở ${A.name} hết bao nhiêu tiền?`, a: `Mức chi tham khảo khoảng ${fmt(lo * 1000)}đ đến ${fmt(hi * 1000)}đ mỗi người cho 2–3 đồ uống, tuỳ quán và đồ uống bạn chọn.` }] : []),
     { q: `Có cần đặt bàn trước khi đi bar ở ${A.name} không?`, a: `Nên đặt trước vào tối thứ 6, thứ 7 và dịp lễ. Đặt qua TopChill không cần cọc: gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số, tổng đài gọi lại xác nhận.` },
-  ];
+  ]];
+  const lead = `${esc((X.intro || A.intro))} TopChill tổng hợp ${n} quán ở đây${lo ? `, mức chi tham khảo ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ mỗi người` : ''}.`;
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
   <section class="phero">${heroImg(H, barImgs(bars[0]), `Bar ${A.name}, ${c.name} về đêm`)}
     <div class="phero-in">
       <span class="eyebrow">${n} quán · ${esc(c.name)} · cập nhật ${fmtDate(TODAY)}</span>
       <h1>Bar ${esc(A.name)}</h1>
-      <p class="lead">${esc((X.intro || A.intro))} TopChill tổng hợp ${n} quán ở đây${lo ? `, mức chi tham khảo ${fmt(lo * 1000)}đ–${fmt(hi * 1000)}đ mỗi người` : ''}.</p>
+      ${N.tick || `<p class="lead">${lead}</p>`}
       <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></div>
     </div>
   </section>
 </div>
+${N.chon ? N.chon(lead) : ''}
 <section class="sec"><div class="wrap">
   <h2>${n} bar ${esc(A.name)} nổi bật</h2>
   <p class="lead-p" style="margin-bottom:18px">Thông tin tổng hợp từ nguồn công khai và có thể thay đổi. <a href="${esc(mapUrl)}" target="_blank" rel="noopener">Xem khu vực trên Google Maps</a>.</p>
@@ -1525,11 +1575,12 @@ function flashBlock(c, bars) {
 }
 function cityPage(c) {
   const bars = ranked(BARS.filter(b => b.city === c.id));
-  const S = c.seo;
-  const title = bars.length ? clip(`Bar ${c.name}: ${bars.length} bar, lounge, club nổi bật, đặt bàn nhanh (${new Date().getFullYear()})`, 65) : `Bar ${c.name}: đặt bàn bar, lounge, club giảm giá`;
-  const desc = S.description || `Danh sách bar ${c.name} nổi bật: rooftop, lounge, club. Xem giá, giờ mở cửa, giá tham khảo và đặt bàn không cần cọc qua TopChill.`;
+  const S = c.seo, N = nhanh(c.path, bars, `bar ${c.name}`);
+  const title = N.title ? N.title : bars.length ? clip(`Bar ${c.name}: ${bars.length} bar, lounge, club nổi bật, đặt bàn nhanh (${new Date().getFullYear()})`, 65) : `Bar ${c.name}: đặt bàn bar, lounge, club giảm giá`;
+  const desc = N.desc || S.description || `Danh sách bar ${c.name} nổi bật: rooftop, lounge, club. Xem giá, giờ mở cửa, giá tham khảo và đặt bàn không cần cọc qua TopChill.`;
   const crumbs = [['Trang chủ', ''], [`Bar ${c.name}`, c.path]];
-  const faq = cityFaq(c, bars);
+  const faq = [...(N.faq || []), ...cityFaq(c, bars, (N.faq || []).some(f => /mở khuya|có mở khuya|sau nửa đêm|sau 23h|giờ sáng/.test(f.q)))]; // đã có câu giờ khuya viết tay thì bỏ câu tự sinh
+  const lead = esc(S.intro || `Tổng hợp bar, lounge, club ở ${c.name} được khách đặt nhiều nhất trên TopChill.`), dem = bars.length ? dem3112Html(c.id) : '';
   /* Cẩm nang đi bar: 6 bài đang index. Bài trụ cột (PILLAR) đứng đầu, rồi bài countdown-<thành phố> và club-<thành phố> nếu có, rồi bài cùng thành phố mới nhất trước.
      Chưa đủ 6 thì thêm bài chung (không gắn thành phố, không gắn tag thành phố khác), mới nhất trước. */
   const tagCity = (p, x) => p.tags.some(t => slugify(t) === slugify(x.name));
@@ -1546,12 +1597,13 @@ function cityPage(c) {
       <span class="eyebrow">${fmt(c.n)} bar · cập nhật ${fmtDate(TODAY)}</span>
       ${c.id === 'hn' && KTV.length ? `<div class="kv-switch"><a class="on bar" href="${href(c.path)}" aria-current="page">🍸 Đi Bar</a><a href="${href('karaoke-ha-noi/')}">🎤 Hát Karaoke</a></div>` : ''}
       <h1>Bar ${esc(c.name)}</h1>
-      <p class="lead">${esc(S.intro || `Tổng hợp bar, lounge, club ở ${c.name} được khách đặt nhiều nhất trên TopChill.`)}</p>
+      ${N.tick || `<p class="lead">${lead}</p>`}
       <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></div>
     </div>
   </section>
 </div>
 ${flashBlock(c, bars)}
+${N.chon ? N.chon(lead) : ''}
 <section class="sec"><div class="wrap">
   <h2>${bars.length || ''} bar ${esc(c.name)} nổi bật</h2>
   <p class="lead-p" style="margin-bottom:18px">Bar đối tác có ưu đãi khi đặt qua TopChill được xếp trước. Các bar còn lại đặt bàn qua tổng đài, thông tin tổng hợp từ nguồn công khai và có thể thay đổi.</p>
@@ -1568,6 +1620,7 @@ ${S.tips ? `<section class="sec"><div class="wrap narrow">
 ${bars.length ? hubGallery(H, `Ảnh không gian bar ${c.name}`) : ''}
 ${faq.length ? `<section class="sec"><div class="wrap narrow"><h2>Câu hỏi thường gặp về bar ${esc(c.name)}</h2>${faqHtml(faq)}</div></section>` : ''}
 ${related.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi bar</h2><div class="cards">${related.map(postCard).join('')}</div></div></section>` : ''}
+${dem ? `<section class="sec"><div class="wrap"><h2>Chuẩn bị cho đêm 31/12</h2><div class="citylinks">${dem}</div></div></section>` : ''}
 ${AREAS.filter(x => x.city === c.id).length ? `<section class="sec"><div class="wrap"><h2>Bar ${esc(c.name)} theo khu vực</h2><div class="citylinks">${AREAS.filter(x => x.city === c.id).map(x => `<a href="${href(x.path)}">Bar ${esc(x.name)} <small>${x.bars.length}</small></a>`).join('')}</div></div></section>` : ''}
 ${EVENTS.some(e => e.bar.city === c.id) ? `<section class="sec"><div class="wrap narrow"><h2>Sự kiện sắp tới ở ${esc(c.name)}</h2>${eventList(EVENTS.filter(e => e.bar.city === c.id).slice(0, 6))}<p><a href="${href('su-kien/')}">Xem tất cả sự kiện →</a></p></div></section>` : ''}
 ${NEEDS.some(x => x.city === c.id) ? `<section class="sec"><div class="wrap"><h2>Tìm bar ${esc(c.name)} theo nhu cầu</h2><div class="citylinks">${NEEDS.filter(x => x.city === c.id).map(x => `<a href="${href(x.path)}">${esc(x.name)}</a>`).join('')}</div></div></section>` : ''}
@@ -2011,7 +2064,8 @@ function homePage() {
     <div class="rail" style="flex-wrap:wrap">${pillarLinks.map(x => `<a class="chip" href="${href(x.p.path)}">Cẩm nang bar ${esc(x.c.name)}</a>`).join('')}</div>` : ''}${noelPost ? `
     <p style="margin:18px 0 0"><a class="lnk" href="${href(noelPost.path)}">Noel 24/12 đi bar ở đâu: giờ và giá đã công bố →</a></p>` : ''}${countdownLinks.length ? `
     <h3 style="margin:22px 0 10px;font-size:17px">Countdown 2027: đêm 31/12 đi đâu</h3>
-    <div class="cd-grid">${countdownLinks.map(cdFig).join('')}</div>` : ''}
+    <div class="cd-grid">${countdownLinks.map(cdFig).join('')}</div>
+    <div class="rail" style="flex-wrap:wrap;margin-top:14px">${dem3112Html('', 'chip')}</div>` : ''}
   </div></section>` : '') + `
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Đặt bàn bar toàn quốc</div><h2>Bar Hà Nội, Sài Gòn và 12 thành phố</h2></div></div>

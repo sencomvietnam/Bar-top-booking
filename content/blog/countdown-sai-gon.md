@@ -3,12 +3,12 @@ title: "Countdown 2027 Sài Gòn: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Sài Gòn: phố đi bộ Nguyễn Huệ, pháo hoa dự kiến, vé và giá bàn đã công bố tại Social Club Rooftop, quán theo nhu cầu và cách đặt chỗ đêm 31/12."
 keyword: "countdown 2027 sài gòn"
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Social Club Rooftop Bar, Sài Gòn"
 tags: [Countdown, Giao thừa, Sài Gòn]
 city: sg
-bars: [social-club-rooftop-bar, chill-skybar, saigon-saigon-rooftop-bar, the-view-rooftop-bar, eon-heli-bar, cine-saigon, canalis-club, d-rave-club-sgn]
+bars: [social-club-rooftop-bar, chill-skybar, saigon-saigon-rooftop-bar, the-view-rooftop-bar, cine-saigon, canalis-club, d-rave-club-sgn]
 author: "Ban biên tập TopChill"
 ---
 **Trả lời nhanh:** Countdown 2027 Sài Gòn diễn ra ở phố đi bộ Nguyễn Huệ từ 28 đến 31/12/2026; pháo hoa dự kiến bắn từ 0 giờ đến 0 giờ 15 ngày 01/01/2027, điểm tầm cao gần trung tâm nhất là đầu hầm sông Sài Gòn (phường An Khánh). Muốn ngồi quán, [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) (tầng 24, Hôtel des Arts Saigon) đã công bố Countdown Party từ 21:00, vé 3.500.000 đồng nett/người, gồm 2 đồ uống. Đặt bàn quán khác thì gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
@@ -48,12 +48,11 @@ Trước khi chốt bàn, bạn hãy hỏi bàn ngồi được mấy người, 
 
 Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mức chi và loại nhạc là của ngày thường. Chương trình, vé và giờ đêm 31/12 của từng quán chưa có, nên bạn hãy gọi tổng đài 0838 000 222 để hỏi trước khi chốt.
 
-### Rooftop, lounge ngồi chill
+### Rooftop ngồi chill
 
 - [Chill Skybar](/bar/chill-skybar/), Quận 1: có DJ, giờ mở cửa gọi tổng đài xác nhận, mức chi 350.000–1.250.000đ/người. Smart casual, không áo ba lỗ, không dép lê.
 - [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/), Quận 1: ban nhạc thường trú chơi nhạc sống. Giờ mở cửa gọi tổng đài xác nhận, mức chi 450.000–1.150.000đ/người.
 - [The View Rooftop Bar](/bar/the-view-rooftop-bar/), Quận 1: giờ mở cửa gọi tổng đài xác nhận, mức chi 500.000–900.000đ/người. Chưa có dữ liệu về loại nhạc.
-- [EON Heli Bar](/bar/eon-heli-bar/), Quận 1: ban nhạc sống và acoustic đầu tối, DJ về khuya. Giờ mở cửa gọi tổng đài xác nhận, mức chi 400.000–800.000đ/người.
 
 ![Không gian Saigon Saigon Rooftop Bar, rooftop bar ở Quận 1, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
 
@@ -65,13 +64,13 @@ Social Club Rooftop (ở trên) theo dữ liệu TopChill mở 15:00–00:00 và
 
 - [CINÉ Saigon](/bar/cine-saigon/), Quận 1: sức chứa 800 chỗ, nhạc EDM, House, Techno, Vinahouse. Mở 21:00–03:00, mức chi 500.000–1.200.000đ/người.
 - [Canalis Club](/bar/canalis-club/), Quận 3: nhạc Vinahouse, sân khấu trung tâm có DJ và vũ công, có dịch vụ chai. Mở 20:30–03:30, mức chi 500.000–1.200.000đ/người.
-- [D-Rave Club SGN](/bar/d-rave-club-sgn/), Quận 1: nhạc EDM, Techno, House, Trap, Hip-hop, Vinahouse; sức chứa khoảng 200 khách, vòng đèn 360° quanh sàn nhảy. Mở 22:00–03:00, mức chi 400.000–1.000.000đ/người.
+- [D-Rave Club SGN](/bar/d-rave-club-sgn/), Quận 1: nhạc EDM, Techno, House, Trap, Hip-hop, Vinahouse; sức chứa khoảng 200 khách, vòng đèn 360° quanh sàn nhảy. Mở 22:00–04:00, mức chi 400.000–1.000.000đ/người.
 
 ![Không gian D-Rave Club SGN, club ở Quận 1, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp)
 
 Danh sách đầy đủ ở [bar Sài Gòn](/bar-sai-gon/) và [club Sài Gòn](/club-sai-gon/).
 
-**Lưu ý giờ đóng cửa:** Social Club đóng lúc 00:00 vào ngày thường; 4 rooftop/lounge còn lại chưa xác nhận giờ cố định trên TopChill. Đêm 31/12 giờ đóng có thể thay đổi, bạn hãy hỏi quán có mở qua giờ chuyển năm và mở đến mấy giờ. Nhóm đông muốn đi tiếp từ rooftop sang club nên hỏi trước giờ vào cửa của club.
+**Lưu ý giờ đóng cửa:** Social Club đóng lúc 00:00 vào ngày thường; 3 rooftop còn lại chưa xác nhận giờ cố định trên TopChill. Đêm 31/12 giờ đóng có thể thay đổi, bạn hãy hỏi quán có mở qua giờ chuyển năm và mở đến mấy giờ. Nhóm đông muốn đi tiếp từ rooftop sang club nên hỏi trước giờ vào cửa của club.
 
 ## Đặt chỗ đêm 31/12 và về nhà
 
@@ -114,4 +113,4 @@ Mỗi quán có điều kiện giữ bàn đêm lễ khác nhau, nên bạn hãy
 
 ### Muốn nhảy qua nửa đêm ở Sài Gòn thì chọn quán nào?
 
-Theo dữ liệu TopChill, CINÉ Saigon, Canalis Club và D-Rave Club SGN mở từ 20:30–22:00 và đóng 03:00–03:30 vào ngày thường. Chương trình đêm 31/12 của các quán này chưa có, nên hãy gọi 0838 000 222 để hỏi.
+Theo dữ liệu TopChill, CINÉ Saigon, Canalis Club và D-Rave Club SGN mở từ 20:30–22:00 và đóng 03:00–04:00 vào ngày thường. Chương trình đêm 31/12 của các quán này chưa có, nên hãy gọi 0838 000 222 để hỏi.
