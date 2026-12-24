@@ -124,7 +124,6 @@
     "chon": [
       { "nhu": "Cocktail bar nhỏ, kín đáo", "quan": ["fox-s-den", "on-the-rocks-cocktail-bar", "the-balcony-speakeasy-bar"], "trang": ["cocktail-bar-da-lat/", "Cocktail bar Đà Lạt"] },
       { "nhu": "Nghe acoustic, jazz", "quan": ["woody-classic-bar"] },
-      { "nhu": "Pub, nhạc sống", "quan": [], "trang": ["pub-da-lat/", "Pub Đà Lạt"] },
       { "nhu": "Nhảy đến khuya", "quan": ["rain-night-club"], "trang": ["club-da-lat/", "Club Đà Lạt"] }
     ],
     "faq": [
