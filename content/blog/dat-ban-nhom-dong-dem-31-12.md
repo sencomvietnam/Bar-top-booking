@@ -39,7 +39,7 @@ Chỉ một vài quán đã công bố giá cho đêm 31/12, và đơn vị tín
 
 Nguồn (xem ngày 09/12/2026, mở lại 23/12/2026): [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/). Giá của Horizon (xem ngày 23/12/2026) lấy từ [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027), trang du lịch dẫn lại khách sạn.
 
-Các quán còn lại trong bài chưa công bố giá hay chương trình riêng cho đêm 31/12 mà chúng tôi tìm thấy đến 23/12/2026. Bạn gọi hỏi, và đừng lấy mức chi ngày thường làm giá đêm lễ.
+Các quán còn lại trong bài chưa thấy công bố giá cho đêm 31/12, tính đến ngày 24/12/2026 (Sailing Club Nha Trang đã đăng lịch tiệc DJ và đếm ngược nhưng chưa đăng giá). Bạn gọi hỏi, và đừng lấy mức chi ngày thường làm giá đêm lễ.
 
 ## Sáu câu nên hỏi quán trước khi chốt
 

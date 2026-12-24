@@ -48,7 +48,7 @@ Trước khi chốt bàn, bạn hãy hỏi bàn ngồi được mấy người, 
 
 Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mức chi và loại nhạc là của ngày thường. Chương trình, vé và giờ đêm 31/12 của từng quán chưa có, nên bạn hãy gọi tổng đài 0838 000 222 để hỏi trước khi chốt.
 
-### Rooftop, lounge ngồi chill
+### Rooftop ngồi chill
 
 - [Chill Skybar](/bar/chill-skybar/), Quận 1: có DJ, giờ mở cửa gọi tổng đài xác nhận, mức chi 350.000–1.250.000đ/người. Smart casual, không áo ba lỗ, không dép lê.
 - [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/), Quận 1: ban nhạc thường trú chơi nhạc sống. Giờ mở cửa gọi tổng đài xác nhận, mức chi 450.000–1.150.000đ/người.
@@ -70,7 +70,7 @@ Social Club Rooftop (ở trên) theo dữ liệu TopChill mở 15:00–00:00 và
 
 Danh sách đầy đủ ở [bar Sài Gòn](/bar-sai-gon/) và [club Sài Gòn](/club-sai-gon/).
 
-**Lưu ý giờ đóng cửa:** Social Club đóng lúc 00:00 vào ngày thường; 4 rooftop/lounge còn lại chưa xác nhận giờ cố định trên TopChill. Đêm 31/12 giờ đóng có thể thay đổi, bạn hãy hỏi quán có mở qua giờ chuyển năm và mở đến mấy giờ. Nhóm đông muốn đi tiếp từ rooftop sang club nên hỏi trước giờ vào cửa của club.
+**Lưu ý giờ đóng cửa:** Social Club đóng lúc 00:00 vào ngày thường; 3 rooftop còn lại chưa xác nhận giờ cố định trên TopChill. Đêm 31/12 giờ đóng có thể thay đổi, bạn hãy hỏi quán có mở qua giờ chuyển năm và mở đến mấy giờ. Nhóm đông muốn đi tiếp từ rooftop sang club nên hỏi trước giờ vào cửa của club.
 
 ## Đặt chỗ đêm 31/12 và về nhà
 

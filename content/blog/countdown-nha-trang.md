@@ -11,7 +11,7 @@ city: nt
 bars: [skylight-nha-trang, altitude-rooftop-bar, paradise-club, hk-club-nha-trang, dom, cartier-lounge, wolpertinger-cocktail-vault, sailing-club-nha-trang, z-beach, louisiane-brewhouse]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Nha Trang diễn ra ở Quảng trường 2 Tháng 4 (phường Nha Trang), pháo hoa bắn từ 23:59 ngày 31/12/2026, kéo dài 12 đến 15 phút. Muốn đếm ngược trên cao, [Skylight Nha Trang](/bar/skylight-nha-trang/) ở tầng 43 đã công bố tiệc từ 17:00 đến 01:00; giá vé chưa thấy công bố tính đến ngày 23/12/2026. Giữ bàn đêm này, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+**Trả lời nhanh:** Countdown 2027 Nha Trang diễn ra ở Quảng trường 2 Tháng 4 (phường Nha Trang), pháo hoa bắn từ 23:59 ngày 31/12/2026, kéo dài 12 đến 15 phút. Muốn đếm ngược trên cao, [Skylight Nha Trang](/bar/skylight-nha-trang/) ở tầng 43 đã công bố tiệc từ 17:00 đến 01:00; giá vé chưa thấy công bố tính đến ngày 23/12/2026. Sailing Club Nha Trang cũng đăng tiệc đếm ngược bên biển. Giữ bàn đêm này, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Ngoài Skylight, bạn có thể chọn rooftop, club, beach club hay cocktail bar ở dưới. Giờ mở cửa và mức chi là của ngày thường, lấy từ trang quán trên TopChill; lịch đêm 31/12 bạn cần gọi hỏi. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -47,7 +47,7 @@ Danh sách đầy đủ ở [rooftop bar Nha Trang](/rooftop-bar-nha-trang/). Al
 
 ### Club quẩy
 
-- [Paradise Club](/bar/paradise-club/): club ven biển trong khu Công viên Bốn Mùa, nhạc EDM và các đêm hip-hop. Mở 20:00 đến 03:00, mức chi 500.000đ đến 900.000đ mỗi người.
+- [Paradise Club](/bar/paradise-club/): club ven biển trong khu Công viên Bốn Mùa, nhạc EDM và các đêm hip-hop. Mở đến 03:00 (theo Google Maps), mức chi 500.000đ đến 900.000đ mỗi người.
 - [HK Club Nha Trang](/bar/hk-club-nha-trang/): trước đây là Havana Club, nằm tầng hầm kết nối khách sạn Havana. Mở 20:00 đến 02:00, mức chi 450.000đ đến 850.000đ mỗi người.
 - [DOM](/bar/dom/): mở 20:30 đến 04:00, mức chi 450.000đ đến 900.000đ mỗi người. Trang quán chưa có lịch nhạc, bạn gọi tổng đài để hỏi.
 
@@ -105,7 +105,7 @@ Có. Theo UBND tỉnh Khánh Hòa ngày 17/12/2026, pháo hoa bắn từ 23:59 t
 
 ### Quán nào ở Nha Trang mở qua nửa đêm?
 
-Theo trang quán, ngày thường DOM mở đến 04:00, Paradise Club đến 03:00, HK Club và Sailing Club đến 02:00, còn Rooftop Beach Club của Skylight mở đến 00:45. Đêm 31/12, Skylight công bố mở 17:00 đến 01:00; các quán khác bạn hãy gọi hỏi.
+Theo Google Maps và trang quán, ngày thường DOM mở đến 04:00, Paradise Club đến 03:00, HK Club và Sailing Club đến 02:00, còn Rooftop Beach Club của Skylight mở đến 00:45. Đêm 31/12, Skylight công bố mở 17:00 đến 01:00; các quán khác bạn hãy gọi hỏi.
 
 ### Skylight Nha Trang có nhận khách dưới 18 tuổi không?
 

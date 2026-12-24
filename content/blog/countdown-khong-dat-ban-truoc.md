@@ -10,7 +10,7 @@ tags: [Countdown, Đặt bàn, Đêm 31/12]
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, social-club-rooftop-bar, horizon-bar, skylight-nha-trang, on-the-rocks]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Chưa đặt bàn vẫn có thể còn chỗ đêm 31/12, nhưng không chắc, và mỗi quán một kiểu. Có quán bắt buộc đặt trước (Angelina, Sofitel), có quán bán vé đứng số lượng giới hạn (Cloud Sky Bar tối đa 30 vé, 825.000 đồng chưa thuế phí; BlackOut Đà Nẵng từ 499.000 đồng; On The Rocks Hạ Long 250.000 đồng). Cách nhanh nhất là gọi 0838 000 222 để hỏi quán nào còn chỗ cho đúng số người và khu vực của bạn. Đặt qua TopChill không cần cọc.
+> **Trả lời nhanh:** Chưa đặt bàn vẫn có thể còn chỗ đêm 31/12, nhưng không chắc, và mỗi quán một kiểu. Có quán bắt buộc đặt trước (Angelina, Sofitel), có quán bán vé đứng (Cloud Sky Bar tối đa 30 vé, 825.000 đồng chưa thuế phí; BlackOut Đà Nẵng từ 499.000 đồng) hoặc vé vào tiệc theo người (On The Rocks Hạ Long 250.000 đồng). Cách nhanh nhất là gọi 0838 000 222 để hỏi quán nào còn chỗ cho đúng số người và khu vực của bạn. Đặt qua TopChill không cần cọc.
 
 Bài này dành cho người **đi countdown không đặt bàn trước** và đang tìm chỗ sát ngày. Số bàn trống thay đổi từng giờ nên bài không hứa quán nào còn chỗ. Bài cho bạn biết quán nào phải đặt trước, quán nào bán vé đứng, cần hỏi câu gì và nếu hết chỗ thì đi đâu. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -18,7 +18,7 @@ Nếu bạn còn đủ thời gian và muốn đặt bàn đàng hoàng, đọc 
 
 ## Quán nào bắt buộc đặt trước, quán nào có vé đứng
 
-Thông tin xem ngày 23/12/2026: Angelina, Cloud Sky Bar, Social Club và Skylight lấy từ trang của quán hoặc khách sạn; BlackOut và Horizon lấy từ trang du lịch dẫn lại. Giá có thể đổi, bạn hỏi lại khi gọi.
+Thông tin xem ngày 23/12/2026: Angelina, Cloud Sky Bar, Social Club và Skylight lấy từ trang của quán hoặc khách sạn; BlackOut và Horizon lấy từ trang du lịch dẫn lại. On The Rocks, Sky Bar La Vela và The IMPERIAL xem ngày 24/12/2026 trên trang của quán hoặc khách sạn. Giá có thể đổi, bạn hỏi lại khi gọi.
 
 - **[Angelina](/bar/angelina-sofitel-legend-metropole/), Sofitel Legend Metropole (Hà Nội):** countdown từ 22:30, bắt buộc đặt bàn, 6.600.000 đồng/gói bàn, chưa gồm 5% phí phục vụ và thuế. Trang không nói một gói ngồi mấy người. Khách sạn yêu cầu đặt trước và thanh toán trước cho các chương trình đêm 31/12. Nguồn: [trang chương trình lễ hội của Sofitel](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/).
 - **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** có vé đứng 825.000 đồng, kèm 1 bia, tối đa 30 vé. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5%. Vì số vé có giới hạn, bạn nên hỏi còn vé hay không trước khi lên kế hoạch. Nguồn: [trang sự kiện Cloud Sky Bar](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html).
