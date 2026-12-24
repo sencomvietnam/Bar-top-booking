@@ -2300,10 +2300,12 @@
         "/img/bars/ct/33-mode-dj-lounge/mode-dj-lounge-lounge-can-tho-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://www.foody.vn/can-tho/bar-pub-tai-quan-ninh-kieu",
-        "https://www.foody.vn/can-tho/bar-pub-phuc-vu-vao-buoi-toi"
+        "https://www.foody.vn/can-tho/bar-pub-phuc-vu-vao-buoi-toi",
+        "https://www.google.com/maps/search/Mode+Coffee+Dj+Lounge+Can+Tho"
       ],
       "priceEst": true,
       "photoSources": [
@@ -3659,10 +3661,12 @@
         "/img/bars/dl/50-leon-bar/leon-bar-cocktail-bar-da-lat-khong-gian-04-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://znews.vn/4-khong-gian-chill-ve-dem-thu-hut-gioi-tre-o-da-lat-post1044648.html",
-        "https://www.foody.vn/lam-dong/bar-pub-phuc-vu-cocktail"
+        "https://www.foody.vn/lam-dong/bar-pub-phuc-vu-cocktail",
+        "https://www.google.com/maps/search/Leon+Bar+278+Hai+Ba+Trung+Da+Lat"
       ],
       "priceEst": true,
       "photoSources": [
@@ -3829,10 +3833,12 @@
         "/img/bars/dl/52-envy-lounge-bar/envy-lounge-bar-lounge-da-lat-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://www.foody.vn/lam-dong/bar-pub-phu-hop-hen-ho",
-        "https://www.foody.vn/lam-dong/bar-pub-phuc-vu-cocktail?vt=row"
+        "https://www.foody.vn/lam-dong/bar-pub-phuc-vu-cocktail?vt=row",
+        "https://www.google.com/maps/search/Envy+Lounge+Bar+1+Le+Dai+Hanh+Da+Lat"
       ],
       "priceEst": true,
       "photoSources": [
@@ -6408,10 +6414,12 @@
         "/img/bars/hn/83-the-black-sheep/the-black-sheep-cocktail-bar-ha-noi-khong-gian-04-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://vinwonders.com/en/wonderpedia/news/cocktail-bars-in-hanoi/",
-        "https://vinpearl.com/en/cocktail-bars-in-hanoi"
+        "https://vinpearl.com/en/cocktail-bars-in-hanoi",
+        "https://www.google.com/maps/search/The+Black+Sheep+Cocktail+Theatre+28+Tong+Duy+Tan+Ha+Noi"
       ],
       "priceEst": true,
       "photoSources": [
@@ -8517,10 +8525,12 @@
         "/img/bars/hp/108-chill-pub/chill-pub-pub-hai-phong-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://www.foody.vn/hai-phong/bar-pub",
-        "https://itt.edu.vn/anh-chill-ngang-a10625.html"
+        "https://itt.edu.vn/anh-chill-ngang-a10625.html",
+        "https://www.google.com/maps/search/Chill+Pub+22C+Minh+Khai+Hai+Phong"
       ],
       "priceEst": true,
       "photoSources": [
@@ -10445,7 +10455,7 @@
       "area": "Phường Nha Trang (Lộc Thọ cũ)",
       "addr": "Công viên Bốn Mùa, 38 Trần Phú",
       "type": "Club",
-      "hours": "20:00 – 03:00",
+      "hours": "15:00 – 03:00",
       "price": [
         500,
         900
@@ -10583,8 +10593,7 @@
           "Diện tích hơn 1.000 m²",
           "Loa McCauley, laser, khói CO2",
           "Màn LED 3D lớn trên sân khấu"
-        ],
-        "hoursNote": "mở từ 15:00"
+        ]
       },
       "hoursKnown": true
     },
@@ -11043,9 +11052,11 @@
         "/img/bars/nt/137-oasis-bar-restaurant/oasis-bar-restaurant-pub-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
-        "https://www.foody.vn/khanh-hoa/bar-pub-phuc-vu-thit-bo?vt=row"
+        "https://www.foody.vn/khanh-hoa/bar-pub-phuc-vu-thit-bo?vt=row",
+        "https://www.google.com/maps/search/Oasis+bar+03+Tran+Quang+Khai+Nha+Trang"
       ],
       "priceEst": true,
       "photoSources": [
@@ -11175,9 +11186,11 @@
         "/img/bars/nt/139-the-s-hookah/the-s-hookah-lounge-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
-        "https://vinpearl.com/en/nha-trang-vietnam-nightlife-the-best-after-dark-experiences"
+        "https://vinpearl.com/en/nha-trang-vietnam-nightlife-the-best-after-dark-experiences",
+        "https://www.google.com/maps/search/S+Hookah+Lounge+Night+Wonder+Vinpearl+Nha+Trang"
       ],
       "priceEst": true,
       "stockImage": {
@@ -13600,9 +13613,11 @@
         "/img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
-        "https://www.foody.vn/quang-ninh/bar-pub-tai-tp-ha-long"
+        "https://www.foody.vn/quang-ninh/bar-pub-tai-tp-ha-long",
+        "https://www.google.com/maps/search/Brothers+pub+A116+Sun+World+Ha+Long"
       ],
       "priceEst": true,
       "photoSources": [
@@ -13658,9 +13673,11 @@
         "/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-va-lounge-pub-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
-        "https://www.foody.vn/quang-ninh/bar-pub-tai-tp-ha-long"
+        "https://www.foody.vn/quang-ninh/bar-pub-tai-tp-ha-long",
+        "https://www.google.com/maps/search/Hot+Pub+Coffee+%26+Lounge+Bai+Chay+Ha+Long"
       ],
       "priceEst": true,
       "photoSources": [
@@ -13724,9 +13741,11 @@
         "/img/bars/ql/168-funky-bar-halong/funky-bar-halong-pub-ha-long-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
-        "https://www.foody.vn/quang-ninh/bar-pub"
+        "https://www.foody.vn/quang-ninh/bar-pub",
+        "https://www.google.com/maps/search/Funky+Bar+80+Ha+Long+Bai+Chay"
       ],
       "priceEst": true,
       "photoSources": [
@@ -17339,9 +17358,11 @@
         "/img/bars/vt/210-pineapple-beach-bar/pineapple-beach-bar-cocktail-bar-vung-tau-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
-        "https://www.foody.vn/vung-tau/bar-pub"
+        "https://www.foody.vn/vung-tau/bar-pub",
+        "https://www.google.com/maps/search/Pineapple+Beach+Bar+24+Ha+Long+Vung+Tau"
       ],
       "priceEst": true,
       "photoSources": [
@@ -25487,9 +25508,12 @@
         "/img/bars/sg/286-hop-sky-bar/hop-sky-bar-rooftop-sai-gon-khong-gian-08-topchill.webp"
       ],
       "hidden": false,
+      "status": "renamed",
       "partner": true,
       "sources": [
-        "https://www.9life.com.vn/products/hop-sky-bar-72-74-nguyen-thi-minh-khai"
+        "https://www.9life.com.vn/products/hop-sky-bar-72-74-nguyen-thi-minh-khai",
+        "https://www.google.com/maps/search/HALO+Saigon+Skybar+72+Nguyen+Thi+Minh+Khai",
+        "https://pinguide.city/district-3/places/halo-saigon-skybar/"
       ],
       "photoSources": [
         "https://cdn.hstatic.net/products/1000268128/hop_1_214ebf9061d64a68b5e9eab98afedd7e.jpg"
@@ -28902,9 +28926,11 @@
         "/img/bars/dn/319-nep-bar/nep-bar-lounge-da-nang-khong-gian-06-topchill.webp"
       ],
       "hidden": false,
+      "status": "paused",
       "partner": true,
       "sources": [
-        "https://www.9life.com.vn/products/nep-bar-143-ho-nghinh"
+        "https://www.9life.com.vn/products/nep-bar-143-ho-nghinh",
+        "https://www.google.com/maps/search/Nep+Bar+143+Ho+Nghinh+Da+Nang"
       ],
       "photoSources": [
         "https://cdn.hstatic.net/products/1000268128/2025-07-02_c942b128b3b94c369ff50dafe49f666a_large_77d0bbeccfe14985a2a6411028168532.webp"
@@ -31169,9 +31195,11 @@
         "/img/bars/dn/340-rumor-lounge/rumor-lounge-lounge-da-nang-khong-gian-08-topchill.webp"
       ],
       "hidden": false,
+      "status": "paused",
       "partner": true,
       "sources": [
-        "https://www.9life.com.vn/products/rumor-lounge-53-ngo-thi-si"
+        "https://www.9life.com.vn/products/rumor-lounge-53-ngo-thi-si",
+        "https://www.google.com/maps/search/Rumor+Lounge+53+Ngo+Thi+Si+Da+Nang"
       ],
       "photoSources": [
         "https://cdn.hstatic.net/products/1000268128/2024-12-30_8ba0db2efb4b45749eceb91e19f0b002.jpg"

@@ -57,13 +57,12 @@
     ]
   },
   "lounge-ha-long/": {
-    "title": "Lounge Hạ Long: 3 quán ở Hồng Gai, Hồng Hà, Bãi Cháy",
-    "desc": "Lounge Hạ Long: DG Lounge, Circle Social Club và Hot Pub - Cafe & Lounge, chọn theo khu vực. Đặt bàn không cần cọc qua TopChill.",
-    "intro": "Lounge thường có chỗ ngồi để trò chuyện; âm nhạc và không khí thay đổi theo quán và từng đêm. Ở Hạ Long, mỗi quán đi theo một hướng khác nhau. DG Lounge ở phường Hồng Hà có màn LED lớn sau sân khấu DJ, nghiêng về tiếp khách và sinh nhật. Circle Social Club ở phường Hồng Gai giống một social club kiêm lounge, không gian dựng theo ý tưởng hang đá dưới đáy biển, có khu riêng cho nhóm đông. Hot Pub - Cafe & Lounge nằm trong khu phố cổ Sun World Halong Park, Bãi Cháy. Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cần cọc.",
+    "title": "Lounge Hạ Long: 2 quán ở Hồng Gai và Hồng Hà",
+    "desc": "Lounge Hạ Long: DG Lounge và Circle Social Club, chọn theo khu vực. Đặt bàn không cần cọc qua TopChill.",
+    "intro": "Lounge thường có chỗ ngồi để trò chuyện; âm nhạc và không khí thay đổi theo quán và từng đêm. Ở Hạ Long, mỗi quán đi theo một hướng khác nhau. DG Lounge ở phường Hồng Hà có màn LED lớn sau sân khấu DJ, nghiêng về tiếp khách và sinh nhật. Circle Social Club ở phường Hồng Gai giống một social club kiêm lounge, không gian dựng theo ý tưởng hang đá dưới đáy biển, có khu riêng cho nhóm đông. Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cần cọc.",
     "quan": [
       "dg-lounge",
-      "circle-social-club",
-      "hot-pub-cafe-va-lounge"
+      "circle-social-club"
     ],
     "faq": [
       {
@@ -72,7 +71,7 @@
       },
       {
         "q": "Lounge Hạ Long tập trung ở khu nào?",
-        "a": "Ở Hồng Gai (Circle Social Club), phường Hồng Hà (DG Lounge) và Bãi Cháy (Hot Pub - Cafe & Lounge)."
+        "a": "Ở Hồng Gai (Circle Social Club) và phường Hồng Hà (DG Lounge)."
       },
       {
         "q": "Đặt bàn lounge ở Hạ Long có cần đặt cọc không?",

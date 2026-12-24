@@ -60,7 +60,7 @@
       { "nhu": "Ngắm vịnh từ trên cao", "quan": ["skylight-nha-trang", "altitude-rooftop-bar"], "trang": ["rooftop-bar-nha-trang/", "Rooftop bar Nha Trang"] },
       { "nhu": "Ngồi trên bãi biển", "quan": ["sailing-club-nha-trang", "louisiane-brewhouse"] },
       { "nhu": "Nhảy, nghe DJ", "quan": ["hk-club-nha-trang", "paradise-club"], "trang": ["club-nha-trang/", "Club Nha Trang"] },
-      { "nhu": "Pub, uống bia", "quan": [], "trang": ["pub-nha-trang/", "Pub Nha Trang"] }
+      { "nhu": "Pub, uống bia", "quan": ["louisiane-brewhouse"] }
     ],
     "faq": [
       { "q": "Bar nào ở Nha Trang mở khuya nhất?", "a": "Trong các quán đã xác nhận giờ, Sailing Club mở {gio:sailing-club-nha-trang}. Ban ngày đây là chỗ ăn uống trên bãi biển, buổi tối chuyển sang nhạc DJ." },
