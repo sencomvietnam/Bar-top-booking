@@ -2579,10 +2579,12 @@
         "/img/bars/ct/37-hiraeth-cocktail-bar-kitchen/hiraeth-cocktail-bar-kitchen-cocktail-bar-can-tho-khong-gian-01-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://impresstravel.com/?p=54991",
-        "https://wanderlog.com/place/details/9260001"
+        "https://wanderlog.com/place/details/9260001",
+        "https://www.google.com/maps/search/Hiraeth+Cocktail+Bar+Can+Tho"
       ],
       "priceEst": true,
       "photoSources": [
@@ -2893,10 +2895,12 @@
         "/img/bars/dl/42-the-fog-bar/the-fog-bar-cocktail-bar-da-lat-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://mytour.vn/vi/blog/bai-viet/top-6-quan-bar-o-da-lat-voi-gia-cuc-ky-hap-dan-tu-50000-vnd.html",
-        "https://mytour.vn/en/blog/am-thuc/top-6-best-cocktail-bars-in-da-lat-mytour.html"
+        "https://mytour.vn/en/blog/am-thuc/top-6-best-cocktail-bars-in-da-lat-mytour.html",
+        "https://www.google.com/maps/search/The+Fog+On+Site+76+Truong+Cong+Dinh+Da+Lat"
       ],
       "priceEst": true,
       "photoSources": [
@@ -3729,10 +3733,12 @@
         "/img/bars/dl/51-heyla-cocktail-bar/heyla-cocktail-bar-cocktail-bar-da-lat-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://www.foody.vn/lam-dong/bar-pub-phuc-vu-cocktail?vt=row",
-        "https://mia.vn/cam-nang-du-lich/top-6-quan-bar-da-lat-gia-sieu-uu-dai-chi-tu-50-000-vnd-1571"
+        "https://mia.vn/cam-nang-du-lich/top-6-quan-bar-da-lat-gia-sieu-uu-dai-chi-tu-50-000-vnd-1571",
+        "https://www.google.com/maps/search/Heyla+cocktails+%26+Acoustic+10+Tan+Da+Da+Lat"
       ],
       "priceEst": true,
       "photoSources": [
@@ -3773,7 +3779,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "Wanderlog ghi quán đã đóng cửa, TopChill chưa xác nhận được; hãy gọi hỏi trước khi đi",
         "notes": [
           "Wanderlog đang ghi Heyla ngừng hoạt động và TopChill chưa có nguồn mới nào cho thấy quán còn mở. Bạn gọi tổng đài trước, nếu quán đã nghỉ sẽ được gợi ý chỗ khác ở Đà Lạt.",
           "Các bài cũ mô tả đây là quán nhỏ có ban nhạc acoustic, bàn bi-a và board game."
@@ -5178,10 +5183,10 @@
       "id": 69,
       "name": "Vấn Cocktail Bar",
       "city": "dn",
-      "area": "Hải Châu",
-      "addr": "180–182 Nguyễn Chí Thanh",
+      "area": "Sơn Trà",
+      "addr": "17 Trần Bạch Đằng, An Hải",
       "type": "Cocktail bar",
-      "hours": "18:00 – 02:00",
+      "hours": "19:00 – 02:00",
       "hoursKnown": true,
       "price": [
         300,
@@ -5190,7 +5195,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Vấn Cocktail Bar là quán cocktail nằm trên tầng 3 số 180–182 Nguyễn Chí Thanh, Hải Châu, với không gian ấm cúng và thanh lịch. Thực đơn pha chế dựa trên tequila, whisky, rum và vodka, sử dụng nguyên liệu tự nhiên mang hương vị Việt. Phù hợp cho những ai muốn thử cocktail sáng tạo trong một buổi tối thư giãn cùng bạn bè.",
+      "desc": "Vấn Cocktail Bar là quán cocktail ở số 17 Trần Bạch Đằng, Sơn Trà, với không gian ấm cúng và thanh lịch. Thực đơn pha chế dựa trên tequila, whisky, rum và vodka, sử dụng nguyên liệu tự nhiên mang hương vị Việt. Phù hợp cho những ai muốn thử cocktail sáng tạo trong một buổi tối thư giãn cùng bạn bè.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -5210,7 +5215,9 @@
       "partner": false,
       "sources": [
         "https://mytour.vn/vi/blog/bai-viet/top-5-quan-cocktail-bar-dang-cap-nhat-tai-da-nang.html",
-        "https://www.foody.vn/da-nang/dia-diem-phuc-vu-cocktail"
+        "https://www.foody.vn/da-nang/dia-diem-phuc-vu-cocktail",
+        "https://www.google.com/maps/search/Van+Cocktail+Bar+17+Tran+Bach+Dang+Da+Nang",
+        "https://wanderlog.com/place/details/8408831"
       ],
       "priceEst": true,
       "photoSources": [
@@ -5220,21 +5227,21 @@
       "imageSeo": [
         {
           "src": "/img/bars/dn/69-van-cocktail-bar/van-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp",
-          "alt": "Vấn Cocktail Bar – Cocktail bar Hải Châu, Đà Nẵng: không gian ảnh 1/3",
+          "alt": "Vấn Cocktail Bar – Cocktail bar Đà Nẵng: không gian ảnh 1/3",
           "title": "Vấn Cocktail Bar – Cocktail bar Đà Nẵng – ảnh 1/3 | TopChill",
-          "caption": "Không gian Vấn Cocktail Bar, cocktail bar ở Hải Châu, Đà Nẵng – ảnh 1/3"
+          "caption": "Không gian Vấn Cocktail Bar, cocktail bar ở Đà Nẵng – ảnh 1/3"
         },
         {
           "src": "/img/bars/dn/69-van-cocktail-bar/van-cocktail-bar-cocktail-bar-da-nang-khong-gian-02-topchill.webp",
-          "alt": "Vấn Cocktail Bar – Cocktail bar Hải Châu, Đà Nẵng: không gian ảnh 2/3",
+          "alt": "Vấn Cocktail Bar – Cocktail bar Đà Nẵng: không gian ảnh 2/3",
           "title": "Vấn Cocktail Bar – Cocktail bar Đà Nẵng – ảnh 2/3 | TopChill",
-          "caption": "Không gian Vấn Cocktail Bar, cocktail bar ở Hải Châu, Đà Nẵng – ảnh 2/3"
+          "caption": "Không gian Vấn Cocktail Bar, cocktail bar ở Đà Nẵng – ảnh 2/3"
         },
         {
           "src": "/img/bars/dn/69-van-cocktail-bar/van-cocktail-bar-cocktail-bar-da-nang-khong-gian-03-topchill.webp",
-          "alt": "Vấn Cocktail Bar – Cocktail bar Hải Châu, Đà Nẵng: không gian ảnh 3/3",
+          "alt": "Vấn Cocktail Bar – Cocktail bar Đà Nẵng: không gian ảnh 3/3",
           "title": "Vấn Cocktail Bar – Cocktail bar Đà Nẵng – ảnh 3/3 | TopChill",
-          "caption": "Không gian Vấn Cocktail Bar, cocktail bar ở Hải Châu, Đà Nẵng – ảnh 3/3",
+          "caption": "Không gian Vấn Cocktail Bar, cocktail bar ở Đà Nẵng – ảnh 3/3",
           "credit": "foody.vn",
           "source": "https://www.foody.vn/da-nang/dia-diem-phuc-vu-cocktail"
         }
@@ -8356,9 +8363,11 @@
         "/img/bars/hp/106-royal-disco/royal-disco-club-hai-phong-khong-gian-02-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
-        "https://mytour.vn/en/blog/bai-viet/indulge-in-the-vibrant-nightlife-scene-at-9-top-notch-bars-in-hai-phong-mytour.html"
+        "https://mytour.vn/en/blog/bai-viet/indulge-in-the-vibrant-nightlife-scene-at-9-top-notch-bars-in-hai-phong-mytour.html",
+        "https://www.google.com/maps/search/Royal+King+disco+53+Lach+Tray+Hai+Phong"
       ],
       "priceEst": true,
       "photoSources": [
@@ -8653,9 +8662,11 @@
         "/img/bars/hp/110-cat-ba-sky-bar/cat-ba-sky-bar-rooftop-hai-phong-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
-        "https://www.foody.vn/hai-phong/bar-pub-phong-cach-viet-nam"
+        "https://www.foody.vn/hai-phong/bar-pub-phong-cach-viet-nam",
+        "https://www.google.com/maps/search/Cat+Ba+Sky+Bar+Cat+Ba"
       ],
       "priceEst": true,
       "photoSources": [
@@ -9161,10 +9172,12 @@
         "/img/bars/hue/116-barlab/barlab-rooftop-hue-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://vinwonders.com/en/wonderpedia/news/hue-bars/",
-        "https://vinpearl.com/en/bar-in-hue"
+        "https://vinpearl.com/en/bar-in-hue",
+        "https://www.google.com/maps/search/BarLab+62+Chu+Van+An+Hue"
       ],
       "priceEst": true,
       "photoSources": [
@@ -10284,10 +10297,12 @@
         "/img/bars/nt/129-booze-cruise-sports-bar-grill/booze-cruise-sports-bar-va-grill-pub-nha-trang-khong-gian-03-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://www.bestpricetravel.com/travel-guide/nha-trang-nightlife-2710.html",
-        "https://www.indochinavalue.com/vietnam-travel-destinations/nha-trang-travel-guide/entertainment-in-nha-trang/booze-cruise-sports-bar-grill"
+        "https://www.indochinavalue.com/vietnam-travel-destinations/nha-trang-travel-guide/entertainment-in-nha-trang/booze-cruise-sports-bar-grill",
+        "https://www.google.com/maps/search/Booze+Cruise+110+Nguyen+Thien+Thuat+Nha+Trang"
       ],
       "priceEst": true,
       "photoSources": [
@@ -11812,10 +11827,12 @@
         "/img/bars/pq/146-teatro-club/teatro-club-club-phu-quoc-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "closed",
       "partner": false,
       "sources": [
         "https://visitphuquoc.com.vn/en/teatro-club-phu-quoc-783",
-        "https://blog.premierresidencesphuquoc.com/?p=3950"
+        "https://blog.premierresidencesphuquoc.com/?p=3950",
+        "https://www.google.com/maps/search/Teatro+Club+Phu+Quoc+Sunset+Town"
       ],
       "priceEst": true,
       "photoSources": [
@@ -12693,10 +12710,12 @@
         "/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "paused",
       "partner": false,
       "sources": [
         "https://mytour.vn/en/blog/bai-viet/experience-the-top-3-most-famous-sky-bars-in-ha-long-city-quang-ninh.html",
-        "https://toplist.vn/top-list/bar-lounge-sang-trong-thuong-duoc-chon-lam-noi-tiep-khach-cua-gioi-doanh-nhan-quang-ninh-51476.htm"
+        "https://toplist.vn/top-list/bar-lounge-sang-trong-thuong-duoc-chon-lam-noi-tiep-khach-cua-gioi-doanh-nhan-quang-ninh-51476.htm",
+        "https://www.google.com/maps/search/Sky21+Bar+%26+Lounge+Ha+Long"
       ],
       "priceEst": true,
       "photoSources": [
@@ -12739,7 +12758,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Quán phục vụ cocktail và món ăn nhẹ, có khu ngoài trời thoáng gió. Lịch nhạc và chương trình có thể thay đổi theo từng tối, nên hỏi khi đặt bàn. Quán hợp với cặp đôi muốn một buổi hẹn có view, nhóm bạn hoặc bữa sinh nhật, kỷ niệm. Khu FLC nằm trên đồi, bạn nên tính đường đi trước."
         ],
@@ -13436,6 +13454,7 @@
         "/img/bars/ql/164-fom-club/fom-club-club-ha-long-khong-gian-05-topchill.webp"
       ],
       "hidden": false,
+      "status": "paused",
       "partner": false,
       "sources": [
         "https://mytour.vn/en/blog/bai-viet/top-10-most-famous-beer-clubs-in-quang-ninh-province.html",
@@ -19473,7 +19492,7 @@
       "area": "Quận Hải Châu",
       "addr": "Lô 1, A9.4, Khu Công Viên Bắc Đài Tưởng Niệm, Phường Hòa Cường Bắc, Quận Hải Châu",
       "type": "Club",
-      "hours": "19:30 – 05:00",
+      "hours": "19:30 – 03:00",
       "price": [
         0,
         0
@@ -19589,7 +19608,7 @@
         "sources": [
           "https://danangfantasticity.com/en/bar-en/adm-club-new-club-but-is-a-stormar-club-that-was-crowded-nightly",
           "https://vinpearl.com/en/da-nang-clubs",
-          "https://admclub.vn/en/"
+          "https://admclubdanang.com/"
         ],
         "highlights": [
           "Hệ thống ánh sáng hiện đại, kiến trúc thực tế ảo chủ đề cyber city",
