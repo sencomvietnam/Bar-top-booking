@@ -42,6 +42,7 @@ Xem thêm [cocktail bar Cần Thơ](/cocktail-bar-can-tho/) và bài [bar Cần 
 
 [Holiday One Sky Bar](/bar/holiday-one-sky-bar/) trên **tầng 15 khách sạn Holiday One**, 59-65 Phạm Ngọc Thạch, Cái Khế. Có phòng lạnh bên trong, sân thượng ngoài trời, hồ bơi nhỏ và quầy bar.
 
+- Lưu ý: Google Maps chỉ có hồ sơ khách sạn, chưa thấy hồ sơ riêng của sky bar (xem 24/12/2026), gọi 0838 000 222 hỏi trước khi đi
 - Mức chi tham khảo: từ 450.000đ/người
 
 ![Sân thượng Holiday One Sky Bar tầng 15, Cái Khế, Ninh Kiều, Cần Thơ](/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp)

@@ -89,11 +89,11 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 
 ### Secret Lounge Hue
 
-[Secret Lounge Hue](/bar/secret-lounge-hue/) nằm trong hẻm 42 Nguyễn Công Trứ, có sân vườn ngoài trời thư thái. Quán được giới thiệu với whisky, bia thủ công và thực đơn cocktail. Chỗ ngồi có hạn nên nên đặt trước.
+[Secret Lounge Hue](/bar/secret-lounge-hue/) nằm trong hẻm 42 Nguyễn Công Trứ, có sân vườn ngoài trời thư thái, bàn bi-a và TV chiếu thể thao. Chỗ ngồi có hạn nên nên đặt trước.
 
 ![Không gian Secret Lounge Hue, whisky bar ở Thuận Hóa, Huế](/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp)
 
-- Mức chi tham khảo: từ 300.000đ/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
 Muốn tìm chỗ có nhạc sàn, đọc bài [club Huế](/blog/club-hue/).
 

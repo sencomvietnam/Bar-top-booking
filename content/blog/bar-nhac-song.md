@@ -47,8 +47,6 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-## Đà Lạt
-
 ## Phú Quốc
 
 ### The Cheeky Traveller (Phú Quốc)

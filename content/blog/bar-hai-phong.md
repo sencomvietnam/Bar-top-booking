@@ -84,11 +84,11 @@ Xem toàn bộ danh sách tại trang [bar Hải Phòng](/bar-hai-phong/) và [b
 
 ### NEW MDM CLUB
 
-NEW MDM CLUB ở Ngô Quyền. Theo các nguồn công khai, club có 3 tầng, mỗi tầng khoảng 1.000 m², hơn 100 bàn, dùng đèn laser và màn hình độ phân giải cao, nhạc Vinahouse, House, Remix cùng DJ và có vị trí bàn VIP. Giờ mở cửa các nguồn ghi khác nhau, gọi 0838 000 222 xác nhận giờ trước khi đi.
+[NEW MDM CLUB](/bar/new-mdm-club/) ở Ngô Quyền. Theo các nguồn công khai, club có 3 tầng, mỗi tầng khoảng 1.000 m², hơn 100 bàn, dùng đèn laser và màn hình độ phân giải cao, nhạc Vinahouse, House, Remix cùng DJ và có vị trí bàn VIP. Giờ mở cửa các nguồn ghi khác nhau, gọi 0838 000 222 xác nhận giờ trước khi đi.
 
 ![Ánh laser xanh trong không gian club NEW MDM, Ngô Quyền, Hải Phòng](/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-10-topchill.webp)
 
-- Mức chi tham khảo: từ 500.000đ/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
 ## Ra đảo Cát Bà
 
@@ -110,7 +110,7 @@ NEW MDM CLUB ở Ngô Quyền. Theo các nguồn công khai, club có 3 tầng, 
 | Eyeconic Cocktail Club | Cocktail bar | 21A Trần Hưng Đạo, Hồng Bàng | Từ 400k/người |
 | T-Pub Craft Beer Station | Pub bia thủ công | Vinhomes Imperia, Hồng Bàng | Từ 350k/người |
 | Buzz Pub | Pub kiểu Ireland | 335 Văn Cao, Hải An | Từ 300k/người |
-| NEW MDM CLUB | Club | Ngô Quyền | Từ 500k/người |
+| NEW MDM CLUB | Club | Ngô Quyền | Gọi tổng đài để hỏi |
 | Oasis Bar Cát Bà | Pub | Thị trấn Cát Bà | Từ 300k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.

@@ -37,12 +37,14 @@ Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/).
 
 [XK Club](/bar/xk-club/) ở 108B Trần Văn Khéo. Theo nhận xét của khách, club thường mời ca sĩ từ Sài Gòn về biểu diễn, có DJ, shisha và đĩa trái cây. Khách phần nhiều ở độ tuổi trưởng thành, hợp người thích nghe nhạc, giao lưu.
 
+- Lưu ý: khi rà ngày 24/12/2026 chưa thấy hồ sơ quán trên Google Maps, gọi 0838 000 222 hỏi quán còn nhận khách trước khi đi
 - Mức chi tham khảo: từ 550.000đ/người
 
 ### Knight Beer Club
 
 [Knight Beer Club](/bar/knight-beer-club/) ở 27 Lê Lợi, phường Cái Khế, không gian rộng, bàn đặt thoáng, nhạc mạnh, có shisha, nhân viên được khách khen nhiệt tình.
 
+- Lưu ý: khi rà ngày 24/12/2026 chưa thấy hồ sơ quán trên Google Maps, gọi 0838 000 222 hỏi quán còn nhận khách trước khi đi
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Thôn Yang Kỳ
@@ -65,6 +67,7 @@ Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/).
 
 [Holiday One Sky Bar](/bar/holiday-one-sky-bar/) ở tầng 15 khách sạn Holiday One, phường Cái Khế. Có phòng lạnh bên trong, sân thượng ngoài trời, hồ bơi nhỏ và quầy bar. Hợp ngồi uống nước, ngắm thành phố thoáng đãng vào buổi tối.
 
+- Lưu ý: Google Maps chỉ có hồ sơ khách sạn, chưa thấy hồ sơ riêng của sky bar (xem 24/12/2026), gọi 0838 000 222 hỏi trước khi đi
 - Mức chi tham khảo: từ 450.000đ/người
 
 ![Hồ bơi và sân thượng Holiday One Sky Bar về đêm, Cần Thơ](/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp)

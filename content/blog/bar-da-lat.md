@@ -74,7 +74,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 ### Monaco Bar - Restaurant
 
-[Monaco Bar - Restaurant](/bar/monaco-bar-restaurant/) là club ở đường Nguyễn Công Trứ, phường 8, được giới thiệu với DJ nhạc nonstop bass mạnh và ca sĩ biểu diễn. Giờ mở cửa các nguồn ghi khác nhau, hãy gọi 0838 000 222 xác nhận giờ trước khi đi.
+[Monaco Bar - Restaurant](/bar/monaco-bar-restaurant/) là club ở phường 8, Đà Lạt, được giới thiệu với DJ nhạc nonstop bass mạnh và ca sĩ biểu diễn. Giờ mở cửa các nguồn ghi khác nhau, hãy gọi 0838 000 222 xác nhận giờ trước khi đi.
 
 ### Rain Night Club
 
@@ -91,7 +91,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 | Gemination | Cocktail bar | 24 Trương Công Định | Từ 300k/người |
 | The Balcony | Speakeasy | Quang Trung | Từ 400k/người |
 | Maze Bar | Quán độc lạ | 57 Phan Bội Châu | Từ 400k/người |
-| Monaco Bar - Restaurant | Club | Nguyễn Công Trứ, phường 8 | Gọi tổng đài xác nhận |
+| Monaco Bar - Restaurant | Club | Phường 8 | Gọi tổng đài xác nhận |
 | Rain Night Club | Club | 1 Lê Hồng Phong | Từ 400k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể đổi theo mùa, gọi tổng đài để xác nhận trước khi đi.

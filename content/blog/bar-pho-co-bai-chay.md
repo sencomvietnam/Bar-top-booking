@@ -11,7 +11,7 @@ city: ql
 bars: [chill-beach-bar, valley-beach-club, new-square-bar, pirates-club]
 author: "Ban biên tập TopChill"
 ---
-**Bar phố cổ Bãi Cháy** thường được tìm theo khu phố đi bộ **Sun World Halong Park**, nơi có dãy kiot cà phê, pub, lounge sát nhau và tối nào cũng đông khách du lịch. Dạo phố xong, bạn có thể ghé tiếp một quán ngồi lâu hơn ở khu Bãi Cháy. Bài này gom 4 quán ở Bãi Cháy, kèm khu vực và mức chi tham khảo.
+**Bar phố cổ Bãi Cháy** thường được tìm theo khu phố đi bộ **Sun World Halong Park**, nơi có dãy kiot cà phê, pub, lounge sát nhau và tối nào cũng đông khách du lịch. Dạo phố xong, bạn có thể ghé tiếp một quán ngồi lâu hơn ở khu Bãi Cháy. Bài này gom 4 quán ở khu Bãi Cháy, nằm ngoài dãy kiot phố cổ, kèm khu vực và mức chi tham khảo.
 
 Xem thêm [bar Bãi Cháy](/bar-bai-chay/) và bài [bar Hạ Long](/bar-ha-long/).
 
@@ -41,7 +41,7 @@ Xem thêm [bar Bãi Cháy](/bar-bai-chay/) và bài [bar Hạ Long](/bar-ha-long
 
 [New Square Bar](/bar/new-square-bar/) ở khu Cái Dăm, Bãi Cháy. Nhạc đa dạng từ funky house đến EDM và electronic lounge, cuối tuần có ca sĩ và DJ biểu diễn.
 
-![Sân khấu ánh sáng nhiều màu ở New Square Bar, Bãi Cháy, Hạ Long](/img/bars/ql/163-new-square-bar/new-square-bar-club-ha-long-khong-gian-06-topchill.webp)
+![Khu ghế sofa và ánh đèn laser nhiều màu ở New Square Bar, Bãi Cháy, Hạ Long](/img/bars/ql/163-new-square-bar/new-square-bar-club-ha-long-khong-gian-06-topchill.webp)
 
 - Giờ mở cửa: 20:00 – 00:00
 - Mức chi tham khảo: từ 550.000đ/người
@@ -50,7 +50,7 @@ Xem thêm [bar Bãi Cháy](/bar-bai-chay/) và bài [bar Hạ Long](/bar-ha-long
 
 [Pirates Club](/bar/pirates-club/) ở phường Bãi Cháy, lấy tàu cướp biển làm chủ đề: trang trí mô phỏng một con tàu, có chỗ ngồi trong nhà và ngoài trời. Quán có đêm tiệc theo chủ đề và biểu diễn trực tiếp. Giờ mở cửa và mức chi, bạn gọi 0838 000 222 để hỏi trước khi đi.
 
-![Quầy bar gỗ kiểu khoang tàu ở Pirates Club, Bãi Cháy, Hạ Long](/img/bars/ql/330-pirates-club/pirates-club-club-ha-long-khong-gian-09-topchill.webp)
+![Không gian ốp gỗ kiểu khoang tàu, dây thừng và thùng rượu ở Pirates Club, Bãi Cháy, Hạ Long](/img/bars/ql/330-pirates-club/pirates-club-club-ha-long-khong-gian-09-topchill.webp)
 
 ## So sánh nhanh
 

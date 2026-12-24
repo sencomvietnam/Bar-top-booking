@@ -59,7 +59,7 @@ Mới làm quen bia thủ công? Đọc [bia thủ công (craft beer) là gì](/
 
 ### Secret Lounge Hue – lounge trong hẻm, sân vườn ngoài trời
 
-[Secret Lounge Hue](/bar/secret-lounge-hue/) nằm trong hẻm ở trung tâm Huế, có sân vườn ngoài trời thư thái. Quán được giới thiệu với whisky, bia thủ công và thực đơn cocktail. Chỗ ngồi có hạn nên nên đặt trước.
+[Secret Lounge Hue](/bar/secret-lounge-hue/) nằm trong hẻm ở trung tâm Huế, có sân vườn ngoài trời thư thái, bàn bi-a và TV chiếu thể thao. Chỗ ngồi có hạn nên nên đặt trước.
 
 - Hợp: nhóm nhỏ muốn ngồi yên, nói chuyện
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
@@ -74,7 +74,7 @@ Mới làm quen bia thủ công? Đọc [bia thủ công (craft beer) là gì](/
 | DMZ Bar & Restaurant | Phố Tây | Acoustic live, DJ, chủ đề quân sự | Gọi tổng đài xác nhận | 400k–800k/người |
 | Imperial Craft Bia Brewpub | Trung tâm Huế (Thuận Hóa) | 14 vòi bia thủ công | 14:00 – 23:00 | 300k–700k/người |
 | Tà Vẹt Coffee & Pub | Phố Tây | Rộng, nội thất gỗ, món Việt | Gọi tổng đài xác nhận | 300k–700k/người |
-| Secret Lounge Hue | Hẻm trung tâm | Sân vườn, whisky, bia thủ công, cocktail | Gọi tổng đài xác nhận | Gọi tổng đài để hỏi |
+| Secret Lounge Hue | Hẻm trung tâm | Sân vườn, bàn bi-a, TV thể thao | Gọi tổng đài xác nhận | Gọi tổng đài để hỏi |
 
 Mức chi là **giá tham khảo** do TopChill tổng hợp, có thể thay đổi theo thời điểm.
 

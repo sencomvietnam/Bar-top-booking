@@ -1,6 +1,6 @@
 ---
 title: "Club Cần Thơ: 3 club, beer club Ninh Kiều đi đêm"
-description: "Club Cần Thơ nào vui? 777 Club có ca sĩ, vũ đoàn, XK Club có DJ và shisha, Knight Beer Club cho nhóm ngồi bàn: giờ, mức chi, cách đặt bàn."
+description: "Club Cần Thơ nào vui? 777 Club có ca sĩ, vũ đoàn, XK Club có DJ và shisha, Knight Beer Club cho nhóm ngồi bàn: khu vực, mức chi, cách đặt bàn."
 keyword: "club cần thơ"
 date: 2026-12-06
 updated: 2026-12-24
@@ -11,7 +11,7 @@ city: ct
 bars: [777-club, xk-club, knight-beer-club]
 author: "Ban biên tập TopChill"
 ---
-**Club Cần Thơ** phần lớn nằm ở **phường Cái Khế, quận Ninh Kiều**, quanh các trục Trần Văn Khéo, Lê Lợi và Trần Phú. Các club cách nhau vài phút taxi, tiện đi nhóm hoặc đổi quán trong đêm. Bài này gom 3 club và beer club có thông tin rõ trong dữ liệu TopChill, kèm khu vực, giờ mở cửa và mức chi tham khảo. Cần Thơ không có nhiều club lớn, nên nếu cần thêm lựa chọn, xem trang [bar Cần Thơ](/bar-can-tho/).
+**Club Cần Thơ** phần lớn nằm ở **phường Cái Khế, quận Ninh Kiều**, quanh các trục Trần Văn Khéo, Lê Lợi và Trần Phú. Các club cách nhau vài phút taxi, tiện đi nhóm hoặc đổi quán trong đêm. Bài này gom 3 club và beer club có thông tin rõ trong dữ liệu TopChill, kèm khu vực và mức chi tham khảo. Cần Thơ không có nhiều club lớn, nên nếu cần thêm lựa chọn, xem trang [bar Cần Thơ](/bar-can-tho/).
 
 Xem đủ danh sách tại [club Cần Thơ](/club-can-tho/), [bar Ninh Kiều](/bar-ninh-kieu/) hoặc [bar Cần Thơ](/bar-can-tho/).
 
@@ -26,11 +26,11 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 
 [777 Club](/bar/777-club/) ở 127 Trần Văn Khéo, Cái Khế, Ninh Kiều, đã **hoạt động nhiều năm** và có tên trong các danh sách quán bar lớn ở Cần Thơ.
 
-![Sàn nhảy 777 Club, club Cần Thơ, quận Ninh Kiều](/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-07-topchill.webp)
+![Hệ thống đèn trần và sân khấu trong 777 Club, club Cần Thơ, quận Ninh Kiều](/img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-07-topchill.webp)
 
 - **Chương trình biểu diễn ca sĩ, DJ, vũ công mỗi tối**
 - Cocktail signature từ 150.000đ, có combo rượu ngoại và gói VIP
-- Giờ mở cửa: 17:00 – 02:00
+- Giờ mở cửa: các nguồn ghi khác nhau, gọi 0838 000 222 để xác nhận
 - Mức chi tham khảo: 400.000đ – 1.100.000đ/người
 - Đặt qua TopChill: giảm 5% bill
 
@@ -42,7 +42,7 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 
 ![Mặt tiền XK Club về đêm, club ở Cần Thơ](/img/bars/ct/31-xk-club/xk-club-club-can-tho-khong-gian-01-topchill.webp)
 
-- Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
+- Lưu ý: khi rà ngày 24/12/2026 chưa thấy hồ sơ quán trên Google Maps, gọi 0838 000 222 hỏi quán còn nhận khách trước khi đi
 - Mức chi tham khảo: 550.000đ – 1.250.000đ/người
 
 ## Knight Beer Club – bàn thoáng, có shisha
@@ -51,7 +51,7 @@ Muốn bắt đầu tối nhẹ nhàng hơn, có thể ngồi [cocktail bar Cầ
 
 - Không gian rộng, **bàn đặt thoáng**, nhạc mạnh
 - Có phục vụ shisha, nhân viên được khách khen nhiệt tình
-- Giờ mở cửa: gọi tổng đài để xác nhận
+- Lưu ý: khi rà ngày 24/12/2026 chưa thấy hồ sơ quán trên Google Maps, gọi 0838 000 222 hỏi quán còn nhận khách trước khi đi
 - Mức chi tham khảo: 450.000đ – 850.000đ/người
 
 Hợp nhóm bạn muốn ngồi uống bia, nghe nhạc sôi động.
@@ -60,7 +60,7 @@ Hợp nhóm bạn muốn ngồi uống bia, nghe nhạc sôi động.
 
 | Quán | Địa chỉ | Kiểu | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
-| 777 Club | 127 Trần Văn Khéo | Club, ca sĩ, vũ đoàn | 17:00 – 02:00 | 400k–1.100k/người |
+| 777 Club | 127 Trần Văn Khéo | Club, ca sĩ, vũ đoàn | Gọi xác nhận | 400k–1.100k/người |
 | XK Club | Cái Khế | Club, ca sĩ, shisha | Liên hệ | 550k–1.250k/người |
 | Knight Beer Club | 27 Lê Lợi | Beer club, shisha | Liên hệ | 450k–850k/người |
 
