@@ -3,12 +3,12 @@ title: "Rooftop xem pháo hoa Sài Gòn 2027: quán nào công bố?"
 description: "Rooftop xem pháo hoa Sài Gòn 2027: điểm bắn dự kiến, quán đã công bố tiệc đếm ngược có tầm nhìn pháo hoa, quán chưa công bố và 6 câu cần hỏi trước khi đặt."
 keyword: "rooftop xem pháo hoa sài gòn 2027"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "Social Club Rooftop Bar, rooftop xem pháo hoa Sài Gòn 2027 tầng 24 Quận 3"
 tags: [Countdown, Rooftop, Sài Gòn]
 city: sg
-bars: [social-club-rooftop-bar, chill-skybar, saigon-saigon-rooftop-bar, eon-heli-bar, the-view-rooftop-bar]
+bars: [social-club-rooftop-bar, chill-skybar, saigon-saigon-rooftop-bar, the-view-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Tính đến 23/12/2026, trong các rooftop Sài Gòn có trên TopChill, chỉ [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) (khu Quận 3 cũ) tự ghi trên trang khách sạn là có tầm nhìn pháo hoa năm mới ("panoramic views of the city's New Year fireworks"). Quán mở Countdown Party 2027 từ 21:00 ngày 31/12/2026, vé 3.500.000 đồng nett/người gồm 2 đồ uống. Pháo hoa thành phố dự kiến bắn 0 giờ đến 0 giờ 15 ngày 01/01/2027. Các rooftop khác chưa công bố, nên hãy hỏi trước khi đặt: gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
@@ -52,7 +52,6 @@ Với các quán dưới đây, tính đến 23/12/2026 chúng tôi chưa tìm t
 |---|---|---|---|---|
 | [Chill Skybar](/bar/chill-skybar/) | Quận 1, phường Bến Thành | Rooftop, DJ | Gọi 0838 000 222 để xác nhận | 350.000–1.250.000đ/người |
 | [Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/) | Quận 1 | Rooftop, nhạc sống | Gọi 0838 000 222 để xác nhận | 450.000–1.150.000đ/người |
-| [EON Heli Bar](/bar/eon-heli-bar/) | Quận 1 | Lounge | Gọi 0838 000 222 để xác nhận | 400.000–800.000đ/người |
 | [The View Rooftop Bar](/bar/the-view-rooftop-bar/) | Quận 1, phường Phạm Ngũ Lão | Rooftop | Gọi 0838 000 222 để xác nhận | 500.000–900.000đ/người |
 
 ![Không gian Chill Skybar, rooftop ở phường Bến Thành, Quận 1, Sài Gòn](/img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-01-topchill.webp)
