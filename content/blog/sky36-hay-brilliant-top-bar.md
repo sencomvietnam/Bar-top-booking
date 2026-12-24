@@ -2,8 +2,8 @@
 title: "Sky36 hay Brilliant Top Bar: chọn rooftop nào?"
 description: "Sky36 có DJ, không khí club ở tầng 35–37; Brilliant tầng 17 hợp ăn tối ngắm cầu Rồng. So mức chi, chỗ ngồi, trang phục và câu cần hỏi đêm 31/12."
 keyword: "Sky36 hay Brilliant Top Bar"
-date: 2026-12-26
-updated: 2026-12-23
+date: 2026-12-24
+updated: 2026-12-24
 cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar ngoài trời của Sky36 Đà Nẵng khi thành phố lên đèn"
 tags: [Đà Nẵng, Rooftop, So sánh]

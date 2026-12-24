@@ -2,7 +2,7 @@
 title: "Vive Océane hay Maia Beach Bar: đi lúc nào hợp?"
 description: "Chọn Vive Océane hay Maia Beach Bar ở Đà Nẵng theo giờ đi, bữa ăn và cách ngồi bên biển; có bảng so sánh, câu hỏi cần hỏi cùng mẫu đặt bàn."
 keyword: "Vive Océane hay Maia Beach Bar"
-date: 2026-12-30
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/dn/72-maia-beach-bar/maia-beach-bar-beach-club-da-nang-khong-gian-03-topchill.webp
 coverAlt: "Sân ngoài trời với ô che và hàng dừa ở Maia Beach Bar, Đà Nẵng"

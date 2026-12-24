@@ -2,7 +2,7 @@
 title: "Bar Dương Đông Phú Quốc: tối đi đâu khỏi ra Bãi Trường?"
 description: "Bar Dương Đông Phú Quốc: 5 quán ở trung tâm thị trấn, từ beach club, skybar đến pub nhạc sống, kèm giờ đã kiểm chứng, mức chi và mẫu tin nhắn đặt bàn."
 keyword: "bar Dương Đông Phú Quốc"
-date: 2026-12-28
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/pq/148-sunset-beach-bar-restaurant/sunset-beach-bar-restaurant-beach-club-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "TopChill: ghế ngồi sát biển lúc hoàng hôn ở Sunset Beach Bar & Restaurant, Dương Đông, Phú Quốc"

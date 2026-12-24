@@ -2,7 +2,7 @@
 title: "1 triệu đi bar hai người: chọn quán, gọi sao vừa?"
 description: "Một triệu đi bar hai người có đủ không? So mức chi ước tính ở ba quán, nhân đôi đúng ngân sách, chọn cách gọi đồ và chừa tiền cho phần phát sinh."
 keyword: "1 triệu đi bar hai người"
-date: 2026-12-30
+date: 2026-12-24
 updated: 2026-12-24
 cover: /img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-03-topchill.webp
 coverAlt: "Quầy bar gỗ dài và ghế da ở Le Club Bar, Hà Nội"
