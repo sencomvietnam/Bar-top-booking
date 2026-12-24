@@ -1,29 +1,19 @@
 ---
-title: "Rooftop bar Hạ Long: 4 sky bar view vịnh, Bãi Cháy"
-description: "Rooftop bar Hạ Long nào view vịnh đẹp? Sky21 tầng 21 FLC, Skylight tầng 22, Sky Bar Royal Lotus, On The Rocks Citadines Bãi Cháy kèm địa chỉ, mức chi tham khảo."
+title: "Rooftop bar Hạ Long: 3 sky bar view vịnh, Bãi Cháy"
+description: "Rooftop bar Hạ Long nào view vịnh đẹp? Skylight tầng 22, Sky Bar Royal Lotus tầng 16, On The Rocks Citadines ở Bãi Cháy kèm mức chi tham khảo."
 keyword: "rooftop bar hạ long"
 date: 2026-12-01
-updated: 2026-12-01
-cover: /img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-01-topchill.webp
-coverAlt: "Rooftop bar Hạ Long Sky21 trên tầng 21 khách sạn FLC nhìn ra vịnh"
+updated: 2026-12-24
+cover: /img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-03-topchill.webp
+coverAlt: "TopChill: quầy bar và bàn ghế cạnh cửa sổ nhìn ra vịnh tại On The Rocks, rooftop bar Bãi Cháy, Hạ Long"
 tags: [Hạ Long, Rooftop, Sky bar]
 city: ql
-bars: [sky21-bar-va-lounge, skylight-restaurant-va-pool-bar, sky-bar-royal-lotus-ha-long, on-the-rocks]
+bars: [skylight-restaurant-va-pool-bar, sky-bar-royal-lotus-ha-long, on-the-rocks]
 author: "Ban biên tập TopChill"
 ---
-**Rooftop bar Hạ Long** là cách ngắm vịnh về chiều và về đêm mà không cần lên du thuyền: lên tầng cao khách sạn ở Hồng Gai hoặc Bãi Cháy, gọi một ly cocktail và nhìn vịnh Hạ Long, cầu Bãi Cháy lên đèn. Bài này gom 4 rooftop có thật, kèm tầng cao, khu vực và mức chi tham khảo.
+**Rooftop bar Hạ Long** là cách ngắm vịnh về chiều và về đêm mà không cần lên du thuyền: lên tầng cao khách sạn ở Bãi Cháy, gọi một ly cocktail và nhìn vịnh Hạ Long, cầu Bãi Cháy lên đèn. Bài này gom 3 rooftop, kèm tầng cao, khu vực và mức chi tham khảo.
 
 Xem thêm [rooftop bar Hạ Long](/rooftop-bar-ha-long/) và bài [bar Hạ Long](/bar-ha-long/).
-
-## Hồng Gai
-
-### Sky21 Bar & Lounge
-
-[Sky21](/bar/sky21-bar-va-lounge/) trên **tầng 21 khách sạn FLC Grand Hạ Long**, đường Nguyễn Văn Cừ, Hồng Gai, nhìn toàn cảnh vịnh. Không gian lounge lịch sự, hay được chọn để tiếp khách, gặp đối tác hoặc hẹn hò ngắm vịnh về đêm.
-
-- Mức chi tham khảo: từ 400.000đ/người
-
-![Sky21 Bar & Lounge tầng 21 FLC Grand, Hồng Gai, nhìn ra vịnh Hạ Long](/img/bars/ql/157-sky21-bar-lounge/sky21-bar-lounge-rooftop-ha-long-khong-gian-02-topchill.webp)
 
 ## Bãi Cháy
 
@@ -33,7 +23,7 @@ Xem thêm [rooftop bar Hạ Long](/rooftop-bar-ha-long/) và bài [bar Hạ Long
 
 - Mức chi tham khảo: từ 500.000đ/người
 
-![Pool bar Skylight tầng 22 Central Luxury, Bãi Cháy, Hạ Long](/img/bars/ql/169-skylight-restaurant-pool-bar/skylight-restaurant-pool-bar-rooftop-ha-long-khong-gian-01-topchill.webp)
+![Hồ bơi trên tầng thượng Skylight Restaurant & Pool Bar, Bãi Cháy, Hạ Long](/img/bars/ql/169-skylight-restaurant-pool-bar/skylight-restaurant-pool-bar-rooftop-ha-long-khong-gian-02-topchill.webp)
 
 ### Sky Bar – Royal Lotus Hạ Long
 
@@ -41,11 +31,13 @@ Xem thêm [rooftop bar Hạ Long](/rooftop-bar-ha-long/) và bài [bar Hạ Long
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Sân thượng Sky Bar khách sạn Royal Lotus, Bãi Cháy, Hạ Long](/img/bars/ql/170-sky-bar-royal-lotus-ha-long/sky-bar-royal-lotus-ha-long-rooftop-ha-long-khong-gian-01-topchill.webp)
+![Hồ bơi và dù che nắng nhìn từ trên cao ở khách sạn Royal Lotus, Bãi Cháy, Hạ Long](/img/bars/ql/170-sky-bar-royal-lotus-ha-long/sky-bar-royal-lotus-ha-long-rooftop-ha-long-khong-gian-04-topchill.webp)
 
 ### On The Rocks – Citadines Marina
 
 [On The Rocks](/bar/on-the-rocks/) trong khách sạn Citadines Marina Hạ Long, đường Hoàng Quốc Việt, Bãi Cháy, **cạnh hồ bơi trên cao**, nhìn ra vịnh và thành phố. Có cocktail, cognac, whisky, rượu mùi, cả món chay. Hợp hẹn hò lúc hoàng hôn.
+
+![Cửa kính nhìn ra vịnh lúc hoàng hôn ở On The Rocks, Bãi Cháy, Hạ Long](/img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-02-topchill.webp)
 
 - Giờ mở cửa: 16:00 – 00:00
 - Mức chi tham khảo: từ 500.000đ/người
@@ -54,7 +46,6 @@ Xem thêm [rooftop bar Hạ Long](/rooftop-bar-ha-long/) và bài [bar Hạ Long
 
 | Rooftop | Khu vực | Tầng | Điểm nhấn | Mức chi tham khảo |
 |---|---|---|---|---|
-| Sky21 | Hồng Gai | 21 | Lounge lịch sự, tiếp khách | Từ 400k/người |
 | Skylight | Bãi Cháy | 22 | Pool bar, ăn tối | Từ 500k/người |
 | Sky Bar Royal Lotus | Bãi Cháy | 16 | Sân thượng rộng | Từ 400k/người |
 | On The Rocks | Bãi Cháy | Tầng cao Citadines | Hồ bơi, hoàng hôn | Từ 500k/người |
@@ -80,7 +71,7 @@ Xem thêm [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và [rooftop bar Đà
 
 ### Rooftop bar nào ở Hạ Long cao nhất?
 
-Skylight Restaurant & Pool Bar trên tầng 22 Central Luxury Hạ Long và Sky21 trên tầng 21 FLC Grand Hạ Long.
+Skylight Restaurant & Pool Bar trên tầng 22 Central Luxury Hạ Long, tiếp theo là Sky Bar Royal Lotus ở tầng 16.
 
 ### Rooftop Hạ Long nào có hồ bơi?
 

@@ -1,17 +1,17 @@
 ---
-title: "Cocktail bar Hải Phòng: 6 quán Lê Chân, Hồng Bàng"
-description: "Cocktail bar Hải Phòng nào đáng thử? Atelier, Eyeconic mở đến 2h30, EYWA kiểu nhà trên cây, Insider, People Cocktail neon, Sixsense Saloon: địa chỉ, giá."
+title: "Cocktail bar Hải Phòng: 5 quán Lê Chân, Hồng Bàng"
+description: "Cocktail bar Hải Phòng nào đáng thử? Atelier, Eyeconic mở đến 2h30, Insider, People Cocktail neon, Sixsense Saloon: giờ mở cửa, mức chi."
 keyword: "cocktail bar hải phòng"
 date: 2026-12-06
-updated: 2026-12-06
-cover: /img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-02-topchill.webp
-coverAlt: "Không gian Atelier Cocktail Bar ở Trần Nguyên Hãn, cocktail bar Hải Phòng"
+updated: 2026-12-24
+cover: /img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-04-topchill.webp
+coverAlt: "TopChill: ghế sofa và tường gỗ trang trí hoa ở Atelier Cocktail Bar, Trần Nguyên Hãn, Hải Phòng"
 tags: [Hải Phòng, Cocktail bar, Hẹn hò]
 city: hp
-bars: [atelier-cocktail-bar, eyeconic-cocktail-club, eywa-cocktail-va-eatery, insider-cocktail-bar, people-cocktail, sixsense-saloon]
+bars: [atelier-cocktail-bar, eyeconic-cocktail-club, insider-cocktail-bar, people-cocktail, sixsense-saloon]
 author: "Ban biên tập TopChill"
 ---
-**Cocktail bar Hải Phòng** tập trung ở hai quận trung tâm **Lê Chân** và **Hồng Bàng**, đi lại vài phút là tới. Phần lớn là quán nhỏ, yên tĩnh, bartender pha theo khẩu vị, hợp hẹn hò hay nhóm bạn ít người. Bài này gom 6 quán trong dữ liệu TopChill, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
+**Cocktail bar Hải Phòng** tập trung ở hai quận trung tâm **Lê Chân** và **Hồng Bàng**, đi lại vài phút là tới. Phần lớn là quán nhỏ, yên tĩnh, bartender pha theo khẩu vị, hợp hẹn hò hay nhóm bạn ít người. Bài này gom 5 quán trong dữ liệu TopChill, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
 
 Xem đủ danh sách tại [cocktail bar Hải Phòng](/cocktail-bar-hai-phong/), [bar Hồng Bàng](/bar-hong-bang/) hoặc [bar Hải Phòng](/bar-hai-phong/).
 
@@ -33,20 +33,9 @@ Xem đủ danh sách tại [cocktail bar Hải Phòng](/cocktail-bar-hai-phong/)
 - Hợp nhóm bạn muốn kéo dài cuộc vui sau bữa tối
 - Mức chi tham khảo: 400.000đ – 800.000đ/người
 
-![Không gian Eyeconic Cocktail Club trên Trần Hưng Đạo, quận Hồng Bàng, Hải Phòng](/img/bars/hp/98-eyeconic-cocktail-club/eyeconic-cocktail-club-cocktail-bar-hai-phong-khong-gian-02-topchill.webp)
+![Không gian tối màu đỏ và dãy bàn dài ở Eyeconic Cocktail Club, Hồng Bàng, Hải Phòng](/img/bars/hp/98-eyeconic-cocktail-club/eyeconic-cocktail-club-cocktail-bar-hai-phong-khong-gian-01-topchill.webp)
 
-## EYWA Cocktail & Eatery – ý tưởng nhà trên cây
-
-[EYWA Cocktail & Eatery](/bar/eywa-cocktail-va-eatery/) ở HD18 Vinhomes Marina, Cầu Rào 2, Vĩnh Niệm, Lê Chân, kết hợp cocktail và ăn uống. Không gian lấy cảm hứng thiên nhiên với **ý tưởng nhà trên cây**.
-
-- Đồ ăn fusion, cocktail pha chỉn chu, bartender gợi ý đồ uống
-- Âm nhạc nhẹ nhàng
-- Giờ mở cửa: 18:00 – 02:00
-- Mức chi tham khảo: 300.000đ – 1.000.000đ/người
-
-Hợp ăn tối rồi ngồi luôn đến khuya.
-
-![Quầy bar EYWA Cocktail & Eatery dưới giàn cây xanh, Lê Chân, Hải Phòng](/img/bars/hp/99-eywa-cocktail-eatery/eywa-cocktail-eatery-cocktail-bar-hai-phong-khong-gian-02-topchill.webp)
+![Kệ rượu trên tường gạch ở Eyeconic Cocktail Club, Hồng Bàng, Hải Phòng](/img/bars/hp/98-eyeconic-cocktail-club/eyeconic-cocktail-club-cocktail-bar-hai-phong-khong-gian-05-topchill.webp)
 
 ## Insider Cocktail Bar – nhỏ, riêng tư, pha theo khẩu vị
 
@@ -56,7 +45,7 @@ Hợp ăn tối rồi ngồi luôn đến khuya.
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
 - Mức chi tham khảo: 350.000đ – 750.000đ/người
 
-![Không gian Insider Cocktail Bar trên Hoàng Văn Thụ, quận Hồng Bàng, Hải Phòng](/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-03-topchill.webp)
+![Bartender pha chế sau quầy ở Insider Cocktail Bar, Hồng Bàng, Hải Phòng](/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp)
 
 ## People Cocktail – đèn neon, hợp chụp ảnh
 
@@ -70,13 +59,12 @@ Hợp ăn tối rồi ngồi luôn đến khuya.
 
 [Sixsense Saloon](/bar/sixsense-saloon/) ở 100B Trần Nguyên Hãn, Lê Chân, cùng con đường với Atelier. Hợp nhóm bạn hoặc cặp đôi thưởng thức cocktail thư giãn. Giờ mở cửa và mức chi: gọi tổng đài để xác nhận. Đặt qua TopChill: giảm 5% bill.
 
-## So sánh nhanh 6 cocktail bar Hải Phòng
+## So sánh nhanh 5 cocktail bar Hải Phòng
 
 | Quán | Địa chỉ | Hợp với | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
 | Atelier | 9 Trần Nguyên Hãn, Lê Chân | Yên tĩnh, trò chuyện | 18:00 – 02:00 | 300k–1.200k/người |
 | Eyeconic | 21A Trần Hưng Đạo, Hồng Bàng | Ngồi muộn | 20:30 – 02:30 | 400k–800k/người |
-| EYWA | Vinhomes Marina, Lê Chân | Ăn tối + cocktail | 18:00 – 02:00 | 300k–1.000k/người |
 | Insider | 80 Hoàng Văn Thụ, Hồng Bàng | Hẹn hò | Liên hệ | 350k–750k/người |
 | People Cocktail | Lê Chân | Nhóm trẻ, chụp ảnh | Liên hệ | 400k–900k/người |
 | Sixsense Saloon | 100B Trần Nguyên Hãn | Cặp đôi, nhóm bạn | Liên hệ | Liên hệ |
@@ -103,7 +91,7 @@ Thích bia hơn? Xem [pub Hải Phòng](/pub-hai-phong/).
 
 ### Cocktail bar Hải Phòng tập trung ở đâu?
 
-Chủ yếu ở quận Lê Chân (Trần Nguyên Hãn, Quán Nam, Vinhomes Marina) và quận Hồng Bàng (Trần Hưng Đạo, Hoàng Văn Thụ).
+Chủ yếu ở quận Lê Chân (Trần Nguyên Hãn, Quán Nam, Kênh Dương) và quận Hồng Bàng (Trần Hưng Đạo, Hoàng Văn Thụ).
 
 ### Cocktail bar nào ở Hải Phòng mở muộn nhất?
 

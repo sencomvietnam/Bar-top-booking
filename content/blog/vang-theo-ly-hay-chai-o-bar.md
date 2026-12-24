@@ -22,6 +22,8 @@ Có một chi tiết hay bị bỏ qua: dòng nào chỉ có giá chai mà ô gi
 
 Danh sách vang theo ly thường ngắn hơn nhiều so với danh sách chai. Vì vậy muốn so giá, hãy tìm đúng nhãn bạn định gọi, đừng lấy ly rẻ nhất trong mục "by the glass" làm mốc rồi suy ra chai.
 
+![STIR, cocktail bar ở Sài Gòn: kệ chai cao sau quầy gỗ dưới đèn chùm](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
+
 ## Một ly là bao nhiêu ml, một chai ra mấy ly
 
 Chai vang tiêu chuẩn là 750 ml. Với mức rót khoảng 150 ml mà các hướng dẫn hay dùng, một chai ra được chừng 5 ly. Con số này chỉ là mức phổ biến, không phải quy định bắt buộc: quán nào cũng có thể rót nhiều hơn hoặc ít hơn. Nếu một quán rót 120 ml thì cùng chai đó ra hơn 6 ly một chút (750 chia 120), nên giá một ly nghe có vẻ mềm hơn nhưng bạn nhận ít rượu hơn trong mỗi ly.
@@ -62,7 +64,7 @@ Chuyện nhu cầu cũng đáng nói rõ ngay đầu buổi. Trong nhóm, có ng
 
 Muốn thử vài kiểu trong một buổi thì gọi ly dễ hơn, mỗi người một nhãn mà không ai phải ôm cả chai.
 
-![Pavo Cuisine & Mixology, Đà Nẵng: bartender pha chế ở quầy đông khách](/img/bars/dn/70-pavo-cuisine-mixology/pavo-cuisine-mixology-lounge-da-nang-khong-gian-01-topchill.webp)
+![The Enigma Mansion, cocktail bar ở Sài Gòn: bàn tròn thắp nến và dãy ghế da có vách ngăn](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
 
 ## Những câu nên hỏi trước khi gọi
 

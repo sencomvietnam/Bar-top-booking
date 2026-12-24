@@ -1,47 +1,31 @@
 ---
-title: "Bar Cần Thơ: 11 club, sky bar, cocktail bar Ninh Kiều nên đi"
-description: "Bar Cần Thơ nào đáng đi? 11 beer club, club, sky bar và cocktail bar ở Ninh Kiều, Bình Thủy kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
+title: "Bar Cần Thơ: 8 club, sky bar, quán bia Ninh Kiều nên đi"
+description: "Bar Cần Thơ nào đáng đi? 8 club, beer club, sky bar và quán cocktail ở Ninh Kiều kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
 keyword: "bar cần thơ"
 date: 2026-11-12
-updated: 2026-12-15
+updated: 2026-12-24
 cover: /img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp
 coverAlt: "Bar Cần Thơ trên sân thượng nhìn ra thành phố về đêm"
 tags: [Cần Thơ, Club, Cocktail bar]
 city: ct
-bars: [inu-beer-club-va-lounge, golf-club, 777-club, xk-club, knight-beer-club, mode-dj-lounge, iris-sky-bar, hiraeth-cocktail-bar-va-kitchen, deja-vu-cocktail-va-wine-bar, legi-cocktails-va-dining, tiem-bia-nha-an]
+bars: [777-club, xk-club, knight-beer-club, thon-yang-ky, iris-sky-bar, holiday-one-sky-bar, deja-vu-cocktail-va-wine-bar, tiem-bia-nha-an]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Bar Cần Thơ gần như đều ở quận Ninh Kiều: club và beer club lớn tập trung ở phường Cái Khế, sky bar và lounge DJ ở phường Xuân Khánh, quán cocktail yên tĩnh nằm quanh hồ Xáng Thổi và quận Bình Thủy. Muốn quẩy có 777 Club, Golf Club, INU Beer Club; muốn ngắm thành phố từ trên cao có Iris Sky Bar; muốn ngồi nói chuyện có Hiraeth, Déjà Vu. Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên, gọi 0838 000 222 để giữ bàn, không cần cọc.
+> **Trả lời nhanh:** Bar Cần Thơ gần như đều ở quận Ninh Kiều: club và beer club lớn tập trung ở phường Cái Khế, sky bar ở phường Xuân Khánh, quán cocktail yên tĩnh nằm quanh hồ Xáng Thổi. Muốn quẩy có 777 Club, XK Club, Knight Beer Club; muốn ngắm thành phố từ trên cao có Iris Sky Bar, Holiday One Sky Bar; muốn ngồi nói chuyện có Déjà Vu. Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên, gọi 0838 000 222 để giữ bàn, không cần cọc.
 
-**Bar Cần Thơ** tập trung gần như hết ở quận Ninh Kiều, quanh các trục Trần Văn Khéo, Lê Lợi, Trần Phú và đường 30 Tháng 4, gần bến Ninh Kiều. Thành phố miền Tây có nhiều beer club và club lớn với DJ, ca sĩ khách mời, bên cạnh vài sky bar và quán cocktail yên tĩnh cho buổi tối nhẹ nhàng. Bài này gom 11 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+**Bar Cần Thơ** tập trung gần như hết ở quận Ninh Kiều, quanh các trục Trần Văn Khéo, Lê Lợi, Trần Phú và đường 30 Tháng 4, gần bến Ninh Kiều. Thành phố miền Tây có nhiều beer club và club lớn với DJ, ca sĩ khách mời, bên cạnh vài sky bar và quán cocktail yên tĩnh cho buổi tối nhẹ nhàng. Bài này gom 8 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Cần Thơ](/blog/countdown-can-tho/): nhạc hội và pháo hoa tại Công viên Sông Hậu, cách hỏi bàn rooftop và cocktail bar.
 
 ## Bar Cần Thơ tập trung ở đâu?
 
 - **Phường Cái Khế (Lê Lợi, Trần Phú, Trần Văn Khéo):** khu tập trung club và beer club lớn.
-- **Đường 30 Tháng 4, phường Xuân Khánh:** trục đường chính có lounge DJ và sky bar trong khách sạn.
-- **Quanh hồ Xáng Thổi, hồ Bún Xáng và quận Bình Thủy:** quán cocktail, quán bia yên tĩnh hơn.
+- **Đường 30 Tháng 4, phường Xuân Khánh:** trục đường chính có sky bar trong khách sạn.
+- **Quanh hồ Xáng Thổi và hồ Bún Xáng:** quán cocktail, quán bia yên tĩnh hơn.
 
 Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/).
 
 ## Beer club và club sôi động
-
-### INU Beer Club & Lounge
-
-[INU Beer Club & Lounge](/bar/inu-beer-club-va-lounge/) ở 81A Trần Phú, phường Cái Khế, kết hợp beer club và lounge. Không gian rộng, có tầng lửng và quầy bar trung tâm, dàn âm thanh tốt, thường tổ chức sự kiện hằng tuần với DJ và nghệ sĩ khách mời.
-
-- Giờ mở cửa: 16:00 – 01:00
-- Phù hợp: giới trẻ, nhóm tổ chức sinh nhật
-- Mức chi tham khảo: từ 600.000đ/người
-
-![INU Beer Club & Lounge trên đường Trần Phú, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-04-topchill.webp)
-
-### Golf Club
-
-[Golf Club](/bar/golf-club/) ở 16A Lê Lợi, phường Cái Khế, thường được nhắc tới trong nhóm club lớn của thành phố. Club đầu tư âm thanh, ánh sáng nhập khẩu, DJ chơi nhạc điện tử, nội thất trẻ trung.
-
-- Mức chi tham khảo: từ 500.000đ/người
 
 ### 777 Club
 
@@ -53,21 +37,21 @@ Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/).
 
 [XK Club](/bar/xk-club/) ở 108B Trần Văn Khéo. Theo nhận xét của khách, club thường mời ca sĩ từ Sài Gòn về biểu diễn, có DJ, shisha và đĩa trái cây. Khách phần nhiều ở độ tuổi trưởng thành, hợp người thích nghe nhạc, giao lưu.
 
+- Lưu ý: khi rà ngày 24/12/2026 chưa thấy hồ sơ quán trên Google Maps, gọi 0838 000 222 hỏi quán còn nhận khách trước khi đi
 - Mức chi tham khảo: từ 550.000đ/người
 
 ### Knight Beer Club
 
 [Knight Beer Club](/bar/knight-beer-club/) ở 27 Lê Lợi, phường Cái Khế, không gian rộng, bàn đặt thoáng, nhạc mạnh, có shisha, nhân viên được khách khen nhiệt tình.
 
+- Lưu ý: khi rà ngày 24/12/2026 chưa thấy hồ sơ quán trên Google Maps, gọi 0838 000 222 hỏi quán còn nhận khách trước khi đi
 - Mức chi tham khảo: từ 450.000đ/người
 
-### Mode DJ Lounge
+### Thôn Yang Kỳ
 
-[Mode DJ Lounge](/bar/mode-dj-lounge/) ở 354 đường 30 Tháng 4, phường Xuân Khánh. Khách nhận xét âm thanh và ánh sáng khá tốt, nhạc DJ mạnh, đôi khi có ca sĩ từ Sài Gòn về biểu diễn.
+[Thôn Yang Kỳ](/bar/thon-yang-ky/) là quán bia phong cách làng quê ở phường Cái Khế. Không gian hoài cổ với họa tiết truyền thống, sân mở và nhiều cây xanh. Hợp nhóm bạn đông người hoặc bữa tối cùng gia đình. Giờ mở cửa: gọi 0838 000 222 để xác nhận.
 
-- Mức chi tham khảo: từ 350.000đ/người
-
-![Mode DJ Lounge trên đường 30 Tháng 4, Cần Thơ](/img/bars/ct/33-mode-dj-lounge/mode-dj-lounge-lounge-can-tho-khong-gian-01-topchill.webp)
+- Mức chi tham khảo: từ 300.000đ/người
 
 ## Sky bar ngắm thành phố
 
@@ -77,13 +61,18 @@ Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/).
 
 - Mức chi tham khảo: từ 450.000đ/người
 
-## Cocktail bar và quán yên tĩnh
+![Sân thượng Iris Sky Bar nhìn ra thành phố, Cần Thơ](/img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp)
 
-### Hiraeth Cocktail Bar & Kitchen
+### Holiday One Sky Bar
 
-[Hiraeth Cocktail Bar & Kitchen](/bar/hiraeth-cocktail-bar-va-kitchen/) ở 199 Nguyễn Thị Minh Khai, cách bến Ninh Kiều không xa. Quán hơi khuất khỏi đường đông, mang cảm giác speakeasy hiện đại với sofa, ánh nến, mở đến khuya.
+[Holiday One Sky Bar](/bar/holiday-one-sky-bar/) ở tầng 15 khách sạn Holiday One, phường Cái Khế. Có phòng lạnh bên trong, sân thượng ngoài trời, hồ bơi nhỏ và quầy bar. Hợp ngồi uống nước, ngắm thành phố thoáng đãng vào buổi tối.
 
-- Mức chi tham khảo: từ 400.000đ/người
+- Lưu ý: Google Maps chỉ có hồ sơ khách sạn, chưa thấy hồ sơ riêng của sky bar (xem 24/12/2026), gọi 0838 000 222 hỏi trước khi đi
+- Mức chi tham khảo: từ 450.000đ/người
+
+![Hồ bơi và sân thượng Holiday One Sky Bar về đêm, Cần Thơ](/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp)
+
+## Cocktail bar và quán ngồi chill
 
 ### Déjà Vu - Cocktail & Wine Bar
 
@@ -95,33 +84,25 @@ Xem toàn bộ danh sách tại trang [bar Cần Thơ](/bar-can-tho/).
 
 ![Déjà Vu Cocktail & Wine Bar nhìn ra hồ Xáng Thổi, Cần Thơ](/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-01-topchill.webp)
 
-### LEGI Cocktails & Dining
-
-[LEGI Cocktails & Dining](/bar/legi-cocktails-va-dining/) ở 160 Đồng Văn Cống, quận Bình Thủy. Ban ngày là quán cà phê, buổi tối chuyển sang cocktail đặc trưng cùng món khai vị và món chính, phong cách châu Âu cổ điển.
-
-- Giờ mở cửa: 19:00 – 23:30
-- Mức chi tham khảo: từ 350.000đ/người
-
 ### Tiệm Bia Nhà An
 
 [Tiệm Bia Nhà An](/bar/tiem-bia-nha-an/) là quán bia bình dân ngoài trời bên hồ Bún Xáng, phường An Khánh, có bia lên men từ trái cây dễ uống. Hợp nhóm bạn muốn ngồi chill bên hồ.
 
+- Giờ mở cửa: gọi 0838 000 222 để xác nhận trước khi đi
 - Mức chi tham khảo: từ 400.000đ/người
 
 ## So sánh nhanh bar Cần Thơ
 
 | Bar | Loại hình | Địa chỉ | Mức chi tham khảo |
 |---|---|---|---|
-| INU Beer Club & Lounge | Beer club | 81A Trần Phú | Từ 600k/người |
-| Golf Club | Club | 16A Lê Lợi | Từ 500k/người |
 | 777 Club | Club | 127 Trần Văn Khéo | Từ 400k/người |
 | XK Club | Club | 108B Trần Văn Khéo | Từ 550k/người |
 | Knight Beer Club | Beer club | 27 Lê Lợi | Từ 450k/người |
-| Mode DJ Lounge | Lounge DJ | 354 đường 30/4 | Từ 350k/người |
+| Thôn Yang Kỳ | Quán bia | Phường Cái Khế | Từ 300k/người |
 | Iris Sky Bar | Sky bar | 224 đường 30/4 | Từ 450k/người |
-| Hiraeth | Cocktail bar | 199 Nguyễn Thị Minh Khai | Từ 400k/người |
+| Holiday One Sky Bar | Sky bar | Phường Cái Khế | Từ 450k/người |
 | Déjà Vu | Cocktail, vang | 142 Huỳnh Cương | Từ 300k/người |
-| LEGI | Cocktail, ăn tối | 160 Đồng Văn Cống | Từ 350k/người |
+| Tiệm Bia Nhà An | Quán bia | Phường An Khánh | Từ 400k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
 
@@ -148,7 +129,7 @@ Phần lớn ở quận Ninh Kiều, quanh Trần Văn Khéo, Lê Lợi, Trần 
 
 ### Cần Thơ có sky bar không?
 
-Có. Iris Sky Bar trên sân thượng khách sạn Iris (224 đường 30 Tháng 4) nhìn toàn cảnh thành phố về đêm.
+Có. Iris Sky Bar trên sân thượng khách sạn Iris (224 đường 30 Tháng 4) nhìn toàn cảnh thành phố về đêm. Holiday One Sky Bar ở tầng 15 khách sạn Holiday One cũng là một lựa chọn.
 
 ### Đi bar ở Cần Thơ hết bao nhiêu tiền?
 
@@ -156,7 +137,7 @@ Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên c
 
 ### Club nào ở Cần Thơ có ca sĩ biểu diễn?
 
-Theo thông tin tổng hợp, 777 Club, XK Club, INU Beer Club và Mode DJ Lounge thường có ca sĩ hoặc nghệ sĩ khách mời. Lịch có thể đổi, bạn nên gọi tổng đài xác nhận.
+Theo thông tin tổng hợp, 777 Club và XK Club thường có ca sĩ hoặc nghệ sĩ khách mời. Lịch có thể đổi, bạn nên gọi tổng đài xác nhận.
 
 ### Đặt bàn bar Cần Thơ qua TopChill có cần cọc không?
 

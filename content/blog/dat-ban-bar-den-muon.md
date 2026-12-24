@@ -54,6 +54,8 @@ Hỏi giờ nhận khách của phần đã đặt, có được vào sau khi ch
 
 Nếu bàn không còn được xác nhận, hãy xin phương án thay thế trước khi đưa cả nhóm tới. Ưu tiên một địa điểm đã trả lời rõ thay vì đổi liên tục sát giờ. Có thể xem [bar Hà Nội](/bar-ha-noi/) và chuẩn bị [đường về đêm 31/12](/blog/dem-31-12-ve-bang-gi/).
 
+![Sân thượng lát gạch ca rô, bàn thắp nến lúc chập tối ở Saigon Saigon Rooftop Bar, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
+
 ## Mẫu tin nhắn khi đặt và khi báo đến muộn
 
 > “Tôi đặt [quán], ngày [ngày], tên [tên], [số khách], giờ [giờ]. Nhờ xác nhận bàn, hạn nhận bàn và số liên hệ khi trễ. Nếu giờ đến thay đổi, tôi cần báo thế nào?”

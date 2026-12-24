@@ -36,6 +36,8 @@ Quán có bàn cao, quầy và chỗ ngồi ngoài trời. Nếu cần ngồi l�
 
 Quán có [thông báo Countdown 2027 ngày 31/12/2026](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html). Đó là lịch đêm 31/12, chưa phải lịch buổi tối 1/1. Có thể đọc [countdown Hà Nội](/blog/countdown-ha-noi/) nếu bạn cần lên cả hai buổi, nhưng phải ghi tách ngày khi đặt.
 
+![Sân thượng Cloud Sky Bar, Hà Nội nhìn từ trên cao, xung quanh là mái nhà phố cổ](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)
+
 ## Sài Gòn: Carmen Bar nếu muốn nghe biểu diễn
 
 [Carmen Bar](/bar/carmen-bar/) ở Quận 1 có nhạc sống Latin, Flamenco và nhạc Pháp. Đối với một tối lấy âm nhạc làm trọng tâm, hãy hỏi tên chương trình, giờ bắt đầu và khoảng thời gian có biểu diễn thay vì chỉ hỏi giờ mở quán.

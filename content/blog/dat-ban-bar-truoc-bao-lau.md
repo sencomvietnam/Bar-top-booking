@@ -3,11 +3,11 @@ title: "Đặt bàn bar trước bao lâu? Ngày thường, cuối tuần, ngày
 description: "Đặt bàn bar trước bao lâu là vừa? Gợi ý theo ngày thường, cuối tuần, dịp lễ và cỡ nhóm, kèm các mốc 1/1, Tết, Valentine 2027 và quán nhỏ nên giữ bàn sớm."
 keyword: "đặt bàn bar trước bao lâu"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Workshop14, cocktail bar nhỏ ở Tây Hồ, Hà Nội"
 tags: [Đặt bàn, Kinh nghiệm, Ngày lễ]
-bars: [workshop14, drinking-va-healing, b21-bar, social-club-rooftop-bar]
+bars: [workshop14, drinking-va-healing, social-club-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Không có một mốc chung cho mọi quán. Đây là gợi ý của ban biên tập, không phải số liệu của quán. Tối thường gọi trong ngày vẫn hợp lý; cuối tuần nên gọi trước khi chốt kế hoạch với bạn bè; dịp lễ và nhóm đông thì gọi ngay khi biết ngày và số người. Quán nhỏ, ít chỗ thì giữ bàn sớm hơn quán lớn. Đặt qua TopChill không cần cọc.
@@ -34,7 +34,7 @@ Bảng dưới là gợi ý của ban biên tập, bạn có thể gọi sớm h
 | Thứ Sáu, thứ Bảy | Gọi trước khi chốt kế hoạch, đừng đi thẳng | Giữ bàn trước vì khó ghép sát giờ | Chốt số người rồi gọi sớm, có quán dự phòng |
 | Dịp lễ, Tết, Valentine | Hỏi ngay khi chốt lịch, nhiều quán bán gói riêng | Gọi ngay khi có danh sách người đi | Gọi sớm nhất có thể, cử một người đứng ra đặt |
 
-Vài quán có ghi mốc riêng: [Skylight Nha Trang](https://skylightnhatrang.com/faq/) khuyên đặt trước ít nhất 24 giờ và vẫn nhận gọi hỏi trong ngày; Mytour thì khuyên đặt [B21 Bar](/bar/b21-bar/) ở Đà Lạt trước 3–4 tiếng cho buổi tối (xem ngày 23/12/2026).
+Vài quán có ghi mốc riêng: [Skylight Nha Trang](https://skylightnhatrang.com/faq/) khuyên đặt trước ít nhất 24 giờ và vẫn nhận gọi hỏi trong ngày.
 
 Nếu bạn còn chưa chốt được ngày, vẫn nên gọi hỏi tình trạng bàn. Tổng đài TopChill nhận cuộc gọi 24/7 ở số 0838 000 222, hỏi trước không mất gì và không cần cọc.
 
@@ -47,11 +47,9 @@ Trang quán của TopChill có vài lời nhắc cụ thể, bạn nên đọc k
 
 ![Không gian Drinking & Healing, cocktail bar speakeasy ở Quận 1, Sài Gòn](/img/bars/sg/182-drinking-healing/drinking-healing-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
-- [B21 Bar](/bar/b21-bar/), trung tâm Đà Lạt. Trang quán ghi buổi tối thường kín bàn và nhóm đông nên đặt trước. Giờ mở cửa chưa được quán xác nhận, bạn gọi hỏi trước khi đi; mức chi tham khảo 400.000đ – 700.000đ.
-
 Quán lớn hoặc quán nhiều tầng thường linh hoạt hơn, nhưng "thường" không phải là bảo đảm. Hãy gọi hỏi cho chắc.
 
-![Quầy bar và kệ rượu nhiều tầng tại B21 Bar, Đà Lạt](/img/bars/dl/43-b21-bar/b21-bar-pub-da-lat-khong-gian-06-topchill.webp)
+![Góc ngồi gỗ ấm tại Workshop14, cocktail bar nhỏ ở Tây Hồ, Hà Nội](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
 
 ## Các mốc cần gọi sớm trong mùa lễ sắp tới
 

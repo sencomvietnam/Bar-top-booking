@@ -31,6 +31,8 @@ Người đứng ra tổ chức hay mắc một lỗi: nghĩ sẵn một buổi 
 
 Một buổi tiệc độc thân tốt là buổi mà người sắp cưới sáng hôm sau nhớ lại vẫn thấy dễ chịu. Mọi quyết định sau đó, từ quán đến giờ giấc, nên xuất phát từ mấy câu trả lời này.
 
+![The Enigma Mansion, cocktail bar ở Sài Gòn: phòng trần cao, sofa da và bàn dài cho nhóm](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+
 ## Chọn ngày và không gian cho cả nhóm
 
 **Ngày giờ.** Bạn có thể cân nhắc tổ chức trước ngày cưới một đến hai tuần để có thời gian nghỉ ngơi, rồi điều chỉnh theo lịch của người sắp cưới và khách quan trọng. Gần đám cưới thì lịch của chú rể, cô dâu và cả gia đình dày lên, nên đừng dồn sát ngày. Hãy gửi vài phương án ngày vào nhóm chat và chọn ngày nhiều người đi được nhất, ưu tiên người sắp cưới và người ở xa về. Cuối tuần dễ đông hơn, nên đặt sớm hơn thường lệ.

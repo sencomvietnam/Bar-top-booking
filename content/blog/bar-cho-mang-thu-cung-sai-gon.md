@@ -63,6 +63,8 @@ Khi quán nói "được", đó mới là nửa câu trả lời. Nửa còn l�
 
 Nếu quán nói được nhưng không rõ khu nào, hỏi tiếp một câu: "Bàn ngoài sân hay bàn trong nhà ạ?". Câu trả lời cụ thể bao giờ cũng đáng tin hơn câu "được, bạn cứ tới".
 
+![Saigon Saigon Rooftop Bar, Sài Gòn: dãy bàn ghế gỗ ngoài trời sát lan can. Ảnh minh hoạ, chưa có thông tin về thú cưng](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp)
+
 ## Chuẩn bị để chuyến đi không phiền ai
 
 Quán cho vào thì bàn bên cạnh vẫn có thể không quen với chó. Vài việc nhỏ giúp cả hai phía thoải mái:

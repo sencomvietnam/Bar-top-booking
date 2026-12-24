@@ -22,6 +22,8 @@ Còn vé vào cửa là quyền bước qua cửa, và đôi khi kèm vài thứ
 
 Free flow cũng không giống refill. Refill thường là châm lại một loại đồ uống như nước lọc hay trà đá. Free flow có nhiều loại đồ uống trong cùng một gói.
 
+![Saigon Saigon Rooftop Bar, Sài Gòn: quầy bar cong sáng đèn, bàn ghế gỗ quanh phòng](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp)
+
 ## Đọc danh sách món và thời lượng
 
 Khi quán nói "đồ uống không giới hạn", hãy hỏi lại hai câu: gồm những món nào, và tính giờ từ lúc nào.

@@ -74,6 +74,8 @@ Giữ bàn lounge Vũng Tàu tối nay
 Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn trống, chỗ ngồi đẹp và giữ chỗ giúp bạn, không cần cọc.
 :::
 
+![Quầy đỏ dài và hàng ghế cao tại U.S Bar – The Art Of Mixology, Vũng Tàu](/img/bars/vt/203-u-s-bar-the-art-of-mixology/u-s-bar-the-art-of-mixology-lounge-vung-tau-khong-gian-01-topchill.webp)
+
 ## Kinh nghiệm đặt bàn lounge Vũng Tàu
 
 1. **Đặt trước cuối tuần**, nhất là nếu muốn bàn nhìn ra biển hoặc đi nhóm đông.
