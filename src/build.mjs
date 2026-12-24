@@ -1238,6 +1238,7 @@ function ghepPage() {
   const NT = CFG.ntfyTopic || '';
   const LIVE = !!NT;
   const cfg = ghepCfg();
+  const H = tienIchImages('ghep-ban/');
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
   <header class="post-head gb-head">
@@ -1280,9 +1281,10 @@ function ghepPage() {
     <ul><li>Chỉ dành cho người từ 18 tuổi, quán có thể kiểm tra CCCD.</li><li>Số điện thoại và tin nhắn trong bàn được mã hoá, chỉ người trong bàn và tổng đài TopChill đọc được. Không đăng số điện thoại, link, mạng xã hội trong ghi chú công khai.</li><li>Nghiêm cấm môi giới, mua bán dâm, gạ gẫm, quấy rối. TopChill xoá tin và chặn số vi phạm.</li><li>Gặp mặt ở nơi công cộng, tự giữ đồ uống của mình, về bằng taxi hoặc xe công nghệ.</li><li>Gặp sự cố, gọi ngay tổng đài ${esc(CFG.hotline)}.</li></ul>
   </div>
 </div></section>
+${hubGallery(H, 'Ảnh không gian bar, club có thể chọn khi ghép bàn')}
 <script>window.GB_CFG=${JSON.stringify(cfg).replace(/</g, '\\u003c')};</script><script src="${href('assets/ghep.js')}?v=${STAMP}" defer></script>`;
   const ld = [breadcrumbLd(crumbs)];
-  write('ghep-ban/index.html', page({ title: 'Ghép bàn đi bar: bàn nam tìm nữ, bàn nữ tìm nam | TopChill', desc: 'Ghép bàn đi bar, club online: bàn nam cần thêm nữ, bàn nữ cần thêm nam. Xin vào bàn, chủ bàn tự duyệt, tổng đài TopChill giữ bàn, không cần cọc.', pathRel: 'ghep-ban/', ...withPageImg('ghep-ban/', 'Ghép bàn đi bar', ld), active: 'ghep-ban/' }, body, { mcta: mctaBar('Đăng bàn ghép', '#dang-tin') }));
+  write('ghep-ban/index.html', page({ title: 'Ghép bàn đi bar: bàn nam tìm nữ, bàn nữ tìm nam | TopChill', desc: 'Ghép bàn đi bar, club online: bàn nam cần thêm nữ, bàn nữ cần thêm nam. Xin vào bàn, chủ bàn tự duyệt, tổng đài TopChill giữ bàn, không cần cọc.', pathRel: 'ghep-ban/', ...withPageImg('ghep-ban/', 'Ghép bàn đi bar', ld, { H }), active: 'ghep-ban/' }, body, { mcta: mctaBar('Đăng bàn ghép', '#dang-tin') }));
 }
 
 /* ================= KARAOKE / KTV (tách riêng khỏi bar) ================= */
@@ -1340,7 +1342,7 @@ function pickHero(list) {
 }
 // Ảnh không đưa vào bộ ảnh trang tổng hợp: trùng ảnh khác của cùng quán, cận ly, cận dọc (24/12/2026). Trang quán vẫn giữ.
 const HUB_BO = new Set(seoList('anh-khong-vao-bo-anh.txt'));
-function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel) } = {}) {
+function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel), chon = [] } = {}) {
   // Ảnh chính ưu tiên quán chắc còn mở; không quán nào có ảnh hợp lệ thì mới lấy như cũ.
   let hero = pickHero(bars.filter(b => !b.status && !CHUA_CHAC.has(b.slug))) || pickHero(bars);
   if (hero) HERO_USED.add(hero.src);
@@ -1352,7 +1354,9 @@ function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel) 
   // Bộ ảnh chỉ lấy quán chắc còn mở.
   bars = bars.filter(b => !b.status && !CHUA_CHAC.has(b.slug));
   if (gallery) {
-    for (const b of bars) { if (gal.length >= 5) break; if (hero && b === hero.b) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
+    // Ảnh chọn tay (chon) đứng trước, vẫn qua đủ bộ lọc; ảnh nào không còn hợp lệ thì các vòng dưới lấy ảnh khác bù vào.
+    for (const s of chon) for (const b of bars) { const m = realImgs(b, 800).find(x => x.src === s && !used.has(s)); if (m) { gal.push(m); used.add(s); break; } }
+    for (const b of bars) { if (gal.length >= 5) break; if ((hero && b === hero.b) || gal.some(m => m.b === b)) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
     // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 5 (lưới .gal 5 ô).
     for (const b of bars) { if (gal.length >= 5) break; for (const m of realImgs(b, 800)) { if (gal.length >= 5) break; if (!used.has(m.src)) { gal.push(m); used.add(m.src); } } }
     // Vẫn dưới 3 ảnh ngang: nhận thêm ảnh vuông, ảnh dọc rộng ≥800px, mỗi quán một ảnh trước.
@@ -1366,6 +1370,22 @@ function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel) 
 }
 /* Trang không có danh sách quán riêng (trang chủ, khám phá, ghép bàn, sơ đồ web, blog, giới thiệu…): ảnh chính là ảnh sạch của quán xếp đầu. */
 const pageImages = (pathRel, list, opt = {}) => hubImages(pathRel, list || ranked(BARS), { gallery: false, ...opt });
+/* Bộ ảnh toàn cảnh chọn tay cho hai trang tiện ích (24/12/2026). Không đụng HERO_USED nên ảnh chính các trang khác giữ nguyên. */
+const ANH_TIEN_ICH = {
+  'ghep-ban/': [
+    '/img/bars/hn/282-hk-beer/hk-beer-cau-giay-club-ha-noi-khong-gian-10-topchill.webp',
+    '/img/bars/ql/161-h-club/h-club-club-ha-long-khong-gian-09-topchill.webp',
+    '/img/bars/nt/131-paradise-club/paradise-club-club-nha-trang-khong-gian-09-topchill.webp',
+    '/img/bars/sg/222-weeknd-sgn/weeknd-sgn-club-sai-gon-khong-gian-07-topchill.webp',
+    '/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-09-topchill.webp'],
+  'diem-topchill/': [
+    '/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-07-topchill.webp',
+    '/img/bars/hn/323-noah-beer/noah-beer-club-ha-noi-khong-gian-09-topchill.webp',
+    '/img/bars/dl/315-monaco-bar-restaurant/monaco-bar-restaurant-club-da-lat-khong-gian-09-topchill.webp',
+    '/img/bars/sg/238-bam-bam/bam-bam-lounge-sai-gon-khong-gian-12-topchill.webp',
+    '/img/bars/dn/230-adm-club/adm-club-da-nang-club-da-nang-khong-gian-09-topchill.webp'],
+};
+const tienIchImages = pathRel => pageImages(pathRel, null, { gallery: true, chon: ANH_TIEN_ICH[pathRel] });
 /* og:image + primaryImageOfPage/image cho trang đó: thêm nút WebPage riêng, hoặc gộp vào nút trang đã có (into). Không có ảnh sạch: giữ ảnh cũ (fallback). */
 const withPageImg = (pathRel, name, ld, { list, type = 'WebPage', into, fallback, H = pageImages(pathRel, list) } = {}) => {
   if (!H.hero) return { image: fallback, ld };
@@ -1909,6 +1929,7 @@ function tcBlock(b) {
 function tcPage() {
   const crumbs = [['Trang chủ', ''], ['Điểm TopChill', 'diem-topchill/']];
   const scored = BARS.filter(b => b.tc);
+  const H = tienIchImages('diem-topchill/');
   const body = `
 <div class="wrap narrow">${crumbsHtml(crumbs)}
   <header class="post-head"><span class="eyebrow">Phương pháp</span><h1>Điểm TopChill là gì?</h1>
@@ -1923,10 +1944,11 @@ function tcPage() {
     <p>Có. Điểm được tính lại mỗi khi thông tin quán cập nhật. Chủ quán thấy thông tin chưa đúng có thể gọi ${esc(CFG.hotline)} để TopChill kiểm tra lại. Quán trả phí hay không <b>không ảnh hưởng</b> đến điểm.</p>
     <p>Hiện có ${scored.length} quán được chấm điểm. Xem danh sách tại <a href="${href('kham-pha/')}">Khám phá bar</a>.</p>
   </div>
-</div>`;
+</div>
+${hubGallery(H, 'Ảnh không gian một số quán đã được chấm điểm')}`;
   const title = 'Điểm TopChill: cách chấm điểm bar, club theo 4 tiêu chí', desc = 'Điểm TopChill là điểm biên tập thang 10 chấm theo không gian, âm nhạc, giá và vị trí của từng bar, club. Không phải đánh giá của khách.';
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': url('diem-topchill/') + '#webpage', name: title, description: desc, url: url('diem-topchill/'), inLanguage: 'vi-VN', isPartOf: { '@id': SITE + '/#website' }, publisher: { '@id': SITE + '/#org' } }, breadcrumbLd(crumbs)];
-  write('diem-topchill/index.html', page({ title, desc, pathRel: 'diem-topchill/', ...withPageImg('diem-topchill/', title, ld, { into: ld[0] }) }, body));
+  write('diem-topchill/index.html', page({ title, desc, pathRel: 'diem-topchill/', ...withPageImg('diem-topchill/', title, ld, { into: ld[0], H }) }, body));
 }
 function aboutPage() {
   const crumbs = [['Trang chủ', ''], ['Giới thiệu', 'gioi-thieu/']];
