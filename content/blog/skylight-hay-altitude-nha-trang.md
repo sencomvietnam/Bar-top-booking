@@ -2,8 +2,8 @@
 title: "Skylight hay Altitude Nha Trang: chọn rooftop nào?"
 description: "So Skylight và Altitude Nha Trang về giờ thường lệ, vé vào cửa, không khí và chỗ ngồi; mẫu hỏi riêng đêm 31/12 hoặc tối 1/1 trước khi đặt."
 keyword: "Skylight hay Altitude Nha Trang"
-date: 2026-12-25
-updated: 2026-12-23
+date: 2026-12-24
+updated: 2026-12-24
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
 coverAlt: "Khách bên quầy Skylight Nha Trang dưới ánh đèn sân thượng về đêm"
 tags: [Nha Trang, Rooftop, So sánh]
@@ -11,7 +11,7 @@ city: nt
 bars: [skylight-nha-trang, altitude-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Skylight đáng tìm hiểu nếu nhóm ưu tiên rooftop có DJ và không khí tiệc. Altitude đáng cân nhắc nếu bạn muốn ngồi uống cocktail, ngắm vịnh trong không gian bar khách sạn. Giờ thường lệ đang công bố lần lượt là 17:00–00:45 và 17:00–00:00. Giá vé, bàn và lịch 31/12 hoặc 1/1 hãy gọi hỏi trước.
+> **Trả lời nhanh:** Skylight hợp nhóm muốn nghe DJ trên sân thượng; Altitude hợp buổi ngồi ngắm vịnh ở bar khách sạn. Altitude có giờ thường lệ 17:00–00:00. Với Skylight, gọi 0838 000 222 xác nhận giờ. Lịch đêm 31/12 hoặc tối 1/1 cần hỏi riêng, không dùng giờ thường ngày thay lịch lễ.
 
 Nội dung dành cho người từ 18 tuổi trở lên. Chọn **Skylight hay Altitude Nha Trang** nên bắt đầu từ cách bạn muốn dành buổi tối. Thông tin lấy từ trang của hai nơi, xem ngày 23/12/2026; đây là bài so sánh, không phải bài trải nghiệm tại chỗ.
 
@@ -20,12 +20,12 @@ Nội dung dành cho người từ 18 tuổi trở lên. Chọn **Skylight hay A
 | Tiêu chí | Skylight Nha Trang | Altitude Rooftop Bar |
 |---|---|---|
 | Hướng trải nghiệm | Rooftop Beach Club, DJ, không gian mở | Cocktail, âm nhạc tuyển chọn, nhìn ra vịnh |
-| Giờ thường lệ | 17:00–00:45 (nên hỏi lại ngày mở trong tuần) | 17:00–00:00 (hằng ngày) |
+| Giờ thường lệ | Gọi 0838 000 222 xác nhận giờ | 17:00–00:00 (hằng ngày) |
 | Vé vào cửa | Giá thay đổi theo thời điểm, cần hỏi | Khách sạn chưa công bố, cần hỏi |
 | Hợp với | Nhóm muốn nghe DJ, có hoạt động | Cặp đôi hoặc nhóm muốn ngồi ngắm cảnh |
 | Lịch 31/12 và tối 1/1 | Gọi xác nhận từng ngày | Gọi xác nhận từng ngày |
 
-Khác biệt về giờ thường lệ không đủ để quyết định cả tối. Hãy hỏi giờ nhận khách cuối và khung chương trình bạn quan tâm, vì việc quán còn mở chưa bảo đảm mọi dịch vụ vẫn phục vụ.
+Giờ thường lệ không đủ để quyết định cả tối. Hãy hỏi giờ nhận khách cuối và khung chương trình bạn quan tâm, vì việc quán còn mở chưa bảo đảm mọi dịch vụ vẫn phục vụ.
 
 ## Skylight: ưu tiên khi muốn rooftop có DJ
 
@@ -34,6 +34,10 @@ Khác biệt về giờ thường lệ không đủ để quyết định cả t
 Nếu muốn vừa ngắm cảnh vừa nghe nhạc, hỏi vị trí bàn, khu vực được sử dụng và giờ của từng phần. [FAQ Skylight](https://skylightnhatrang.com/faq/) phân biệt giờ Rooftop Beach Club với Skydeck, Skywalk; đừng mặc định tất cả khu vực cùng đóng cửa.
 
 ![Toàn cảnh sân thượng và tháp Skylight Nha Trang lúc chạng vạng](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-02-topchill.webp)
+*Toàn cảnh sân thượng và tháp Skylight Nha Trang lúc chạng vạng.*
+
+![Skylight Nha Trang: quầy ngoài trời đông khách, tháp sáng đèn và tia laser ban đêm](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
+*Skylight Nha Trang: khu quầy ngoài trời về đêm.*
 
 Bạn nên hỏi rõ quán có giữ đúng vị trí bàn bạn chọn hay chỉ ghi chú yêu cầu, nhất là khi cần chỗ nhìn sân khấu hoặc ngồi xa loa.
 
@@ -42,6 +46,7 @@ Bạn nên hỏi rõ quán có giữ đúng vị trí bàn bạn chọn hay ch�
 [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/) thuộc Sheraton Nha Trang. [Trang Marriott của khách sạn](https://www.marriott.com/en-us/hotels/nhasi-sheraton-nha-trang-hotel-and-spa/dining/?hydration=false) giới thiệu cocktail thủ công, âm nhạc tuyển chọn và tầm nhìn ra vịnh; giờ thường lệ 17:00–00:00, trang phục smart casual.
 
 ![Quầy trắng, ghế cao và cửa kính Altitude Rooftop Bar, Nha Trang](/img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp)
+*Quầy trắng, ghế cao và cửa kính Altitude Rooftop Bar, Nha Trang.*
 
 Nếu ưu tiên trò chuyện, hãy hỏi khung giờ và khu bàn ít ồn. Muốn ngồi ngoài trời, hỏi phương án khi thời tiết thay đổi; muốn ngồi trong nhà, hỏi hướng nhìn thực tế.
 
