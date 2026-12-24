@@ -67,6 +67,8 @@ Với quán nhỏ, hãy hỏi chính xác ngày mở cửa, giờ hoạt động
 
 Nếu muốn xem thêm quán, hãy mở trang [bar Hà Nội](/bar-ha-noi/) và [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/). Đi biển dịp Tết, xem cách kiểm lịch ở [Đà Nẵng](/blog/bar-mo-tet-da-nang-2027/).
 
+![TopChill: sân thượng nhiều tầng, sofa xanh và cây cảnh lúc hoàng hôn ở Lighthouse Sky Bar, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
+
 ## Phụ thu, menu và điều kiện giữ bàn
 
 Dịp lễ, nhiều quán thay đổi cách tính tiền. TopChill không có dữ liệu phụ thu Tết 2027 của quán nào, nên đây là danh sách để bạn hỏi, không phải thông tin đã xác nhận:

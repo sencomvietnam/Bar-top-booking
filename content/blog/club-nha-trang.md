@@ -72,6 +72,8 @@ Giữ bàn club Nha Trang tối nay
 Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
 :::
 
+![Skylight Nha Trang, rooftop bar ở Nha Trang: quầy bar đông khách dưới các luồng đèn xanh trên sân thượng](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
+
 ## Kinh nghiệm đi club Nha Trang
 
 1. **Ở khách sạn Trần Phú** thì đi bộ được tới Paradise và HK Club.

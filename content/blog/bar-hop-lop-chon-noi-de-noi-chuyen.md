@@ -36,6 +36,8 @@ Nếu phần lớn là "ngồi lâu, nói chuyện", chọn pub, cocktail bar ha
 - **Chọn quán mở sớm nếu muốn có người ngồi trước.** Giờ mở khác nhau rất nhiều: có pub mở từ 11:00, có speakeasy mở từ 18:00 hoặc 19:00. Người đến sớm sẽ phải đợi ở ngoài nếu quán chưa mở.
 - **Cho phép "ở lại ngắn".** Đặt bàn gần cửa hoặc khu dễ ra vào để người ghé một lát không phải đi xuyên cả quán.
 
+![TopChill: bàn cao ghế đỏ sát tường kính nhìn thành phố, EON Heli Bar, Sài Gòn](/img/bars/sg/177-eon-heli-bar/eon-heli-bar-lounge-sai-gon-khong-gian-02-topchill.webp)
+
 ## Chọn nơi đủ nói chuyện: ba ví dụ
 
 ### Heart of Darkness Craft Brewery: pub rộng, mở từ trưa (Sài Gòn)

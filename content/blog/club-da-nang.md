@@ -48,6 +48,8 @@ ADM Club gây chú ý với **hệ thống ánh sáng hiện đại và kiến t
 
 [Airdrop Club](/bar/airdrop-club/), [Karma Night Club Đà Nẵng](/bar/karma-night-club-da-nang/) và [For You Club](/bar/for-you-club/) đều thuộc Hải Châu, hợp nhóm bạn muốn quẩy ở trung tâm.
 
+![Airdrop Club, Đà Nẵng: sàn nhảy dưới các luồng đèn trắng, sân khấu ánh đỏ](/img/bars/dn/231-airdrop-club/airdrop-club-club-da-nang-khong-gian-09-topchill.webp)
+
 - Mức chi tham khảo: 500.000đ – 1.100.000đ/người
 - Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận trước khi đến
 - Đặt qua TopChill: không cần cọc, giảm 5% bill

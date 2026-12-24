@@ -35,6 +35,8 @@ Một ví dụ **giả định** để thấy cách tính ngược:
 
 Bạn tự thay mốc giờ theo tiệc của mình. Điều đáng làm là báo quán giờ đến dự kiến và giờ nhóm có thể đến muộn, để quán không giữ bàn theo một giờ cứng rồi cả hai bên cùng lúng túng. Cũng nên hỏi quán nhận khách đến mấy giờ và ngày hôm đó có sự kiện nào khiến không gian đông hơn bình thường không.
 
+![The Enigma Mansion, cocktail bar ở Sài Gòn: dãy ghế da có vách ngăn, bàn tròn thắp nến](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
+
 ## Ai đi tiếp: chốt số người và độ tuổi trước
 
 Số người quyết định gần hết lựa chọn chỗ ngồi. Nhóm nhỏ thường vừa một bàn sofa. Với nhóm đông, hãy báo số người và hỏi quán có thể xếp cả nhóm ngồi cùng nhau không; việc ghép bàn hay dùng khu riêng phụ thuộc sức chứa thực tế.

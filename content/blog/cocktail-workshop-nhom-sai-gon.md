@@ -30,6 +30,8 @@ Cần phân biệt hai thứ dễ nhầm:
 
 Nếu bạn chỉ muốn một tối vui khác thường, workshop trải nghiệm là đủ. Đừng kỳ vọng ra về là bartender, và cũng đừng chọn khóa nghề cho một nhóm chỉ muốn đi chơi.
 
+![STIR, cocktail bar ở Sài Gòn: quầy gỗ dài với một hàng ghế (ảnh không gian quán, không phải buổi workshop)](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+
 ## Xác định số người và thời lượng trước khi tìm
 
 Hai con số này quyết định gần hết việc còn lại, nên chốt sớm.

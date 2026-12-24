@@ -26,6 +26,8 @@ Khi cầm bill, đừng nhìn ngay con số cuối. Đọc lần lượt từ tr
 
 Ở menu, bạn sẽ thấy giá có khi ghi kèm dấu "++". Một số nơi dùng dấu này để báo còn cộng thêm khoản khác. Theo [Điều 29 Luật Giá](https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/19/469052-1773803880_v1_1773894429_signed.pdf#page=23), giá niêm yết phải bao gồm thuế, phí, lệ phí nếu có, nên hãy hỏi tổng thanh toán trước khi gọi món. Ví dụ với giá thật có trong bài [đi bar đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/).
 
+![Two Schmucks Hanoi, Hà Nội: quầy gỗ dài, sofa da sát tường và bartender đang pha chế](/img/bars/hn/370-two-schmucks/two-schmucks-hanoi-lounge-ha-noi-khong-gian-09-topchill.webp)
+
 ## Tip và phí phục vụ: khác nhau ở đâu
 
 | | Tip | Phí phục vụ |

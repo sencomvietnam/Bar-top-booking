@@ -29,6 +29,8 @@ Với nhóm 2–3 người, nên hỏi bàn nhỏ hoặc chỗ ngồi quầy tr�
 
 Một sofa không tự bảo đảm yên tĩnh; bàn đứng cũng chưa chắc gần sân khấu. Hãy nói rõ điều nhóm ưu tiên: nhìn rõ DJ, dễ nói chuyện, có đủ ghế ngồi hay tránh lối đi đông người. Nhờ người nhận bàn trả lời theo nhu cầu đó.
 
+![EON Heli Bar, lounge ở Sài Gòn: bàn cao và ghế đẩu nệm đỏ, kiểu chỗ hợp nhóm đứng ngồi linh hoạt](/img/bars/sg/177-eon-heli-bar/eon-heli-bar-lounge-sai-gon-khong-gian-01-topchill.webp)
+
 ## Trả tiền theo bàn hay theo đồ uống?
 
 Khi nhận báo giá, tách bốn câu hỏi. Có phí sử dụng bàn riêng không? Đồ uống tính theo món hay theo gói? Có mức chi tối thiểu không? Thuế, phí phục vụ và vé chương trình đã được tính chưa?

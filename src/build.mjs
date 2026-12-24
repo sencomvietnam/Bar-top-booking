@@ -1293,6 +1293,11 @@ const KTV = (DATA.ktv || []).filter(k => !k.hidden).map(k => ktvClean({ ...k, ar
 const seoReady = v => (v.imageSeo || []).length === (v.images || []).length && v.imageSeo.every((m, j) => m && m.src === v.images[j] && m.alt);
 for (const b of ALL_BARS) if (!seoReady(b)) b.imageSeo = buildImageSeo(b, { kind: 'bar', city: cityOf(b.city).name });
 for (const k of KTV) if (!seoReady(k)) k.imageSeo = buildImageSeo(k, { kind: 'ktv', city: 'Hà Nội' });
+/* Alt ảnh quán phải có tên thành phố (24/12/2026): thiếu thì thêm vào cuối, trước đuôi ", TopChill" nếu có. */
+{ const coTp = (alt, tp) => alt.toLowerCase().includes(tp.toLowerCase()) || (tp === 'Sài Gòn' && /hồ chí minh|tp\.? ?hcm|saigon/i.test(alt));
+  const them = (e, tp) => (e.imageSeo || []).forEach(m => { if (m.alt && !coTp(m.alt, tp)) m.alt = /,\s*TopChill\s*$/i.test(m.alt) ? m.alt.replace(/,\s*TopChill\s*$/i, `, ${tp}, TopChill`) : `${m.alt.replace(/[\s.]+$/, '')}, ${tp}`; });
+  for (const b of ALL_BARS) them(b, cityOf(b.city).name);
+  for (const k of KTV) them(k, 'Hà Nội'); }
 const SRC_META = new Map(); // đường dẫn ảnh -> imageSeo của quán/karaoke (bài blog tra nguồn ảnh)
 for (const e of [...ALL_BARS, ...KTV]) (e.imageSeo || []).forEach((m, i) => { const s = (e.images || [])[i] || m.src; if (s && !SRC_META.has(relImg(s))) SRC_META.set(relImg(s), m); });
 const ktvAddr = k => HIDE_ADDR ? [k.ward, k.area].filter(Boolean).join(', ') : (k.addr && k.addr.toLowerCase().includes(k.area.toLowerCase())) ? k.addr : [k.addr, k.area].filter(Boolean).join(', ');
@@ -1338,6 +1343,8 @@ function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel) 
     for (const b of bars) { if (gal.length >= 5) break; if (hero && b === hero.b) continue; const m = realImgs(b, 800).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
     // Ít quán có ảnh thật: lấy thêm ảnh khác của các quán trong danh sách (kể cả quán của ảnh chính) cho đủ 5 (lưới .gal 5 ô).
     for (const b of bars) { if (gal.length >= 5) break; for (const m of realImgs(b, 800)) { if (gal.length >= 5) break; if (!used.has(m.src)) { gal.push(m); used.add(m.src); } } }
+    // Vẫn dưới 3 ảnh ngang: nhận thêm ảnh vuông, ảnh dọc rộng ≥800px, mỗi quán một ảnh trước.
+    if (gal.length < 3) for (let v = 0; v < 3; v++) for (const b of bars) { if (gal.length >= 5) break; const m = realImgs(b, 800, 0.7).find(x => !used.has(x.src)); if (m) { gal.push(m); used.add(m.src); } }
     gal.splice(0, gal.length, ...gal.map(tidy));
   }
   const crops = hero && crop ? ratioCrops(hero.src) : [];
@@ -1348,8 +1355,7 @@ function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel) 
 /* Trang không có danh sách quán riêng (trang chủ, khám phá, ghép bàn, sơ đồ web, blog, giới thiệu…): ảnh chính là ảnh sạch của quán xếp đầu. */
 const pageImages = (pathRel, list, opt = {}) => hubImages(pathRel, list || ranked(BARS), { gallery: false, ...opt });
 /* og:image + primaryImageOfPage/image cho trang đó: thêm nút WebPage riêng, hoặc gộp vào nút trang đã có (into). Không có ảnh sạch: giữ ảnh cũ (fallback). */
-const withPageImg = (pathRel, name, ld, { list, type = 'WebPage', into, fallback } = {}) => {
-  const H = pageImages(pathRel, list);
+const withPageImg = (pathRel, name, ld, { list, type = 'WebPage', into, fallback, H = pageImages(pathRel, list) } = {}) => {
   if (!H.hero) return { image: fallback, ld };
   if (into) { Object.assign(into, pageImgLd(H, name)); return { image: H.og, ld }; }
   return { image: H.og, ld: [...ld, hubPageLd(pathRel, name, H, type)] };
@@ -1414,6 +1420,7 @@ function ktvListPage() {
     { q: 'Karaoke Hà Nội nào mở xuyên đêm?', a: 'Một số quán mở 24/7 hoặc đến 2–4 giờ sáng. Xem giờ mở cửa trên từng thẻ quán và gọi tổng đài để xác nhận.' }];
   const ld = [breadcrumbLd(crumbs), { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Karaoke Hà Nội', itemListElement: KTV.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: url(k.path), name: k.name })) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+  const H = hubImages('karaoke-ha-noi/', KTV, { crop: false });
   const body = `
 <div class="kv-hero"><div class="wrap">${crumbsHtml(crumbs)}
   <div class="kv-switch"><a href="${href('bar-ha-noi/')}">🍸 Đi Bar</a><a class="on" href="${href('karaoke-ha-noi/')}" aria-current="page">🎤 Hát Karaoke</a></div>
@@ -1427,6 +1434,7 @@ function ktvListPage() {
   <div class="kv-grid" id="kvGrid">${KTV.map((k, i) => ktvCard(k, i)).join('')}</div>
   <p class="kv-note">Giá phòng và giờ mở cửa là thông tin tham khảo từ nguồn công khai, có thể thay đổi. Gọi ${esc(CFG.hotline)} để tổng đài xác nhận trước khi đến.</p>
 </div></section>
+${hubGallery(H, 'Không gian phòng karaoke Hà Nội')}
 <section class="sec"><div class="wrap narrow prose">
   <h2>Chọn quán karaoke Hà Nội thế nào?</h2>
   <ul><li><b>Đi nhóm đông, tổ chức sinh nhật, tiếp khách:</b> chọn quán VIP có phòng lớn, âm thanh tốt, phục vụ đồ ăn.</li><li><b>Nhóm bạn, sinh viên:</b> quán bình dân, tầm trung ở Cầu Giấy, Đống Đa giá mềm, nhiều phòng.</li><li><b>Hát xuyên đêm:</b> ưu tiên quán mở 24/7 hoặc đến 2–4 giờ sáng.</li></ul>
@@ -1437,7 +1445,7 @@ function ktvListPage() {
 function on(box,b){[].forEach.call(box.children,function(x){x.classList.toggle('on',x===b)})}
 document.getElementById('kvSeg').onclick=function(e){var b=e.target.closest('button');if(!b)return;s=b.dataset.s;on(this,b);f()};
 document.getElementById('kvArea').onclick=function(e){var b=e.target.closest('button');if(!b)return;a=b.dataset.a;on(this,b);f()}})();</script>`;
-  write('karaoke-ha-noi/index.html', page({ title: `Karaoke Hà Nội: ${KTV.length} quán KTV, phòng VIP, giá phòng (${new Date().getFullYear()})`, desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ...withPageImg('karaoke-ha-noi/', 'Karaoke Hà Nội', ld, { list: KTV, type: 'CollectionPage' }), active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
+  write('karaoke-ha-noi/index.html', page({ title: `Karaoke Hà Nội: ${KTV.length} quán KTV, phòng VIP, giá phòng (${new Date().getFullYear()})`, desc: 'Karaoke Hà Nội: quán KTV VIP, tầm trung, bình dân ở Cầu Giấy, Đống Đa, Ba Đình, Thanh Xuân kèm địa chỉ, giá phòng/giờ, giờ mở cửa. Đặt phòng không cần cọc.', pathRel: 'karaoke-ha-noi/', ...withPageImg('karaoke-ha-noi/', 'Karaoke Hà Nội', ld, { H, type: 'CollectionPage' }), active: 'karaoke-ha-noi/' }, body, { mcta: mctaBar('Đặt phòng', '#kvGrid', 'Gọi giữ phòng'), promo: false }));
 }
 /* Hỏi đáp trang karaoke (21/12/2026): 3–4 câu, chỉ trang đang index (trang trong src/seo/noindex-s3.txt không thêm, lastmod giữ nguyên).
    Chỉ dùng trường có trong DATA.ktv: khu vực (ktvAddr, ẩn số nhà khi HIDE_ADDR), giờ mở cửa chỉ khi có hours, giá chỉ khi có price,
@@ -2084,10 +2092,13 @@ function homePage() {
   const desc = `${BARS.length} bar, club, lounge tại 12 thành phố, ảnh thật, giá tham khảo. Gọi ${CFG.hotline} hoặc để lại số, tổng đài giữ bàn 24/7, không cần cọc.`;
   // Ảnh chính trang chủ (19/12/2026): ảnh tổng thể sạch của quán nổi bật, og:image bản 16:9; nút WebPage có primaryImageOfPage + 3 bản cắt.
   const HH = pageImages('', null, { crop: true }); // trang chủ luôn có 3 bản cắt
+  // Ảnh các thẻ Countdown trên trang chủ và trang app: khai ImageObject trong nút WebPage.
+  const cdImgLd = countdownLinks.filter(x => x.p.cover && /^\/?img\//.test(relImg(x.p.cover).replace(/^\//, ''))).map(x => { const m = SRC_META.get(relImg(x.p.cover)) || {}; return ldImage(x.p.cover, { caption: x.p.coverAlt, credit: m.credit, source: m.source }, `Countdown 2027 ${x.c.name}`); });
+  const themCd = o => { if (o && cdImgLd.length) o.image = [...(o.image || []), ...cdImgLd]; return o; };
   const ld = [
     { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + '/#website', name: CFG.siteName, alternateName: 'TopChill.vn', url: SITE + '/', inLanguage: 'vi-VN', publisher: { '@id': SITE + '/#org' } },
     { '@context': 'https://schema.org', ...ORG },
-    hubPageLd('', CFG.siteName, HH, 'WebPage'), // tên không lấy title để không thêm chữ khuyến mãi
+    themCd(hubPageLd('', CFG.siteName, HH, 'WebPage')), // tên không lấy title để không thêm chữ khuyến mãi
     faqLd(homeFaq),
   ];
   const head = headTags({ title, desc, pathRel: '', image: HH.og || '/logo-topchill.jpg', ld })
@@ -2131,7 +2142,7 @@ ${CHAT_TAGS()}
   for (const [dir, t, d, h1] of APP_ROUTES) {
     if (h1 && !HOME_H1.test(home)) throw new Error('Không tìm thấy H1 trang chủ để thay cho ' + dir);
     // Mỗi trang app có ảnh chính riêng (og:image, WebPage của chính trang đó), không dùng chung ảnh trang chủ.
-    const HR = pageImages(dir), rld = hubPageLd(dir, t.split(' – ')[0], HR, 'WebPage');
+    const HR = pageImages(dir), rld = themCd(hubPageLd(dir, t.split(' – ')[0], HR, 'WebPage'));
     if (HH.hero && !HOME_PAGE_LD.test(home)) throw new Error('Không tìm thấy JSON-LD WebPage trang chủ để thay cho ' + dir);
     write(dir + 'index.html', openView(shell, APP_VIEW[dir])
       .replace(HOME_FAQ_LD, '')
