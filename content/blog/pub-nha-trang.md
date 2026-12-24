@@ -118,7 +118,7 @@ Có. Louisiane Brewhouse trên đường Trần Phú nấu bia ngay tại chỗ,
 
 ### Muốn ngồi sát biển ban ngày thì chọn quán nào?
 
-Louisiane Brewhouse và Sailing Club Nha Trang đều mở từ 07:00, cả hai đều có ghế tắm nắng ven biển.
+Louisiane Brewhouse và Sailing Club Nha Trang đều mở từ 07:00. Louisiane có ghế tắm nắng cạnh hồ bơi, Sailing Club có ghế tắm nắng ven biển.
 
 ### Đặt bàn pub Nha Trang qua TopChill có cần cọc không?
 

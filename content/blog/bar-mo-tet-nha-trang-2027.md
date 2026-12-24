@@ -11,7 +11,7 @@ city: nt
 bars: [skylight-nha-trang, altitude-rooftop-bar, sailing-club-nha-trang, louisiane-brewhouse]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Tính đến 24/12/2026, TopChill chưa có xác nhận lịch Tết 2027 của quán nào ở Nha Trang, nên bài không ghi quán nào mở dịp Tết. Mùng Một là thứ Bảy 06/02/2027; theo Skylight Nha Trang, khách đông dần từ cuối tháng 1. Skylight ghi mở từ 17:00, Thứ Ba đến Chủ nhật, và mùng 3 Tết (08/02) lại rơi vào Thứ Hai.
+> **Trả lời nhanh:** Tính đến 24/12/2026, TopChill chưa có xác nhận lịch Tết 2027 của quán nào ở Nha Trang, nên bài không ghi quán nào mở dịp Tết. Mùng Một là thứ Bảy 06/02/2027; theo Skylight Nha Trang, khách đông dần từ cuối tháng 1. Skylight ghi mở từ 17:00, Thứ Ba đến Chủ nhật, và mùng Ba Tết (08/02) lại rơi vào Thứ Hai.
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -85,7 +85,7 @@ Yêu cầu gửi qua TopChill ở trạng thái chờ xác nhận, chưa phải 
 ### Skylight Nha Trang mở những ngày nào trong tuần?
 Trang của quán ghi mở từ 17:00, Thứ Ba đến Chủ nhật. Chưa có thông tin về việc quán có đổi lịch dịp Tết hay không.
 
-### Mùng 3 Tết 2027 là thứ mấy?
+### Mùng Ba Tết 2027 là thứ mấy?
 Thứ Hai, 08/02/2027. Nếu bạn định đến Skylight đêm đó, hãy hỏi kỹ trước.
 
 ### Bar khách sạn và quán độc lập khác nhau thế nào khi hỏi lịch Tết?

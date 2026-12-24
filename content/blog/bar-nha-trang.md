@@ -11,7 +11,7 @@ city: nt
 bars: [skylight-nha-trang, altitude-rooftop-bar, riviera-rooftop-bar-va-restaurant, sailing-club-nha-trang, hk-club-nha-trang, paradise-club, why-not-bar, louisiane-brewhouse, hybrid-nha-trang, wolpertinger-cocktail-vault]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Bar Nha Trang phần lớn nằm dọc đường ven biển. Sát bãi cát có Sailing Club, mở từ năm 1994. Muốn ngắm biển từ trên cao thì có Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton và Skylight trên nóc khách sạn Premier Havana. Mức chi từ 300.000đ–500.000đ mỗi người; gọi 0838 000 222 để giữ bàn, không cần cọc.
+> **Trả lời nhanh:** Bar Nha Trang phần lớn nằm dọc đường ven biển. Sát bãi cát có Sailing Club, mở từ năm 1994. Muốn ngắm biển từ trên cao thì có Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton và Skylight trên nóc khách sạn Premier Havana. Mức chi từ 300.000đ–500.000đ/người; gọi 0838 000 222 để giữ bàn, không cần cọc.
 
 **Bar Nha Trang** gắn với biển: phần lớn quán nằm dọc đường Trần Phú nhìn ra vịnh, cộng với khu phố Tây quanh Nguyễn Thiện Thuật và Trần Quang Khải. Bạn có thể ngắm hoàng hôn trên rooftop, ngồi beach club sát bãi biển hoặc đi tiếp sang club đến khuya. Bài này gom 10 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo để bạn chọn nhanh.
 

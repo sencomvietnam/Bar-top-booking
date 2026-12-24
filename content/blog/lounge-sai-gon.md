@@ -11,7 +11,7 @@ city: sg
 bars: [zion-sky-lounge-va-dining, blank-lounge, 2-lam-son, fetti-social-club]
 author: "Ban biên tập TopChill"
 ---
-**Lounge Sài Gòn** là lựa chọn ở giữa quán cocktail yên tĩnh và club ồn ào: ghế sofa, nhạc vừa đủ để nói chuyện, đồ uống chỉn chu. Bài này chọn 4 lounge có thông tin rõ ràng, từ sân thượng tầng 14 ở Quận 1, tầng 75 Landmark 81 đến quầy bar khách sạn Park Hyatt, kèm địa chỉ và mức chi tham khảo.
+**Lounge Sài Gòn** là lựa chọn ở giữa quán cocktail yên tĩnh và club ồn ào: ghế sofa, nhạc vừa đủ để nói chuyện, đồ uống chỉn chu. Bài này chọn 4 lounge có địa chỉ và giờ mở cửa, từ sân thượng tầng 14 ở Quận 1, tầng 75 Landmark 81 đến quầy bar khách sạn Park Hyatt, kèm mức chi tham khảo ở những quán đã có giá.
 
 Xem đủ danh sách tại [lounge Sài Gòn](/lounge-sai-gon/) hoặc [bar Quận 1](/bar-quan-1/).
 

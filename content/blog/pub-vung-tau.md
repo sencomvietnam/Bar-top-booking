@@ -11,7 +11,7 @@ city: vt
 bars: [fang-pub, anchor-bar-thuy-van, la-sirena-bar-va-grill, summer-wine-corner-bar, no-21-eatery-va-bar, anora-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-**Pub Vũng Tàu** gom ở hai khu: Bãi Sau có Anchor Bar, La Sirena (mức chi tham khảo từ 300.000đ–400.000đ/người), còn khu phường 1 gần Bãi Trước có Fang Pub, Summer Wine, No 21 và Anora. Bài này gom 6 quán, khác với các rooftop khách sạn trong bài [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/).
+**Pub Vũng Tàu** gom ở hai khu: Bãi Sau có Anchor Bar (mức chi tham khảo từ 400.000đ/người) và La Sirena (từ 300.000đ/người), còn khu phường 1 gần Bãi Trước có Fang Pub, Summer Wine, No 21 và Anora. Bài này gom 6 quán, khác với các rooftop khách sạn trong bài [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/).
 
 Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-tau/).
 
@@ -19,7 +19,7 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 
 ### Anchor Bar – Thùy Vân
 
-[Anchor Bar](/bar/anchor-bar-thuy-van/) ở Thắng Tam, **sát biển Bãi Sau**, tiện ghé sau khi tắm biển hoặc dạo phố. Hợp nhóm bạn uống bia, trò chuyện, liên hoan.
+[Anchor Bar](/bar/anchor-bar-thuy-van/) ở Thắng Tam, **sát biển Bãi Sau**, tiện ghé sau khi tắm biển hoặc dạo phố. Hợp nhóm bạn uống bia, trò chuyện, liên hoan. Gọi 0838 000 222 xác nhận quán còn đón khách trước khi đi.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -41,7 +41,7 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 
 ### Fang Pub – nhạc sống
 
-[Fang Pub](/bar/fang-pub/) ở phường 1, giữa khu nhiều quán bar trung tâm, **có ban nhạc biểu diễn**, hay được chọn tổ chức sinh nhật.
+[Fang Pub](/bar/fang-pub/) ở phường 1, giữa khu nhiều quán bar trung tâm, **có ban nhạc biểu diễn**, hay được chọn tổ chức sinh nhật. Gọi 0838 000 222 xác nhận quán còn đón khách trước khi đi.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -51,7 +51,7 @@ Xem thêm [pub Vũng Tàu](/pub-vung-tau/) và bài [bar Vũng Tàu](/bar-vung-t
 
 ### Summer Wine Corner Bar
 
-[Summer Wine](/bar/summer-wine-corner-bar/) là quán nhỏ ở góc phố, phường 1, gần Bãi Trước, **phục vụ rượu vang**, nhân viên thân thiện, hợp nhâm nhi nhẹ nhàng sau buổi dạo biển.
+[Summer Wine](/bar/summer-wine-corner-bar/) là quán nhỏ ở góc phố, phường 1, gần Bãi Trước, **phục vụ rượu vang**, nhân viên thân thiện, hợp nhâm nhi nhẹ nhàng sau buổi dạo biển. Gọi 0838 000 222 xác nhận quán còn đón khách trước khi đi.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
