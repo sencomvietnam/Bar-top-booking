@@ -79,9 +79,9 @@ Xem lịch từng thành phố ở [countdown Hà Nội](/blog/countdown-ha-noi/
 ### Đà Nẵng, Nha Trang và Vũng Tàu
 
 - [Sky36](/bar/sky36/), Hải Châu, Đà Nẵng, rooftop có DJ: mở từ khoảng 18:00, giờ đóng cửa nên hỏi lại, mức chi tham khảo 300.000 đến 700.000 đồng/người.
-- [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/), beach club: mở 07:00 đến 02:00, DJ cuối tuần, mức chi tham khảo 450.000 đến 950.000 đồng/người. Đêm 31/12/2026 là thứ Năm, nên hãy hỏi quán có DJ không.
-- [Louisiane Brewhouse](/bar/louisiane-brewhouse/), Nha Trang, pub: mở 07:00 đến 01:00, nhạc sống tối thứ Sáu và thứ Bảy, mức chi tham khảo 350.000 đến 950.000 đồng/người. Lịch nhạc sống cuối tuần không rơi vào thứ Năm 31/12, nên bạn gọi hỏi quán xem đêm lễ có ban nhạc không.
-- [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), Thắng Tam, Vũng Tàu, rooftop: mở 17:00 đến 02:00, DJ từ khoảng 22:00, mức chi tham khảo 400.000 đến 700.000 đồng/người.
+- [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/), beach club: mở 07:00 đến 02:00, DJ cuối tuần, mức chi tham khảo 450.000 đến 950.000 đồng/người. Quán đã công bố tiệc đêm 31/12 có DJ và đếm ngược bên bãi biển ([trang Sailing Club Nha Trang](https://sailingclubnhatrang.com/), xem ngày 24/12/2026); giá vé và bàn cho nhóm bạn hỏi quán.
+- [Louisiane Brewhouse](/bar/louisiane-brewhouse/), Nha Trang, pub: mở 07:00 đến 00:00, nhạc sống tối thứ Sáu và thứ Bảy, mức chi tham khảo 350.000 đến 950.000 đồng/người. Lịch nhạc sống cuối tuần không rơi vào thứ Năm 31/12, nên bạn gọi hỏi quán xem đêm lễ có ban nhạc không.
+- [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), Thắng Tam, Vũng Tàu, rooftop: mở 16:00 đến 00:00, mức chi tham khảo 400.000 đến 700.000 đồng/người.
 
 ![Không gian Sailing Club Nha Trang, beach club ở phường Nha Trang](/img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-01-topchill.webp)
 

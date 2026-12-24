@@ -3,12 +3,12 @@ title: "Countdown 2027 Nha Trang: đi bar đêm 31/12, đặt bàn"
 description: "Countdown 2027 Nha Trang đêm 31/12/2026: pháo hoa 23:59 ở Quảng trường 2 Tháng 4, tiệc đếm ngược Skylight tầng 43, rooftop, club, beach club và cách đặt bàn."
 keyword: "countdown 2027 nha trang"
 date: 2026-12-11
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-02-topchill.webp
 coverAlt: "TopChill: không gian Skylight Nha Trang, Nha Trang"
 tags: [Countdown, Giao thừa, Nha Trang]
 city: nt
-bars: [skylight-nha-trang, altitude-rooftop-bar, lunar-rooftop-bar-va-grill, paradise-club, hk-club-nha-trang, dom, cartier-lounge, wolpertinger-cocktail-vault, sailing-club-nha-trang, z-beach, louisiane-brewhouse]
+bars: [skylight-nha-trang, altitude-rooftop-bar, paradise-club, hk-club-nha-trang, dom, cartier-lounge, wolpertinger-cocktail-vault, sailing-club-nha-trang, z-beach, louisiane-brewhouse]
 author: "Ban biên tập TopChill"
 ---
 **Trả lời nhanh:** Countdown 2027 Nha Trang diễn ra ở Quảng trường 2 Tháng 4 (phường Nha Trang), pháo hoa bắn từ 23:59 ngày 31/12/2026, kéo dài 12 đến 15 phút. Muốn đếm ngược trên cao, [Skylight Nha Trang](/bar/skylight-nha-trang/) ở tầng 43 đã công bố tiệc từ 17:00 đến 01:00; giá vé chưa thấy công bố tính đến ngày 23/12/2026. Giữ bàn đêm này, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
@@ -40,7 +40,6 @@ Các quán chủ yếu nằm ven biển phường Nha Trang (khu Lộc Thọ cũ
 
 - [Skylight Nha Trang](/bar/skylight-nha-trang/): tổ hợp trên nóc khách sạn Premier Havana có Skydeck 360°, Skywalk và Rooftop Beach Club, tối chuyển sang DJ và EDM. Ngày thường Rooftop Beach Club mở 17:00 đến 00:45, mức chi 350.000đ đến 1.050.000đ mỗi người. Khu sàn nhảy không nhận khách dưới 18 tuổi sau 21:00.
 - [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/): có phần trong nhà và sân hiên mở nhìn ra vịnh Nha Trang, không khí yên tĩnh theo mô tả của quán. Mở 17:00 đến 00:00, mức chi 350.000đ đến 1.250.000đ mỗi người.
-- [Lunar Rooftop Bar & Grill](/bar/lunar-rooftop-bar-va-grill/): ở tầng thượng Nha Trang Center, có khu lounge rượu vang, sân khấu biểu diễn và khu ngoài trời bên hồ bơi. Mức chi 350.000đ đến 1.050.000đ mỗi người; giờ mở cửa gọi tổng đài 0838 000 222 để xác nhận.
 
 ![Không gian Altitude Rooftop Bar, rooftop bar ở Nha Trang](/img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp)
 
@@ -48,9 +47,9 @@ Danh sách đầy đủ ở [rooftop bar Nha Trang](/rooftop-bar-nha-trang/). Al
 
 ### Club quẩy
 
-- [Paradise Club](/bar/paradise-club/): club ven biển trong khu Công viên Bốn Mùa, nhạc EDM và các đêm hip-hop. Mở 20:00 đến 02:00, mức chi 500.000đ đến 900.000đ mỗi người.
-- [HK Club Nha Trang](/bar/hk-club-nha-trang/): trước đây là Havana Club, nằm tầng hầm kết nối khách sạn Havana. Mở 21:00 đến 02:00, mức chi 450.000đ đến 850.000đ mỗi người.
-- [DOM](/bar/dom/): mở 20:00 đến 02:00, mức chi 450.000đ đến 900.000đ mỗi người. Trang quán chưa có lịch nhạc, bạn gọi tổng đài để hỏi.
+- [Paradise Club](/bar/paradise-club/): club ven biển trong khu Công viên Bốn Mùa, nhạc EDM và các đêm hip-hop. Mở 20:00 đến 03:00, mức chi 500.000đ đến 900.000đ mỗi người.
+- [HK Club Nha Trang](/bar/hk-club-nha-trang/): trước đây là Havana Club, nằm tầng hầm kết nối khách sạn Havana. Mở 20:00 đến 02:00, mức chi 450.000đ đến 850.000đ mỗi người.
+- [DOM](/bar/dom/): mở 20:30 đến 04:00, mức chi 450.000đ đến 900.000đ mỗi người. Trang quán chưa có lịch nhạc, bạn gọi tổng đài để hỏi.
 
 Xem thêm [club Nha Trang](/club-nha-trang/).
 
@@ -66,8 +65,8 @@ Còn lại ở [lounge Nha Trang](/lounge-nha-trang/) và [cocktail bar Nha Tran
 ### Beach club và pub sát biển
 
 - [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/): beach club rộng hơn 2.400 m² trên bãi biển Nha Trang, cuối tuần có DJ. Quán đã đăng tiệc đêm 31/12 có ban nhạc từ Sài Gòn, DJ SUSU, MC VASCO và đếm ngược bên biển ([trang quán](https://sailingclubnhatrang.com/), xem ngày 23/12/2026); giá vé và giá bàn bạn gọi hỏi. Ngày thường mở 07:00 đến 02:00, mức chi 450.000đ đến 950.000đ mỗi người.
-- [Z Beach](/bar/z-beach/): ghế lười đặt trên cát, nhìn thẳng ra biển. Mức chi 450.000đ đến 850.000đ mỗi người; giờ mở cửa gọi tổng đài xác nhận.
-- [Louisiane Brewhouse](/bar/louisiane-brewhouse/): xưởng bia thủ công sát biển, tối cuối tuần có nhạc sống. Mở 07:00 đến 01:00, mức chi 350.000đ đến 950.000đ mỗi người.
+- [Z Beach](/bar/z-beach/): ghế lười đặt trên cát, nhìn thẳng ra biển. Mức chi 450.000đ đến 850.000đ mỗi người; ngày thường quán đóng khoảng 23:00, nên hỏi đêm 31/12 có mở qua nửa đêm không.
+- [Louisiane Brewhouse](/bar/louisiane-brewhouse/): xưởng bia thủ công sát biển, tối cuối tuần có nhạc sống. Mở 07:00 đến 00:00, mức chi 350.000đ đến 950.000đ mỗi người.
 
 ![Quầy bar với biển hiệu neon 'Z BEACH' nổi bật về đêm tại Phường Nha Trang (Lộc Thọ cũ)](/img/bars/nt/132-z-beach/z-beach-beach-club-nha-trang-khong-gian-01-topchill.webp)
 
@@ -106,7 +105,7 @@ Có. Theo UBND tỉnh Khánh Hòa ngày 17/12/2026, pháo hoa bắn từ 23:59 t
 
 ### Quán nào ở Nha Trang mở qua nửa đêm?
 
-Theo trang quán, ngày thường Paradise Club, DOM, HK Club và Sailing Club mở đến 02:00, còn Rooftop Beach Club của Skylight mở đến 00:45. Đêm 31/12, Skylight công bố mở 17:00 đến 01:00; các quán khác bạn hãy gọi hỏi.
+Theo trang quán, ngày thường DOM mở đến 04:00, Paradise Club đến 03:00, HK Club và Sailing Club đến 02:00, còn Rooftop Beach Club của Skylight mở đến 00:45. Đêm 31/12, Skylight công bố mở 17:00 đến 01:00; các quán khác bạn hãy gọi hỏi.
 
 ### Skylight Nha Trang có nhận khách dưới 18 tuổi không?
 

@@ -3,14 +3,14 @@ title: "Đi countdown không đặt bàn trước: còn vào được không?"
 description: "Chưa đặt bàn mà vẫn muốn đi countdown đêm 31/12? Xem quán nào bắt buộc đặt trước, nơi có vé đứng, cách chọn giờ và gọi ai để hỏi chỗ phút chót."
 keyword: "đi countdown không đặt bàn trước"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Cloud Sky Bar rooftop ở Hoàn Kiếm, Hà Nội, đêm countdown"
 tags: [Countdown, Đặt bàn, Đêm 31/12]
-bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, social-club-rooftop-bar, horizon-bar, skylight-nha-trang]
+bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, social-club-rooftop-bar, horizon-bar, skylight-nha-trang, on-the-rocks]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Chưa đặt bàn vẫn có thể còn chỗ đêm 31/12, nhưng không chắc, và mỗi quán một kiểu. Có quán bắt buộc đặt trước (Angelina, Sofitel), có quán bán vé đứng số lượng giới hạn (Cloud Sky Bar tối đa 30 vé, 825.000 đồng chưa thuế phí; BlackOut Đà Nẵng từ 499.000 đồng). Cách nhanh nhất là gọi 0838 000 222 để hỏi quán nào còn chỗ cho đúng số người và khu vực của bạn. Đặt qua TopChill không cần cọc.
+> **Trả lời nhanh:** Chưa đặt bàn vẫn có thể còn chỗ đêm 31/12, nhưng không chắc, và mỗi quán một kiểu. Có quán bắt buộc đặt trước (Angelina, Sofitel), có quán bán vé đứng số lượng giới hạn (Cloud Sky Bar tối đa 30 vé, 825.000 đồng chưa thuế phí; BlackOut Đà Nẵng từ 499.000 đồng; On The Rocks Hạ Long 250.000 đồng). Cách nhanh nhất là gọi 0838 000 222 để hỏi quán nào còn chỗ cho đúng số người và khu vực của bạn. Đặt qua TopChill không cần cọc.
 
 Bài này dành cho người **đi countdown không đặt bàn trước** và đang tìm chỗ sát ngày. Số bàn trống thay đổi từng giờ nên bài không hứa quán nào còn chỗ. Bài cho bạn biết quán nào phải đặt trước, quán nào bán vé đứng, cần hỏi câu gì và nếu hết chỗ thì đi đâu. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -23,7 +23,10 @@ Thông tin xem ngày 23/12/2026: Angelina, Cloud Sky Bar, Social Club và Skylig
 - **[Angelina](/bar/angelina-sofitel-legend-metropole/), Sofitel Legend Metropole (Hà Nội):** countdown từ 22:30, bắt buộc đặt bàn, 6.600.000 đồng/gói bàn, chưa gồm 5% phí phục vụ và thuế. Trang không nói một gói ngồi mấy người. Khách sạn yêu cầu đặt trước và thanh toán trước cho các chương trình đêm 31/12. Nguồn: [trang chương trình lễ hội của Sofitel](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/).
 - **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** có vé đứng 825.000 đồng, kèm 1 bia, tối đa 30 vé. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5%. Vì số vé có giới hạn, bạn nên hỏi còn vé hay không trước khi lên kế hoạch. Nguồn: [trang sự kiện Cloud Sky Bar](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html).
 - **[Social Club Rooftop](/bar/social-club-rooftop-bar/) (Sài Gòn):** vé 3.500.000 đồng/người nett, gồm 2 đồ uống. Đặt bàn có mức chi tối thiểu 20.000.000++ đồng, trang không nói bàn ngồi mấy người. Nguồn: [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/).
-- **BlackOut Rooftop Bar, Radisson RED (Đà Nẵng):** vé đứng từ 499.000 đồng kèm 2 đồ uống, bàn từ 1.499.000 đồng trừ vào đồ ăn uống, chương trình từ 20:00. Đây là mức vé thấp nhất trong các quán đã tra. Nguồn: [Visit Danang](https://visitdanang.org/new-years-eve-da-nang/).
+- **BlackOut Rooftop Bar, Radisson RED (Đà Nẵng):** vé đứng từ 499.000 đồng kèm 2 đồ uống, bàn từ 1.499.000 đồng trừ vào đồ ăn uống, chương trình từ 20:00. Nguồn: [Visit Danang](https://visitdanang.org/new-years-eve-da-nang/).
+- **[On The Rocks](/bar/on-the-rocks/) (Hạ Long):** vé 250.000 đồng NET/khách, gồm 1 đồ uống và 1 ly sparkling, tiệc 20:00 – 00:00 có Live DJ. Nguồn: [trang On The Rocks](https://sc-foodieshalong.com/on-the-rocks/), xem ngày 24/12/2026.
+- **Sky Bar La Vela (Huế):** từ 199.000 đồng/khách, tiệc 22:00 – 00:00, gồm một combo của khách sạn; trang không nói giá đã gồm thuế phí chưa. Nguồn: [La Vela Hue Hotel](https://lavelahuehotel.com/vi/offer/%F0%9D%97%A0%F0%9D%97%9C%F0%9D%97%97%F0%9D%97%A1%F0%9D%97%9C%F0%9D%97%9A%F0%9D%97%9B%F0%9D%97%A7-%F0%9D%97%94%F0%9D%97%95%F0%9D%97%A2%F0%9D%97%A9%F0%9D%97%98-%F0%9D%97%A7%F0%9D%97%9B%F0%9D%97%98-2/).
+- **The IMPERIAL (Vũng Tàu):** vé Countdown 450.000 đồng, bàn đứng, nhận khách từ 21:30, kèm 1 ly vang sủi hoặc 2 bia. Nguồn: [trang bán vé The IMPERIAL](https://countdownparty.imperialhotel.vn/).
 - **[Horizon](/bar/horizon-bar/), Four Points (Đà Nẵng):** 1.500.000 đồng nett/khách, từ 21:00. Nguồn: [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027).
 - **[Skylight](/bar/skylight-nha-trang/) (Nha Trang):** đêm 31/12 mở 17:00 đến 01:00, chưa thấy công bố giá vé. Khách dưới 18 tuổi không vào khu bar sau 21:00. Nguồn: [trang sự kiện Skylight](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/).
 
@@ -72,6 +75,7 @@ Không có bàn không có nghĩa là mất đêm countdown. Mỗi thành phố 
 - **Nha Trang:** pháo hoa tầm thấp 23:59 ở Quảng trường 2 Tháng 4 và Quảng trường 16 Tháng 4. Xem [countdown Nha Trang](/blog/countdown-nha-trang/).
 - **Vũng Tàu và Phú Quốc:** lịch công cộng và quán có chương trình nằm ở [countdown Vũng Tàu](/blog/countdown-vung-tau/) và [countdown Phú Quốc](/blog/countdown-phu-quoc/).
 - **Đà Lạt và Hạ Long:** xem [countdown Đà Lạt](/blog/countdown-da-lat/) và [countdown Hạ Long](/blog/countdown-ha-long/).
+- **Hải Phòng, Cần Thơ và Huế:** xem [countdown Hải Phòng](/blog/countdown-hai-phong/), [countdown Cần Thơ](/blog/countdown-can-tho/) và [countdown Huế](/blog/countdown-hue/).
 
 Nếu muốn chọn quán theo thành phố, xem danh sách [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/). Giờ mở cửa trên trang quán là giờ thường ngày.
 
@@ -87,7 +91,7 @@ Có thể, nhưng không chắc. Một số quán bắt buộc đặt trước, 
 
 ### Có chỗ nào đi countdown dưới 500 nghìn đồng không?
 
-Có. BlackOut Rooftop Bar ở Đà Nẵng bán vé đứng từ 499.000 đồng kèm 2 đồ uống. Các quán ở Hà Nội và Sài Gòn nêu trong bài có giá cao hơn nhiều. Giá có thể thay đổi, hỏi lại quán trước khi đi.
+Có. Bốn nơi đã công bố giá: Sky Bar La Vela Huế từ 199.000 đồng, On The Rocks Hạ Long 250.000 đồng, The IMPERIAL Vũng Tàu 450.000 đồng và BlackOut Đà Nẵng từ 499.000 đồng. Sunset Beach Bar ở Phú Quốc [để vào cửa miễn phí](/blog/countdown-phu-quoc/). Các quán ở Hà Nội và Sài Gòn nêu trong bài có giá cao hơn nhiều. Giá có thể thay đổi, hỏi lại quán trước khi đi.
 
 ### Đặt bàn qua TopChill có cần cọc không?
 

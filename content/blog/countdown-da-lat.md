@@ -1,14 +1,14 @@
 ---
 title: "Countdown Đà Lạt 2027: đêm 31/12 đi đâu, quán nào mở khuya"
-description: "Countdown Đà Lạt 2027: chương trình chào năm mới ở Quảng trường Lâm Viên, pháo hoa chưa xác nhận, quán nhạc sống và quán mở khuya theo giờ ngày thường."
+description: "Countdown Đà Lạt 2027: chương trình chào năm mới ở Quảng trường Lâm Viên, pháo hoa chưa xác nhận, quán nhạc nhẹ và quán mở khuya theo giờ ngày thường."
 keyword: "countdown đà lạt 2027"
 date: 2026-12-23
-updated: 2026-12-23
-cover: /img/bars/dl/54-the-escape-bar-cafe/the-escape-bar-cafe-pub-da-lat-khong-gian-01-topchill.webp
-coverAlt: "Countdown Đà Lạt 2027: không gian The Escape Bar & Café, quán nhạc sống Đà Lạt"
+updated: 2026-12-24
+cover: /img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp
+coverAlt: "Countdown Đà Lạt 2027: sân khấu và sàn nhảy Rain Night Club ở trung tâm Đà Lạt"
 tags: [Countdown, Giao thừa, Đà Lạt]
 city: dl
-bars: [the-escape-bar-va-cafe, b21-bar, rain-night-club, woody-classic-bar]
+bars: [woody-classic-bar, the-balcony-speakeasy-bar, fox-s-den, rain-night-club]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Countdown 2027 Đà Lạt dự kiến diễn ra đêm 31/12/2026 qua chương trình nghệ thuật chào năm mới kết hợp bế mạc Festival Hoa tại Quảng trường Lâm Viên (phường Xuân Hương - Đà Lạt), theo một số nguồn bắt đầu lúc 20:00. Pháo hoa đêm này: Thanh Niên (08/12) ghi 15 phút tầm thấp, nhưng chưa thấy công bố giờ bắn. Quán bar ở Đà Lạt trên TopChill chưa thấy công bố vé hay chương trình riêng, nên bạn gọi 0838 000 222 để hỏi giờ và giữ bàn.
@@ -25,7 +25,7 @@ Nguồn (xem ngày 23/12/2026): [Đà Lạt Đây](https://dalatday.com/blog/fes
 
 ## Có pháo hoa không? Các nguồn chưa thống nhất
 
-Báo Thanh Niên (08/12/2026, dẫn lãnh đạo Sở Văn hóa, Thể thao và Du lịch tỉnh Lâm Đồng) viết cả đêm khai mạc 20/12 và đêm bế mạc 31/12 sẽ có màn bắn pháo hoa tầm thấp dài 15 phút tại Quảng trường Lâm Viên. Tuy nhiên, bài cập nhật trước đó của Lâm Đồng Tours (25/11/2026) ghi việc bắn pháo hoa đêm 31/12 "cần chờ thông báo chính thức". Đà Lạt Đây (14/12/2026) và Tạp chí Hàng không (20/12/2026, đưa tin đêm khai mạc) chỉ nhắc pháo hoa ngày 20/12.
+Báo Thanh Niên (08/12/2026, dẫn Phó chủ tịch UBND tỉnh Lâm Đồng) viết cả đêm khai mạc 20/12 và đêm bế mạc 31/12 sẽ có màn bắn pháo hoa tầm thấp dài 15 phút tại Quảng trường Lâm Viên. Tuy nhiên, bài cập nhật trước đó của Lâm Đồng Tours (25/11/2026) ghi việc bắn pháo hoa đêm 31/12 "cần chờ thông báo chính thức". Đà Lạt Đây (14/12/2026) và Tạp chí Hàng không (20/12/2026, đưa tin đêm khai mạc) chỉ nhắc pháo hoa ngày 20/12.
 
 Vì vậy hãy coi pháo hoa đêm 31/12 là dự kiến. Nếu pháo hoa quyết định chuyến đi của bạn, hãy đợi thông báo của ban tổ chức. Theo Tạp chí Hàng không (19/12/2026), CSGT tỉnh Lâm Đồng đã xây dựng phương án phân luồng từ xa cho cả đêm 20/12 và đêm bế mạc 31/12, nhưng tính đến 23/12/2026 chúng tôi chưa thấy công bố khung giờ cấm đường cụ thể cho đêm 31/12. Nguồn: [Thanh Niên](https://thanhnien.vn/di-dau-choi-gi-trong-festival-hoa-da-lat-2026-185261208125124137.htm); [Tạp chí Hàng không](https://tapchihangkhong.vn/di-festival-hoa-da-lat-2026-can-luu-y-gi-d16034.html).
 
@@ -33,19 +33,19 @@ Vì vậy hãy coi pháo hoa đêm 31/12 là dự kiến. Nếu pháo hoa quyế
 
 Chương trình bắt đầu sớm hơn các thành phố lớn, nên nhiều nhóm sẽ chia đêm làm hai nửa: xem chương trình, rồi vào quán. Dữ liệu dưới đây của TopChill là giờ ngày thường, không phải giờ đêm 31/12. Quán có thể mở lâu hơn hoặc đóng sớm hơn, bạn hỏi khi giữ bàn.
 
-### Ngồi nghe nhạc sống, nói chuyện được
+### Ngồi nghe nhạc nhẹ, nói chuyện được
 
-- [The Escape Bar & Café](/bar/the-escape-bar-va-cafe/), khu phường 2 cũ: nhạc sống country, blues, rock 'n' roll, reggae, mở 14:00 – 23:45 ngày thường, mức chi tham khảo 300.000–800.000đ/người. Giờ ngày thường đóng trước nửa đêm, nên nếu muốn ngồi qua 0 giờ bạn cần hỏi quán có kéo dài không.
 - [Woody Classic Bar](/bar/woody-classic-bar/), khu phường 1 cũ gần hồ Xuân Hương: jazz và acoustic, mức chi tham khảo 300.000–800.000đ/người. Giờ mở cửa: gọi 0838 000 222 để xác nhận.
+- [The Balcony Speakeasy Bar](/bar/the-balcony-speakeasy-bar/), trung tâm Đà Lạt: bên ngoài như quán cà phê, bên trong là bar tông gỗ trầm, tầng trên có chỗ ngồi đệm ngoài trời. Google Maps ghi quán mở từ 18:00 (xem ngày 24/12/2026), mức chi tham khảo 400.000–1.100.000đ/người.
+- [Fox's Den](/bar/fox-s-den/), trung tâm Đà Lạt: bar nhỏ dưới tầng hầm, nhạc acoustic và indie. Google Maps ghi mở 18:00 – 00:00, mức chi tham khảo 300.000–900.000đ/người. Quán đóng đúng 0 giờ ngày thường, nên muốn ngồi qua giao thừa thì phải hỏi trước.
 
 ![Không gian Woody Classic Bar, quán cocktail nghe jazz và acoustic ở Đà Lạt](/img/bars/dl/44-woody-classic-bar/woody-classic-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp)
 
+![Chỗ ngồi đệm ngoài trời nhìn ra đồi của The Balcony Speakeasy Bar, Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/the-balcony-speakeasy-bar-cocktail-bar-da-lat-khong-gian-07-topchill.webp)
+
 ### Đi tiếp sau chương trình
 
-- [B21 Bar](/bar/b21-bar/), trung tâm Đà Lạt: pub, nhạc nhẹ ban ngày, EDM buổi tối, mức chi tham khảo 400.000–700.000đ/người. Các nguồn ghi giờ đóng cửa khác nhau (01:00 hoặc 02:00), nên gọi 0838 000 222 để xác nhận.
-- [Rain Night Club](/bar/rain-night-club/), trung tâm Đà Lạt: nhạc dance, mở 19:00 – 02:00 ngày thường, mức chi tham khảo 400.000–900.000đ/người.
-
-![Không gian B21 Bar, pub có nhạc EDM buổi tối ở trung tâm Đà Lạt](/img/bars/dl/43-b21-bar/b21-bar-pub-da-lat-khong-gian-06-topchill.webp)
+- [Rain Night Club](/bar/rain-night-club/), trung tâm Đà Lạt: nhạc dance, mở 20:00 – 02:00 ngày thường, mức chi tham khảo 400.000–900.000đ/người.
 
 ![Không gian Rain Night Club, club nhạc dance ở trung tâm Đà Lạt](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-01-topchill.webp)
 
@@ -85,7 +85,7 @@ Theo Đà Lạt Đây và Lâm Đồng Tours, dự kiến 20:00 tối 31/12/2026
 
 ### Đà Lạt quán bar nào mở khuya?
 
-Theo dữ liệu ngày thường, Rain Night Club mở đến 02:00. B21 Bar đóng lúc 01:00 hoặc 02:00 tuỳ nguồn, chưa xác nhận với quán. Giờ đêm 31/12 chưa có, bạn gọi 0838 000 222 để hỏi.
+Theo dữ liệu ngày thường, Rain Night Club mở đến 02:00, Fox's Den đến 00:00. Giờ đêm 31/12 chưa có, bạn gọi 0838 000 222 để hỏi.
 
 ### Có cần đặt bàn trước đêm 31/12 ở Đà Lạt không?
 

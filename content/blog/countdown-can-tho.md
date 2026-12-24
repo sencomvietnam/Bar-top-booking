@@ -3,12 +3,12 @@ title: "Countdown Cần Thơ 2027: pháo hoa sông Hậu và bar đêm 31/12"
 description: "Countdown Cần Thơ 2027: đại nhạc hội 20:00 ngày 31/12/2026 và pháo hoa lúc 0 giờ tại Công viên Sông Hậu, kèm rooftop, cocktail bar và cách hỏi bàn."
 keyword: "countdown Cần Thơ 2027"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Iris Sky Bar, rooftop ở Ninh Kiều, Cần Thơ"
 tags: [Countdown, Giao thừa, Cần Thơ]
 city: ct
-bars: [iris-sky-bar, holiday-one-sky-bar, deja-vu-cocktail-va-wine-bar, legi-cocktails-va-dining]
+bars: [iris-sky-bar, holiday-one-sky-bar, deja-vu-cocktail-va-wine-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Countdown Cần Thơ 2027 diễn ra tại Công viên Sông Hậu, phường Cái Khế: đại nhạc hội ánh sáng từ 20:00 ngày 31/12/2026, pháo hoa tầm cao lúc 0 giờ ngày 01/01/2027, theo tin cuộc họp chuẩn bị trên Báo Cần Thơ (22/12/2026). Các quán bar trong bài chưa công bố lịch đêm 31/12, nên hãy gọi hỏi quán trước khi đi.
@@ -26,43 +26,41 @@ Cần Thơ đêm 31/12 có hai kiểu đi chơi khác nhau: ra ngoài xem chươ
 
 ## Ngồi rooftop hay cocktail bar?
 
-Giờ trong bài là giờ ngày thường theo trang quán TopChill. Nhiều quán Cần Thơ khác chưa có giờ đã kiểm chứng nên chúng tôi không đưa vào, bạn xem ở [trang bar Cần Thơ](/bar-can-tho/).
+Giờ trong bài là giờ ngày thường, lấy từ trang quán TopChill và Google Maps (xem ngày 24/12/2026). Nhiều quán Cần Thơ khác chưa có giờ đã kiểm chứng nên chúng tôi không đưa vào, bạn xem ở [trang bar Cần Thơ](/bar-can-tho/).
 
 ### Rooftop ở Ninh Kiều
 
-- [Iris Sky Bar](/bar/iris-sky-bar/), rooftop ở phường Xuân Khánh. Giờ mở: gọi xác nhận.
+- [Iris Sky Bar](/bar/iris-sky-bar/), rooftop ở phường Xuân Khánh. Google Maps ghi mở 16:00 – 22:00, hợp ngồi ngắm hoàng hôn rồi đi xem nhạc hội.
 - [Holiday One Sky Bar](/bar/holiday-one-sky-bar/), rooftop ở phường Cái Khế. Giờ mở: gọi xác nhận.
 
 ![Không gian Holiday One Sky Bar, rooftop ở Cái Khế, Cần Thơ - TopChill](/img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp)
 *Holiday One Sky Bar (ảnh TopChill).*
+
+![Sân thượng Iris Sky Bar nhìn xuống trung tâm Cần Thơ lúc hoàng hôn - TopChill](/img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-03-topchill.webp)
+*Iris Sky Bar lúc hoàng hôn (ảnh TopChill).*
 
 Rooftop thường đông nhất quanh nửa đêm vì nhiều người muốn có chỗ nhìn ra thành phố. Đây là nhận định của chúng tôi, không phải thông tin từ quán. Vì vậy với rooftop, hãy hỏi cả chỗ ngồi lẫn giờ nhận khách cuối.
 
 ### Cocktail bar: phù hợp ngồi trước giờ giao thừa
 
 - [Déjà Vu - Cocktail & Wine Bar](/bar/deja-vu-cocktail-va-wine-bar/), phường An Cư, mở 18:00 – 00:00 ngày thường.
-- [LEGI Cocktails & Dining](/bar/legi-cocktails-va-dining/), khu Bình Thủy, mở 19:00 – 23:30 ngày thường.
 
 ![Không gian Déjà Vu Cocktail & Wine Bar, cocktail bar ở An Cư, Cần Thơ - TopChill](/img/bars/ct/38-deja-vu-cocktail-wine-bar/deja-vu-cocktail-wine-bar-cocktail-bar-can-tho-khong-gian-01-topchill.webp)
 *Déjà Vu (ảnh TopChill).*
 
-Lưu ý: cả hai quán này đóng trước hoặc đúng 00:00 ngày thường, nên nếu bạn muốn ngồi qua giao thừa thì phải hỏi riêng xem đêm 31/12 quán có kéo dài giờ không.
-
-![Không gian LEGI Cocktails & Dining, cocktail bar ở Bình Thủy, Cần Thơ - TopChill](/img/bars/ct/39-legi-cocktails-dining/legi-cocktails-dining-cocktail-bar-can-tho-khong-gian-01-topchill.webp)
-*LEGI Cocktails & Dining (ảnh TopChill).*
+Lưu ý: Déjà Vu đóng đúng 00:00 ngày thường, nên nếu bạn muốn ngồi qua giao thừa thì phải hỏi riêng xem đêm 31/12 quán có kéo dài giờ không.
 
 ## Bảng so giờ ngày thường với mốc giao thừa
 
 | Quán | Khu | Giờ ngày thường | Có đủ đến 00:00? | Chương trình 31/12 |
 |---|---|---|---|---|
 | Déjà Vu | An Cư | 18:00 – 00:00 | Đến đúng 00:00 | Chưa thấy công bố |
-| LEGI | Bình Thủy | 19:00 – 23:30 | Không, đóng 23:30 | Chưa thấy công bố |
-| Iris Sky Bar | Xuân Khánh | Gọi xác nhận | Chưa rõ | Chưa thấy công bố |
+| Iris Sky Bar | Xuân Khánh | 16:00 – 22:00 | Không, đóng 22:00 | Chưa thấy công bố |
 | Holiday One Sky Bar | Cái Khế | Gọi xác nhận | Chưa rõ | Chưa thấy công bố |
 
 ## Lên kế hoạch cho đêm 31/12
 
-1. **Chọn một việc chính.** Muốn xem trọn nhạc hội từ 20:00 đến pháo hoa lúc 0 giờ thì nên ăn tối sớm, hoặc chỉ ghé quán mở từ 18:00 rồi đi tiếp để khỏi kẹt giờ. Muốn ngồi quán qua giao thừa thì hỏi trước quán có đóng muộn hơn ngày thường không.
+1. **Chọn một việc chính.** Muốn xem trọn nhạc hội từ 20:00 đến pháo hoa lúc 0 giờ thì nên ăn tối sớm, hoặc ghé Iris Sky Bar (mở từ 16:00) hay Déjà Vu (mở từ 18:00) rồi đi tiếp để khỏi kẹt giờ. Muốn ngồi quán qua giao thừa thì hỏi trước quán có đóng muộn hơn ngày thường không.
 2. **Gọi hỏi đúng câu:** quán có mở đêm 31/12 không, đóng lúc mấy giờ, có phụ thu hay menu riêng không. Gọi 0838 000 222 hoặc quán, nói rõ tên quán, ngày, giờ, số khách.
 3. **Chốt cách về và quán dự phòng.** Không lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm.
 
