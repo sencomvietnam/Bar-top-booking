@@ -1,5 +1,5 @@
 ---
-title: "Bar mở xuyên đêm: 10 bar, club mở đến 3–5 giờ sáng"
+title: "Bar mở xuyên đêm: 9 bar, club mở đến 3–5 giờ sáng"
 description: "Bar mở xuyên đêm ở đâu? Weeknd SGN mở đến 5h, Cosmos Hà Nội, New Golden Pine Đà Nẵng đến 4h, Canalis, Khu 13, CINÉ, Brown Eyes Huế… giờ mở cửa, mức chi."
 keyword: "bar mở xuyên đêm"
 date: 2026-12-02
@@ -7,10 +7,10 @@ updated: 2026-12-24
 cover: /img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp
 coverAlt: "TopChill: không gian Luna Bar về đêm, Phú Quốc"
 tags: [Club, Đi chơi khuya, Toàn quốc]
-bars: [weeknd-sgn, canalis-club, khu-13-sai-gon, cine-saigon, cosmos-club, new-golden-pine-pub-va-club, pavo-cuisine-va-mixology, brown-eyes-bar, booze-cruise-sports-bar-va-grill, luna-bar]
+bars: [weeknd-sgn, canalis-club, khu-13-sai-gon, cine-saigon, cosmos-club, new-golden-pine-pub-va-club, pavo-cuisine-va-mixology, brown-eyes-bar, luna-bar]
 author: "Ban biên tập TopChill"
 ---
-**Bar mở xuyên đêm** là lựa chọn khi cuộc vui chưa muốn dừng lúc nửa đêm: sau bữa tiệc, sau ca làm, hay chuyến bay đêm vừa hạ cánh. Bài này gom 10 bar, club mở **đến 3–5 giờ sáng** ở Sài Gòn, Hà Nội, Đà Nẵng, Huế, Nha Trang, Phú Quốc, theo giờ mở cửa quán công bố, kèm khu vực và mức chi tham khảo.
+**Bar mở xuyên đêm** là lựa chọn khi cuộc vui chưa muốn dừng lúc nửa đêm: sau bữa tiệc, sau ca làm, hay chuyến bay đêm vừa hạ cánh. Bài này gom 9 bar, club mở **đến 3–5 giờ sáng** ở Sài Gòn, Hà Nội, Đà Nẵng, Huế, Phú Quốc, theo giờ mở cửa quán công bố, kèm khu vực và mức chi tham khảo.
 
 Giờ đóng cửa thực tế có thể sớm hơn tuỳ ngày và quy định địa phương. **Gọi tổng đài 0838 000 222 để xác nhận tối nay quán mở đến mấy giờ** trước khi đi.
 
@@ -66,7 +66,7 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 - Giờ mở cửa: 17:00 – 03:00
 - Mức chi tham khảo: từ 350.000đ/người
 
-## Huế, Nha Trang, Phú Quốc
+## Huế và Phú Quốc
 
 ### Brown Eyes Bar (Huế) – đến 3h
 
@@ -76,13 +76,6 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 
 - Giờ mở cửa: 17:00 – 03:00
 - Mức chi tham khảo: từ 500.000đ/người
-
-### Booze Cruise (Nha Trang) – đến 3h
-
-[Booze Cruise](/bar/booze-cruise-sports-bar-va-grill/) ở khu phố Tây, **pub thể thao chiếu trận quốc tế**, burger, pizza.
-
-- Giờ mở cửa: 18:00 – 03:00
-- Mức chi tham khảo: từ 350.000đ/người
 
 ### Luna Bar (Phú Quốc) – đến 3h
 
@@ -105,7 +98,6 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 | CINÉ Saigon | Sài Gòn | 03:00 | EDM, house |
 | Pavo | Đà Nẵng | 03:00 | Lounge, nhạc sống |
 | Brown Eyes | Huế | 03:00 | EDM, hip-hop |
-| Booze Cruise | Nha Trang | 03:00 | Pub thể thao |
 | Luna Bar | Phú Quốc | 03:00 | Pub, nhạc sống |
 
 Giờ mở cửa theo thông tin quán công bố, mức chi là giá tham khảo, đều có thể thay đổi.

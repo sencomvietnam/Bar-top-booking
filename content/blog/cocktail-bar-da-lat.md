@@ -1,35 +1,29 @@
 ---
-title: "Cocktail bar Đà Lạt: 8 quán cocktail chill, speakeasy ẩn"
-description: "Cocktail bar Đà Lạt nào chill? Léon, Gemination, On The Rocks, Fox's Den, The Balcony, Woody, Heyla, The Fog Bar: cocktail nông sản Đà Lạt, speakeasy ẩn."
+title: "Cocktail bar Đà Lạt: 5 quán cocktail chill, speakeasy ẩn"
+description: "Cocktail bar Đà Lạt nào chill? Gemination, On The Rocks, Fox's Den, The Balcony, Woody: cocktail nông sản Đà Lạt, speakeasy ẩn."
 keyword: "cocktail bar đà lạt"
 date: 2026-11-30
-updated: 2026-12-20
-cover: /img/bars/dl/50-leon-bar/leon-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar Léon Bar, cocktail bar ở trung tâm Đà Lạt"
+updated: 2026-12-24
+cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
+coverAlt: "Quầy bar On The Rocks, cocktail bar ở trung tâm Đà Lạt"
 tags: [Đà Lạt, Cocktail bar, Speakeasy]
 city: dl
-bars: [leon-bar, gemination-eatery-va-bar, on-the-rocks-cocktail-bar, fox-s-den, the-balcony-speakeasy-bar, woody-classic-bar, heyla-cocktail-bar, the-fog-bar]
+bars: [gemination-eatery-va-bar, on-the-rocks-cocktail-bar, fox-s-den, the-balcony-speakeasy-bar, woody-classic-bar]
 author: "Ban biên tập TopChill"
 ---
-**Cocktail bar Đà Lạt** hợp nhất với tiết trời se lạnh: ly cocktail ấm, nhạc nhẹ, quầy bar nhỏ để trò chuyện. Nhiều quán đưa **nông sản Đà Lạt** vào ly, nhiều quán ẩn dưới hầm hoặc sau một quán cà phê. Bài này gom 8 quán cocktail ở trung tâm, phần lớn quanh đường Trương Công Định, chia theo phong cách, kèm địa chỉ và mức chi tham khảo.
+**Cocktail bar Đà Lạt** hợp nhất với tiết trời se lạnh: ly cocktail ấm, nhạc nhẹ, quầy bar nhỏ để trò chuyện. Nhiều quán đưa **nông sản Đà Lạt** vào ly, nhiều quán ẩn dưới hầm hoặc sau một quán cà phê. Bài này gom 5 quán cocktail ở trung tâm, phần lớn quanh đường Trương Công Định, chia theo phong cách, kèm địa chỉ và mức chi tham khảo.
 
 Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà Lạt](/bar-da-lat/).
 
 ## Cocktail sáng tạo, vị Đà Lạt
-
-### Léon Bar
-
-[Léon Bar](/bar/leon-bar/) ở 278 Hai Bà Trưng, kiến trúc Đông – Tây, nhiều kỷ vật điện ảnh. Khẩu hiệu "We don't sell drinks, we sell stories": **bartender pha đồ uống theo câu chuyện bạn kể** thay vì theo menu. Có rượu vang và cocktail.
-
-- Mức chi tham khảo: từ 300.000đ/người
-
-![Không gian Léon Bar trên đường Hai Bà Trưng, Đà Lạt](/img/bars/dl/50-leon-bar/leon-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp)
 
 ### Gemination Eatery & Bar
 
 [Gemination](/bar/gemination-eatery-va-bar/) ở 24 Trương Công Định, do đội On The Rocks vận hành, **dùng nhiều nông sản tươi Đà Lạt** trong cocktail. Không gian ấm cúng, ánh sáng dịu.
 
 - Mức chi tham khảo: từ 300.000đ/người
+
+![Quầy bar và kệ rượu bên cầu thang gỗ ở Gemination Eatery & Bar, Đà Lạt](/img/bars/dl/48-gemination-eatery-va-bar/gemination-eatery-va-bar-cocktail-bar-da-lat-khong-gian-08-topchill.webp)
 
 ### On The Rocks Cocktail Bar
 
@@ -55,7 +49,7 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 ![The Balcony Speakeasy Bar Đà Lạt: sân thượng ngồi bệt với nệm đỏ, dây đèn bóng tròn, nhìn ra phố đồi Đà Lạt](/img/bars/dl/46-the-balcony-speakeasy-bar/the-balcony-speakeasy-bar-cocktail-bar-da-lat-khong-gian-07-topchill.webp)
 
-## Nhạc sống, hẹn hò
+## Hẹn hò, nhạc nhẹ
 
 ### Woody Classic Bar
 
@@ -63,31 +57,17 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-### Heyla Cocktail Bar
-
-[Heyla](/bar/heyla-cocktail-bar/) ở 10 Tản Đà, **ban nhạc acoustic biểu diễn hằng đêm**, tầng trên có trò chơi cổ điển.
-
-- Giờ mở cửa: 17:00 – 00:00
-- Mức chi tham khảo: từ 300.000đ/người
-
-### The Fog Bar (sôi động hơn)
-
-[The Fog Bar](/bar/the-fog-bar/) ở 76 Trương Công Định, đèn neon, tranh graffiti, chai rượu treo ngược trên trần, **tối có DJ chơi EDM và nhạc Âu Mỹ**.
-
-- Mức chi tham khảo: từ 400.000đ/người
+![Quầy bar kiểu công nghiệp ở Woody Classic Bar, Đà Lạt](/img/bars/dl/44-woody-classic-bar/woody-classic-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp)
 
 ## So sánh nhanh
 
 | Quán | Địa chỉ | Phong cách | Mức chi tham khảo |
 |---|---|---|---|
-| Léon Bar | 278 Hai Bà Trưng | Pha theo câu chuyện | Từ 300k/người |
 | Gemination | 24 Trương Công Định | Nông sản Đà Lạt | Từ 300k/người |
 | On The Rocks | 69 Trương Công Định | Hầm, pha theo khẩu vị | Từ 300k/người |
 | Fox's Den | Hẻm trung tâm | Speakeasy hầm | Từ 300k/người |
 | The Balcony | 6 Quang Trung | Speakeasy, view phố | Từ 400k/người |
 | Woody Classic | 6 Nguyễn Chí Thanh | Jazz, hẹn hò | Từ 300k/người |
-| Heyla | 10 Tản Đà | Acoustic hằng đêm | Từ 300k/người |
-| The Fog Bar | 76 Trương Công Định | Neon, DJ | Từ 400k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
 
@@ -98,7 +78,7 @@ Quán cocktail Đà Lạt thường nhỏ, cuối tuần dễ hết chỗ. Gọi
 
 ## Kinh nghiệm đi cocktail bar Đà Lạt
 
-1. **Đi một vòng Trương Công Định:** The Fog Bar, On The Rocks, Gemination cách nhau vài bước chân.
+1. **Đi một vòng Trương Công Định:** On The Rocks và Gemination cách nhau vài bước chân.
 2. **Ngồi quầy bar** và kể bartender bạn thích vị gì, nhiều quán pha theo yêu cầu.
 3. **Mang áo ấm:** đêm Đà Lạt lạnh, nhất là ngồi ngoài trời ở The Balcony.
 4. **Quán hầm ít chỗ:** Fox's Den, On The Rocks nên đặt trước cuối tuần.

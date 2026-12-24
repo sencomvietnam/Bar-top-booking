@@ -1,21 +1,21 @@
 ---
-title: "Bar Đà Lạt: 12 quán cocktail, speakeasy, nhạc sống nên ghé"
-description: "Bar Đà Lạt nào đáng đi? 12 quán cocktail, speakeasy, pub nhạc sống và club ở trung tâm Đà Lạt kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
+title: "Bar Đà Lạt: 8 quán cocktail, speakeasy, club nên ghé"
+description: "Bar Đà Lạt nào đáng đi? 8 quán cocktail, speakeasy, pub và club ở trung tâm Đà Lạt kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
 keyword: "bar đà lạt"
 date: 2026-11-09
-updated: 2026-12-20
+updated: 2026-12-24
 cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp
 coverAlt: "On The Rocks, quán cocktail bar Đà Lạt ấm cúng về đêm"
 tags: [Đà Lạt, Cocktail bar, Nhạc sống]
 city: dl
-bars: [on-the-rocks-cocktail-bar, gemination-eatery-va-bar, the-fog-bar, b21-bar, the-balcony-speakeasy-bar, fox-s-den, leon-bar, heyla-cocktail-bar, woody-classic-bar, maze-bar-100-roofs-cafe, the-escape-bar-va-cafe, rain-night-club]
+bars: [on-the-rocks-cocktail-bar, gemination-eatery-va-bar, the-balcony-speakeasy-bar, fox-s-den, woody-classic-bar, maze-bar-100-roofs-cafe, monaco-bar-restaurant, rain-night-club]
 author: "Ban biên tập TopChill"
 ---
-**Bar Đà Lạt** khác hẳn bar ở thành phố biển: trời se lạnh, quán nhỏ, ấm, nhiều quán cocktail ẩn trong hẻm hay dưới tầng hầm, và không ít nơi có nhạc sống mỗi tối. Phần lớn quán tập trung quanh đường Trương Công Định, gần chợ Đà Lạt và hồ Xuân Hương, nên bạn có thể đi bộ ghé vài quán trong một tối. Bài này gom 12 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+**Bar Đà Lạt** khác hẳn bar ở thành phố biển: trời se lạnh, quán nhỏ, ấm, nhiều quán cocktail ẩn trong hẻm hay dưới tầng hầm, vài nơi có nhạc acoustic hay DJ. Phần lớn quán tập trung quanh đường Trương Công Định, gần chợ Đà Lạt và hồ Xuân Hương, nên bạn có thể đi bộ ghé vài quán trong một tối. Bài này gom 8 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
 
 ## Bar Đà Lạt tập trung ở đâu?
 
-- **Đường Trương Công Định:** con phố về đêm nhộn nhịp nhất, có nhiều quán cocktail và pub nằm sát nhau.
+- **Đường Trương Công Định:** con phố về đêm nhộn nhịp nhất, có vài quán cocktail nằm sát nhau.
 - **Quanh chợ Đà Lạt và hồ Xuân Hương:** quán cocktail cổ điển, quán có không gian độc đáo cho du khách.
 - **Các hẻm và tầng hầm trung tâm:** nơi có speakeasy và quán nhỏ kín đáo.
 
@@ -38,12 +38,6 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-### The Fog Bar
-
-[The Fog Bar](/bar/the-fog-bar/) ở 76 Trương Công Định, nổi bật với đèn neon, tranh graffiti và những chai rượu treo ngược trên trần. Buổi tối thường có DJ chơi EDM và nhạc Âu Mỹ, hợp nhóm bạn trẻ muốn vừa nhâm nhi cocktail vừa hoà vào không khí sôi động.
-
-- Mức chi tham khảo: từ 400.000đ/người
-
 ## Speakeasy và quán ẩn mình
 
 ### The Balcony Speakeasy Bar
@@ -60,20 +54,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-### Léon Bar
-
-[Léon Bar](/bar/leon-bar/) ở 278 Hai Bà Trưng, kết hợp kiến trúc Đông – Tây với nhiều kỷ vật gợi nhớ điện ảnh. Quán được biết đến với rượu vang và cocktail, theo tinh thần "We don't sell drinks, we sell stories": bartender có thể pha đồ uống dựa trên câu chuyện bạn kể.
-
-- Mức chi tham khảo: từ 300.000đ/người
-
-## Quán có nhạc sống, acoustic
-
-### Heyla Cocktail Bar
-
-[Heyla Cocktail Bar](/bar/heyla-cocktail-bar/) ở 10 Tản Đà, có ban nhạc acoustic biểu diễn hằng đêm, tầng trên có trò chơi cổ điển và chỗ ngồi cho nhóm bạn.
-
-- Giờ mở cửa: 17:00 – 00:00
-- Mức chi tham khảo: từ 300.000đ/người
+## Quán nhạc nhẹ, acoustic
 
 ### Woody Classic Bar
 
@@ -81,20 +62,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-### The Escape Bar & Café
-
-[The Escape Bar & Café](/bar/the-escape-bar-va-cafe/) là quán bar nhạc sống phong cách thập niên 1970, treo tranh các huyền thoại âm nhạc và điện ảnh. Buổi tối có ban nhạc chơi country, blues, rock 'n' roll và reggae, có bàn bi-a và sân hiên. Địa chỉ có thể đã thay đổi, nên gọi tổng đài trước khi đến.
-
-- Mức chi tham khảo: từ 300.000đ/người
-
 ## Pub, quán độc lạ và club
-
-### B21 Bar
-
-[B21 Bar](/bar/b21-bar/) ở 68 Trương Công Định, phong cách châu Âu. Ban ngày mở nhạc nhẹ, tối chuyển sang EDM do DJ chơi. Quán đông khách trẻ, buổi tối thường kín bàn nên nhóm đông nên đặt trước.
-
-- Giờ mở cửa: 15:00 – 01:00
-- Mức chi tham khảo: từ 400.000đ/người
 
 ### Maze Bar (100 Roofs Café)
 
@@ -103,6 +71,10 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 - Mức chi tham khảo: từ 400.000đ/người
 
 ![Maze Bar (100 Roofs Café) gần chợ Đà Lạt](/img/bars/dl/45-maze-bar-100-roofs-cafe/maze-bar-100-roofs-cafe-pub-da-lat-khong-gian-01-topchill.webp)
+
+### Monaco Bar - Restaurant
+
+[Monaco Bar - Restaurant](/bar/monaco-bar-restaurant/) là club ở đường Nguyễn Công Trứ, phường 8, được giới thiệu với DJ nhạc nonstop bass mạnh và ca sĩ biểu diễn. Giờ mở cửa các nguồn ghi khác nhau, hãy gọi 0838 000 222 xác nhận giờ trước khi đi.
 
 ### Rain Night Club
 
@@ -117,12 +89,9 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 |---|---|---|---|
 | On The Rocks | Cocktail bar (hầm) | 69 Trương Công Định | Từ 300k/người |
 | Gemination | Cocktail bar | 24 Trương Công Định | Từ 300k/người |
-| The Fog Bar | Cocktail bar, DJ | 76 Trương Công Định | Từ 400k/người |
 | The Balcony | Speakeasy | Quang Trung | Từ 400k/người |
-| Léon Bar | Cocktail, vang | 278 Hai Bà Trưng | Từ 300k/người |
-| Heyla | Cocktail, acoustic | 10 Tản Đà | Từ 300k/người |
-| B21 Bar | Pub, EDM | 68 Trương Công Định | Từ 400k/người |
 | Maze Bar | Quán độc lạ | 57 Phan Bội Châu | Từ 400k/người |
+| Monaco Bar - Restaurant | Club | Nguyễn Công Trứ, phường 8 | Gọi tổng đài xác nhận |
 | Rain Night Club | Club | 1 Lê Hồng Phong | Từ 400k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể đổi theo mùa, gọi tổng đài để xác nhận trước khi đi.
@@ -149,9 +118,9 @@ Tối nào muốn đổi không khí sang nhạc sàn, đọc bài [gợi ý ch�
 
 Phần lớn quanh đường Trương Công Định, gần chợ Đà Lạt và hồ Xuân Hương. Các quán speakeasy nằm trong hẻm hoặc dưới tầng hầm ở khu trung tâm.
 
-### Đà Lạt có quán bar nhạc sống không?
+### Đà Lạt có quán bar nhạc nhẹ, acoustic không?
 
-Có. Heyla Cocktail Bar có ban nhạc acoustic hằng đêm, Woody Classic Bar có jazz, acoustic, The Escape Bar & Café có ban nhạc chơi country, blues, rock. Lịch có thể đổi, bạn nên gọi tổng đài xác nhận.
+Có. Woody Classic Bar thiên về jazz, acoustic, Fox's Den thiên về acoustic và indie. Lịch có thể đổi, bạn nên gọi tổng đài xác nhận.
 
 ### Đi bar ở Đà Lạt hết bao nhiêu tiền?
 
@@ -159,7 +128,7 @@ Mức chi tham khảo khoảng 300.000đ–400.000đ mỗi người trở lên c
 
 ### Đà Lạt có club không?
 
-Có. Rain Night Club ở 1 Lê Hồng Phong là điểm quẩy nhạc dance, ngoài ra B21 Bar và The Fog Bar có DJ chơi EDM buổi tối.
+Có. Rain Night Club ở 1 Lê Hồng Phong là điểm quẩy nhạc dance, ngoài ra Monaco Bar - Restaurant có DJ và ca sĩ biểu diễn.
 
 ### Đặt bàn bar Đà Lạt qua TopChill có cần cọc không?
 

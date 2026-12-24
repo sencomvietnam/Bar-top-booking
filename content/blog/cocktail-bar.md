@@ -1,13 +1,13 @@
 ---
-title: "Cocktail bar Việt Nam: 18 quán ngon theo 9 thành phố"
-description: "Cocktail bar Việt Nam nằm ở đâu, quán cocktail ngon nào đáng thử? 18 quán ở 9 thành phố, kèm khu vực, mức chi tham khảo và kinh nghiệm đi lần đầu."
+title: "Cocktail bar Việt Nam: 17 quán ngon theo 9 thành phố"
+description: "Cocktail bar Việt Nam nằm ở đâu, quán cocktail ngon nào đáng thử? 17 quán ở 9 thành phố, kèm khu vực, mức chi tham khảo và kinh nghiệm đi lần đầu."
 keyword: "cocktail bar"
 date: 2026-12-15
 updated: 2026-12-24
 cover: /img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian Workshop14, cocktail bar nhỏ ở Tây Hồ, Hà Nội"
 tags: [Cocktail bar, Toàn quốc, Hướng dẫn]
-bars: [ne-cocktail-bar, workshop14, stir, drinking-va-healing, the-balcony-speakeasy-bar, gemination-eatery-va-bar, te-cocktail-bar, united-bar-danang, atelier-cocktail-bar, eyeconic-cocktail-club, deja-vu-cocktail-bar, no-21-eatery-va-bar, love-drunkery-cocktail-bar, circle-mixology-va-bar, hiraeth-cocktail-bar-va-kitchen, deja-vu-cocktail-va-wine-bar, hybrid-nha-trang, wolpertinger-cocktail-vault]
+bars: [ne-cocktail-bar, workshop14, stir, drinking-va-healing, the-balcony-speakeasy-bar, gemination-eatery-va-bar, te-cocktail-bar, united-bar-danang, atelier-cocktail-bar, eyeconic-cocktail-club, deja-vu-cocktail-bar, no-21-eatery-va-bar, love-drunkery-cocktail-bar, circle-mixology-va-bar, deja-vu-cocktail-va-wine-bar, hybrid-nha-trang, wolpertinger-cocktail-vault]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** **Cocktail bar** là quán lấy ly cocktail pha tại quầy làm trọng tâm, thường nhỏ, đông vừa và có bartender đứng pha trước mặt khách. Ở Việt Nam, loại quán này tập trung nhiều nhất ở phố cổ Hà Nội, Quận 1 Sài Gòn, trung tâm Đà Lạt và khu Hải Châu Đà Nẵng. Mức chi tham khảo từ khoảng 300k mỗi người, gọi 0838 000 222 để giữ chỗ, không cần cọc.
@@ -142,12 +142,6 @@ Hạ Long chưa có bài riêng, bạn xem danh sách ở trang [cocktail bar H�
 
 ## Cocktail bar Cần Thơ
 
-### Hiraeth Cocktail Bar & Kitchen
-
-[Hiraeth](/bar/hiraeth-cocktail-bar-va-kitchen/) ở quận Ninh Kiều, cách bến Ninh Kiều không xa, hơi khuất khỏi đường lớn. Có sofa, ánh nến, kiểu speakeasy hiện đại.
-
-- Mức chi tham khảo: từ 400k/người
-
 ### Déjà Vu – Cocktail & Wine Bar
 
 [Déjà Vu](/bar/deja-vu-cocktail-va-wine-bar/) ở tầng một một căn nhà nhìn ra hồ Xáng Thổi, không mở nhạc ồn ào hay đèn chớp.
@@ -183,7 +177,7 @@ Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](
 | Hải Phòng | Atelier, Eyeconic | Lê Chân, Hồng Bàng | Từ 300k/người |
 | Vũng Tàu | Déjà Vu, No 21 | Phường 1 | Từ 300k/người |
 | Hạ Long | Love Drunkery, Circle | Hồng Gai | Từ 300k/người |
-| Cần Thơ | Hiraeth, Déjà Vu | Ninh Kiều | Từ 300k/người |
+| Cần Thơ | Déjà Vu | Ninh Kiều | Từ 300k/người |
 | Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Từ 300k/người |
 
 Mức chi chỉ là giá tham khảo, thay đổi theo ly bạn gọi. Quán nào không ghi giờ là vì TopChill chưa xác minh; giờ mở cửa cũng có thể đổi, nên gọi tổng đài xác nhận trước khi đi.

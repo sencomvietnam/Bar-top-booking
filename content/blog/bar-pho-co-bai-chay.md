@@ -1,76 +1,78 @@
 ---
-title: "Bar phố cổ Bãi Cháy Hạ Long: 4 quán pub đi bộ buổi tối"
-description: "Bar phố cổ Bãi Cháy nào vui? Brothers Pub, Hot Pub, The Mine Bar trong Sun World Halong Park và Funky Bar đường Hạ Long có nhạc sống, kèm địa chỉ, mức chi."
+title: "Bar phố cổ Bãi Cháy Hạ Long: 4 quán ở khu Bãi Cháy"
+description: "Bar phố cổ Bãi Cháy nên ghé quán nào? Chill Beach Bar, Valley Beach Club, New Square Bar, Pirates Club ở khu Bãi Cháy, kèm khu vực và mức chi tham khảo."
 keyword: "bar phố cổ bãi cháy"
 date: 2026-12-02
-updated: 2026-12-02
-cover: /img/bars/ql/166-brothers-pub/brothers-pub-pub-ha-long-khong-gian-01-topchill.webp
-coverAlt: "Brothers Pub, bar phố cổ Bãi Cháy trong Sun World Halong Park, Hạ Long"
+updated: 2026-12-24
+cover: /img/bars/ql/171-chill-beach-bar/chill-beach-bar-beach-club-ha-long-khong-gian-06-topchill.webp
+coverAlt: "TopChill: Chill Beach Bar, bar ven biển gần phố cổ Bãi Cháy, Hạ Long, bàn gỗ và dây đèn về đêm"
 tags: [Hạ Long, Pub, Bãi Cháy]
 city: ql
-bars: [brothers-pub, hot-pub-cafe-va-lounge, the-mine-bar, funky-bar-halong]
+bars: [chill-beach-bar, valley-beach-club, new-square-bar, pirates-club]
 author: "Ban biên tập TopChill"
 ---
-**Bar phố cổ Bãi Cháy** là cụm quán đêm trong khu phố đi bộ thuộc **Sun World Halong Park**: dãy kiot cà phê, pub, lounge sát nhau, tối nào cũng đông khách du lịch. Dạo phố xong là có thể ghé ngồi ngay. Bài này gom 4 quán có thật trong và gần phố cổ, kèm kiot, địa chỉ và mức chi tham khảo.
+**Bar phố cổ Bãi Cháy** thường được tìm theo khu phố đi bộ **Sun World Halong Park**, nơi có dãy kiot cà phê, pub, lounge sát nhau và tối nào cũng đông khách du lịch. Dạo phố xong, bạn có thể ghé tiếp một quán ngồi lâu hơn ở khu Bãi Cháy. Bài này gom 4 quán ở Bãi Cháy, kèm khu vực và mức chi tham khảo.
 
 Xem thêm [bar Bãi Cháy](/bar-bai-chay/) và bài [bar Hạ Long](/bar-ha-long/).
 
-## Trong phố cổ Bãi Cháy (Sun World Halong Park)
+## Ngồi hóng gió gần biển
 
-### Brothers Pub
+### Chill Beach Bar
 
-[Brothers Pub](/bar/brothers-pub/) ở **kiot A116**, trang trí hiện đại, sáng tạo, **nhạc sôi động**, thường đông khách mỗi tối. Hợp nhóm bạn trẻ muốn hòa vào không khí náo nhiệt.
+[Chill Beach Bar](/bar/chill-beach-bar/) là quán bar bãi biển ở Bãi Cháy, gần Valley Beach Club và nhìn ra vịnh với những dãy núi đá vôi. Quán yên tĩnh hơn các điểm quanh đó, hợp ngồi trò chuyện, hóng gió biển.
 
-- Mức chi tham khảo: từ 300.000đ/người
+![Hàng cọ và bàn ghế gỗ trên cát ở Chill Beach Bar, Bãi Cháy, Hạ Long](/img/bars/ql/171-chill-beach-bar/chill-beach-bar-beach-club-ha-long-khong-gian-08-topchill.webp)
 
-### Hot Pub – Cafe & Lounge
+- Giờ mở cửa: 10:30 – 23:00
+- Mức chi tham khảo: từ 500.000đ/người
 
-[Hot Pub](/bar/hot-pub-cafe-va-lounge/) ở **kiot B151–B152A–B152B**, vừa là pub vừa là cà phê, lounge, nằm trong cụm quán đêm đông vui của phố đi bộ. Hợp ngồi uống nước, nghe nhạc nhẹ hơn.
+### Valley Beach Club
 
-- Mức chi tham khảo: từ 300.000đ/người
+[Valley Beach Club](/bar/valley-beach-club/) nằm trên bãi tắm Sun Group, Bãi Cháy. Ban ngày bạn có thể thư giãn bên biển, buổi tối quán có sân khấu, ánh sáng và các sự kiện âm nhạc. Hợp nhóm bạn thích tiệc ngoài trời.
 
-![Hot Pub Cafe & Lounge trong phố cổ Bãi Cháy, Hạ Long](/img/bars/ql/167-hot-pub-cafe-lounge/hot-pub-cafe-lounge-pub-ha-long-khong-gian-01-topchill.webp)
+![Sân khấu ánh sáng và khu bàn ngoài trời ở Valley Beach Club, Bãi Cháy, Hạ Long](/img/bars/ql/156-valley-beach-club/valley-beach-club-beach-club-ha-long-khong-gian-08-topchill.webp)
 
-### The Mine Bar
+- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
+- Mức chi tham khảo: từ 500.000đ/người
 
-[The Mine Bar](/bar/the-mine-bar/) ở **kiot C107–C108**, giữa dãy quán cà phê, bar của phố đi bộ, mở buổi tối, tiện ghé nghỉ chân khi dạo phố cổ.
+## Muốn nhạc và không khí sôi động hơn
 
-- Giờ mở cửa: 19:00 – 01:00
-- Mức chi tham khảo: từ 350.000đ/người
+### New Square Bar
 
-![The Mine Bar kiot C107 trong phố cổ Bãi Cháy, Hạ Long](/img/bars/ql/165-the-mine-bar/the-mine-bar-pub-ha-long-khong-gian-01-topchill.webp)
+[New Square Bar](/bar/new-square-bar/) ở khu Cái Dăm, Bãi Cháy. Nhạc đa dạng từ funky house đến EDM và electronic lounge, cuối tuần có ca sĩ và DJ biểu diễn.
 
-## Gần phố cổ: đường Hạ Long
+![Sân khấu ánh sáng nhiều màu ở New Square Bar, Bãi Cháy, Hạ Long](/img/bars/ql/163-new-square-bar/new-square-bar-club-ha-long-khong-gian-06-topchill.webp)
 
-### Funky Bar Halong
+- Giờ mở cửa: 20:00 – 00:00
+- Mức chi tham khảo: từ 550.000đ/người
 
-[Funky Bar](/bar/funky-bar-halong/) ở 78 đường Hạ Long, Bãi Cháy, **gần các khách sạn ven biển**, có nhạc sống, nhận thẻ và có thẻ thành viên. Ở khách sạn quanh Bãi Cháy có thể đi bộ ra.
+### Pirates Club
 
-- Mức chi tham khảo: từ 350.000đ/người
+[Pirates Club](/bar/pirates-club/) ở phường Bãi Cháy, lấy tàu cướp biển làm chủ đề: trang trí mô phỏng một con tàu, có chỗ ngồi trong nhà và ngoài trời. Quán có đêm tiệc theo chủ đề và biểu diễn trực tiếp. Giờ mở cửa và mức chi, bạn gọi 0838 000 222 để hỏi trước khi đi.
 
-![Funky Bar Halong trên đường Hạ Long, Bãi Cháy, gần khách sạn ven biển](/img/bars/ql/168-funky-bar-halong/funky-bar-halong-pub-ha-long-khong-gian-01-topchill.webp)
+![Quầy bar gỗ kiểu khoang tàu ở Pirates Club, Bãi Cháy, Hạ Long](/img/bars/ql/330-pirates-club/pirates-club-club-ha-long-khong-gian-09-topchill.webp)
 
 ## So sánh nhanh
 
-| Quán | Vị trí | Điểm nổi bật | Mức chi tham khảo |
+| Quán | Khu vực | Điểm nổi bật | Mức chi tham khảo |
 |---|---|---|---|
-| Brothers Pub | Kiot A116, phố cổ | Nhạc sôi động, đông khách | Từ 300k/người |
-| Hot Pub | Kiot B151–B152, phố cổ | Pub kiêm cà phê, lounge | Từ 300k/người |
-| The Mine Bar | Kiot C107–C108, phố cổ | Ghé nghỉ khi dạo phố | Từ 350k/người |
-| Funky Bar | 78 Hạ Long | Nhạc sống, gần khách sạn | Từ 350k/người |
+| Chill Beach Bar | Bãi Cháy | Yên tĩnh, gần biển | Từ 500k/người |
+| Valley Beach Club | Bãi tắm Sun Group | Tiệc ngoài trời | Từ 500k/người |
+| New Square Bar | Cái Dăm, Bãi Cháy | Funky house, EDM | Từ 550k/người |
+| Pirates Club | Bãi Cháy | Chủ đề tàu cướp biển | Gọi xác nhận |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
 
 :::cta
-Giữ bàn phố cổ Bãi Cháy tối nay
+Giữ bàn Bãi Cháy tối nay
 Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
 :::
 
-## Kinh nghiệm đi bar phố cổ Bãi Cháy
+## Kinh nghiệm đi bar khu phố cổ Bãi Cháy
 
-1. **Đi bộ một vòng phố cổ trước,** các quán nằm theo dãy kiot A, B, C nên dễ tìm theo số kiot.
+1. **Đi bộ một vòng phố cổ trước,** rồi chọn quán theo kiểu bạn muốn: yên tĩnh gần biển hay nhạc sôi động.
 2. **Muốn ngắm vịnh từ trên cao** trước khi xuống phố thì lên một rooftop, xem [rooftop bar Hạ Long](/rooftop-bar-ha-long/).
-3. **Cuối tuần, dịp lễ** phố cổ rất đông, đi nhóm nên giữ bàn trước.
+3. **Cuối tuần, dịp lễ** khu Bãi Cháy rất đông, đi nhóm nên giữ bàn trước.
 4. **Mùa đông Hạ Long lạnh và ẩm,** mang áo khoác khi ngồi ngoài.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 
@@ -82,13 +84,13 @@ Xem thêm [beer club](/blog/beer-club/) và [đi bar nên uống gì](/blog/di-b
 
 Phố cổ Bãi Cháy là khu phố đi bộ thuộc Sun World Halong Park, Bãi Cháy, Hạ Long, gồm nhiều dãy kiot cà phê, pub, lounge.
 
-### Bar nào trong phố cổ Bãi Cháy đông vui nhất?
+### Bar nào ở Bãi Cháy yên tĩnh để ngồi nói chuyện?
 
-Brothers Pub (kiot A116) thường đông khách mỗi tối nhờ nhạc sôi động. Hot Pub và The Mine Bar nhẹ nhàng hơn.
+Chill Beach Bar ở gần biển, yên tĩnh hơn các điểm xung quanh. Muốn nhạc sôi động hơn thì chọn New Square Bar hoặc Valley Beach Club.
 
-### Đi bar phố cổ Bãi Cháy hết bao nhiêu tiền?
+### Đi bar khu Bãi Cháy hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 300.000đ–350.000đ mỗi người trở lên, tuỳ quán và đồ uống.
+Mức chi tham khảo khoảng 500.000đ–550.000đ mỗi người trở lên, tuỳ quán và đồ uống. Pirates Club chưa có mức chi, bạn gọi tổng đài để hỏi.
 
 ### Đặt bàn bar Bãi Cháy qua TopChill có cần cọc không?
 

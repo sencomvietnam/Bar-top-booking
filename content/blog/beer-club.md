@@ -1,16 +1,16 @@
 ---
-title: "Beer club là gì? 8 beer club, quán bia sôi động nên đi"
-description: "Beer club là gì, khác bar thế nào? 8 beer club, quán bia có DJ ở Sài Gòn, Cần Thơ, Huế, Phú Quốc, Bình Dương kèm địa chỉ, giờ mở cửa, mức chi tham khảo."
+title: "Beer club là gì? 6 beer club, quán bia sôi động nên đi"
+description: "Beer club là gì, khác bar thế nào? 6 beer club, quán bia có DJ ở Sài Gòn, Cần Thơ, Phú Quốc, Bình Dương kèm địa chỉ, giờ mở cửa, mức chi tham khảo."
 keyword: "beer club"
 date: 2026-11-24
-updated: 2026-11-24
-cover: /img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-04-topchill.webp
-coverAlt: "TopChill: không gian INU Beer Club & Lounge, Cần Thơ"
+updated: 2026-12-24
+cover: /img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-07-topchill.webp
+coverAlt: "TopChill: sàn nhảy đông khách ở District K, Quận 1, Sài Gòn"
 tags: [Beer club, Pub, Kinh nghiệm]
-bars: [district-k, inu-beer-club-va-lounge, knight-beer-club, century-pub-va-beer-garden, happy-bear-beer-bar, tiem-bia-nha-an, beer-zone-vinh-phu-41, thon-yang-ky]
+bars: [district-k, knight-beer-club, happy-bear-beer-bar, tiem-bia-nha-an, beer-zone-vinh-phu-41, thon-yang-ky]
 author: "Ban biên tập TopChill"
 ---
-**Beer club** là kiểu quán lai giữa quán bia và club: đồ uống chính là bia, giá mềm hơn bar, nhưng có DJ, nhạc mạnh, đèn sân khấu và đôi khi ca sĩ, vũ công biểu diễn. Đây là lựa chọn quen thuộc cho nhóm bạn đông người muốn quẩy mà không tốn nhiều như club. Bài này giải thích beer club khác bar, pub thế nào và gợi ý 8 quán có thật ở Sài Gòn, Cần Thơ, Huế, Phú Quốc, Bình Dương.
+**Beer club** là kiểu quán lai giữa quán bia và club: đồ uống chính là bia, giá mềm hơn bar, nhưng có DJ, nhạc mạnh, đèn sân khấu và đôi khi ca sĩ, vũ công biểu diễn. Đây là lựa chọn quen thuộc cho nhóm bạn đông người muốn quẩy mà không tốn nhiều như club. Bài này giải thích beer club khác bar, pub thế nào và gợi ý 6 quán có thật ở Sài Gòn, Cần Thơ, Phú Quốc, Bình Dương.
 
 ## Beer club khác bar, pub, club thế nào?
 
@@ -32,20 +32,13 @@ Beer club hợp khi bạn **đi nhóm 6–15 người**, muốn nghe nhạc sôi
 - Giờ mở cửa: 16:00 – 02:00
 - Mức chi tham khảo: từ 300.000đ/người
 
+![Sàn nhảy đông khách ở District K, Quận 1, Sài Gòn](/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-07-topchill.webp)
+
 Xem thêm bài [club Sài Gòn](/club-sai-gon/).
 
 ## Beer club ở Cần Thơ
 
-Cần Thơ là nơi beer club phát triển mạnh, tập trung ở phường Cái Khế, Ninh Kiều.
-
-### INU Beer Club & Lounge
-
-[INU Beer Club & Lounge](/bar/inu-beer-club-va-lounge/) ở 81A Trần Phú, phường Cái Khế. Không gian rộng có tầng lửng và quầy bar trung tâm, âm thanh tốt, thường có sự kiện hằng tuần với DJ và nghệ sĩ khách mời.
-
-![Không gian INU Beer Club & Lounge, club ở Ninh Kiều, Cần Thơ](/img/bars/ct/28-inu-beer-club-lounge/inu-beer-club-lounge-club-can-tho-khong-gian-03-topchill.webp)
-
-- Giờ mở cửa: 16:00 – 01:00
-- Mức chi tham khảo: từ 600.000đ/người
+Ở Cần Thơ, quán bia sôi động tập trung quanh phường Cái Khế, Ninh Kiều.
 
 ### Knight Beer Club
 
@@ -57,21 +50,15 @@ Cần Thơ là nơi beer club phát triển mạnh, tập trung ở phường C�
 
 Muốn quán bia nhẹ nhàng hơn? [Tiệm Bia Nhà An](/bar/tiem-bia-nha-an/) là quán ngoài trời bên hồ Bún Xáng, có bia lên men từ trái cây dễ uống. [Thôn Yang Kỳ](/bar/thon-yang-ky/) ở 01 Trần Văn Giàu mang phong cách làng quê, sân mở nhiều cây xanh, hợp nhóm đông.
 
+![Không gian Thôn Yang Kỳ, quán bia phong cách làng quê ở Cần Thơ](/img/bars/ct/40-thon-yang-ky/thon-yang-ky-pub-can-tho-khong-gian-02-topchill.webp)
+
 ![Không gian Tiệm Bia Nhà An, garden bar ở Ninh Kiều, Cần Thơ](/img/bars/ct/41-tiem-bia-nha-an/tiem-bia-nha-an-garden-bar-can-tho-khong-gian-01-topchill.webp)
 
 - Mức chi tham khảo: từ 300.000–400.000đ/người
 
 Xem thêm bài [bar Cần Thơ](/bar-can-tho/).
 
-## Quán bia sôi động ở Huế, Phú Quốc, Bình Dương
-
-### Century Pub & Beer Garden (Huế)
-
-[Century Pub & Beer Garden](/bar/century-pub-va-beer-garden/) là quán bia sân vườn rộng ở 49 Lê Lợi, khu phố Tây Huế. Không gian ngoài trời thoáng, có DJ, giá phải chăng, hợp nhóm đông và cả gia đình.
-
-![Không gian Century Pub & Beer Garden, garden bar ở Thuận Hóa, Huế](/img/bars/hue/117-century-pub-beer-garden/century-pub-beer-garden-garden-bar-hue-khong-gian-01-topchill.webp)
-
-- Mức chi tham khảo: từ 300.000đ/người
+## Quán bia sôi động ở Phú Quốc, Bình Dương
 
 ### Happy Bear Beer Bar (Phú Quốc)
 
@@ -92,10 +79,8 @@ Xem thêm bài [bar Cần Thơ](/bar-can-tho/).
 | Quán | Thành phố | Địa chỉ | Mức chi tham khảo |
 |---|---|---|---|
 | District K | Sài Gòn | 30 Thủ Khoa Huân, Q.1 | Từ 300k/người |
-| INU Beer Club & Lounge | Cần Thơ | 81A Trần Phú | Từ 600k/người |
 | Knight Beer Club | Cần Thơ | 27 Lê Lợi | Từ 450k/người |
 | Tiệm Bia Nhà An | Cần Thơ | Bờ hồ Bún Xáng | Từ 400k/người |
-| Century Pub & Beer Garden | Huế | 49 Lê Lợi | Từ 300k/người |
 | Happy Bear Beer Bar | Phú Quốc | 01 Trần Hưng Đạo | Từ 350k/người |
 | Beer Zone | Bình Dương | 25 Vĩnh Phú 41, Thuận An | Từ 300k/người |
 
@@ -128,7 +113,7 @@ Pub thiên về ngồi uống bia, trò chuyện, xem thể thao với nhạc n�
 
 ### Đi beer club hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 300.000đ–600.000đ mỗi người trở lên, tuỳ quán và số bia gọi. Gọi theo tháp hoặc thùng khi đi nhóm sẽ tiết kiệm hơn.
+Mức chi tham khảo khoảng 300.000đ–450.000đ mỗi người trở lên, tuỳ quán và số bia gọi. Gọi theo tháp hoặc thùng khi đi nhóm sẽ tiết kiệm hơn.
 
 ### Đặt bàn beer club qua TopChill có cần cọc không?
 

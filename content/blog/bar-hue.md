@@ -1,17 +1,17 @@
 ---
-title: "Bar Huế: 12 quán phố Tây, rooftop, club nên đi khi tới cố đô"
-description: "Bar Huế nào đáng đi? 12 quán ở phố Tây Phạm Ngũ Lão, Chu Văn An, Lê Lợi, rooftop ngắm sông Hương và club, kèm địa chỉ, mức chi và cách đặt bàn không cọc."
+title: "Bar Huế: 10 quán phố Tây, rooftop, club nên đi khi tới cố đô"
+description: "Bar Huế nào đáng đi? 10 quán ở phố Tây Phạm Ngũ Lão, Chu Văn An, Lê Lợi, rooftop ngắm sông Hương và club, kèm địa chỉ, mức chi và cách đặt bàn không cọc."
 keyword: "bar huế"
 date: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-24
 cover: /img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Zenith Bar, Huế"
 tags: [Huế, Phố Tây, Rooftop]
 city: hue
-bars: [zenith-bar, barlab, dong-bar, brown-eyes-bar, asta-the-club, xa-ban-bar, new-dtv-bar, dmz-bar-va-restaurant, century-pub-va-beer-garden, ta-vet-coffee-va-pub, imperial-craft-bia-brewpub, secret-lounge-hue]
+bars: [zenith-bar, dong-bar, brown-eyes-bar, asta-the-club, xa-ban-bar, new-dtv-bar, dmz-bar-va-restaurant, ta-vet-coffee-va-pub, imperial-craft-bia-brewpub, secret-lounge-hue]
 author: "Ban biên tập TopChill"
 ---
-**Bar Huế** không ồn ào như Hà Nội hay Sài Gòn, nhưng khu phố Tây quanh Phạm Ngũ Lão, Chu Văn An, Võ Thị Sáu và Lê Lợi vẫn sáng đèn đến khuya. Bạn có thể lên rooftop ngắm sông Hương lúc hoàng hôn, ngồi quán bia sân vườn, rồi ghé club nghe DJ sau khi tham quan cố đô cả ngày. Bài này gom 12 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+**Bar Huế** không ồn ào như Hà Nội hay Sài Gòn, nhưng khu phố Tây quanh Phạm Ngũ Lão, Chu Văn An, Võ Thị Sáu và Lê Lợi vẫn sáng đèn đến khuya. Bạn có thể lên rooftop ngắm sông Hương lúc hoàng hôn, ngồi quán pub, rồi ghé club nghe DJ sau khi tham quan cố đô cả ngày. Bài này gom 10 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Huế](/blog/countdown-hue/): nhạc hội ở Quảng trường Văn hóa Thể thao và tiệc trên Sky Bar La Vela.
 
@@ -33,13 +33,6 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 
 - Phù hợp: cặp đôi, nhóm nhỏ
 - Mức chi tham khảo: từ 450.000đ/người
-
-### BarLab
-
-[BarLab](/bar/barlab/) là bar sân thượng ở 62 Chu Văn An, khu phố Tây, lên bằng cầu thang dẫn tới khu vườn trên mái nhiều cây xanh. Không gian ấm cúng, bartender pha đồ uống theo khẩu vị riêng của từng khách.
-
-- Phù hợp: cặp đôi, nhóm nhỏ muốn yên tĩnh
-- Mức chi tham khảo: từ 500.000đ/người
 
 ## Club và bar có DJ
 
@@ -81,12 +74,6 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-### Century Pub & Beer Garden
-
-[Century Pub & Beer Garden](/bar/century-pub-va-beer-garden/) là quán bia sân vườn rộng ở 49 Lê Lợi, một trong những quán bia lớn của thành phố. Không gian ngoài trời thoáng, có DJ, đồ ăn và đồ uống giá phải chăng, hợp nhóm đông và cả gia đình.
-
-- Mức chi tham khảo: từ 300.000đ/người
-
 ### Tà Vẹt Coffee & Pub
 
 [Tà Vẹt Coffee & Pub](/bar/ta-vet-coffee-va-pub/) ở 11 Võ Thị Sáu, ngay phố Tây, kết hợp cà phê và pub với không gian rộng, nội thất gỗ mộc. Có nhiều lựa chọn bia, món Việt giá phải chăng, nhạc sôi động, đông khách khi phố lên đèn.
@@ -108,19 +95,17 @@ Xem toàn bộ danh sách tại trang [bar Huế](/bar-hue/) và [bar phố Tây
 
 - Mức chi tham khảo: từ 300.000đ/người
 
-Trong khu phố Tây còn [Oasis Bar](/bar/oasis-bar/), một quán nhỏ quen với khách nước ngoài, không khí vui mà không quá ồn. Muốn tìm chỗ có nhạc sàn, đọc bài [club Huế](/blog/club-hue/).
+Muốn tìm chỗ có nhạc sàn, đọc bài [club Huế](/blog/club-hue/).
 
 ## So sánh nhanh bar Huế
 
 | Bar | Loại hình | Địa chỉ | Mức chi tham khảo |
 |---|---|---|---|
 | Zenith Bar | Sky bar | 50A Hùng Vương | Từ 450k/người |
-| BarLab | Rooftop vườn | 62 Chu Văn An | Từ 500k/người |
 | Đông Bar | Club, DJ | 3 Phạm Ngũ Lão | Từ 500k/người |
 | Brown Eyes Bar | Club | 56 Chu Văn An | Từ 500k/người |
 | Asta The Club | Club | 9 Hùng Vương | Từ 450k/người |
 | DMZ Bar | Pub | 60 Lê Lợi | Từ 400k/người |
-| Century Pub | Quán bia sân vườn | 49 Lê Lợi | Từ 300k/người |
 | Tà Vẹt | Pub, cà phê | 11 Võ Thị Sáu | Từ 300k/người |
 | Imperial Craft Bia | Bia thủ công | 21/4 Ngô Gia Tự | Từ 300k/người |
 
@@ -150,7 +135,7 @@ Phần lớn ở khu phố Tây quanh Phạm Ngũ Lão, Chu Văn An, Võ Thị S
 
 ### Rooftop nào ở Huế ngắm sông Hương đẹp?
 
-Zenith Bar trên tầng trên cùng khách sạn Meliá Vinpearl Hue (50A Hùng Vương) nhìn toàn cảnh thành phố và sông Hương. BarLab ở phố Tây là rooftop vườn nhỏ, yên tĩnh hơn.
+Zenith Bar trên tầng trên cùng khách sạn Meliá Vinpearl Hue (50A Hùng Vương) nhìn toàn cảnh thành phố và sông Hương. Muốn một chỗ ngồi yên tĩnh hơn thì xuống phố Tây, ghé Secret Lounge Hue.
 
 ### Đi bar ở Huế hết bao nhiêu tiền?
 
