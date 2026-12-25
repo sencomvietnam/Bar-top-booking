@@ -11,78 +11,74 @@ city: sg
 bars: [stir, the-enigma-mansion, the-view-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Chọn khu đi bar Quận 1 theo buổi tối bạn muốn: The Enigma Mansion cho cocktail bar cổ điển ở Bến Nghé, STIR cho cocktail quanh Bến Thành, The View Rooftop Bar cho rooftop ở khu phố Tây. Đêm 31/12 và tối 1/1, hãy gọi hỏi giờ trước khi đi.
+> **Trả lời nhanh:** Chọn khu đi bar Quận 1 theo kiểu tối bạn muốn: The Enigma Mansion cho cocktail bar cổ điển ở khu Bến Nghé, STIR cho cocktail quanh Bến Thành, The View Rooftop Bar cho rooftop ở khu phố Tây. Đêm 31/12 và tối 1/1 nhớ gọi hỏi giờ trước khi đi.
 
-Nội dung dành cho người từ 18 tuổi trở lên. Bến Nghé, Bến Thành và phố Tây ở đây là tên khu quen gọi; khi đặt, hãy xin vị trí chính xác từ quán. **Chọn khu đi bar Quận 1** dễ nhất là bắt đầu từ nơi bạn định hẹn nhau. Muốn xem hết các quán, mở [danh sách bar Quận 1](/bar-quan-1/).
+Nội dung dành cho người từ 18 tuổi trở lên. **Chọn khu đi bar Quận 1** dễ nhất là bắt đầu từ chỗ cả nhóm định gặp nhau, rồi mới tính đến quán. Một chuyện nhỏ về tên gọi: từ 01/07/2025 Quận 1 không còn là đơn vị hành chính riêng, nhưng dân Sài Gòn vẫn gọi vậy, và Bến Nghé hay phố Tây cũng là tên khu quen miệng hơn là địa giới trên giấy. Đặt bàn xong nhớ xin quán vị trí chính xác. Xem hết các quán ở [danh sách bar Quận 1](/bar-quan-1/) cho tiện.
 
 ## Chọn khu theo kế hoạch của nhóm
 
-Trước khi xem tên quán, chốt nơi nhóm gặp nhau, nhu cầu chính và phương tiện về. Một tối muốn thử cocktail khác với một tối muốn ngắm thành phố. Cùng khu vẫn có nhiều kiểu không gian, nên mô tả của từng quán có ích hơn nhãn gắn cho cả khu.
+Tối muốn thử cocktail khác hẳn tối muốn ngắm thành phố, nên chốt trước hai việc: nhóm gặp nhau ở đâu, và về bằng gì. Cùng một khu vẫn có đủ kiểu không gian, vì vậy mô tả từng quán đáng tin hơn cái nhãn gắn cho cả khu. Dịp lễ quán dễ kín bàn, hỏi chỗ trước rồi hẵng rủ người.
 
-Dưới đây là ba kiểu tối khác nhau. Dịp lễ quán dễ kín bàn, nên hỏi chỗ trước khi rủ cả nhóm.
-
-| Khu muốn tìm | Điểm tham khảo | Nhu cầu để cân nhắc | Cần hỏi trước |
-|---|---|---|---|
-| Bến Nghé | The Enigma Mansion | Cocktail bar nội thất cổ điển, hẹn hò hoặc ăn mừng | Giờ nhận khách và loại bàn |
-| Bến Thành | STIR | Cocktail, quan sát quầy pha chế | Chỗ ở quầy hay bàn riêng |
-| Khu phố Tây | The View Rooftop Bar | Rooftop, ngắm thành phố | Khu bàn và phương án thời tiết |
+Ba khu dưới đây là ba kiểu tối khác nhau.
 
 ## Bến Nghé: The Enigma Mansion cho buổi hẹn cocktail
 
-[The Enigma Mansion](/bar/the-enigma-mansion/) là cocktail bar ở phường Bến Nghé, nội thất theo phong cách châu Âu cổ điển. Thực đơn do các bartender từng dự cuộc thi World Class xây dựng, lấy cảm hứng từ văn hóa và nguyên liệu Việt Nam. Quán có tên trong bảng Asia's 50 Best Bars 51–100 năm 2025, ở vị trí 93.
+[The Enigma Mansion](/bar/the-enigma-mansion/) là cocktail bar nội thất châu Âu cổ điển. Địa chỉ trước đây thuộc phường Bến Nghé, giờ nằm trong phường Sài Gòn vì Bến Nghé đã nhập vào đó, nhưng khu này vẫn được gọi là Bến Nghé. Thực đơn do các bartender từng dự cuộc thi World Class xây dựng, lấy cảm hứng từ văn hóa và nguyên liệu Việt Nam. Quán đứng hạng 55 trong bảng Asia's 50 Best Bars 51–100 năm 2026, năm 2025 còn ở hạng 93.
 
 ![Sảnh chính The Enigma Mansion với quầy bar, kệ rượu và dãy bàn ghế, Quận 1, Sài Gòn – TopChill](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
-*Sảnh chính của The Enigma Mansion, Quận 1.*
+*Sảnh chính của The Enigma Mansion, quầy bar nhìn ra cả phòng.*
 
-Trong ảnh có cả ghế sofa lẫn bàn tròn nhỏ. Nếu đi hẹn hò, hãy nói trước bạn muốn ngồi cạnh nhau hay đối diện.
+Ảnh có cả sofa lẫn bàn tròn nhỏ. Đi hẹn hò thì báo luôn là muốn ngồi cạnh nhau hay đối diện.
 
 ![Dãy ghế sofa và bàn tròn trong The Enigma Mansion, Quận 1, Sài Gòn – TopChill](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
-*Khu ghế sofa và bàn tròn của quán.*
+*Dãy sofa và bàn tròn trong quán.*
 
-Giờ mở cửa có thể thay đổi, hãy gọi 0838 000 222 xác nhận giờ trước khi đi. Lưu ý 31/12/2026 là thứ Năm và 1/1/2027 là thứ Sáu. TopChill chưa có chương trình riêng của quán cho hai ngày này.
+Giờ mở cửa của quán này, cũng như STIR và The View, bạn gọi 0838 000 222 hỏi đúng ngày định đi.
 
-## Bến Thành: STIR cho buổi tối tập trung vào cocktail
+## Bến Thành: STIR cho buổi tối chỉ để ý cocktail
 
-[STIR](/bar/stir/) là cocktail bar trong một tòa nhà cũ gần chợ Bến Thành. Không gian nhỏ, phong cách Indochine, hợp với người muốn ngồi thử cocktail.
+[STIR](/bar/stir/) là cocktail bar trong một tòa nhà cũ gần chợ Bến Thành, thuộc phường Bến Thành hiện nay. Không gian nhỏ, phong cách Indochine, hợp người muốn ngồi nhâm nhi và thử vài ly.
 
 ![Lối vào STIR ở Quận 1, Sài Gòn: cửa gỗ gắn biển tên quán, tường xanh và sàn gạch hoa – TopChill](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
-*Lối vào STIR với cửa gỗ và sàn gạch hoa đen trắng.*
+*Cửa gỗ và sàn gạch hoa đen trắng ở lối vào STIR.*
 
-Quán có quầy gỗ, kệ chai và đèn chùm ánh ấm. Nếu muốn theo dõi pha chế, hãy hỏi có nhận chỗ ngồi tại quầy không. Nếu muốn trò chuyện riêng, hỏi bàn tách khỏi quầy và số ghế thực tế.
-
-TopChill chưa xác nhận được giờ mở cửa hiện tại của STIR. Hãy gọi hỏi giờ đúng ngày bạn đến.
+Trong quán có quầy gỗ, kệ chai và đèn chùm ánh ấm. Muốn xem bartender pha thì hỏi quán có nhận chỗ ngồi ngay quầy không. Cần nói chuyện riêng, xin bàn tách khỏi quầy và hỏi luôn bàn đó có mấy ghế.
 
 ## Khu phố Tây: The View nếu muốn thử rooftop
 
-[The View Rooftop Bar](/bar/the-view-rooftop-bar/) là rooftop của khách sạn Đức Vượng, có bàn ghế dưới đèn lồng và nhìn ra các tòa nhà phía xa.
+[The View Rooftop Bar](/bar/the-view-rooftop-bar/) là rooftop của khách sạn Đức Vượng, bàn ghế dưới đèn lồng, nhìn ra các tòa nhà phía xa. Phố Tây giờ cũng thuộc phường Bến Thành.
 
 ![Khách ngồi dưới đèn lồng The View Rooftop Bar, Sài Gòn về đêm](/img/bars/sg/176-the-view-rooftop-bar/the-view-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
-*Khu bàn dưới đèn lồng của The View Rooftop Bar.*
+*Khu bàn dưới đèn lồng của The View.*
 
-Khu này về đêm khá sôi động, nên nếu cần chỗ nói chuyện, hãy hỏi trước về nhạc và khu bàn. TopChill cũng chưa xác nhận được giờ mở cửa của The View; hãy gọi trước khi đến.
+Về đêm khu này khá sôi động, muốn nói chuyện được nên hỏi trước về nhạc và khu bàn. Hỏi luôn nếu trời mưa quán xếp khách ngồi đâu.
 
 ## Nếu đi đêm 31/12 hoặc tối 1/1
 
-Ghi tách hai ngày trong yêu cầu. Hỏi giờ nhận khách cuối, vé hoặc thực đơn riêng nếu có, tổng chi phí và điều kiện thay đổi số người. Với đêm 31/12, TopChill chưa có chương trình riêng của ba quán tính đến 23/12/2026; nếu muốn xem pháo hoa, hãy hỏi thẳng quán về hướng nhìn.
+31/12 năm nay là thứ Năm, 1/1 là thứ Sáu, nên hỏi riêng từng ngày: giờ nhận khách cuối, vé hoặc thực đơn riêng nếu có, tổng chi phí và điều kiện khi đổi số người. Đến ngày 23/12, mình chưa thấy ba quán này báo chương trình riêng cho đêm 31/12. Muốn xem pháo hoa, hỏi thẳng quán về hướng nhìn.
 
-Chọn một quán chính, xin vị trí chính xác và điểm đón xe từ đầu mối nhận bàn. Xem [đủ danh sách bar Quận 1](/bar-quan-1/), [bar Sài Gòn](/bar-sai-gon/), [countdown Sài Gòn](/blog/countdown-sai-gon/) và [đường về đêm 31/12](/blog/dem-31-12-ve-bang-gi/) để hoàn thiện kế hoạch.
+Chọn một quán chính trước, xin vị trí chính xác, rồi bàn luôn điểm đón xe với người nhận bàn. Để lên kế hoạch cả đêm, xem thêm [đủ danh sách bar Quận 1](/bar-quan-1/), [bar Sài Gòn](/bar-sai-gon/), [countdown Sài Gòn](/blog/countdown-sai-gon/) và [đường về đêm 31/12](/blog/dem-31-12-ve-bang-gi/).
 
 ## Mẫu tin nhắn đặt bàn theo kiểu tối
 
 > “Tôi muốn hỏi [quán], ngày [ngày], lúc [giờ], [số khách]. Nhóm muốn [thử cocktail/ngồi trò chuyện/ngắm cảnh]. Xin xác nhận giờ mở cửa, loại bàn, chương trình, tổng chi phí và hướng dẫn lối vào. Vị trí bàn có được xác nhận trước không?”
 
-Gọi 0838 000 222 và chờ phản hồi xác nhận. Uống có trách nhiệm, không lái xe sau khi uống rượu bia.
+Gọi 0838 000 222 rồi chờ tin xác nhận. Uống có trách nhiệm, không lái xe sau khi uống rượu bia.
 
 ## Câu hỏi thường gặp
 
 ### Khu nào hợp hẹn hò nhất?
-Thích riêng tư thì xem The Enigma Mansion hoặc STIR; thích ngắm phố thì xem The View. Nhớ hỏi trước chỗ ngồi.
 
-### Khu phố Tây chỉ có club đông người không?
-Không. Khu này cũng có rooftop như The View Rooftop Bar.
+Riêng tư hơn là The Enigma Mansion hoặc STIR; ngắm phố hơn là The View. Dù chọn quán nào cũng hỏi trước chỗ ngồi.
 
-### STIR và The View mở mấy giờ?
-TopChill chưa xác nhận được giờ của hai quán này. Gọi 0838 000 222 để hỏi giúp.
+### Khu phố Tây chỉ có club đông người thôi sao?
 
-### Có ghép cả ba quán trong một tối không?
-Nên chọn điểm chính trước; chỉ thêm điểm sau khi biết lịch, vị trí và phương tiện.
+Không. Khu này cũng có rooftop như The View Rooftop Bar, chỗ ngồi dưới đèn lồng và nhìn ra thành phố.
+
+### STIR và The View mở cửa mấy giờ?
+
+Cả hai quán đều nên gọi hỏi giờ đúng ngày đi. Số 0838 000 222 hỏi giúp được.
+
+### Một tối đi cả Bến Nghé, Bến Thành và phố Tây được không?
+
+Được, nhưng chọn quán chính trước, rồi chỉ thêm điểm sau khi rõ lịch, vị trí và cách di chuyển.
