@@ -59,8 +59,8 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 
 [Luna Bar](/bar/luna-bar/) ở Dương Đông, sân vườn, bàn bi-a và **nhạc sống**, mở từ tối đến khuya.
 
-- Giờ mở cửa: thường từ 20:00 đến gần sáng, nên gọi hỏi lại
-- Mức chi tham khảo: từ 400.000đ/người
+- Giờ mở cửa: thường 20:00 – 03:00, nên gọi hỏi lại
+- Mức chi: gọi 0838 000 222 để hỏi
 
 ![Khu sân vườn Luna Bar, pub Phú Quốc về đêm](/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp)
 

@@ -167,7 +167,7 @@ Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người trở lên c
 
 ### Quán nào ở Nha Trang mở khuya nhất?
 
-Paradise Club thường mở đến 03:00, Sailing Club và HK Club đến 02:00. Giờ có thể đổi, bạn nên gọi tổng đài xác nhận trước khi đi.
+DOM thường mở khuya nhất, đến khoảng 04:00. Paradise Club đến 03:00, Sailing Club và HK Club đến 02:00. Giờ có thể đổi, bạn nên gọi tổng đài xác nhận trước khi đi.
 
 ### Đặt bàn bar Nha Trang qua TopChill có cần cọc không?
 

@@ -46,7 +46,7 @@ Chương trình tối 1/1 phải gọi hỏi mới biết. Nhóm định trò ch
 
 [The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-da-nang/sky-21-bar-and-bistro.html) mô tả [Sky 21 Bar & Bistro](/bar/sky-21-bar-va-bistro/) ở Sơn Trà là rooftop tầng 21, có khu trong nhà và sân hiên, nhìn ra thành phố và vịnh. Trang này còn ghi quán có chương trình giải trí hằng ngày, nên hỏi luôn tối 1/1 có gì. Không phải bàn nào cũng cùng hướng nhìn; bạn muốn ngồi sát mép sân thì nói từ lúc đặt.
 
-![Sky 21 Đà Nẵng: sân thượng lúc chạng vạng, bàn ghế trắng, đèn nến và biển hiệu quán phát sáng](/img/bars/dn/59-sky-21-bar-bistro/sky-21-bar-bistro-rooftop-da-nang-khong-gian-01-topchill.webp)
+![Sky 21 ở Đà Nẵng: sân thượng lúc chạng vạng, bàn ghế trắng, đèn nến và biển hiệu quán phát sáng](/img/bars/dn/59-sky-21-bar-bistro/sky-21-bar-bistro-rooftop-da-nang-khong-gian-01-topchill.webp)
 
 *Sân hiên Sky 21 lúc chập tối, bàn đã thắp nến.*
 
