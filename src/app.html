@@ -1408,7 +1408,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
     <div class="community">
       <div class="groups" id="groups"></div>
       <div class="chat">
-        <div class="chat-head"><span class="gi" id="chatIcon"></span><h3 id="chatTitle">Hội Rooftop Hà Nội</h3><span class="online">Tin chỉ lưu trên máy bạn</span></div>
+        <div class="chat-head"><span class="gi" id="chatIcon"></span><h3 id="chatTitle">Hội Rooftop Hà Nội</h3><span class="online">Chỉ mình bạn thấy</span></div>
         <div class="msgs" id="msgs"></div>
         <form class="chat-in" id="chatForm"><input id="chatInput" maxlength="500" placeholder="Nhắn gì đó cho hội…" autocomplete="off"><button class="btn btn-gold btn-sm" type="submit">Gửi</button></form>
         <p class="muted" style="font-size:12px;padding:0 14px 12px;margin:0">Tin bạn gõ ở đây chỉ hiện trên máy của bạn, chưa gửi cho ai.</p>
@@ -2015,7 +2015,7 @@ function renderGroups(){
 function renderChat(mode){
   const g=GROUPS.find(x=>x.id===curG);document.getElementById('chatTitle').textContent=g.name;
   const ic=document.getElementById('chatIcon');ic.style.background=`hsl(${g.hue} 70% 22%)`;ic.style.color=`hsl(${g.hue} 90% 75%)`;ic.textContent=g.ico;
-  const el=document.getElementById('msgs');el.innerHTML=!MSGS[curG].length?'<div class="hist-empty">Chưa có tin nhắn nào. Muốn tìm người đi cùng, bạn đăng ở trang <a href="/ghep-ban/">Ghép bàn</a>.</div>':MSGS[curG].map(m=>`<div class="msg ${m[0]===USER.name?'me':''}"><span class="avatar">${escH(m[0].split(' ').map(w=>w[0]).join(''))}</span><div class="b"><small>${escH(m[0])} <b>· ${escH(m[1])}</b> · ${escH(m[3])}</small>${escH(m[2])}</div></div>`).join('');el.scrollTop=el.scrollHeight;
+  const el=document.getElementById('msgs');el.innerHTML=!MSGS[curG].length?'<div class="hist-empty">Chưa có tin nhắn nào. Muốn tìm người đi cùng, bạn đăng ở trang <a href="/ghep-ban/" style="color:var(--gold2);text-decoration:underline">Ghép bàn</a>.</div>':MSGS[curG].map(m=>`<div class="msg ${m[0]===USER.name?'me':''}"><span class="avatar">${escH(m[0].split(' ').map(w=>w[0]).join(''))}</span><div class="b"><small>${escH(m[0])} <b>· ${escH(m[1])}</b> · ${escH(m[3])}</small>${escH(m[2])}</div></div>`).join('');el.scrollTop=el.scrollHeight;
   const ms=[...el.querySelectorAll('.msg')];(mode==='last'?ms.slice(-1):ms).forEach((m,i)=>{m.style.setProperty('--i',mode==='last'?0:i);m.classList.add('pop')});
 }
 document.getElementById('chatForm').onsubmit=e=>{e.preventDefault();const i=document.getElementById('chatInput');if(!i.value.trim())return;const t=new Date();MSGS[curG].push([USER.name,USER.tier,i.value.trim().slice(0,500),`${t.getHours()}:${pad(t.getMinutes())}`]);i.value='';renderChat('last');};
