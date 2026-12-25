@@ -1,6 +1,6 @@
 # TopChill
 
-> TopChill (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài 0838 000 222, không cần đặt cọc. Mỗi trang quán có địa chỉ, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp.
+> TopChill (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài 0838 000 222, không cần đặt cọc. Mỗi trang quán có khu vực, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp. Địa chỉ chính xác: gọi hoặc nhắn Zalo 0838 000 222 để nhận.
 
 - Hotline đặt bàn: 0838 000 222 (gọi, Zalo)
 - Đặt bàn không cọc, tổng đài gọi lại xác nhận
@@ -10,8 +10,6 @@
 
 - [Tất cả bar Hà Nội](https://topchill.vn/bar-ha-noi/)
 - [Bar có bàn VIP Hà Nội](https://topchill.vn/bar-vip-ha-noi/): APLUS HANOI, 1900 Le Théâtre, Hero Club, Cosmos Club, Bauhaus
-- [Bar tổ chức sinh nhật Hà Nội](https://topchill.vn/bar-sinh-nhat-ha-noi/): APLUS HANOI, 1900 Le Théâtre, Hero Club, Cosmos Club, Bauhaus
-- [Bar cho nhóm đông Hà Nội](https://topchill.vn/bar-nhom-dong-ha-noi/): 1900 Le Théâtre, APLUS HANOI, Hero Club, Cosmos Club, Bauhaus
 - [Bar tiếp khách Hà Nội](https://topchill.vn/bar-tiep-khach-ha-noi/): CICI Lounge, Hybra Ultra Lounge, SI Cuisine & Mixology, SOJE LOUNGE, The Astro - Ha Noi Whisky & Cocktail Bar
 - [APLUS HANOI](https://topchill.vn/bar/aplus-hanoi/) (Điểm TopChill 9.0/10, điểm biên tập) (sức chứa ~800 khách): Club, Ba Đình. Giờ: 21:00 – 03:00. 300k–1000k/người. Nhạc: EDM, Trance, Techno
 - [1900 Le Théâtre](https://topchill.vn/bar/1900-le-theatre/) (Điểm TopChill 8.8/10, điểm biên tập) (sức chứa ~1500 khách): Club, Hoàn Kiếm. Giờ: Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi. Khoảng 600k–1100k/người. Nhạc: DJ quốc tế, live band, tiệc chủ đề
@@ -43,8 +41,6 @@
 
 - [Tất cả bar Sài Gòn](https://topchill.vn/bar-sai-gon/)
 - [Bar có bàn VIP Sài Gòn](https://topchill.vn/bar-vip-sai-gon/): Khu 13 Sài Gòn, Fetti Social Club, District K, Weeknd SGN, D-Rave Club SGN
-- [Bar tổ chức sinh nhật Sài Gòn](https://topchill.vn/bar-sinh-nhat-sai-gon/): Khu 13 Sài Gòn, D-Rave Club SGN, CINÉ Saigon, District K, Weeknd SGN
-- [Bar cho nhóm đông Sài Gòn](https://topchill.vn/bar-nhom-dong-sai-gon/): Aplus Saigon, CINÉ Saigon, District K, Weeknd SGN, Khu 13 Sài Gòn
 - [Bar tiếp khách Sài Gòn](https://topchill.vn/bar-tiep-khach-sai-gon/): Fetti Social Club, Astrix Saigon, Bam Bam, Zion Sky Lounge & Dining, M Sphinx
 - [Canalis Club](https://topchill.vn/bar/canalis-club/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Quận 3. Giờ: Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi. 500k–1200k/người. Nhạc: Vinahouse
 - [Khu 13 Sài Gòn](https://topchill.vn/bar/khu-13-sai-gon/) (Điểm TopChill 8.6/10, điểm biên tập) (sức chứa ~200 khách, có khu VIP): Club, Quận 1. Giờ: Mở tối đến khuya, gọi xác nhận. 400k–1000k/người. Nhạc: Techno, House, Minimal, Underground, Hip-hop
@@ -70,23 +66,18 @@
 - [Station Sport Bar](https://topchill.vn/bar/station-sport-bar/) (Điểm TopChill 8.4/10, điểm biên tập): Club, Quận 1. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Zion Sky Lounge & Dining](https://topchill.vn/bar/zion-sky-lounge-va-dining/) (Điểm TopChill 8.4/10, điểm biên tập): Lounge, Quận 1. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [86 Phố Tây](https://topchill.vn/bar/86-pho-tay/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Quận 1. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
-- [Aura Bar](https://topchill.vn/bar/aura-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Quận 1. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 
 ## Bar Đà Nẵng
 
 - [Tất cả bar Đà Nẵng](https://topchill.vn/bar-da-nang/)
 - [Bar có bàn VIP Đà Nẵng](https://topchill.vn/bar-vip-da-nang/): New Golden Pine Pub & Club, ADM Club Đà Nẵng, For You Club, Karma Night Club Đà Nẵng, Koto Club Da Nang
-- [Bar tổ chức sinh nhật Đà Nẵng](https://topchill.vn/bar-sinh-nhat-da-nang/): New Golden Pine Pub & Club, ADM Club Đà Nẵng, For You Club, Karma Night Club Đà Nẵng, Koto Club Da Nang
-- [Bar cho nhóm đông Đà Nẵng](https://topchill.vn/bar-nhom-dong-da-nang/): New Golden Pine Pub & Club, ADM Club Đà Nẵng, For You Club, Karma Night Club Đà Nẵng, Koto Club Da Nang
 - [Bar tiếp khách Đà Nẵng](https://topchill.vn/bar-tiep-khach-da-nang/): BUNNY Bar & Lounge 2, Carol Lounge Đà Nẵng, DAN Lounge, GOD Bar Lounge, Home Lounge & Bar
 - [New Golden Pine Pub & Club](https://topchill.vn/bar/new-golden-pine-pub-va-club/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Sơn Trà. Giờ: Chưa xác nhận giờ cụ thể, gọi tổng đài trước khi đi. Khoảng 450k–750k/người. Nhạc: Pop thương mại, hip-hop, nhạc throwback
 - [ADM Club Đà Nẵng](https://topchill.vn/bar/adm-club-da-nang/) (Điểm TopChill 8.5/10, điểm biên tập): Club, Quận Hải Châu. Giờ: 19:30 – 03:00. Khoảng 500k–1100k/người. Nhạc: Dàn DJ, nhạc thịnh hành
 - [For You Club](https://topchill.vn/bar/for-you-club/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Quận Hải Châu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [Karma Night Club Đà Nẵng](https://topchill.vn/bar/karma-night-club-da-nang/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Quận Hải Châu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [Koto Club Da Nang](https://topchill.vn/bar/koto-club-da-nang/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Quận Sơn Trà. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
-- [Shanghai Bar](https://topchill.vn/bar/shanghai-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Quận Hải Châu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [Xà Gồ Thép - Xưởng Bia](https://topchill.vn/bar/xa-go-thep-xuong-bia/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Quận Sơn Trà. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
-- [YACHY - Du Thuyền Happy Yacht](https://topchill.vn/bar/yachy-du-thuyen-happy-yacht/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Quận Sơn Trà. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [BUNNY Bar & Lounge 2](https://topchill.vn/bar/bunny-bar-va-lounge-2/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Hải Châu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Carol Lounge Đà Nẵng](https://topchill.vn/bar/carol-lounge-da-nang/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Hải Châu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [DAN Lounge](https://topchill.vn/bar/dan-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Sơn Trà. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
@@ -94,7 +85,6 @@
 - [Home Lounge & Bar](https://topchill.vn/bar/home-lounge-va-bar/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Hải Châu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Orchid Girl Bar & Lounge](https://topchill.vn/bar/orchid-girl-bar-va-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Sơn Trà. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [S Counter & Lounge](https://topchill.vn/bar/s-counter-va-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Hải Châu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
-- [T&V Lounge](https://topchill.vn/bar/t-va-v-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Sơn Trà. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Takara Lounge](https://topchill.vn/bar/takara-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Sơn Trà. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Tiara Bar & Lounge](https://topchill.vn/bar/tiara-bar-va-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Hải Châu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Tiffany Lounge](https://topchill.vn/bar/tiffany-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Sơn Trà. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
@@ -103,7 +93,6 @@
 - [Kong72 Speakeasy](https://topchill.vn/bar/kong72-speakeasy/) (Điểm TopChill 8.1/10, điểm biên tập): Lounge, Quận Ngũ Hành Sơn. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [The Trip 66](https://topchill.vn/bar/the-trip-66/) (Điểm TopChill 8.1/10, điểm biên tập): Pub, Quận Ngũ Hành Sơn. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–800k/người
 - [TOP BEACH Club](https://topchill.vn/bar/top-beach-club/) (Điểm TopChill 8.1/10, điểm biên tập): Lounge, Quận Ngũ Hành Sơn. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
-- [Gemination Eatery & Bar - Sun World Bà Nà Hills](https://topchill.vn/bar/gemination-eatery-va-bar-sun-world-ba-na-hills/) (Điểm TopChill 7.9/10, điểm biên tập): Cocktail bar, Huyện Hòa Vang. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
 
 ## Bar Nha Trang
 
@@ -163,7 +152,6 @@
 - [Buzz Pub](https://topchill.vn/bar/buzz-pub/) (Điểm TopChill 8.3/10, điểm biên tập): Pub, Hải An. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–600k/người. Nhạc: Nhạc nền nhẹ; ban nhạc/ca sĩ biểu diễn live một số ngày
 - [S.Lounge](https://topchill.vn/bar/s-lounge/) (Điểm TopChill 8.2/10, điểm biên tập): Lounge, Quận Hồng Bàng. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Sixsense Saloon](https://topchill.vn/bar/sixsense-saloon/) (Điểm TopChill 8.2/10, điểm biên tập): Cocktail bar, Quận Lê Chân. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–900k/người
-- [Đất Cảng Club](https://topchill.vn/bar/dat-cang-club/): Club, Huyện Kiến Thụy. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [HMT Club](https://topchill.vn/bar/hmt-club/): Club, Quận Lê Chân. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [New HAVEN Club](https://topchill.vn/bar/new-haven-club/): Club, Quận Hồng Bàng. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [Red Sky Club](https://topchill.vn/bar/red-sky-club/): Club, Huyện Cát Hải. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
@@ -205,16 +193,12 @@
 - [Chill Beach Bar](https://topchill.vn/bar/chill-beach-bar/) (Điểm TopChill 8.5/10, điểm biên tập): Beach club, Bãi Cháy. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–900k/người
 - [New Hạ Long Club](https://topchill.vn/bar/new-ha-long-club/) (Điểm TopChill 8.3/10, điểm biên tập) (sức chứa ~1500 khách): Club, Yết Kiêu. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 600k–1500k/người. Nhạc: Nhạc dance sôi động
 - [Circle Social Club](https://topchill.vn/bar/circle-social-club/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Hồng Gai. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
-- [Bistro Fou Beach Club](https://topchill.vn/bar/bistro-fou-beach-club/) (Điểm TopChill 8.1/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
 - [Level Club](https://topchill.vn/bar/level-club/) (Điểm TopChill 8.1/10, điểm biên tập): Club, Thành phố Móng Cái. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
 - [Sixteen Saloon Móng Cái](https://topchill.vn/bar/sixteen-saloon-mong-cai/) (Điểm TopChill 8.1/10, điểm biên tập): Cocktail bar, Thành phố Móng Cái. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
 - [DG Lounge](https://topchill.vn/bar/dg-lounge/) (Điểm TopChill 8.0/10, điểm biên tập): Lounge, Hồng Hà. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
-- [Everest Club](https://topchill.vn/bar/everest-club/) (Điểm TopChill 8.0/10, điểm biên tập): Club, Thị xã Quảng Yên. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
 - [Pirates Club](https://topchill.vn/bar/pirates-club/) (Điểm TopChill 8.0/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
-- [Love Drunkery - Cocktail & More](https://topchill.vn/bar/love-drunkery-cocktail-va-more/) (Điểm TopChill 7.9/10, điểm biên tập): Cocktail bar, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–900k/người
 - [Sixteen Saloon Hạ Long](https://topchill.vn/bar/sixteen-saloon-ha-long/) (Điểm TopChill 7.9/10, điểm biên tập): Pub, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–650k/người
 - [The Room Mixology](https://topchill.vn/bar/the-room-mixology/) (Điểm TopChill 7.9/10, điểm biên tập): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
-- [AMG Lounge & Bar](https://topchill.vn/bar/amg-lounge-va-bar/): Lounge, Thành phố Uông Bí. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–1000k/người
 - [Big3Ball](https://topchill.vn/bar/big3ball/): Club, Thành phố Hạ Long. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 550k–1100k/người
 - [On The Rocks](https://topchill.vn/bar/on-the-rocks/) (Điểm TopChill 8.3/10, điểm biên tập): Rooftop, Bãi Cháy. Giờ: 16:00 – 23:00. Khoảng 500k–1400k/người
 - [New Square Bar](https://topchill.vn/bar/new-square-bar/) (Điểm TopChill 8.3/10, điểm biên tập): Club, Bãi Cháy. Giờ: 20:00 – 00:00. Khoảng 550k–1050k/người
@@ -260,7 +244,6 @@
 
 - [Tất cả bar Bình Dương](https://topchill.vn/bar-binh-duong/)
 - [Human TDM](https://topchill.vn/bar/human-tdm/) (Điểm TopChill 8.4/10, điểm biên tập): Club, Thành phố Thủ Dầu Một. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
-- [Dragon Club](https://topchill.vn/bar/dragon-club/): Club, Thành phố Bến Cát. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 500k–1100k/người
 - [Vita Club](https://topchill.vn/bar/vita-club/) (Điểm TopChill 8.4/10, điểm biên tập): Lounge, Thủ Dầu Một. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 400k–800k/người. Nhạc: DJ về khuya, ca sĩ khách mời
 - [Imperial Dragon Lounge](https://topchill.vn/bar/imperial-dragon-lounge/) (Điểm TopChill 8.4/10, điểm biên tập): Lounge, Thủ Dầu Một. Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 350k–750k/người. Nhạc: Ca sĩ và DJ vào cuối tuần
 - [Chích Pub - Food & Beer](https://topchill.vn/bar/chich-pub-food-va-beer/) (Điểm TopChill 8.3/10, điểm biên tập): Pub, Thủ Dầu Một (P. Phú Cường). Giờ: Mở tối đến khuya, gọi xác nhận. Khoảng 300k–1200k/người
@@ -273,10 +256,6 @@
 ## Karaoke Hà Nội
 
 - [Danh sách karaoke Hà Nội](https://topchill.vn/karaoke-ha-noi/)
-- [Sing KTV – Thái Thịnh](https://topchill.vn/karaoke/sing-ktv-thai-thinh/): Đống Đa, Hà Nội. Gọi để lấy bàn ngay
-- [Sing KTV – Tố Hữu](https://topchill.vn/karaoke/sing-ktv-to-huu/): Hà Đông, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke Level Hà Đông](https://topchill.vn/karaoke/karaoke-level-ha-dong/): Hà Đông, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke London Phú Lương](https://topchill.vn/karaoke/karaoke-london-phu-luong/): Phường Phú Lương, Hà Đông, Hà Nội. Gọi để lấy bàn ngay
 - [Karaoke Top One KTV - Ngọc Khánh](https://topchill.vn/karaoke/karaoke-top-one-ktv-ngoc-khanh/): Phường Giảng Võ, Ba Đình, Hà Nội. Gọi để lấy bàn ngay
 - [Pattaya Karaoke Lounge](https://topchill.vn/karaoke/pattaya-karaoke-lounge/): Phường Nhân Chính, Thanh Xuân, Hà Nội. Gọi để lấy bàn ngay
 - [Karaoke Kenz Club](https://topchill.vn/karaoke/karaoke-kenz-club/): Phường Yên Hòa, Cầu Giấy, Hà Nội. Gọi để lấy bàn ngay
@@ -288,16 +267,6 @@
 - [Karaoke Monaco Mỹ Đình](https://topchill.vn/karaoke/karaoke-monaco-my-dinh/): Nam Từ Liêm, Hà Nội. Gọi để lấy bàn ngay
 - [Karaoke Point 33 Nguyễn Khang](https://topchill.vn/karaoke/karaoke-point-33-nguyen-khang/): Phường Trung Hòa, Cầu Giấy, Hà Nội. 100k–200k/giờ
 - [Karaoke Babylon](https://topchill.vn/karaoke/karaoke-babylon/): Phường Trung Hòa, Cầu Giấy, Hà Nội. 100k–200k/giờ
-- [Karaoke 132](https://topchill.vn/karaoke/karaoke-132/): Phường Ô Chợ Dừa, Đống Đa, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke 156](https://topchill.vn/karaoke/karaoke-156/): Phường Láng Thượng, Đống Đa, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke 16](https://topchill.vn/karaoke/karaoke-16/): Phường Bùi Thị Xuân, Hai Bà Trưng, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke 2B](https://topchill.vn/karaoke/karaoke-2b/): Phường Yên Hòa, Cầu Giấy, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke 36](https://topchill.vn/karaoke/karaoke-36/): Phường Bùi Thị Xuân, Hai Bà Trưng, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke 36](https://topchill.vn/karaoke/karaoke-36-26/): Phường Ngô Thì Nhậm, Hai Bà Trưng, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke 39](https://topchill.vn/karaoke/karaoke-39/): Phường Nguyễn Du, Hai Bà Trưng, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke 5 Sao](https://topchill.vn/karaoke/karaoke-5-sao/): Phường Mộ Lao, Hà Đông, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke 5 Sao](https://topchill.vn/karaoke/karaoke-5-sao-29/): Thị trấn Trâu Quỳ, Gia Lâm, Hà Nội. Gọi để lấy bàn ngay
-- [Karaoke 5 Sao](https://topchill.vn/karaoke/karaoke-5-sao-30/): Phường Xuân Phương, Nam Từ Liêm, Hà Nội. Gọi để lấy bàn ngay
 
 ## Cẩm nang
 
