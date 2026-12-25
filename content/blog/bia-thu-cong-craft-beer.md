@@ -46,7 +46,7 @@ Thông tin dưới đây tổng hợp từ nguồn công khai, bạn nên gọi 
 - [Standing Bar](/bar/standing-bar/) ở 170 Trấn Vũ, bên hồ Trúc Bạch, có gần 20 vòi bia từ các nhà nấu bia độc lập khắp Việt Nam, thường có những buổi tap takeover với xưởng bia khách mời, ăn kèm xiên nướng và tapas.
 - [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) ở 105 Quảng Khánh, Tây Hồ, là xưởng bia kiêm brewpub phục vụ bia tự nấu như IPA, pale ale, stout, lager, có bàn shuffleboard cho nhóm đông.
 
-![Không gian Standing Bar, pub ở Ba Đình, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+![Dãy vòi bia và bảng menu bia ở quầy Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
 
 **Sài Gòn**
 - [Heart of Darkness Craft Brewery](/bar/heart-of-darkness-craft-brewery/) ở 31D Lý Tự Trọng, Quận 1, là taproom của nhà nấu bia thành lập năm 2016, với hơn 30 loại bia tự nấu và đồ ăn kiểu pub.

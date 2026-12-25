@@ -50,7 +50,7 @@ Gửi lịch này vào nhóm trước buổi gặp. Người đến muộn có t
 
 Với [Cloud Sky Bar](/bar/cloud-sky-bar/), hãy hỏi phương án trong nhà khi trời mưa và vị trí tập trung chụp ảnh. Đừng đặt phần trao quà ở một lối đi chỉ vì góc đó có cảnh đẹp.
 
-![Mặt ngoài hai tầng với khu bàn và ban công tại Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+![Ban công tầng trên và quầy bia tầng dưới tại Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-06-topchill.webp)
 *Standing Bar, Hà Nội.*
 
 Nếu hỏi bàn ở [Standing Bar](/bar/standing-bar/), cần biết nhóm ngồi cùng tầng hay chia khu. Nếu phải tách bàn, dùng một người nhắc lịch cho mỗi cụm, tránh cả nhóm phải di chuyển liên tục.

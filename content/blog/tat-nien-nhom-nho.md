@@ -51,7 +51,7 @@ Quán nằm sau một phòng trưng bày nhỏ ở Hoàn Kiếm, có cocktail ph
 
 ### Standing Bar: ngồi bên hồ, ăn nhẹ
 
-![Mặt trước hai tầng có ban công cây xanh ở Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+![Khách đứng trên ban công cây xanh ở Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-06-topchill.webp)
 *Mặt trước và ban công Standing Bar, Ba Đình.*
 
 Quán có ban công nhìn hồ Trúc Bạch và gần 20 vòi bia thủ công, đồ ăn chủ yếu là xiên nướng và tapas. Hợp nhóm bạn muốn ngồi lâu, gọi món chia nhau. Nhóm có người không uống bia nên hỏi trước về đồ uống không cồn.

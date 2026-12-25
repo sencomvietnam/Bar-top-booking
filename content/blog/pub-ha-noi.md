@@ -4,8 +4,8 @@ description: "Pub Hà Nội nào đáng đi? Standing Bar gần 20 vòi bia bên
 keyword: "pub hà nội"
 date: 2026-12-05
 updated: 2026-12-20
-cover: /img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Không gian Standing Bar bên hồ Trúc Bạch, pub Hà Nội bia thủ công"
+cover: /img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-06-topchill.webp
+coverAlt: "Ban công gỗ phủ dây leo phía trên quầy bia ở Standing Bar, Hà Nội"
 tags: [Hà Nội, Pub, Bia thủ công]
 city: hn
 bars: [standing-bar, turtle-lake-brewing-company, havana-pub, ben-s-pub, memories-pub]
@@ -27,7 +27,7 @@ Muốn hiểu thêm các dòng IPA, stout, pale ale trước khi đi, đọc [bi
 
 [Standing Bar](/bar/standing-bar/) ở 170 Trấn Vũ, Trúc Bạch, Ba Đình, là quán bia thủ công có **ban công nhìn ra mặt hồ Trúc Bạch**.
 
-![Standing Bar – Pub Ba Đình, Hà Nội: không gian ảnh 2/5](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-02-topchill.webp)
+![Người cầm hai ly bia thủ công ở quầy Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-02-topchill.webp)
 
 - **Gần 20 vòi bia** từ các nhà nấu bia độc lập khắp Việt Nam
 - Thường có buổi **tap takeover** với các xưởng bia khách mời

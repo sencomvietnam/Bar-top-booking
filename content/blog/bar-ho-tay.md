@@ -58,7 +58,7 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 - Mức chi tham khảo: từ 400.000đ/người
 
-![Ban công nhìn hồ Trúc Bạch tại Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-01-topchill.webp)
+![Ban công gỗ phủ dây leo của Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-06-topchill.webp)
 
 ### Turtle Lake Brewing Company (Tây Hồ)
 
