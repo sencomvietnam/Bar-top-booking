@@ -60,7 +60,7 @@ Sơn Trà có hai rooftop mở sớm. [Endless Summer Rooftop Bar & Lounge](/bar
 
 ## Gần nửa đêm: cocktail và nhạc sống
 
-Ba quán này mở qua 0 giờ. [Tê Cocktail Bar](/bar/te-cocktail-bar/) ở Hải Châu mở 19:00 đến 01:30, mỗi người 400.000đ đến 800.000đ. [The Craftsman Cocktail Bar](/bar/the-craftsman-cocktail-bar/) ở khu An Thượng là bar nhỏ kiểu speakeasy, mở 19:00 đến 01:00, 400.000đ đến 1.100.000đ; quán nghỉ thứ Hai, mà 31/12 rơi vào thứ Năm. Ai thích nghe nhạc, [On The Radio Bar](/bar/on-the-radio-bar/) ở Hải Châu có nhạc sống, mở 19:30 đến 02:00, từ 350.000đ đến 1.250.000đ. Đi hai người thì nên đọc thêm [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/).
+Ba quán này mở qua 0 giờ. [Tê Cocktail Bar](/bar/te-cocktail-bar/) ở Hải Châu mở 19:00 đến 01:30, mỗi người 400.000đ đến 800.000đ. [The Craftsman Cocktail Bar](/bar/the-craftsman-cocktail-bar/) ở khu An Thượng là bar nhỏ kiểu speakeasy, mở 19:00 đến 01:00, 400.000đ đến 1.100.000đ. Đêm 31/12 rơi vào thứ Năm, còn ngày nghỉ trong tuần của quán nên gọi hỏi cho chắc. Ai thích nghe nhạc, [On The Radio Bar](/bar/on-the-radio-bar/) ở Hải Châu có nhạc sống, mở 19:30 đến 02:00, từ 350.000đ đến 1.250.000đ. Đi hai người thì nên đọc thêm [chọn quán cho cặp đôi](/blog/dem-31-12-cho-cap-doi/).
 
 ![Tê Cocktail Bar Đà Nẵng: quầy dài viền sáng, kệ rượu nhiều tầng phía sau, khách ngồi ghế cao](/img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
 
