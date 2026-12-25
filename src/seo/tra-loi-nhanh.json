@@ -85,7 +85,7 @@
       },
       {
         "q": "Bar Sài Gòn nào mở đến gần sáng?",
-        "a": "D-Rave Club mở {gio:d-rave-club-sgn}, CINÉ Saigon mở {gio:cine-saigon}, Frolic Bar mở {gio:frolic-bar}, đều ở Quận 1. Đêm có sự kiện giờ có thể đổi, nên hỏi lại khi giữ bàn."
+        "a": "D-Rave Club mở {gio:d-rave-club-sgn}, Frolic Bar mở {gio:frolic-bar}. CINÉ Saigon thường mở {gio:cine-saigon}, giờ đóng cửa đổi theo ngày. Cả ba đều ở Quận 1, nên hỏi lại khi giữ bàn."
       },
       {
         "q": "Bar nào ở Sài Gòn mở từ trưa?",
@@ -93,7 +93,7 @@
       },
       {
         "q": "Một ly cocktail ở Sài Gòn giá bao nhiêu?",
-        "a": "Theo menu các quán đăng, Drinking & Healing 189.000đ–329.000đ, Saigon Saigon 280.000đ, Chill Skybar 350.000đ. Nhiều quán chưa gồm thuế và phí phục vụ trong giá này.",
+        "a": "Theo menu các quán đăng, Drinking & Healing 189.000đ–329.000đ, cocktail đặc trưng ở Saigon Saigon 280.000đ, Chill Skybar 350.000đ. Giá ở Saigon Saigon và Chill Skybar chưa gồm thuế và phí phục vụ.",
         "can": [
           "saigon-saigon-rooftop-bar",
           "chill-skybar"
@@ -489,8 +489,10 @@
       },
       {
         "q": "Club Hà Nội nào mở đến 3 giờ sáng?",
-        "a": "APLUS HANOI ở Ba Đình mở {gio:aplus-hanoi}. Cosmos Club ở Hoàn Kiếm thường mở tới 04:00, nhưng quán nghỉ thứ Hai nên bạn hỏi lại đúng đêm mình đi.",
+        "a": "APLUS HANOI ở Ba Đình mở {gio:aplus-hanoi}. Weeknd Hanoi ở Hoàn Kiếm mở {gio:weeknd-hanoi}. Cosmos Club ở Hoàn Kiếm thường mở tới 04:00, nhưng quán nghỉ thứ Hai nên bạn hỏi lại đúng đêm mình đi.",
         "can": [
+          "aplus-hanoi",
+          "weeknd-hanoi",
           "cosmos-club"
         ]
       },
@@ -576,7 +578,7 @@
       },
       {
         "q": "Một ly cocktail ở rooftop Sài Gòn giá bao nhiêu?",
-        "a": "Theo menu các quán đăng, một ly ở The View khoảng 129.000đ–169.000đ, Saigon Saigon 280.000đ, Chill Skybar 350.000đ. Giá ở Saigon Saigon và Chill Skybar chưa gồm thuế và phí phục vụ, nên hỏi tổng trước khi gọi.",
+        "a": "Theo menu các quán đăng, một ly ở The View khoảng 129.000đ–169.000đ, cocktail đặc trưng ở Saigon Saigon 280.000đ, Chill Skybar 350.000đ. Giá ở Saigon Saigon và Chill Skybar chưa gồm thuế và phí phục vụ, nên hỏi tổng trước khi gọi.",
         "can": [
           "the-view-rooftop-bar",
           "saigon-saigon-rooftop-bar",

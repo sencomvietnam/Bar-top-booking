@@ -50,7 +50,7 @@ Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm
 
 Giờ của Canalis có thể xê dịch nửa tiếng, nên càng phải gọi. Social Club ghi tiệc kéo đến khuya, chưa nói kết thúc lúc mấy giờ.
 
-![Tia laser nhiều màu quét qua sân khấu tròn có vũ công, khách ngồi quanh tại Canalis Club, Sài Gòn](/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp)
+![Tia laser nhiều màu quét qua sân khấu tròn có vũ công, khách đứng và ngồi quanh tại Canalis Club, Sài Gòn](/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp)
 
 *Sân khấu giữa sàn của Canalis Club, laser nhiều màu quét qua đầu khách.*
 
