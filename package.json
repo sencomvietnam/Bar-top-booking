@@ -4,7 +4,8 @@
   "type": "module",
   "description": "TopChill.vn – bộ build trang tĩnh",
   "scripts": {
-    "build": "node src/build.mjs"
+    "build": "node src/build.mjs",
+    "test": "node --test src/an-so-nha.test.mjs"
   },
   "devDependencies": {
     "terser": "5.36.0",

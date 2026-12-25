@@ -142,6 +142,19 @@ export function scrubVenue(b, cityName = '') {
    Ngày lễ 24/12, 25/12, 31/12 trước địa danh cũng vậy: "Countdown 31/12 Sài Gòn". */
 const DIA_DANH_THEM = ['Việt Nam', 'Hồ Chí Minh'];
 
+/* Ngày tháng không phải số nhà, kể cả khoảng ngày ("24–25/12/2026"):
+   - Đủ ngày/tháng/năm: luôn là ngày, đứng trước chữ gì cũng chừa ("đến sáng 25/12/2026 Hà Nội chưa công bố").
+   - Chỉ ngày/tháng: chừa khi ngay trước có từ chỉ thời gian VÀ ngay sau là địa danh ("sáng 1/1 Đà Nẵng").
+     Thiếu một trong hai thì vẫn ẩn, vì có số nhà viết y hệt: "21/4 Ngô Gia Tự", và đường trùng tên thành phố: "64 Hạ Long". */
+const D_ = '(?:0?[1-9]|[12]\\d|3[01])', M_ = '(?:0?[1-9]|1[0-2])', Y_ = '(?:19|20)\\d{2}';
+const TU_NGAY = `(?:${D_}(?:\\/${M_}(?:\\/${Y_})?)?[ \\u00a0]?[–-][ \\u00a0]?)?`;
+const NGAY_DU_RE = new RegExp(`^${TU_NGAY}${D_}\\/${M_}\\/${Y_}(?=[ \\u00a0])`, 'u');
+const TRUOC_NGAY = /(?:^|[^\p{L}])(?:sáng|trưa|chiều|khuya|hôm|dịp|lễ|tết|noel|giáng sinh|countdown)[ \u00a0]+$/iu;
+
+/* Tên gọi tắt có số của quán trong data.json: "INK 360 Phú Quốc", "Sky 21 Đà Nẵng". Ghi tay từng tên, không tự suy từ tên quán,
+   vì tên như "No 21 Eatery & Bar" rút gọn thành "No 21" sẽ giữ lại số nhà thật. Chỉ thêm tên khi địa chỉ quán không bắt đầu bằng số đó. */
+const TEN_TAT = ['INK 360', 'Sky 21'];
+
 /* Lưới an toàn cho chữ đầu ra. protect: tên quán có chữ số (giữ nguyên, ví dụ "Karaoke Point 33 Nguyễn Khang", "86 Phố Tây")
    và tiêu đề bài blog (lưới chỉ dành cho chữ địa chỉ, không sửa tiêu đề bài). places: tên thành phố.
    protect, places nhận mảng hoặc hàm trả mảng (đọc ở lần gọi đầu, khi build đã có danh sách bài và thành phố).
@@ -150,12 +163,15 @@ export function makeAnSoNha(protect = [], log = null, cellLoc = null, places = [
   // "Karaoke Point 33 Nguyễn Khang" còn được gọi tắt "Point 33 Nguyễn Khang": giữ cả tên tắt
   const alias = n => { const v = n.replace(/^(?:Karaoke|KTV|Bar)\s+/i, ''); return v !== n && /^\p{L}+\s/u.test(v) && v.length >= 8 ? [n, v] : [n]; };
   const list = v => (typeof v === 'function' ? v() : v) || [];
-  let nameRe = null, yearRe = null, ready = false;
+  let nameRe = null, yearRe = null, ngayRe = null, ready = false;
   const init = () => {
     const names = [...new Set(list(protect).filter(n => n && /\d/.test(n)).flatMap(alias))].sort((a, b) => b.length - a.length);
-    nameRe = names.length ? new RegExp(names.map(reEsc).join('|'), 'g') : null;
+    const tat = TEN_TAT.map(n => `(?<![\\p{L}\\p{N}])${reEsc(n)}(?![\\p{L}\\p{N}/])`);   // tên đầy đủ đứng trước, tên tắt đứng sau
+    nameRe = new RegExp([...names.map(reEsc), ...tat].join('|'), 'gu');
     const pl = [...new Set([...list(places), ...DIA_DANH_THEM].filter(Boolean))].sort((a, b) => b.length - a.length);
-    yearRe = new RegExp(`^(?:(?:19|20)\\d{2}|(?:24|25|31)\\/12)${SP}(?:${pl.map(p => reEsc(p).replace(/\s+/g, SP)).join('|')})(?![\\p{L}\\p{N}])`, 'u');
+    const diaDanh = `${SP}(?:${pl.map(p => reEsc(p).replace(/\s+/g, SP)).join('|')})(?![\\p{L}\\p{N}])`;
+    yearRe = new RegExp(`^(?:${Y_}|(?:24|25|31)\\/12)${diaDanh}`, 'u');
+    ngayRe = new RegExp(`^${TU_NGAY}${D_}\\/${M_}${diaDanh}`, 'u');
     ready = true;
   };
   const keepRe = /<title>[\s\S]*?<\/title>|<h1\b[^>]*>[\s\S]*?<\/h1>|<meta (?:property|name)="(?:og|twitter):title" content="[^"]*"/g;
@@ -165,15 +181,16 @@ export function makeAnSoNha(protect = [], log = null, cellLoc = null, places = [
     const held = [];
     const hold = m => { held.push(m); return `${held.length - 1}`; };
     let s = text.replace(keepRe, hold);
-    if (nameRe) s = s.replace(nameRe, hold);
+    s = s.replace(nameRe, hold);
     let out = '', last = 0;
     ADDR_RE.lastIndex = 0;
     for (let m; (m = ADDR_RE.exec(s));) {
       let a = m.index, b = a + m[0].length;
       if (a < last) continue;
-      const ym = m[0].match(yearRe);                        // "2027 Sài Gòn": bỏ qua năm + địa danh, đọc tiếp phần sau
-      if (ym) { ADDR_RE.lastIndex = a + ym[0].length; continue; }
       let left = s.slice(Math.max(last, a - 40), a);
+      // "2027 Sài Gòn", "25/12/2026 Hà Nội", "sáng 1/1 Đà Nẵng": bỏ qua phần ngày, năm (và địa danh), đọc tiếp phần sau
+      const ym = m[0].match(yearRe) || m[0].match(NGAY_DU_RE) || (TRUOC_NGAY.test(left) && m[0].match(ngayRe));
+      if (ym) { ADDR_RE.lastIndex = a + ym[0].length; continue; }
       const right = s.slice(b, b + 40);
       if (GUARD.test(left)) continue;
       if (/^(?:['’]|&#0?39;|&rsquo;|&apos;)s(?![\p{L}])/u.test(right)) continue;   // "51–100 Asia's 50 Best Bars"
