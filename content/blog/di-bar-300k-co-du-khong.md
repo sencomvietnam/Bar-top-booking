@@ -3,7 +3,7 @@ title: "Đi bar 300k có đủ không? Gọi được gì, quán nào vừa túi
 description: "300 nghìn mỗi người đi bar ngày thường gọi được mấy ly? Có ví dụ tự tính cộng đúng số và gợi ý quán ở Hà Nội, Sài Gòn, Phú Quốc có mức chi tham khảo từ 300k."
 keyword: "đi bar 300k có đủ không"
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/pq/150-the-cheeky-traveller-english-pub-bar/the-cheeky-traveller-english-pub-bar-pub-phu-quoc-khong-gian-02-topchill.webp
 coverAlt: "Mặt tiền có biển tên của The Cheeky Traveller ở Phú Quốc"
 tags: [Chi phí, Kinh nghiệm, Ngân sách]
@@ -13,13 +13,13 @@ author: "Ban biên tập TopChill"
 
 Bạn rủ nhau đi bar, ví chỉ còn khoảng 300 nghìn và đang tự hỏi **đi bar 300k có đủ không**. Câu trả lời ngắn: đủ cho một buổi tối ngày thường nếu chọn quán đúng tầm và biết gọi vừa phải. Không đủ nếu bạn nhắm tới ghế sofa, chai hoặc quán có mức chi tối thiểu cao.
 
-> **Trả lời nhanh:** Với giá tự đặt trong bài (cocktail 110.000–130.000đ, bia 70.000đ), 300.000đ mỗi người gọi được khoảng 2–3 ly cùng một món ăn nhẹ. Giá thật tuỳ quán. Hãy hỏi trước giá đã gồm thuế, phí dịch vụ hay chưa, vì khoản này có thể đẩy tổng tiền lên cao hơn mức bạn đặt.
+> **Trả lời nhanh:** Với giá tự đặt ở các ví dụ bên dưới (cocktail 110.000–130.000đ, bia 70.000đ), 300.000đ mỗi người gọi được khoảng 2–3 ly cùng một món ăn nhẹ. Giá thật tuỳ quán. Hãy hỏi trước giá đã gồm thuế, phí dịch vụ hay chưa, vì khoản này có thể đẩy tổng tiền lên cao hơn mức bạn đặt.
 
 *Nội dung dành cho khách từ 18 tuổi. Các phép tính dưới đây là ví dụ tự đặt ra, không phải giá của quán nào.*
 
 ## 300k nằm ở đâu trong mức chi của quán
 
-Dữ liệu TopChill đang có cho thấy nhiều quán nhỏ có mức chi tham khảo bắt đầu quanh 300.000đ mỗi người rồi lên tới 600.000–800.000đ. Nghĩa là 300k nằm ở đáy khoảng đó: được, nhưng không dư.
+Ở nhiều quán nhỏ, một người tốn khoảng 300.000đ là ít, nhiều thì lên tới 600.000–800.000đ. 300k nằm ngay đáy khoảng đó: đi được, nhưng không dư.
 
 | Quán | Thành phố | Loại | Mức chi tham khảo (mỗi người) |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Dữ liệu TopChill đang có cho thấy nhiều quán nhỏ có mức chi tham
 | Heart of Darkness Craft Brewery | Sài Gòn | Taproom bia | 300.000–600.000đ |
 | The Cheeky Traveller English Pub & Bar | Phú Quốc | Pub | 300.000–600.000đ |
 
-Các mức này là ước tính của TopChill cho vài đồ uống, chưa phải bảng giá chính thức. Với The Haflington, một bài báo VnExpress (07/2024) từng ghi khoảng 250.000–300.000đ mỗi người. Giá thực tế có thể đã đổi.
+Các mức này chỉ là ước tính, chưa phải bảng giá chính thức của quán. Với The Haflington, một bài báo VnExpress (07/2024) từng ghi khoảng 250.000–300.000đ mỗi người. Giá thực tế có thể đã đổi.
 
 ## 300k gọi được gì: ba kiểu chia
 
@@ -40,7 +40,7 @@ Giả sử một ly cocktail 110.000–130.000đ, một ly bia 70.000đ, đồ �
 | Thiên về bia | 3 bia (3 × 70.000đ) + 1 đĩa nhắm 90.000đ | 300.000đ |
 | Cân bằng | 1 cocktail 130.000đ + 1 bia 70.000đ + 1 món ăn 100.000đ | 300.000đ |
 
-Cả ba dòng đều cộng đúng 300.000đ. Nếu quán tính thêm VAT hoặc phí dịch vụ ngoài giá niêm yết, bạn sẽ phải bỏ bớt một món. Hãy chừa một khoảng trống trong ngân sách thay vì tiêu sát 300k.
+Nếu quán tính thêm VAT hoặc phí dịch vụ ngoài giá niêm yết, bạn sẽ phải bỏ bớt một món. Chừa một ít trong ngân sách, đừng tiêu sát 300k.
 
 ## Hà Nội: cocktail bar nhỏ trong phố cổ
 
@@ -49,7 +49,7 @@ Cả ba dòng đều cộng đúng 300.000đ. Nếu quán tính thêm VAT hoặc
 ![Bộ xương khủng long treo trên trần gỗ ở The Haflington, Hà Nội](/img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
 *Bộ xương khủng long trên trần gỗ của The Haflington.*
 
-[Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-bar/) cũng ở phố cổ, nội thất sofa da và tranh tường. Quán hợp cặp đôi hoặc nhóm nhỏ ngồi nói chuyện. Giờ mở cửa: gọi 0838 000 222 để xác nhận.
+[Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-bar/) cũng ở phố cổ, nội thất sofa da và tranh tường. Quán hợp cặp đôi hoặc nhóm nhỏ ngồi nói chuyện. Giờ mở cửa thì gọi 0838 000 222 hỏi trước.
 
 ![Sofa da và tranh tường ở Gallery Bespoke Cocktail Bar, Hà Nội](/img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 *Gallery Bespoke Cocktail Bar, Hà Nội: không gian sofa da, hợp nhóm nhỏ.*
@@ -74,10 +74,10 @@ Xem thêm các quán ở thành phố này trên trang [bar Sài Gòn](/bar-sai-
 
 ## Mẹo giữ trong 300k
 
-- Đi ngày thường, tránh tối thứ Sáu và thứ Bảy. Đây là gợi ý để dễ ngồi và dễ chọn bàn, không phải cam kết về giá.
+- Đi ngày thường, tránh tối thứ Sáu và thứ Bảy. Giá chưa chắc rẻ hơn, nhưng dễ có bàn đẹp.
 - Hỏi giá đã gồm thuế và phí dịch vụ chưa trước khi gọi ly đầu.
 - Gọi đồ ăn chung thay vì mỗi người một phần.
-- Tránh bàn có mức chi tối thiểu. Với nhóm, bạn có thể tính trước theo cách trong bài [chia tiền đi bar nhóm](/blog/chia-tien-di-bar-nhom/).
+- Tránh bàn có mức chi tối thiểu. Với nhóm, bạn có thể tính trước theo cách ở bài [chia tiền đi bar nhóm](/blog/chia-tien-di-bar-nhom/).
 - Nếu ngân sách rộng hơn, mức 1 triệu cho hai người được tính ở bài [1 triệu đi bar hai người](/blog/1-trieu-di-bar-hai-nguoi/).
 
 :::cta
@@ -88,13 +88,13 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn, không cầ
 ## Câu hỏi thường gặp
 
 ### 300k đi bar uống được mấy ly?
-Với giá tự đặt trong bài, khoảng 2–3 ly cùng một món ăn nhẹ. Số ly thật phụ thuộc giá của quán và việc giá đã gồm thuế, phí dịch vụ hay chưa.
+Khoảng 2–3 ly cùng một món ăn nhẹ, nếu cocktail tầm 110.000–130.000đ và bia 70.000đ một ly. Số ly thật phụ thuộc giá của quán và việc giá đã gồm thuế, phí dịch vụ hay chưa.
 
 ### Quán nào hợp ngân sách 300k?
-Thường là pub, taproom bia và cocktail bar nhỏ. Các quán trong bài có mức chi tham khảo bắt đầu từ 300.000đ, nhưng đây là ước tính, bạn nên hỏi tổng đài trước.
+Thường là pub, taproom bia và cocktail bar nhỏ. The Haflington, Gallery Bespoke, Heart of Darkness và The Cheeky Traveller đều có mức chi ước tính từ 300.000đ mỗi người, bạn nên hỏi tổng đài trước.
 
 ### Có nên đi bar 300k vào cuối tuần?
-Được, nhưng bạn nên hỏi trước về giờ, chỗ ngồi và mức chi tối thiểu. Ngày thường thường dễ chọn bàn hơn.
+Được, nhưng bạn nên hỏi trước về giờ, chỗ ngồi và mức chi tối thiểu. Đi ngày thường dễ chọn bàn hơn.
 
 ### 300k đã gồm thuế và phí dịch vụ chưa?
 Tuỳ quán. Có quán niêm yết giá chưa gồm thuế và phí. Hỏi nhân viên trước khi gọi để tránh bất ngờ lúc thanh toán.

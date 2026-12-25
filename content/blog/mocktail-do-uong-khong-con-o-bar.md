@@ -3,7 +3,7 @@ title: "Mocktail là gì? Đồ uống không cồn nên gọi khi đi bar"
 description: "Mocktail là gì? Gợi ý đồ uống không cồn ở bar: Virgin Mojito, Shirley Temple, Cinderella, soda chanh, cùng mẹo uống ít cồn và đi bar mà không uống rượu."
 keyword: "mocktail"
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-25
 cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Gallery Bespoke Cocktail Bar, Hà Nội"
 tags: [Đồ uống, Mocktail, Không cồn]
@@ -35,7 +35,7 @@ Công thức mỗi quán có thể khác nhau. Bạn có thể nói vị mình t
 
 ## Ở bar có mocktail không?
 
-Hầu hết bar có ít nhất vài món không cồn như soda chanh, nước ép, trà. Những quán chú trọng pha chế còn có mục mocktail riêng. Ví dụ theo thông tin tổng hợp, [Dram Bar](/bar/dram-bar/) ở Thảo Điền có mocktail bên cạnh cocktail, và [U.S Bar - The Art Of Mixology](/bar/u-s-bar-the-art-of-mixology/) ở Vũng Tàu có menu cocktail và mocktail nhiều màu sắc do bartender pha chế. Nếu thực đơn không ghi, bạn cứ hỏi, bartender thường sẵn lòng làm theo yêu cầu. Bạn nên gọi tổng đài hỏi trước nếu bàn đi nhóm có người không uống rượu.
+Hầu hết bar có ít nhất vài món không cồn như soda chanh, nước ép, trà. Những quán chú trọng pha chế còn có mục mocktail riêng. [Dram Bar](/bar/dram-bar/) ở Thảo Điền có mocktail bên cạnh cocktail, và [U.S Bar - The Art Of Mixology](/bar/u-s-bar-the-art-of-mixology/) ở Vũng Tàu có menu cocktail và mocktail nhiều màu sắc do bartender pha chế. Nếu thực đơn không ghi, bạn cứ hỏi, bartender thường sẵn lòng làm theo yêu cầu. Bạn nên gọi tổng đài hỏi trước nếu bàn đi nhóm có người không uống rượu.
 
 ![Không gian Dram Bar, cocktail bar ở Thảo Điền, Sài Gòn](/img/bars/sg/193-dram-bar/dram-bar-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
@@ -48,8 +48,8 @@ Hầu hết bar có ít nhất vài món không cồn như soda chanh, nước �
 ## Khi nào nên chọn đồ uống không cồn?
 
 - **Bạn lái xe** về nhà. Không lái xe sau khi uống rượu bia, đây là quy định bắt buộc.
-- **Đang dùng thuốc, mang thai, đang cho con bú** hoặc có vấn đề sức khoẻ. Hãy hỏi bác sĩ về việc dùng rượu bia.
-- **Dưới 18 tuổi:** không được mua rượu bia theo quy định.
+- **Đang dùng thuốc, mang thai, đang cho con bú** hoặc có vấn đề sức khoẻ. Nên hỏi bác sĩ về việc dùng rượu bia.
+- **Dưới 18 tuổi:** luật không cho uống rượu bia.
 - **Muốn tỉnh táo** để nói chuyện, chụp ảnh, hay làm việc ngày hôm sau.
 - **Xen kẽ trong buổi tiệc:** một ly mocktail giữa hai ly cocktail giúp bạn uống chậm lại.
 
@@ -83,7 +83,7 @@ Danh sách quán để ngồi lâu, nói chuyện: [cocktail bar Hà Nội](/coc
 
 ### Mocktail có cồn không?
 
-Không. Mocktail là đồ uống pha chế không chứa rượu. Tuy vậy, một số nguyên liệu như bia gừng hoặc siro đóng chai có thể ghi hàm lượng cồn rất nhỏ trên nhãn, nếu bạn cần hoàn toàn không cồn hãy hỏi bartender.
+Không. Mocktail là đồ uống pha chế không chứa rượu. Tuy vậy, một số nguyên liệu như bia gừng hoặc siro đóng chai có thể ghi hàm lượng cồn rất nhỏ trên nhãn, nếu cần hoàn toàn không cồn thì nên hỏi bartender.
 
 ### Đi bar có thể chỉ uống mocktail không?
 
