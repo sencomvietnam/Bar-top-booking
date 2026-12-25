@@ -504,6 +504,8 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
 @media (max-width:720px){
   .blist{gap:10px}
   .bitem,.bitem.top{grid-template-columns:104px 1fr;border-radius:16px}
+  /* Mục ngoài màn hình chưa dựng, chưa tải ảnh; chữ và link vẫn nằm trong HTML. 160px = cao trung bình đo ở máy 360–412px. */
+  .blist>.bitem{content-visibility:auto;contain-intrinsic-size:auto 160px}
   .bitem-ph{min-height:0;aspect-ratio:auto;height:100%}
   .rk{font-size:20px;left:7px;top:5px}
   .bitem-b{padding:9px 11px 10px;gap:3px}
