@@ -33,11 +33,11 @@ Smart casual nằm giữa đồ đi làm và đồ đi chơi:
 
 ### CINÉ Saigon
 
-[CINÉ Saigon](/bar/cine-saigon/) ở 148 Cống Quỳnh, Quận 1, club 800 chỗ trên nền rạp Thăng Long cũ, **ghi rõ không nhận khách mặc áo ba lỗ, quần thể thao, dép lê**.
+[CINÉ Saigon](/bar/cine-saigon/) ở Quận 1, club 800 chỗ trên nền rạp Thăng Long cũ, **ghi rõ không nhận khách mặc áo ba lỗ, quần thể thao, dép lê**.
 
 ### District K và Fetti Social Club
 
-[District K](/bar/district-k/) ở 30 Thủ Khoa Huân và [Fetti](/bar/fetti-social-club/) ở 20 Nguyễn Công Trứ đều yêu cầu **smart casual**, cấm dép lê và đồ thể thao. Fetti mô tả là "trang phục dự tiệc", nên nữ có thể diện đầm, nam sơ mi.
+[District K](/bar/district-k/) và [Fetti](/bar/fetti-social-club/) đều yêu cầu **smart casual**, cấm dép lê và đồ thể thao. Fetti mô tả là "trang phục dự tiệc", nên nữ có thể diện đầm, nam sơ mi.
 
 ![Không gian Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp)
 
@@ -45,7 +45,7 @@ Smart casual nằm giữa đồ đi làm và đồ đi chơi:
 
 ### Khu 13 và D-Rave – club nhạc điện tử
 
-[Khu 13](/bar/khu-13-sai-gon/) trong hẻm 175 Phạm Ngũ Lão thoải mái hơn: **"phong cách, năng động"**, streetwear vẫn được, miễn không phải dép lê, đồ thể thao. [D-Rave](/bar/d-rave-club-sgn/) ở Hàm Nghi yêu cầu **smart casual trở lên**.
+[Khu 13](/bar/khu-13-sai-gon/) ở khu Phạm Ngũ Lão thoải mái hơn: **"phong cách, năng động"**, streetwear vẫn được, miễn không phải dép lê, đồ thể thao. [D-Rave](/bar/d-rave-club-sgn/) ở Quận 1 yêu cầu **smart casual trở lên**.
 
 ![Không gian D-Rave Club SGN, club ở Quận 1, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp)
 
@@ -53,7 +53,7 @@ Smart casual nằm giữa đồ đi làm và đồ đi chơi:
 
 ### APLUS HANOI
 
-[APLUS HANOI](/bar/aplus-hanoi/) ở 78 Yên Phụ, Ba Đình, club 800 khách, hạng 43 DJ Mag Top 100 Clubs 2026. Quy định chính là **không mang dép tông**, ăn mặc khá tự do.
+[APLUS HANOI](/bar/aplus-hanoi/) ở Ba Đình, club 800 khách, hạng 43 DJ Mag Top 100 Clubs 2026. Quy định chính là **không mang dép tông**, ăn mặc khá tự do.
 
 ## Gợi ý mặc theo loại quán
 

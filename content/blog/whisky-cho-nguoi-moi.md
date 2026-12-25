@@ -58,11 +58,11 @@ Một chi tiết thú vị: trong quá trình ủ, một phần rượu bay hơi
 
 ## Whisky bar nên ghé
 
-Thông tin dưới đây tổng hợp từ nguồn công khai, bạn nên gọi tổng đài để xác nhận giờ mở cửa và đặt bàn.
+Giờ mở cửa mỗi quán có thể khác nhau, bạn nên gọi tổng đài xác nhận giờ và đặt bàn trước.
 
-- **Hà Nội:** [Angelina](/bar/angelina-sofitel-legend-metropole/) là bar kiêm whisky lounge và nhà hàng ở tầng trệt khách sạn Sofitel Legend Metropole, số 15 Ngô Quyền, với bộ sưu tập hơn 200 loại whisky gồm nhiều chai hiếm và cổ điển.
-- **Sài Gòn:** [Dram Bar](/bar/dram-bar/) ở 2 Đặng Hữu Phổ, Thảo Điền là cocktail bar kiểu speakeasy lấy whisky làm trọng tâm, vào qua một cánh cửa ẩn.
-- **Huế:** [Secret Lounge Huế](/bar/secret-lounge-hue/) trong hẻm 42 Nguyễn Công Trứ, có sân vườn ngoài trời và được giới thiệu với bộ sưu tập whisky phong phú.
+- **Hà Nội:** [Angelina](/bar/angelina-sofitel-legend-metropole/) là bar kiêm whisky lounge và nhà hàng ở tầng trệt khách sạn Sofitel Legend Metropole, với bộ sưu tập hơn 200 loại whisky gồm nhiều chai hiếm và cổ điển.
+- **Sài Gòn:** [Dram Bar](/bar/dram-bar/) ở Thảo Điền là cocktail bar kiểu speakeasy lấy whisky làm trọng tâm, vào qua một cánh cửa ẩn.
+- **Huế:** [Secret Lounge Huế](/bar/secret-lounge-hue/) có sân vườn ngoài trời và được giới thiệu với bộ sưu tập whisky phong phú.
 
 ![Không gian Angelina (Sofitel Legend Metropole), whisky bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
 
@@ -98,7 +98,7 @@ Soda (highball), nước lọc, đá. Với vị ngọt như bourbon, nhiều ng
 
 ### Uống whisky neat có tốt hơn uống với đá không?
 
-Không có đúng sai. Neat giữ trọn hương, nhưng nồng hơn. Với đá hoặc nước, vị dịu hơn và dễ uống với người mới. Hãy chọn cách bạn thấy thoải mái.
+Không có đúng sai. Neat giữ trọn hương, nhưng nồng hơn. Với đá hoặc nước, vị dịu hơn và dễ uống với người mới. Cứ chọn cách bạn thấy thoải mái.
 
 ### Whisky 12 năm có ngon hơn whisky không ghi năm không?
 

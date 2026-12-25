@@ -11,7 +11,7 @@ city: sg
 bars: [saigon-saigon-rooftop-bar, chill-skybar, social-club-rooftop-bar, banana-mama-rooftop-bar-va-kitchen-saigon, blank-lounge, rooftop-garden-bar-rex-hotel, 2-lam-son, stir, snuffbox-speakeasy, the-enigma-mansion, drinking-va-healing, firkin-bar, carmen-bar, apocalypse-now, heart-of-darkness-craft-brewery]
 author: "Ban biên tập TopChill"
 ---
-**Bar Sài Gòn** đa dạng nhất cả nước: rooftop khách sạn nhìn ra Nhà hát Thành phố, lounge trên tầng 75 Landmark 81, speakeasy ẩn trong tòa nhà cũ hay sau cầu thang không biển hiệu, quán nhạc sống mỗi tối và club mở tới gần sáng. Phần lớn quán nằm trong Quận 1, đi bộ hoặc đi xe vài phút là tới. Bài này gom 15 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+**Bar Sài Gòn** đa dạng nhất cả nước: rooftop khách sạn nhìn ra Nhà hát Thành phố, lounge trên tầng 75 Landmark 81, speakeasy ẩn trong tòa nhà cũ hay sau cầu thang không biển hiệu, quán nhạc sống mỗi tối và club mở tới gần sáng. Phần lớn quán nằm trong Quận 1, đi bộ hoặc đi xe vài phút là tới. Danh sách có 15 quán, bạn chọn theo kiểu đêm mình thích rồi xem khu vực và mức chi tham khảo.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/): phố đi bộ Nguyễn Huệ, điểm pháo hoa và tiệc trên Social Club Rooftop Bar.
 
@@ -28,7 +28,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 ### Saigon Saigon Rooftop Bar
 
-[Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/) là bar sân thượng khách sạn Caravelle, 19-23 Công trường Lam Sơn, gần Nhà hát Thành phố. Hoạt động từ năm 1959, nơi đây từng là điểm tụ họp quen thuộc của phóng viên chiến trường thời chiến tranh, có ban nhạc thường trú biểu diễn nhạc sống.
+[Saigon Saigon Rooftop Bar](/bar/saigon-saigon-rooftop-bar/) là bar sân thượng khách sạn Caravelle, gần Nhà hát Thành phố. Hoạt động từ năm 1959, nơi đây từng là điểm tụ họp quen thuộc của phóng viên chiến trường thời chiến tranh, có ban nhạc thường trú biểu diễn nhạc sống.
 
 - Mức chi tham khảo: từ 450.000đ/người
 
@@ -37,26 +37,26 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 ### Chill Skybar
 
-[Chill Skybar](/bar/chill-skybar/) trên tầng cao tòa AB Tower, 76A Lê Lai, vài phút đi bộ từ chợ Bến Thành. Không gian mở nhìn bao quát trung tâm, có khu ngoài trời và lounge, buổi tối sôi động với DJ. Quán áp dụng dress code lịch sự.
+[Chill Skybar](/bar/chill-skybar/) trên tầng cao tòa AB Tower, vài phút đi bộ từ chợ Bến Thành. Không gian mở nhìn bao quát trung tâm, có khu ngoài trời và lounge, buổi tối sôi động với DJ. Quán áp dụng dress code lịch sự.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
 ### Social Club Rooftop Bar
 
-[Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) trên tầng 24 khách sạn Hôtel des Arts Saigon, 76-78 Nguyễn Thị Minh Khai, sang trọng với bàn cao, ghế bành và tầm nhìn rộng ra đường chân trời thành phố.
+[Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) trên tầng 24 khách sạn Hôtel des Arts Saigon, sang trọng với bàn cao, ghế bành và tầm nhìn rộng ra đường chân trời thành phố.
 
 - Giờ mở cửa: 15:00 – 00:00, gọi 0838 000 222 xác nhận giờ từng ngày
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Banana Mama Rooftop Bar & Kitchen
 
-[Banana Mama](/bar/banana-mama-rooftop-bar-va-kitchen-saigon/) trên tầng 10 tòa WMC Tower, 102 Cống Quỳnh, khu Phạm Ngũ Lão, hay được gợi ý là điểm ngắm hoàng hôn. Có chỗ ngồi sát lan can, bàn dài cho nhóm đông và sofa.
+[Banana Mama](/bar/banana-mama-rooftop-bar-va-kitchen-saigon/) trên tầng 10 tòa WMC Tower, khu Phạm Ngũ Lão, hay được gợi ý là điểm ngắm hoàng hôn. Có chỗ ngồi sát lan can, bàn dài cho nhóm đông và sofa.
 
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Blank Lounge (Landmark 81)
 
-[Blank Lounge](/bar/blank-lounge/) trên tầng 75–76 tòa Landmark 81, 720A Điện Biên Phủ, Bình Thạnh. Khu ngoài trời tầng 75 có vách kính nhô ra khỏi tòa nhà, nhìn gần như toàn cảnh thành phố, là góc chụp ảnh được nhiều người tìm đến.
+[Blank Lounge](/bar/blank-lounge/) trên tầng 75–76 tòa Landmark 81, Bình Thạnh. Khu ngoài trời tầng 75 có vách kính nhô ra khỏi tòa nhà, nhìn gần như toàn cảnh thành phố, là góc chụp ảnh được nhiều người tìm đến.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
@@ -79,13 +79,13 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 ### Stir
 
-[Stir](/bar/stir/) là cocktail bar nhỏ ở tầng 1, 136 Lê Thánh Tôn, trong một khu nhà cũ gần chợ Bến Thành. Quán làm mới công thức cocktail cổ điển bằng chất liệu đường phố Việt Nam, với các ly signature như Nuoc Mia Highball.
+[Stir](/bar/stir/) là cocktail bar nhỏ ở tầng 1 một khu nhà cũ gần chợ Bến Thành. Quán làm mới công thức cocktail cổ điển bằng chất liệu đường phố Việt Nam, với các ly signature như Nuoc Mia Highball.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### Snuffbox Speakeasy
 
-[Snuffbox Speakeasy](/bar/snuffbox-speakeasy/) phong cách thập niên 1920 ở 14 Tôn Thất Đạm, hoạt động từ năm 2015, tập trung vào cocktail thủ công, một số tối có nhạc sống jazz, swing hoặc DJ khách mời.
+[Snuffbox Speakeasy](/bar/snuffbox-speakeasy/) phong cách thập niên 1920 ở Quận 1, hoạt động từ năm 2015, tập trung vào cocktail thủ công, một số tối có nhạc sống jazz, swing hoặc DJ khách mời.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -101,14 +101,14 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 ### Drinking & Healing
 
-[Drinking & Healing](/bar/drinking-va-healing/) là quán speakeasy nhỏ trên tầng 2 một tòa nhà Pháp cổ ở 25 Hồ Tùng Mậu, lối lên là cầu thang hẹp không biển hiệu. Thực đơn nổi bật với nhiều biến tấu gin tonic.
+[Drinking & Healing](/bar/drinking-va-healing/) là quán speakeasy nhỏ trên tầng 2 một tòa nhà Pháp cổ ở Quận 1, lối lên là cầu thang hẹp không biển hiệu. Thực đơn nổi bật với nhiều biến tấu gin tonic.
 
-- Giờ mở cửa: 18:00 – 01:00
+- Giờ mở cửa: 17:00 – 02:00
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### Firkin Bar
 
-[Firkin Bar](/bar/firkin-bar/) là whisky bar nhỏ kín đáo ở 20 Mạc Thị Bưởi, có bộ sưu tập hơn 200 loại whisky, chủ yếu single malt Nhật Bản và Scotland, chỉ khoảng 30 chỗ. Xem thêm bài [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
+[Firkin Bar](/bar/firkin-bar/) là whisky bar nhỏ kín đáo ở Quận 1, có bộ sưu tập hơn 200 loại whisky, chủ yếu single malt Nhật Bản và Scotland, chỉ khoảng 30 chỗ. Xem thêm bài [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
 
 - Mức chi tham khảo: từ 350.000đ/người
 
@@ -128,33 +128,33 @@ Nếu muốn thêm vài lựa chọn khác ở Quận 1: [Zion Sky Lounge & Dini
 
 ### Apocalypse Now
 
-[Apocalypse Now](/bar/apocalypse-now/) là bar và club lâu đời ở 2B Thi Sách, thu hút khách du lịch, người nước ngoài và khách địa phương, nổi tiếng vì mở muộn hơn phần lớn club trong thành phố, tới khoảng 4 giờ sáng.
+[Apocalypse Now](/bar/apocalypse-now/) là bar và club lâu đời ở Quận 1, thu hút khách du lịch, người nước ngoài và khách địa phương, nổi tiếng vì mở muộn hơn phần lớn club trong thành phố, tới khoảng 4 giờ sáng.
 
 - Mức chi tham khảo: từ 550.000đ/người
 
 ### Heart of Darkness Craft Brewery
 
-[Heart of Darkness](/bar/heart-of-darkness-craft-brewery/) là taproom bia thủ công ở 31D Lý Tự Trọng, của nhà nấu bia thành lập tại TP.HCM năm 2016, hơn 30 loại bia tự nấu cùng món ăn kiểu pub. Xem thêm bài [bia thủ công](/blog/bia-thu-cong-craft-beer/).
+[Heart of Darkness](/bar/heart-of-darkness-craft-brewery/) là taproom bia thủ công ở Quận 1, của nhà nấu bia thành lập tại TP.HCM năm 2016, hơn 30 loại bia tự nấu cùng món ăn kiểu pub. Xem thêm bài [bia thủ công](/blog/bia-thu-cong-craft-beer/).
 
 - Giờ mở cửa: 11:00 – 00:00
 - Mức chi tham khảo: từ 300.000đ/người
 
-Muốn xem biểu diễn trực tiếp ở Bến Nghé thì có [Mirage Bar & Lounge](/bar/mirage-bar-va-lounge/), quán được giới thiệu là đêm nào cũng có chương trình, từ jazz nhẹ tới EDM. Đi nhóm bạn muốn quẩy thì hỏi tổng đài thêm về [Tintin Station](/bar/tintin-station/), một club cùng phường.
+Mê xem biểu diễn trực tiếp, bạn ghé [Mirage Bar & Lounge](/bar/mirage-bar-va-lounge/) ở Bến Nghé, quán được giới thiệu là đêm nào cũng có chương trình, từ jazz nhẹ tới EDM. Đi nhóm bạn và muốn quẩy, hỏi tổng đài thêm về [Tintin Station](/bar/tintin-station/), một club cùng phường.
 
 ## So sánh nhanh bar Sài Gòn
 
-| Bar | Loại hình | Địa chỉ | Mức chi tham khảo |
+| Bar | Loại hình | Khu vực | Mức chi tham khảo |
 |---|---|---|---|
-| Saigon Saigon | Rooftop, nhạc sống | 19-23 Công trường Lam Sơn | Từ 450k/người |
-| Chill Skybar | Rooftop, DJ | 76A Lê Lai | Từ 350k/người |
+| Saigon Saigon | Rooftop, nhạc sống | Công trường Lam Sơn | Từ 450k/người |
+| Chill Skybar | Rooftop, DJ | Gần chợ Bến Thành | Từ 350k/người |
 | Blank Lounge | Lounge trên cao | Landmark 81, Bình Thạnh | Từ 350k/người |
-| Banana Mama | Rooftop | 102 Cống Quỳnh | Từ 450k/người |
+| Banana Mama | Rooftop | Phạm Ngũ Lão | Từ 450k/người |
 | 2 Lam Son | Lounge khách sạn | Park Hyatt, Lam Sơn | Từ 400k/người |
-| Stir | Cocktail bar | 136 Lê Thánh Tôn | Từ 300k/người |
+| Stir | Cocktail bar | Gần chợ Bến Thành | Từ 300k/người |
 | The Enigma Mansion | Cocktail bar cổ điển | Bến Nghé, Quận 1 | Từ 350k/người |
-| Firkin Bar | Whisky bar | 20 Mạc Thị Bưởi | Từ 350k/người |
+| Firkin Bar | Whisky bar | Quận 1 | Từ 350k/người |
 | Carmen Bar | Nhạc sống, jazz bar | Quận 1 | Từ 300k/người |
-| Apocalypse Now | Club | 2B Thi Sách | Từ 550k/người |
+| Apocalypse Now | Club | Quận 1 | Từ 550k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa và lịch nhạc có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
 
@@ -168,7 +168,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 1. **Lên rooftop trước hoàng hôn** khoảng 30–60 phút để có chỗ đẹp.
 2. **Mùa mưa (khoảng tháng 5 đến tháng 11)** hay có mưa chiều, hỏi quán có khu có mái che không.
 3. **Rooftop khách sạn thường có dress code:** nam nên mặc áo có cổ, giày kín, không mặc quần đùi, dép lê.
-4. **Speakeasy thường không có biển hiệu,** xem kỹ địa chỉ hoặc gọi tổng đài để được chỉ lối vào.
+4. **Speakeasy thường không có biển hiệu,** xem kỹ chỉ dẫn hoặc gọi tổng đài để được chỉ lối vào.
 5. **Jazz bar có lịch biểu diễn riêng,** hỏi giờ nhạc khi đặt bàn.
 6. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.
 
