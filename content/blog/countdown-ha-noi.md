@@ -91,8 +91,8 @@ Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mứ
 ### Rooftop ngồi chill
 
 - [Top of Hanoi](/bar/top-of-hanoi/), Ba Đình: mở 17:00–00:00, mức chi 450.000–1.050.000đ/người. Smart casual, không dép lê, không áo ba lỗ.
-- [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/), Hoàn Kiếm: ngày thường mở 17:00–00:00, mức chi 500.000–900.000đ/người. Đêm 31/12 quán có tiệc đếm ngược 17:00–01:00 ([trang của quán](https://skybars.vn/lighthouse-sky-bar/)), giá đêm này tính riêng.
-- [Moonlight Sky Bar](/bar/moonlight-sky-bar/), Hoàn Kiếm: ngày thường mở 17:00–00:00, mức chi 400.000–1.000.000đ/người. Đêm 31/12 quán có tiệc đếm ngược 17:00–01:00 ([trang của quán](https://skybars.vn/moonlight-sky-bar/)), giá đêm này tính riêng.
+- [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/), Hoàn Kiếm: ngày thường mở 17:00–00:00, mức chi 500.000–900.000đ/người. Đêm 31/12 quán có tiệc đếm ngược 17:00–01:00 ([trang sự kiện của quán](https://countdown.lasiestahotels.com/lighthouse-sky-bar)), giá đêm này tính riêng.
+- [Moonlight Sky Bar](/bar/moonlight-sky-bar/), Hoàn Kiếm: ngày thường mở 17:00–00:00, mức chi 400.000–1.000.000đ/người. Đêm 31/12 quán có tiệc đếm ngược 17:00–01:00 ([trang sự kiện của quán](https://countdown.lasiestahotels.com/moonlight-sky-bar)), giá đêm này tính riêng.
 
 ![Không gian Top of Hanoi, rooftop bar ở Ba Đình, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
