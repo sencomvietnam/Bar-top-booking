@@ -69,7 +69,7 @@ Phú Quốc chia thành vài khu rõ rệt: Bãi Trường phía Tây, thị tr�
 
 [INK 360 Rooftop Bar](/bar/ink-360-rooftop-bar/) nằm trên mái InterContinental Phu Quoc Long Beach Resort ở Bãi Trường, nhìn ra biển và hoàng hôn, có DJ chơi trực tiếp. Mở 17:00 đến 23:00, 450.000đ đến 1.050.000đ mỗi người. Trên đồi Sao Mai ở Dương Đông có [Chuồn Chuồn Bistro & Skybar](/bar/chuon-chuon-bistro-va-skybar/), nhìn xuống thị trấn và bờ biển, mở 07:30 đến 23:00, 450.000đ đến 1.150.000đ. [Times Corner Sky Bar](/bar/times-corner-sky-bar/) ở Sunset Town, An Thới, trên cao, trang quán nói có thể ngắm hoàng hôn và pháo hoa của thị trấn vào buổi tối; 500.000đ đến 800.000đ mỗi người, giờ mở cửa gọi tổng đài 0838 000 222 để xác nhận.
 
-![INK 360 Phú Quốc: quầy bar trang trí xúc tu bạch tuộc, cửa kính nghiêng và trời xanh đậm bên ngoài](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-02-topchill.webp)
+![INK 360 ở Phú Quốc: quầy bar trang trí xúc tu bạch tuộc, cửa kính nghiêng và trời xanh đậm bên ngoài](/img/bars/pq/142-ink-360-rooftop-bar/ink-360-rooftop-bar-rooftop-phu-quoc-khong-gian-02-topchill.webp)
 
 *Quầy bar xúc tu bạch tuộc của INK 360 lúc trời vừa tối.*
 
