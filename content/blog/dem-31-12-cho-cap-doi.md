@@ -38,7 +38,7 @@ Phần đếm ngược bắt đầu từ 22:30, bắt buộc đặt bàn, 6.600.
 
 *Hai ghế cạnh nhau ở quầy Angelina là chỗ ngồi gọn cho một cặp.*
 
-Ngày thường Angelina là whisky bar trong khách sạn ở Hoàn Kiếm, mở 11:30 đến 01:00, mỗi người khoảng 400.000 đến 1.100.000 đồng. Đó không phải giờ và giá đêm 31/12.
+Ngày thường Angelina là whisky bar trong khách sạn ở Hoàn Kiếm, mở 11:00 đến 01:00, mỗi người khoảng 400.000 đến 1.100.000 đồng. Đó không phải giờ và giá đêm 31/12.
 
 Nguồn: [Sofitel Legend Metropole, chương trình lễ hội 2026](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/).
 

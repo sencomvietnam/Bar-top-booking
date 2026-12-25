@@ -41,7 +41,7 @@ Theo kinh nghiệm chung (không phải số liệu của từng quán), dịp n
 | Saigon Saigon Rooftop Bar | Sài Gòn – Quận 1 | Rooftop | Nhạc sống, không gian xưa | 450.000đ – 1.150.000đ | [Xem quán](/bar/saigon-saigon-rooftop-bar/) |
 | Carmen Bar | Sài Gòn – Quận 1 | Bar nhạc sống | Nghe nhạc sống Latin, Flamenco | 300.000đ – 800.000đ | [Xem quán](/bar/carmen-bar/) |
 | Snuffbox Speakeasy | Sài Gòn – Quận 1 | Cocktail bar | Speakeasy, cocktail thủ công | 300.000đ – 800.000đ | [Xem quán](/bar/snuffbox-speakeasy/) |
-| 2 Lam Son | Sài Gòn – Quận 1 | Lounge | Bar khách sạn sang trọng | 400.000đ – 1.300.000đ | [Xem quán](/bar/2-lam-son/) |
+| 2 Lam Son | Sài Gòn – Quận 1 | Lounge | Bar khách sạn sang trọng | 400.000đ – 1.000.000đ | [Xem quán](/bar/2-lam-son/) |
 | Zion Sky Lounge & Dining | Sài Gòn – Quận 1 | Lounge | Ngắm view lúc hoàng hôn | Gọi tổng đài | [Xem quán](/bar/zion-sky-lounge-va-dining/) |
 
 Mức chi là **giá tham khảo ngày thường** do TopChill tổng hợp, có thể khác vào dịp Valentine và theo loại bàn. Quán ghi "gọi tổng đài" là quán chưa có mức chi xác minh riêng (trang quán chỉ hiện khung ước tính chung theo loại hình).

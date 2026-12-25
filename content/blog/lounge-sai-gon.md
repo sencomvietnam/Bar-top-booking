@@ -48,12 +48,12 @@ Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/loung
 
 ## 2 Lam Son – quầy bar sảnh Park Hyatt
 
-[2 Lam Son](/bar/2-lam-son/) là quầy bar tầng sảnh **khách sạn Park Hyatt Saigon**, số 2 Công trường Lam Sơn, đối diện Nhà hát Thành phố. Khách lâu năm còn quen gọi là Martini Bar.
+[2 Lam Son](/bar/2-lam-son/) là quầy bar tầng sảnh **khách sạn Park Hyatt Saigon**, đối diện Nhà hát Thành phố. Khách lâu năm còn quen gọi là Martini Bar.
 
 - Nội thất gỗ tối màu, ánh sáng ấm do Super Potato thiết kế, có **tầng lửng riêng tư hơn**
 - **Đêm whisky thứ Năm**, các đêm DJ, bộ cocktail lấy cảm hứng từ cảnh sắc Việt Nam
 - Dress code lịch sự
-- Mức chi tham khảo: 400.000đ – 1.300.000đ/người
+- Mức chi tham khảo: 400.000đ – 1.000.000đ/người
 
 Hợp tiếp khách, hẹn hò hoặc người mới tập uống whisky. Xem thêm [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
 
