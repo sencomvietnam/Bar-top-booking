@@ -137,7 +137,7 @@
     ]
   },
   "bar-nha-trang/": {
-    "title": "Bar Nha Trang: {n} quán bar biển, rooftop, pub ({nam})",
+    "title": "Bar Nha Trang: {n} quán bar biển, rooftop, club ({nam})",
     "desc": "Bar Nha Trang: {n} quán gồm bar biển ngồi sát cát, rooftop nhìn ra vịnh, pub và club. Xem mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
     "khu": "Phần lớn quán nằm quanh khu Lộc Thọ, gần biển Trần Phú",
     "chon": [
@@ -701,7 +701,7 @@
       },
       {
         "q": "Lounge nào ở Sài Gòn mở đến 2 giờ sáng?",
-        "a": "Fetti Social Club ở Quận 1 mở {gio:fetti-social-club}. Phần lớn lounge còn lại chưa chốt giờ, bạn gọi 0838 000 222 để hỏi đúng đêm mình đi.",
+        "a": "Fetti Social Club ở Quận 1 mở {gio:fetti-social-club}. Các lounge còn lại chưa chốt giờ, bạn gọi 0838 000 222 để hỏi đúng đêm mình đi.",
         "can": [
           "fetti-social-club"
         ]
