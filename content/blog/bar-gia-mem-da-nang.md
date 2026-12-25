@@ -22,13 +22,13 @@ Nói cho rõ: đừng hiểu đây là sáu quán "rẻ nhất Đà Nẵng". Đ�
 | Quán | Kiểu quán | Mức chi tham khảo mỗi người | Giờ mở cửa |
 |---|---|---|---|
 | [The 1920's Lounge](/bar/the-1920-s-lounge/) | Quán nhạc sống, jazz | 300.000–700.000đ | 18:30–01:30 (Google Maps ghi mở từ 19:00) |
-| [Sky36](/bar/sky36/) | Rooftop kiêm nightclub | 300.000–700.000đ | Gọi xác nhận |
+| [Sky36](/bar/sky36/) | Rooftop kiêm nightclub | 300.000–700.000đ | Thường 18:00–02:00, gọi hỏi lại |
 | [Vấn Cocktail Bar](/bar/van-cocktail-bar/) | Cocktail bar | 300.000–900.000đ | 19:00–02:00 |
 | [United Bar Danang](/bar/united-bar-danang/) | Speakeasy | 300.000–900.000đ | Gọi xác nhận |
 | [Vive Océane Beach Club](/bar/vive-oceane-beach-club/) | Beach club | 350.000–650.000đ | 11:00–23:00 |
 | [Endless Summer Rooftop Bar & Lounge](/bar/endless-summer-rooftop-bar-va-lounge-da-nang/) | Rooftop có hồ bơi | 350.000–850.000đ | 16:30–00:00 |
 
-Bảng xếp từ mức thấp lên. Muốn giữ chặt ngân sách thì đừng nhìn mức thấp mà nhìn mức trần: Vive Océane chỉ lên tới 650.000đ, còn Vấn và United lên tới 900.000đ. Giờ mở cửa của Sky36 và United chưa chắc, nên gọi 0838 000 222 hỏi trước khi đi.
+Bảng xếp từ mức thấp lên. Muốn giữ chặt ngân sách thì đừng nhìn mức thấp mà nhìn mức trần: Vive Océane chỉ lên tới 650.000đ, còn Vấn và United lên tới 900.000đ. Sky36 thường mở 18:00–02:00, nên gọi hỏi lại. Giờ của United chưa chắc, gọi 0838 000 222 hỏi trước khi đi.
 
 ![Sân thượng Sky36 nhìn từ trên cao lúc hoàng hôn, quầy bar bo cong sáng đèn vàng cam giữa các dãy bàn, Hải Châu, Đà Nẵng](/img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp)
 *Sky36: quầy bar bo cong giữa sân thượng, nhìn ra thành phố lúc trời tối dần.*
@@ -82,7 +82,7 @@ Uống vừa phải, và đã uống thì không lái xe.
 ## Câu hỏi thường gặp
 
 ### Muốn ngồi từ chiều thì quán nào mở sớm?
-Vive Océane Beach Club mở từ 11:00, Endless Summer từ 16:30, sớm hơn The 1920's Lounge (18:30) và Vấn Cocktail Bar (19:00). Giờ mở cửa của Sky36 và United Bar Danang chưa chắc, nên gọi 0838 000 222 hỏi trước.
+Vive Océane Beach Club mở từ 11:00, Endless Summer từ 16:30, sớm hơn The 1920's Lounge (18:30) và Vấn Cocktail Bar (19:00). Sky36 thường mở từ 18:00, nên gọi hỏi lại. Giờ của United Bar Danang chưa chắc, gọi 0838 000 222 hỏi trước.
 
 ### Sao không có bảng giá cụ thể của từng quán?
 TopChill chưa có bảng giá do sáu quán này công bố, nên mức chi trong bài chỉ là TopChill ước tính. Gọi 0838 000 222 để hỏi mức chi, phí dịch vụ và thuế trước khi đi.
