@@ -24,7 +24,7 @@ author: "Ban biên tập TopChill"
 
 Đây là kế hoạch, giờ có thể đổi sát ngày. Tính đến 25/12/2026, mình chưa thấy thông báo sân khấu hay đếm ngược riêng cho Thủ Dầu Một, Thuận An, Dĩ An, và cũng chưa thấy lệnh cấm đường cho khu này. Thông báo cấm đường thường ra sát ngày, nên sáng 31/12 bạn xem lại tin địa phương. Chuyện về nhà sau khi uống nằm ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
-Bài này gọi chung Thủ Dầu Một, Thuận An, Dĩ An là Bình Dương, như trang [bar Bình Dương](/bar-binh-duong/). Phường Bình Dương nói ở trên nay thuộc TP.HCM.
+Bình Dương ở đây gồm cả Thủ Dầu Một, Thuận An, Dĩ An, như trang [bar Bình Dương](/bar-binh-duong/). Phường Bình Dương nói ở trên nay thuộc TP.HCM.
 
 ## Ở lại hay lên Sài Gòn: so sánh nhanh
 
