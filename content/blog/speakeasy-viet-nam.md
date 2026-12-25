@@ -24,7 +24,7 @@ author: "Ban biên tập TopChill"
 
 ## Speakeasy Hà Nội
 
-Phần lớn nằm trong phố cổ Hoàn Kiếm. Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
+Phần lớn nằm trong phố cổ Hoàn Kiếm. Xem thêm [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/).
 
 ### The Haflington
 

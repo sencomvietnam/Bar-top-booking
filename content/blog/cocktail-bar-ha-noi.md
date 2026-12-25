@@ -1,6 +1,7 @@
 ---
-title: "Cocktail bar Hà Nội: 7 quán cocktail ngon phố cổ, Tây Hồ"
-description: "Cocktail bar Hà Nội nào ngon? Nê, Workshop14, Gallery Bespoke, Haflington, Angelina, Polite & Co… 7 quán phố cổ, Tây Hồ kèm khu vực, món nổi bật, mức chi."
+title: "Cocktail bar Hà Nội nào đáng thử? 7 quán từ phố cổ đến Tây Hồ"
+seoTitle: "Cocktail bar Hà Nội: 7 quán phố cổ, Tây Hồ và giá mỗi ly"
+description: "Cocktail bar Hà Nội nào ngon? 7 quán cocktail ở phố cổ và Tây Hồ: Nê, Workshop14, The Haflington, Polite & Co… kèm ly nên gọi, giá mỗi ly, mức chi."
 keyword: "cocktail bar hà nội"
 date: 2026-11-21
 updated: 2026-12-25
@@ -8,12 +9,12 @@ cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong
 coverAlt: "Quầy cocktail bar ở phố cổ Hà Nội về đêm"
 tags: [Hà Nội, Cocktail bar, Phố cổ]
 city: hn
-bars: [ne-cocktail-bar, workshop14, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, the-alchemist-cocktail-bar, angelina-sofitel-legend-metropole, turtle-lake-brewing-company]
+bars: [ne-cocktail-bar, workshop14, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, the-alchemist-cocktail-bar, angelina-sofitel-legend-metropole]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Cocktail bar Hà Nội tập trung ở phố cổ Hoàn Kiếm, thêm một điểm nhỏ yên tĩnh ở Tây Hồ. Muốn thử cocktail vị Việt thì đến Nê Cocktail Bar (có cocktail Phở); muốn quán có xếp hạng quốc tế thì có Workshop14, hạng 83 danh sách mở rộng Asia's 50 Best Bars 2025; muốn được pha theo khẩu vị riêng thì có Gallery Bespoke. Mức chi tham khảo khoảng 300.000đ–400.000đ mỗi người trở lên cho 2 ly, gọi 0838 000 222 để giữ chỗ, không cần cọc.
+> **Trả lời nhanh:** Cocktail bar Hà Nội nên thử trước là Nê ở phố cổ, có ly cocktail Phở, và Workshop14 ở Tây Hồ, hạng 34 Asia's 50 Best Bars 2026. Gallery Bespoke pha theo khẩu vị từng khách. Mỗi người chi từ 300.000–400.000đ cho 2 ly, gọi 0838 000 222 để giữ chỗ, không cần cọc.
 
-**Cocktail bar Hà Nội** tập trung trong phố cổ Hoàn Kiếm, nhất là hai con phố **Tống Duy Tân** và **Phùng Hưng**, cùng vài quán nhỏ yên tĩnh ở **Tây Hồ**. Có quán đưa hương vị Việt vào ly như cocktail Phở, có quán lọt danh sách mở rộng Asia's 50 Best Bars, có quán pha riêng theo khẩu vị từng khách. 7 quán bên dưới, mỗi quán một điểm riêng, đều ghi mức chi tham khảo.
+**Cocktail bar Hà Nội** tập trung trong phố cổ Hoàn Kiếm, nhất là hai con phố **Tống Duy Tân** và **Phùng Hưng**, cùng vài quán nhỏ yên tĩnh ở **Tây Hồ**. Có quán đưa hương vị Việt vào ly như cocktail Phở, có quán đứng hạng 34 Asia's 50 Best Bars 2026, có quán pha riêng theo khẩu vị từng khách. 7 quán bên dưới, mỗi quán một điểm riêng, đều ghi mức chi tham khảo.
 
 ## Cocktail bar Hà Nội tập trung ở đâu?
 
@@ -22,7 +23,7 @@ author: "Ban biên tập TopChill"
 - **Quanh hồ Hoàn Kiếm, Hàng Mã:** Polite & Co, The Haflington, Angelina (Metropole).
 - **Tây Hồ:** Workshop14 trong ngõ Từ Hoa, gần Hồ Tây.
 
-Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [bar Hoàn Kiếm](/bar-hoan-kiem/). Muốn uống whisky, xem [whisky bar Hà Nội](/blog/whisky-bar-ha-noi/).
+Muốn xem thêm quán, bạn mở [danh sách quán cocktail theo khu](/cocktail-bar-ha-noi/) hoặc trang [bar Hoàn Kiếm](/bar-hoan-kiem/). Muốn uống whisky, xem [whisky bar Hà Nội](/blog/whisky-bar-ha-noi/).
 
 ## Cocktail mang hương vị Việt
 
@@ -44,7 +45,7 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 
 ### Workshop14 (Tây Hồ)
 
-[Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ trong một ngõ ở Quảng An, gần chùa Kim Liên. Quán do bartender Rich McDonough sáng lập, **xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025** và nhận giải Campari One To Watch.
+[Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ trong một ngõ ở Quảng An, gần chùa Kim Liên. Rich McDonough phụ trách phần đồ uống. Quán **đứng hạng 34 Asia's 50 Best Bars 2026**, tăng từ hạng 83 của năm 2025, và được chọn là quán bar tốt nhất Việt Nam cùng năm.
 
 - Giờ mở cửa: 16:00 – 00:30
 - Mức chi tham khảo: từ 350.000đ/người
@@ -85,11 +86,12 @@ Xem toàn bộ danh sách tại trang [cocktail bar Hà Nội](/cocktail-bar-ha-
 | Quán | Điểm nổi bật | Khu vực | Mức chi tham khảo |
 |---|---|---|---|
 | Nê Cocktail Bar | Cocktail vị Việt, cocktail Phở | Hoàn Kiếm | Từ 300k/người |
-| Workshop14 | Asia's 50 Best mở rộng #83 (2025) | Tây Hồ | Từ 350k/người |
+| Workshop14 | Hạng 34 Asia's 50 Best Bars 2026 | Tây Hồ | Từ 350k/người |
 | Polite & Co | Cocktail kinh điển, từ 1995 | Hoàn Kiếm | Từ 400k/người |
 | Gallery Bespoke | Pha theo yêu cầu | Hoàn Kiếm | Từ 300k/người |
 | The Haflington | Bộ xương khủng long | Hoàn Kiếm | Từ 300k/người |
 | Angelina | Whisky, xì gà | Hoàn Kiếm | Từ 400k/người |
+| The Alchemist | Thảo mộc, nguyên liệu Việt | Hoàn Kiếm | Từ 350k/người |
 
 Mức chi là giá tham khảo, đổi theo đồ uống bạn gọi. Giờ mở cửa có thể thay đổi, nên gọi tổng đài xác nhận trước khi đi.
 
@@ -114,21 +116,21 @@ Chưa quen gọi cocktail? Đọc [các loại cocktail phổ biến](/blog/cac-
 
 ## Câu hỏi thường gặp
 
-### Cocktail bar Hà Nội tập trung ở đâu?
+### Quán cocktail Hà Nội nào có tên trong Asia's 50 Best Bars?
 
-Chủ yếu ở phố cổ Hoàn Kiếm, nhất là Tống Duy Tân và Phùng Hưng. Tây Hồ có Workshop14 trong ngõ Từ Hoa.
-
-### Quán cocktail nào ở Hà Nội có món vị Việt?
-
-Nê Cocktail Bar nổi tiếng với cocktail Phở và các ly dùng nguyên liệu Việt. The Alchemist dùng thảo mộc và nguyên liệu địa phương.
-
-### Cocktail bar nào ở Hà Nội được xếp hạng quốc tế?
-
-Workshop14 ở Tây Hồ xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025 và nhận giải Campari One To Watch.
+Năm 2026 Hà Nội có hai quán: Workshop14 ở Tây Hồ đứng hạng 34, còn The Hudson Rooms trong khách sạn Capella đứng hạng 46. The Haflington từng đứng hạng 47 năm 2024 và là đại diện duy nhất của Việt Nam năm đó.
 
 ### Một ly cocktail ở Hà Nội giá bao nhiêu?
 
-Mức chi tham khảo khoảng 300.000đ–400.000đ mỗi người trở lên cho 2 ly, tuỳ quán. Bar khách sạn thường cao hơn quán độc lập.
+Ở Nê, Polite & Co, The Haflington và Workshop14, một ly khoảng 120.000–360.000đ. Angelina trong khách sạn Metropole đắt hơn, khoảng 200.000–500.000đ một ly. Bạn nên hỏi giá đã gồm thuế và phí phục vụ chưa trước khi gọi.
+
+### Cocktail Phở ở Nê là ly gì?
+
+Đó là ly nền gin làm nên tên tuổi của Nê, quán do bartender Phạm Tiến Tiệp lập ra. Người pha đốt lửa rồi rót rượu qua ba tầng gia vị nấu phở như quế, hồi, thảo quả, nên ly rất thơm mà uống vẫn mát. Lần đầu tới Nê, bạn nên gọi ly này để xem cách pha.
+
+### Đi một mình thì chọn cocktail bar nào ở Hà Nội?
+
+Bạn chọn Polite & Co hoặc The Alchemist. Polite & Co mạnh về cocktail kinh điển, bạn ngồi quầy rồi nhờ bartender gợi ý cũng dễ. The Alchemist hợp với tối muốn yên tĩnh hoặc muốn thử whisky.
 
 ### Đặt chỗ cocktail bar qua TopChill có cần cọc không?
 

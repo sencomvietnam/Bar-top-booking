@@ -1,6 +1,7 @@
 ---
-title: "Jazz bar Hà Nội, Sài Gòn: 8 quán nhạc jazz và nhạc sống"
-description: "Jazz bar nào có nhạc sống? 8 quán Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt: Binh Minh, Le Club Bar, The 1920's Lounge, Carmen Bar kèm lịch nhạc, khu vực, mức chi."
+title: "Jazz bar ở Hà Nội, Sài Gòn và Đà Nẵng: 8 quán để nghe nhạc sống"
+seoTitle: "Jazz bar Hà Nội, Sài Gòn: 8 quán, giờ nhạc sống và phụ thu"
+description: "Jazz bar, club jazz nào có nhạc sống? 8 quán ở Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt kèm giờ ban nhạc chơi, phụ thu nghe nhạc và mức chi mỗi người."
 keyword: "jazz bar"
 date: 2026-11-20
 updated: 2026-12-25
@@ -10,17 +11,17 @@ tags: [Jazz bar, Nhạc sống, Hà Nội, Sài Gòn]
 bars: [binh-minh-jazz-club, le-club-bar-sofitel-legend-metropole, tadioto, carmen-bar, snuffbox-speakeasy, rooftop-garden-bar-rex-hotel, the-1920-s-lounge, woody-classic-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Binh Minh Jazz Club (Hà Nội) có jazz sống mỗi tối từ khoảng 21:00; Le Club Bar (Metropole) từ 20:00, thứ Ba đến Chủ nhật; The 1920's Lounge (Đà Nẵng) mỗi tối. Sài Gòn có Carmen Bar, nhạc sống Latin, Flamenco. Mức chi từ 300.000đ/người; gọi 0838 000 222 hỏi lịch, không cần cọc.
+> **Trả lời nhanh:** Jazz bar nên thử đầu tiên ở Hà Nội là Binh Minh Jazz Club, tối nào cũng có nhạc sống từ 21:00. Sài Gòn có Carmen Bar, thiên về nhạc Latin. Đà Nẵng có The 1920's Lounge. Mức chi từ 300.000đ/người; gọi 0838 000 222 hỏi lịch, không cần cọc.
 
 **Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng các quầy bar khách sạn cổ có jazz và swing. Dưới đây là 8 quán có nhạc sống, phần lớn là jazz, kèm lịch nhạc, khu vực và mức chi tham khảo.
 
 ## Jazz bar Hà Nội
 
-Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm. Xem thêm [jazz bar Hà Nội](/jazz-bar-ha-noi/).
+Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm, nên nghe nhạc xong bạn đi bộ sang quán khác được. Lộ trình cả buổi tối có ở bài [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/).
 
 ### Binh Minh Jazz Club
 
-[Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) là câu lạc bộ jazz lâu năm của Hà Nội do nghệ sĩ saxophone **Quyền Văn Minh** sáng lập, ở Hoàn Kiếm, ngay phía sau Nhà hát Lớn. Có jazz sống mỗi tối từ khoảng 21:00 với nhạc công trong nước và quốc tế.
+[Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) là câu lạc bộ jazz lâu năm của Hà Nội do nghệ sĩ saxophone **Quyền Văn Minh** sáng lập, ở Hoàn Kiếm, ngay phía sau Nhà hát Lớn. Tối nào quán cũng có jazz sống từ 21:00 đến khoảng 23:15, do nhạc công trong nước và quốc tế chơi.
 
 - Nhạc: jazz sống mỗi tối
 - Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
@@ -43,7 +44,7 @@ Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm. Xem thêm 
 
 ### Tadioto
 
-[Tadioto](/bar/tadioto/) là bar-cafe bohemian ở Hoàn Kiếm, gần Nhà hát Lớn, do nhà văn Nguyễn Quý Đức điều hành, tường treo tranh đương đại Việt Nam. Vài tối mỗi tuần có **buổi nghe đĩa than jazz**, đọc sách hay triển lãm.
+[Tadioto](/bar/tadioto/) là bar-cafe bohemian ở Hoàn Kiếm, gần Nhà hát Lớn, do cố nhà văn Nguyễn Quý Đức gây dựng, tường treo tranh đương đại Việt Nam. Vài tối mỗi tuần có **buổi nghe đĩa than jazz**, đọc sách hay triển lãm. Lịch hay đổi nên gọi hỏi trước.
 
 - Mức chi tham khảo: từ 450.000đ/người
 
@@ -80,7 +81,7 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
 
 [The 1920's Lounge](/bar/the-1920-s-lounge/) ở Hải Châu, phong cách thập niên 1920, gắn với **đêm nhạc jazz biểu diễn trực tiếp mỗi tối**, xen acoustic và ballad.
 
-- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
+- Giờ mở cửa: 18:30 – 01:30
 - Mức chi tham khảo: từ 300.000đ/người
 
 ![Ban nhạc biểu diễn dưới ánh đèn vàng tại The 1920's Lounge, Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/the-1920-s-lounge-jazz-bar-da-nang-khong-gian-04-topchill.webp)
@@ -121,17 +122,21 @@ Thích quán ẩn mình? Đọc thêm [speakeasy Việt Nam](/blog/speakeasy-vie
 
 ## Câu hỏi thường gặp
 
-### Jazz bar nào ở Hà Nội có nhạc sống mỗi tối?
+### Club jazz và jazz bar khác nhau thế nào?
 
-Binh Minh Jazz Club ở Hoàn Kiếm, phía sau Nhà hát Lớn, có jazz sống mỗi tối từ khoảng 21:00. Còn Le Club Bar trong Sofitel Legend Metropole có jazz và swing từ 20:00, thứ Ba đến Chủ nhật.
+Ở club jazz, ban nhạc là chính: quán có sân khấu, có giờ diễn và khách ngồi nghe trọn buổi, như Binh Minh Jazz Club. Còn bar jazz là quán uống có mở nhạc jazz, và chỉ một số tối mới có người chơi, như Snuffbox Speakeasy ở Sài Gòn. Bạn muốn chắc chắn được nghe nhạc sống thì nên chọn club jazz.
 
-### Sài Gòn có quán nào nghe nhạc sống?
+### Vào Binh Minh Jazz Club có mất tiền vé không?
 
-Carmen Bar ở Quận 1 có ban nhạc thường trực từ khoảng 21:00, chơi Latin, Flamenco và nhạc Pháp, không phải jazz thuần. Rooftop Garden Bar ở khách sạn Rex có nhạc sống hằng đêm, đôi khi có jazz.
+Quán thu phụ thu nghe nhạc 100.000–150.000đ mỗi khách, tính riêng với đồ uống. Nhạc bắt đầu lúc 21:00 và kết thúc khoảng 23:15. Có khách kể quán đưa hoá đơn ngay lúc nghỉ giữa hai lượt diễn, nên bạn đừng ngạc nhiên khi phải trả tiền sớm.
 
-### Jazz bar ở Đà Nẵng, Đà Lạt có quán nào?
+### Le Club Bar tối nào có ca sĩ hát jazz?
 
-Đà Nẵng có The 1920's Lounge ở Hải Châu, nhạc jazz sống mỗi tối xen acoustic và ballad; gọi 0838 000 222 xác nhận giờ. Đà Lạt có Woody Classic Bar gần hồ Xuân Hương, phong cách cổ điển, nhạc jazz hoặc acoustic.
+Từ thứ Ba đến thứ Bảy, Le Club Bar có ca sĩ hát cùng ban nhạc, từ 20:00 đến 22:45. Chủ nhật chỉ có ban nhạc chơi, còn thứ Hai không có lịch nhạc. Bạn thích nghe hát thì nên tránh hai ngày đó.
+
+### Nghe jazz ở Hà Nội còn chỗ nào nữa không?
+
+Trong phố cổ có Blake's House of Jazz, tối nào cũng có nhạc từ 21:00 đến 23:15 và có thu phí vào cửa. Long Waits Jazz là phòng nhỏ, bán vé theo từng đêm diễn, gần đây 250.000–400.000đ một vé. Phòng ít chỗ, có đêm bán hết vé, nên đặt sớm.
 
 ### Đi jazz bar hết bao nhiêu tiền?
 

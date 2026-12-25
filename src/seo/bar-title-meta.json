@@ -1,13 +1,10 @@
 {
-  "_ghiChu": "Title/meta viết tay cho trang quán, theo slug (bar/<slug>/). title thay <title> và og:title; desc thay meta description và og:description. Không đổi H1, slug, tên quán trong JSON-LD. afterDesc: đoạn thêm ngay sau đoạn mô tả đầu tiên của mục 'Giới thiệu'. descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên chính trang đó, data.json giữ nguyên. Nguồn: spec title/meta + GEO TopChill 10/12/2026.",
+  "_ghiChu": "Title/meta viết tay cho trang quán, theo slug (bar/<slug>/). title thay <title> và og:title; desc thay meta description và og:description. Không đổi slug, tên quán trong JSON-LD. h1 (tuỳ chọn): thay chữ thẻ H1, breadcrumb và các tiêu đề H2 vẫn dùng tên quán. mo (tuỳ chọn): đoạn mở 30–55 chữ hiện ngay dưới H1. Chữ thường, không HTML; trang quán đã đóng hoặc tạm ngừng không dùng h1, mo. afterDesc: đoạn thêm ngay sau đoạn mô tả đầu tiên của mục 'Giới thiệu'. descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên chính trang đó, data.json giữ nguyên. Nguồn: spec title/meta + GEO TopChill 10/12/2026.",
   "aplus-hanoi": {
-    "title": "APLUS Club Hà Nội (Ba Đình): giá, menu, đặt bàn giảm 5%",
-    "desc": "APLUS Club (APLUS HANOI), club EDM ở Ba Đình, Hà Nội. 300k–1000k/người. Đặt qua TopChill giảm 5%, giờ vàng giảm thêm 5%.",
-    "descReplace": [
-      "APLUS HANOI (APLUS CLUB) là",
-      "APLUS HANOI, còn gọi là APLUS Club, là"
-    ],
-    "afterDesc": "Mức chi tham khảo 300.000đ–1.000.000đ mỗi người cho 2–3 đồ uống. Chỉ nhận khách 18+, nhớ mang CCCD."
+    "title": "APLUS Club Hà Nội: giá, vé vào cửa, đặt bàn giảm 5%",
+    "desc": "APLUS Club ở Ba Đình: ngày thường không cần vé vào cửa, chi cỡ 300k–1 triệu/người, 18+ mang giấy tờ gốc. Đặt qua TopChill giảm 5%, giờ vàng giảm thêm 5%.",
+    "h1": "APLUS Club Hà Nội (APLUS HANOI) ở Ba Đình",
+    "mo": "APLUS Club, tên đầy đủ APLUS HANOI, là super club nhạc điện tử ở Ba Đình, Hà Nội. Ngày thường vào cửa không mất vé, chỉ một số đêm có DJ khách mới bán vé. Chi khoảng 300.000đ–1.000.000đ mỗi người, từ 18 tuổi, mang giấy tờ gốc."
   },
   "dram-bar": {
     "title": "Dram Bar Thảo Điền: cocktail speakeasy, giá, đặt bàn",
@@ -26,14 +23,16 @@
     "desc": "Turtle Lake Brewing Company, xưởng bia thủ công kiêm brewpub ở Tây Hồ, gần Hồ Tây, Hà Nội. Mức chi 350k–650k/người. Gọi 0838 000 222 hỏi giờ mở và giữ bàn."
   },
   "drinking-va-healing": {
-    "title": "Drinking & Healing Quận 1: cocktail speakeasy, giá, đặt bàn",
-    "desc": "Drinking & Healing, cocktail bar phong cách speakeasy ở Quận 1, Sài Gòn. 300k–1000k/người. Gọi 0838 000 222 giữ bàn.",
-    "afterDesc": "Mức chi tham khảo 300.000đ–1.000.000đ mỗi người. Quán nhỏ, đi tối cuối tuần nên gọi 0838 000 222 để giữ bàn trước."
+    "title": "Drinking & Healing Sài Gòn: cocktail bar Quận 1, giá, đặt bàn",
+    "desc": "Drinking & Healing (Drinking and Healing) là cocktail bar trên tầng 2 nhà Pháp cổ ở Quận 1, Sài Gòn. 300k–1000k/người. Gọi 0838 000 222 giữ bàn.",
+    "h1": "Drinking & Healing, cocktail bar Quận 1",
+    "mo": "Drinking & Healing, còn viết là Drinking and Healing, là cocktail bar trên tầng 2 một toà nhà Pháp cổ ở Quận 1, Sài Gòn. Mỗi người chi khoảng 300.000–1.000.000đ. Quán có cả cocktail cổ điển lẫn ly riêng dùng nguyên liệu nhiều vùng miền Việt Nam."
   },
   "the-view-rooftop-bar": {
-    "title": "The View Rooftop Bar Quận 1 (P. Phạm Ngũ Lão): giá, đặt bàn",
-    "desc": "The View Rooftop Bar trên tầng 8–9 khách sạn Đức Vượng, Quận 1 (P. Phạm Ngũ Lão), Sài Gòn. 500k–900k/người. Gọi 0838 000 222 giữ bàn.",
-    "afterDesc": "Mức chi tham khảo 500.000đ–900.000đ mỗi người. Giờ mở cửa hiện chưa có nguồn xác nhận, bạn gọi 0838 000 222 để hỏi trước và giữ bàn."
+    "title": "The View Rooftop Bar phố Tây Quận 1: view, giá, đặt bàn",
+    "desc": "The View Rooftop Bar tầng 8–9 khách sạn Đức Vượng, phố Tây Quận 1, Sài Gòn: đèn lồng Hội An, view Bitexco. 500k–900k/người. Gọi 0838 000 222 giữ bàn.",
+    "h1": "The View Rooftop Bar, phố Tây Quận 1",
+    "mo": "The View Rooftop Bar nằm trên tầng 8–9 khách sạn Đức Vượng ở phố Tây Quận 1, Sài Gòn. Mỗi người chi khoảng 500.000–900.000đ. Quán treo đèn lồng kiểu Hội An, nhìn về phía tháp Bitexco và yên hơn hẳn dưới phố."
   },
   "brown-eyes-bar": {
     "title": "Brown Eyes Bar Huế (phố Tây): giá, giờ mở cửa, đặt bàn",
@@ -186,7 +185,10 @@
     "afterDesc": "Ảnh thực tế cho thấy không gian ốp gỗ ấm với sofa da nâu, quầy bar dài có các hốc kệ rượu hình vòm và đầu hươu trang trí phát sáng cuối phòng."
   },
   "united-bar-danang": {
-    "title": "United Bar Danang, Đà Nẵng: speakeasy, giá, địa chỉ, đặt bàn"
+    "title": "United Bar Đà Nẵng: speakeasy sau xe bánh mì, giá, đặt bàn",
+    "desc": "United Bar Đà Nẵng, quán cocktail speakeasy ở Hải Châu ẩn sau mặt tiền xe bánh mì. Mức chi 300k–900k mỗi người, quán nhỏ nên đặt bàn trước.",
+    "h1": "United Bar Đà Nẵng, speakeasy ở Hải Châu",
+    "mo": "United Bar ở Hải Châu, Đà Nẵng là quán cocktail kiểu speakeasy, mặt tiền như xe bánh mì. Mỗi người chi 300.000đ – 900.000đ. Quán nhỏ, có khách đếm chỉ 16 chỗ, nên cuối tuần đặt trước cho chắc. Giờ mở cửa thì gọi 0838 000 222 hỏi giúp."
   },
   "weeknd-hanoi": {
     "title": "Weeknd Hanoi: giá, menu, đặt bàn giảm 5%",
@@ -318,8 +320,10 @@
     "desc": "1900 Le Théâtre, club phố cổ Hoàn Kiếm trong nhà hát Quảng Lạc cũ, Top 100 Clubs 2024 của DJ Mag. 600k–1,1 triệu/người. Đặt qua TopChill giảm 5%."
   },
   "hero-club": {
-    "title": "Hero Club Hà Nội: giá, menu, đặt bàn giảm 5%",
-    "desc": "Hero Club ở Ba Đình, Hà Nội: EDM, big-room, open format, quầy DJ đặt trong xe tải cũ. Mức chi 400k–1,1 triệu/người, gọi 0838 000 222. Đặt qua TopChill giảm 5%."
+    "title": "Hero Bar (Hero Club) Hà Nội: giá, giờ mở, đặt bàn giảm 5%",
+    "desc": "Hero Bar, hay Hero Club, ở Ba Đình: EDM mỗi đêm, quầy DJ trong xe tải cũ, chi khoảng 400k–1,1 triệu/người. Gọi 0838 000 222. Đặt qua TopChill giảm 5%.",
+    "h1": "Hero Club Hà Nội (Hero Bar): club EDM ở Ba Đình",
+    "mo": "Hero Club, còn có chỗ ghi là Hero Bar, là club EDM ở khu hồ Trúc Bạch, Ba Đình, Hà Nội, với quầy DJ đặt trong cabin một chiếc xe tải Liên Xô cũ. Chi khoảng 400.000đ–1.100.000đ mỗi người. Bàn chia theo cỡ nhóm từ 2 đến 12 người, nên báo số người khi đặt."
   },
   "canalis-club": {
     "title": "Canalis Club Sài Gòn: giá, menu, đặt bàn giảm 5%",
@@ -381,5 +385,29 @@
   "airdrop-club": {
     "title": "Airdrop Club Đà Nẵng: EDM, hip-hop, đặt bàn giảm 5%",
     "desc": "Airdrop Club ở Hải Châu, Đà Nẵng: EDM, hip-hop, vinahouse, DJ và MC, khách từ 18 tuổi, đông nhất cuối tuần. Đặt qua TopChill giảm 5%."
+  },
+  "dong-bar": {
+    "title": "Đông Bar Huế: nhạc DJ, mức chi, đặt bàn ở phố Tây",
+    "desc": "Đông Bar Huế là club nhạc DJ ở khu phố Tây. Xem mức chi ước tính 500.000–1.000.000đ/người, đồ uống và cách phân biệt với Acoustic Lounge.",
+    "h1": "Đông Bar Huế – quán DJ ở khu phố Tây",
+    "mo": "Đông Bar là club nhạc điện tử ở khu phố Tây, Huế, thiên về DJ và không khí sôi động. Mỗi người chi khoảng 500.000–1.000.000đ, đây là mức ước tính. Đừng nhầm với Đông Bar Acoustic Lounge ở Vỹ Dạ, chỗ đó nghe ban nhạc acoustic."
+  },
+  "ta-vet-coffee-va-pub": {
+    "title": "Tà Vẹt phố Tây Huế: món nhậu, mức chi, cách đặt bàn",
+    "desc": "Tà Vẹt là quán nhậu kiêm pub ở phố Tây Huế, có bia và món Việt. Xem món ăn, mức chi ước tính 300.000–700.000đ/người và lưu ý chọn chỗ ngồi.",
+    "h1": "Tà Vẹt Coffee & Pub ở phố Tây Huế",
+    "mo": "Tà Vẹt Coffee & Pub là quán nhậu kiêm pub ở khu phố Tây, Huế, có bia và món Việt để ăn cùng bạn bè. Mỗi người chi khoảng 300.000–700.000đ, đây là mức ước tính. Phố lên đèn là quán đông, nhạc sôi động, hợp đi nhóm hơn là hẹn riêng hai người."
+  },
+  "on-the-radio-bar": {
+    "title": "On The Radio Bar Đà Nẵng: nhạc sống tối nào, giá, đặt bàn",
+    "desc": "On The Radio Bar ở Hải Châu, Đà Nẵng: ban nhạc rock, ballad, có đêm open mic, mở 19:30 – 02:00, 350k–1.250k mỗi người. Khác The 1920's Lounge ra sao.",
+    "h1": "On The Radio Bar, nhạc sống ở Đà Nẵng",
+    "mo": "On The Radio Bar là pub nhạc sống ở Hải Châu, Đà Nẵng, mở 19:30 – 02:00. Mỗi người chi khoảng 350.000đ – 1.250.000đ. Ban nhạc chơi rock, ballad, nhạc Anh lẫn nhạc Việt, sau đó tới DJ, nên hợp nhóm thích đứng dậy hát theo hơn là ngồi tâm sự."
+  },
+  "sunset-beach-bar-va-restaurant": {
+    "title": "Sunset Beach Bar Phú Quốc: ngắm hoàng hôn, DJ, giá, đặt bàn",
+    "desc": "Sunset Beach Bar & Restaurant ở Dương Đông, Phú Quốc: bar kiêm nhà hàng sát biển, mở 09:00 – 01:00, 500k–900k mỗi người. Phân biệt với Sunset Sanato.",
+    "h1": "Sunset Beach Bar & Restaurant, Phú Quốc",
+    "mo": "Sunset Beach Bar & Restaurant là bar kiêm nhà hàng sát biển ở Dương Đông, Phú Quốc, mở 09:00 – 01:00. Mỗi người chi khoảng 500.000đ – 900.000đ. Ban ngày có nhạc sống, tối có DJ và múa lửa, nên ghé từ lúc hoàng hôn rồi ngồi luôn tới khuya là hợp nhất."
   }
 }

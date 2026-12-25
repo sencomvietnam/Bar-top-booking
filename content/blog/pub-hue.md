@@ -74,7 +74,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ bàn gi�
 ## Gợi ý lịch một tối đi pub Huế
 
 1. **Chiều tối:** bạn ghé Imperial Craft Bia thử vài loại bia thủ công trước khi quán đóng lúc 23:00.
-2. **Ăn tối:** bạn chọn Tà Vẹt hoặc DMZ. Cả hai đều có món Việt, riêng DMZ có thêm món Âu.
+2. **Ăn tối:** bạn chọn [Tà Vẹt](/bar/ta-vet-coffee-va-pub/) hoặc DMZ. Cả hai đều có món Việt, riêng DMZ có thêm món Âu.
 3. **Khuya hơn:** cả nhóm ngồi lại DMZ nghe acoustic, hoặc sang Secret Lounge Hue cho yên.
 
 Giờ mở cửa có thể đổi theo ngày, nên bạn hỏi lại trước khi xếp lịch như trên.

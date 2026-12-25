@@ -1166,9 +1166,9 @@
       "city": "hn",
       "area": "Ba Đình",
       "addr": "78 Yên Phụ",
-      "dress": "Tự do",
+      "dress": "Không dép tông, áo ba lỗ, đồ bơi, cởi trần, áo đấu thể thao",
       "music": "EDM, Trance, Techno",
-      "desc": "APLUS HANOI (APLUS CLUB) là super club tọa lạc tại 78 Yên Phụ, Ba Đình, Hà Nội, chuyên về nhạc điện tử với không gian quy mô lớn. Âm nhạc xoay quanh big-room EDM với những đoạn cao trào bùng nổ, trance có tiết tấu dồn dập, cuốn hút cùng techno nặng bass và hiện đại, thường đi kèm các đêm diễn của DJ. Đây là lựa chọn cho những ai muốn quẩy hết mình và hòa vào đám đông trên sàn nhảy.",
+      "desc": "APLUS Club, A Plus Club hay APLUS Hanoi đều là một chỗ: super club ở Ba Đình, chứa khoảng 800 khách. Nhạc xoay quanh big-room EDM, trance và techno, nhiều đêm có DJ khách. Quán đứng hạng 43 trong DJ Mag Top 100 Clubs 2026, lên từ hạng 67 năm 2025, và dùng dàn loa L-Acoustics. Hợp nhóm bạn thích đứng giữa sàn nghe nhạc thật to hơn là ngồi nói chuyện.",
       "deal": 5,
       "gpct": 5,
       "bonus": "",
@@ -1279,7 +1279,7 @@
         ],
         "capacity": 800,
         "age": "18+",
-        "dress": "Không mang dép tông (flip-flops)",
+        "dress": "Không dép tông, áo ba lỗ, đồ bơi, cởi trần, áo đấu thể thao",
         "highlights": [
           "Hạng 43 DJ Mag Top 100 Clubs 2026 (lần đầu lọt top ở hạng 67 năm 2025)",
           "Hệ thống âm thanh L-Acoustics",
@@ -1287,20 +1287,56 @@
         ]
       },
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-25",
         "hoursNote": "Techno Airlines ghi 21:00 – 03:00 hằng đêm, có thể đổi vào đêm sự kiện",
         "notes": [
-          "APLUS kiểm giấy tờ bản gốc ở cửa, không nhận ảnh chụp hay bản photo. Dép tông, áo ba lỗ, đồ bơi và áo đấu thể thao bị từ chối; quán không nhận balo hay túi lớn.",
-          "Ngày thường không cần vé vào cửa, một số đêm DJ khách có bán vé. Bạn xem lịch trước khi chọn ngày."
+          "Quán không có chỗ gửi đồ, nên đi gọn: ví, điện thoại, giấy tờ.",
+          "Chụp ảnh, quay video bằng điện thoại cho mình thì được. Gậy selfie, chân máy và quay phim chuyên nghiệp thì không.",
+          "Thanh toán được bằng tiền mặt, thẻ Visa, Mastercard, UnionPay, Maestro, American Express hoặc quẹt không chạm."
         ],
         "price": "Khoảng 300.000đ–1.000.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
         "src": [
           {
             "n": "Techno Airlines",
             "u": "https://www.technoairlines.com/club/aplus-hanoi"
+          },
+          {
+            "n": "APLUS HANOI (FAQ chính thức)",
+            "u": "https://aplushanoi.com/faqs-contact/"
+          },
+          {
+            "n": "Vietcetera",
+            "u": "https://vietcetera.com/vn/a-plus-hanoi-gay-tieng-vang-quoc-te-lan-dau-gop-mat-trong-top-100-dj-mag-vi-tri-67-cao-nhat-viet-nam-2025"
           }
+        ],
+        "faq": [
+          {
+            "q": "APLUS Club có mất tiền vé vào cửa không?",
+            "a": "Ngày thường thì không, quán không thu vé vào cửa. Một số đêm có DJ khách thì bán vé, giá từng đêm bạn gọi 0838 000 222 hỏi trước khi chọn ngày. Vào cửa phải từ 18 tuổi và có giấy tờ bản gốc."
+          },
+          {
+            "q": "Đi APLUS Club một người hết khoảng bao nhiêu?",
+            "a": "Tính cỡ 300.000đ–1.000.000đ mỗi người cho 2–3 đồ uống, đây là mức ước tính chứ quán chưa công bố bảng giá. Vào cửa ngày thường không tốn vé nên tiền đi chủ yếu là đồ uống. Đi nhóm ngồi bàn thì chia đầu người sẽ nhẹ hơn."
+          },
+          {
+            "q": "Đi APLUS mặc gì, mang gì?",
+            "a": "Mặc gọn là được. Dép tông, áo ba lỗ, đồ bơi, cởi trần, áo bóng đá hay bóng rổ đều bị từ chối. Mang CCCD hoặc hộ chiếu bản gốc, ảnh chụp và bản photo không được nhận. Balo hay túi lớn hơn túi xách thường không cho vào, đồ ăn thức uống mang từ ngoài vào cũng không được."
+          },
+          {
+            "q": "APLUS đông nhất lúc mấy giờ?",
+            "a": "Giờ đông nhất đổi theo đêm và theo giờ DJ chính lên sân khấu, nên khi đặt bàn bạn hỏi luôn lịch của đúng tối mình đi. Tối thứ 6, thứ 7 và dịp lễ nên đặt trước."
+          },
+          {
+            "q": "APLUS khác Hero Club chỗ nào?",
+            "a": "APLUS là super club cỡ 800 khách, sân khấu lớn, có đêm mời DJ khách. Hero Club gần gũi hơn, kiểu nhà xưởng, quầy DJ trong cabin xe tải cũ. Hai quán cùng khu hồ Trúc Bạch, đi bộ vài phút. Mê sân khấu và dàn âm thanh lớn thì chọn APLUS, thích chỗ gần sàn, ngồi bàn quầy rồi ra nhảy thì chọn Hero."
+          }
+        ],
+        "link": [
+          "APLUS hay Hero Club: nhóm bạn hợp club nào?",
+          "blog/aplus-hay-hero-club/"
         ]
-      }
+      },
+      "hoursKnown": true
     },
     {
       "id": 20,
@@ -4978,7 +5014,7 @@
       "priceKnown": true,
       "music": "Nhạc sống",
       "dress": "",
-      "desc": "On The Radio Bar là bar nhạc sống tại 76 Thái Phiên, Hải Châu, cùng chủ với The 1920's Lounge. Không gian theo chủ đề radio cổ với ánh đèn vàng ấm, sân khấu có ban nhạc chơi rock, ballad, cả nhạc Anh và nhạc Việt, cùng các đêm open mic. Quán thu hút cả người Đà Nẵng lẫn du khách quốc tế yêu thích nhạc sống.",
+      "desc": "Quán lấy chủ đề radio cổ, đèn vàng ấm, có sân khấu cho ban nhạc. Ngày thường nhạc nghiêng về indie, pop, cuối tuần rock nhiều hơn, rồi có các đêm open mic cho khách lên hát. Quán cùng chủ với The 1920's Lounge nhưng sôi hơn hẳn. Khoảng 9 giờ tối là bắt đầu đông, đi nhóm thì đặt bàn trước và xin bàn gần sân khấu nếu muốn xem rõ ban nhạc.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -5036,6 +5072,51 @@
         "checked": "2026-12-24",
         "sources": [
           "https://www.google.com/maps/search/On+The+Radio+Bar+Da+Nang"
+        ]
+      },
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Có khách khuyên mang nút tai vì nhạc rất to.",
+          "Có khách khen rượu theo chai đáng tiền, cũng có khách thấy cocktail hơi đắt. Hỏi giá trước khi gọi cho khỏi bất ngờ.",
+          "Chưa đủ 18 tuổi thì không uống rượu bia. Uống rồi thì gọi xe về, đừng lái."
+        ],
+        "price": "Khoảng 350.000đ–1.250.000đ mỗi người là ước tính của TopChill. Cần giá từng món thì gọi 0838 000 222.",
+        "src": [
+          {
+            "n": "Wanderlog – On The Radio Bar",
+            "u": "https://wanderlog.com/place/details/1461799/on-the-radio-bar"
+          },
+          {
+            "n": "OneDay – On The Radio live music bar",
+            "u": "https://www.oneday.com.vn/en_VN/toa-nha/on-the-radio-live-music-bar-da-nang/"
+          },
+          {
+            "n": "The Smart Local – 8 bars & clubs in Da Nang",
+            "u": "https://thesmartlocal.com/vietnam/8-bars-clubs-in-da-nang/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "On The Radio Bar có nhạc sống tối nào?",
+            "a": "Tối nào quán mở cũng xếp ban nhạc, thường chơi khoảng 20:30 đến 23:00, sau đó là DJ. Ngày thường nghiêng về indie, pop, cuối tuần rock nhiều hơn. Lịch từng đêm quán hay đổi, nên gọi 0838 000 222 hỏi đúng đêm bạn định đi."
+          },
+          {
+            "q": "On The Radio chơi nhạc gì?",
+            "a": "Rock, ballad, nhạc Anh và nhạc Việt, thêm các đêm open mic. Thích hát theo thì ngồi gần sân khấu, còn muốn nói chuyện thì ngồi lùi ra sau."
+          },
+          {
+            "q": "Thực đơn của On The Radio có gì?",
+            "a": "Có cocktail, bia, rượu theo chai, đồ ăn nhẹ và vài món không cồn. Cocktail nhỉnh hơn mặt bằng chung một chút. Cần giá từng món thì gọi 0838 000 222, bên mình hỏi quán giúp."
+          },
+          {
+            "q": "On The Radio khác The 1920's Lounge ở đâu?",
+            "a": "Hai quán cùng chủ nhưng hai kiểu tối. The 1920's Lounge ngồi nhẹ nhàng hơn, có jazz, acoustic và ballad, mở từ 18:30. On The Radio sôi hơn, ban nhạc rồi DJ, nhảy nhót tới 02:00. Muốn nói chuyện bên ly cocktail thì chọn 1920's, muốn hát theo thì sang On The Radio."
+          }
+        ],
+        "link": [
+          "Xem bài bar nhạc sống chọn theo thể loại",
+          "blog/bar-nhac-song/"
         ]
       }
     },
@@ -5199,7 +5280,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "United Bar Danang là bar cocktail theo phong cách speakeasy tại 02 Nguyễn Chí Thanh, Hải Châu, ẩn sau mặt tiền nhỏ như một xe bánh mì. Không gian nhỏ nhưng ấm cúng, tường gạch, gác gỗ và tông màu tối gợi nhớ các quán speakeasy Mỹ thập niên 1920. Phù hợp với người thích khám phá quán ẩn mình và nhâm nhi cocktail trong không gian riêng tư.",
+      "desc": "Đi ngang dễ tưởng đây là xe bánh mì thật, vì lối vào giả làm quầy bánh mì và cửa nằm phía sau. Bên trong nhỏ mà ấm: tường gạch, gác gỗ, tông màu tối gợi nhớ speakeasy Mỹ những năm 1920. Ly khách hay nhắc là Cocktail Banhmi, pha có mùi thịt nướng nên uống ra vị bánh mì, có khách bảo giống Caesar. Thích cocktail lạ và chỗ kín đáo thì hợp, còn tìm chỗ nhảy thì nên chọn club.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -5259,7 +5340,47 @@
           "title": "United Bar Danang – Cocktail bar Đà Nẵng – ảnh 5/5 | TopChill",
           "caption": "Không gian United Bar Danang, cocktail bar ở Hải Châu, Đà Nẵng – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Có khách thấy ghế sofa ngồi lâu hơi mỏi, muốn dễ chịu thì xin ngồi quầy.",
+          "Rượu bia chỉ dành cho người từ 18 tuổi. Đã uống thì bắt taxi về."
+        ],
+        "price": "Khoảng 300.000đ–900.000đ mỗi người là ước tính của TopChill, nên hỏi giá khi đặt bàn.",
+        "src": [
+          {
+            "n": "Wanderlog – United Bar",
+            "u": "https://wanderlog.com/place/details/5700850"
+          },
+          {
+            "n": "Restaurant Guru – United Bar Da Nang",
+            "u": "https://restaurantguru.com/UNITED-BAR-Da-Nang"
+          },
+          {
+            "n": "Mindtrip – United Bar",
+            "u": "https://mindtrip.ai/restaurant/da-nang-vietnam/united-bar/re-MRl2iW0f"
+          }
+        ],
+        "faq": [
+          {
+            "q": "United Bar Đà Nẵng tìm lối vào thế nào?",
+            "a": "Quán ở Hải Châu, Đà Nẵng. Mặt tiền nhỏ như một xe bánh mì, cửa vào nằm phía sau quầy đó nên dễ đi lướt qua. Có khách mô tả đi vào từ con ngõ bên cạnh. Gọi 0838 000 222 để nhận chỉ đường và giữ bàn."
+          },
+          {
+            "q": "United Bar có ly nào vị Việt Nam?",
+            "a": "Có Bánh Mì, Cơm Gà và Ổi Xí Muội, bên cạnh các ly cổ điển như Negroni. Có khách thấy rượu pha hơi nhẹ, thích đậm thì nói trước với bartender."
+          },
+          {
+            "q": "Đi United Bar mấy người là vừa, có cần đặt bàn không?",
+            "a": "Hai đến bốn người là vừa. Có tối thứ Sáu quán hết bàn, nên cuối tuần cứ đặt trước. Gọi 0838 000 222 báo số người và đêm bạn định đi."
+          }
+        ],
+        "link": [
+          "Xem bài speakeasy ở Việt Nam",
+          "blog/speakeasy-viet-nam/"
+        ]
+      }
     },
     {
       "id": 69,
@@ -7222,7 +7343,7 @@
       "priceKnown": true,
       "music": "Đĩa than jazz vài tối mỗi tuần",
       "dress": "",
-      "desc": "Tadioto là bar-cafe phong cách bohemian tại 24B Tông Đản, Hoàn Kiếm, gần Nhà hát Lớn, do nhà văn, nhà báo Nguyễn Quý Đức điều hành. Tường quán treo bộ sưu tập tranh nghệ thuật đương đại Việt Nam, và vài tối mỗi tuần có những buổi nghe đĩa than jazz, đọc sách hay triển lãm. Quán phục vụ whisky, vang và cocktail, hợp với người yêu nghệ thuật và không gian trầm, ấm.",
+      "desc": "Tadioto là bar-cafe phong cách bohemian tại 24B Tông Đản, Hoàn Kiếm, gần Nhà hát Lớn, do cố nhà văn, nhà báo Nguyễn Quý Đức gây dựng. Tường quán treo bộ sưu tập tranh nghệ thuật đương đại Việt Nam, và vài tối mỗi tuần có những buổi nghe đĩa than jazz, đọc sách hay triển lãm. Quán phục vụ whisky, vang và cocktail, hợp với người yêu nghệ thuật và không gian trầm, ấm.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -7460,8 +7581,8 @@
       ],
       "priceKnown": true,
       "music": "EDM, big-room, open format",
-      "dress": "",
-      "desc": "Hero Club là club tại 42M Yên Phụ, Trúc Bạch, Ba Đình, với nội thất phong cách công nghiệp, tranh tường siêu anh hùng và quầy DJ đặt trong một chiếc xe tải cũ. Âm nhạc chủ yếu là EDM, big-room và open format, thường có DJ khách mời và sự kiện vào cuối tuần. Quán thu hút cả khách địa phương lẫn người nước ngoài, phù hợp với những ai thích không khí club gần gũi, cá tính.",
+      "dress": "Quán không công bố quy định riêng, mặc gọn gàng và hỏi lại khi đặt",
+      "desc": "Hero Club, có chỗ ghi là Hero Bar, dựng theo kiểu nhà xưởng: tranh tường siêu anh hùng, tranh cổ động và quầy DJ trong cabin xe tải cũ. Nhạc là big-room EDM và open format, tức DJ đổi dòng nhạc theo không khí trên sàn chứ không bám một thể loại. Có DJ thường trú, những đêm đặc biệt có DJ khách mời, khách Việt và khách nước ngoài đều ghé. Hợp nhóm bạn thích club gần gũi, cá tính hơn là sân khấu khổng lồ.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -7572,32 +7693,73 @@
         ],
         "highlights": [
           "Quầy DJ đặt trong cabin xe tải Liên Xô cũ",
-          "Phong cách công nghiệp, tranh tường siêu anh hùng và tranh cổ động",
-          "Có 2 tầng; đặt trước để có bàn ở tầng 1"
+          "Phong cách công nghiệp, tranh tường siêu anh hùng và tranh cổ động"
         ]
       },
       "guide": {
-        "checked": "2026-12-23",
-        "hoursNote": "các nguồn công khai ghi khác nhau, nên gọi hỏi trước khi đi",
+        "checked": "2026-12-25",
+        "hoursNote": "21:00 – 03:00 hằng ngày, đêm lễ hoặc có sự kiện nên gọi hỏi lại",
         "notes": [
-          "Hero Club hợp người thích EDM, big-room và open format. Khách Việt và khách nước ngoài ngồi lẫn nhau, DJ khách mời ghé thường xuyên.",
-          "Quán có hai tầng. Muốn ngồi tầng 1 thì bạn báo ngay khi đặt."
+          "Bàn chia theo cỡ nhóm, báo số người khi đặt để quán xếp chỗ."
         ],
-        "price": "Khoảng 400.000đ–1.100.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 400.000đ–1.100.000đ mỗi người là ước tính của TopChill. Menu Hero Club có bia từ 135.000đ, ly cocktail 165.000đ; giá có thể đổi.",
         "src": [
+          {
+            "n": "Hero Club Hanoi (trang chính thức)",
+            "u": "https://heroclubhanoi.com/"
+          },
+          {
+            "n": "Hero Club Hanoi, menu",
+            "u": "https://heroclubhanoi.com/menu"
+          },
+          {
+            "n": "Hero Club Hanoi, sự kiện",
+            "u": "https://heroclubhanoi.com/events"
+          },
           {
             "n": "ArrivalGuides",
             "u": "https://www.arrivalguides.com/en/Travelguide/Hanoi/barsandnightlife/hero-club-hanoi-111381"
           },
           {
-            "n": "VinWonders",
-            "u": "https://vinwonders.com/en/news/hanoi-night-clubs-top-11-choices"
+            "n": "Airbnb",
+            "u": "https://www.airbnb.com.vn/things-to-do/places/1548562"
           },
           {
-            "n": "Hero Club",
-            "u": "https://heroclubhanoi.com/"
+            "n": "Rusty Compass",
+            "u": "https://www.rustycompass.com/vietnam-travel-guide-233/hanoi-5/nightlife-17/hero-club-hanoi-1124"
+          },
+          {
+            "n": "VinWonders",
+            "u": "https://vinwonders.com/en/news/hanoi-night-clubs-top-11-choices"
           }
-        ]
+        ],
+        "faq": [
+          {
+            "q": "Hero Bar và Hero Club có phải một quán không?",
+            "a": "Là một. Một số trang du lịch gọi quán là Hero Bar hoặc Hero Bar Club, còn tên chính thức là Hero Club. Cùng nằm ở Trúc Bạch, Ba Đình, cùng chơi EDM."
+          },
+          {
+            "q": "Hero Club mở cửa mấy giờ?",
+            "a": "Hero Club mở hằng ngày từ 21:00 đến 03:00, EDM mỗi đêm. Đêm lễ hoặc có sự kiện thì bạn gọi 0838 000 222 hỏi lại cho chắc."
+          },
+          {
+            "q": "Hero Club có bàn cho nhóm mấy người?",
+            "a": "Có ba loại. Bàn cạnh quầy bar cho 2–4 người, bàn đứng sát sàn nhảy cho 4–8 người, bàn SVIP cho 8–12 người, có phục vụ chai và được ưu tiên vào cửa. Đi hai người thì lấy bàn quầy, nhóm đông muốn ngồi hẳn thì nói sớm để quán xếp SVIP."
+          },
+          {
+            "q": "Bia và cocktail ở Hero Club giá bao nhiêu?",
+            "a": "Theo menu Hero Club, bia Tiger 135.000đ, Heineken 145.000đ, ly Hero Cocktail 165.000đ. Muốn đi nhóm thì có combo, ví dụ một jug cocktail 1 lít kèm đồ nhắm 1.095.000đ, hoặc 6 bia kèm đồ nhắm cùng giá. Giá có thể đổi nên hỏi lại khi đặt."
+          },
+          {
+            "q": "Vào Hero Club có phải mua vé không?",
+            "a": "Vé vào cửa và danh sách khách mời đổi theo từng đêm, không có mức cố định. Nên hỏi đúng đêm bạn định đi, nhất là đêm có DJ khách. Bar, club là nơi từ 18 tuổi trở lên."
+          }
+        ],
+        "link": [
+          "APLUS hay Hero Club: nhóm bạn hợp club nào?",
+          "blog/aplus-hay-hero-club/"
+        ],
+        "hoursCell": "21:00 – 03:00 hằng ngày; đêm lễ hoặc có sự kiện gọi 0838 000 222 hỏi lại"
       }
     },
     {
@@ -8903,8 +9065,8 @@
       ],
       "priceKnown": true,
       "music": "EDM, House, Tech-house; DJ",
-      "dress": "",
-      "desc": "Đông Bar là quán bar ở số 3 Phạm Ngũ Lão, khu phố Tây Huế, trang trí theo phong cách retro với tông đỏ gạch chủ đạo. Quán được giới trẻ địa phương yêu thích nhờ các set DJ trực tiếp với EDM, house, tech-house, thường mời DJ trong và ngoài thành phố biểu diễn. Phù hợp với người mê nhạc điện tử và du khách muốn trải nghiệm đêm Huế sôi động.",
+      "dress": "Quán không công bố quy định riêng, mặc gọn gàng và mang giấy tờ",
+      "desc": "Muốn nghe DJ sau một vòng dạo phố Tây thì ghé Đông Bar. Quán trang trí kiểu retro, tông đỏ gạch, chơi EDM, house, tech-house, đồ uống có cocktail lẫn bia. Hợp nhóm thích nhạc mạnh, còn cần ngồi nói chuyện yên tĩnh thì chọn quán nhạc nhẹ. Trước khi đi, gọi 0838 000 222 hỏi giờ mở cửa của tối đó và tên DJ biểu diễn.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -8976,6 +9138,53 @@
         "highlights": [
           "Trang trí retro tông đỏ gạch",
           "DJ set trực tiếp"
+        ]
+      },
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Quán nằm giữa khu phố Tây, quanh đó còn nhiều quán khác, nên muốn đổi chỗ trong một tối thì đi bộ là tới."
+        ],
+        "price": "Khoảng 500.000đ–1.000.000đ mỗi người là ước tính của TopChill, nên hỏi giá khi đặt bàn.",
+        "src": [
+          {
+            "n": "Hải Đăng JSC – trang đặt bàn chính thức, phân biệt các địa điểm",
+            "u": "https://dongbar.vn/booking.html?venue=db"
+          },
+          {
+            "n": "Hải Đăng JSC (dongbar.vn), giới hạn tuổi",
+            "u": "https://dongbar.vn/"
+          },
+          {
+            "n": "Travelviet – bài về DJ và đồ uống tại Đông Bar",
+            "u": "https://travelviet.net/vn/review-du-lich/thua-thien-hue/dam-chim-trong-am-nhac-dj-va-cocktail-doc-dao-tai-dong-bar"
+          },
+          {
+            "n": "Vietnam Discovery",
+            "u": "https://vietnamdiscovery.com/hue/top-lists/best-nightclubs-in-hue/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Đông Bar Huế có phải Đông Bar Acoustic Lounge không?",
+            "a": "Đây là hai địa điểm khác nhau trong cùng hệ thống Hải Đăng. Đông Bar ở phố Tây thiên về DJ, còn Acoustic Lounge ở Vỹ Dạ có ban nhạc acoustic. Khi hẹn bạn bè, nên nói rõ tên điểm đến để tránh đi nhầm."
+          },
+          {
+            "q": "Mức chi tham khảo ở Đông Bar có phải vé vào cửa không?",
+            "a": "Không. Đó là khoản dự trù chi tiêu, không phải giá vé hay mức chi tối thiểu do quán công bố. Phí vào cửa, phụ thu sự kiện và điều kiện từng loại bàn cần xác nhận riêng trước khi đặt."
+          },
+          {
+            "q": "Đi Đông Bar có bắt buộc gọi rượu chai không?",
+            "a": "Quán có bia và cocktail trong danh mục đồ uống. Việc bàn bạn chọn có nhận gọi lẻ hay yêu cầu gọi theo chai thì cần hỏi trước; đừng mặc định mọi bàn đều áp dụng giống nhau."
+          },
+          {
+            "q": "Đông Bar có nhận khách dưới 18 tuổi không?",
+            "a": "Không. Đông Bar chỉ phục vụ khách từ đủ 18 tuổi. Bạn nên mang giấy tờ tùy thân; đã uống rượu bia thì không lái xe."
+          }
+        ],
+        "link": [
+          "Các club nhạc DJ ở Huế",
+          "blog/club-hue/"
         ]
       }
     },
@@ -9883,8 +10092,8 @@
       ],
       "priceKnown": true,
       "music": "Nhạc sôi động",
-      "dress": "",
-      "desc": "Tà Vẹt Coffee & Pub là quán kết hợp cà phê và pub tại 11 Võ Thị Sáu, ngay phố Tây Huế, với không gian rộng và nội thất gỗ mộc mạc. Quán có nhiều lựa chọn bia cùng thực đơn món Việt giá phải chăng, nhạc sôi động và đông khách khi phố lên đèn. Phù hợp với du khách và nhóm bạn muốn ăn uống, trò chuyện trong không khí náo nhiệt.",
+      "dress": "Quán không công bố quy định riêng, mặc thoải mái, gọn gàng là đủ",
+      "desc": "Nếu muốn vừa ăn vừa uống bia giữa phố Tây Huế, mình sẽ chọn Tà Vẹt cho một buổi tụ tập thoải mái. Quán có không gian mở, ghế đẩu nhỏ, bàn thấp và nhạc sôi động, nên hợp với nhóm thích không khí rôm rả. Bạn cần chỗ ngồi yên để tâm sự lâu thì cân nhắc quán khác. Trước khi ghé, gọi 0838 000 222 để hỏi giờ mở cửa và xin thực đơn đang bán.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -9945,7 +10154,50 @@
           "title": "Tà Vẹt Coffee & Pub – Pub Huế – ảnh 5/5 | TopChill",
           "caption": "Không gian Tà Vẹt Coffee & Pub, pub ở Thuận Hóa, Huế – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Đi nhóm đông thì đến sớm hoặc giữ bàn trước."
+        ],
+        "price": "Khoảng 300.000đ–700.000đ mỗi người là ước tính của TopChill, nên hỏi giá khi đặt bàn.",
+        "src": [
+          {
+            "n": "Mytour – giới thiệu Tà Vẹt ở phố Tây, không gian mở và bia",
+            "u": "https://mytour.vn/vi/blog/bai-viet/kham-pha-ngay-top-10-quan-nhau-hue-voi-moi-ngon-va-bia-tuoi.html"
+          },
+          {
+            "n": "HoaBinhTourist – món ăn từng được giới thiệu ở Tà Vẹt",
+            "u": "https://hoabinhtourist.com/cam-nang-du-lich/tin-tuc/pho-di-bo-hue"
+          },
+          {
+            "n": "Znews – Tà Vẹt là quán nhậu, điểm ăn uống và gặp gỡ ở Huế",
+            "u": "https://lifestyle.zingnews.vn/nhung-nguoi-con-hue-lam-moi-trai-nghiem-du-lich-co-do-post1666958.html"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Thực đơn của Tà Vẹt có món gì để ăn cùng bia?",
+            "a": "Có đồ nhắm kiểu Việt; các món từng được giới thiệu gồm ếch um măng và ba chỉ chiên giòn sốt Thái. Bạn nên xem món còn bán trong ngày trước khi gọi."
+          },
+          {
+            "q": "Ở Tà Vẹt nên ngồi chỗ nào?",
+            "a": "Quán có không gian mở và rộng, nên muốn ngắm không khí phố Tây thì mình nghiêng về chỗ thoáng. Trời mưa thì hỏi trước chỗ ngồi có mái che; đừng chỉ chọn theo ảnh chụp ngày nắng."
+          },
+          {
+            "q": "Mức chi tham khảo ở Tà Vẹt có phải giá một suất ăn không?",
+            "a": "Khoản dự trù này không phải giá một suất ăn hay gói gọi món. Muốn tính bill cho cả nhóm, bạn xem giá từng món và hỏi rõ VAT, phí phục vụ trước khi gọi."
+          },
+          {
+            "q": "Tà Vẹt có hợp cho buổi hẹn cần nói chuyện nhỏ không?",
+            "a": "Nếu muốn thật yên, mình sẽ chọn chỗ khác. Tà Vẹt có nhạc sôi động và không khí rôm rả; hợp buổi tụ tập ăn uống hơn một cuộc hẹn cần nghe rõ từng câu."
+          }
+        ],
+        "link": [
+          "Gợi ý pub ở Huế để ăn uống cùng bạn bè",
+          "blog/pub-hue/"
+        ]
+      }
     },
     {
       "id": 124,
@@ -12282,7 +12534,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Sunset Beach Bar & Restaurant là quán bar kiêm nhà hàng bãi biển tại 100C/2 Trần Hưng Đạo, gần trung tâm Dương Đông, gắn với Sunset Beach Resort & Spa. Không gian bao quanh bởi hàng dừa, trang trí bằng vật liệu thân thiện môi trường, phục vụ từ sáng đến khuya với các món như bánh xèo hải sản ăn kèm bia lạnh. Phù hợp với du khách muốn ăn uống, thư giãn bên biển ở bất kỳ thời điểm nào trong ngày.",
+      "desc": "Quán nằm trong khuôn viên Sunset Beach Resort & Spa, bên biển Dương Đông, quanh có hàng dừa. Quán đón khách từ cuối năm 2016, tháng 12 này vừa làm tiệc “The Tenth Sunset” mừng tròn mười năm. Quán có bánh xèo hải sản ăn kèm bia lạnh. Ban ngày có nhạc sống, sau bữa tối chuyển sang DJ, cuối tuần hay có tiệc chủ đề. Muốn ngồi sát biển lúc hoàng hôn thì đến sớm, đừng đợi tới tối.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -12349,8 +12601,9 @@
       "guide": {
         "checked": "2026-12-25",
         "notes": [
-          "Sunset Beach Bar vừa là nhà hàng vừa là bar bên biển, có hàng dừa và món Việt như bánh xèo hải sản. Hợp nhóm muốn ăn tối rồi ngồi lại uống, gần trung tâm Dương Đông.",
-          "Đêm 31/12/2026 quán mở tiệc đếm ngược từ 16:30, không bán vé vào cửa."
+          "Hợp nhóm muốn ăn tối rồi ngồi lại uống, gần trung tâm Dương Đông.",
+          "Đêm 31/12/2026 quán mở tiệc đếm ngược từ 16:30, không bán vé vào cửa.",
+          "Muốn ngắm hoàng hôn thì ghé buổi chiều. Tối quán ồn hơn vì có DJ."
         ],
         "link": [
           "Xem bài Countdown 2027 Phú Quốc",
@@ -12359,11 +12612,35 @@
         "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill cho ngày thường, chưa có bảng giá do quán công bố.",
         "src": [
           {
-            "n": "Phu Quoc Pulse",
+            "n": "Sunset Beach Resort – trang Sunset Beach Bar & Restaurant",
+            "u": "https://sunsetbeach.vn/sunset-beach-bar-restaurant"
+          },
+          {
+            "n": "VOV – Hành trình 10 năm của Sunset Beach Bar & Restaurant",
+            "u": "https://vov.vn/du-lich/tu-van/hanh-trinh-10-nam-cua-sunset-beach-bar-restaurant-tai-phu-quoc-post1359242.vov"
+          },
+          {
+            "n": "Phu Quoc Pulse – đêm 31/12 tại Sunset Beach Bar",
             "u": "https://phuquocpulse.com/post/cmxliwutl0001zs1wgm9lkllz?locale=en"
+          },
+          {
+            "n": "Kupi – Sunset Beach Bar and Restaurant",
+            "u": "https://kupi.com/en-ae/explore/vietnam/phu-quoc/sunset-beach-bar-and-restaurant"
           }
         ],
         "faq": [
+          {
+            "q": "Sunset Beach Bar và Sunset Sanato Beach Club có phải một chỗ không?",
+            "a": "Không. Ở Dương Đông thì là Sunset Beach Bar & Restaurant, bar kiêm nhà hàng sát biển, mở 09:00 – 01:00. Còn Sunset Sanato Beach Club là chỗ khác, nằm ở Dương Tơ, phía nam Dương Đông. Đi nhầm mất cả đoạn đường, nên nói đủ tên quán với tài xế."
+          },
+          {
+            "q": "Sunset Beach Bar có nhạc gì, có DJ không?",
+            "a": "Ban ngày có nhạc sống, tối có DJ và múa lửa. Cuối tuần quán hay làm tiệc chủ đề. Lịch từng tối đổi theo tuần, gọi 0838 000 222 hỏi trước khi đi."
+          },
+          {
+            "q": "Sunset Beach Bar có món gì?",
+            "a": "Có hải sản, bánh xèo hải sản, cocktail và bia. Ghé lúc hoàng hôn thì gọi món rồi ngồi luôn tới giờ múa lửa."
+          },
           {
             "q": "Đêm 31/12/2026 vào Sunset Beach Bar có mất vé không?",
             "a": "Không, quán thông báo vào cửa miễn phí. Chương trình từ 16:30 tới khuya, có nhạc sống, DJ, múa lửa và pháo hoa lúc nửa đêm. Muốn chắc có bàn thì gọi 0838 000 222 trước."
@@ -14857,7 +15134,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "The View Rooftop Bar nằm trên tầng 8–9 khách sạn Đức Vượng, ngay giữa phố Tây Quận 1. Rooftop hai tầng với không gian lấy cảm hứng từ Hội An, đèn neon và tầm nhìn toàn cảnh khu trung tâm, mang không khí thư thái. Đồ uống ở mức giá phổ thông, phù hợp khách du lịch và nhóm bạn muốn nghỉ chân trước khi hòa vào nhịp sống về đêm của Bùi Viện.",
+      "desc": "The View Rooftop Bar là quán sân thượng hai tầng của khách sạn Đức Vượng, ngay trên khu phố Tây Quận 1. Quán trang trí theo kiểu phố Hội, có đèn lồng nhiều màu, đồ gỗ mộc và nhiều cây xanh ngoài trời. Thực đơn có cocktail, bia thủ công, sinh tố và các món Á, nên bạn ăn tối nhẹ ở đây cũng được. Có khách kể ngồi trên sân thượng gần như không nghe tiếng ồn dưới đường. Chỗ này hợp với cặp đôi và nhóm bạn muốn nghỉ chân trước khi xuống dạo phố, còn ai tìm nhạc sàn thì nên chọn quán khác.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -14919,7 +15196,63 @@
           "title": "The View Rooftop Bar – Rooftop bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Quầy bar và bàn ngồi tầng trên của The View Rooftop Bar, trang trí đèn lồng kiểu Hội An"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Một số ly cocktail lấy ý tưởng từ các điểm đến như Hội An, Phú Quốc và sông nước Cần Thơ.",
+          "Buổi sáng khách sạn phục vụ bữa sáng buffet ngay trên sân thượng này, còn không khí quán bar phải đợi đến chiều tối."
+        ],
+        "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill. Menu của quán ghi cocktail khoảng 129.000đ–169.000đ, cơm chiên 149.000đ–189.000đ. Menu món ăn ghi giá chưa gồm 5% phí phục vụ.",
+        "src": [
+          {
+            "n": "Khách sạn Đức Vượng, trang The View Rooftop Bar & Eatery",
+            "u": "https://ducvuonghotel.com/en/restaurant/"
+          },
+          {
+            "n": "The View, thực đơn",
+            "u": "https://menutheview.my.canva.site/"
+          },
+          {
+            "n": "The Rooftop Guide",
+            "u": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/the-view-rooftop-bar-and-eatery.html"
+          },
+          {
+            "n": "Vietnam Airlines",
+            "u": "https://www.vietnamairlines.com/en/useful-information/travel-guide/rooftop-bars-in-ho-chi-minh-city"
+          },
+          {
+            "n": "Wanderlog (đánh giá Google)",
+            "u": "https://wanderlog.com/place/details/400435/the-view-rooftop-bar"
+          }
+        ],
+        "faq": [
+          {
+            "q": "The View Skybar và The View Rooftop Bar có phải một quán không?",
+            "a": "Bạn đang tìm quán trên nóc khách sạn Đức Vượng ở phố Tây thì đúng là quán này, tên đầy đủ là The View Rooftop Bar & Eatery. Quán khác với Chill Skybar. Chill Skybar cũng ở Quận 1 nhưng nằm trong một toà nhà gần chợ Bến Thành, tối có DJ và yêu cầu ăn mặc lịch sự."
+          },
+          {
+            "q": "Ngồi ở The View Rooftop nhìn thấy gì?",
+            "a": "Bạn nhìn ra dãy nhà cao tầng khu trung tâm, có tháp Bitexco. Có khách nhận xét từ trên này không thấy rõ phố Tây ngay bên dưới, nên muốn ngắm người qua lại thì bạn ngồi quán mặt phố hợp hơn. Bàn nhìn ra thành phố hay kín trước, vì vậy lúc giữ bàn bạn nói luôn là muốn ngồi phía đó."
+          },
+          {
+            "q": "Lên The View Rooftop Bar mặc gì?",
+            "a": "Bạn mặc đồ thường ngày là được, quán không đòi hỏi trang trọng. Khu ngoài trời buổi tối có gió, ai hay lạnh thì mang thêm áo khoác mỏng."
+          },
+          {
+            "q": "The View Rooftop Bar có nhạc sống không, có ồn không?",
+            "a": "Quán chủ yếu mở nhạc pop và acoustic nhẹ, một số tối trong tuần có người hát acoustic. Cũng có khách chê nhạc hơi to, nên nhóm muốn nói chuyện thì xin bàn xa loa."
+          },
+          {
+            "q": "Đi nhóm đông hoặc làm sinh nhật ở The View được không?",
+            "a": "Được, khách sạn cho biết khu này nhận sinh nhật, tất niên và tiệc riêng, tối đa 70 người. Có khách kể thang máy lên quán nhỏ và đông, nên cả nhóm hẹn nhau sớm một chút cho đỡ phải chờ."
+          }
+        ],
+        "link": [
+          "Xem bài bar Bùi Viện",
+          "blog/bar-bui-vien/"
+        ]
+      }
     },
     {
       "id": 177,
@@ -15423,7 +15756,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Drinking & Healing là quán cocktail nhỏ phong cách speakeasy trên tầng 2 một tòa nhà Pháp cổ ở Quận 1, lối lên là cầu thang hẹp không biển hiệu. Thực đơn nổi bật với nhiều biến tấu gin tonic, bên cạnh cocktail cổ điển và các dòng rum, whisky, tequila. Không gian ấm cúng, hợp với người thích tìm quán ẩn mình và nhâm nhi trò chuyện.",
+      "desc": "Drinking & Healing nằm trên tầng 2 một toà nhà Pháp cổ hơn 150 năm tuổi ở Quận 1. Quán theo kiểu speakeasy, lối lên là cầu thang hẹp nên lần đầu tới rất dễ đi lướt qua. Trong quán có tường gạch trần, đèn vàng dịu và kệ rượu cao sau quầy. Người pha chế ở đây được gọi là \"healer\", nghĩa là người chữa lành. Bạn kể hôm nay thấy thế nào, họ sẽ pha một ly theo tâm trạng đó. Quán hợp với hai đến bốn người muốn ngồi nói chuyện, còn nhóm thích nhảy nhót thì nên chọn club.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -15490,6 +15823,71 @@
         "checked": "2026-12-24",
         "sources": [
           "https://booking.drinkinghealing.com/"
+        ]
+      },
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Trước khi có quán ở Sài Gòn, nhóm mở Drinking & Healing từng có một quán nhỏ trên con dốc ở Đà Lạt.",
+          "Tatler chọn quán vào danh sách Tatler Best 20 Vietnam năm 2025.",
+          "Quán cho đặt trọn chỗ để làm workshop, tiệc riêng hoặc buổi gặp mặt công ty."
+        ],
+        "price": "Khoảng 300.000đ–1.000.000đ mỗi người là ước tính của TopChill. Menu trên trang của quán ghi cocktail 189.000đ–329.000đ, mocktail 209.000đ, bia từ 99.000đ.",
+        "src": [
+          {
+            "n": "Drinking Healing, trang chủ",
+            "u": "https://drinkinghealing.com/"
+          },
+          {
+            "n": "Drinking & Healing, thực đơn",
+            "u": "https://drinkinghealing.com/menu/"
+          },
+          {
+            "n": "Drinking Healing, câu chuyện",
+            "u": "https://drinkinghealing.com/cau-chuyen/"
+          },
+          {
+            "n": "Drinking Healing, trang đặt bàn",
+            "u": "https://booking.drinkinghealing.com/"
+          },
+          {
+            "n": "Tatler Asia",
+            "u": "https://www.tatlerasia.com/dining/drinking-healing-vn"
+          },
+          {
+            "n": "The World's 50 Best Discovery",
+            "u": "https://www.theworlds50best.com/discovery/Establishments/Vietnam/Ho-Chi-Minh-City/Drinking-and-Healing.html"
+          },
+          {
+            "n": "Alcohol Professor",
+            "u": "https://alcoholprofessor.com/blog-posts/4-standout-modern-cocktail-bars-in-saigon"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Drinking & Healing và Drinking and Healing có phải một quán không?",
+            "a": "Đây là cùng một quán ở Quận 1, Sài Gòn. Quầy bar in chữ Drinking & Healing, trang web của quán viết gọn thành Drinking Healing, còn Drinking and Healing là cách gõ không dùng dấu &. Từ năm 2026 quán về chung nhà với Gemination ở Đà Lạt, nên có chỗ bạn sẽ thấy tên Drinking Healing by Gemination."
+          },
+          {
+            "q": "Lần đầu đến Drinking & Healing nên gọi ly nào?",
+            "a": "Thích uống mát thì gọi gin tonic, quán có hơn 50 loại gin. Muốn thử vị Việt thì xem nhóm Urban Pulse, như Xoài Lắc hay Nitro Đen Đá. Chưa biết chọn gì thì nói mình thích chua, ngọt hay đắng để bartender chọn giúp."
+          },
+          {
+            "q": "Drinking & Healing có nhạc hay DJ không?",
+            "a": "Quán hay mở hip-hop đời cũ. Vài khách kể tối thứ Bảy có DJ nên không khí rộn hẳn lên. Bạn muốn nói chuyện thoải mái thì nên đi tối trong tuần."
+          },
+          {
+            "q": "Đến Drinking & Healing từ 17:00 có được không?",
+            "a": "Trang đặt bàn của quán nhận khách từ 17:00, nhưng trang chủ lại ghi 18:30. Vì vậy nếu định đến trước 18:30, bạn gọi 0838 000 222 để mình hỏi chắc giờ hôm đó. Về khuya, quán mở đến 2:00 nhưng sau 1:00 không nhận đặt bàn mới."
+          },
+          {
+            "q": "Không uống rượu thì Drinking & Healing có gì để gọi?",
+            "a": "Có mocktail 209.000đ, có khách khen được pha theo ý mình. Đói thì gọi luôn món chính ở quán, như burger, mì Ý cua hay bò nướng, từ 149.000đ đến 489.000đ."
+          }
+        ],
+        "link": [
+          "Xem bài cocktail bar Sài Gòn",
+          "blog/cocktail-bar-sai-gon/"
         ]
       }
     },

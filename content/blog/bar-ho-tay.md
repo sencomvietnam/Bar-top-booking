@@ -47,7 +47,7 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 ### Workshop14 (Tây Hồ)
 
-[Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ trong một ngõ ở Quảng An, gần chùa Kim Liên ven Hồ Tây. Quán xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025, nên đặt chỗ trước.
+[Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ trong một ngõ ở Quảng An, gần chùa Kim Liên ven Hồ Tây. Quán đứng hạng 34 Asia's 50 Best Bars 2026, nên đặt chỗ trước.
 
 - Giờ mở cửa: 16:00 – 00:30
 - Mức chi tham khảo: từ 350.000đ/người
@@ -66,7 +66,7 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [bia thủ công](/blog/bia-thu-cong-craft-beer/).
+Xem thêm [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) và [bia thủ công](/blog/bia-thu-cong-craft-beer/).
 
 ## Club phố Yên Phụ
 
@@ -104,7 +104,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 1. **17h30–19h:** ngắm hoàng hôn trên The Summit hoặc Top of Hanoi.
 2. **19h–21h:** ăn tối, uống cocktail ở Workshop14 hoặc bia thủ công ở Standing Bar, Turtle Lake.
-3. **Sau 22h:** sang phố Yên Phụ quẩy ở APLUS, Hero Club hoặc Track 42.
+3. **Sau 22h:** sang phố Yên Phụ quẩy ở [APLUS Club](/bar/aplus-hanoi/), Hero Club hoặc Track 42.
 
 **Lưu ý:** Hồ Tây buổi tối mùa đông khá lạnh và gió, mang áo khoác nếu ngồi ngoài trời. Không lái xe sau khi uống rượu bia, gọi taxi hoặc xe công nghệ.
 
@@ -116,7 +116,7 @@ The Summit trên tầng 20 Pan Pacific nhìn ra cả Hồ Tây lẫn hồ Trúc 
 
 ### Club gần Hồ Tây ở đâu?
 
-Phố Yên Phụ ven hồ có APLUS HANOI, Hero Club (Trúc Bạch) và Track 42, đi bộ vài phút là tới nhau.
+Phố Yên Phụ ven hồ có APLUS HANOI, [Hero Club](/bar/hero-club/) (Trúc Bạch) và Track 42, đi bộ vài phút là tới nhau.
 
 ### Đi bar Hồ Tây hết bao nhiêu tiền?
 

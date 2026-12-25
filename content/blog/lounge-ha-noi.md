@@ -133,7 +133,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi bàn tr�
 
 ### Lounge Hà Nội tập trung ở khu nào?
 
-Chủ yếu ở Hoàn Kiếm và Ba Đình. Ngoài ra có Two Schmucks ở Tây Hồ, TOP.U Beer Lounge ở Đống Đa và X Club & Lounge ở Nam Từ Liêm.
+Chủ yếu ở Hoàn Kiếm và Ba Đình, xem đủ danh sách ở [quán lounge Hà Nội](/lounge-ha-noi/). Ngoài ra có Two Schmucks ở Tây Hồ, TOP.U Beer Lounge ở Đống Đa và X Club & Lounge ở Nam Từ Liêm.
 
 ### Lounge nào ở Hà Nội có view đẹp?
 

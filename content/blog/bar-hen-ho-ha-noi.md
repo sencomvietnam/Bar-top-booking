@@ -11,7 +11,7 @@ city: hn
 bars: [moonlight-sky-bar, lighthouse-sky-bar, top-of-hanoi, the-summit-pan-pacific-hanoi, le-club-bar-sofitel-legend-metropole, polite-va-co, tadioto, workshop14]
 author: "Ban biên tập TopChill"
 ---
-**Bar hẹn hò Hà Nội** cần đủ ba thứ: không gian đẹp, nhạc vừa đủ để trò chuyện và đồ uống ngon. Hà Nội có sky bar nhìn xuống phố cổ, lounge trên cao ngắm Hồ Tây lúc hoàng hôn, jazz bar trong khách sạn cổ và những speakeasy nhỏ ánh nến. 8 quán bên dưới chia theo từng kiểu buổi hẹn, quán nào cũng có mức chi tham khảo.
+**Bar hẹn hò Hà Nội** cần đủ ba thứ: không gian đẹp, nhạc vừa đủ để trò chuyện và đồ uống ngon. Hà Nội có sky bar nhìn xuống phố cổ, [lounge trên cao ngắm Hồ Tây](/lounge-ha-noi/) lúc hoàng hôn, jazz bar trong khách sạn cổ và những speakeasy nhỏ ánh nến. 8 quán bên dưới chia theo từng kiểu buổi hẹn, quán nào cũng có mức chi tham khảo.
 
 Muốn xem thêm quán theo khu vực, bạn mở trang [bar Hà Nội](/bar-ha-noi/) hoặc [lounge Hà Nội](/lounge-ha-noi/).
 
@@ -116,7 +116,7 @@ Gọi 0838 000 222, tổng đài TopChill giữ bàn sát cửa kính hoặc gó
 4. **Gọi mocktail nếu một người không uống rượu.** Xem [mocktail không cồn](/blog/mocktail-do-uong-khong-con-o-bar/).
 5. **Về bằng taxi hoặc xe công nghệ,** không lái xe sau khi uống rượu bia.
 
-Xem thêm [bar phố cổ Hà Nội](/bar-hoan-kiem/), [bar Hồ Tây](/blog/bar-ho-tay/) và [jazz bar](/blog/jazz-bar/).
+Xem thêm [bar phố cổ Hà Nội](/bar-hoan-kiem/), [bar Hồ Tây](/blog/bar-ho-tay/) và [jazz bar Hà Nội](/blog/jazz-bar/).
 
 ## Câu hỏi thường gặp
 

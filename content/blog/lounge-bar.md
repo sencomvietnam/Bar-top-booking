@@ -59,7 +59,7 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 ### Tadioto
 
-[Tadioto](/bar/tadioto/) ở Hoàn Kiếm, gần Nhà hát Lớn, phong cách bohemian do nhà văn Nguyễn Quý Đức điều hành. Tường treo tranh đương đại, vài tối mỗi tuần có buổi nghe đĩa than jazz.
+[Tadioto](/bar/tadioto/) ở Hoàn Kiếm, gần Nhà hát Lớn, phong cách bohemian do cố nhà văn Nguyễn Quý Đức gây dựng. Tường treo tranh đương đại, vài tối mỗi tuần có buổi nghe đĩa than jazz.
 
 - Mức chi tham khảo: từ 450.000đ/người
 

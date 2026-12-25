@@ -68,7 +68,7 @@ Mới làm quen whisky? Đọc trước [whisky cho người mới](/blog/whisky
 - Không khí cocktail lounge giàu lịch sử, thanh lịch
 - Mức chi tham khảo: 350.000đ – 750.000đ/người
 
-Trong 4 quán thì đây là chỗ dịu nhất. Ai mê nhạc sống có thể xem thêm [jazz bar](/blog/jazz-bar/) và [bar nhạc sống](/blog/bar-nhac-song/).
+Trong 4 quán thì đây là chỗ dịu nhất. Ai mê nhạc sống có thể xem thêm [jazz bar Hà Nội và các thành phố khác](/blog/jazz-bar/) và [bar nhạc sống](/blog/bar-nhac-song/).
 
 ![Không gian Le Club Bar trong khách sạn Sofitel Legend Metropole, Hoàn Kiếm, Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-02-topchill.webp)
 

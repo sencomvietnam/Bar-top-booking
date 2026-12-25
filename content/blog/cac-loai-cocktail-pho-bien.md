@@ -55,7 +55,7 @@ Xem thêm bài [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/) để chọn
 Giờ mở cửa các quán này gọi tổng đài hỏi lại cho chắc, đặt bàn luôn cũng được.
 
 - **Hà Nội:** [Nê Cocktail Bar](/bar/ne-cocktail-bar/) mở từ năm 2017 và gắn với bartender Phạm Tiến Tiệp. [Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-bar/) ẩn sau một phòng trưng bày nghệ thuật nhỏ. [The Haflington](/bar/the-haflington/) ở Hoàn Kiếm, kiểu speakeasy trên tầng trên một ngôi nhà cũ.
-- **Sài Gòn:** [STIR](/bar/stir/) làm mới các công thức cocktail cổ điển, ở gần chợ Bến Thành. [Snuffbox Speakeasy](/bar/snuffbox-speakeasy/) theo phong cách thập niên 1920 ở Quận 1.
+- **Sài Gòn:** [STIR](/bar/stir/) làm mới các công thức cocktail cổ điển, ở gần chợ Bến Thành. [Snuffbox Speakeasy](/bar/snuffbox-speakeasy/) theo phong cách thập niên 1920 ở Quận 1. Mê gin thì ghé [Drinking & Healing](/bar/drinking-va-healing/), cũng ở Quận 1, có hơn 50 loại gin.
 - **Nha Trang:** [Hybrid Nha Trang](/bar/hybrid-nha-trang/) là speakeasy khuất trong một con hẻm khu Lộc Thọ.
 
 ![Không gian Nê Cocktail Bar, cocktail bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)

@@ -58,7 +58,7 @@ Smart casual nằm giữa đồ đi làm và đồ đi chơi:
 ## Gợi ý mặc theo loại quán
 
 - **Club, hộp đêm:** smart casual, giày kín mũi cho nam; tránh đồ quá dày vì trong club nóng.
-- **Rooftop, lounge khách sạn:** chỉn chu hơn: sơ mi, đầm, giày da. Xem [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/) nếu định lên sky bar.
+- **Rooftop, lounge khách sạn:** chỉn chu hơn: sơ mi, đầm, giày da. Xem [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/) nếu định lên sky bar. Riêng [The View Rooftop Bar](/bar/the-view-rooftop-bar/) ở phố Tây thì bạn mặc đồ thường ngày là được.
 - **Cocktail bar, speakeasy:** smart casual nhẹ nhàng là đủ.
 - **Pub, beer club, beach club:** thoải mái, áo thun, quần short vẫn được ở nhiều quán.
 

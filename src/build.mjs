@@ -40,7 +40,8 @@ const seoList = f => { const p = path.join(ROOT, 'src/seo', f); return fs.exists
 const NOINDEX_FOLLOW = new Set(seoList('noindex-s3.txt').map(x => x.replace(/^https?:\/\/[^/]+/, '').replace(/^\//, '')));
 const SITEMAP_IMG_SKIP = new Set(seoList('sitemap-anh-bo.txt').map(x => x.replace(/^https?:\/\/[^/]+/, '')));
 /* Title/meta viết tay cho trang quán (src/seo/bar-title-meta.json, khoá = slug): thay title/meta tự sinh ở <title>, og:title,
-   meta description, og:description; không cắt bớt, chỉ cảnh báo khi title > 65 hoặc meta > 160 ký tự. H1, slug, tên quán trong JSON-LD giữ nguyên.
+   meta description, og:description; không cắt bớt, chỉ cảnh báo khi title > 65 hoặc meta > 160 ký tự. Slug, tên quán trong JSON-LD giữ nguyên.
+   h1: thay chữ thẻ H1 (breadcrumb, các H2, JSON-LD vẫn dùng tên quán). mo: đoạn mở 30–55 chữ ngay dưới H1. Trang quán đã đóng hoặc tạm ngừng (offBarPage) không dùng hai trường này.
    afterDesc: đoạn thêm ngay sau đoạn mô tả đầu tiên của mục "Giới thiệu". descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên trang đó (data.json, thẻ quán ở trang khác giữ nguyên). */
 const BAR_SEO = (() => { const p = path.join(ROOT, 'src/seo/bar-title-meta.json'); if (!fs.existsSync(p)) return {};
   return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(([k]) => !k.startsWith('_'))); })();
@@ -50,8 +51,14 @@ const LAND_AREAS = (() => { const p = path.join(ROOT, 'src/seo/landing-areas.jso
   return Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(p, 'utf8'))).filter(([k]) => !k.startsWith('_'))); })();
 /* Nội dung viết tay cho trang loại hình hoặc khu vực (src/seo/hub-seo.json, khoá = đường dẫn trang): title, desc, intro, faq và danh sách quán. */
 const HUB_SEO = (() => { const p = path.join(ROOT, 'src/seo/hub-seo.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; })();
-/* Khối trả lời nhanh (src/seo/tra-loi-nhanh.json, 24/12/2026): title, desc, dòng ✓ dưới H1, bảng chọn nhanh và FAQ riêng cho trang thành phố, loại hình, khu vực. */
+/* Khối trả lời nhanh (src/seo/tra-loi-nhanh.json, 24/12/2026): title, desc, dòng ✓ dưới H1, bảng chọn nhanh và FAQ riêng cho trang thành phố, loại hình, khu vực.
+   h1, mo (25/12/2026): thay chữ thẻ H1 và thêm đoạn mở ngay dưới H1, chỉ cho trang loại hình × thành phố (landingPage). */
 const NHANH = (() => { const p = path.join(ROOT, 'src/seo/tra-loi-nhanh.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; })();
+/* Chữ H1 và đoạn mở viết tay. Lưới ẩn số nhà ở write() bỏ qua <h1> nên H1 viết tay phải lọc tại đây; đoạn mở được lọc ở write() như các đoạn khác. */
+const h1Tay = t => esc(anSoNha(t));
+const moHtml = (t, nut) => t ? `<p class="mo">${esc(t)}</p>${nut}` : ''; // có đoạn mở thì nút Đặt Bàn Ngay đứng ngay sau, để vẫn nằm ở màn hình đầu điện thoại
+const moLech = (h1, mo) => { const n = String(mo || '').trim().split(/\s+/).filter(Boolean).length;
+  return [h1 && h1.length > 60 ? `h1 ${h1.length} ký tự` : '', mo && (n < 30 || n > 55) ? `mo ${n} chữ` : ''].filter(Boolean); };
 const hubBars = o => { const q = HUB_SEO[o.path]?.quan; return q ? q.map(s => BARS.find(b => b.path === `bar/${s}/`) || (() => { throw new Error(`hub-seo.json: không có quán ${s}`); })()) : o.bars; };
 const href = p => BASE + p.replace(/^\//, '');              // đường dẫn trong site
 const UNS = (id, w) => /^(https?:|\/)/.test(id) ? id : `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w || 800}&q=70`;
@@ -913,7 +920,7 @@ function nhanh(pathRel, bars, cho) {
     if (!ok) console.log(`tra-loi-nhanh.json (${pathRel}): ẩn câu "${f.q}" vì có quán không còn đủ dữ liệu.`);
     return ok ? { q: f.q, a } : null;
   }).filter(Boolean);
-  return { title: N.title && thay(N.title), desc: N.desc && thay(N.desc), faq,
+  return { title: N.title && thay(N.title), desc: N.desc && thay(N.desc), h1: N.h1 && thay(N.h1), mo: N.mo && thay(N.mo), faq,
     tick: `<ul class="nhanh">${dong.map(x => `<li>${x}</li>`).join('')}</ul>`,
     chon: lead => hang.length ? `<section class="sec"><div class="wrap narrow">
   <h2>Chọn nhanh ${esc(cho)} theo nhu cầu</h2>
@@ -965,14 +972,15 @@ function landingPage(L) {
     { q: `Có cần đặt bàn trước khi đi ${T.label} ở ${c.name} không?`, a: `Nên đặt trước vào tối thứ 6, thứ 7 và dịp lễ. Đặt qua TopChill không cần cọc: bạn gọi ${CFG.hotline}, nhắn Zalo hoặc để lại số, tổng đài gọi lại xác nhận.` },
     { q: `Nên đi ${T.label} ở ${c.name} vào lúc nào?`, a: `Thời điểm thường được chọn là ${T.best}.` },
   ]];
+  const nut = `<div class="hero-cta"><a class="btn btn-gold btn-lg" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></div>`;
   const body = `
 <div class="wrap">${crumbsHtml(crumbs)}
   <section class="phero">${heroImg(H, cityImgs(c), `${L.name} về đêm`)}
     <div class="phero-in">
       <span class="eyebrow">${n} quán · cập nhật ${fmtDate(TODAY)}</span>
-      <h1>${esc(L.name)}</h1>
+      <h1>${N.h1 ? h1Tay(N.h1) : esc(L.name)}</h1>${moHtml(N.mo, nut)}
       ${N.tick || `<p class="lead">${esc(intro)}</p>`}
-      <div class="hero-cta"><a class="btn btn-gold btn-lg" href="${href('kham-pha/')}?tp=${c.id}">Đặt Bàn Ngay</a></div>
+      ${N.mo ? '' : nut}
     </div>
   </section>
 </div>
@@ -1767,15 +1775,16 @@ function barPage(b) {
   // Ảnh chính = ảnh sạch đầu tiên (hero, ảnh đầu gallery, og:image, primaryImageOfPage, phần tử đầu JSON-LD image). Quán không có ảnh sạch giữ thứ tự data.
   const main = mainImg(b), ord = mainFirst(b, main), capB = `${b.name} – ${b.type} ở ${b.area}, ${c.name}`;
   const heroImageMeta = imageSeo(b, ord.length ? ord[0] : 0, capB);
+  const nut = `<div class="hero-cta"><a class="btn btn-gold btn-lg" href="${bookHref(b)}">Đặt Bàn Ngay</a></div>`;
   const body = `
 <div class="wrap${(b.images || []).length ? ' bhead' : ''}">${crumbsHtml(crumbs)}
   <section class="phero">${img(main ? [main.src, ...barImgs(b).filter(x => x !== main.src)] : barImgs(b), 1400, heroImageMeta.alt, { eager: true, title: heroImageMeta.title, set: (b.images || []).length ? 'bar' : 'hero' })}
     <div class="phero-in">
       <span class="eyebrow">${esc(b.type)} · ${esc(b.area)}, ${esc(c.name)}${b.boost === 'top' ? ' · Top ' + esc(c.name) : ''}</span>
-      <h1>${esc(h1Name(b, c))}</h1>
+      <h1>${ov && ov.h1 ? h1Tay(ov.h1) : esc(h1Name(b, c))}</h1>${moHtml(ov && ov.mo, nut)}
       <p class="lead">${b.tc ? `<a class="tcsc" href="#diem-topchill"><b>${b.tc.s.toFixed(1)}</b>Điểm TopChill</a> · ` : ''}${b.rating ? `<span class="rate">★ ${b.rating.toFixed(1)}</span> · ${fmt(b.reviews)} đánh giá · ` : ''}${esc(b.music || b.type)}</p>
       ${p ? `<div class="chips"><span class="chip gold">Giảm ${b.deal}% bill</span>${b.gpct ? `<span class="chip neon">⚡ Giờ vàng ${b.gLabel} -${b.gpct}%</span>` : ''}${b.bonus ? `<span class="chip">🎁 ${esc(b.bonus)}</span>` : ''}</div>` : ''}
-      ${C3('Gọi, nhắn Zalo hoặc Telegram để giữ bàn')}<div class="hero-cta"><a class="btn btn-gold btn-lg" href="${bookHref(b)}">Đặt Bàn Ngay</a></div>${MEMBER_BN()}
+      ${C3('Gọi, nhắn Zalo hoặc Telegram để giữ bàn')}${ov && ov.mo ? '' : nut}${MEMBER_BN()}
       ${b.stockImage ? `<span class="muted" style="font-size:12px;color:#cfc6dd">${esc(b.stockImage.notice)}</span>` : ''}
     </div>
   </section>
@@ -2231,9 +2240,15 @@ function misc(pages) {
       if (o.title && o.title.length > 65) warn.push(`${k}: title ${o.title.length} ký tự`);
       if (o.desc && o.desc.length > 160) warn.push(`${k}: meta ${o.desc.length} ký tự`);
       if (o.descReplace && !b.desc.includes(o.descReplace[0])) warn.push(`${k}: mô tả không còn chữ "${o.descReplace[0]}"`);
-      if (!hoursOk(b) && [o.title, o.desc, o.afterDesc].some(t => t && t.includes(b.hours))) warn.push(`${k}: có giờ mở cửa nhưng quán chưa xác minh giờ (hoursKnown)`);
+      warn.push(...moLech(o.h1, o.mo).map(x => `${k}: ${x}`));
+      if (!hoursOk(b) && [o.title, o.desc, o.afterDesc, o.h1, o.mo].some(t => t && t.includes(b.hours))) warn.push(`${k}: có giờ mở cửa nhưng quán chưa xác minh giờ (hoursKnown)`);
     }
     if (keys.length) console.log(`Title/meta viết tay (src/seo/bar-title-meta.json): ${keys.length - new Set(warn.map(w => w.split(':')[0])).size}/${keys.length} trang ổn${warn.length ? '. Cần xem: ' + warn.join('; ') : ''}.`); }
+  { const land = new Set(Object.values(LAND).map(L => L.path)), warn = [];
+    for (const [k, o] of Object.entries(NHANH)) { if (k.startsWith('_') || !(o.h1 || o.mo)) continue;
+      if (!land.has(k)) warn.push(`${k}: h1, mo chỉ dùng cho trang loại hình × thành phố`);
+      warn.push(...moLech(o.h1, o.mo).map(x => `${k}: ${x}`)); }
+    if (warn.length) console.log(`H1, đoạn mở viết tay (src/seo/tra-loi-nhanh.json). Cần xem: ${warn.join('; ')}.`); }
   let imgSkipped = 0;
   const LM = lastmodMap(pages);
   const isNoindex = p => p.noindex || NOINDEX_FOLLOW.has(p.path);

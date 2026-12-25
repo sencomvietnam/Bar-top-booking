@@ -80,7 +80,7 @@ Lần đầu vào club còn ngại, bạn đọc trước [kinh nghiệm đi bar
 
 ### Ở khách sạn phố Tây Huế có đi bộ tới club được không?
 
-Được. Đông Bar và Brown Eyes Bar nằm ngay trong khu phố Tây, bạn đi bộ là tới. Sang Asta The Club hay Xà Bần Bar, bạn đi taxi vài phút.
+Được. [Đông Bar Huế](/bar/dong-bar/) và Brown Eyes Bar nằm ngay trong khu phố Tây, bạn đi bộ là tới. Sang Asta The Club hay Xà Bần Bar, bạn đi taxi vài phút.
 
 ### Trước 21 giờ ở Huế có club nào mở chưa?
 

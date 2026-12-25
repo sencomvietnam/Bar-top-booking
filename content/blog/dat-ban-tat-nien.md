@@ -20,7 +20,7 @@ Trả lời ba câu trước: bao nhiêu người, có ăn tối ở quán khôn
 
 Sáu đến mười người chỉ muốn ngồi nói chuyện: lounge hoặc cocktail bar là hợp nhất, nhạc vừa phải, ngồi lâu được, bàn đủ cho cả nhóm. Xem thêm [lounge Hà Nội](/lounge-ha-noi/) và [lounge Sài Gòn](/lounge-sai-gon/).
 
-Mười đến hai mươi người vừa ăn vừa chơi nên ưu tiên quán có đồ ăn chung hoặc nhiều khu ngồi. Standing Bar (Hà Nội), B40 và Banana Mama (Sài Gòn) đều có đồ ăn. Nhóm đông nên gọi tổng đài hỏi cách xếp bàn, đừng tự đoán quán có phòng riêng hay không.
+Mười đến hai mươi người vừa ăn vừa chơi nên ưu tiên quán có đồ ăn chung hoặc nhiều khu ngồi. Standing Bar (Hà Nội), B40 và Banana Mama (Sài Gòn) đều có đồ ăn. [The View Rooftop Bar](/bar/the-view-rooftop-bar/) ở Sài Gòn cũng có món Á và nhận tiệc tối đa 70 người. Nhóm đông nên gọi tổng đài hỏi cách xếp bàn, đừng tự đoán quán có phòng riêng hay không.
 
 Club là chỗ cho nhóm đông muốn quẩy: có sân khấu, DJ và nhiều hạng bàn. Xem thêm [club Hà Nội](/club-ha-noi/) và [club Sài Gòn](/club-sai-gon/). Giá bàn VIP ở Sài Gòn có bài riêng: [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/).
 

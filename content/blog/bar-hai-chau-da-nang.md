@@ -11,7 +11,7 @@ city: dn
 bars: [bamboo-2-bar, brilliant-top-bar, united-bar-danang, the-1920-s-lounge, on-the-radio-bar, te-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Tối đi bar nào ở Hải Châu còn tuỳ bạn rảnh từ mấy giờ. Từ 17:00 có Bamboo 2 để uống bia, hoặc Brilliant Top Bar để ăn tối. The 1920's Lounge chơi jazz, mở từ 18:30. Tê hợp ngồi nói chuyện bên ly cocktail, mở từ 19:00; United Bar cũng vậy, giờ mở gọi 0838 000 222 xác nhận. On The Radio có ban nhạc rock, ballad từ 19:30 và mở khuya nhất, tới 02:00.
+> **Trả lời nhanh:** Tối đi bar nào ở Hải Châu còn tuỳ bạn rảnh từ mấy giờ. Từ 17:00 có Bamboo 2 để uống bia, hoặc Brilliant Top Bar để ăn tối. The 1920's Lounge chơi jazz, mở từ 18:30. Tê hợp ngồi nói chuyện bên ly cocktail, mở từ 19:00; [United Bar](/bar/united-bar-danang/) cũng vậy, giờ mở gọi 0838 000 222 xác nhận. On The Radio có ban nhạc rock, ballad từ 19:30 và mở khuya nhất, tới 02:00.
 
 Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nhưng mở lệch giờ nhau. Xem giờ trước rồi mới chọn kiểu quán, bạn sẽ không đứng trước cửa quán chưa mở.
 
@@ -63,7 +63,7 @@ On The Radio sôi hơn. Quán lấy chủ đề radio cổ, ban nhạc chơi roc
 ## Hai lịch đi gọn trong một tối
 
 - **Nhẹ nhàng:** 18:00 ăn tối ở Brilliant, 20:30 qua The 1920's nghe jazz.
-- **Vui hơn:** 18:00 uống bia ở Bamboo 2, 20:30 sang On The Radio nghe ban nhạc tới khuya.
+- **Vui hơn:** 18:00 uống bia ở Bamboo 2, 20:30 sang [On The Radio Bar](/bar/on-the-radio-bar/) nghe ban nhạc tới khuya.
 
 Đi hai chỗ, nhớ giữ bàn ở chỗ thứ hai, vì lúc bạn tới quán đã đông.
 
