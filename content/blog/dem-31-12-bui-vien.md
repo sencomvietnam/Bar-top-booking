@@ -32,7 +32,7 @@ Bảng dưới là gợi ý của TopChill dựa trên cách đêm lễ thườn
 | Quanh nửa đêm | Đông nhất, cả khu cùng ra về | Không có việc cần thì đừng đứng ngoài phố |
 | Sau nửa đêm | Dòng người thưa dần | Đợi phố vãn rồi mới ra, lúc đó gọi xe |
 
-Chill Skybar là quán duy nhất đã đăng giờ đêm 31/12: tiệc từ 20:00 và qua 0 giờ còn tiếp, giá và chương trình ở bài [countdown Sài Gòn](/blog/countdown-sai-gon/). Ba quán còn lại chưa đăng giờ, bạn gọi 0838 000 222, tổng đài hỏi giúp.
+Chill Skybar là quán duy nhất đã đăng giờ đêm 31/12: tiệc từ 20:00 và qua 0 giờ còn tiếp, giá và chương trình ở bài [countdown Sài Gòn](/blog/countdown-sai-gon/). Ba quán còn lại chưa đăng giờ, bạn gọi 0838 000 222, tổng đài hỏi giúp. Muốn ngồi cao mà không cần đúng khu Bùi Viện thì xem [các rooftop khác ở Sài Gòn](/rooftop-bar-sai-gon/).
 
 ## Ngồi mặt phố, trong hẻm hay rooftop?
 

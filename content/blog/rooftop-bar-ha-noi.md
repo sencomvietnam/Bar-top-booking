@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 Ly cocktail trên tay, thành phố lên đèn bên dưới: đó là lý do người ta tìm **rooftop bar Hà Nội**. Có 5 sky bar ở phố cổ, Ba Đình và ven Hồ Tây, kèm khu vực, không gian và mức chi tham khảo để bạn chọn nhanh trước khi đặt bàn.
 
-Danh sách rooftop đầy đủ, kèm giá tham khảo, có ở trang [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
+Danh sách rooftop đầy đủ, kèm giá tham khảo, có ở trang [rooftop bar Hà Nội](/rooftop-bar-ha-noi/). Hôm nào mưa hoặc lạnh quá thì đổi sang [cocktail bar ngồi trong nhà](/cocktail-bar-ha-noi/).
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/): pháo hoa dự kiến ở 4 trận địa, Cloud Sky Bar và Angelina đã công bố tiệc đếm ngược.
 

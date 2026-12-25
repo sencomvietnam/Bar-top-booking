@@ -64,7 +64,7 @@ Ghép bàn hợp nhất ở club có sàn nhảy rộng, bàn VIP và DJ, nơi n
 
 ![Khu sofa ánh đèn tím của Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
 
-Xem thêm [club Hà Nội](/club-ha-noi/) và [club Sài Gòn](/club-sai-gon/).
+Xem thêm [club Hà Nội](/club-ha-noi/) và [club Sài Gòn](/club-sai-gon/). Muốn chỗ ngồi yên hơn thì xem [bar Sài Gòn](/bar-sai-gon/).
 
 ## Quy tắc ghép bàn an toàn
 

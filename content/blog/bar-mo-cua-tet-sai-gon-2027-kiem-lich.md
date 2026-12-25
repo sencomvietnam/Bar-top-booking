@@ -39,7 +39,7 @@ Thêm lựa chọn ở [jazz bar](/blog/jazz-bar/) và [bar nhạc sống](/blog
 
 ## Rooftop và đêm có DJ
 
-Rooftop trông vào thời tiết, còn sự kiện trông vào khách sạn. [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) ở tầng 24 khách sạn Hôtel des Arts Saigon – MGallery, Quận 3, có nhạc nhẹ đầu tối và đôi khi có đêm DJ chơi trực tiếp. Ngày thường quán mở 15:00 – 00:00, thứ Sáu và thứ Bảy đến 01:00.
+Rooftop trông vào thời tiết, còn sự kiện trông vào khách sạn. [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) ở tầng 24 khách sạn Hôtel des Arts Saigon – MGallery, Quận 3, có nhạc nhẹ đầu tối và đôi khi có đêm DJ chơi trực tiếp. Ngày thường quán mở 15:00 – 00:00, thứ Sáu và thứ Bảy đến 01:00. Cần quán dự phòng thì xem thêm [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
 
 Giao thừa 05/02 là thứ Sáu. Đừng cho rằng quán mở như một tối thường, mà hỏi bốn việc:
 

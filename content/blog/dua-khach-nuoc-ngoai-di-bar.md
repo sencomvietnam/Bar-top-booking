@@ -45,7 +45,7 @@ Khách lớn tuổi, đối tác, thích yên tĩnh thì nghĩ tới bar khách 
 ![Toàn cảnh hồ và thành phố về đêm nhìn từ The Summit, Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
 *Cảnh đêm nhìn từ The Summit, tầng 20 khách sạn Pan Pacific.*
 
-The Summit ở tầng 20 khách sạn Pan Pacific, nhìn ra Hồ Tây, hợp khách thích ngắm thành phố. Sài Gòn có Social Club Rooftop, tầng 24 khách sạn Hôtel des Arts.
+The Summit ở tầng 20 khách sạn Pan Pacific, nhìn ra Hồ Tây, hợp khách thích ngắm thành phố. Sài Gòn có Social Club Rooftop, tầng 24 khách sạn Hôtel des Arts. Cần thêm chỗ ngắm cảnh trong đó thì có [rooftop bar ở Sài Gòn](/rooftop-bar-sai-gon/).
 
 ![Sân thượng Saigon Saigon lúc hoàng hôn, sàn caro, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 *Saigon Saigon Rooftop Bar, Quận 1.*
@@ -55,7 +55,7 @@ Muốn khách nghe nhạc sống thì Binh Minh Jazz Club có jazz mỗi tối, 
 ![Khu vườn sân thượng Rex Hotel với đèn lồng và ghế mây ở Sài Gòn](/img/bars/sg/179-rooftop-garden-bar-rex-hotel/rooftop-garden-bar-rex-hotel-garden-bar-sai-gon-khong-gian-01-topchill.webp)
 *Khu vườn sân thượng của Rex Hotel, đèn lồng và ghế mây.*
 
-Tadioto ở Hà Nội kiểu bohemian, hợp nhóm nhỏ muốn ngồi nói chuyện. Ở Sài Gòn có 2 Lam Son, nằm trong sảnh khách sạn Park Hyatt, mặc smart casual là hợp. 2 Lam Son yên hơn từ Chủ nhật đến thứ Ba hoặc trước 20:00.
+Tadioto ở Hà Nội kiểu bohemian, hợp nhóm nhỏ muốn ngồi nói chuyện. Ở Sài Gòn có 2 Lam Son, nằm trong sảnh khách sạn Park Hyatt, mặc smart casual là hợp. 2 Lam Son yên hơn từ Chủ nhật đến thứ Ba hoặc trước 20:00. Còn nhiều kiểu quán khác ở trang [bar Sài Gòn](/bar-sai-gon/).
 
 ![Sảnh cổ điển có mô hình chim vàng treo trần ở The Enigma Mansion, Sài Gòn](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
 *The Enigma Mansion, Quận 1, sảnh cổ điển với con chim vàng treo trần.*

@@ -5,16 +5,100 @@
     "desc": "Bar Sài Gòn: {n} quán từ rooftop, speakeasy Quận 1 đến club mở khuya. Chọn nhanh theo nhu cầu, xem mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
     "khu": "Khoảng ba phần tư số quán nằm ở Quận 1",
     "chon": [
-      { "nhu": "Ngắm thành phố từ trên cao", "quan": ["social-club-rooftop-bar", "chill-skybar", "saigon-saigon-rooftop-bar"], "trang": ["rooftop-bar-sai-gon/", "Rooftop bar Sài Gòn"] },
-      { "nhu": "Ngồi nói chuyện, uống cocktail", "quan": ["drinking-va-healing", "snuffbox-speakeasy", "dram-bar"], "trang": ["cocktail-bar-sai-gon/", "Cocktail bar Sài Gòn"] },
-      { "nhu": "Nhảy, nghe DJ đến khuya", "quan": ["cine-saigon", "khu-13-sai-gon", "canalis-club"], "trang": ["club-sai-gon/", "Club Sài Gòn"] },
-      { "nhu": "Nghe nhạc sống", "quan": ["carmen-bar", "rooftop-garden-bar-rex-hotel"], "trang": ["jazz-bar-sai-gon/", "Jazz bar Sài Gòn"] },
-      { "nhu": "Tiếp khách, đi nhóm công ty", "quan": ["2-lam-son"], "trang": ["bar-tiep-khach-sai-gon/", "Bar tiếp khách Sài Gòn"] }
+      {
+        "nhu": "Ngắm thành phố từ trên cao",
+        "quan": [
+          "social-club-rooftop-bar",
+          "chill-skybar",
+          "saigon-saigon-rooftop-bar"
+        ],
+        "trang": [
+          "rooftop-bar-sai-gon/",
+          "Rooftop bar Sài Gòn"
+        ]
+      },
+      {
+        "nhu": "Ngồi nói chuyện, uống cocktail",
+        "quan": [
+          "drinking-va-healing",
+          "snuffbox-speakeasy",
+          "dram-bar"
+        ],
+        "trang": [
+          "cocktail-bar-sai-gon/",
+          "Cocktail bar Sài Gòn"
+        ]
+      },
+      {
+        "nhu": "Nhảy, nghe DJ đến khuya",
+        "quan": [
+          "cine-saigon",
+          "khu-13-sai-gon",
+          "canalis-club"
+        ],
+        "trang": [
+          "club-sai-gon/",
+          "Club Sài Gòn"
+        ]
+      },
+      {
+        "nhu": "Nghe nhạc sống",
+        "quan": [
+          "carmen-bar",
+          "rooftop-garden-bar-rex-hotel"
+        ],
+        "trang": [
+          "jazz-bar-sai-gon/",
+          "Jazz bar Sài Gòn"
+        ]
+      },
+      {
+        "nhu": "Tiếp khách, đi nhóm công ty",
+        "quan": [
+          "2-lam-son"
+        ],
+        "trang": [
+          "bar-tiep-khach-sai-gon/",
+          "Bar tiếp khách Sài Gòn"
+        ]
+      }
     ],
     "faq": [
-      { "q": "Bar Sài Gòn tập trung ở khu nào?", "a": "Nhiều nhất là Quận 1, chiếm khoảng ba phần tư danh sách. Ngoài Quận 1 có Social Club Rooftop Bar ở Quận 3 và Dram Bar ở Thảo Điền.", "can": ["social-club-rooftop-bar", "dram-bar"] },
-      { "q": "Muốn ngồi nói chuyện thì chọn bar nào ở Sài Gòn?", "a": "Drinking & Healing là quán cocktail nhỏ kiểu speakeasy ở Quận 1, mở {gio:drinking-va-healing}. Dram Bar ở Thảo Điền hợp người thích whisky. Cả hai đều ít chỗ, nên gọi trước khi đi.", "can": ["dram-bar"] },
-      { "q": "Rooftop nào ở Sài Gòn mở từ buổi chiều?", "a": "Social Club Rooftop Bar trên tầng 24 khách sạn Hôtel des Arts, Quận 3, mở {gio:social-club-rooftop-bar}. Đến trước lúc mặt trời lặn thì dễ chọn chỗ nhìn ra thành phố hơn." }
+      {
+        "q": "Bar Sài Gòn tập trung ở khu nào?",
+        "a": "Nhiều nhất là Quận 1, chiếm khoảng ba phần tư danh sách. Ngoài Quận 1 có Social Club Rooftop Bar ở Quận 3 và Dram Bar ở Thảo Điền.",
+        "can": [
+          "social-club-rooftop-bar",
+          "dram-bar"
+        ]
+      },
+      {
+        "q": "Muốn ngồi nói chuyện thì chọn bar nào ở Sài Gòn?",
+        "a": "Drinking & Healing là quán cocktail nhỏ kiểu speakeasy ở Quận 1, mở {gio:drinking-va-healing}. Dram Bar ở Thảo Điền hợp người thích whisky. Cả hai đều ít chỗ, nên gọi trước khi đi.",
+        "can": [
+          "dram-bar"
+        ]
+      },
+      {
+        "q": "Rooftop nào ở Sài Gòn mở từ buổi chiều?",
+        "a": "Social Club Rooftop Bar trên tầng 24 khách sạn Hôtel des Arts, Quận 3, mở {gio:social-club-rooftop-bar}. Đến trước lúc mặt trời lặn thì dễ chọn chỗ nhìn ra thành phố hơn."
+      },
+      {
+        "q": "Bar Sài Gòn nào mở đến gần sáng?",
+        "a": "D-Rave Club mở {gio:d-rave-club-sgn}, CINÉ Saigon mở {gio:cine-saigon}, Frolic Bar mở {gio:frolic-bar}, đều ở Quận 1. Đêm có sự kiện giờ có thể đổi, nên hỏi lại khi giữ bàn."
+      },
+      {
+        "q": "Bar nào ở Sài Gòn mở từ trưa?",
+        "a": "Heart of Darkness ở Quận 1 là quán bia thủ công, mở {gio:heart-of-darkness-craft-brewery}. Muốn ngồi trên cao thì Social Club ở Quận 3 mở {gio:social-club-rooftop-bar}."
+      },
+      {
+        "q": "Một ly cocktail ở Sài Gòn giá bao nhiêu?",
+        "a": "Theo menu các quán đăng, Drinking & Healing 189.000đ–329.000đ, Saigon Saigon 280.000đ, Chill Skybar 350.000đ. Nhiều quán chưa gồm thuế và phí phục vụ trong giá này.",
+        "can": [
+          "saigon-saigon-rooftop-bar",
+          "chill-skybar"
+        ]
+      }
     ]
   },
   "bar-ha-noi/": {
@@ -276,31 +360,151 @@
     "desc": "So mức chi, khu vực của {n} cocktail bar Hà Nội, từ 300.000đ mỗi người, rồi gọi 0838 000 222 hỏi giờ mở và giữ chỗ. Đặt bàn không cần cọc qua TopChill.",
     "khu": "Phần lớn ở Hoàn Kiếm, Workshop14 ở Tây Hồ",
     "chon": [
-      { "nhu": "Cocktail thủ công ở phố cổ", "quan": ["ne-cocktail-bar", "the-alchemist-cocktail-bar"], "trang": ["bar-hoan-kiem/", "Bar Hoàn Kiếm"] },
-      { "nhu": "Quán kín đáo, đi hai người", "quan": ["workshop14", "gallery-bespoke-cocktail-bar"] },
-      { "nhu": "Phong cách cổ điển, gần hồ Hoàn Kiếm", "quan": ["polite-va-co"] },
-      { "nhu": "Đọc kỹ trước khi chọn", "quan": [], "trang": ["blog/cocktail-bar-ha-noi/", "Bài viết cocktail bar Hà Nội"] }
+      {
+        "nhu": "Cocktail thủ công ở phố cổ",
+        "quan": [
+          "ne-cocktail-bar",
+          "the-alchemist-cocktail-bar"
+        ],
+        "trang": [
+          "bar-hoan-kiem/",
+          "Bar Hoàn Kiếm"
+        ]
+      },
+      {
+        "nhu": "Quán kín đáo, đi hai người",
+        "quan": [
+          "workshop14",
+          "gallery-bespoke-cocktail-bar"
+        ]
+      },
+      {
+        "nhu": "Phong cách cổ điển, gần hồ Hoàn Kiếm",
+        "quan": [
+          "polite-va-co"
+        ]
+      },
+      {
+        "nhu": "Đọc kỹ trước khi chọn",
+        "quan": [],
+        "trang": [
+          "blog/cocktail-bar-ha-noi/",
+          "Bài viết cocktail bar Hà Nội"
+        ]
+      }
     ],
     "faq": [
-      { "q": "Cocktail bar nào ở Hà Nội gần Hồ Tây?", "a": "Workshop14 ở Quảng An, Tây Hồ, ẩn sau một cánh cổng gỗ. Mức chi tham khảo khoảng 350.000đ–1.050.000đ mỗi người.", "can": ["workshop14"] },
-      { "q": "Cocktail bar nào ở phố cổ Hà Nội có mức chi vừa phải?", "a": "The Haflington và Gallery Bespoke Cocktail Bar cùng có mức chi tham khảo khoảng 300.000đ–700.000đ mỗi người, đều ở Hoàn Kiếm.", "can": ["the-haflington", "gallery-bespoke-cocktail-bar"] }
-    ]
+      {
+        "q": "Cocktail bar nào ở Hà Nội gần Hồ Tây?",
+        "a": "Workshop14 ở Quảng An, Tây Hồ, ẩn sau một cánh cổng gỗ. Mức chi tham khảo khoảng 350.000đ–1.050.000đ mỗi người.",
+        "can": [
+          "workshop14"
+        ]
+      },
+      {
+        "q": "Cocktail bar nào ở phố cổ Hà Nội có mức chi vừa phải?",
+        "a": "The Haflington và Gallery Bespoke Cocktail Bar cùng có mức chi tham khảo khoảng 300.000đ–700.000đ mỗi người, đều ở Hoàn Kiếm.",
+        "can": [
+          "the-haflington",
+          "gallery-bespoke-cocktail-bar"
+        ]
+      },
+      {
+        "q": "Cocktail bar khác bar thường ở chỗ nào?",
+        "a": "Cocktail bar sống nhờ người pha chế: quán thường nhỏ, nhạc vừa, bạn ngồi quầy và nói mình thích vị gì. Bar, club thiên về nhạc và không khí đông vui, đồ uống hay gọi theo chai."
+      },
+      {
+        "q": "Cocktail bar nào ở Hà Nội mở từ buổi chiều?",
+        "a": "The Haflington ở phố cổ mở {gio:the-haflington}, Workshop14 ở Tây Hồ mở {gio:workshop14}. Các quán còn lại chưa chốt giờ, gọi 0838 000 222 để hỏi trước khi đi."
+      }
+    ],
+    "mo": "Cocktail bar là quán lấy ly pha làm chính, ngồi nghe rõ nhau nói. Ở Hà Nội, thử Nê để uống cocktail Phở, The Haflington để ngồi dưới bộ xương khủng long, Workshop14 nếu muốn quán hạng 34 Asia's 50 Best Bars 2026. Mức chi khoảng 300.000đ–1.100.000đ mỗi người."
   },
   "club-ha-noi/": {
     "title": "Club Hà Nội: {n} club theo khu vực, dòng nhạc ({nam})",
     "desc": "Club Hà Nội: {n} club ở Ba Đình, Hoàn Kiếm và các khu khác. Chọn theo dòng nhạc EDM, house, hip-hop, xem mức chi, đặt bàn không cần cọc qua TopChill.",
     "khu": "Hai cụm chính: Ba Đình và Hoàn Kiếm",
     "chon": [
-      { "nhu": "EDM, trance, techno", "quan": ["aplus-hanoi", "hero-club"], "trang": ["bar-ba-dinh/", "Bar Ba Đình"] },
-      { "nhu": "House, tech house", "quan": ["cosmos-club"], "trang": ["bar-hoan-kiem/", "Bar Hoàn Kiếm"] },
-      { "nhu": "Hip-hop, R&B, trap", "quan": ["weeknd-hanoi"] },
-      { "nhu": "Đêm diễn lớn, live band", "quan": ["1900-le-theatre"], "trang": ["bar-vip-ha-noi/", "Bar có bàn VIP Hà Nội"] }
+      {
+        "nhu": "EDM, trance, techno",
+        "quan": [
+          "aplus-hanoi",
+          "hero-club"
+        ],
+        "trang": [
+          "bar-ba-dinh/",
+          "Bar Ba Đình"
+        ]
+      },
+      {
+        "nhu": "House, tech house",
+        "quan": [
+          "cosmos-club"
+        ],
+        "trang": [
+          "bar-hoan-kiem/",
+          "Bar Hoàn Kiếm"
+        ]
+      },
+      {
+        "nhu": "Hip-hop, R&B, trap",
+        "quan": [
+          "weeknd-hanoi"
+        ]
+      },
+      {
+        "nhu": "Đêm diễn lớn, live band",
+        "quan": [
+          "1900-le-theatre"
+        ],
+        "trang": [
+          "bar-vip-ha-noi/",
+          "Bar có bàn VIP Hà Nội"
+        ]
+      }
     ],
     "faq": [
-      { "q": "Đi club Hà Nội đầu tuần thì chọn quán nào?", "a": "Bạn nên gọi hỏi trước vì vài club nghỉ đầu tuần. Weeknd Hanoi chỉ mở từ Thứ Năm đến Chủ nhật, Cosmos Club nghỉ thứ Hai. Tổng đài 0838 000 222 hỏi giúp quán nào mở đúng đêm bạn đi.", "can": ["weeknd-hanoi", "cosmos-club"] },
-      { "q": "Đi club Hà Nội có cần mang giấy tờ không?", "a": "Nên mang CCCD bản gốc. APLUS HANOI chỉ nhận khách từ 18 tuổi và kiểm giấy tờ ở cửa, không nhận ảnh chụp hay bản photo.", "can": ["aplus-hanoi"] },
-      { "q": "Club nào ở Hà Nội rộng nhất?", "a": "Theo sức chứa đã công bố trong danh sách, 1900 Le Théâtre ở Hoàn Kiếm khoảng 1.500 khách, APLUS HANOI ở Ba Đình khoảng 800 khách.", "can": ["1900-le-theatre", "aplus-hanoi"] }
-    ]
+      {
+        "q": "Đi club Hà Nội đầu tuần thì chọn quán nào?",
+        "a": "Bạn nên gọi hỏi trước vì vài club nghỉ đầu tuần. Weeknd Hanoi chỉ mở từ Thứ Năm đến Chủ nhật, Cosmos Club nghỉ thứ Hai. Tổng đài 0838 000 222 hỏi giúp quán nào mở đúng đêm bạn đi.",
+        "can": [
+          "weeknd-hanoi",
+          "cosmos-club"
+        ]
+      },
+      {
+        "q": "Đi club Hà Nội có cần mang giấy tờ không?",
+        "a": "Nên mang CCCD bản gốc. APLUS HANOI chỉ nhận khách từ 18 tuổi và kiểm giấy tờ ở cửa, không nhận ảnh chụp hay bản photo.",
+        "can": [
+          "aplus-hanoi"
+        ]
+      },
+      {
+        "q": "Club nào ở Hà Nội rộng nhất?",
+        "a": "Theo sức chứa đã công bố trong danh sách, 1900 Le Théâtre ở Hoàn Kiếm khoảng 1.500 khách, APLUS HANOI ở Ba Đình khoảng 800 khách.",
+        "can": [
+          "1900-le-theatre",
+          "aplus-hanoi"
+        ]
+      },
+      {
+        "q": "Club Hà Nội nào mở đến 3 giờ sáng?",
+        "a": "APLUS HANOI ở Ba Đình mở {gio:aplus-hanoi}. Cosmos Club ở Hoàn Kiếm thường mở tới 04:00, nhưng quán nghỉ thứ Hai nên bạn hỏi lại đúng đêm mình đi.",
+        "can": [
+          "cosmos-club"
+        ]
+      },
+      {
+        "q": "Muốn đổi club trong một tối thì đi khu nào?",
+        "a": "Khu hồ Trúc Bạch, Ba Đình: APLUS, Hero Club và Track 42 cách nhau vài phút đi bộ. Hoàn Kiếm thì có Cosmos Club và 1900 Le Théâtre.",
+        "can": [
+          "aplus-hanoi",
+          "hero-club",
+          "track-42"
+        ]
+      }
+    ],
+    "mo": "Danh sách này có {n} club Hà Nội, đông nhất ở Ba Đình và Hoàn Kiếm. Nghe EDM, techno thì chọn APLUS, house thì Cosmos, hip-hop thì Weeknd, đi nhóm đông thì 1900 Le Théâtre chứa khoảng 1.500 khách. Tối cuối tuần nên giữ bàn trước, vào cửa mang CCCD."
   },
   "club-sai-gon/": {
     "title": "Club Sài Gòn: {n} club theo khu vực, dòng nhạc ({nam})",
@@ -322,17 +526,73 @@
   "rooftop-bar-sai-gon/": {
     "title": "Rooftop bar Sài Gòn: {n} quán Quận 1, Quận 3 ({nam})",
     "desc": "Rooftop bar Sài Gòn: {n} quán có view trung tâm như Social Club, Chill Skybar, Saigon Saigon. So sánh mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
-    "khu": "Phần lớn ở Quận 1, hai quán ở Quận 3",
+    "khu": "Phần lớn ở Quận 1, Social Club ở Quận 3",
     "chon": [
-      { "nhu": "Đến từ chiều, ngắm hoàng hôn", "quan": ["social-club-rooftop-bar", "banana-mama-rooftop-bar-va-kitchen-saigon"] },
-      { "nhu": "Sôi động, có DJ", "quan": ["chill-skybar"] },
-      { "nhu": "Có ban nhạc", "quan": ["saigon-saigon-rooftop-bar"] },
-      { "nhu": "Gần phố Tây", "quan": ["the-view-rooftop-bar"], "trang": ["bar-quan-1/", "Bar Quận 1"] }
+      {
+        "nhu": "Đến từ chiều, ngắm hoàng hôn",
+        "quan": [
+          "social-club-rooftop-bar",
+          "banana-mama-rooftop-bar-va-kitchen-saigon"
+        ]
+      },
+      {
+        "nhu": "Sôi động, có DJ",
+        "quan": [
+          "chill-skybar"
+        ]
+      },
+      {
+        "nhu": "Có ban nhạc",
+        "quan": [
+          "saigon-saigon-rooftop-bar"
+        ]
+      },
+      {
+        "nhu": "Gần phố Tây",
+        "quan": [
+          "the-view-rooftop-bar"
+        ],
+        "trang": [
+          "bar-quan-1/",
+          "Bar Quận 1"
+        ]
+      }
     ],
     "faq": [
-      { "q": "Rooftop nào ở Sài Gòn có nhạc sống?", "a": "Saigon Saigon Rooftop Bar trên khách sạn Caravelle có ban nhạc. Bạn cũng có thể xem Rooftop Garden Bar ở tầng 5 khách sạn Rex, quán sân vườn trên cao có nhạc sống mỗi tối. Bạn hỏi giờ ban nhạc chơi khi đặt bàn.", "can": ["saigon-saigon-rooftop-bar", "rooftop-garden-bar-rex-hotel"] },
-      { "q": "Quận 3 có rooftop bar nào?", "a": "Social Club Rooftop Bar trên tầng 24 Hôtel des Arts Saigon mở {gio:social-club-rooftop-bar}. Bạn gọi trước để hỏi chỗ ngồi còn trống.", "can": ["social-club-rooftop-bar"] }
-    ]
+      {
+        "q": "Rooftop nào ở Sài Gòn có nhạc sống?",
+        "a": "Saigon Saigon Rooftop Bar trên khách sạn Caravelle có ban nhạc. Bạn cũng có thể xem Rooftop Garden Bar ở tầng 5 khách sạn Rex, quán sân vườn trên cao có nhạc sống mỗi tối. Bạn hỏi giờ ban nhạc chơi khi đặt bàn.",
+        "can": [
+          "saigon-saigon-rooftop-bar",
+          "rooftop-garden-bar-rex-hotel"
+        ]
+      },
+      {
+        "q": "Quận 3 có rooftop bar nào?",
+        "a": "Social Club Rooftop Bar trên tầng 24 Hôtel des Arts Saigon mở {gio:social-club-rooftop-bar}. Bạn gọi trước để hỏi chỗ ngồi còn trống.",
+        "can": [
+          "social-club-rooftop-bar"
+        ]
+      },
+      {
+        "q": "Một ly cocktail ở rooftop Sài Gòn giá bao nhiêu?",
+        "a": "Theo menu các quán đăng, một ly ở The View khoảng 129.000đ–169.000đ, Saigon Saigon 280.000đ, Chill Skybar 350.000đ. Giá ở Saigon Saigon và Chill Skybar chưa gồm thuế và phí phục vụ, nên hỏi tổng trước khi gọi.",
+        "can": [
+          "the-view-rooftop-bar",
+          "saigon-saigon-rooftop-bar",
+          "chill-skybar"
+        ]
+      },
+      {
+        "q": "Lên rooftop bar Sài Gòn mặc gì?",
+        "a": "Tuỳ quán. Chill Skybar có thể từ chối áo ba lỗ và dép lê, còn The View ở phố Tây thì mặc đồ thường ngày là được. Chưa chắc thì mặc gọn gàng, đi giày kín.",
+        "can": [
+          "chill-skybar",
+          "the-view-rooftop-bar"
+        ]
+      }
+    ],
+    "mo": "Rooftop bar Sài Gòn gom quanh trung tâm Quận 1. Muốn ngắm hoàng hôn thì lên Social Club ở Quận 3, mở từ 15:00. Thích DJ thì Chill Skybar, nghe ban nhạc thì Saigon Saigon, ngồi giữa phố Tây thì The View. Mức chi khoảng 350.000đ–1.350.000đ mỗi người."
   },
   "bar-hoan-kiem/": {
     "title": "Bar Hoàn Kiếm, Hà Nội: {n} quán phố cổ, gần hồ ({nam})",

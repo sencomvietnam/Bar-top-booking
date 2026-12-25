@@ -78,5 +78,16 @@
         "a": "Không. Gọi tổng đài TopChill để giữ bàn, không cần cọc."
       }
     ]
+  },
+  "rooftop-bar-sai-gon/": {
+    "quan": [
+      "social-club-rooftop-bar",
+      "chill-skybar",
+      "saigon-saigon-rooftop-bar",
+      "banana-mama-rooftop-bar-va-kitchen-saigon",
+      "the-view-rooftop-bar",
+      "rooftop-garden-bar-rex-hotel",
+      "zion-sky-lounge-va-dining"
+    ]
   }
 }

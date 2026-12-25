@@ -25,7 +25,7 @@ Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/loung
 
 ## Zion Sky Lounge & Dining – sân thượng tầng 14
 
-[Zion Sky Lounge & Dining](/bar/zion-sky-lounge-va-dining/) nằm trên **tầng 14 một tòa nhà ở Quận 1**. Từ khu ghế thư giãn bạn nhìn thấy tháp Bitexco, sông Sài Gòn, Thủ Thiêm và cả mái đỏ chợ Bến Thành, đẹp nhất lúc hoàng hôn khi đèn thành phố bắt đầu lên.
+[Zion Sky Lounge & Dining](/bar/zion-sky-lounge-va-dining/) nằm trên **tầng 14 một tòa nhà ở Quận 1**. Từ khu ghế thư giãn bạn nhìn thấy tháp Bitexco, sông Sài Gòn, Thủ Thiêm và cả mái đỏ chợ Bến Thành, đẹp nhất lúc hoàng hôn khi đèn thành phố bắt đầu lên. Thích ngồi ngoài trời trên cao thì so thêm ở [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
 
 - Sân thượng mở, có ghế thoải mái lẫn bàn ăn kín đáo; khu ghế cao dành cho nhóm gọi chai hoặc shisha
 - DJ chơi các bản mới và set mix riêng; có chương trình **Mellow Dusk** (house vào giờ hoàng hôn) và đêm ladies' night thứ Tư

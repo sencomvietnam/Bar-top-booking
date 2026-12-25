@@ -77,7 +77,7 @@ Hai nơi dưới đây giống quán cà phê hơn là quầy cocktail. Bạn li
 
 **AntiMusic Café & Listening Bar** ở Đống Đa lại dành cho người thích gặp gỡ. Theo [ListenBars](https://listenbars.com/antimusic-hanoi), quán có đêm đĩa than, có bàn DJ mở cho khách và buổi Vinyl Club định kỳ. Muốn ngồi nghe yên thì chọn tối không có sự kiện.
 
-Còn nếu chỉ cần một ly cocktail tử tế trong không gian dịu, bạn mở trang [bar Hà Nội](/bar-ha-noi/), chọn vài quán rồi gửi mẫu tin ở trên hỏi nhạc của đêm đó. Bài [lounge bar](/blog/lounge-bar/) cũng đáng đọc, vì lounge là kiểu quán để ngồi lâu nói chuyện.
+Còn nếu chỉ cần một ly cocktail tử tế trong không gian dịu, bạn mở trang [bar Hà Nội](/bar-ha-noi/), chọn vài quán rồi gửi mẫu tin ở trên hỏi nhạc của đêm đó. Bài [lounge bar](/blog/lounge-bar/) cũng đáng đọc, vì lounge là kiểu quán để ngồi lâu nói chuyện. Muốn lọc sẵn quán pha chế thì vào [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
 
 :::cta
 Tìm quán yên để ngồi lâu ở Hà Nội

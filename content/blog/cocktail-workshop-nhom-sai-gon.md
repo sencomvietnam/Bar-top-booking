@@ -108,4 +108,4 @@ Báo trước khi đặt chỗ và hỏi quán có lựa chọn không cồn kh�
 
 ### TopChill có bán suất workshop không?
 
-Không. TopChill giúp bạn xem và chọn cocktail bar ở Sài Gòn. Muốn tham gia workshop, bạn liên hệ trực tiếp nơi tổ chức.
+Không. TopChill giúp bạn xem và chọn cocktail bar ở Sài Gòn. Muốn tham gia workshop, bạn liên hệ trực tiếp nơi tổ chức. Đủ kiểu quán có ở [trang bar Sài Gòn](/bar-sai-gon/).

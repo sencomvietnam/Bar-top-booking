@@ -57,7 +57,7 @@ Quán bé mà có tới hơn 200 loại whisky, nhiều chai là single malt, v�
 
 ### The Alchemist Cocktail Bar
 
-Nhóm có người uống whisky, có người chỉ thích cocktail, tới The Alchemist là dễ chiều cả hai bên. Thế mạnh của quán là cocktail, nhưng Asia Bars vẫn gợi ý nơi này cho người thích whisky và những tối cần yên tĩnh. Đã nhắm sẵn một nhãn whisky nào thì hỏi quán còn không rồi hẵng đến. Còn nếu chỉ quan tâm cocktail, bạn xem thêm bài [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/).
+Nhóm có người uống whisky, có người chỉ thích cocktail, tới The Alchemist là dễ chiều cả hai bên. Thế mạnh của quán là cocktail, nhưng Asia Bars vẫn gợi ý nơi này cho người thích whisky và những tối cần yên tĩnh. Đã nhắm sẵn một nhãn whisky nào thì hỏi quán còn không rồi hẵng đến. Còn nếu chỉ quan tâm cocktail, bạn xem thêm bài [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/). Cần so mức chi từng quán thì vào [danh sách quán cocktail Hà Nội](/cocktail-bar-ha-noi/).
 
 ![Quầy gỗ dài, kệ chai và đèn vàng tại The Alchemist Cocktail Bar, Hà Nội - TopChill](/img/bars/hn/87-the-alchemist-cocktail-bar/the-alchemist-cocktail-bar-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
 *Quầy gỗ dài ở The Alchemist.*

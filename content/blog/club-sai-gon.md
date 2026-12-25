@@ -21,7 +21,7 @@ author: "Ban biên tập TopChill"
 - **Phạm Ngũ Lão, Bùi Viện (phố Tây):** club underground và bar mở khuya.
 - **Quận 3:** club Vinahouse quy mô lớn.
 
-Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar Quận 1](/bar-quan-1/).
+Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar Quận 1](/bar-quan-1/). Nhóm có người không thích nhảy thì xem cả [bar Sài Gòn](/bar-sai-gon/).
 
 ## Club Vinahouse, EDM quy mô lớn
 

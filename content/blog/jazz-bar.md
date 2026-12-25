@@ -50,7 +50,7 @@ Phần lớn nằm quanh Nhà hát Lớn và phố cổ Hoàn Kiếm, nên nghe 
 
 ## Jazz bar Sài Gòn
 
-Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
+Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/). Cả nhóm nhiều gu nhạc thì chọn trong [danh sách bar Sài Gòn](/bar-sai-gon/).
 
 ### Carmen Bar
 

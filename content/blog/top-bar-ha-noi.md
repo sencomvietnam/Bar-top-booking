@@ -88,7 +88,7 @@ Hẹn hò hoặc tiếp khách, lên Cloud Sky Bar lúc hoàng hôn. Mê cocktai
 
 Muốn đi hai chỗ trong một tối thì ở lại Hoàn Kiếm: ngồi Cloud Sky Bar hoặc The Haflington trước, sau 22h sang 1900 Le Théâtre hoặc Cosmos Club.
 
-Cần thêm lựa chọn, bạn có [bài chọn cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/), [rooftop bar Hà Nội](/rooftop-bar-ha-noi/), [cách chọn lounge Hà Nội](/blog/lounge-ha-noi/), [pub Hà Nội](/pub-ha-noi/) và [quán bar quanh Hồ Tây](/blog/bar-ho-tay/). Danh sách đầy đủ ở trang [bar Hà Nội](/bar-ha-noi/).
+Cần thêm lựa chọn, bạn có [bài chọn cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/), [rooftop bar Hà Nội](/rooftop-bar-ha-noi/), [cách chọn lounge Hà Nội](/blog/lounge-ha-noi/), [pub Hà Nội](/pub-ha-noi/) và [quán bar quanh Hồ Tây](/blog/bar-ho-tay/). Danh sách đầy đủ ở trang [bar Hà Nội](/bar-ha-noi/). Chỉ lọc quán pha chế thì có [danh sách cocktail bar](/cocktail-bar-ha-noi/).
 
 Trong phố cổ còn [Bauhaus](/bar/bauhaus/), club nhạc điện tử ở phường Hàng Bạc, và [The Diners Club](/bar/the-diners-club/) ở phường Hàng Buồm. Xuống phía phường Hàng Bài có [Emoi Izakaya](/bar/emoi-izakaya/).
 
