@@ -1366,7 +1366,9 @@ function hubImages(pathRel, bars, { gallery = true, crop = ANH_LON.has(pathRel),
   const crops = hero && crop ? ratioCrops(hero.src) : [];
   // Sitemap ảnh của trang: 3 bản cắt + ảnh chính + ảnh thân bài.
   HUB_IMGS.set(pathRel, [...crops.map(c => ({ src: c.src, alt: hero.alt, title: hero.title, caption: hero.caption })), hero, ...gal].filter(Boolean).map(m => ({ src: m.src, alt: m.alt, title: m.title, caption: m.caption })));
-  return { hero, gal, crops, og: crops.length ? crops[0].src : hero ? hero.src : null };
+  // Chỉ còn đúng 2 ảnh (quán khác đã đóng hoặc chỉ có ảnh 9Life): thêm ảnh chính của trang vào cuối cho đủ 3. Chỉ dùng để hiện; JSON-LD và sitemap đã có ảnh này.
+  const show = gal.length === 2 && hero && bars.includes(hero.b) && !HUB_BO.has(hero.src) ? [...gal, hero] : gal;
+  return { hero, gal, show, crops, og: crops.length ? crops[0].src : hero ? hero.src : null };
 }
 /* Trang không có danh sách quán riêng (trang chủ, khám phá, ghép bàn, sơ đồ web, blog, giới thiệu…): ảnh chính là ảnh sạch của quán xếp đầu. */
 const pageImages = (pathRel, list, opt = {}) => hubImages(pathRel, list || ranked(BARS), { gallery: false, ...opt });
@@ -1427,7 +1429,7 @@ const pageImgLd = (H, cap) => !H.hero ? {} : { primaryImageOfPage: ldImage(H.her
 /* JSON-LD CollectionPage cho trang tổng hợp: primaryImageOfPage = ảnh chính; image = 3 bản cắt (nếu có) + ảnh chính + ảnh thân bài. */
 const hubPageLd = (pathRel, name, H, type = 'CollectionPage') => !H.hero ? null : { '@context': 'https://schema.org', '@type': type, '@id': url(pathRel) + '#webpage', url: url(pathRel), name, inLanguage: 'vi-VN', ...pageImgLd(H, name) };
 const heroImg = (H, fbIds, fbAlt) => H.hero ? img([H.hero.src, ...[].concat(fbIds)], 1400, H.hero.alt || fbAlt, { eager: true, title: H.hero.title || '', set: 'hero' }) : img(fbIds, 1400, fbAlt, { eager: true, set: 'hero' });
-const hubGallery = (H, heading) => H.gal.length < 3 ? '' : `<section class="sec"><div class="wrap"><h2>${esc(heading)}</h2>${galleryHtml(H.gal.map(m => m.src), i => ({ alt: H.gal[i].alt, title: H.gal[i].title, caption: H.gal[i].caption }), heading, true, { lead: false })}</div></section>`;
+const hubGallery = (H, heading) => H.show.length < 3 ? '' : `<section class="sec"><div class="wrap"><h2>${esc(heading)}</h2>${galleryHtml(H.show.map(m => m.src), i => ({ alt: H.show[i].alt, title: H.show[i].title, caption: H.show[i].caption }), heading, true, { lead: false })}</div></section>`;
 const ktvPh = (k, w = 640, opt = {}) => {
   if (!k.images || !k.images.length) return `<div class="kv-ph" aria-hidden="true"><span>🎤</span>${k.segment ? `<i>${esc(k.segment)}</i>` : ''}</div>`;
   const meta = imageSeo(k, 0, `${k.name} – karaoke ${k.area}, Hà Nội`);

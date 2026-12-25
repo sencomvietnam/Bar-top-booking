@@ -1319,7 +1319,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   <!--SEO_HOME-->
   <section class="block"><div class="wrap">
     <div class="owner">
-      <img class="owner-bg" src="https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?auto=format&fit=crop&w=1400&q=70" width="1400" height="980" alt="" onerror="this.remove()">
+      <img class="owner-bg" src="https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?auto=format&fit=crop&w=1400&q=70" width="1400" height="980" alt="" aria-hidden="true" onerror="this.remove()">
       <div class="owner-in">
         <div class="eyebrow" style="color:#ffd98a">Dành cho chủ bar</div>
         <h2>Đưa bar của bạn lên Top 1 thành phố</h2>
@@ -1819,15 +1819,15 @@ const TABLE={normal:{label:'Bàn thường',min:0},vip:{label:'Bàn VIP',min:500
 let cur=null,bk={};
 function heroStage(u,alt){return `<div class="hs" data-lb="0" role="button" tabindex="0" aria-label="Xem ảnh lớn"><img class="hs-bg" src="${u}" alt="" aria-hidden="true"><img class="hs-fg" src="${u}" alt="${escH(alt)}" decoding="async"><span class="hs-zoom">⤢ Xem ảnh</span></div>`}
 /* ---------- XEM ẢNH TOÀN MÀN HÌNH ---------- */
-let LB={list:[],i:0};
-function lbOpen(list,i){LB={list,i};let el=document.getElementById('lb');if(!el){el=document.createElement('div');el.id='lb';el.className='lb';el.setAttribute('role','dialog');el.setAttribute('aria-label','Xem ảnh');
+let LB={list:[],i:0,name:''};
+function lbOpen(list,i,name){LB={list,i,name};let el=document.getElementById('lb');if(!el){el=document.createElement('div');el.id='lb';el.className='lb';el.setAttribute('role','dialog');el.setAttribute('aria-label','Xem ảnh');
   el.innerHTML='<img class="lb-img" alt=""><button class="lb-x" aria-label="Đóng">✕</button><button class="lb-nav lb-p" aria-label="Ảnh trước">‹</button><button class="lb-nav lb-n" aria-label="Ảnh sau">›</button><div class="lb-c"></div>';
   document.body.appendChild(el);
   el.addEventListener('click',e=>{if(e.target.closest('.lb-p'))return lbGo(-1);if(e.target.closest('.lb-n'))return lbGo(1);if(e.target.closest('.lb-x')||e.target===el)lbClose()});
   let x0=null;el.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});el.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>45)lbGo(dx<0?1:-1);x0=null});
   document.addEventListener('keydown',e=>{if(!el.classList.contains('on'))return;if(e.key==='Escape'){e.stopImmediatePropagation();e.preventDefault();lbClose()}if(e.key==='ArrowRight')lbGo(1);if(e.key==='ArrowLeft')lbGo(-1)},true)}
   el.classList.add('on');lbShow()}
-function lbShow(){const el=document.getElementById('lb');el.querySelector('.lb-img').src=LB.list[LB.i];el.querySelector('.lb-c').textContent=(LB.i+1)+' / '+LB.list.length;el.querySelectorAll('.lb-nav').forEach(b=>b.hidden=LB.list.length<2)}
+function lbShow(){const el=document.getElementById('lb'),im=el.querySelector('.lb-img');im.src=LB.list[LB.i];im.alt=LB.list.length>1?LB.name+' ảnh '+(LB.i+1):LB.name;el.querySelector('.lb-c').textContent=(LB.i+1)+' / '+LB.list.length;el.querySelectorAll('.lb-nav').forEach(b=>b.hidden=LB.list.length<2)}
 function lbGo(d){LB.i=(LB.i+d+LB.list.length)%LB.list.length;lbShow()}
 function lbClose(){const el=document.getElementById('lb');if(el)el.classList.remove('on')}
 function openBar(id,time,fromRoute){
@@ -2001,8 +2001,8 @@ function postForm(subject,f,from){
     .then(r=>r.ok?r.json().then(j=>j.success!==false&&j.success!=='false',()=>true):false).catch(()=>false).finally(()=>clearTimeout(t));
 }
 document.addEventListener('click',e=>{
-  const hs=e.target.closest('.hs');if(hs&&cur&&cur.images){lbOpen(cur.images,+hs.dataset.lb||0);return}
-  const gi=e.target.closest('.gal-i');if(gi&&cur){lbOpen(cur.images,+gi.dataset.g);const u=cur.images[+gi.dataset.g];const st=document.querySelector('.sheet-art .hs');if(st){st.dataset.lb=gi.dataset.g;st.querySelectorAll('img').forEach(im=>im.src=u)}document.querySelectorAll('.gal-i').forEach(x=>x.classList.toggle('on',x===gi));return}
+  const hs=e.target.closest('.hs');if(hs&&cur&&cur.images){lbOpen(cur.images,+hs.dataset.lb||0,cur.name);return}
+  const gi=e.target.closest('.gal-i');if(gi&&cur){lbOpen(cur.images,+gi.dataset.g,cur.name);const u=cur.images[+gi.dataset.g];const st=document.querySelector('.sheet-art .hs');if(st){st.dataset.lb=gi.dataset.g;st.querySelectorAll('img').forEach(im=>im.src=u)}document.querySelectorAll('.gal-i').forEach(x=>x.classList.toggle('on',x===gi));return}
   const bb=e.target.closest('[data-book]');if(bb){e.stopPropagation();openBar(+bb.dataset.book,bb.dataset.time);return}
   const c=e.target.closest('.card[data-id],.rk1[data-id],.rk-row[data-id]');if(c){openBar(+c.dataset.id);return}
   const g=e.target.closest('.gh[data-gh]');if(g){const b=BARS.find(x=>x.id===+g.dataset.gh);openBar(b.id,b.golden[0]);return}
