@@ -1,16 +1,16 @@
 ---
 title: "Lounge bar là gì? 9 lounge đẹp ở Hà Nội, Sài Gòn, Đà Nẵng"
-description: "Lounge bar là gì, khác bar và club thế nào? 9 lounge từ Landmark 81, Park Hyatt, Pan Pacific đến lounge ở Đà Nẵng, Bình Dương, Vũng Tàu kèm địa chỉ, mức chi."
+description: "Lounge bar là gì, khác bar và club thế nào? 9 lounge từ Landmark 81, Park Hyatt, Pan Pacific đến lounge ở Đà Nẵng, Bình Dương, Vũng Tàu kèm khu vực, mức chi."
 keyword: "lounge bar"
 date: 2026-11-25
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Lounge bar trên cao nhìn toàn cảnh thành phố về đêm"
 tags: [Lounge, Hà Nội, Sài Gòn]
 bars: [blank-lounge, 2-lam-son, fetti-social-club, the-summit-pan-pacific-hanoi, tadioto, maxx-bar-va-lounge, pavo-cuisine-va-mixology, vita-club, u-s-bar-the-art-of-mixology]
 author: "Ban biên tập TopChill"
 ---
-**Lounge bar** là kiểu quán ở giữa bar và club: ghế sofa êm, bàn thấp, ánh sáng ấm, nhạc vừa đủ để vẫn trò chuyện được, có quán thêm DJ hoặc ca sĩ về khuya. Lounge hợp hẹn hò, tiếp khách, sinh nhật nhóm nhỏ hay đơn giản là ngồi lâu với bạn bè. Bài này giải thích lounge khác bar, club thế nào và gợi ý 9 lounge có thật từ Hà Nội, Sài Gòn đến Đà Nẵng, Bình Dương, Vũng Tàu.
+**Lounge bar** là kiểu quán ở giữa bar và club: ghế sofa êm, bàn thấp, ánh sáng ấm, nhạc vừa đủ để vẫn trò chuyện được, có quán thêm DJ hoặc ca sĩ về khuya. Lounge hợp hẹn hò, tiếp khách, sinh nhật nhóm nhỏ hay đơn giản là ngồi lâu với bạn bè. Dưới đây là cách phân biệt lounge với bar và club, rồi 9 lounge từ Hà Nội, Sài Gòn đến Đà Nẵng, Bình Dương, Vũng Tàu.
 
 Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội](/lounge-ha-noi/), [lounge Sài Gòn](/lounge-sai-gon/) và [lounge Đà Nẵng](/lounge-da-nang/).
 
@@ -27,7 +27,7 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 ### Blank Lounge (Landmark 81)
 
-[Blank Lounge](/bar/blank-lounge/) trên tầng 75–76 Landmark 81, 720A Điện Biên Phủ, Bình Thạnh. Khu ngoài trời tầng 75 có **vách kính nhô ra khỏi tòa nhà**, nhìn gần như toàn cảnh thành phố, là góc ngắm hoàng hôn và chụp ảnh nổi tiếng.
+[Blank Lounge](/bar/blank-lounge/) trên tầng 75–76 Landmark 81, quận Bình Thạnh. Khu ngoài trời tầng 75 có **vách kính nhô ra khỏi tòa nhà**, nhìn gần như toàn cảnh thành phố, là góc ngắm hoàng hôn và chụp ảnh nổi tiếng.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
@@ -35,13 +35,14 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 ### 2 Lam Son (Park Hyatt Saigon)
 
-[2 Lam Son](/bar/2-lam-son/) là quầy bar sảnh khách sạn Park Hyatt, 2 Công trường Lam Sơn, đối diện Nhà hát Thành phố, quen thuộc dưới tên Martini Bar. Nội thất gỗ tối, ánh sáng ấm, có tầng lửng riêng tư hơn, hợp tiếp khách.
+[2 Lam Son](/bar/2-lam-son/) là quầy bar sảnh khách sạn Park Hyatt, đối diện Nhà hát Thành phố, quen thuộc dưới tên Martini Bar. Nội thất gỗ tối, ánh sáng ấm, có tầng lửng riêng tư hơn, hợp tiếp khách.
 
+- Giờ mở cửa: từ 17:00
 - Mức chi tham khảo: từ 400.000đ/người
 
 ### Fetti Social Club
 
-[Fetti Social Club](/bar/fetti-social-club/) ở 20 Nguyễn Công Trứ, Quận 1, kết hợp social club, lounge và club, đèn đỏ với những quả cầu disco xếp chồng, nhạc EDM, hip-hop, house. Hợp khi muốn lounge sôi động hơn.
+[Fetti Social Club](/bar/fetti-social-club/) ở Quận 1, kết hợp social club, lounge và club, đèn đỏ với những quả cầu disco xếp chồng, nhạc EDM, hip-hop, house. Hợp khi muốn lounge sôi động hơn.
 
 - Giờ mở cửa: 20:00 – 02:00
 - Mức chi tham khảo: từ 400.000đ/người
@@ -50,7 +51,7 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 ### The Summit (Pan Pacific Hanoi)
 
-[The Summit](/bar/the-summit-pan-pacific-hanoi/) trên tầng 20 khách sạn Pan Pacific, 1 Thanh Niên, Ba Đình, **nhìn 360 độ** ra Hồ Tây, hồ Trúc Bạch và sông Hồng. Có cocktail signature và đồ ăn nhẹ kiểu châu Á, hợp ngắm hoàng hôn hoặc tiếp đối tác.
+[The Summit](/bar/the-summit-pan-pacific-hanoi/) trên tầng 20 khách sạn Pan Pacific, quận Ba Đình, **nhìn 360 độ** ra Hồ Tây, hồ Trúc Bạch và sông Hồng. Có cocktail signature và đồ ăn nhẹ kiểu châu Á, hợp ngắm hoàng hôn hoặc tiếp đối tác.
 
 - Mức chi tham khảo: từ 450.000đ/người
 
@@ -58,13 +59,13 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 ### Tadioto
 
-[Tadioto](/bar/tadioto/) ở 24B Tông Đản, Hoàn Kiếm, gần Nhà hát Lớn, phong cách bohemian do nhà văn Nguyễn Quý Đức điều hành. Tường treo tranh đương đại, vài tối mỗi tuần có buổi nghe đĩa than jazz.
+[Tadioto](/bar/tadioto/) ở Hoàn Kiếm, gần Nhà hát Lớn, phong cách bohemian do nhà văn Nguyễn Quý Đức điều hành. Tường treo tranh đương đại, vài tối mỗi tuần có buổi nghe đĩa than jazz.
 
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Maxx Bar & Lounge
 
-[Maxx Bar & Lounge](/bar/maxx-bar-va-lounge/) ở 25 Ngô Văn Sở, Hoàn Kiếm, bar lounge có DJ, đặt bàn theo nhóm, hợp tụ tập bạn bè hay sinh nhật.
+[Maxx Bar & Lounge](/bar/maxx-bar-va-lounge/) ở Hoàn Kiếm, bar lounge có DJ, đặt bàn theo nhóm, hợp tụ tập bạn bè hay sinh nhật.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -72,7 +73,7 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 ### Pavo Cuisine & Mixology (Đà Nẵng)
 
-[Pavo](/bar/pavo-cuisine-va-mixology/) ở 11B Trần Phú, Hải Châu, lounge kết hợp ẩm thực và mixology, cảm hứng Địa Trung Hải, **quầy bar 360 độ**, có nhạc sống và show diễn.
+[Pavo](/bar/pavo-cuisine-va-mixology/) ở quận Hải Châu, lounge kết hợp ẩm thực và mixology, cảm hứng Địa Trung Hải, **quầy bar 360 độ**, có nhạc sống và show diễn.
 
 - Giờ mở cửa: 17:00 – 03:00
 - Mức chi tham khảo: từ 350.000đ/người
@@ -81,13 +82,13 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 ### Vita Club (Bình Dương)
 
-[Vita Club](/bar/vita-club/) trên tầng 4 Becamex Tower, 230 Đại lộ Bình Dương, sang trọng, có ca sĩ khách mời và DJ về khuya.
+[Vita Club](/bar/vita-club/) trên tầng 4 Becamex Tower, sang trọng, có ca sĩ khách mời và DJ về khuya.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
 ### U.S Bar – The Art Of Mixology (Vũng Tàu)
 
-[U.S Bar](/bar/u-s-bar-the-art-of-mixology/) ở 120 Ba Cu, phong cách lounge phương Tây tông đen đỏ, cocktail và mocktail nhiều màu sắc, cuối tuần có acoustic hoặc DJ.
+[U.S Bar](/bar/u-s-bar-the-art-of-mixology/) ở Vũng Tàu, phong cách lounge phương Tây tông đen đỏ, cocktail và mocktail nhiều màu sắc, cuối tuần có acoustic hoặc DJ.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
@@ -114,7 +115,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 1. **Đặt trước bàn sofa** nếu đi nhóm hoặc tổ chức sinh nhật.
 2. **Lounge khách sạn thường có dress code lịch sự:** áo có cổ, giày kín.
-3. **Lounge có DJ đông dần từ 22h,** muốn ngồi yên tĩnh thì đến sớm.
+3. **Lounge có DJ đông dần từ 22h,** nên đến sớm nếu muốn chỗ yên tĩnh.
 4. **Hỏi trước mức chi tối thiểu** cho bàn VIP hoặc khu riêng.
 5. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia.
 

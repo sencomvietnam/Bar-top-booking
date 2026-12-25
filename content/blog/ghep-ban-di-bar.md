@@ -3,14 +3,14 @@ title: "Ghép bàn đi bar: cách ghép bàn nam nữ an toàn, nhanh"
 description: "Ghép bàn đi bar là gì, ghép thế nào cho vui và an toàn? Hướng dẫn đăng bàn, xin vào bàn, duyệt và hẹn gặp trên TopChill, kèm club hợp đi nhóm đông."
 keyword: "ghép bàn"
 date: 2026-11-22
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "TopChill: không gian Blank Lounge, Sài Gòn"
 tags: [Ghép bàn, Kinh nghiệm, Club]
 bars: [aplus-hanoi, hero-club, cosmos-club, canalis-club, khu-13-sai-gon, district-k]
 author: "Ban biên tập TopChill"
 ---
-**Ghép bàn** là khi hai nhóm đi bar ít người ngồi chung một bàn: bàn 3 nam tìm thêm 2 nữ, bàn 2 nữ tìm thêm 2 nam, hoặc nhóm nhỏ nhập vào bàn lớn để chia bill và vui hơn. Ở club, bàn đứng hay bàn VIP thường có mức chi tối thiểu, nên ghép bàn còn giúp mỗi người chi ít hơn. Bài này hướng dẫn ghép bàn trên TopChill: đăng bàn, xin vào bàn, duyệt và hẹn gặp, cùng các quy tắc an toàn.
+**Ghép bàn** là khi hai nhóm đi bar ít người ngồi chung một bàn: bàn 3 nam tìm thêm 2 nữ, bàn 2 nữ tìm thêm 2 nam, hoặc nhóm nhỏ nhập vào bàn lớn để chia bill và vui hơn. Ở club, bàn đứng hay bàn VIP thường có mức chi tối thiểu, nên ghép bàn còn giúp mỗi người chi ít hơn. Trên TopChill, việc này đi qua bốn bước: đăng bàn, xin vào bàn, duyệt và hẹn gặp.
 
 ## Vì sao nên ghép bàn khi đi bar?
 
@@ -52,15 +52,15 @@ Ghép bàn hợp nhất ở club có sàn nhảy rộng, bàn VIP và DJ, nơi n
 
 ### Hà Nội
 
-- [APLUS HANOI](/bar/aplus-hanoi/), 78 Yên Phụ: super club EDM, trance, techno, mở 19:00 – 04:00.
-- [Hero Club](/bar/hero-club/), Trúc Bạch, Ba Đình: EDM, big-room, open format, không khí gần gũi.
-- [Cosmos Club](/bar/cosmos-club/), 21 Tràng Tiền: house, tech house, mái vòm LED, mở 21:00 – 04:00.
+- [APLUS HANOI](/bar/aplus-hanoi/), khu Ba Đình: super club EDM, trance, techno, mở 21:00 – 03:00.
+- [Hero Club](/bar/hero-club/), khu Ba Đình: EDM, big-room, open format, không khí gần gũi.
+- [Cosmos Club](/bar/cosmos-club/), khu Hoàn Kiếm: house, tech house, mái vòm LED, thường mở 21:00 – 04:00.
 
 ### Sài Gòn
 
-- [Canalis Club](/bar/canalis-club/), 264 Nam Kỳ Khởi Nghĩa, Quận 3: Vinahouse, màn LED lớn, mở 20:30 – 03:30.
-- [Khu 13 Sài Gòn](/bar/khu-13-sai-gon/), 175/22 Phạm Ngũ Lão: techno, house, underground.
-- [District K](/bar/district-k/), 30 Thủ Khoa Huân: beer club sức chứa khoảng 400 khách, có beer pong, bi-a, hợp nhóm đông.
+- [Canalis Club](/bar/canalis-club/), Quận 3: Vinahouse, màn LED lớn, thường mở 20:30 – 03:30, nên gọi hỏi lại.
+- [Khu 13 Sài Gòn](/bar/khu-13-sai-gon/), Quận 1: techno, house, underground.
+- [District K](/bar/district-k/), Quận 1: beer club sức chứa khoảng 400 khách, có beer pong, bi-a, hợp nhóm đông.
 
 ![Khu sofa ánh đèn tím của Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
 

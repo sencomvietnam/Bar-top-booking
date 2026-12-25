@@ -3,7 +3,7 @@ title: "After-wedding party ở bar: chọn buổi gặp sau tiệc cưới"
 description: "After-wedding party ở bar hợp với nhóm nhỏ muốn ngồi lại sau tiệc cưới. Cách tính giờ hẹn, chọn khu ngồi và những điều cần báo quán trước khi đến."
 keyword: "after-wedding party ở bar"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-25
 cover: /img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "2 Lam Son, lounge Sài Gòn: sofa da nâu và bàn gỗ giữa các vách ngăn đục hoa văn"
 tags: [Tiệc cưới, Đặt bàn, Lounge]
@@ -39,7 +39,7 @@ Bạn tự thay mốc giờ theo tiệc của mình. Điều đáng làm là bá
 
 ## Ai đi tiếp: chốt số người và độ tuổi trước
 
-Số người quyết định gần hết lựa chọn chỗ ngồi. Nhóm nhỏ thường vừa một bàn sofa. Với nhóm đông, hãy báo số người và hỏi quán có thể xếp cả nhóm ngồi cùng nhau không; việc ghép bàn hay dùng khu riêng phụ thuộc sức chứa thực tế.
+Số người quyết định gần hết lựa chọn chỗ ngồi. Nhóm nhỏ thường vừa một bàn sofa. Với nhóm đông, báo số người và hỏi quán có thể xếp cả nhóm ngồi cùng nhau không; việc ghép bàn hay dùng khu riêng phụ thuộc sức chứa thực tế.
 
 Ba điều nên hỏi bạn bè trước khi nhắn quán:
 
@@ -59,13 +59,13 @@ Ba điều nên hỏi bạn bè trước khi nhắn quán:
 | Bàn thấp ghép lại | Nhóm vừa, 8 đến 12 người | Quán có ghép được bàn không, có ngồi chung với khách khác không |
 | Bàn cao hoặc ngồi quầy | Nhóm nhỏ, đến rồi đi nhanh | Có chỗ để túi, quà, váy cưới không |
 
-Nhạc cũng là một phần của riêng tư. Có quán nhạc nhẹ đến khuya, có quán chuyển sang DJ ở một giờ nhất định. Hãy hỏi giờ quán đổi nhạc để chọn bàn xa loa hoặc chọn giờ đến cho hợp. Nếu nhóm chỉ muốn ngồi nói chuyện, đây là câu hỏi quan trọng hơn cả chuyện bàn lớn hay nhỏ.
+Nhạc cũng là một phần của riêng tư. Có quán nhạc nhẹ đến khuya, có quán chuyển sang DJ ở một giờ nhất định. Nên hỏi giờ quán đổi nhạc để chọn bàn xa loa hoặc chọn giờ đến cho hợp. Nếu nhóm chỉ muốn ngồi nói chuyện, đây là câu hỏi quan trọng hơn cả chuyện bàn lớn hay nhỏ.
 
 ![Blank Lounge, lounge ở Sài Gòn: sân ngoài trời trên cao với bàn tròn, ghế đẩu và đèn vàng lúc chập tối](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp)
 
 ## Nhắn quán: ba điều riêng của buổi sau cưới
 
-Các câu hỏi chung về mức chi, giờ giữ bàn, bánh và trang trí đã có trong bài [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/). Buổi sau tiệc cưới có thêm ba điều dễ quên:
+Các câu hỏi chung về mức chi, giờ giữ bàn, bánh và trang trí đã có ở bài [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/). Buổi sau tiệc cưới có thêm ba điều dễ quên:
 
 - **Giờ đến có thể trễ cả tiếng.** Xin quán một mốc giữ bàn muộn nhất, đừng chỉ báo một giờ đẹp.
 - **Đồ mang theo nhiều.** Váy cưới, quà, túi trang điểm cần chỗ để hoặc một chỗ thay đồ. Hỏi trước, vì không phải quán nào cũng có.
@@ -100,4 +100,4 @@ Tính từ giờ tiệc chính kết thúc, cộng thời gian tiễn khách, ch
 
 ### Có cần cho cả nhóm uống rượu bia không?
 
-Không. Bạn có thể gọi đồ uống không cồn, và nên hỏi quán trước về lựa chọn. Ai uống rượu bia thì không lái xe sau đó, hãy đặt xe hoặc nhờ người không uống chở về.
+Không. Bạn có thể gọi đồ uống không cồn, và nên hỏi quán trước về lựa chọn. Ai uống rượu bia thì không lái xe sau đó, đặt xe hoặc nhờ người không uống chở về.

@@ -3,7 +3,7 @@ title: "Cocktail bar Việt Nam: 17 quán ngon theo 9 thành phố"
 description: "Cocktail bar Việt Nam nằm ở đâu, quán cocktail ngon nào đáng thử? 17 quán ở 9 thành phố, kèm khu vực, mức chi tham khảo và kinh nghiệm đi lần đầu."
 keyword: "cocktail bar"
 date: 2026-12-15
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Không gian Workshop14, cocktail bar nhỏ ở Tây Hồ, Hà Nội"
 tags: [Cocktail bar, Toàn quốc, Hướng dẫn]
@@ -12,7 +12,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** **Cocktail bar** là quán lấy ly cocktail pha tại quầy làm trọng tâm, thường nhỏ, đông vừa và có bartender đứng pha trước mặt khách. Ở Việt Nam, loại quán này tập trung nhiều nhất ở phố cổ Hà Nội, Quận 1 Sài Gòn, trung tâm Đà Lạt và khu Hải Châu Đà Nẵng. Mức chi tham khảo từ khoảng 300k mỗi người, gọi 0838 000 222 để giữ chỗ, không cần cọc.
 
-Cocktail bar ở Việt Nam không chỉ có ở thành phố lớn. Có quán giấu mình sau cánh cửa gỗ, có quán nằm trên tầng hai một ngôi nhà cũ, có quán nhìn ra hồ hay ra biển. Bài này là bản đồ chung: mỗi thành phố vài quán để bạn chọn, rồi dẫn sang bài riêng nếu muốn xem kỹ hơn.
+Cocktail bar ở Việt Nam không chỉ có ở thành phố lớn. Có quán giấu mình sau cánh cửa gỗ, có quán nằm trên tầng hai một ngôi nhà cũ, có quán nhìn ra hồ hay ra biển. Phần dưới là bản đồ chung: mỗi thành phố vài quán để chọn, kèm đường dẫn sang bài riêng khi bạn muốn xem kỹ hơn.
 
 ## Cocktail bar khác bar thường và pub thế nào?
 
@@ -32,7 +32,7 @@ Vì vậy cocktail bar hợp với buổi hẹn hai người hoặc nhóm nhỏ,
 
 [Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ truyền thống gần chùa Kim Liên, ven Hồ Tây. Quán xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025. Nên đặt chỗ trước.
 
-- Giờ mở cửa: 16:00 – 00:30. Mức chi tham khảo: từ 350k/người
+- Giờ mở cửa: 16:00 – 00:30, thứ Năm đến Chủ nhật mở đến 01:00. Mức chi tham khảo: từ 350k/người
 
 Xem thêm [bài gợi ý quán cocktail Hà Nội](/blog/cocktail-bar-ha-noi/) hoặc trang khu vực [cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
 
@@ -50,7 +50,7 @@ Xem thêm [bài gợi ý quán cocktail Hà Nội](/blog/cocktail-bar-ha-noi/) h
 
 [Drinking & Healing](/bar/drinking-va-healing/) là quán speakeasy trên tầng 2 một tòa nhà Pháp cổ, lối lên là cầu thang hẹp không biển hiệu. Quán có nhiều biến tấu gin tonic.
 
-- Giờ mở cửa: 18:00 – 01:00. Mức chi tham khảo: từ 300k/người
+- Giờ mở cửa: 17:00 – 02:00. Mức chi tham khảo: từ 300k/người
 
 Danh sách đầy đủ ở [bài gợi ý quán cocktail Sài Gòn](/blog/cocktail-bar-sai-gon/) và trang [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/).
 
@@ -98,13 +98,13 @@ Xem thêm [bài gợi ý quán cocktail Đà Nẵng](/blog/cocktail-bar-da-nang/
 
 [Atelier Cocktail Bar](/bar/atelier-cocktail-bar/) ở quận Lê Chân, thiết kế gọn, thư thái, xem pha chế như một môn nghệ thuật. Hợp để ngồi nói chuyện yên tĩnh.
 
-- Giờ mở cửa: 18:00 – 02:00. Mức chi tham khảo: từ 300k/người
+- Giờ mở cửa: 19:30 – 02:00. Mức chi tham khảo: từ 300k/người
 
 ### Eyeconic Cocktail Club
 
 [Eyeconic Cocktail Club](/bar/eyeconic-cocktail-club/) ở khu trung tâm quận Hồng Bàng, mở từ tối đến tận khuya, hợp nhóm bạn muốn kéo dài buổi tối sau bữa ăn.
 
-- Giờ mở cửa: 20:30 – 02:30. Mức chi tham khảo: từ 400k/người
+- Giờ mở cửa: 21:30 – 02:30. Mức chi tham khảo: từ 400k/người
 
 Xem thêm [bài gợi ý quán cocktail Hải Phòng](/blog/cocktail-bar-hai-phong/) và trang [cocktail bar Hải Phòng](/cocktail-bar-hai-phong/).
 
@@ -180,7 +180,7 @@ Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](
 | Cần Thơ | Déjà Vu | Ninh Kiều | Từ 300k/người |
 | Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Từ 300k/người |
 
-Mức chi chỉ là giá tham khảo, thay đổi theo ly bạn gọi. Quán nào không ghi giờ là vì TopChill chưa xác minh; giờ mở cửa cũng có thể đổi, nên gọi tổng đài xác nhận trước khi đi.
+Mức chi chỉ là giá tham khảo, thay đổi theo ly bạn gọi. Quán chưa ghi giờ thì gọi 0838 000 222 hỏi trước khi đi; giờ của các quán khác cũng có thể đổi.
 
 :::cta
 Giữ chỗ cocktail bar tối nay
@@ -213,7 +213,7 @@ Cứ nói khẩu vị với bartender thay vì gọi tên ly. Nếu muốn tự 
 
 ### Một buổi đi cocktail bar tốn bao nhiêu?
 
-Mức chi tham khảo bắt đầu từ khoảng 300k mỗi người, tuỳ quán và tuỳ ly bạn gọi. Mức này chỉ để tham khảo.
+Mức chi tham khảo bắt đầu từ khoảng 300k mỗi người, tuỳ quán và tuỳ ly bạn gọi.
 
 ### Có cần đặt chỗ trước không?
 

@@ -3,7 +3,7 @@ title: "Louisiane hay Sailing Club Nha Trang: chọn quán nào?"
 description: "Louisiane hay Sailing Club Nha Trang: bia thủ công cạnh biển hay beach club có DJ? So sánh giờ mở cửa, đồ ăn, nhạc, nhóm đi và mẫu tin nhắn đặt bàn."
 keyword: "Louisiane hay Sailing Club Nha Trang"
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-02-topchill.webp
 coverAlt: "Bàn ăn ngoài trời trên cát lúc chiều tối ở Sailing Club Nha Trang"
 tags: [Nha Trang, Beach club, Bia thủ công, Đặt bàn]
@@ -15,7 +15,7 @@ author: "Ban biên tập TopChill"
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
-Hai quán cùng nằm cạnh biển trung tâm Nha Trang, nên rất dễ bị đặt lên bàn cân. Nhưng bạn đến để làm gì mới là chuyện quyết định: nhâm nhi bia tươi hay nhảy theo nhạc DJ.
+Louisiane hay Sailing Club Nha Trang? Hai quán cùng nằm cạnh biển trung tâm nên rất dễ bị đặt lên bàn cân. Nhưng bạn đến để làm gì mới là chuyện quyết định: nhâm nhi bia tươi hay nhảy theo nhạc DJ.
 
 ## Louisiane Brewhouse: nhà hàng kiêm xưởng bia
 
@@ -62,7 +62,7 @@ Mức chi là ước tính của TopChill, không phải bảng giá của quán
 
 Đi hai nơi trong một tối cũng được: bắt đầu ở Louisiane, sang Sailing Club khi Louisiane đóng cửa lúc 00:00. Còn nhiều quán khác ở [bar Nha Trang](/bar-nha-trang/). Muốn hiểu thêm về bia nấu tại quán, đọc [bia thủ công](/blog/bia-thu-cong-craft-beer/); muốn so với các điểm ăn chơi khác trong thành phố, đọc [bar Nha Trang](/blog/bar-nha-trang/).
 
-**Tối thứ Sáu hoặc thứ Bảy:** cả hai quán đều có nhạc, nên đặt bàn sớm và nói rõ số người. Nếu bạn đến để nghe ban nhạc sống thì chọn Louisiane và có mặt trước 20:30. Nếu muốn nhạc DJ thì chọn Sailing Club và hỏi quán lịch của đêm đó.
+**Tối thứ Sáu hoặc thứ Bảy:** cả hai quán đều có nhạc, nên đặt bàn sớm và nói rõ số người. Đến để nghe ban nhạc sống thì chọn Louisiane và có mặt trước 20:30. Muốn nhạc DJ, chọn Sailing Club và hỏi quán lịch của đêm đó.
 
 ## Mẫu tin nhắn đặt bàn
 

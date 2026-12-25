@@ -3,7 +3,7 @@ title: "Jazz bar Hà Nội, Sài Gòn: 8 quán nhạc jazz và nhạc sống"
 description: "Jazz bar nào có nhạc sống? 8 quán Hà Nội, Sài Gòn, Đà Nẵng, Đà Lạt: Binh Minh, Le Club Bar, The 1920's Lounge, Carmen Bar kèm lịch nhạc, khu vực, mức chi."
 keyword: "jazz bar"
 date: 2026-11-20
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/90-binh-minh-jazz-club/binh-minh-jazz-club-jazz-bar-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "Ban nhạc chơi saxophone, piano, contrabass trên sân khấu jazz bar Binh Minh, Hà Nội"
 tags: [Jazz bar, Nhạc sống, Hà Nội, Sài Gòn]
@@ -12,7 +12,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Binh Minh Jazz Club (Hà Nội) có jazz sống mỗi tối từ khoảng 21:00; Le Club Bar (Metropole) từ 20:00, thứ Ba đến Chủ nhật; The 1920's Lounge (Đà Nẵng) mỗi tối. Sài Gòn có Carmen Bar, nhạc sống Latin, Flamenco. Mức chi từ 300.000đ/người; gọi 0838 000 222 hỏi lịch, không cần cọc.
 
-**Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng các quầy bar khách sạn cổ có jazz và swing. Bài này gom 8 quán có nhạc sống, phần lớn là jazz, kèm lịch nhạc đã được công bố, khu vực và mức chi tham khảo.
+**Jazz bar** là chỗ cho buổi tối chậm rãi: một ly cocktail, ban nhạc chơi saxophone, piano, contrabass ngay trước mặt. Hà Nội có câu lạc bộ jazz lâu năm do chính nghệ sĩ saxophone nổi tiếng mở, cùng các quầy bar khách sạn cổ có jazz và swing. Dưới đây là 8 quán có nhạc sống, phần lớn là jazz, kèm lịch nhạc, khu vực và mức chi tham khảo.
 
 ## Jazz bar Hà Nội
 
@@ -102,7 +102,7 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
 | Carmen Bar | Quận 1, Sài Gòn | Nhạc sống Latin, Flamenco, từ ~21:00 | Từ 300k/người |
 | The 1920's Lounge | Hải Châu, Đà Nẵng | Mỗi tối | Từ 300k/người |
 
-Lịch nhạc lấy theo thông tin quán đã công bố và có thể thay đổi. Gọi tổng đài để xác nhận tối nay có ban nhạc trước khi đi.
+Lịch nhạc có thể thay đổi, nên gọi 0838 000 222 xác nhận tối nay có ban nhạc trước khi đi.
 
 :::cta
 Giữ bàn nghe jazz tối nay
