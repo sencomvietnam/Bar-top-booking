@@ -3,7 +3,7 @@ title: "Gửi rượu ở bar: hỏi gì trước khi gửi chai chưa uống h�
 description: "Gửi rượu ở bar: chai chưa uống hết có gửi lại được không, giữ bao lâu? 7 câu cần hỏi quán trước khi gọi chai, kèm bảng tóm tắt và mẫu tin nhắn."
 keyword: "gửi rượu ở bar"
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: quầy bar và tủ rượu cao ở Angelina, whisky bar ở Hà Nội"
 tags: [Gửi rượu, Kinh nghiệm, Đặt bàn]
@@ -11,7 +11,7 @@ city: hn
 bars: [angelina-sofitel-legend-metropole, aplus-hanoi, hero-club, skylight-nha-trang, altitude-rooftop-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Gửi được hay không, giữ bao lâu là do từng quán, nên đừng đoán. Trước khi gọi chai, hỏi bảy việc: có nhận gửi không, nhận loại nào, giữ mấy ngày, ghi tên hay phát phiếu, ai được lấy, quá hạn thì sao và có phí không. Có nơi làm hẳn tủ riêng cho hội viên (như Angelina ở Hà Nội), nhưng điều kiện vào hội và thời hạn giữ vẫn cần hỏi trực tiếp quán.
+> **Trả lời nhanh:** Gửi rượu ở bar được hay không, giữ bao lâu là do từng quán, nên đừng đoán. Trước khi gọi chai, hỏi bảy việc: có nhận gửi không, nhận loại nào, giữ mấy ngày, ghi tên hay phát phiếu, ai được lấy, quá hạn thì sao và có phí không. Có nơi dành hẳn tủ gửi whisky riêng (như Angelina ở Hà Nội), nhưng ai được dùng, chi phí và thời hạn giữ vẫn cần hỏi trực tiếp quán.
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -34,7 +34,7 @@ Chụp lại chai và phiếu gửi (nếu có) bằng điện thoại. Hỏi lu
 ![Quầy bar và tủ rượu cao ở Angelina, whisky bar ở Hà Nội - TopChill](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
 *Angelina (ảnh TopChill).*
 
-- **Whisky bar:** [Angelina](/bar/angelina-sofitel-legend-metropole/) có hơn 200 loại whisky. Theo [Asia Bars](https://www.asia-bars.com/?p=86385), quán có Connoisseur Club với tủ gửi whisky riêng. Hỏi quán cách vào hội, chi phí và thời hạn giữ.
+- **Whisky bar:** [Angelina](/bar/angelina-sofitel-legend-metropole/) có hơn 200 loại whisky. Theo [Asia Bars](https://www.asia-bars.com/?p=86385), quán có Connoisseur Club với tủ gửi whisky riêng. Ai được dùng tủ, chi phí bao nhiêu và giữ được bao lâu, hỏi thẳng quán.
 - **Club:** [APLUS HANOI](/bar/aplus-hanoi/) và [Hero Club](/bar/hero-club/) là hai club ở Hà Nội. Đi club thường là cả nhóm chung một chai, nên hỏi rõ gửi theo tên người đặt hay tên từng người.
 - **Rooftop:** [Skylight Nha Trang](/bar/skylight-nha-trang/) và [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/) là hai rooftop ở Nha Trang. Nếu bạn chỉ ở thành phố biển vài hôm, gọi ly hoặc chai nhỏ gọn hơn là gửi lại rồi không kịp quay lại lấy.
 
@@ -70,7 +70,7 @@ Gọi 0838 000 222 hoặc nhắn quán và nói:
 Tùy quán. Hỏi trước khi gọi chai, và hỏi luôn quán nhận loại rượu nào.
 
 ### Gửi rượu được giữ bao lâu?
-Không có con số chung. Mỗi quán đặt thời hạn riêng, hãy xin quán nói rõ số ngày.
+Thời hạn khác nhau tuỳ quán, nên xin quán nói rõ số ngày.
 
 ### Người khác có lấy chai của tôi được không?
 Tùy quán. Hỏi trước xem quán yêu cầu tên người đặt, phiếu hay số điện thoại.

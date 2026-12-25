@@ -1,9 +1,9 @@
 ---
 title: "Bar Phú Quốc: 10 beach club, rooftop, speakeasy nên ghé"
-description: "Bar Phú Quốc nào đáng đi? 10 beach club ngắm hoàng hôn, rooftop, speakeasy và pub Dương Đông, Bãi Trường, Sunset Town kèm địa chỉ, mức chi và cách đặt bàn."
+description: "Bar Phú Quốc nào đáng đi? 10 beach club ngắm hoàng hôn, rooftop, speakeasy và pub Dương Đông, Bãi Trường, Sunset Town kèm khu vực, mức chi và cách đặt bàn."
 keyword: "bar phú quốc"
 date: 2026-11-08
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp
 coverAlt: "Bar Phú Quốc sát biển Bãi Trường lúc hoàng hôn"
 tags: [Phú Quốc, Beach club, Rooftop]
@@ -11,13 +11,13 @@ city: pq
 bars: [ocsen-beach-bar-va-club, sailing-club-phu-quoc, sunset-sanato-beach-club, ink-360-rooftop-bar, chuon-chuon-bistro-va-skybar, times-corner-sky-bar, bittersweet-va-co, luna-bar, the-cheeky-traveller-english-pub-va-bar, happy-bear-beer-bar]
 author: "Ban biên tập TopChill"
 ---
-**Bar Phú Quốc** gắn với hai thứ: biển và hoàng hôn. Phần lớn quán nằm dọc đường Trần Hưng Đạo ở Dương Đông và Bãi Trường, một nhóm khác ở khu Sunset Town phía nam đảo và các khu nghỉ dưỡng Bãi Dài. Bạn có thể ngồi beach club sát bờ biển lúc chiều tà, lên rooftop ngắm cả đảo, rồi tìm một quán speakeasy hay pub nhạc sống cho buổi khuya. Bài này gom 10 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+**Bar Phú Quốc** gắn với hai thứ: biển và hoàng hôn. Phần lớn quán nằm ở Dương Đông và Bãi Trường, một nhóm khác ở khu Sunset Town phía nam đảo và các khu nghỉ dưỡng Bãi Dài. Chiều tà thì ngồi beach club sát bờ biển, lên rooftop ngắm cả đảo, khuya thì tìm một quán speakeasy hay pub nhạc sống. Dưới đây là 10 quán chia theo từng kiểu, kèm khu vực và mức chi tham khảo.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Phú Quốc](/blog/countdown-phu-quoc/): vé Mega Countdown và tiệc ở các bar trên đảo.
 
 ## Bar Phú Quốc tập trung ở đâu?
 
-- **Dương Đông, đường Trần Hưng Đạo:** trục chính của đời sống về đêm, có pub, cocktail bar, quán nhạc sống và nhiều beach bar nhỏ.
+- **Dương Đông:** trục chính của đời sống về đêm, có pub, cocktail bar, quán nhạc sống và nhiều beach bar nhỏ.
 - **Bãi Trường:** bờ biển phía tây, nơi có beach club, rooftop khách sạn và hoàng hôn đẹp nhất đảo.
 - **Sunset Town, An Thới (phía nam):** khu phức hợp có sky bar, buổi tối có thể ngắm pháo hoa của thị trấn.
 - **Bãi Dài, Gành Dầu:** quầy bar trong các khu nghỉ dưỡng, hợp khách lưu trú.
@@ -28,9 +28,9 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 
 ### OCSEN Beach Bar & Club
 
-[OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/) nằm sát biển Bãi Trường, trong hẻm 124 Trần Hưng Đạo, Dương Tơ. Không gian trang trí đơn giản bằng gỗ, có ghế lười và nhiều chỗ ngồi hướng ra biển. Buổi tối quán có biểu diễn múa lửa.
+[OCSEN Beach Bar & Club](/bar/ocsen-beach-bar-va-club/) nằm sát biển Bãi Trường, trong một con hẻm ở Dương Tơ. Không gian trang trí đơn giản bằng gỗ, có ghế lười và nhiều chỗ ngồi hướng ra biển. Buổi tối quán có biểu diễn múa lửa.
 
-- Giờ mở cửa: 16:00 – 00:00
+- Giờ mở cửa: 16:00 – 01:00
 - Phù hợp: nhóm bạn, du khách muốn thư giãn bên biển
 - Mức chi tham khảo: từ 350.000đ/người
 
@@ -48,7 +48,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 
 ### Sunset Sanato Beach Club
 
-[Sunset Sanato Beach Club](/bar/sunset-sanato-beach-club/) là tổ hợp beach club, nhà hàng và quầy bar ven biển trên đường Bào, Dương Tơ. Bãi biển nổi bật với các tác phẩm điêu khắc lớn, tác phẩm sắp đặt và cây cầu gỗ vươn ra biển, là điểm quen thuộc để ngắm hoàng hôn và chụp ảnh.
+[Sunset Sanato Beach Club](/bar/sunset-sanato-beach-club/) là tổ hợp beach club, nhà hàng và quầy bar ven biển ở Dương Tơ. Bãi biển nổi bật với các tác phẩm điêu khắc lớn, tác phẩm sắp đặt và cây cầu gỗ vươn ra biển, là điểm quen thuộc để ngắm hoàng hôn và chụp ảnh.
 
 - Phù hợp: gia đình, cặp đôi, nhóm bạn
 - Mức chi tham khảo: từ 500.000đ/người
@@ -71,7 +71,7 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 
 ### Chuồn Chuồn Bistro & Skybar
 
-[Chuồn Chuồn Bistro & Skybar](/bar/chuon-chuon-bistro-va-skybar/) nằm trên đồi Sao Mai, số 69 Trần Hưng Đạo, nhìn xuống thị trấn Dương Đông và bờ biển. Ban ngày là bistro với món Việt và món Âu, về chiều tối trở thành điểm hẹn uống nước ngắm hoàng hôn.
+[Chuồn Chuồn Bistro & Skybar](/bar/chuon-chuon-bistro-va-skybar/) nằm trên đồi Sao Mai, nhìn xuống thị trấn Dương Đông và bờ biển. Ban ngày là bistro với món Việt và món Âu, về chiều tối trở thành điểm hẹn uống nước ngắm hoàng hôn.
 
 - Giờ mở cửa: 07:30 – 23:00
 - Phù hợp: cặp đôi, gia đình, nhóm bạn
@@ -83,7 +83,7 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 
 ### Times Corner Sky Bar
 
-[Times Corner Sky Bar](/bar/times-corner-sky-bar/) là quầy bar trên cao ở 52 Amalfi, Sunset Town, An Thới. Từ đây có thể ngắm hoàng hôn trên biển và màn pháo hoa của thị trấn vào buổi tối.
+[Times Corner Sky Bar](/bar/times-corner-sky-bar/) là quầy bar trên cao ở Sunset Town, An Thới. Từ đây ngắm được hoàng hôn trên biển và màn pháo hoa của thị trấn vào buổi tối.
 
 - Mức chi tham khảo: từ 500.000đ/người
 
@@ -99,20 +99,19 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 
 ### Luna Bar
 
-[Luna Bar](/bar/luna-bar/) ở số 100 Trần Hưng Đạo, Dương Đông, hoạt động từ tối đến gần sáng. Quán có khu sân vườn, bàn bi-a và nhạc sống, ấm cúng nhưng vẫn sôi động, hợp đi chơi khuya sau bữa tối.
+[Luna Bar](/bar/luna-bar/) ở Dương Đông, mở từ tối đến gần sáng. Quán có khu sân vườn, bàn bi-a và nhạc sống, ấm cúng nhưng vẫn sôi động, hợp đi chơi khuya sau bữa tối.
 
-- Giờ mở cửa: 20:00 – 03:00 (gọi 0838 000 222 xác nhận giờ)
-- Mức chi tham khảo: từ 400.000đ/người
+- Thường mở 20:00 – 03:00, nên gọi 0838 000 222 hỏi lại giờ và mức chi
 
 ### The Cheeky Traveller English Pub & Bar
 
-[The Cheeky Traveller](/bar/the-cheeky-traveller-english-pub-va-bar/) là pub kiểu Anh trong hẻm 118 Trần Hưng Đạo, mở từ tháng 11/2019. Quán trang trí gỗ và tranh tường, phục vụ cocktail riêng và bia nhập khẩu, mỗi tối có nhạc sống. Quán không mở cửa tất cả các ngày, nên xem fanpage hoặc gọi tổng đài trước khi ghé.
+[The Cheeky Traveller](/bar/the-cheeky-traveller-english-pub-va-bar/) là pub kiểu Anh trong một con hẻm ở Dương Đông, mở từ tháng 11/2019. Quán trang trí gỗ và tranh tường, phục vụ cocktail riêng và bia nhập khẩu, mỗi tối có nhạc sống. Quán không mở cửa tất cả các ngày, nên xem fanpage hoặc gọi tổng đài trước khi ghé.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### Happy Bear Beer Bar
 
-[Happy Bear Beer Bar](/bar/happy-bear-beer-bar/) là quán bia thủ công ở Phu Quoc Centre, 01 Trần Hưng Đạo, với nhiều bia thủ công trong nước và quốc tế, đồ ăn kèm, nhạc sống và DJ cuối tuần. Có khu vui chơi cho trẻ em nên hợp cả gia đình lẫn nhóm bạn. Xem thêm bài [bia thủ công](/blog/bia-thu-cong-craft-beer/).
+[Happy Bear Beer Bar](/bar/happy-bear-beer-bar/) là quán bia thủ công ở Phu Quoc Centre, Dương Đông, với nhiều bia thủ công trong nước và quốc tế, đồ ăn kèm, nhạc sống và DJ cuối tuần. Có khu vui chơi cho trẻ em nên hợp cả gia đình lẫn nhóm bạn. Xem thêm bài [bia thủ công](/blog/bia-thu-cong-craft-beer/).
 
 - Mức chi tham khảo: từ 350.000đ/người
 
@@ -127,7 +126,7 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 | Chuồn Chuồn Skybar | Rooftop | Dương Đông | Từ 450k/người |
 | Times Corner Sky Bar | Rooftop | Sunset Town | Từ 500k/người |
 | Bittersweet & Co. | Cocktail bar | Dương Tơ | Từ 300k/người |
-| Luna Bar | Pub | Dương Đông | Từ 400k/người |
+| Luna Bar | Pub | Dương Đông | Gọi hỏi |
 | Happy Bear Beer Bar | Pub bia thủ công | Dương Đông | Từ 350k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể đổi theo mùa và sự kiện, gọi tổng đài để xác nhận trước khi đi.
@@ -141,9 +140,9 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 1. **Đến trước hoàng hôn 30–60 phút** để có chỗ đẹp ở beach club và rooftop. Hoàng hôn là thời điểm đông nhất.
 2. **Mùa khô (khoảng tháng 11 đến tháng 4) ít mưa** và hoàng hôn thường đẹp. Mùa mưa nên kiểm tra thời tiết vì khu ngoài trời có thể đóng cửa.
-3. **Sunset Town ở phía nam đảo,** cách Dương Đông khá xa. Hãy tính thời gian di chuyển và cách về khách sạn.
-4. **Dương Đông đi bộ được** giữa các quán trên đường Trần Hưng Đạo.
-5. **Quán trong hẻm** như OCSEN, The Cheeky Traveller, Bittersweet khó thấy từ ngoài đường, hãy xem bản đồ trước.
+3. **Sunset Town ở phía nam đảo,** cách Dương Đông khá xa, nên tính trước thời gian di chuyển và cách về khách sạn.
+4. **Dương Đông đi bộ được** giữa các quán ở trung tâm.
+5. **Quán trong hẻm** như OCSEN, The Cheeky Traveller, Bittersweet khó thấy từ ngoài đường, nên mở bản đồ trước.
 6. **Uống có trách nhiệm,** không lái xe máy sau khi uống rượu bia. Gọi taxi hoặc xe của khách sạn.
 
 Đi các thành phố biển khác? Xem thêm [bar Nha Trang](/bar-nha-trang/), [bar Vũng Tàu](/bar-vung-tau/), [bar Hạ Long](/bar-ha-long/) và [bar Đà Nẵng](/bar-da-nang/).
@@ -152,7 +151,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 ### Bar Phú Quốc ở đâu?
 
-Phần lớn bar nằm dọc đường Trần Hưng Đạo ở Dương Đông và Bãi Trường (phía tây đảo). Khu Sunset Town ở An Thới phía nam có sky bar, còn Bãi Dài, Gành Dầu có quầy bar trong các khu nghỉ dưỡng.
+Phần lớn bar nằm ở Dương Đông và Bãi Trường, phía tây đảo. Khu Sunset Town ở An Thới phía nam có sky bar, còn Bãi Dài, Gành Dầu có quầy bar trong các khu nghỉ dưỡng.
 
 ### Ngắm hoàng hôn ở Phú Quốc nên ngồi quán nào?
 
@@ -164,7 +163,7 @@ Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người trở lên c
 
 ### Phú Quốc có bar nhạc sống không?
 
-Có. Luna Bar, The Cheeky Traveller và Happy Bear Beer Bar có nhạc sống theo thông tin tổng hợp; INK 360 có DJ chơi trực tiếp. Lịch biểu diễn có thể đổi, bạn nên gọi tổng đài để xác nhận.
+Có. Luna Bar, The Cheeky Traveller và Happy Bear Beer Bar có nhạc sống; INK 360 có DJ chơi trực tiếp. Lịch biểu diễn có thể đổi, nên gọi tổng đài hỏi lại.
 
 ### Đặt bàn bar Phú Quốc qua TopChill có cần cọc không?
 

@@ -3,7 +3,7 @@ title: "Bar Hải Phòng: 9 quán cocktail, pub, club, rooftop nên đi"
 description: "Bar Hải Phòng nào đáng đi? 9 quán cocktail, pub bia thủ công, club, rooftop ở Hồng Bàng, Lê Chân, Ngô Quyền và Cát Bà kèm mức chi, đặt bàn không cọc."
 keyword: "bar hải phòng"
 date: 2026-11-10
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-01-topchill.webp
 coverAlt: "Bar Hải Phòng trên tầng cao nhìn ra trung tâm thành phố"
 tags: [Hải Phòng, Cocktail bar, Pub]
@@ -11,28 +11,27 @@ city: hp
 bars: [endless-summer-rooftop-bar-va-lounge-hai-phong, atelier-cocktail-bar, insider-cocktail-bar, eyeconic-cocktail-club, people-cocktail, t-pub-craft-beer-station, buzz-pub, new-mdm-club, oasis-bar-cat-ba]
 author: "Ban biên tập TopChill"
 ---
-**Bar Hải Phòng** tập trung ở khu trung tâm Hồng Bàng và Lê Chân, cộng thêm điểm quẩy đêm ở Ngô Quyền và vài quán ngoài đảo Cát Bà. Thành phố cảng có đủ kiểu: rooftop hồ bơi nhìn toàn cảnh trung tâm, cocktail bar nhỏ yên tĩnh, pub bia thủ công và club nhạc house, EDM. Bài này gom 9 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo để bạn chọn nhanh.
+Tối ở Hải Phòng, bạn chọn quận trước rồi hẵng chọn quán cho đỡ phải chạy. **Bar Hải Phòng** dày nhất ở Hồng Bàng và Lê Chân, nơi có rooftop hồ bơi, các quán cocktail nhỏ và pub bia thủ công. Muốn quẩy, bạn sang Ngô Quyền. Còn hôm nào ra đảo Cát Bà chơi, ngoài đó cũng có quán để ngồi buổi tối.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Hải Phòng](/blog/countdown-hai-phong/): đêm nhạc và pháo hoa ở Đồi Rồng, cách hỏi bàn quán nội thành.
 
 ## Bar Hải Phòng tập trung ở đâu?
 
 - **Hồng Bàng:** trung tâm thành phố, có rooftop khách sạn, cocktail bar, pub và club lâu năm.
-- **Lê Chân:** nhiều quán cocktail, quán trong các khu đô thị mới như Waterfront.
-- **Ngô Quyền, Hải An:** có club lớn ở Ngô Quyền và pub phong cách châu Âu trên trục Văn Cao.
+- **Lê Chân:** nhiều quán cocktail, có cả quán trong khu đô thị mới như Waterfront.
+- **Ngô Quyền, Hải An:** Ngô Quyền có club lớn, Hải An có pub phong cách châu Âu.
 
-Xem toàn bộ danh sách tại trang [bar Hải Phòng](/bar-hai-phong/) và [bar Hồng Bàng](/bar-hong-bang/).
+Xem đủ quán ở trang [bar Hải Phòng](/bar-hai-phong/) và [bar Hồng Bàng](/bar-hong-bang/).
 
 ## Rooftop nhìn toàn cảnh trung tâm
 
 ### Endless Summer Rooftop Bar & Lounge
 
-[Endless Summer Rooftop Bar & Lounge](/bar/endless-summer-rooftop-bar-va-lounge-hai-phong/) nằm trên tầng 22 của Wink Hotel Hai Phong, số 135 Điện Biên Phủ, Hồng Bàng, nhìn 360 độ ra trung tâm thành phố. Điểm nhấn là hồ bơi vô cực trên mái được làm ấm vào mùa đông, có không gian thư thả bên hồ để ngắm hoàng hôn và các buổi tiệc hồ bơi cuối tuần.
+Lần đầu tới Hải Phòng, mình khuyên bạn lên [Endless Summer Rooftop Bar & Lounge](/bar/endless-summer-rooftop-bar-va-lounge-hai-phong/) trước. Quán ở tầng 22 của Wink Hotel Hai Phong, quận Hồng Bàng, đứng trên đó nhìn được 360 độ quanh trung tâm thành phố.
 
 ![Endless Summer Rooftop Bar & Lounge – Rooftop bar Hồng Bàng, Hải Phòng: không gian ảnh 2/3](/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-02-topchill.webp)
 
-- Phù hợp: cặp đôi, nhóm bạn muốn ngắm cảnh từ trên cao
-- Mức chi tham khảo: từ 450.000đ/người
+Trên mái có hồ bơi vô cực, mùa đông nước được làm ấm. Chiều bạn ngồi bên hồ ngắm hoàng hôn, cuối tuần quán có tiệc hồ bơi. Mức chi từ 450.000đ/người.
 
 ![Endless Summer Rooftop Bar & Lounge trên tầng 22 Wink Hotel Hải Phòng](/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-01-topchill.webp)
 
@@ -40,80 +39,63 @@ Xem toàn bộ danh sách tại trang [bar Hải Phòng](/bar-hai-phong/) và [b
 
 ### Atelier Cocktail Bar
 
-[Atelier Cocktail Bar](/bar/atelier-cocktail-bar/) ở số 9 Trần Nguyên Hãn, Lê Chân, không gian mang chất nghệ thuật, gọn gàng và thư thái, coi pha chế cocktail như một môn nghệ thuật. Quán thường có mặt trong các danh sách bar đáng ghé ở Hải Phòng.
-
-- Giờ mở cửa: 18:00 – 02:00
-- Mức chi tham khảo: từ 300.000đ/người
+[Atelier Cocktail Bar](/bar/atelier-cocktail-bar/) ở Lê Chân hay có mặt trong các danh sách bar đáng ghé của Hải Phòng. Quán gọn gàng, thư thái, có chất nghệ thuật, và người pha chế cũng coi cocktail là một môn nghệ thuật. Quán mở 19:30 – 02:00, mức chi từ 300.000đ/người, nhẹ nhất trong bốn quán cocktail ở đây.
 
 ![Ghế sofa và tường gỗ trang trí hoa ở Atelier Cocktail Bar, Trần Nguyên Hãn, Hải Phòng](/img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-04-topchill.webp)
 
 ### Insider Cocktail Bar
 
-[Insider Cocktail Bar](/bar/insider-cocktail-bar/) ở số 80 Hoàng Văn Thụ, Hồng Bàng. Quán nhỏ, ấm cúng nhưng chỉn chu, nổi bật với cocktail pha theo khẩu vị riêng của từng khách, hợp hẹn hò hoặc nhóm bạn nhỏ.
-
-- Mức chi tham khảo: từ 350.000đ/người
+Điểm hay của [Insider Cocktail Bar](/bar/insider-cocktail-bar/) ở Hồng Bàng là bartender pha theo khẩu vị riêng của từng khách. Quán nhỏ, ấm cúng mà vẫn chỉn chu, đi hẹn hò hoặc vài người bạn đều hợp. Theo Google Maps, quán mở 19:00 – 03:00. Mức chi từ 350.000đ/người.
 
 ### Eyeconic Cocktail Club
 
-[Eyeconic Cocktail Club](/bar/eyeconic-cocktail-club/) ở số 21A Trần Hưng Đạo, Hồng Bàng, mở từ tối đến khuya. Hợp nhóm bạn muốn kéo dài cuộc vui sau bữa tối.
-
-- Giờ mở cửa: 20:30 – 02:30
-- Mức chi tham khảo: từ 400.000đ/người
+Ăn tối xong cả nhóm chưa muốn về, bạn hẹn nhau ở [Eyeconic Cocktail Club](/bar/eyeconic-cocktail-club/) ngay trung tâm Hồng Bàng. Quán mở muộn, từ 21:30 đến 02:30, nên bạn đừng tới quá sớm. Mức chi từ 400.000đ/người.
 
 ### People Cocktail
 
-[People Cocktail](/bar/people-cocktail/) ở Lê Chân, phong cách hiện đại với đèn neon, thực đơn từ cocktail cổ điển đến công thức sáng tạo, trình bày bắt mắt. Hợp nhóm bạn trẻ thích chụp ảnh.
-
-- Mức chi tham khảo: từ 400.000đ/người
+Đèn neon, đồ uống trình bày bắt mắt, [People Cocktail](/bar/people-cocktail/) ở Lê Chân hợp nhóm bạn trẻ thích chụp ảnh. Thực đơn có cả cocktail cổ điển lẫn công thức sáng tạo. Quán đóng sớm hơn ba quán kia, 20:30 – 00:00 theo Google Maps. Mức chi từ 400.000đ/người.
 
 ## Pub và bia thủ công
 
 ### T-Pub Craft Beer Station
 
-[T-Pub Craft Beer Station](/bar/t-pub-craft-beer-station/) ở BH03-05 Manhattan 10, Vinhomes Imperia, Hồng Bàng, nhìn ra quảng trường Ánh Sáng. Quán có nhiều bia thủ công trong nước, kể cả bia nặng độ, kèm đồ ăn nhẹ và món fusion. Xem thêm bài [bia thủ công](/blog/bia-thu-cong-craft-beer/).
-
-- Mức chi tham khảo: từ 350.000đ/người
+[T-Pub Craft Beer Station](/bar/t-pub-craft-beer-station/) nằm trong khu Vinhomes Imperia, Hồng Bàng, nhìn ra quảng trường Ánh Sáng. Quán có nhiều bia thủ công trong nước, kể cả loại nặng độ, ăn kèm đồ nhẹ và món fusion. Mức chi từ 350.000đ/người. Chưa quen dòng bia này, bạn đọc trước bài [bia thủ công](/blog/bia-thu-cong-craft-beer/).
 
 ### Buzz Pub
 
-[Buzz Pub](/bar/buzz-pub/) ở số 335 Văn Cao, Hải An, theo phong cách pub Ireland truyền thống với nhiều gỗ, ánh sáng dịu và quầy bar dài. Quán có đồ ăn nhanh, cocktail, mocktail, bia tươi và các buổi biểu diễn của nghệ sĩ trẻ, quen thuộc với cả khách địa phương và người nước ngoài.
-
-- Mức chi tham khảo: từ 300.000đ/người
+[Buzz Pub](/bar/buzz-pub/) ở Hải An là pub kiểu Ireland truyền thống: nhiều gỗ, ánh sáng dịu, quầy bar dài. Quán có bia tươi, cocktail, mocktail, đồ ăn nhanh, có hôm nghệ sĩ trẻ lên biểu diễn. Khách địa phương và người nước ngoài đều quen chỗ này. Mức chi từ 300.000đ/người.
 
 ## Club quẩy đêm
 
 ### NEW MDM CLUB
 
-[NEW MDM CLUB](/bar/new-mdm-club/) ở Ngô Quyền. Theo các nguồn công khai, club có 3 tầng, mỗi tầng khoảng 1.000 m², hơn 100 bàn, dùng đèn laser và màn hình độ phân giải cao, nhạc Vinahouse, House, Remix cùng DJ và có vị trí bàn VIP. Giờ mở cửa các nguồn ghi khác nhau, gọi 0838 000 222 xác nhận giờ trước khi đi.
+Nhóm đông muốn quẩy, mình khuyên sang [NEW MDM CLUB](/bar/new-mdm-club/) ở Ngô Quyền. Club được giới thiệu có 3 tầng, mỗi tầng khoảng 1.000 m², hơn 100 bàn và có vị trí bàn VIP. Đèn laser, màn hình độ phân giải cao, nhạc Vinahouse, House, Remix cùng DJ đều có đủ. Lúc đặt, bạn hỏi luôn mức chi tối thiểu của bàn VIP.
 
 ![Ánh laser xanh trong không gian club NEW MDM, Ngô Quyền, Hải Phòng](/img/bars/hp/321-new-mdm-club/new-mdm-club-club-hai-phong-khong-gian-10-topchill.webp)
-
-- Mức chi: gọi 0838 000 222 để hỏi
 
 ## Ra đảo Cát Bà
 
 ### Oasis Bar Cát Bà
 
-[Oasis Bar](/bar/oasis-bar-cat-ba/) ở thị trấn Cát Bà, gần bến tàu. Quán có cocktail, đồ không cồn, pizza, burger, bàn bi-a, phi tiêu và hồ bơi ngoài trời, hợp du khách sau một ngày khám phá đảo.
+Đi đảo cả ngày về, tối bạn ghé [Oasis Bar](/bar/oasis-bar-cat-ba/) ở thị trấn Cát Bà, gần bến tàu. Quán có bàn bi-a, phi tiêu và hồ bơi ngoài trời, gọi được cocktail, đồ không cồn, pizza, burger. Mức chi từ 300.000đ/người.
 
 ![Hồ bơi ngoài trời nhìn ra đồi xanh ở Oasis Bar Cát Bà, Cát Hải, Hải Phòng](/img/bars/hp/109-oasis-bar-cat-ba/oasis-bar-cat-ba-pub-hai-phong-khong-gian-02-topchill.webp)
 
-- Mức chi tham khảo: từ 300.000đ/người
-
 ## So sánh nhanh bar Hải Phòng
 
-| Bar | Loại hình | Địa chỉ | Mức chi tham khảo |
+| Bar | Loại hình | Khu vực | Mức chi tham khảo |
 |---|---|---|---|
-| Endless Summer | Rooftop, hồ bơi | 135 Điện Biên Phủ, Hồng Bàng | Từ 450k/người |
-| Atelier Cocktail Bar | Cocktail bar | 9 Trần Nguyên Hãn, Lê Chân | Từ 300k/người |
-| Insider Cocktail Bar | Cocktail bar | 80 Hoàng Văn Thụ, Hồng Bàng | Từ 350k/người |
-| Eyeconic Cocktail Club | Cocktail bar | 21A Trần Hưng Đạo, Hồng Bàng | Từ 400k/người |
+| Endless Summer | Rooftop, hồ bơi | Hồng Bàng | Từ 450k/người |
+| Atelier Cocktail Bar | Cocktail bar | Lê Chân | Từ 300k/người |
+| Insider Cocktail Bar | Cocktail bar | Hồng Bàng | Từ 350k/người |
+| Eyeconic Cocktail Club | Cocktail bar | Hồng Bàng | Từ 400k/người |
+| People Cocktail | Cocktail bar | Lê Chân | Từ 400k/người |
 | T-Pub Craft Beer Station | Pub bia thủ công | Vinhomes Imperia, Hồng Bàng | Từ 350k/người |
-| Buzz Pub | Pub kiểu Ireland | 335 Văn Cao, Hải An | Từ 300k/người |
-| NEW MDM CLUB | Club | Ngô Quyền | Gọi tổng đài để hỏi |
+| Buzz Pub | Pub kiểu Ireland | Hải An | Từ 300k/người |
+| NEW MDM CLUB | Club | Ngô Quyền | Gọi hỏi |
 | Oasis Bar Cát Bà | Pub | Thị trấn Cát Bà | Từ 300k/người |
 
-Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
+Mức chi là giá tham khảo do TopChill ước tính, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể đổi, quán nào ở trên chưa có giờ bạn gọi 0838 000 222 hỏi trước khi đi.
 
 :::cta
 Đặt bàn bar Hải Phòng tối nay
@@ -122,35 +104,29 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 ## Kinh nghiệm đi bar ở Hải Phòng
 
-1. **Bắt đầu ở rooftop hoặc cocktail bar** đầu buổi tối, sau 22h chuyển sang club nếu muốn quẩy.
-2. **Cuối tuần các club đông,** nhất là NEW MDM CLUB, nên đặt bàn trước và hỏi mức chi tối thiểu bàn VIP.
-3. **Quán ở khu đô thị mới** (Waterfront, Vinhomes Imperia) cách trung tâm một đoạn, hãy tính đường đi.
-4. **Mùa đông Hải Phòng lạnh,** mang áo khoác nếu lên rooftop.
+1. **Đi từ nhẹ tới mạnh.** Đầu tối bạn ngồi rooftop hoặc cocktail bar, sau 22h hẵng sang club nếu còn muốn quẩy.
+2. **Đặt bàn trước vào cuối tuần,** vì các club lúc đó đông, nhất là NEW MDM CLUB.
+3. **Tính đường tới khu đô thị mới.** Waterfront và Vinhomes Imperia cách trung tâm một đoạn.
+4. **Mang áo khoác nếu lên rooftop mùa đông.** Hải Phòng mùa này lạnh.
 5. **Mang CCCD,** club có thể kiểm tra giấy tờ ở cửa.
-6. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.
+6. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Bạn gọi taxi hoặc xe công nghệ.
 
-Đi tiếp Hạ Long? Xem thêm [bar Hạ Long](/bar-ha-long/). Ở Hà Nội thì xem [top bar Hà Nội](/bar-ha-noi/).
-
-Muốn quẩy đêm thì đọc thêm [cách chọn club Hải Phòng](/blog/club-hai-phong/).
+Riêng chuyện chọn club, bạn đọc thêm [cách chọn club Hải Phòng](/blog/club-hai-phong/). Đi tiếp Hạ Long, xem [bar Hạ Long](/bar-ha-long/), còn về Hà Nội, xem [top bar Hà Nội](/bar-ha-noi/).
 
 ## Câu hỏi thường gặp
-
-### Bar Hải Phòng tập trung ở đâu?
-
-Phần lớn ở quận Hồng Bàng (trung tâm) và Lê Chân. Ngô Quyền có NEW MDM CLUB, Văn Cao (Hải An) có pub Buzz Pub.
-
-### Hải Phòng có rooftop bar không?
-
-Có. Endless Summer Rooftop Bar & Lounge trên tầng 22 Wink Hotel Hai Phong có hồ bơi vô cực và tầm nhìn 360 độ ra trung tâm thành phố.
-
-### Đi bar ở Hải Phòng hết bao nhiêu tiền?
-
-Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người trở lên cho 2–3 đồ uống. Club và rooftop thường cao hơn pub và cocktail bar.
-
-### Club nào ở Hải Phòng sôi động?
-
-NEW MDM CLUB ở Ngô Quyền có 3 tầng, hơn 100 bàn và bàn VIP cho nhóm đông, nhạc Vinahouse, House, Remix cùng DJ. Gọi tổng đài để xác nhận giờ trước khi đi.
 
 ### Đặt bàn bar Hải Phòng qua TopChill có cần cọc không?
 
 Không. Bạn gọi 0838 000 222, nhắn Zalo hoặc để lại số trên web, tổng đài sẽ gọi lại xác nhận bàn.
+
+### Sau nửa đêm ở Hải Phòng còn bar nào mở?
+
+Ngày thường, Atelier mở đến 02:00, Eyeconic đến 02:30 và Insider đến 03:00 theo Google Maps. People Cocktail đóng lúc 00:00. Riêng NEW MDM CLUB, bạn gọi hỏi giờ của đúng tối đó.
+
+### Hai người đi bar Hải Phòng hết bao nhiêu tiền?
+
+Hai người chi từ khoảng 600.000đ ở Atelier, Buzz Pub hoặc Oasis Bar Cát Bà đến khoảng 900.000đ ở Endless Summer, mỗi người 2–3 đồ uống. Đi club thường tốn hơn pub và cocktail bar.
+
+### Không uống rượu bia có đi bar ở Hải Phòng được không?
+
+Được. Buzz Pub có mocktail, Oasis Bar Cát Bà có đồ không cồn, còn ở quán cocktail bạn hỏi bartender pha một ly không cồn.

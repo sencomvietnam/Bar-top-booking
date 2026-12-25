@@ -84,7 +84,7 @@ Muốn ngồi rooftop, xem ba quán này. [Top of Hanoi](/bar/top-of-hanoi/) ở
 
 *Quầy bát giác giữa sân thượng Moonlight Sky Bar vào giờ đông khách.*
 
-Muốn nhảy qua nửa đêm, phải sang club. [APLUS HANOI](/bar/aplus-hanoi/) ở Ba Đình chơi EDM, Trance, Techno, hạng 43 DJ Mag Top 100 Clubs 2026, chứa khoảng 800 khách, mở 21:00–03:00, mức chi 300.000–1.000.000đ/người. [Cosmos Club](/bar/cosmos-club/) ở Hoàn Kiếm nghiêng về house và tech house, mở 21:00–04:00, 500.000–1.300.000đ/người. [1900 Le Théâtre](/bar/1900-le-theatre/) chứa 1.500 khách (DJ Mag 2024), có DJ quốc tế và live band, mở 21:00–03:00, 600.000–1.100.000đ/người; vé thứ Sáu và thứ Bảy ngày thường là 200.000đ kèm 1 đồ uống, còn giá vé đêm 31/12 thì chưa rõ. [Track 42](/bar/track-42/) ở Ba Đình thiên về mainstream và EDM, 500.000–1.200.000đ/người, giờ mở cửa cần hỏi. Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/). Ngoài Lighthouse và Moonlight, các quán trong mục này chưa thấy nguồn nêu chương trình, vé hay giờ đêm 31/12.
+Muốn nhảy qua nửa đêm, phải sang club. [APLUS HANOI](/bar/aplus-hanoi/) ở Ba Đình chơi EDM, Trance, Techno, hạng 43 DJ Mag Top 100 Clubs 2026, chứa khoảng 800 khách, mở 21:00–03:00, mức chi 300.000–1.000.000đ/người. [Cosmos Club](/bar/cosmos-club/) ở Hoàn Kiếm nghiêng về house và tech house, 500.000–1.300.000đ/người, thường mở 21:00–04:00 (nên gọi hỏi lại). [1900 Le Théâtre](/bar/1900-le-theatre/) chứa 1.500 khách (DJ Mag 2024), có DJ quốc tế và live band, 600.000–1.100.000đ/người, thường mở từ 21:00 đến khoảng 02:00 (nên gọi hỏi lại); vé thứ Sáu và thứ Bảy ngày thường là 200.000đ kèm 1 đồ uống, còn giá vé đêm 31/12 thì chưa rõ. [Track 42](/bar/track-42/) ở Ba Đình thiên về mainstream và EDM, 500.000–1.200.000đ/người, giờ mở cửa cần hỏi. Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/). Ngoài Lighthouse và Moonlight, các quán trong mục này chưa thấy nguồn nêu chương trình, vé hay giờ đêm 31/12.
 
 ![APLUS Hà Nội: giàn đèn cam xếp tầng trên trần, sân khấu phía trước và khách ngồi kín các bàn](/img/bars/hn/19-aplus-hanoi/aplus-hanoi-club-ha-noi-khong-gian-02-topchill.webp)
 
@@ -125,4 +125,4 @@ Mỗi quán có điều kiện giữ bàn đêm lễ khác nhau, nên hỏi tổ
 
 ### Muốn nhảy qua nửa đêm ở Hà Nội thì chọn quán nào?
 
-APLUS HANOI (21:00–03:00) và Cosmos Club (21:00–04:00) mở qua nửa đêm vào ngày thường; Track 42 thì gọi hỏi giờ. Đêm 31/12 các quán này có chương trình gì, bạn hỏi trước khi đi. Xem thêm [sau countdown đi đâu](/blog/sau-countdown-di-dau-tiep/) và [rooftop gặp trời mưa](/blog/rooftop-dem-31-12-troi-mua/).
+APLUS HANOI (21:00–03:00) và Cosmos Club (thường 21:00–04:00) mở qua nửa đêm vào ngày thường; Track 42 thì gọi hỏi giờ. Đêm 31/12 các quán này có chương trình gì, bạn hỏi trước khi đi. Xem thêm [sau countdown đi đâu](/blog/sau-countdown-di-dau-tiep/) và [rooftop gặp trời mưa](/blog/rooftop-dem-31-12-troi-mua/).
