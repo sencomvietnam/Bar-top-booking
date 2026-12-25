@@ -57,7 +57,7 @@ Cả nhóm thích gặp sớm thì khung giờ của [Social Club Rooftop Bar](/
 ![Toàn cảnh khu quầy và khách dưới ánh đèn đêm tại Skylight Nha Trang, Nha Trang](/img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp)
 *Skylight Nha Trang.*
 
-[Skylight Nha Trang](/bar/skylight-nha-trang/) có Rooftop Beach Club, giờ công bố là 17:00–00:45. Giờ mở của Cloud Sky Bar và lịch phục vụ sát Tết của cả ba quán cần gọi 0838 000 222 xác nhận trước khi chốt.
+[Skylight Nha Trang](/bar/skylight-nha-trang/) có Rooftop Beach Club, giờ công bố là 17:00–00:45. Cloud Sky Bar ngày thường mở 16:00–24:00. Lịch phục vụ sát Tết của cả ba quán cần gọi 0838 000 222 xác nhận trước khi chốt.
 
 Muốn lọc thêm quán, vào [bar Hà Nội](/bar-ha-noi/). Đã có ngày, xem tiếp cách [đặt bàn tất niên](/blog/dat-ban-tat-nien/). Nhóm còn cãi nhau chuyện ồn hay yên thì đọc [tất niên công ty ở bar hay nhà hàng](/blog/tat-nien-cong-ty-bar-hay-nha-hang/).
 

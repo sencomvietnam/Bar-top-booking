@@ -39,7 +39,7 @@ Tò mò về bia thủ công, đọc [bia thủ công (craft beer) là gì](/blo
 
 ## Ngồi chill kiểu khác: beach club, lounge, cocktail bar
 
-Nha Trang không có nhiều pub kiểu Ireland hay pub thể thao. Muốn chỗ ngồi thoải mái hơn một quán bia thông thường, ba quán dưới đây là gần nhất.
+Nha Trang không có nhiều pub kiểu Ireland hay pub thể thao. Nếu cần chỗ ngồi thoải mái hơn quán bia thông thường, bạn xem ba quán dưới đây.
 
 ### Sailing Club Nha Trang – ngồi ngay trên bãi cát
 

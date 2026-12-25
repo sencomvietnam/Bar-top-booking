@@ -29,7 +29,7 @@ Hỏi theo thứ tự này cho khỏi sót.
 
 ## Dự báo thời tiết
 
-Đêm 31/12 chưa có dự báo chi tiết. Theo [bản tin xu thế ra ngày 24/12 của Trung tâm Dự báo Khí tượng Thủy văn Quốc gia](https://www.nchmf.gov.vn/kttv/vi-VN/1/ban-tin-du-bao-canh-bao-xu-the-thoi-tiet-tren-dat-lien-thoi-han-den-10-ngay-tu-dem-24-12-den-ngay-03-01-post55159.html), còn có thể đổi:
+Đêm 31/12 chưa có dự báo chi tiết. Dưới đây là [bản tin xu thế ra ngày 24/12 của Trung tâm Dự báo Khí tượng Thủy văn Quốc gia](https://www.nchmf.gov.vn/kttv/vi-VN/1/ban-tin-du-bao-canh-bao-xu-the-thoi-tiet-tren-dat-lien-thoi-han-den-10-ngay-tu-dem-24-12-den-ngay-03-01-post55159.html), từ giờ đến đêm đó vẫn có thể đổi:
 
 - **Hà Nội (Bắc Bộ):** trời rét, có mưa vài nơi. Bản tin không nói riêng đêm 31/12, mưa hay không cũng nên mang áo ấm.
 - **Đà Nẵng (khu vực từ Quảng Trị đến Đà Nẵng):** từ chiều tối 31/12 có mưa rào rải rác, có nơi dông.

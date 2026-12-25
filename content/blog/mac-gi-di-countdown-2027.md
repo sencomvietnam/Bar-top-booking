@@ -1,6 +1,6 @@
 ---
 title: "Mặc gì đi countdown 2027: đủ ấm, đủ lịch sự vào quán"
-description: "Mặc gì đi countdown đêm 31/12 để không lạnh khi đứng ngoài trời và không bị chặn cửa? Gợi ý theo lớp áo, giày, quy định trang phục từng quán đã có nguồn."
+description: "Mặc gì đi countdown đêm 31/12 để không lạnh khi đứng ngoài trời và không bị chặn cửa? Gợi ý theo lớp áo, giày, quy định trang phục của từng quán."
 keyword: "mặc gì đi countdown"
 date: 2026-12-23
 updated: 2026-12-25
