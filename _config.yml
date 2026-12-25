@@ -1,0 +1,22 @@
+# GitHub Pages phục vụ nguyên nhánh main. Tệp này loại nguồn và tài liệu nội bộ khỏi web,
+# khách chỉ tải được trang, ảnh, assets do src/build.mjs sinh ra.
+# KHÔNG thêm lại tệp .nojekyll: có tệp đó thì danh sách dưới đây mất tác dụng, content/data.json lộ ra web.
+# Thêm thư mục hay tệp nguồn mới ở gốc kho thì ghi thêm vào đây.
+exclude:
+  - content
+  - src
+  - scripts
+  - public
+  - node_modules
+  - dist
+  - "*.md"
+  - LICENSE
+  - package.json
+  - package-lock.json
+  # ảnh chụp màn hình cũ ở gốc kho, không trang nào dùng
+  - c-desk.png
+  - c-desk2.png
+  - c-mob.png
+  - h-desk.png
+  - h-mob.png
+  - s-mob.png
