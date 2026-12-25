@@ -3,7 +3,7 @@ title: "Rooftop bar Đà Nẵng: 6 sky bar view sông Hàn, biển Mỹ Khê"
 description: "Rooftop bar Đà Nẵng nào view đẹp? 6 sky bar nhìn sông Hàn, cầu Rồng, biển Mỹ Khê, có hồ bơi vô cực: Sky36, Horizon, Brilliant, Sky 21 kèm giờ mở cửa, mức chi."
 keyword: "rooftop bar đà nẵng"
 date: 2026-11-28
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Đà Nẵng trên cao nhìn ra biển và thành phố"
 tags: [Đà Nẵng, Rooftop, Sky bar]
@@ -11,7 +11,7 @@ city: dn
 bars: [sky36, endless-summer-rooftop-bar-va-lounge-da-nang, brilliant-top-bar, horizon-bar, sky-21-bar-va-bistro, the-top-bar-a-la-carte-da-nang-beach]
 author: "Ban biên tập TopChill"
 ---
-**Rooftop bar Đà Nẵng** chia thành hai nhóm rõ ràng: bên **sông Hàn** (Hải Châu, Sơn Trà) nhìn cầu Rồng, cầu Sông Hàn lên đèn, và bên **biển Mỹ Khê** (Sơn Trà) ngắm biển và hồ bơi vô cực trên mái. Bài này gom 6 rooftop có thật, kèm tầng cao, giờ mở cửa và mức chi tham khảo để bạn chọn đúng view.
+**Rooftop bar Đà Nẵng** chia thành hai nhóm rõ ràng: bên **sông Hàn** (Hải Châu, Sơn Trà) nhìn cầu Rồng, cầu Sông Hàn lên đèn, và bên **biển Mỹ Khê** (Sơn Trà) ngắm biển và hồ bơi vô cực trên mái. Dưới đây mỗi bên có ba quán, cứ chọn view trước rồi so tầng, giờ và mức chi.
 
 **Đi chơi đêm 31/12?** Xem [Countdown 2027 Đà Nẵng](/blog/countdown-da-nang/): ba điểm đếm ngược và hai rooftop đã công bố tiệc.
 

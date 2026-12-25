@@ -3,7 +3,7 @@ title: "Tối nay ở Hải Châu đi bar nào? Chọn theo giờ mở"
 description: "Đang ở Hải Châu, Đà Nẵng: 17:00 uống bia ở Bamboo 2, tối nghe jazz ở The 1920's, 19:00 có Tê, 19:30 có On The Radio. Chọn quán theo giờ và kiểu tối."
 keyword: "tối đi bar nào ở Hải Châu"
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-01-topchill.webp
 coverAlt: "Quầy bar dài và tủ rượu sáng đèn ở Tê Cocktail Bar, Hải Châu, Đà Nẵng"
 tags: [Đà Nẵng, Hải Châu, Nhạc sống]
@@ -11,7 +11,7 @@ city: dn
 bars: [bamboo-2-bar, brilliant-top-bar, united-bar-danang, the-1920-s-lounge, on-the-radio-bar, te-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Rảnh từ 17:00 thì ghé Bamboo 2 uống bia, hoặc lên Brilliant Top Bar ăn tối. Thích jazz thì tới The 1920's Lounge, mở khoảng 18:30–19:00. Thích ban nhạc rock, ballad thì đợi 19:30 vào On The Radio. Muốn nói chuyện bên ly cocktail thì chọn Tê từ 19:00 hoặc United Bar (gọi 0838 000 222 xác nhận giờ). Muốn ngồi khuya thì On The Radio mở tới 02:00.
+> **Trả lời nhanh:** Tối đi bar nào ở Hải Châu còn tuỳ bạn rảnh từ mấy giờ. Từ 17:00 có Bamboo 2 để uống bia, hoặc Brilliant Top Bar để ăn tối. The 1920's Lounge chơi jazz, mở từ 18:30. Tê hợp ngồi nói chuyện bên ly cocktail, mở từ 19:00; United Bar cũng vậy, giờ mở gọi 0838 000 222 xác nhận. On The Radio có ban nhạc rock, ballad từ 19:30 và mở khuya nhất, tới 02:00.
 
 Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nhưng mở lệch giờ nhau. Xem giờ trước rồi mới chọn kiểu quán, bạn sẽ không đứng trước cửa quán chưa mở.
 
@@ -22,11 +22,11 @@ Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nh�
 | Brilliant Top Bar | 16:00–23:00 | Ăn tối ngắm cầu Rồng |
 | Bamboo 2 Bar | 17:00–01:00 (có hôm mở sớm hơn) | Bia, xem thể thao |
 | United Bar | Gọi 0838 000 222 xác nhận giờ | Cocktail, quán ẩn mình |
-| The 1920's Lounge | 18:30 hoặc 19:00–01:30 | Jazz, acoustic, ballad |
+| The 1920's Lounge | 18:30–01:30 | Jazz, acoustic, ballad |
 | On The Radio Bar | 19:30–02:00 | Ban nhạc rock, ballad |
 | Tê Cocktail Bar | 19:00–01:30 | Cocktail, vang, nhóm nhỏ |
 
-Đây là giờ ngày thường. TopChill chưa có giờ đêm 31/12 của các quán, gọi 0838 000 222 để hỏi giúp.
+Đây là giờ ngày thường. Giờ đêm 31/12 của các quán chưa có, gọi 0838 000 222 để hỏi giúp.
 
 ## Từ 17:00: ăn tối trên cao hoặc uống bia
 
@@ -35,9 +35,9 @@ Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nh�
 ![Bàn ngoài trời của Brilliant Top Bar Đà Nẵng nhìn ra sông Hàn và cầu Rồng](/img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-01-topchill.webp)
 *Bàn ngoài trời ở Brilliant.*
 
-[Bamboo 2](/bar/bamboo-2-bar/) thì xuề xòa hơn hẳn. Pub ba tầng làm nhiều bằng tre, tầng trên nhìn ra sông Hàn và cầu Rồng. Khách nước ngoài hay tới đây uống bia, quán có chiếu thể thao. Không khí giản dị, khỏi lo chuyện ăn mặc. Mức chi tham khảo khoảng 400.000–800.000 đồng một người.
+[Bamboo 2](/bar/bamboo-2-bar/) xuề xòa hơn hẳn. Pub ba tầng làm nhiều bằng tre, tầng trên nhìn ra sông Hàn và cầu Rồng. Khách nước ngoài hay tới đây uống bia, quán có chiếu thể thao. Không khí giản dị, khỏi lo chuyện ăn mặc. Mức chi tham khảo khoảng 400.000–800.000 đồng một người.
 
-## 18:30–19:00: nghe nhạc sống
+## Từ 18:30: nghe nhạc sống
 
 [The 1920's Lounge](/bar/the-1920-s-lounge/) và [On The Radio](/bar/on-the-radio-bar/) cùng một chủ nhưng hai kiểu tối khác nhau.
 
@@ -46,16 +46,16 @@ The 1920's đi theo phong cách những năm 1920, tối nào cũng có nhạc j
 ![Khách ngồi dưới quả cầu disco ở The 1920's Lounge Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/the-1920-s-lounge-jazz-bar-da-nang-khong-gian-01-topchill.webp)
 *The 1920's Lounge trong một tối đông khách.*
 
-On The Radio sôi hơn. Quán lấy chủ đề radio cổ, ban nhạc chơi rock, ballad, cả nhạc Anh lẫn nhạc Việt, có đêm open mic cho khách lên hát. Nhóm thích hát theo thì chọn bên này. Muốn xem rõ ban nhạc, xin bàn gần sân khấu; muốn nói chuyện thì ngồi lùi ra sau.
+On The Radio sôi hơn. Quán lấy chủ đề radio cổ, ban nhạc chơi rock, ballad, cả nhạc Anh lẫn nhạc Việt, có đêm open mic cho khách lên hát. Nhóm thích hát theo nên chọn bên này. Muốn xem rõ ban nhạc, xin bàn gần sân khấu; còn muốn nói chuyện, ngồi lùi ra sau.
 
 ![Ca sĩ trên sân khấu và khách giơ tay hát theo ở On The Radio Bar Đà Nẵng](/img/bars/dn/65-on-the-radio-bar/on-the-radio-bar-pub-da-nang-khong-gian-02-topchill.webp)
 *Sân khấu On The Radio.*
 
 ## Từ 19:00: cocktail và nói chuyện
 
-[United Bar](/bar/united-bar-danang/) là quán cocktail kiểu ẩn mình, giờ mở cửa các nguồn ghi khác nhau nên gọi 0838 000 222 xác nhận giờ trước khi đi. Mặt tiền nhỏ như một xe bánh mì, bên trong là tường gạch, gác gỗ, tông màu tối ấm cúng. Quán nhỏ, nên đi hai đến bốn người là vừa.
+[United Bar](/bar/united-bar-danang/) là quán cocktail kiểu ẩn mình, giờ mở cửa chưa rõ, nên gọi 0838 000 222 xác nhận giờ trước khi đi. Mặt tiền nhỏ như một xe bánh mì, bên trong là tường gạch, gác gỗ, tông màu tối ấm cúng. Quán nhỏ, nên đi hai đến bốn người là vừa.
 
-[Tê](/bar/te-cocktail-bar/) ở tầng 3, kín đáo, mạnh về cocktail và rượu vang. Lần đầu tới dễ đi quá, nhớ hỏi rõ lối lên khi đặt bàn. Đi hai người thì ngồi quầy, vừa nói chuyện vừa xem bartender pha. Quán hợp cặp đôi hoặc nhóm nhỏ hơn là đi đoàn đông.
+[Tê](/bar/te-cocktail-bar/) ở tầng 3, kín đáo, mạnh về cocktail và rượu vang. Lần đầu tới dễ đi quá, nhớ hỏi rõ lối lên khi đặt bàn. Đi hai người, ngồi quầy là hợp, vừa nói chuyện vừa xem bartender pha. Quán hợp cặp đôi hoặc nhóm nhỏ hơn là đi đoàn đông.
 
 ![Khách ngồi dọc quầy bar trước tủ rượu ở Tê Cocktail Bar, Đà Nẵng](/img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-04-topchill.webp)
 *Khách ngồi dọc quầy bar ở Tê.*
@@ -65,13 +65,13 @@ On The Radio sôi hơn. Quán lấy chủ đề radio cổ, ban nhạc chơi roc
 - **Nhẹ nhàng:** 18:00 ăn tối ở Brilliant, 20:30 qua The 1920's nghe jazz.
 - **Vui hơn:** 18:00 uống bia ở Bamboo 2, 20:30 sang On The Radio nghe ban nhạc tới khuya.
 
-Đi hai chỗ thì giữ bàn ở chỗ thứ hai, vì lúc bạn tới quán đã đông.
+Đi hai chỗ, nhớ giữ bàn ở chỗ thứ hai, vì lúc bạn tới quán đã đông.
 
 ## Mẫu tin nhắn đặt bàn
 
 > “Mình đang ở Hải Châu, tối [ngày] đi [số người] người, tới [tên quán] khoảng [giờ]. Muốn ngồi [gần sân khấu/chỗ dễ nói chuyện/nhìn sông]. Tối đó mấy giờ có nhạc, quán nhận khách cuối lúc nào?”
 
-Xem hết quán trong khu ở [bar Hải Châu](/bar-hai-chau/), cả thành phố ở [bar Đà Nẵng](/bar-da-nang/). Muốn nghe nhạc sống thì có thêm danh sách [bar nhạc sống](/blog/bar-nhac-song/); chuyên cocktail thì đọc [cocktail bar Đà Nẵng](/blog/cocktail-bar-da-nang/).
+Xem hết quán trong khu ở [bar Hải Châu](/bar-hai-chau/), cả thành phố ở [bar Đà Nẵng](/bar-da-nang/). Tối nghe nhạc sống có thêm danh sách [bar nhạc sống](/blog/bar-nhac-song/), còn tối chuyên cocktail thì đọc [cocktail bar Đà Nẵng](/blog/cocktail-bar-da-nang/).
 
 ## Câu hỏi thường gặp
 
@@ -79,10 +79,10 @@ Xem hết quán trong khu ở [bar Hải Châu](/bar-hai-chau/), cả thành ph�
 Có. Bamboo 2 đón khách từ 17:00, Brilliant Top Bar từ 16:00 ngày thường.
 
 ### Quán nào mở muộn nhất?
-On The Radio, tới 02:00 ngày thường. Bamboo 2 có nguồn ghi tới 01:00, có nguồn ghi cuối tuần tới 03:00, nên gọi hỏi trước nếu định ngồi khuya.
+On The Radio, tới 02:00 ngày thường. Bamboo 2 đóng khoảng 01:00, có tin cuối tuần mở tới 03:00, nên gọi hỏi trước nếu định ngồi khuya.
 
 ### Muốn nghe jazz thì tới đâu?
-The 1920's Lounge, mở khoảng 18:30–19:00. Hỏi trước giờ ban nhạc lên sân khấu.
+The 1920's Lounge, mở từ 18:30. Hỏi trước giờ ban nhạc lên sân khấu.
 
 ### Tới sát giờ đóng cửa còn được nhận không?
 Không chắc. Nhiều quán ngừng nhận khách trước giờ đóng, nên tới sớm hơn ít nhất một tiếng.

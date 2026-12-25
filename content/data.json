@@ -4266,7 +4266,35 @@
           "title": "Horizon Bar – Rooftop bar Đà Nẵng – ảnh 5/5 | TopChill",
           "caption": "Không gian Horizon Bar, rooftop bar ở Sơn Trà, Đà Nẵng – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Horizon Bar có khu trong nhà vách kính và sân hiên ngoài trời cạnh hồ bơi vô cực ở tầng 36, nhìn được cả biển lẫn thành phố. Trời mưa hoặc gió lớn thì xin bàn trong nhà.",
+          "Đêm 31/12/2026 quán có tiệc đếm ngược trên tầng thượng, bắt đầu từ 21:00."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Đà Nẵng",
+          "blog/countdown-da-nang/"
+        ],
+        "price": "Khoảng 500.000đ–1.200.000đ mỗi người là ước tính của TopChill cho ngày thường, chưa có bảng giá do quán công bố. Đêm 31/12/2026 có giá vé riêng, xem ở phần câu hỏi bên dưới.",
+        "src": [
+          {
+            "n": "Da Nang Leisure",
+            "u": "https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027"
+          },
+          {
+            "n": "Visit Da Nang",
+            "u": "https://visitdanang.org/new-years-eve-da-nang/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Tiệc đếm ngược 31/12/2026 ở Horizon Bar giá bao nhiêu?",
+            "a": "1.500.000đ mỗi khách, đã gồm thuế phí, đồ uống không giới hạn. Tiệc bắt đầu 21:00. Giờ kết thúc hai nguồn ghi khác nhau (nửa đêm hoặc 01:00), bạn gọi 0838 000 222 để hỏi lại cùng chỗ còn trống."
+          }
+        ]
+      }
     },
     {
       "id": 58,
@@ -4355,7 +4383,7 @@
           "Xem bài Countdown 2027 Đà Nẵng",
           "blog/countdown-da-nang/"
         ],
-        "price": "Khoảng 400.000đ–1.000.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 400.000đ–1.000.000đ mỗi người là ước tính của TopChill. Menu trên trang khách sạn (bản đăng 03/2024) ghi cocktail 169.000đ–219.000đ, bia 49.000đ–119.000đ; giá có thể đã đổi.",
         "src": [
           {
             "n": "trang chính thức Brilliant Hotel, mục Brilliant Top Bar",
@@ -4750,13 +4778,17 @@
         "notes": [
           "Quán hợp với nhóm bạn và khách du lịch muốn một đêm nhạc sôi động, ngồi lại đến gần sáng.",
           "Quán hơi nhỏ, có DJ, bàn bi-a và nhạc chủ yếu là pop thương mại, hip-hop, nhạc cũ.",
-          "Một số khách nhận xét nhạc khá to và có đêm khá vắng. Muốn biết tối nào đông, bạn hỏi tổng đài TopChill trước khi đi."
+          "Có khách nhận xét nhạc khá to và có đêm khá vắng. Muốn biết tối nào đông, bạn hỏi tổng đài TopChill trước khi đi."
         ],
         "link": [
           "Xem bài bar ở Sơn Trà, Đà Nẵng",
           "blog/bar-son-tra-da-nang/"
         ],
         "src": [
+          {
+            "n": "trang web New Golden Pine",
+            "u": "https://goldenpinedanang.vn/"
+          },
           {
             "n": "gtrip.vn, bài tổng hợp bar Đà Nẵng (23/05/2026)",
             "u": "https://gtrip.vn/travel-blogs/bars-in-da-nang"
@@ -4773,7 +4805,7 @@
         "faq": [
           {
             "q": "New Golden Pine mở cửa từ mấy giờ đến mấy giờ?",
-            "a": "Hai trang du lịch đều ghi quán mở 20:00–04:00. Quán chưa có trang chính thức để đối chiếu, nên ngày lễ bạn hỏi lại 0838 000 222 trước khi đi."
+            "a": "Trang web của quán ghi mở hằng ngày 20:00–04:00, trùng với hai trang du lịch. Ngày lễ giờ có thể khác, bạn hỏi lại 0838 000 222 trước khi đi."
           },
           {
             "q": "Quán chơi nhạc gì, có chỗ chơi bi-a không?",
@@ -4781,10 +4813,10 @@
           },
           {
             "q": "Quán có đêm ladies' night không?",
-            "a": "Có, theo một trang du lịch, nhưng trang đó không ghi thứ mấy trong tuần hay ưu đãi gì. Bạn hỏi tổng đài TopChill lịch tuần này khi đặt bàn."
+            "a": "Có. Trang của quán từng đăng Ladies Night vào thứ Tư (08/7 và 26/8/2026), chưa thấy lịch tháng này. Bạn hỏi tổng đài TopChill lịch tuần này khi đặt bàn."
           }
         ],
-        "hoursNote": "hai trang du lịch ghi 20:00 – 04:00, TopChill chưa xác nhận được với quán"
+        "hoursNote": "trang web của quán ghi 20:00 – 04:00 hằng ngày"
       }
     },
     {
@@ -5867,7 +5899,7 @@
         "notes": [
           "Quán hợp với nhóm nhỏ và cặp đôi muốn uống cocktail ngắm phố cổ Hà Nội từ trên cao. Điều cần biết trước: sân thượng ngoài trời không có mái che, và quán chỉ phục vụ khách từ 18 tuổi.",
           "Quán mở 17:00–24:00 hằng ngày, happy hour 17:00–18:30 cho một số đồ uống, thứ Bảy có violin sống 20:00–22:00. Muốn ngồi sát lan can lúc hoàng hôn, bạn nên đặt trước.",
-          "Cọc và mức chi tối thiểu nếu có (dịp Giáng sinh, Năm mới) là quy định riêng của quán, không liên quan đến đặt bàn qua TopChill."
+          "Đêm 31/12/2026 quán có tiệc đếm ngược 17:00–01:00, bán combo và vé đứng riêng. Đây là quy định của quán, không liên quan đến đặt bàn qua TopChill."
         ],
         "link": [
           "Xem các điểm Countdown 2027 ở Hà Nội",
@@ -5878,6 +5910,10 @@
           {
             "n": "Lighthouse Sky Bar (skybars.vn, trang liên kết từ La Siesta Hotels)",
             "u": "https://skybars.vn/lighthouse-sky-bar/"
+          },
+          {
+            "n": "La Siesta Hotels, trang đếm ngược 31/12/2026",
+            "u": "https://countdown.lasiestahotels.com/lighthouse-sky-bar"
           },
           {
             "n": "The Rooftop Guide",
@@ -5895,7 +5931,7 @@
           },
           {
             "q": "Quán có thu cọc hay chi tối thiểu không?",
-            "a": "Theo trang của quán, ngày thường không yêu cầu cọc hay mức chi tối thiểu. Dịp Giáng sinh, Năm mới có thể áp dụng, tiền cọc dịp lễ không hoàn lại và trang chưa nêu số tiền. Đây là quy định của quán, khác với đặt bàn qua TopChill không cọc."
+            "a": "Theo trang của quán, ngày thường không yêu cầu cọc hay mức chi tối thiểu. Riêng đêm 31/12/2026 quán bán combo từ 6.000.000đ cho 2 khách và vé đứng 1.000.000đ, đã gồm VAT và phí phục vụ, trả đủ trước và không hoàn sau 14:00 ngày 23/12. Đây là quy định của quán, khác với đặt bàn qua TopChill không cọc."
           },
           {
             "q": "Đặt bàn giữ đến mấy giờ?",
@@ -6064,7 +6100,31 @@
           "title": "The Summit (Pan Pacific Hanoi) – Lounge Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian The Summit (Pan Pacific Hanoi), lounge ở Ba Đình, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "The Summit ở tầng 20 khách sạn Pan Pacific Hanoi, nhìn ra Hồ Tây, hồ Trúc Bạch và sông Hồng. Hợp buổi hẹn, tiếp khách hoặc nhóm nhỏ muốn ngồi ngắm thành phố.",
+          "Đêm 31/12/2026 quán có tiệc Midnight Rouge trên tầng thượng, từ 21:30 đến 00:30."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Hà Nội",
+          "blog/countdown-ha-noi/"
+        ],
+        "price": "Khoảng 450.000đ–1.150.000đ mỗi người là ước tính của TopChill cho ngày thường, chưa có bảng giá do quán công bố. Đêm 31/12/2026 bán theo gói riêng, xem ở phần câu hỏi bên dưới.",
+        "src": [
+          {
+            "n": "CafeF",
+            "u": "https://cafef.vn/mot-khach-san-ben-ho-tay-to-chuc-dai-tiec-don-mua-le-hoi-cuoi-nam-khach-duoc-thuong-thuc-do-uong-khong-gioi-han-ngam-phao-hoa-tu-tang-20-18826122211131556.chn"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Tiệc Midnight Rouge ở The Summit giá bao nhiêu?",
+            "a": "2.899.000đ mỗi người, chưa gồm thuế và phí. Gói có đồ uống không giới hạn gồm bia, whisky, rượu mạnh, cocktail, vang, vang sủi, và có bốc thăm. Thông tin theo báo CafeF; gọi 0838 000 222 để hỏi chỗ còn trống."
+          }
+        ]
+      }
     },
     {
       "id": 79,
@@ -6143,7 +6203,7 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-25",
         "notes": [
           "Quán mở từ 16:00 nên hợp ngồi chờ hoàng hôn trên phố cổ. Bếp nhận món cuối lúc 21:30, quầy nhận đồ uống cuối lúc 23:30; muốn ăn tối thì bạn nên đến trước 21:00.",
           "Thực đơn có món Việt để ăn tối. Đêm 31/12/2026 quán có tiệc đếm ngược riêng."
@@ -6157,6 +6217,24 @@
           {
             "n": "trang chính thức Cloud Sky Bar",
             "u": "https://cloudskybar.com/"
+          },
+          {
+            "n": "trang tiệc 31/12 của Cloud Sky Bar",
+            "u": "https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html"
+          },
+          {
+            "n": "sơ đồ chỗ đêm 31/12 của Cloud Sky Bar",
+            "u": "https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Cloud Sky Bar đêm 31/12/2026 có gì, giá bao nhiêu?",
+            "a": "Quán tổ chức Countdown Fireworks Party: DJ từ 21:00, bốc thăm 23:00–23:30, đếm ngược lúc 23:59, DJ tiếp đến 01:30. Theo sơ đồ chỗ quán đăng, xem ngày 25/12/2026, bàn ngoài trời đã hết. Khu trong nhà còn bàn, combo 2 người từ 3.199.000đ, bàn 3–4 người từ 5.799.000đ; quán ghi khu này yên tĩnh, ngồi xem pháo hoa, tiệc đếm ngược không diễn ra ở đây. Vé đứng ngoài trời 825.000đ kèm một ly bia, số vé có hạn. Gọi 0838 000 222 để hỏi chỗ còn trống."
+          },
+          {
+            "q": "Giá tiệc 31/12 ở Cloud Sky Bar đã gồm thuế và phí chưa?",
+            "a": "Chưa. Bảng giá của quán ghi cộng thêm 10% VAT và 15% phí dịch vụ. Trả bằng thẻ cộng thêm 5%, mang rượu theo tính phí mở 500.000đ mỗi chai."
           }
         ]
       }
@@ -6925,7 +7003,7 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-25",
         "notes": [
           "Angelina có sân hiên, quầy bar tầng trệt, phòng ăn ở tầng trên và một lounge riêng cho whisky, xì gà. Đồ ăn khuya phục vụ từ 22:30 đến 00:30.",
           "Bếp theo hướng Nam Âu và Địa Trung Hải, có burger, trứng cá muối và bò Wagyu Tomahawk để chia."
@@ -6939,6 +7017,20 @@
           {
             "n": "trang chính thức Sofitel Legend Metropole Hanoi",
             "u": "https://www.sofitel-legend-metropole-hanoi.com/dining/angelina/"
+          },
+          {
+            "n": "trang lễ hội cuối năm Sofitel Legend Metropole",
+            "u": "https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Angelina có tiệc đếm ngược 31/12/2026 không?",
+            "a": "Có. Tiệc bắt đầu từ 22:30, có DJ chơi trực tiếp và bốc thăm. Giá 6.600.000đ cho một gói bàn, gồm một chai champagne hoặc vang, đĩa trái cây và đĩa thịt nguội, phô mai. Muốn ăn tối thì có thực đơn 6 món từ 18:00, giá 5.000.000đ mỗi người, hoặc 6.900.000đ kèm gói vang. Khách sạn yêu cầu đặt trước và thanh toán trước cho các chương trình ngày 31/12. Gọi 0838 000 222 để hỏi bàn còn trống."
+          },
+          {
+            "q": "Giá đêm 31/12 ở Angelina đã gồm phí chưa?",
+            "a": "Chưa. Khách sạn ghi giá chưa gồm 5% phí phục vụ và thuế."
           }
         ]
       }
@@ -7007,7 +7099,35 @@
           "credit": "wowweekend.vn",
           "source": "https://wowweekend.vn/kham-pha-giac-mo-anh-sang-huyen-ao-va-mua-le-hoi-dieu-ky-tai-metropole-ha-noi.html"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Le Club Bar hợp người thích ngồi nghe nhạc hơn là quẩy: jazz và swing chơi từ 20:00, thứ Ba đến Chủ nhật, trong không gian nhìn ra vườn khách sạn.",
+          "Đêm 31/12/2026 quán phục vụ buffet tối từ 18:30. Muốn đếm ngược có DJ thì Angelina trong cùng khách sạn mở tiệc từ 22:30."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Hà Nội",
+          "blog/countdown-ha-noi/"
+        ],
+        "price": "Khoảng 350.000đ–750.000đ mỗi người là ước tính của TopChill cho ngày thường, chưa có bảng giá do quán công bố. Đêm 31/12/2026 có giá buffet riêng, xem ở phần câu hỏi bên dưới.",
+        "src": [
+          {
+            "n": "trang chính thức Sofitel Legend Metropole Hanoi",
+            "u": "https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/"
+          },
+          {
+            "n": "trang Le Club Bar của khách sạn",
+            "u": "https://www.sofitel-legend-metropole-hanoi.com/dining/le-club-bar/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Buffet đêm 31/12/2026 ở Le Club Bar bao nhiêu tiền?",
+            "a": "4.600.000đ mỗi người, hoặc 5.700.000đ nếu chọn gói vang không giới hạn. Buffet phục vụ từ 18:30. Giá chưa gồm 5% phí phục vụ và thuế. Khách sạn yêu cầu đặt trước và thanh toán trước cho các chương trình ngày 31/12. Gọi 0838 000 222 để hỏi bàn còn trống."
+          }
+        ]
+      }
     },
     {
       "id": 90,
@@ -9908,7 +10028,7 @@
         "minSpend": "bàn đứng từ 1.000.000đ (đến 5 khách), sofa từ 4.000.000đ (đến 10 khách), bàn VIP từ 6.000.000đ (đến 12 khách)"
       },
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-25",
         "notes": [
           "Giờ trên là của Rooftop Beach Club. Skydeck 360° và Skywalk đóng lúc 23:30, nhà hàng Lá Kitchen đóng lúc 22:00. Khách dưới 18 tuổi không vào Rooftop Beach Club sau 21:00.",
           "Vé vào cửa bán tại quầy tầng 43, gồm Skydeck, Skywalk và một ly nước chào; không bán vé trước qua mạng. Hồ bơi chỉ để ngắm, không bơi. Có chỗ gửi xe máy, không có bãi ô tô."
@@ -9922,6 +10042,16 @@
           {
             "n": "trang chính thức Skylight Nha Trang",
             "u": "https://skylightnhatrang.com/faq/"
+          },
+          {
+            "n": "trang đêm giao thừa của Skylight",
+            "u": "https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Skylight Nha Trang mở mấy giờ đêm 31/12/2026?",
+            "a": "Quán mở từ 17:00 đến 01:00. Có DJ, vũ công và đếm ngược; pháo hoa thành phố bắn lúc nửa đêm, nhìn được từ tầng 43. Muốn ngắm hoàng hôn cuối năm thì đến lúc mở cửa, mặt trời lặn khoảng 17:20. Quán khuyên đặt chỗ trước, bạn gọi 0838 000 222."
           }
         ]
       }
@@ -10010,7 +10140,7 @@
         "notes": [
           "Quán hợp với cặp đôi hoặc nhóm nhỏ muốn ngồi yên hơn các beach club để ngắm vịnh. Điều cần biết trước: quán mở 17:00–00:00 và Sheraton ghi dress code smart casual.",
           "Từ tầng 28, tầm nhìn khoảng 270 độ ra cả bờ biển lẫn đèn thành phố, đẹp lúc hoàng hôn chuyển sang tối.",
-          "Một số khách nhận xét từng bị nhắc vì mặc áo sát nách dù không thấy biển báo, và có khách kể quầy bắt đầu dọn khoảng 22:30 khi vắng, nên bạn đừng đến quá muộn."
+          "Có khách kể không được ở lại vì mặc áo sát nách, dù không thấy thông báo trước."
         ],
         "link": [
           "Xem bài Countdown 2027 Nha Trang",
@@ -10038,11 +10168,11 @@
         "faq": [
           {
             "q": "Altitude có dress code không, áo sát nách có vào được không?",
-            "a": "Trang Sheraton Nha Trang ghi dress code smart casual, chưa nói rõ về áo sát nách, quần short hay dép. Một số khách nhận xét từng bị nhắc vì áo sát nách. Để chắc, bạn nên mặc áo có tay và giày hoặc sandal gọn gàng."
+            "a": "Trang Sheraton Nha Trang ghi dress code smart casual, chưa nói rõ về áo sát nách, quần short hay dép. Có khách kể không được ở lại vì áo sát nách. Để chắc, bạn nên mặc áo có tay và giày hoặc sandal gọn gàng."
           },
           {
             "q": "Quán mở cửa mấy giờ, đặt bàn ở đâu?",
-            "a": "Trang Sheraton ghi quán mở hằng ngày 17:00–00:00 và có mục tìm bàn trên trang của khách sạn. Một số khách nhận xét tối đông nên đặt trước."
+            "a": "Trang Sheraton ghi quán mở hằng ngày 17:00–00:00 và có mục tìm bàn trên trang của khách sạn. Có khách khuyên đặt trước vì buổi tối đông."
           },
           {
             "q": "Mấy giờ lên thì thấy cảnh đẹp nhất?",
@@ -10127,14 +10257,14 @@
         "notes": [
           "Quán hợp với nhóm bạn muốn ghé từ sáng đến khuya: ban ngày nằm ghế tắm nắng sát biển, tối chuyển sang nhạc DJ. Quán mở 07:00–02:00 hằng ngày.",
           "Tiệc bãi biển diễn ra vào tối thứ Sáu và thứ Bảy. Dịp lễ có nhạc sống, múa lửa, DJ và MC.",
-          "Web quán đã đăng tiệc bãi biển đêm đếm ngược 31/12/2026, có ban nhạc sống và DJ.",
-          "Một số khách nhận xét buổi tối có thu vé vào cửa kèm một đồ uống và ghế sát biển nhanh hết, nên đến sớm."
+          "Quán đã đăng trên Instagram tiệc bãi biển đêm đếm ngược 31/12/2026, có ban nhạc sống và DJ.",
+          "Có khách kể buổi tối quán thu vé vào cửa kèm một đồ uống, nên hỏi trước khi đi."
         ],
         "link": [
           "Xem bài Countdown 2027 Nha Trang",
           "blog/countdown-nha-trang/"
         ],
-        "price": "Khoảng 450.000đ–950.000đ mỗi người là ước tính của TopChill. Chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 450.000đ–950.000đ mỗi người là ước tính của TopChill. Menu bar trên trang quán (bản đăng 01/2025) ghi cocktail 210.000đ, bia từ 60.000đ, chưa gồm 10% VAT và 5% phí phục vụ.",
         "src": [
           {
             "n": "trang chính thức Sailing Club Nha Trang",
@@ -10160,11 +10290,11 @@
           },
           {
             "q": "Buổi tối có thu vé vào cửa không?",
-            "a": "Quán chưa công bố mức vé trên web. Một số khách nhận xét buổi tối có vé vào cửa kèm một đồ uống. Vé này do quán thu, không phải phí đặt bàn của TopChill."
+            "a": "Quán chưa công bố mức vé trên web. Có khách kể buổi tối phải mua vé vào cửa kèm một đồ uống. Vé này do quán thu, không phải phí đặt bàn của TopChill."
           },
           {
             "q": "Trời mưa có chỗ ngồi không?",
-            "a": "Quán chưa công bố cách xử lý khi mưa. Một số khách mô tả quán có cả bàn bán trong nhà có mái che, bàn bên hồ bơi và bàn ngoài bãi biển với ghế đậu."
+            "a": "Quán chưa công bố cách xử lý khi mưa. Có khách mô tả quán có cả bàn bán trong nhà có mái che, bàn bên hồ bơi và bàn ngoài bãi biển với ghế đậu."
           }
         ]
       }
@@ -11460,6 +11590,30 @@
           "Bãi biển hướng hoàng hôn",
           "Có nhạc sống và sự kiện buổi tối"
         ]
+      },
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "OCSEN nằm sát biển Bãi Trường, bàn ghế gỗ và ghế lười hướng ra biển, hợp đi từ chiều để ngắm hoàng hôn. Buổi tối có múa lửa.",
+          "Đêm 31/12/2026 quán làm tiệc dài từ 16:00 đến 06:00 sáng 01/01/2027."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Phú Quốc",
+          "blog/countdown-phu-quoc/"
+        ],
+        "price": "Khoảng 350.000đ–950.000đ mỗi người là ước tính của TopChill cho ngày thường, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "trang sự kiện của OCSEN",
+            "u": "https://www.ocsenbeachbar.com/event-details/nye-31-dec-2026-ocsen-beach-bar-club"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Còn vé đêm 31/12/2026 ở OCSEN không?",
+            "a": "Vé bán trên trang của quán đã hết, trang ghi ngừng nhận đăng ký khi TopChill xem ngày 25/12/2026. Gọi 0838 000 222 trước khi đi để hỏi quán còn nhận khách đến trực tiếp không, đừng ra thẳng quán khi chưa có xác nhận."
+          }
+        ]
       }
     },
     {
@@ -11633,7 +11787,7 @@
       },
       "hoursKnown": true,
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-25",
         "notes": [
           "INK 360 mở đúng giờ hoàng hôn, nên đến sớm để chọn chỗ nhìn ra biển. Khu nghỉ dưỡng lưu ý giờ phục vụ có thể đổi theo lượng khách lưu trú.",
           "Cocktail riêng dùng nguyên liệu trên đảo, có champagne bán theo ly."
@@ -11647,6 +11801,16 @@
           {
             "n": "trang chính thức InterContinental Phu Quoc Long Beach",
             "u": "https://phuquoc.intercontinental.com/dining/ink-360/"
+          },
+          {
+            "n": "chương trình lễ hội 2026–2027 của InterContinental Phu Quoc",
+            "u": "https://phuquoc.intercontinental.com/festive-2026-2027/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "INK 360 đêm 31/12/2026 giá bao nhiêu?",
+            "a": "Khu nghỉ dưỡng InterContinental công bố đêm đếm ngược ở INK 360 từ 21:00 ngày 31/12/2026, giá 2.200.000đ mỗi khách, chưa gồm thuế và phí. Gọi 0838 000 222 để hỏi chỗ còn trống."
           }
         ]
       }
@@ -11743,7 +11907,7 @@
         ]
       },
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-25",
         "hoursNote": "web quán ghi cả khu mở 06:30 – 23:30 hằng ngày, riêng Beach Club 11:00 – 22:00",
         "notes": [
           "Quán cách Dương Đông và An Thới khoảng 15–20 phút xe. Tiệc hồ bơi diễn ra thứ Sáu và thứ Bảy từ 15:00 đến 18:00.",
@@ -11758,6 +11922,20 @@
           {
             "n": "trang chính thức Sailing Club Phu Quoc",
             "u": "https://sailingclubphuquoc.com/"
+          },
+          {
+            "n": "trang chương trình của Sailing Club Phu Quoc",
+            "u": "https://sailingclubphuquoc.com/offers/"
+          },
+          {
+            "n": "Phu Quoc Pulse, bài tiệc 31/12",
+            "u": "https://phuquocpulse.com/post/cmwj3wxl4000tl708fao2hu8i?locale=en"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Sailing Club Phu Quoc đêm 31/12/2026 có gì?",
+            "a": "Quán có tiệc \"Sail into 2027, Together\": ăn tối từ 19:30 đến 22:30, múa lúc 23:30, múa lửa lúc 23:45, sau đó đếm ngược và tiệc đến 03:00. Giá đăng cho giai đoạn 15–31/12: người lớn chỉ ăn tối 2.000.000đ, ăn tối kèm đồ uống không giới hạn 2.800.000đ, trẻ 5–12 tuổi 1.000.000đ. Trang quán không nói giá đã gồm thuế phí hay chưa. Gọi 0838 000 222 để hỏi chỗ còn trống."
           }
         ]
       }
@@ -12167,7 +12345,31 @@
           "title": "Sunset Beach Bar & Restaurant – Beach club Phú Quốc – ảnh 5/5 | TopChill",
           "caption": "Không gian Sunset Beach Bar & Restaurant, beach club ở Dương Đông, Phú Quốc – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Sunset Beach Bar vừa là nhà hàng vừa là bar bên biển, có hàng dừa và món Việt như bánh xèo hải sản. Hợp nhóm muốn ăn tối rồi ngồi lại uống, gần trung tâm Dương Đông.",
+          "Đêm 31/12/2026 quán mở tiệc đếm ngược từ 16:30, không bán vé vào cửa."
+        ],
+        "link": [
+          "Xem bài Countdown 2027 Phú Quốc",
+          "blog/countdown-phu-quoc/"
+        ],
+        "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill cho ngày thường, chưa có bảng giá do quán công bố.",
+        "src": [
+          {
+            "n": "Phu Quoc Pulse",
+            "u": "https://phuquocpulse.com/post/cmxliwutl0001zs1wgm9lkllz?locale=en"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Đêm 31/12/2026 vào Sunset Beach Bar có mất vé không?",
+            "a": "Không, quán thông báo vào cửa miễn phí. Chương trình từ 16:30 tới khuya, có nhạc sống, DJ, múa lửa và pháo hoa lúc nửa đêm. Muốn chắc có bàn thì gọi 0838 000 222 trước."
+          }
+        ]
+      }
     },
     {
       "id": 149,
@@ -14282,7 +14484,7 @@
           "Xem các điểm Countdown 2027 ở Sài Gòn",
           "blog/countdown-sai-gon/"
         ],
-        "price": "Khoảng 350.000đ–1.250.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố. Menu trên trang đặt bàn của quán ghi giá chưa gồm 10% VAT và 5% phí phục vụ. Đêm 31/12/2026 quán bán vé vào cửa riêng 1.500.000đ, đã gồm thuế và phí.",
+        "price": "Khoảng 350.000đ–1.250.000đ mỗi người là ước tính của TopChill. Menu trên trang đặt bàn của quán ghi cocktail 350.000đ, bia 200.000đ–250.000đ, chưa gồm 10% VAT và 5% phí phục vụ. Đêm 31/12/2026 quán bán vé vào cửa riêng 1.500.000đ, đã gồm thuế và phí.",
         "src": [
           {
             "n": "Trang sự kiện của Chill Skybar",
@@ -14308,7 +14510,7 @@
           },
           {
             "q": "Đặt bàn ở Chill Skybar thế nào, có cọc không?",
-            "a": "Trang đặt bàn riêng của quán chỉ nhận đặt bàn cho gói chai (bottle service) và có khoản cọc riêng của quán. Khách uống cocktail hoặc bia lẻ được khuyên đến trực tiếp. Quy định này là của quán, khác với việc đặt bàn qua TopChill không cọc; bạn nên báo rõ nhu cầu khi đặt để được xác nhận chỗ."
+            "a": "Trang đặt bàn riêng của quán chỉ nhận đặt gói chai (bottle service); khách chốt gói chai đêm 31/12 có khoản cọc riêng của quán. Khách uống cocktail hoặc bia lẻ được khuyên đến trực tiếp. Quy định này là của quán, khác với việc đặt bàn qua TopChill không cọc; bạn nên báo rõ nhu cầu khi đặt để được xác nhận chỗ."
           },
           {
             "q": "Đêm 31/12/2026 vé vào quán bao nhiêu?",
@@ -14402,7 +14604,7 @@
         "openDays": "thứ Sáu và thứ Bảy đến 01:00"
       },
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-25",
         "ld": [
           "Mo-Th 15:00-00:00",
           "Fr-Sa 15:00-01:00",
@@ -14421,6 +14623,16 @@
           {
             "n": "trang chính thức Hôtel des Arts Saigon",
             "u": "https://hoteldesartssaigon.com/dining/social-club-rooftop-bar/"
+          },
+          {
+            "n": "chương trình cuối năm Hôtel des Arts Saigon",
+            "u": "https://www.hoteldesartssaigon.com/festive-season-2026/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Vé Countdown 2027 ở Social Club Rooftop Bar bao nhiêu?",
+            "a": "Vé vào cửa 3.500.000đ mỗi người, đã gồm thuế, phí phục vụ và 2 đồ uống. Đặt bàn thì mức chi tối thiểu 20.000.000đ mỗi bàn, chưa gồm thuế và phí. Tiệc mở từ 21:00 ngày 31/12/2026. Gọi 0838 000 222 để hỏi chỗ còn trống."
           }
         ]
       }
@@ -14507,7 +14719,7 @@
         "notes": [
           "Quán hợp với khách thích không khí khách sạn lịch sử và nhạc sống hơn là đêm club ồn ào. Điều cần biết trước: quán vừa mở lại từ 28/9/2026 sau thời gian đóng cửa cải tạo.",
           "Chiều có chương trình xe đẩy cocktail Ritual 1959 kèm DJ từ 17:45 đến 19:45. Tối có ban nhạc sống, thứ Hai đến thứ Bảy 20:00–22:30, Chủ nhật 20:00–22:00.",
-          "Trang khách sạn chưa công bố bảng giá hay quy định trang phục. Một số khách nhận xét giá đồ uống cao, nên hỏi lại tổng đài TopChill về mức chi trước khi đi."
+          "Menu trên trang khách sạn ghi cocktail đặc trưng 280.000đ, bia từ 150.000đ, chưa gồm 5% phí phục vụ và thuế. Một số khách nhận xét giá đồ uống cao."
         ],
         "link": [
           "Xem bài bar có nhạc sống",
@@ -14534,7 +14746,7 @@
           },
           {
             "q": "Muốn đi lúc hoàng hôn thì có gì?",
-            "a": "Quán có chương trình Ritual 1959: xe đẩy cocktail kèm nhạc DJ, hằng ngày 17:45–19:45. Khách sạn chưa ghi giá của chương trình này."
+            "a": "Quán có chương trình Ritual 1959: xe đẩy cocktail kèm nhạc DJ, hằng ngày 17:45–19:45. Khách sạn chưa ghi giá riêng của chương trình này."
           },
           {
             "q": "Quán có đóng cửa sửa chữa không?",
@@ -15633,7 +15845,7 @@
         },
         {
           "src": "/img/bars/sg/186-dot-bar-drinkery-kitchen/dot-bar-drinkery-va-kitchen-cocktail-bar-sai-gon-khong-gian-10-topchill.webp",
-          "alt": "Quầy bar ánh đỏ với đèn neon Stay True và khách ngồi quanh quầy ở Dot Bar, Sài Gòn",
+          "alt": "Quầy bar ánh đỏ với đèn neon Stay True và khách ngồi quanh quầy ở Dot Bar Drinkery & Kitchen, Sài Gòn",
           "title": "Dot Bar Drinkery & Kitchen – Cocktail bar Sài Gòn – quầy bar | TopChill",
           "caption": "Quầy bar với đèn neon Stay True ở Dot Bar Drinkery & Kitchen, Sài Gòn (ảnh quán đăng)",
           "credit": "Dot Bar Drinkery & Kitchen (Google Maps)",
@@ -19897,9 +20109,9 @@
         "checked": "2026-12-25",
         "notes": [
           "Quán hợp với nhóm bạn từ 18 tuổi muốn một đêm club có DJ, sân khấu và laser. Bạn cần mang giấy tờ tùy thân và ăn mặc smart casual.",
-          "Trang giới thiệu quán và VinWonders đều ghi quán mở 19:30–03:00 mỗi đêm. Nhạc gồm EDM, hip-hop, house, tech-house và V-music.",
-          "Tối thứ Sáu, thứ Bảy và đêm có nghệ sĩ khách mời, trang giới thiệu khuyên đặt trước tối thiểu 24 giờ.",
-          "Giá vé, combo và mức chi tối thiểu chưa được công bố. TopChill chưa xác nhận các khoản này với quán."
+          "Trang đặt chỗ và VinWonders đều ghi quán mở 19:30–03:00 mỗi đêm. Nhạc gồm EDM, hip-hop, house, tech-house và V-music.",
+          "Tối thứ Sáu, thứ Bảy và đêm có nghệ sĩ khách mời, trang đặt chỗ khuyên đặt trước tối thiểu 24 giờ.",
+          "Bảng giá ngày thường trên trang đặt chỗ ghi cocktail từ 160.000đ, bia từ 140.000đ, combo từ 1.200.000đ, chưa gồm 5% phí phục vụ và 10% VAT; cuối tuần có bảng giá riêng. Chưa thấy trang nêu vé vào cửa hay mức chi tối thiểu, và TopChill chưa xác nhận với quán."
         ],
         "link": [
           "Xem bài club ở Đà Nẵng",
@@ -19907,7 +20119,7 @@
         ],
         "src": [
           {
-            "n": "Trang giới thiệu ADM Club Đà Nẵng (admclubdanang.com)",
+            "n": "Trang đặt chỗ ADM Club Đà Nẵng (admclubdanang.com)",
             "u": "https://admclubdanang.com/"
           },
           {
@@ -19918,19 +20130,19 @@
         "faq": [
           {
             "q": "ADM Club nhận khách từ mấy tuổi, cần mang gì?",
-            "a": "Quán chỉ đón khách từ 18 tuổi trở lên. Bạn mang theo CCCD, CMND hoặc hộ chiếu để kiểm tra tại cửa."
+            "a": "Trang đặt chỗ ghi quán chỉ đón khách từ 18 tuổi. Bạn mang theo CCCD, CMND hoặc hộ chiếu để kiểm tra tại cửa."
           },
           {
             "q": "Đi ADM Club mặc gì thì được vào?",
-            "a": "Trang giới thiệu ghi quán yêu cầu smart casual. Dép lê, quần short thể thao và áo ba lỗ dễ bị nhắc ở cửa."
+            "a": "Trang đặt chỗ ghi quán yêu cầu smart casual. Dép lê, quần short thể thao và áo ba lỗ dễ bị nhắc ở cửa."
           },
           {
             "q": "Có nên đặt bàn trước không, bao lâu?",
-            "a": "Trang giới thiệu khuyên đặt trước tối thiểu 24 giờ cho tối thứ Sáu, thứ Bảy và những đêm có nghệ sĩ khách mời. Trang cho biết giữ chỗ không mất phí."
+            "a": "Trang đặt chỗ khuyên đặt trước tối thiểu 24 giờ cho tối thứ Sáu, thứ Bảy và những đêm có nghệ sĩ khách mời. Trang cho biết giữ chỗ không mất phí."
           },
           {
             "q": "Quán có những khu ngồi nào?",
-            "a": "Trang giới thiệu nêu bốn loại chỗ: quầy bar, bàn đứng, bàn Premium và VIP sofa. Nhóm đông nên ghi rõ khi đặt để quán chuẩn bị chỗ."
+            "a": "Trang đặt chỗ nêu bốn loại chỗ: quầy bar, bàn đứng, bàn Premium và VIP sofa. Nhóm đông nên ghi rõ khi đặt để quán chuẩn bị chỗ."
           }
         ]
       }
@@ -26480,11 +26692,11 @@
         "faq": [
           {
             "q": "Hybra có thu vé vào cửa không?",
-            "a": "Trang đặt chỗ ghi khách không mất phí giữ chỗ và chỉ trả tiền đồ đã gọi. Mức chi tối thiểu theo đêm và khu vực do quán quyết định, không phải phí đặt bàn của TopChill."
+            "a": "Trang đặt chỗ ghi khách không mất phí giữ chỗ và chỉ trả tiền đồ đã gọi. Hai trang chưa nêu vé vào cửa. Mức chi tối thiểu theo đêm và khu vực do quán quyết định, không phải phí đặt bàn của TopChill."
           },
           {
             "q": "Hybra có giới hạn tuổi và dress code gì?",
-            "a": "Quán chỉ phục vụ khách từ 18 tuổi, mang CCCD hoặc hộ chiếu vì có thể bị kiểm tra ở cửa. Trang phục smart casual, không dép lê, không quần short thể thao; đêm sự kiện có thể có quy định riêng."
+            "a": "Hai trang đặt chỗ ghi quán chỉ nhận khách từ 18 tuổi, nên mang CCCD hoặc hộ chiếu. nightclub.com.vn ghi trang phục smart casual, không dép lê, không quần short thể thao; đêm sự kiện có thể có quy định riêng."
           },
           {
             "q": "Ngồi ở đâu, khu nào hết trước?",

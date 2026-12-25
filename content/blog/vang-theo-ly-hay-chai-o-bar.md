@@ -3,14 +3,14 @@ title: "Vang theo ly hay theo chai ở bar: cách đọc menu, so giá"
 description: "Gọi vang theo ly hay cả chai? Cách đọc hai cột giá trên wine list, hỏi dung tích một ly và so giá cùng nhãn để chọn đúng với số người trong bàn."
 keyword: "vang theo ly hay chai"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-25
 cover: /img/bars/hn/370-two-schmucks/two-schmucks-hanoi-lounge-ha-noi-khong-gian-10-topchill.webp
 coverAlt: "Ly cocktail và cuốn menu trên quầy gỗ tại Two Schmucks ở Hà Nội, kệ chai có đèn phía sau"
 tags: [Rượu vang, Đồ uống, Chi phí]
 bars: [two-schmucks-hanoi, stir, the-enigma-mansion]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Hai người, mỗi người một ly thì gọi theo ly thường gọn hơn. Từ bốn người, hoặc ai cũng định uống hai ly, hãy tính thử cả chai. Cách chắc nhất là so tổng tiền số ly bàn định uống với tổng tiền số chai nguyên đủ rót chừng đó ly, cùng một nhãn.
+> **Trả lời nhanh:** Hai người, mỗi người một ly: gọi theo ly thường gọn hơn. Từ bốn người, hoặc ai cũng định uống hai ly, nên tính thử cả chai. Cách chắc nhất là so tổng tiền số ly bàn định uống với tổng tiền số chai nguyên đủ rót chừng đó ly, cùng một nhãn.
 
 Chọn **vang theo ly hay chai** không cần rành rượu, chỉ cần một phép tính ngắn và một câu hỏi cho phục vụ. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -18,32 +18,32 @@ Chọn **vang theo ly hay chai** không cần rành rượu, chỉ cần một p
 
 Mở wine list ra, mỗi dòng thường có tên vang, vùng hoặc nho, rồi đến hai con số: giá một ly và giá cả chai. Con số bốn chữ số đứng cạnh tên thường là năm hái nho, không phải giá.
 
-Có một chi tiết hay bị bỏ qua: dòng nào chỉ có giá chai mà ô giá ly để trống thì quán chỉ bán nguyên chai. Lúc đó câu hỏi "ly hay chai" tự mất nghĩa, và nếu bàn ít người thì bạn nên đổi sang nhãn khác có bán ly thay vì cố gọi chai cho đủ.
+Có một chi tiết hay bị bỏ qua: dòng nào chỉ có giá chai, ô giá ly để trống, là quán chỉ bán nguyên chai. Câu hỏi "ly hay chai" tự mất nghĩa. Bàn ít người nên đổi sang nhãn khác có bán ly, đừng cố gọi chai cho đủ.
 
-Danh sách vang theo ly thường ngắn hơn nhiều so với danh sách chai. Vì vậy muốn so giá, hãy tìm đúng nhãn bạn định gọi, đừng lấy ly rẻ nhất trong mục "by the glass" làm mốc rồi suy ra chai.
+Danh sách vang theo ly thường ngắn hơn nhiều so với danh sách chai. Vì vậy muốn so giá, cứ tìm đúng nhãn bạn định gọi, đừng lấy ly rẻ nhất trong mục "by the glass" làm mốc rồi suy ra chai.
 
 ![STIR, cocktail bar ở Sài Gòn: kệ chai cao sau quầy gỗ dưới đèn chùm](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp)
 
 ## Một ly là bao nhiêu ml, một chai ra mấy ly
 
-Chai vang tiêu chuẩn là 750 ml. Với mức rót khoảng 150 ml mà các hướng dẫn hay dùng, một chai ra được chừng 5 ly. Con số này chỉ là mức phổ biến, không phải quy định bắt buộc: quán nào cũng có thể rót nhiều hơn hoặc ít hơn. Nếu một quán rót 120 ml thì cùng chai đó ra hơn 6 ly một chút (750 chia 120), nên giá một ly nghe có vẻ mềm hơn nhưng bạn nhận ít rượu hơn trong mỗi ly.
+Chai vang tiêu chuẩn là 750 ml. Với mức rót khoảng 150 ml mà các hướng dẫn hay dùng, một chai ra được chừng 5 ly. Con số này chỉ là mức phổ biến, không phải quy định bắt buộc: quán nào cũng có thể rót nhiều hơn hoặc ít hơn. Quán nào rót 120 ml thì cùng chai đó ra hơn 6 ly một chút (750 chia 120), nên giá một ly nghe có vẻ mềm hơn nhưng bạn nhận ít rượu hơn trong mỗi ly.
 
-Vì thế hãy hỏi thẳng phục vụ: "Một ly bên mình rót bao nhiêu ml?" Câu này nhẹ nhàng, ai làm quầy cũng quen trả lời. Nếu menu đã ghi dung tích cạnh giá ly thì bạn không cần hỏi, chỉ cần dùng con số đó khi tính.
+Vì thế cứ hỏi thẳng phục vụ: "Một ly bên mình rót bao nhiêu ml?" Câu này nhẹ nhàng, ai làm quầy cũng quen trả lời. Menu đã ghi dung tích cạnh giá ly thì khỏi hỏi, cứ lấy con số đó mà tính.
 
 ## So giá ly và chai cùng một nhãn
 
-Phép tính có hai bước. Một, tính tiền gọi ly: số ly cả bàn định uống nhân với giá một ly. Hai, tính tiền gọi chai: lấy số ly đó chia cho số ly một chai rót được, làm tròn lên thành số chai nguyên, rồi nhân với giá chai. Tổng nào thấp hơn thì cách đó rẻ hơn cho đúng lượng bàn bạn cần.
+Phép tính có hai bước. Một, tính tiền gọi ly: số ly cả bàn định uống nhân với giá một ly. Hai, tính tiền gọi chai: lấy số ly đó chia cho số ly một chai rót được, làm tròn lên thành số chai nguyên, rồi nhân với giá chai. So hai tổng, bên nào thấp hơn là cách rẻ hơn cho đúng lượng bàn bạn cần.
 
 **Ví dụ giả định, không phải giá của quán nào:** cùng một nhãn, ly 150 ml giá 180.000 đồng, chai 750 ml giá 750.000 đồng.
 
 - Một chai rót được khoảng 5 ly. Năm ly gọi lẻ là 900.000 đồng, cao hơn giá một chai.
 - Hai người, mỗi người một ly: 2 ly là 360.000 đồng, rẻ hơn hẳn chai 750.000 đồng.
 - Bốn người, mỗi người một ly: 4 ly là 720.000 đồng, gần bằng giá chai, còn chai rót được khoảng 5 ly. Ở mức này hai cách ngang nhau, chọn theo nhu cầu.
-- Bốn người, mỗi người hai ly: 8 ly là 1.440.000 đồng, trong khi hai chai là 1.500.000 đồng và ra tới 10 ly. Với đúng 8 ly thì gọi ly rẻ hơn, còn hai chai là mua nhiều hơn mức bàn định uống.
+- Bốn người, mỗi người hai ly: 8 ly là 1.440.000 đồng, trong khi hai chai là 1.500.000 đồng và ra tới 10 ly. Đúng 8 ly thì gọi ly rẻ hơn, còn hai chai là mua nhiều hơn mức bàn định uống.
 
-Ví dụ thứ tư chỉ để cho thấy phép tính, không phải lý do gọi thêm. Rẻ hơn trên mỗi ly mà tổng bill lại cao hơn thì không có gì để mừng. Hãy tính theo số ly bàn thật sự muốn uống rồi dừng ở đó.
+Ví dụ thứ tư chỉ để cho thấy phép tính, không phải lý do gọi thêm. Rẻ hơn trên mỗi ly mà tổng bill lại cao hơn thì chẳng có gì để mừng. Cứ tính theo số ly bàn thật sự muốn uống rồi dừng ở đó.
 
-Một điều nữa: giá trên menu có thể chưa gồm phí phục vụ hoặc VAT. Hãy hỏi quán giá đã gồm chưa, để hai con số bạn so cùng một mặt bằng. Cách đọc các dòng này có trong bài [tip và phí phục vụ ở bar](/blog/tien-tip-phi-phuc-vu-di-bar/).
+Một điều nữa: giá trên menu có thể chưa gồm phí phục vụ hoặc VAT. Nên hỏi quán giá đã gồm chưa, để hai con số bạn so cùng một mặt bằng. Cách đọc các dòng này xem ở bài [tip và phí phục vụ ở bar](/blog/tien-tip-phi-phuc-vu-di-bar/).
 
 ![Two Schmucks, lounge ở Hà Nội: phòng bar ốp gỗ, sofa da sát tường và quầy dài](/img/bars/hn/370-two-schmucks/two-schmucks-hanoi-lounge-ha-noi-khong-gian-09-topchill.webp)
 
@@ -62,7 +62,7 @@ Bảng dưới là gợi ý lúc đứng trước menu, dựa trên [hướng d�
 
 Chuyện nhu cầu cũng đáng nói rõ ngay đầu buổi. Trong nhóm, có người uống chậm, có người đang không uống, có người lát nữa còn phải lái xe về. Thống nhất trước một con số ly cho cả bàn sẽ tránh được cảnh gọi chai vì "cho đỡ phí" rồi ai cũng cố uống cho hết. Nếu cuối buổi dư chai, bạn có thể hỏi quán xem có đóng nút giữ lại hay không, đừng mặc định là có.
 
-Muốn thử vài kiểu trong một buổi thì gọi ly dễ hơn, mỗi người một nhãn mà không ai phải ôm cả chai.
+Muốn thử vài kiểu trong một buổi, gọi ly dễ hơn, mỗi người một nhãn mà không ai phải ôm cả chai.
 
 ![The Enigma Mansion, cocktail bar ở Sài Gòn: bàn tròn thắp nến và dãy ghế da có vách ngăn](/img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
 
@@ -76,7 +76,7 @@ Danh sách này gọn đủ để nhắn trước khi đặt bàn hoặc hỏi t
 - Giá trên menu đã gồm phí phục vụ và VAT chưa?
 - Ngoài giá trên menu, bill có thêm khoản nào khác cho phần vang không?
 - Nếu cả bàn uống không hết, quán có giữ lại chai hay không?
-- Vang đỏ mang ra còn ấm thì có xin được đá để ngâm ít phút không?
+- Chai đỏ mang ra còn ấm, có xin được đá để ngâm ít phút không?
 
 Câu cuối cũng từ hướng dẫn trên: nếu chai đỏ rót ra còn ấm, bạn có thể xin đá ngâm khoảng 5–10 phút. Quán nào làm được hay không là chuyện của quán, nên hỏi nhẹ nhàng thôi.
 
@@ -93,11 +93,11 @@ Gọi 0838 000 222 hoặc để lại số, nói quán và ngày bạn đi. Tổ
 
 ### Một chai vang 750 ml rót được mấy ly?
 
-Với mức rót phổ biến khoảng 150 ml, chừng 5 ly. Quán rót ít hơn thì ra nhiều ly hơn, rót nhiều hơn thì ra ít hơn, nên cần hỏi quán một ly là bao nhiêu ml.
+Với mức rót phổ biến khoảng 150 ml, chừng 5 ly. Quán rót ít thì ra nhiều ly, rót nhiều thì ra ít ly, nên cần hỏi quán một ly là bao nhiêu ml.
 
-### Đi hai người thì nên gọi ly hay chai?
+### Đi hai người nên gọi ly hay chai?
 
-Nếu mỗi người một ly thì gọi theo ly thường gọn hơn. Nếu cả hai đều định uống hai ly cùng một loại thì so tiền 4 ly với tiền một chai cùng nhãn, vì lúc đó hai cách có thể gần ngang nhau.
+Mỗi người một ly: gọi theo ly thường gọn hơn. Cả hai cùng định uống hai ly một loại: so tiền 4 ly với tiền một chai cùng nhãn, vì lúc đó hai cách có thể gần ngang nhau.
 
 ### Vì sao nhãn trong menu có ly nhưng nhãn khác chỉ có chai?
 

@@ -10,15 +10,13 @@ tags: [Tất niên, Trang phục, Kinh nghiệm]
 bars: [chill-skybar, 2-lam-son, fetti-social-club, top-of-hanoi, aplus-hanoi, weeknd-hanoi]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Đi tất niên ở bar, chọn smart casual: sơ mi, polo hoặc áo kiểu gọn, quần dài, giày kín hoặc sneaker sạch. Tránh dép lê, dép tông, áo ba lỗ, đồ thể thao và đồ bơi vì nhiều quán không nhận. Nhờ tổng đài 0838 000 222 hỏi quy định từng quán trước khi đi.
+> **Trả lời nhanh:** Mặc gì đi tất niên ở bar? Smart casual là ổn: sơ mi, polo hoặc áo kiểu gọn, quần dài, giày kín hay sneaker sạch. Đừng đi dép lê, dép tông, đừng mặc áo ba lỗ, đồ thể thao hay đồ bơi, vì nhiều quán không cho vào. Quy định từng quán thì gọi 0838 000 222, bên mình hỏi giúp.
 
-Tất niên thường là buổi gặp đồng nghiệp hoặc bạn bè sau cả năm làm việc, nên bạn cần mặc sao cho vừa thoải mái vừa không bị chặn ở cửa. Bài này nói về **mặc gì đi tất niên ở bar**: quy định có nguồn của từng quán, và gợi ý của ban biên tập cho phần còn lại. Mùng Một Tết Đinh Mùi rơi vào ngày 06/02/2027. Nội dung dành cho người từ 18 tuổi trở lên.
+Tất niên thường là buổi gặp đồng nghiệp, bạn bè sau cả năm, nên mặc sao cho thoải mái mà không bị chặn ở cửa. Mùng Một Tết Đinh Mùi là ngày 06/02/2027, nên mấy tuần trước đó là mùa tất niên. Nội dung dành cho người từ 18 tuổi trở lên. Chuyện chọn quán và đặt bàn, xem [đặt bàn tất niên](/blog/dat-ban-tat-nien/).
 
-Nếu bạn đang tìm cách chọn quán và đặt bàn, xem trước bài [đặt bàn tất niên](/blog/dat-ban-tat-nien/). Bài này chỉ nói về trang phục.
+## Quán nào đã nói rõ chuyện trang phục?
 
-## Quy định trang phục: điều quán đã ghi rõ
-
-Phần dưới là quy định TopChill ghi lại, kiểm tra ngày 23/12/2026. Quy định có thể thay đổi, nhất là vào đêm có sự kiện.
+Bảng dưới là quy định mình kiểm ngày 23/12/2026. Đêm có sự kiện thì quán có thể đổi.
 
 | Quán | Quy định về trang phục |
 |---|---|
@@ -26,79 +24,64 @@ Phần dưới là quy định TopChill ghi lại, kiểm tra ngày 23/12/2026. 
 | [APLUS HANOI](/bar/aplus-hanoi/) (Hà Nội) | Từ chối dép tông, áo ba lỗ, đồ bơi, áo đấu thể thao; không nhận balo hoặc túi lớn |
 | [Chill Skybar](/bar/chill-skybar/) (Sài Gòn) | Áo ba lỗ và dép lê có thể bị từ chối |
 | [2 Lam Son](/bar/2-lam-son/) (Sài Gòn) | Smart casual là phù hợp (theo trang chính thức của nhà hàng khách sạn) |
-| [Fetti Social Club](/bar/fetti-social-club/) (Sài Gòn) | Trang phục smart casual, cấm dép lê và đồ thể thao theo bài [dress code đi bar](/blog/dress-code-di-bar/) |
+| [Fetti Social Club](/bar/fetti-social-club/) (Sài Gòn) | Trang phục smart casual, cấm dép lê và đồ thể thao, xem thêm [dress code đi bar](/blog/dress-code-di-bar/) |
 
-Điểm chung dễ nhớ là **không dép lê và không áo ba lỗ**. Những quán chưa có trong bảng không có nghĩa là không có quy định. Hãy gọi hỏi. Tìm quán khác ở trang [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/).
+Quán không có tên ở đây chưa chắc là không có quy định, nên gọi hỏi trước. Muốn tìm quán khác, vào [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/).
 
 ![Quầy bar tròn màu trắng trên sân thượng Chill Skybar nhìn ra thành phố Sài Gòn](/img/bars/sg/172-chill-skybar/chill-skybar-rooftop-sai-gon-khong-gian-05-topchill.webp)
-*Chill Skybar, rooftop tầng cao ở Quận 1.*
+*Quầy bar tròn trên rooftop tầng cao của Chill Skybar, Quận 1.*
 
-## Smart casual cho nam và nữ
+## Smart casual là mặc thế nào?
 
-Smart casual nằm giữa đồ đi làm và đồ đi chơi. Đây là gợi ý của ban biên tập:
+Nằm giữa đồ đi làm và đồ đi chơi. Với nam là sơ mi hoặc polo, quần tây hay jeans tối màu, giày da hoặc sneaker sạch. Với nữ là đầm hoặc váy gọn, hay áo kiểu với quần dài, giày kín mũi hoặc sandal có quai. Đây là gợi ý của mình, không phải luật.
 
-- **Nam:** áo sơ mi hoặc polo, quần tây hoặc quần jeans tối màu, giày da hoặc sneaker sạch.
-- **Nữ:** đầm hoặc váy gọn, áo kiểu với quần dài, giày kín mũi hoặc sandal có quai.
-- **Cả hai:** áo khoác mỏng dễ cởi, vì rooftop về đêm có thể mát hơn trong phòng.
+Đi thẳng từ văn phòng sang, để laptop, túi lỉnh kỉnh lại công ty, đổi đôi sneaker sạch cho nhẹ người. Cả nhóm có thể hẹn nhau một tông chủ đạo, ví dụ tông tối, khỏi ai lạc quẻ. Nhưng đừng ép đồng nghiệp mặc theo mình. Ai thấy không tiện cứ chọn kiểu của họ, miễn nằm trong quy định của quán.
 
-Đi thẳng từ văn phòng thì cất bớt túi, laptop ở công ty và đổi sang đôi sneaker sạch cho dễ chịu. Cả nhóm cũng có thể thống nhất một màu chủ đạo, ví dụ tông tối, để tránh có người mặc quá khác biệt. Đừng áp trang phục lên đồng nghiệp: nếu có người thấy không tiện, để họ chọn theo cách của họ trong giới hạn quy định của quán.
+## Quán kiểu nào, mặc kiểu đó
 
-## Mặc theo từng kiểu quán
-
-| Kiểu quán | Nên mặc | Ví dụ |
-|---|---|---|
-| Rooftop, lounge khách sạn | Chỉn chu hơn: sơ mi, đầm, giày kín | Top of Hanoi, 2 Lam Son |
-| Club có DJ | Smart casual, đồ thoáng, giày kín, tránh quá dày | APLUS HANOI, Fetti Social Club |
-| Cocktail bar, speakeasy | Smart casual nhẹ nhàng là đủ | Hỏi từng quán |
-| Quán ngoài trời | Thêm áo khoác | Top of Hanoi ghi rõ là bar ngoài trời |
+Rooftop và lounge khách sạn như Top of Hanoi, 2 Lam Son nên chỉn chu hơn một chút: sơ mi, đầm, giày kín, vì không gian và khách quanh mình nghiêng về lịch sự. Cocktail bar, speakeasy nhẹ nhàng hơn, smart casual là đủ, nhưng vẫn nên hỏi từng quán. Top of Hanoi là bar ngoài trời, nhớ thêm áo khoác.
 
 ![Đám đông nhảy dưới quả cầu disco ở Fetti Social Club, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp)
-*Fetti Social Club, lounge kết hợp club ở Quận 1.*
+*Đám đông nhảy dưới quả cầu disco ở Fetti Social Club, Quận 1.*
 
-Với club, đừng mặc quá dày. Đêm đông người thường nóng. Tránh quần áo bó hạn chế cử động nếu bạn định nhảy.
+Club có DJ như APLUS HANOI, Fetti Social Club hợp smart casual, đồ thoáng, giày kín. Đừng mặc dày, vì đêm đông người thường nóng, và tránh đồ bó nếu định nhảy.
 
 ![Góc ghế nệm, ghế cao bọc da và vách ngăn hoa văn ở 2 Lam Son, Sài Gòn](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-01-topchill.webp)
-*2 Lam Son, lounge ở sảnh khách sạn Park Hyatt Sài Gòn.*
+*Góc ghế nệm và ghế cao bọc da ở 2 Lam Son, sảnh khách sạn Park Hyatt Sài Gòn.*
 
 ![Chùm đèn tròn treo phía trên khu bàn tối tại 2 Lam Son, Sài Gòn](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-02-topchill.webp)
-*Sảnh 2 Lam Son vào buổi tối.*
+*Chùm đèn tròn trên khu bàn tối ở 2 Lam Son.*
 
-Với lounge khách sạn như 2 Lam Son, bạn nên chọn trang phục lịch sự hơn bar bình dân, vì không gian và khách xung quanh nghiêng về chỉn chu.
+## Nên mang theo gì?
 
-## Những món nên mang theo
+1. **Căn cước hoặc hộ chiếu.** Club nhận khách từ 18 tuổi, và APLUS kiểm giấy tờ bản gốc, ảnh chụp hay bản photo đều không nhận.
+2. **Túi gọn.** APLUS không cho balo hay túi lớn, nên quà tất niên cồng kềnh để lại.
+3. **Áo khoác mỏng, dễ cởi.** Rooftop về đêm thường mát hơn bạn nghĩ, mà Hà Nội cuối năm có thể lạnh. Trước hôm đi vài ngày, xem dự báo của Trung tâm Dự báo Khí tượng Thủy văn Quốc gia.
+4. **Giày dễ đi.** Rồi bạn sẽ đứng, đi nhiều hơn dự tính.
 
-1. **Căn cước hoặc hộ chiếu:** club nhận khách từ 18 tuổi, và APLUS kiểm giấy tờ bản gốc, không nhận ảnh chụp hay bản photo.
-2. **Túi gọn:** APLUS không nhận balo hay túi lớn, nên đừng mang theo quà tất niên cồng kềnh.
-3. **Áo khoác:** ngoài trời, rooftop thường mát hơn bạn nghĩ. Hà Nội cuối năm có thể lạnh, nhưng chưa có dự báo cho ngày bạn đi, nên xem dự báo thời tiết ở Trung tâm Dự báo Khí tượng Thủy văn Quốc gia trước đó vài ngày.
-4. **Giày dễ đi:** bạn sẽ đứng hoặc đi nhiều hơn dự định.
+Đêm 31/12 còn đi nữa, xem [mặc gì đi countdown 2027](/blog/mac-gi-di-countdown-2027/).
 
-Xem thêm [mặc gì đi countdown 2027](/blog/mac-gi-di-countdown-2027/) nếu bạn còn đi đêm 31/12.
+## Dặn trước để không ai bị chặn ở cửa
 
-## Nếu có người đến sau và mặc chưa đúng thì sao?
-
-Hỏi trước ngay trong nhóm chat: "Quán này không nhận dép lê, áo ba lỗ, mọi người nhớ mặc kín". Bàn đặt trước không có nghĩa là được miễn quy định trang phục. Nếu một người bị từ chối ở cửa, cả nhóm sẽ phải chờ. Hãy gửi quy định cho cả nhóm từ hôm trước.
+Nhắn trong nhóm chat từ hôm trước: "Quán này không nhận dép lê, áo ba lỗ, mọi người nhớ mặc kín". Đặt bàn rồi cũng không được miễn quy định trang phục. Một người bị chặn ở cửa là cả nhóm đứng chờ.
 
 :::cta
 Hỏi quy định trang phục trước khi đi
 Gọi 0838 000 222 hoặc để lại số, tổng đài hỏi giúp quán nhận kiểu trang phục nào và giữ bàn cho nhóm tất niên, không cần cọc.
 :::
 
-Uống có trách nhiệm. Đã uống thì không lái xe, hãy tính trước cách về cho cả nhóm.
+Uống có trách nhiệm. Đã uống thì không lái xe, tính trước cách về cho cả nhóm.
 
 ## Câu hỏi thường gặp
 
 ### Đi tất niên ở bar có cần mặc vest không?
 
-Không. Smart casual là đủ cho phần lớn quán trong bảng quy định ở trên.
+Không. Ngay cả 2 Lam Son trong khách sạn Park Hyatt, mặc smart casual cũng là hợp rồi.
 
 ### Mặc quần short đi bar được không?
 
-Tuỳ quán. [Weeknd Hanoi](/bar/weeknd-hanoi/) ghi rõ không nhận quần short thể thao. Hãy hỏi trước thay vì đoán.
+Tuỳ quán. [Weeknd Hanoi](/bar/weeknd-hanoi/) ghi rõ là không nhận quần short thể thao, nên hỏi trước chứ đừng đoán.
 
-### Mặc áo công ty có được không?
+### Mặc áo công ty đi tất niên có được không?
 
-Được nếu gọn gàng và không phải áo ba lỗ, đồ thể thao hay dép lê. Một số quán có thể nhắc nhở nếu quá xuề xòa.
-
-### Đặt bàn rồi có được mặc thoải mái hơn không?
-
-Không. Đặt bàn không miễn quy định trang phục ở cửa quán.
+Được, nếu áo gọn gàng và không phải kiểu đồ thể thao. Quá xuề xòa thì có quán sẽ nhắc.

@@ -3,9 +3,9 @@ title: "Bao nhiêu tuổi được vào bar? Luật và nội quy quán"
 description: "Bao nhiêu tuổi được vào bar, club? Xem luật về tuổi uống rượu bia, nội quy ba rooftop ở Sài Gòn, Hà Nội và giấy tờ nên mang khi đi cùng gia đình."
 keyword: "bao nhiêu tuổi được vào bar"
 date: 2026-12-24
-updated: 2026-12-24
-cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Bàn ghế ngoài trời Social Club Rooftop Bar, Sài Gòn ban ngày"
+updated: 2026-12-25
+cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-05-topchill.webp
+coverAlt: "Quầy bar ngoài trời Social Club Rooftop Bar, Sài Gòn lúc hoàng hôn"
 tags: [Độ tuổi, Đi bar, Giấy tờ]
 city: sg
 bars: [social-club-rooftop-bar, cloud-sky-bar, top-of-hanoi]
@@ -19,7 +19,7 @@ Câu hỏi **bao nhiêu tuổi được vào bar** liên quan đến hai việc 
 
 Khoản 2, 3 Điều 5 [Luật Phòng, chống tác hại của rượu, bia 44/2019/QH14](https://congbao.chinhphu.vn/van-ban/luat-so-44-2019-qh14-29251/27285.htm) nghiêm cấm người chưa đủ 18 tuổi uống rượu bia và việc bán, cung cấp rượu bia cho họ. Đi cùng người lớn không làm thay đổi giới hạn này.
 
-Hai khoản này nói về việc uống, bán và cung cấp rượu bia, không đưa ra một mức tuổi vào cửa chung cho mọi loại quán. Nhóm có người dưới 18 tuổi không nên chọn club hay quán có sàn nhảy. Với bar nhà hàng hoặc rooftop đi cùng gia đình, chỉ đặt khi quán đã nói rõ điều kiện nhận khách, đừng đoán qua ảnh hay tên quán.
+Hai khoản này nói về việc uống, bán và cung cấp rượu bia, không đưa ra một mức tuổi vào cửa chung cho mọi loại quán. Với bar nhà hàng hoặc rooftop đi cùng gia đình, chỉ đặt khi quán đã nói rõ điều kiện nhận khách, đừng đoán qua ảnh hay tên quán.
 
 | Trường hợp | Điều cần phân biệt | Cách chuẩn bị |
 |---|---|---|
@@ -32,7 +32,7 @@ Hai khoản này nói về việc uống, bán và cung cấp rượu bia, khôn
 
 Khoản 5 Điều 32 của [Luật 44/2019/QH14](https://congbao.chinhphu.vn/van-ban/luat-so-44-2019-qh14-29251/27285.htm) cho phép người bán yêu cầu giấy tờ chứng minh khi nghi ngờ tuổi người mua rượu bia.
 
-Tiện nhất là mang thẻ căn cước hoặc hộ chiếu còn giá trị. Hãy hỏi quán chấp nhận loại giấy tờ nào, có cần bản gốc không, có nhận giấy tờ điện tử không. Đừng trông vào ảnh chụp giấy tờ hoặc thẻ học sinh, vì không phải quán nào cũng nhận.
+Tiện nhất là mang thẻ căn cước hoặc hộ chiếu còn giá trị. Nên hỏi quán chấp nhận loại giấy tờ nào, có cần bản gốc không, có nhận giấy tờ điện tử không. Đừng trông vào ảnh chụp giấy tờ hoặc thẻ học sinh, vì không phải quán nào cũng nhận.
 
 Mỗi người nên tự mang giấy tờ chính chủ và không đăng ảnh giấy tờ tuỳ thân lên bình luận công khai khi hỏi quán. Có thể hỏi trước danh mục giấy tờ rồi xuất trình trực tiếp khi được yêu cầu.
 
@@ -68,7 +68,7 @@ Gọi 0838 000 222 để kiểm tra yêu cầu. Chỉ chốt kế hoạch sau kh
 ## Câu hỏi thường gặp
 
 ### Đủ 18 tuổi có chắc chắn vào được mọi bar không?
-Chưa chắc. Bạn còn phải theo nội quy quán và điều kiện của chương trình hôm đó.
+Chưa chắc. Bạn còn phải theo nội quy quán và điều kiện của chương trình hôm đó. Ví dụ, khu bar của House of Barbaard Hà Nội chỉ nhận khách từ 21 tuổi.
 
 ### Dưới 18 tuổi đi cùng cha mẹ có được uống rượu bia không?
 Không. Luật cấm người chưa đủ 18 tuổi uống rượu bia, có cha mẹ đi cùng cũng vậy.

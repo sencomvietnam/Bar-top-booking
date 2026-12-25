@@ -1,9 +1,9 @@
 ---
 title: "Lounge Sài Gòn: 4 lounge view cao, sang trọng ở Quận 1"
-description: "Lounge Sài Gòn nào đáng đi? Zion Sky Lounge tầng 14, Blank Lounge tầng 75 Landmark 81, 2 Lam Son Park Hyatt, Fetti Social Club: địa chỉ, mức chi."
+description: "Lounge Sài Gòn nào đáng đi? Zion Sky Lounge tầng 14, Blank Lounge tầng 75 Landmark 81, 2 Lam Son Park Hyatt, Fetti Social Club: khu vực, mức chi."
 keyword: "lounge sài gòn"
 date: 2026-12-04
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "Khu ngoài trời Blank Lounge trên tầng 75 Landmark 81, lounge Sài Gòn lúc chạng vạng"
 tags: [Sài Gòn, Lounge, Hẹn hò]
@@ -11,7 +11,7 @@ city: sg
 bars: [zion-sky-lounge-va-dining, blank-lounge, 2-lam-son, fetti-social-club]
 author: "Ban biên tập TopChill"
 ---
-**Lounge Sài Gòn** là lựa chọn ở giữa quán cocktail yên tĩnh và club ồn ào: ghế sofa, nhạc vừa đủ để nói chuyện, đồ uống chỉn chu. Bài này chọn 4 lounge có địa chỉ và giờ mở cửa, từ sân thượng tầng 14 ở Quận 1, tầng 75 Landmark 81 đến quầy bar khách sạn Park Hyatt, kèm mức chi tham khảo ở những quán đã có giá.
+**Lounge Sài Gòn** là lựa chọn ở giữa quán cocktail yên tĩnh và club ồn ào: ghế sofa, nhạc vừa đủ để nói chuyện, đồ uống chỉn chu. Dưới đây là 4 lounge, từ sân thượng tầng 14 ở Quận 1, tầng 75 Landmark 81 đến quầy bar khách sạn Park Hyatt, kèm khu vực và mức chi tham khảo ở những quán đã có giá.
 
 Xem đủ danh sách tại [lounge Sài Gòn](/lounge-sai-gon/) hoặc [bar Quận 1](/bar-quan-1/).
 
@@ -36,7 +36,7 @@ Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/loung
 
 ## Blank Lounge – tầng 75 Landmark 81
 
-[Blank Lounge](/bar/blank-lounge/) nằm trên **tầng 75–76 tòa Landmark 81**, 720A Điện Biên Phủ, Bình Thạnh, được giới thiệu là nơi ngắm hoàng hôn Sài Gòn từ trên cao.
+[Blank Lounge](/bar/blank-lounge/) nằm trên **tầng 75–76 tòa Landmark 81**, quận Bình Thạnh, được giới thiệu là nơi ngắm hoàng hôn Sài Gòn từ trên cao.
 
 - Khu ngoài trời tầng 75 có **vách kính nhô ra khỏi tòa nhà**, góc chụp ảnh được nhiều người tìm đến
 - Phục vụ cocktail và món ăn nhẹ
@@ -48,12 +48,13 @@ Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/loung
 
 ## 2 Lam Son – quầy bar sảnh Park Hyatt
 
-[2 Lam Son](/bar/2-lam-son/) là quầy bar tầng sảnh **khách sạn Park Hyatt Saigon**, số 2 Công trường Lam Sơn, đối diện Nhà hát Thành phố. Khách lâu năm còn quen gọi là Martini Bar.
+[2 Lam Son](/bar/2-lam-son/) là quầy bar tầng sảnh **khách sạn Park Hyatt Saigon**, đối diện Nhà hát Thành phố. Khách lâu năm còn quen gọi là Martini Bar.
 
 - Nội thất gỗ tối màu, ánh sáng ấm do Super Potato thiết kế, có **tầng lửng riêng tư hơn**
 - **Đêm whisky thứ Năm**, các đêm DJ, bộ cocktail lấy cảm hứng từ cảnh sắc Việt Nam
+- Giờ mở cửa: từ 17:00
 - Dress code lịch sự
-- Mức chi tham khảo: 400.000đ – 1.300.000đ/người
+- Mức chi tham khảo: 400.000đ – 1.000.000đ/người
 
 Hợp tiếp khách, hẹn hò hoặc người mới tập uống whisky. Xem thêm [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
 
@@ -61,7 +62,7 @@ Hợp tiếp khách, hẹn hò hoặc người mới tập uống whisky. Xem th
 
 ## Fetti Social Club – lounge pha club, đèn đỏ
 
-[Fetti Social Club](/bar/fetti-social-club/) ở 20 Nguyễn Công Trứ, Quận 1, kết hợp social club, lounge và club, **sức chứa khoảng 200 khách**. Không gian ngập ánh đèn đỏ, quầy DJ tròn dưới cụm quả cầu gương lớn.
+[Fetti Social Club](/bar/fetti-social-club/) ở Quận 1, kết hợp social club, lounge và club, **sức chứa khoảng 200 khách**. Không gian ngập ánh đèn đỏ, quầy DJ tròn dưới cụm quả cầu gương lớn.
 
 - Nhạc EDM, hip-hop, house, Vinahouse; DJ resident mỗi tối
 - **Ladies Night thứ Tư** theo chủ đề
@@ -70,7 +71,7 @@ Hợp tiếp khách, hẹn hò hoặc người mới tập uống whisky. Xem th
 - Dress code: smart casual, không dép lê, đồ thể thao; chỉ nhận khách 18+
 - Đặt qua TopChill: giảm 5% bill
 
-Chi tiết từng hạng bàn có trong bài [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/).
+Chi tiết từng hạng bàn nằm ở bài [giá bàn VIP club Sài Gòn](/blog/gia-ban-vip-club-sai-gon/).
 
 ![Không gian Fetti Social Club trên Nguyễn Công Trứ, Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-03-topchill.webp)
 
@@ -80,16 +81,16 @@ Chi tiết từng hạng bàn có trong bài [giá bàn VIP club Sài Gòn](/blo
 |---|---|---|---|
 | Zion Sky Lounge & Dining | Tầng 14, Q1 | Hoàng hôn, nhóm bạn, DJ | Gọi tổng đài |
 | Blank Lounge | Tầng 75–76 Landmark 81 | Ngắm hoàng hôn, chụp ảnh | 350k–1.050k/người |
-| 2 Lam Son | Sảnh Park Hyatt, Q1 | Tiếp khách, whisky | 400k–1.300k/người |
-| Fetti Social Club | 20 Nguyễn Công Trứ, Q1 | Nhóm bạn, tiệc, DJ | 400k–1.000k/người |
+| 2 Lam Son | Sảnh Park Hyatt, Q1 | Tiếp khách, whisky | 400k–1.000k/người |
+| Fetti Social Club | Quận 1 | Nhóm bạn, tiệc, DJ | 400k–1.000k/người |
 
 Mức chi của Blank Lounge, 2 Lam Son và Fetti Social Club là **giá tham khảo**, có thể thay đổi theo đêm sự kiện.
 
 ## Thêm vài lounge Quận 1 có trên TopChill
 
-Nếu muốn chỗ nhỏ hơn, có thể hỏi tổng đài về [AMBER Lounge](/bar/amber-lounge/) ở 64 Tôn Thất Thiệp, [Elixir Lounge](/bar/elixir-lounge/) ở 28/1 Ngô Văn Năm và [Emero Lounge](/bar/emero-lounge/) ở 36 Huỳnh Thúc Kháng. Các quán này chưa có giờ mở cửa và giá công bố rõ, **gọi 0838 000 222 để xác nhận** trước khi đi.
+Nếu muốn chỗ nhỏ hơn, có thể hỏi tổng đài về [AMBER Lounge](/bar/amber-lounge/), [Elixir Lounge](/bar/elixir-lounge/) và [Emero Lounge](/bar/emero-lounge/). Các quán này chưa có giờ mở cửa và giá công bố rõ, **gọi 0838 000 222 để xác nhận** trước khi đi.
 
-Thích shisha thì có [Monkee Lounge](/bar/monkee-lounge/), quán tự gọi mình là "healing lounge". [Astrix Saigon](/bar/astrix-saigon/) là lounge club ở tầng 14, quầy DJ đặt ngay giữa phòng. Ngoài ra có [Millionaire Club & Lounge](/bar/millionaire-club-va-lounge/) ở phường Bến Nghé.
+Về shisha có [Monkee Lounge](/bar/monkee-lounge/), quán tự gọi mình là "healing lounge". [Astrix Saigon](/bar/astrix-saigon/) là lounge club ở tầng 14, quầy DJ đặt ngay giữa phòng. Ngoài ra có [Millionaire Club & Lounge](/bar/millionaire-club-va-lounge/) ở phường Bến Nghé.
 
 :::cta
 Giữ bàn lounge Sài Gòn tối nay
@@ -98,7 +99,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ng
 
 ## Mẹo đi lounge Sài Gòn
 
-1. **Muốn ngồi sát kính ngắm hoàng hôn** thì đặt trước và đến sớm 30 phút.
+1. **Chỗ sát kính ngắm hoàng hôn** cần đặt trước và đến sớm 30 phút.
 2. **Mặc lịch sự:** lounge khách sạn và lounge trên cao thường kiểm tra trang phục.
 3. **Hẹn hò** nên chọn khung đầu tối khi nhạc còn nhẹ. Xem thêm [bar mở xuyên đêm](/blog/bar-mo-xuyen-dem/) nếu muốn đi tiếp.
 4. **Uống có trách nhiệm,** về bằng taxi hoặc xe công nghệ, không tự lái xe sau khi uống.
@@ -111,7 +112,7 @@ Blank Lounge ở tầng 75–76 Landmark 81, Bình Thạnh. Ở Quận 1 có Zio
 
 ### Đi lounge Sài Gòn hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 350.000đ – 1.300.000đ mỗi người tuỳ quán. Bàn sofa VIP thường tính mức chi tối thiểu cho cả bàn.
+Mức chi tham khảo khoảng 350.000đ – 1.050.000đ mỗi người tuỳ quán. Bàn sofa VIP thường tính mức chi tối thiểu cho cả bàn.
 
 ### Lounge Sài Gòn có cần đặt bàn trước không?
 
