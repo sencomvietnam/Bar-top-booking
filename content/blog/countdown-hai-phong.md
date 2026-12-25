@@ -3,101 +3,92 @@ title: "Countdown Hải Phòng 2027: pháo hoa Đồi Rồng và bar đêm 31/12
 description: "Countdown Hải Phòng 2027: đêm nhạc miễn phí và pháo hoa tại Đồi Rồng, Đồ Sơn từ 19:00 ngày 31/12/2026, cùng 4 quán bar nội thành và cách hỏi bàn."
 keyword: "countdown Hải Phòng 2027"
 date: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Atelier Cocktail Bar, cocktail bar ở Lê Chân, Hải Phòng"
+coverAlt: "Atelier Cocktail Bar Hải Phòng: ly cocktail màu vàng đào chụp cận trên nền đen, cụm hoa trắng đặt cạnh chân ly"
 tags: [Countdown, Giao thừa, Hải Phòng]
 city: hp
 bars: [atelier-cocktail-bar, people-cocktail, eyeconic-cocktail-club, insider-cocktail-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Countdown Hải Phòng 2027 đã công bố là đêm nhạc FLY HIGH tại Quảng trường Dragon Beach, Khu Du lịch Quốc tế Đồi Rồng, phường Đồ Sơn: mở cửa miễn phí từ 19:00 ngày 31/12/2026, pháo hoa lúc 0 giờ. Các quán bar nội thành trong bài chưa công bố chương trình riêng, nên hãy gọi hỏi quán có mở không, đóng lúc mấy giờ và có phụ thu không.
+> **Trả lời nhanh:** Countdown Hải Phòng 2027 đã công bố là đêm nhạc FLY HIGH tại Quảng trường Dragon Beach, Khu Du lịch Quốc tế Đồi Rồng, phường Đồ Sơn: mở cửa miễn phí từ 19:00 ngày 31/12/2026, pháo hoa dự kiến lúc 0 giờ. Bốn quán bar nội thành ở dưới mình chưa tìm thấy chương trình riêng, nên hãy gọi hỏi quán có mở không, đóng lúc mấy giờ và có phụ thu không.
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
-Tìm **countdown Hải Phòng 2027** thường ra nhiều loại kết quả lẫn nhau, có cả chương trình của mùa trước. Bài này tách riêng sự kiện ngoài trời và quán bar, vì cách đi và cách giữ chỗ khác nhau. Chúng tôi chỉ ghi những gì mở được từ nguồn gốc, kiểm lại ngày 23/12/2026.
+## Ra Đồ Sơn xem pháo hoa hay ngồi quán trong thành phố?
 
-## Đêm 31/12 ở Hải Phòng: đã biết gì, chưa biết gì
+Mình khuyên đừng làm cả hai trong một đêm giao thừa. Đồ Sơn là khu biển, tách hẳn Lê Chân và Hồng Bàng, nơi có bốn quán bar ở phần dưới.
 
-- **Đêm nhạc ngoài trời ở Đồ Sơn:** theo [Báo Công Thương](https://congthuong.vn/countdown-fly-high-2027-hoa-nhip-phao-hoa-ben-bien-doi-rong-485849.html) (đăng 19/12/2026, xem ngày 23/12/2026), Countdown 2027 – FLY HIGH mở cửa miễn phí từ 19:00 ngày 31/12/2026 tại Quảng trường Dragon Beach. Chương trình có Đạt G, Thu Hằng, Hùng Min, Đông Chull, vũ đoàn We Dare và các set EDM; pháo hoa nghệ thuật lúc 0 giờ, nhạc tiếp tục đến 0:50. Sự kiện do chủ đầu tư khu du lịch tổ chức, TopChill không giữ chỗ cho sự kiện này.
-- **Pháo hoa ở nội thành:** đến 23/12/2026 chúng tôi chưa tìm được thông báo của thành phố cho đêm 31/12/2026. Các tin nhắc khu Nhà hát thành phố mà chúng tôi gặp khi kiểm tra ngày 23/12/2026 đều thuộc mùa trước; bạn nên theo dõi thêm thông báo của thành phố sát ngày 31/12.
-- **Tiệc của khách sạn:** khách sạn tự bán vé và giữ chỗ, bạn hỏi thẳng khách sạn.
-- **Quán bar độc lập:** chưa thấy quán nào trong bài công bố chương trình 31/12/2026. "Chưa thấy" nghĩa là chúng tôi chưa tìm được thông báo, không có nghĩa quán đóng cửa.
+Ai muốn nhạc hội, pháo hoa, đông vui thì ra Đồi Rồng, đến từ đầu tối và tính trước đường về. Còn chỉ cần ngồi nói chuyện, uống cocktail thôi, một quán nội thành là đủ. Nhớ hỏi giờ đóng cửa đêm 31/12 trước khi đặt.
 
-### Đi Đồ Sơn hay ngồi quán nội thành?
+Tìm **countdown Hải Phòng 2027** thường ra lẫn cả chương trình của mùa trước. Đọc tin nào cũng nên xem ngày đăng trước.
 
-Đồ Sơn là khu biển, tách khỏi Lê Chân và Hồng Bàng, nơi có bốn quán trong bài. Nhận định của chúng tôi: đừng ghép cả hai trong cùng khung giờ giao thừa.
+## Đồi Rồng: miễn phí từ 19:00, pháo hoa dự kiến lúc 0 giờ
 
-- **Thích đại nhạc hội, pháo hoa, đi đông:** chọn Đồi Rồng, đến từ đầu tối và tính trước đường về.
-- **Thích ngồi bàn, nói chuyện, uống cocktail:** chọn một quán nội thành và hỏi giờ đóng cửa đêm 31/12.
+Theo [Báo Công Thương](https://congthuong.vn/countdown-fly-high-2027-hoa-nhip-phao-hoa-ben-bien-doi-rong-485849.html) đăng ngày 19/12, Countdown 2027 – FLY HIGH mở cửa miễn phí từ 19:00 tại Quảng trường Dragon Beach. Trên sân khấu có Đạt G, Thu Hằng, Hùng Min, Đông Chull, vũ đoàn We Dare và các set EDM. Pháo hoa nghệ thuật dự kiến bắn đúng 0 giờ, sau đó nhạc còn chạy đến 0:50.
 
-## Ngồi khu nào? So theo khu và kiểu quán
+Chủ đầu tư khu du lịch là bên tổ chức. TopChill không giữ chỗ cho sự kiện này.
 
-Bốn quán trong bài nằm ở hai khu Lê Chân và Hồng Bàng, không gom trong một tuyến phố.
+Pháo hoa trong nội thành thì mình chưa thấy thành phố thông báo gì cho đêm này. Mấy tin nhắc khu Nhà hát thành phố mình gặp đều là của mùa trước, đừng lấy làm mốc. Gần ngày bạn xem lại thông báo của thành phố.
 
-### Lê Chân: cocktail bar cho nhóm nhỏ
+Khách sạn nào có tiệc đêm đó thì tự bán vé và giữ chỗ, hỏi thẳng khách sạn.
 
-Hai quán ở đây hợp nhóm nhỏ. Atelier mở sớm hơn và đóng muộn hơn.
+## Bốn quán nội thành, xếp theo giờ mở
 
-- [Atelier Cocktail Bar](/bar/atelier-cocktail-bar/), cocktail bar ở Lê Chân, mở 19:30 – 02:00 ngày thường.
-- [People Cocktail](/bar/people-cocktail/), cocktail bar kiểu hiện đại, đèn neon ở Lê Chân, mở 20:30 – 00:00 theo Google Maps xem ngày 24/12/2026.
+Mở sớm nhất là [Insider Cocktail Bar](/bar/insider-cocktail-bar/), quán nhỏ ấm cúng ở Hồng Bàng, pha theo khẩu vị từng khách, từ 19:00 đến 03:00 theo Google Maps (xem ngày 24/12).
 
-![Không gian Atelier Cocktail Bar, cocktail bar ở Lê Chân, Hải Phòng - TopChill](/img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-02-topchill.webp)
-*Atelier Cocktail Bar (ảnh TopChill).*
+![Insider Hải Phòng: hai bartender sau quầy, khách ngồi sát quầy, kệ rượu và lọ hoa phía sau](/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp)
 
-### Hồng Bàng: đóng muộn hơn, hợp ngồi khuya
+*Ngồi sát quầy ở Insider để xem bartender pha từng ly.*
 
-- [Eyeconic Cocktail Club](/bar/eyeconic-cocktail-club/), cocktail bar ở Hồng Bàng, mở 21:30 – 02:30 ngày thường.
-- [Insider Cocktail Bar](/bar/insider-cocktail-bar/), quán nhỏ ấm cúng ở Hồng Bàng, pha theo khẩu vị từng khách, mở 19:00 – 03:00 theo Google Maps xem ngày 24/12/2026.
+Ngay sau đó là [Atelier Cocktail Bar](/bar/atelier-cocktail-bar/) ở Lê Chân, 19:30 đến 02:00 ngày thường. Hai quán này hợp ngồi từ đầu tối.
 
-![Không gian Eyeconic Cocktail Club, cocktail bar ở Hồng Bàng, Hải Phòng - TopChill](/img/bars/hp/98-eyeconic-cocktail-club/eyeconic-cocktail-club-cocktail-bar-hai-phong-khong-gian-01-topchill.webp)
-*Eyeconic Cocktail Club (ảnh TopChill).*
+![Atelier Cocktail Bar Hải Phòng: tường gạch, giàn hoa vàng rủ từ trần, ghế da cam và biển tên quán](/img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-04-topchill.webp)
 
-Nhận định của chúng tôi (không phải thông báo của quán): Eyeconic mở từ 21:30, Insider mở từ 19:00. Nếu bạn muốn đón giao thừa tại đó thì nên hỏi sớm xem đêm 31/12 quán mở giờ nào, vì giờ ngày thường không bảo đảm cho đêm lễ.
+*Gian trong của Atelier Cocktail Bar, giàn hoa vàng phủ trên dãy ghế da cam.*
 
-![Khách ngồi quanh quầy bar Insider Cocktail Bar, Hồng Bàng, Hải Phòng - TopChill](/img/bars/hp/100-insider-cocktail-bar/insider-cocktail-bar-cocktail-bar-hai-phong-khong-gian-01-topchill.webp)
-*Quầy bar Insider Cocktail Bar (ảnh TopChill).*
+[People Cocktail](/bar/people-cocktail/) ở Lê Chân, kiểu hiện đại với đèn neon, mở 20:30 đến 00:00 theo Google Maps. Đóng đúng nửa đêm ngày thường, nên muốn ngồi qua giao thừa ở đây là phải gọi hỏi riêng.
 
-Các quán khác của thành phố, gồm cả Cát Bà, nằm ở [trang bar Hải Phòng](/bar-hai-phong/). Nhiều quán trong số đó chưa có giờ mở đã kiểm chứng, nên bài này không đưa vào.
+Còn [Eyeconic Cocktail Club](/bar/eyeconic-cocktail-club/) ở Hồng Bàng mở muộn nhất, 21:30 đến 02:30 ngày thường. Đêm lễ quán có thể đổi giờ.
 
-## Bảng so nhanh bốn quán
+![Eyeconic Cocktail Club Hải Phòng: bàn DJ trước kệ rượu sáng xanh, biểu tượng con mắt lớn trên tường](/img/bars/hp/98-eyeconic-cocktail-club/eyeconic-cocktail-club-cocktail-bar-hai-phong-khong-gian-03-topchill.webp)
 
-| Quán | Khu | Kiểu | Giờ ngày thường | Chương trình 31/12/2026 |
-|---|---|---|---|---|
-| Atelier Cocktail Bar | Lê Chân | Cocktail bar | 19:30 – 02:00 | Chưa thấy công bố |
-| People Cocktail | Lê Chân | Cocktail bar | 20:30 – 00:00 | Chưa thấy công bố |
-| Eyeconic Cocktail Club | Hồng Bàng | Cocktail bar | 21:30 – 02:30 | Chưa thấy công bố |
-| Insider Cocktail Bar | Hồng Bàng | Cocktail bar | 19:00 – 03:00 | Chưa thấy công bố |
+*Bàn DJ ở Eyeconic Cocktail Club, phía sau là hình con mắt đặc trưng của quán.*
 
-Cột cuối ghi theo thông tin chúng tôi có đến 24/12/2026. Bảng không có giá vì chúng tôi chưa có giá nào có nguồn cho đêm 31/12.
+Mình chưa thấy bốn quán này đăng gì cho đêm 31/12, nhưng quán vẫn có thể mở. Quán khác của thành phố, kể cả Cát Bà, nằm ở [trang bar Hải Phòng](/bar-hai-phong/).
 
-## Lên kế hoạch cho đêm 31/12
+## Gọi hỏi quán, hỏi cho đúng
 
-1. **Gọi hỏi trước, hỏi cụ thể.** Gọi tổng đài TopChill 0838 000 222 hoặc quán, nói tên quán, ngày 31/12, giờ bạn muốn đến, số khách. Hỏi quán có mở không, đóng lúc mấy giờ, có phụ thu hay menu riêng không.
-2. **Chốt cách về.** Theo nhận định của chúng tôi, sau nửa đêm giao thừa thường khó đặt xe công nghệ hơn ngày thường. Hãy chuẩn bị trước, không lái xe sau khi uống rượu bia, và hãy uống có trách nhiệm.
-3. **Có quán thay thế.** Nếu quán đầu không mở hoặc hết chỗ, chọn sẵn một quán cùng khu.
+Gọi tổng đài TopChill 0838 000 222 hoặc gọi quán, nói tên quán, ngày 31/12, giờ muốn đến và số khách. Hỏi quán có mở không, đóng lúc mấy giờ, có phụ thu hay menu riêng không. Nhóm từ khoảng 4 người trở lên nên hỏi sớm, vì quán nhỏ ít bàn lớn. Đây là nhận định của TopChill, không phải quy định của quán.
+
+Chọn sẵn một quán thay thế cùng khu, phòng khi quán đầu không mở hoặc hết chỗ.
 
 Yêu cầu đặt qua TopChill ở trạng thái chờ xác nhận. Yêu cầu vừa gửi chưa phải bàn đã xác nhận.
+
+:::cta
+Cần giữ bàn đêm 31/12 ở Hải Phòng?
+Gọi 0838 000 222 hoặc để lại số trên trang quán, tổng đài hỏi giờ mở cửa giúp bạn.
+:::
+
+## Đường về sau nửa đêm
+
+Mình đoán gọi xe công nghệ đêm giao thừa sẽ khó hơn mọi hôm, nhất là từ Đồ Sơn về. Chốt cách về trước khi đi, đừng lái xe sau khi uống rượu bia, và uống có trách nhiệm.
+
+Nguồn pháo hoa và chương trình Đồi Rồng mở lại ngày 25/12. Giờ mở của quán là giờ ngày thường, lấy từ trang quán TopChill và Google Maps.
 
 ## Câu hỏi thường gặp
 
 ### Countdown Hải Phòng 2027 có pháo hoa ở đâu?
-Theo Báo Công Thương, Countdown 2027 – FLY HIGH tại Đồi Rồng, phường Đồ Sơn có pháo hoa nghệ thuật lúc 0 giờ ngày 01/01/2027. Chúng tôi chưa tìm được thông báo của thành phố về điểm bắn ở khu nội thành.
+Theo Báo Công Thương, Countdown 2027 – FLY HIGH tại Đồi Rồng, phường Đồ Sơn dự kiến bắn pháo hoa nghệ thuật đúng 0 giờ ngày 1/1. Mình chưa tìm thấy thông báo của thành phố về điểm bắn ở khu nội thành.
 
-### Quán nào ở Hải Phòng có countdown 31/12/2026?
-Chúng tôi chưa có xác nhận của quán nào trong bài. Bạn nên gọi hỏi từng quán trước khi quyết định.
-
-### Giờ mở trong bài có đúng cho đêm 31/12 không?
-Đó là giờ ngày thường, lấy từ trang quán TopChill và Google Maps (xem ngày 24/12/2026). Đêm lễ quán có thể đổi giờ, nên hãy hỏi lại.
+### Đồi Rồng bao giờ mở cửa và có mất phí không?
+Mở cửa từ 19:00 ngày 31/12/2026, miễn phí theo Báo Công Thương. Pháo hoa dự kiến 0 giờ, nhạc EDM chạy tiếp đến 0:50.
 
 ### TopChill có bán vé countdown của khách sạn không?
 Không. Vé và chỗ của sự kiện khách sạn do khách sạn quản lý, bạn liên hệ trực tiếp khách sạn.
 
-### Mấy người thì nên đặt bàn?
-Nhóm từ khoảng 4 người trở lên nên hỏi sớm vì quán nhỏ có ít bàn lớn. Đây là nhận định của chúng tôi, không phải quy định của quán.
-
 ### Người dưới 18 tuổi có đi được không?
-Bài này và các quán trong bài dành cho người từ 18 tuổi trở lên.
+Các quán ở đây đều dành cho người từ 18 tuổi trở lên.
 
 ## Đọc thêm
 
