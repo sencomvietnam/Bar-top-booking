@@ -3,7 +3,7 @@ title: "Đặt bàn nhóm đông đêm 31/12: cách chốt, mẫu tin nhắn"
 description: "Đặt bàn nhóm đông đêm 31/12 cho 6 đến 20 người: việc cần chốt theo cỡ nhóm, câu hỏi nên hỏi quán, cách chia tiền rõ ràng và mẫu tin nhắn đặt bàn chép dùng được."
 keyword: "đặt bàn nhóm đông đêm 31/12"
 date: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-04-topchill.webp
 coverAlt: "TopChill: không gian Cosmos Club ở Hoàn Kiếm, Hà Nội, cho nhóm bạn đêm 31/12"
 tags: [Nhóm đông, Countdown, Đặt bàn]
@@ -32,8 +32,8 @@ Một lưu ý về sức chứa: dữ liệu của TopChill không ghi sức ch�
 
 Chỉ một vài quán đã công bố giá cho đêm 31/12, và đơn vị tính khác nhau. Bạn đọc kỹ đơn vị trước khi chia:
 
-- **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** combo bàn 3 đến 4 người từ 5.799.000 đồng; combo VIP 4 đến 6 người từ 14.099.000 đến 16.299.000 đồng; vé đứng 825.000 đồng/người, tối đa 30 vé. Giá chưa gồm 10% VAT và 15% phí phục vụ. Phí mở rượu mang vào là 500.000 đồng/chai. Bảng giá chỉ có combo cho 3 đến 6 người, nên nhóm đông hơn cần hỏi quán ghép bàn thế nào. Ví dụ nhóm 8 người lấy hai combo bàn 4 người là từ 11.598.000 đồng, chưa gồm phí và thuế.
-- **[Angelina](/bar/angelina-sofitel-legend-metropole/) (Hà Nội):** gói bàn đếm ngược 6.600.000 đồng/gói, chưa gồm 5% phí phục vụ và thuế, bắt buộc đặt bàn. Trang không nói một gói ngồi mấy người, nên đừng tự chia theo đầu người.
+- **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** theo [sơ đồ chỗ của quán](https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html), xem ngày 25/12/2026, bàn ngoài trời đã hết, kể cả VIP. Khu trong nhà còn bàn, combo 3 đến 4 người từ 5.799.000 đồng, nhưng quán ghi rõ tiệc đếm ngược không diễn ra ở khu này. Vé đứng 825.000 đồng/người, số vé có hạn. Giá chưa gồm 10% VAT và 15% phí phục vụ. Phí mở rượu mang vào là 500.000 đồng/chai. Nhóm trên 4 người cần hỏi quán ghép bàn thế nào. Ví dụ nhóm 8 người lấy hai combo bàn 4 người là từ 11.598.000 đồng, chưa gồm phí và thuế.
+- **[Angelina](/bar/angelina-sofitel-legend-metropole/) (Hà Nội):** gói bàn đếm ngược 6.600.000 đồng/gói, chưa gồm 5% phí phục vụ và thuế, bắt buộc đặt bàn và thanh toán trước theo quy định của khách sạn. Trang không nói một gói ngồi mấy người, nên đừng tự chia theo đầu người.
 - **[Social Club Rooftop](/bar/social-club-rooftop-bar/) (Sài Gòn):** đặt bàn có mức chi tối thiểu 20.000.000++ đồng/bàn, trang không nói bàn ngồi mấy người.
 - **[Horizon](/bar/horizon-bar/) (Đà Nẵng):** 1.500.000 đồng nett/khách, tính theo người nên dễ chia nhất: nhóm 10 người là 15.000.000 đồng.
 

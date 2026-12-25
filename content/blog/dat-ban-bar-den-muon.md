@@ -3,7 +3,7 @@ title: "Đặt bàn bar đến muộn: báo thế nào để không lỡ hẹn?"
 description: "Đặt bàn bar đến muộn có mất chỗ không? Cách báo giờ mới, hỏi hạn nhận bàn và xử lý đêm 31/12 mà không nhầm giờ mở cửa với thời gian giữ bàn."
 keyword: "đặt bàn bar đến muộn"
 date: 2026-12-24
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Quầy và bàn ngoài trời Cloud Sky Bar, Hà Nội lúc chiều tà"
 tags: [Đặt bàn, Đến muộn, Countdown 2027]
