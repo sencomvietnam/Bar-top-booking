@@ -81,7 +81,7 @@ Tập trung ở Quận 1. Xem thêm [jazz bar Sài Gòn](/jazz-bar-sai-gon/).
 
 [The 1920's Lounge](/bar/the-1920-s-lounge/) ở Hải Châu, phong cách thập niên 1920, gắn với **đêm nhạc jazz biểu diễn trực tiếp mỗi tối**, xen acoustic và ballad.
 
-- Giờ mở cửa: gọi 0838 000 222 xác nhận giờ
+- Giờ mở cửa: 18:30 – 01:30
 - Mức chi tham khảo: từ 300.000đ/người
 
 ![Ban nhạc biểu diễn dưới ánh đèn vàng tại The 1920's Lounge, Đà Nẵng](/img/bars/dn/64-the-1920-s-lounge/the-1920-s-lounge-jazz-bar-da-nang-khong-gian-04-topchill.webp)

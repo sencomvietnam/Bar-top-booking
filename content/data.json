@@ -1166,9 +1166,9 @@
       "city": "hn",
       "area": "Ba Đình",
       "addr": "78 Yên Phụ",
-      "dress": "Không dép tông, áo ba lỗ, đồ bơi, áo đấu thể thao",
+      "dress": "Không dép tông, áo ba lỗ, đồ bơi, cởi trần, áo đấu thể thao",
       "music": "EDM, Trance, Techno",
-      "desc": "Gõ APLUS Club, A Plus Club hay APLUS Hanoi thì cũng ra một chỗ: super club ở Ba Đình, chứa khoảng 800 khách. Nhạc xoay quanh big-room EDM, trance và techno, nhiều đêm có DJ khách. Quán đứng hạng 43 trong DJ Mag Top 100 Clubs 2026, lên từ hạng 67 năm 2025, và dùng dàn loa L-Acoustics. Hợp nhóm bạn thích đứng giữa sàn nghe nhạc thật to hơn là ngồi nói chuyện.",
+      "desc": "APLUS Club, A Plus Club hay APLUS Hanoi đều là một chỗ: super club ở Ba Đình, chứa khoảng 800 khách. Nhạc xoay quanh big-room EDM, trance và techno, nhiều đêm có DJ khách. Quán đứng hạng 43 trong DJ Mag Top 100 Clubs 2026, lên từ hạng 67 năm 2025, và dùng dàn loa L-Acoustics. Hợp nhóm bạn thích đứng giữa sàn nghe nhạc thật to hơn là ngồi nói chuyện.",
       "deal": 5,
       "gpct": 5,
       "bonus": "",
@@ -1279,7 +1279,7 @@
         ],
         "capacity": 800,
         "age": "18+",
-        "dress": "Không mang dép tông (flip-flops)",
+        "dress": "Không dép tông, áo ba lỗ, đồ bơi, cởi trần, áo đấu thể thao",
         "highlights": [
           "Hạng 43 DJ Mag Top 100 Clubs 2026 (lần đầu lọt top ở hạng 67 năm 2025)",
           "Hệ thống âm thanh L-Acoustics",
@@ -5079,9 +5079,9 @@
         "notes": [
           "Có khách khuyên mang nút tai vì nhạc rất to.",
           "Có khách khen rượu theo chai đáng tiền, cũng có khách thấy cocktail hơi đắt. Hỏi giá trước khi gọi cho khỏi bất ngờ.",
-          "Quán nhận khách từ 18 tuổi. Uống rồi thì gọi xe về, đừng lái."
+          "Chưa đủ 18 tuổi thì không uống rượu bia. Uống rồi thì gọi xe về, đừng lái."
         ],
-        "price": "Khoảng 350.000đ–1.250.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 350.000đ–1.250.000đ mỗi người là ước tính của TopChill. Cần giá từng món thì gọi 0838 000 222.",
         "src": [
           {
             "n": "Wanderlog – On The Radio Bar",
@@ -5115,7 +5115,7 @@
           }
         ],
         "link": [
-          "bar nhạc sống chọn theo thể loại",
+          "Xem bài bar nhạc sống chọn theo thể loại",
           "blog/bar-nhac-song/"
         ]
       }
@@ -5345,10 +5345,9 @@
         "checked": "2026-12-25",
         "notes": [
           "Có khách thấy ghế sofa ngồi lâu hơi mỏi, muốn dễ chịu thì xin ngồi quầy.",
-          "Giá niêm yết và phí phục vụ nên hỏi luôn lúc đặt bàn.",
-          "Từ 18 tuổi mới vào quán. Đã uống thì gửi xe lại, bắt taxi về."
+          "Rượu bia chỉ dành cho người từ 18 tuổi. Đã uống thì bắt taxi về."
         ],
-        "price": "Khoảng 300.000đ–900.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 300.000đ–900.000đ mỗi người là ước tính của TopChill, nên hỏi giá khi đặt bàn.",
         "src": [
           {
             "n": "Wanderlog – United Bar",
@@ -5378,7 +5377,7 @@
           }
         ],
         "link": [
-          "speakeasy ở Việt Nam, quán nào đáng đi",
+          "Xem bài speakeasy ở Việt Nam",
           "blog/speakeasy-viet-nam/"
         ]
       }
@@ -7583,7 +7582,7 @@
       "priceKnown": true,
       "music": "EDM, big-room, open format",
       "dress": "Quán không công bố quy định riêng, mặc gọn gàng và hỏi lại khi đặt",
-      "desc": "Hero Club, có chỗ ghi là Hero Bar, dựng theo kiểu nhà xưởng: tranh tường siêu anh hùng, tranh cổ động và quầy DJ trong cabin xe tải cũ. Nhạc là big-room EDM và open format, tức DJ đổi dòng nhạc theo không khí trên sàn chứ không bám một thể loại. Cuối tuần hay có DJ khách mời, khách Việt và khách nước ngoài đều ghé. Hợp nhóm bạn thích club gần gũi, cá tính hơn là sân khấu khổng lồ.",
+      "desc": "Hero Club, có chỗ ghi là Hero Bar, dựng theo kiểu nhà xưởng: tranh tường siêu anh hùng, tranh cổ động và quầy DJ trong cabin xe tải cũ. Nhạc là big-room EDM và open format, tức DJ đổi dòng nhạc theo không khí trên sàn chứ không bám một thể loại. Có DJ thường trú, những đêm đặc biệt có DJ khách mời, khách Việt và khách nước ngoài đều ghé. Hợp nhóm bạn thích club gần gũi, cá tính hơn là sân khấu khổng lồ.",
       "rating": null,
       "reviews": 0,
       "deal": 5,
@@ -7694,17 +7693,16 @@
         ],
         "highlights": [
           "Quầy DJ đặt trong cabin xe tải Liên Xô cũ",
-          "Phong cách công nghiệp, tranh tường siêu anh hùng và tranh cổ động",
-          "Có 2 tầng; đặt trước để có bàn ở tầng 1"
+          "Phong cách công nghiệp, tranh tường siêu anh hùng và tranh cổ động"
         ]
       },
       "guide": {
         "checked": "2026-12-25",
         "hoursNote": "21:00 – 03:00 hằng ngày, đêm lễ hoặc có sự kiện nên gọi hỏi lại",
         "notes": [
-          "Quán có hai tầng. Muốn ngồi tầng 1 thì bạn báo ngay khi đặt."
+          "Bàn chia theo cỡ nhóm, báo số người khi đặt để quán xếp chỗ."
         ],
-        "price": "Khoảng 400.000đ–1.100.000đ mỗi người là ước tính của TopChill. Menu của quán ghi bia từ 135.000đ, ly cocktail 165.000đ, giá có thể đổi.",
+        "price": "Khoảng 400.000đ–1.100.000đ mỗi người là ước tính của TopChill. Menu Hero Club có bia từ 135.000đ, ly cocktail 165.000đ; giá có thể đổi.",
         "src": [
           {
             "n": "Hero Club Hanoi (trang chính thức)",
@@ -7760,7 +7758,8 @@
         "link": [
           "APLUS hay Hero Club: nhóm bạn hợp club nào?",
           "blog/aplus-hay-hero-club/"
-        ]
+        ],
+        "hoursCell": "21:00 – 03:00 hằng ngày; đêm lễ hoặc có sự kiện gọi 0838 000 222 hỏi lại"
       }
     },
     {
@@ -9066,8 +9065,8 @@
       ],
       "priceKnown": true,
       "music": "EDM, House, Tech-house; DJ",
-      "dress": "",
-      "desc": "Muốn nghe DJ sau một vòng dạo phố Tây thì ghé Đông Bar. Quán trang trí kiểu retro, tông đỏ gạch, chơi nhạc DJ nghiêng về house, đồ uống có cocktail lẫn bia. Hợp nhóm thích nhạc mạnh, còn cần ngồi nói chuyện yên tĩnh thì chọn quán nhạc nhẹ. Trước khi đi, gọi 0838 000 222 hỏi giờ mở cửa của tối đó và tên DJ biểu diễn.",
+      "dress": "Quán không công bố quy định riêng, mặc gọn gàng và mang giấy tờ",
+      "desc": "Muốn nghe DJ sau một vòng dạo phố Tây thì ghé Đông Bar. Quán trang trí kiểu retro, tông đỏ gạch, chơi EDM, house, tech-house, đồ uống có cocktail lẫn bia. Hợp nhóm thích nhạc mạnh, còn cần ngồi nói chuyện yên tĩnh thì chọn quán nhạc nhẹ. Trước khi đi, gọi 0838 000 222 hỏi giờ mở cửa của tối đó và tên DJ biểu diễn.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -9146,7 +9145,7 @@
         "notes": [
           "Quán nằm giữa khu phố Tây, quanh đó còn nhiều quán khác, nên muốn đổi chỗ trong một tối thì đi bộ là tới."
         ],
-        "price": "Khoảng 500.000đ–1.000.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 500.000đ–1.000.000đ mỗi người là ước tính của TopChill, nên hỏi giá khi đặt bàn.",
         "src": [
           {
             "n": "Hải Đăng JSC – trang đặt bàn chính thức, phân biệt các địa điểm",
@@ -9159,6 +9158,10 @@
           {
             "n": "Travelviet – bài về DJ và đồ uống tại Đông Bar",
             "u": "https://travelviet.net/vn/review-du-lich/thua-thien-hue/dam-chim-trong-am-nhac-dj-va-cocktail-doc-dao-tai-dong-bar"
+          },
+          {
+            "n": "Vietnam Discovery",
+            "u": "https://vietnamdiscovery.com/hue/top-lists/best-nightclubs-in-hue/"
           }
         ],
         "faq": [
@@ -10089,7 +10092,7 @@
       ],
       "priceKnown": true,
       "music": "Nhạc sôi động",
-      "dress": "",
+      "dress": "Quán không công bố quy định riêng, mặc thoải mái, gọn gàng là đủ",
       "desc": "Nếu muốn vừa ăn vừa uống bia giữa phố Tây Huế, mình sẽ chọn Tà Vẹt cho một buổi tụ tập thoải mái. Quán có không gian mở, ghế đẩu nhỏ, bàn thấp và nhạc sôi động, nên hợp với nhóm thích không khí rôm rả. Bạn cần chỗ ngồi yên để tâm sự lâu thì cân nhắc quán khác. Trước khi ghé, gọi 0838 000 222 để hỏi giờ mở cửa và xin thực đơn đang bán.",
       "rating": null,
       "reviews": 0,
@@ -10155,9 +10158,9 @@
       "guide": {
         "checked": "2026-12-25",
         "notes": [
-          "Đi nhóm đông thì đến sớm hoặc giữ bàn trước, vì phố lên đèn là quán đông khách."
+          "Đi nhóm đông thì đến sớm hoặc giữ bàn trước."
         ],
-        "price": "Khoảng 300.000đ–700.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 300.000đ–700.000đ mỗi người là ước tính của TopChill, nên hỏi giá khi đặt bàn.",
         "src": [
           {
             "n": "Mytour – giới thiệu Tà Vẹt ở phố Tây, không gian mở và bia",
@@ -12598,7 +12601,7 @@
       "guide": {
         "checked": "2026-12-25",
         "notes": [
-          "Sunset Beach Bar vừa là nhà hàng vừa là bar bên biển, có hàng dừa và món Việt như bánh xèo hải sản. Hợp nhóm muốn ăn tối rồi ngồi lại uống, gần trung tâm Dương Đông.",
+          "Hợp nhóm muốn ăn tối rồi ngồi lại uống, gần trung tâm Dương Đông.",
           "Đêm 31/12/2026 quán mở tiệc đếm ngược từ 16:30, không bán vé vào cửa.",
           "Muốn ngắm hoàng hôn thì ghé buổi chiều. Tối quán ồn hơn vì có DJ."
         ],
@@ -15200,11 +15203,15 @@
           "Một số ly cocktail lấy ý tưởng từ các điểm đến như Hội An, Phú Quốc và sông nước Cần Thơ.",
           "Buổi sáng khách sạn phục vụ bữa sáng buffet ngay trên sân thượng này, còn không khí quán bar phải đợi đến chiều tối."
         ],
-        "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill. Menu của quán ghi cocktail khoảng 129.000đ–169.000đ, cơm chiên 149.000đ–189.000đ. Menu món ăn ghi giá chưa gồm 5% phí phục vụ.",
         "src": [
           {
             "n": "Khách sạn Đức Vượng, trang The View Rooftop Bar & Eatery",
             "u": "https://ducvuonghotel.com/en/restaurant/"
+          },
+          {
+            "n": "The View, thực đơn",
+            "u": "https://menutheview.my.canva.site/"
           },
           {
             "n": "The Rooftop Guide",
@@ -15242,7 +15249,7 @@
           }
         ],
         "link": [
-          "bar Bùi Viện",
+          "Xem bài bar Bùi Viện",
           "blog/bar-bui-vien/"
         ]
       }
@@ -15825,11 +15832,15 @@
           "Tatler chọn quán vào danh sách Tatler Best 20 Vietnam năm 2025.",
           "Quán cho đặt trọn chỗ để làm workshop, tiệc riêng hoặc buổi gặp mặt công ty."
         ],
-        "price": "Khoảng 300.000đ–1.000.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 300.000đ–1.000.000đ mỗi người là ước tính của TopChill. Menu trên trang của quán ghi cocktail 189.000đ–329.000đ, mocktail 209.000đ, bia từ 99.000đ.",
         "src": [
           {
             "n": "Drinking Healing, trang chủ",
             "u": "https://drinkinghealing.com/"
+          },
+          {
+            "n": "Drinking & Healing, thực đơn",
+            "u": "https://drinkinghealing.com/menu/"
           },
           {
             "n": "Drinking Healing, câu chuyện",
@@ -15859,7 +15870,7 @@
           },
           {
             "q": "Lần đầu đến Drinking & Healing nên gọi ly nào?",
-            "a": "Bạn thích uống mát thì gọi gin tonic trước, vì tạp chí Tatler từng viết thực đơn ở đây có gần 15 biến tấu của ly này. Muốn thử vị Việt thì bạn xem nhóm cocktail riêng của quán. Còn chưa biết chọn gì, bạn cứ nói mình thích chua, ngọt hay đắng để bartender chọn giúp."
+            "a": "Thích uống mát thì gọi gin tonic, quán có hơn 50 loại gin. Muốn thử vị Việt thì xem nhóm Urban Pulse, như Xoài Lắc hay Nitro Đen Đá. Chưa biết chọn gì thì nói mình thích chua, ngọt hay đắng để bartender chọn giúp."
           },
           {
             "q": "Drinking & Healing có nhạc hay DJ không?",
@@ -15871,11 +15882,11 @@
           },
           {
             "q": "Không uống rượu thì Drinking & Healing có gì để gọi?",
-            "a": "Quán có mocktail, và có khách khen ly không cồn được pha theo ý mình. Bạn đói thì gọi thêm khoai tây chiên phô mai hoặc đĩa phô mai thịt nguội. Mấy món này chỉ đủ lót dạ, nên bữa tối bạn ăn trước rồi hãy tới."
+            "a": "Có mocktail 209.000đ, có khách khen được pha theo ý mình. Đói thì gọi luôn món chính ở quán, như burger, mì Ý cua hay bò nướng, từ 149.000đ đến 489.000đ."
           }
         ],
         "link": [
-          "cocktail bar Sài Gòn",
+          "Xem bài cocktail bar Sài Gòn",
           "blog/cocktail-bar-sai-gon/"
         ]
       }
