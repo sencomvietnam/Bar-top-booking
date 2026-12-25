@@ -74,7 +74,7 @@ Kiểu quán lý tưởng cho khách lẻ vì cuộc trò chuyện với bartend
 
 ### 2 Lam Son – quầy bar khách sạn Park Hyatt (Sài Gòn)
 
-[2 Lam Son](/bar/2-lam-son/) là quầy bar sảnh khách sạn Park Hyatt Saigon, đối diện Nhà hát Thành phố. Không gian gỗ tối màu, ánh sáng ấm, có **đêm whisky thứ Năm**. Dress code lịch sự. Mức chi tham khảo 400.000đ – 1.300.000đ/người, giờ mở cửa nên gọi tổng đài xác nhận.
+[2 Lam Son](/bar/2-lam-son/) là quầy bar sảnh khách sạn Park Hyatt Saigon, đối diện Nhà hát Thành phố. Không gian gỗ tối màu, ánh sáng ấm, có **đêm whisky thứ Năm**. Dress code lịch sự. Mức chi tham khảo 400.000đ – 1.000.000đ/người, giờ mở cửa nên gọi tổng đài xác nhận.
 
 ![Không gian 2 Lam Son, lounge ở Quận 1, Sài Gòn](/img/bars/sg/183-2-lam-son/2-lam-son-lounge-sai-gon-khong-gian-01-topchill.webp)
 
