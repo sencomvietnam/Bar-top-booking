@@ -67,7 +67,7 @@ Mấy ví dụ dưới đây là TopChill tự tính từ mức chi tham khảo,
 
 - **Hỏi về VAT và phí dịch vụ.** Ở Sky36, một bài review tháng 8/2026 ghi giá trên menu thường chưa gồm VAT và phí dịch vụ, cộng thêm khoảng 10–15%. Quán khác bạn cũng nên hỏi.
 - **Hỏi mức chi tối thiểu**, nhất là cuối tuần và ngày lễ.
-- **Chia ly với bạn bè.** Gọi vài ly để cả nhóm nếm, thay vì mỗi người một ly.
+- **Chia phần với bạn bè.** Gọi vài ly, nhờ quán chia ra ly nhỏ nếu quán đồng ý, để mỗi người có ly riêng thay vì chuyền nhau một ly.
 - **Xen nước lọc.** Vừa đỡ say vừa đỡ tốn.
 
 Muốn xem danh sách đầy đủ hơn, mở bài [bar Đà Nẵng](/blog/bar-da-nang/), bài [cocktail bar Đà Nẵng](/blog/cocktail-bar-da-nang/) hoặc trang [bar Đà Nẵng](/bar-da-nang/).
