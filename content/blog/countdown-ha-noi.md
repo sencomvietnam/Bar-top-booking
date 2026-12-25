@@ -11,7 +11,7 @@ city: hn
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, top-of-hanoi, lighthouse-sky-bar, moonlight-sky-bar, aplus-hanoi, 1900-le-theatre, cosmos-club, track-42, the-summit-pan-pacific-hanoi]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn ngồi quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [The Summit](/bar/the-summit-pan-pacific-hanoi/) bên hồ Tây có tiệc Midnight Rouge; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Lễ hội đếm ngược ở đường đua F1 Mỹ Đình đã công bố dàn nghệ sĩ, có Sơn Tùng M-TP và DJ Dimitri Vegas. Kiểm lại ngày 24/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết. Để giữ bàn đêm 31/12, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn đến quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) (bàn ngoài trời đã hết, hỏi vé đứng) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [The Summit](/bar/the-summit-pan-pacific-hanoi/) bên hồ Tây có tiệc Midnight Rouge; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Lễ hội đếm ngược ở đường đua F1 Mỹ Đình đã công bố dàn nghệ sĩ, có Sơn Tùng M-TP và DJ Dimitri Vegas. Kiểm lại ngày 24/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết. Để giữ bàn đêm 31/12, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Cloud Sky Bar, Angelina và Le Club Bar nằm quanh khu Hoàn Kiếm, The Summit ở Ba Đình. Giờ và giá chỉ được nêu khi có nguồn, kèm link; riêng The Summit lấy theo báo. Phần chọn quán theo nhu cầu ở dưới dùng dữ liệu tham khảo của TopChill. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -60,7 +60,7 @@ Với pháo hoa dịp Tết Dương lịch, Bộ Tư lệnh Thủ đô cùng S�
 
 Nguồn: [Báo điện tử Chính phủ, 06/12/2026](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), xem ngày 09/12/2026; [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm), xem ngày 23/12/2026; [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm), xem ngày 24/12/2026.
 
-Vì điểm và giờ bắn còn dự kiến, chúng tôi không xác nhận thay quán nào nhìn được pháo hoa. Riêng Cloud Sky Bar, trang JM Marvel Hotel tự giới thiệu chương trình có view pháo hoa nhìn ra hồ Hoàn Kiếm và phố cổ. Đây là mô tả của quán, chưa phải xác nhận điểm bắn hay chỗ ngồi cụ thể. Bạn hãy hỏi thẳng quán về tầm nhìn và chỗ ngồi gần cửa sổ hoặc lan can.
+Vì điểm và giờ bắn còn dự kiến, chúng tôi không xác nhận thay quán nào nhìn được pháo hoa. Riêng Cloud Sky Bar, trang JM Marvel Hotel tự giới thiệu chương trình có view pháo hoa nhìn ra hồ Hoàn Kiếm và phố cổ. Đây là mô tả của quán, chưa phải xác nhận điểm bắn hay chỗ ngồi cụ thể. Bạn hãy hỏi thẳng quán về tầm nhìn từ bàn trong nhà và từ khu vé đứng.
 
 ## Ba quán khu Hoàn Kiếm nên hỏi gì trước khi đặt
 
@@ -112,7 +112,7 @@ Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/).
 ## Chọn theo nhóm
 
 - **Cặp đôi:** nếu muốn ngồi ăn tối, bạn có thể chọn bữa tối ở Angelina hoặc buffet ở Le Club Bar, rồi hỏi khách sạn về chỗ ngồi cụ thể.
-- **Nhóm bạn:** bạn nên hỏi Cloud Sky Bar về bàn nhóm và mức chi tối thiểu nếu có. Nếu muốn nhảy qua nửa đêm, bạn xem APLUS HANOI, Cosmos Club hoặc 1900 Le Théâtre.
+- **Nhóm bạn:** Cloud Sky Bar chỉ còn bàn trong nhà, nơi không diễn ra tiệc đếm ngược; muốn dự tiệc thì bạn hỏi vé đứng. Nếu muốn nhảy qua nửa đêm, bạn xem APLUS HANOI, Cosmos Club hoặc 1900 Le Théâtre.
 - **Công ty, họp lớp:** cả nhóm nên chọn một người làm đầu mối, và người đó nên hỏi phí phục vụ, điều kiện đổi hoặc huỷ.
 
 Đi Sài Gòn dịp này, xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/). Đi chơi sớm hơn, đêm 24/12, có bài [bar Noel Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc](/blog/bar-noel-sai-gon-ha-noi/). Bạn có thể xem thêm [bar Hà Nội](/bar-ha-noi/), [bar Hoàn Kiếm](/bar-hoan-kiem/) và [dress code đi bar, club](/blog/dress-code-di-bar/).
