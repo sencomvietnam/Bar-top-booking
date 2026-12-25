@@ -168,7 +168,7 @@ Mức chi tham khảo khoảng 300.000đ–500.000đ mỗi người trở lên c
 
 ### Đà Nẵng có quán nhạc sống không?
 
-Có. The 1920's Lounge có jazz sống mỗi tối, On The Radio Bar có ban nhạc rock, ballad và open mic, Esco Beach Bar có nhạc sống bên biển buổi tối.
+Có. The 1920's Lounge có jazz sống mỗi tối, [On The Radio Bar](/bar/on-the-radio-bar/) có ban nhạc rock, ballad và open mic, Esco Beach Bar có nhạc sống bên biển buổi tối.
 
 ### Đặt bàn bar Đà Nẵng qua TopChill có cần cọc không?
 

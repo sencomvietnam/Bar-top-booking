@@ -19,7 +19,7 @@ Xem đủ danh sách tại [beach club Phú Quốc](/beach-club-phu-quoc/), [bar
 
 ## Beach club Phú Quốc ở khu nào?
 
-Ba chỗ nằm quanh Bãi Trường – Dương Tơ, gần cụm resort lớn phía nam Dương Đông: Sailing Club, Sunset Sanato và OCSEN. Sunset Beach Bar ở Dương Đông, sát trung tâm thị trấn. Xa nhất là Sim Bar trong Vinpearl Resort, phía bắc đảo, khu Bãi Dài, Gành Dầu.
+Ba chỗ nằm quanh Bãi Trường – Dương Tơ, gần cụm resort lớn phía nam Dương Đông: Sailing Club, Sunset Sanato và OCSEN. [Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/) ở Dương Đông, sát trung tâm thị trấn. Xa nhất là Sim Bar trong Vinpearl Resort, phía bắc đảo, khu Bãi Dài, Gành Dầu.
 
 Giờ mặt trời lặn và chỗ ngồi đẹp thì có [ngắm hoàng hôn Phú Quốc](/blog/ngam-hoang-hon-phu-quoc/).
 

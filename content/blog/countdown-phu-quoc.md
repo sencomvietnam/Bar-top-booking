@@ -53,7 +53,7 @@ Ba tiệc bên biển, mỗi nơi một kiểu:
 
 - **OCSEN** chơi lớn nhất: các DJ chơi nối tiếp (đã nêu 4 tên, còn công bố thêm), 2 sàn nhảy, 3 quầy bar, múa lửa, pháo hoa và lửa trại. [Trang bán vé của quán](https://www.ocsenbeachbar.com/event-details/nye-31-dec-2026-ocsen-beach-bar-club) báo đã hết vé; danh sách tiết mục lấy từ [Phu Quoc Pulse](https://phuquocpulse.com/post/cmuwmvrgi0001jn04tlvhrhpp?locale=en).
 - **Sailing Club** là tiệc ngồi ăn trước: "Sail into 2027, Together", ăn tối từ 19:30 đến 22:30, múa lúc 23:30, múa lửa lúc 23:45, đếm ngược rồi tiệc đến 03:00. Xem [trang của quán](https://sailingclubphuquoc.com/offers/) và [Phu Quoc Pulse](https://phuquocpulse.com/post/cmwj3wxl4000tl708fao2hu8i?locale=en).
-- **Sunset Beach Bar** vào cửa tự do, có nhạc sống, DJ, múa lửa và pháo hoa lúc nửa đêm ([Phu Quoc Pulse](https://phuquocpulse.com/post/cmxliwutl0001zs1wgm9lkllz?locale=en)).
+- **[Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/)** vào cửa tự do, có nhạc sống, DJ, múa lửa và pháo hoa lúc nửa đêm ([Phu Quoc Pulse](https://phuquocpulse.com/post/cmxliwutl0001zs1wgm9lkllz?locale=en)).
 
 Phu Quoc Pulse là trang tổng hợp lịch, chép lại bài đăng của quán, nên gọi quán hoặc tổng đài xác nhận trước khi đi.
 

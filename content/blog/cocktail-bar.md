@@ -30,7 +30,7 @@ Vì vậy cocktail bar hợp với buổi hẹn hai người hoặc nhóm nhỏ,
 
 ### Workshop14
 
-[Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ truyền thống gần chùa Kim Liên, ven Hồ Tây. Quán xếp hạng 83 trong danh sách mở rộng Asia's 50 Best Bars 2025. Nên đặt chỗ trước.
+[Workshop14](/bar/workshop14/) là quán nhỏ ẩn sau cánh cổng gỗ truyền thống gần chùa Kim Liên, ven Hồ Tây. Quán đứng hạng 34 Asia's 50 Best Bars 2026. Nên đặt chỗ trước.
 
 - Giờ mở cửa: 16:00 – 00:30, thứ Năm đến Chủ nhật mở đến 01:00. Mức chi tham khảo: từ 350k/người
 

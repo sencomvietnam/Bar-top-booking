@@ -95,7 +95,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 ## Kinh nghiệm đi club ở Hà Nội
 
 1. **Club đông nhất từ khoảng 23h** và tối thứ 6, thứ 7. Đặt bàn trước, nhất là khi có DJ khách mời.
-2. **Chọn khu hồ Trúc Bạch nếu muốn đổi club trong một tối:** APLUS, Hero Club, Track 42 cách nhau vài phút đi bộ.
+2. **Chọn khu hồ Trúc Bạch nếu muốn đổi club trong một tối:** [APLUS Club](/bar/aplus-hanoi/), Hero Club, Track 42 cách nhau vài phút đi bộ.
 3. **Hỏi mức chi tối thiểu** khi đặt bàn VIP, SVIP hoặc sofa, mỗi club áp dụng khác nhau.
 4. **Mang CCCD,** club kiểm tra tuổi ở cửa (đủ 18 tuổi). Nam nên mặc áo có cổ, giày kín.
 5. **Mùa đông Hà Nội lạnh,** mang áo khoác và gửi đồ ở quầy nếu club có.
@@ -107,7 +107,7 @@ Muốn ngồi rooftop trước khi vào club? Đọc [rooftop bar Hà Nội](/ro
 
 ### Club Hà Nội tập trung ở đâu?
 
-Chủ yếu ở ven hồ Trúc Bạch (Ba Đình), nơi có APLUS, Hero Club, Track 42, và khu trung tâm, phố cổ Hoàn Kiếm với 1900 Le Théâtre, Cosmos Club, Maxx Bar & Lounge.
+Chủ yếu ở ven hồ Trúc Bạch (Ba Đình), nơi có APLUS, [Hero Club](/bar/hero-club/), Track 42, và khu trung tâm, phố cổ Hoàn Kiếm với 1900 Le Théâtre, Cosmos Club, Maxx Bar & Lounge.
 
 ### Club nào ở Hà Nội lớn nhất?
 

@@ -96,7 +96,7 @@ Chúng tôi chưa thấy nguồn nêu chương trình, vé và giá tiệc tối
 
 ![Không gian Top of Hanoi, rooftop bar ở Ba Đình, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
-**Nhóm đông, công ty:** APLUS HANOI (khoảng 800 khách) và 1900 Le Théâtre (1.500 khách) có sức chứa lớn nhất.
+**Nhóm đông, công ty:** [APLUS Club](/bar/aplus-hanoi/) (khoảng 800 khách) và 1900 Le Théâtre (1.500 khách) có sức chứa lớn nhất.
 
 ### Đà Nẵng
 

@@ -108,7 +108,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 
 ### Hai người đi bar Huế hết bao nhiêu tiền?
 
-Hai người chi từ khoảng 600.000đ ở Tà Vẹt hoặc Imperial Craft Bia, từ khoảng 1.000.000đ ở Đông Bar hoặc Brown Eyes Bar, mỗi người 2–3 đồ uống. Quán bia và pub phố Tây thường mềm hơn club, sky bar.
+Hai người chi từ khoảng 600.000đ ở [Tà Vẹt](/bar/ta-vet-coffee-va-pub/) hoặc Imperial Craft Bia, từ khoảng 1.000.000đ ở Đông Bar hoặc Brown Eyes Bar, mỗi người 2–3 đồ uống. Quán bia và pub phố Tây thường mềm hơn club, sky bar.
 
 ### Buổi chiều ở Huế có quán bia, quán bar nào mở?
 
@@ -116,7 +116,7 @@ Có. Imperial Craft Bia Brewpub mở từ 14:00, Zenith Bar từ 15:00, Brown Ey
 
 ### Bar nào ở Huế hợp ngồi nói chuyện yên tĩnh?
 
-Secret Lounge Hue hợp nhất, vì quán nằm trong hẻm, có sân vườn ngoài trời. Đông Bar, Brown Eyes Bar và Xà Bần Bar có DJ chơi nhạc mạnh, ngồi đó khó nói chuyện.
+Secret Lounge Hue hợp nhất, vì quán nằm trong hẻm, có sân vườn ngoài trời. [Đông Bar Huế](/bar/dong-bar/), Brown Eyes Bar và Xà Bần Bar có DJ chơi nhạc mạnh, ngồi đó khó nói chuyện.
 
 ### Đặt bàn bar Huế qua TopChill có cần cọc không?
 

@@ -82,7 +82,7 @@ Chủ yếu ở quận Hải Châu và khu phố Tây An Thượng gần biển 
 
 ### Đà Nẵng có quán speakeasy không?
 
-Có. United Bar Danang ẩn sau mặt tiền như xe bánh mì ở Hải Châu, còn The Craftsman là speakeasy một gian phòng ở An Thượng.
+Có. [United Bar Đà Nẵng](/bar/united-bar-danang/) ẩn sau mặt tiền như xe bánh mì ở Hải Châu, còn The Craftsman là speakeasy một gian phòng ở An Thượng.
 
 ### Đi cocktail bar Đà Nẵng hết bao nhiêu tiền?
 

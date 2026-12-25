@@ -72,7 +72,7 @@ Gọi 0838 000 222 hoặc nhắn quán và nói:
 ## Câu hỏi thường gặp
 
 ### Dương Đông có bar nào mở đến khuya không?
-Có. Sunset Beach mở đến 01:00. Các quán khác, hỏi giờ đóng cửa khi đặt bàn.
+Có. [Sunset Beach Bar](/bar/sunset-beach-bar-va-restaurant/) mở đến 01:00. Các quán khác, hỏi giờ đóng cửa khi đặt bàn.
 
 ### Chuồn Chuồn có hợp đi khuya không?
 Không hẳn. Quán đóng cửa lúc 23:00, hợp đầu tối hơn.

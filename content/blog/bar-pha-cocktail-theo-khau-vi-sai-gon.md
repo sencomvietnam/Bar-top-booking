@@ -36,7 +36,7 @@ Ai mê whisky mà cần chỗ yên nên ghé [Firkin Bar](/bar/firkin-bar/). Qu�
 
 [Monkee Lounge](/bar/monkee-lounge/) là chỗ kết hợp shisha với cocktail. Quán tự giới thiệu là "healing lounge", bartender pha cổ điển lẫn biến tấu theo khẩu vị từng khách, và nói là có DJ, hợp khách du lịch.
 
-Cần danh sách rộng hơn, xem [cocktail bar Sài Gòn](/blog/cocktail-bar-sai-gon/) và trang [bar Sài Gòn](/bar-sai-gon/).
+Ở Quận 1 còn có [Drinking & Healing](/bar/drinking-va-healing/), nơi bạn kể tâm trạng rồi bartender pha ly theo đó. Cần danh sách rộng hơn, xem [cocktail bar Sài Gòn](/blog/cocktail-bar-sai-gon/) và trang [bar Sài Gòn](/bar-sai-gon/).
 
 ## Bảng câu nói với bartender theo từng gu
 

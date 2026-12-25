@@ -50,7 +50,7 @@ The Summit ở tầng 20 khách sạn Pan Pacific, nhìn ra Hồ Tây, hợp kh�
 ![Sân thượng Saigon Saigon lúc hoàng hôn, sàn caro, Sài Gòn](/img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 *Saigon Saigon Rooftop Bar, Quận 1.*
 
-Muốn khách nghe nhạc sống thì Binh Minh Jazz Club có jazz mỗi tối, từ khoảng 21:00, phụ thu nghe nhạc 100.000đ – 150.000đ mỗi khách theo trang của quán, nên hỏi lại khi đặt. Saigon Saigon thuộc khách sạn Caravelle, hoạt động từ năm 1959, có ban nhạc thường trú. Rex Hotel là khu vườn trên sân thượng, tối nào cũng có nhạc sống, thường là nhạc xưa.
+Muốn khách nghe nhạc sống thì Binh Minh Jazz Club có jazz mỗi tối, từ khoảng 21:00, phụ thu nghe nhạc 100.000đ – 150.000đ mỗi khách theo trang của quán, nên hỏi lại khi đặt. Saigon Saigon thuộc khách sạn Caravelle, hoạt động từ năm 1959, có ban nhạc thường trú. Rex Hotel là khu vườn trên sân thượng, tối nào cũng có nhạc sống, thường là nhạc xưa. Khách mê jazz thì bạn xem thêm bài [jazz bar Hà Nội, Sài Gòn](/blog/jazz-bar/).
 
 ![Khu vườn sân thượng Rex Hotel với đèn lồng và ghế mây ở Sài Gòn](/img/bars/sg/179-rooftop-garden-bar-rex-hotel/rooftop-garden-bar-rex-hotel-garden-bar-sai-gon-khong-gian-01-topchill.webp)
 *Khu vườn sân thượng của Rex Hotel, đèn lồng và ghế mây.*

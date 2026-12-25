@@ -44,7 +44,7 @@ Với **Sky36**, chuyện cần tính là giờ đến. Quán nằm trên tầng
 
 **Vấn Cocktail Bar** mở từ 19:00. Cocktail ở đây làm từ tequila, whisky, rum, vodka và nguyên liệu tự nhiên mang hương vị Việt, hợp ai muốn thử vài ly sáng tạo. Khi đặt bàn nhớ hỏi lại vị trí quán.
 
-**United Bar Danang** là speakeasy ẩn sau mặt tiền nhỏ như một xe bánh mì, bên trong tường gạch và gác gỗ. Quán nhỏ nên đặt bàn trước.
+**[United Bar Đà Nẵng](/bar/united-bar-danang/)** là speakeasy ẩn sau mặt tiền nhỏ như một xe bánh mì, bên trong tường gạch và gác gỗ. Quán nhỏ nên đặt bàn trước.
 
 ![Quầy bar gỗ dài, ô tường vòm hắt đèn vàng và ghế cao dọc lối đi ở United Bar Danang, Hải Châu, Đà Nẵng](/img/bars/dn/68-united-bar-danang/united-bar-danang-cocktail-bar-da-nang-khong-gian-01-topchill.webp)
 *United Bar Danang: quầy gỗ dài, ô tường vòm hắt đèn vàng, ghế cao.*

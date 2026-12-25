@@ -71,7 +71,7 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 - Mức chi tham khảo: từ 300.000đ (Haflington), 400.000đ (Polite & Co) mỗi người
 
-Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [speakeasy Việt Nam](/blog/speakeasy-viet-nam/).
+Xem thêm [quán cocktail Hà Nội](/blog/cocktail-bar-ha-noi/) và [speakeasy Việt Nam](/blog/speakeasy-viet-nam/).
 
 ## Chặng 3: jazz và club quẩy khuya
 

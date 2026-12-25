@@ -62,7 +62,7 @@ Có nơi công bố khá rõ. Trang [lớp học pha chế cocktail của Sofite
 Có ba kiểu nơi thường tổ chức, và mỗi kiểu cho cảm giác khác:
 
 - **Quầy bar của khách sạn:** thường có trang giới thiệu và người phụ trách nhận đặt.
-- **Cocktail bar độc lập:** gần gũi hơn, có khi workshop là hoạt động theo yêu cầu chứ không có lịch cố định.
+- **Cocktail bar độc lập:** gần gũi hơn, có khi workshop là hoạt động theo yêu cầu chứ không có lịch cố định. Ví dụ [Drinking & Healing](/bar/drinking-va-healing/) ở Quận 1 cho đặt trọn quán để làm workshop.
 - **Đơn vị bán trải nghiệm:** gom nhiều lớp ở nhiều nơi, nên phải kiểm lại nơi diễn ra buổi học thật sự là đâu.
 
 Điều kiện tham gia cũng nên hỏi một lượt: độ tuổi, số người tối thiểu hoặc tối đa của một buổi, thời hạn phải báo trước, và quy định khi nhóm đổi giờ hoặc đổi số người. Mỗi nơi một khác, và thông tin có thể thay đổi, nên xác nhận lại đúng ngày bạn định đi.
