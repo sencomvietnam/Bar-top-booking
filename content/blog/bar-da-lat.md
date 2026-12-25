@@ -11,7 +11,7 @@ city: dl
 bars: [on-the-rocks-cocktail-bar, gemination-eatery-va-bar, the-balcony-speakeasy-bar, fox-s-den, woody-classic-bar, maze-bar-100-roofs-cafe, monaco-bar-restaurant, rain-night-club]
 author: "Ban biên tập TopChill"
 ---
-**Bar Đà Lạt** khác hẳn bar ở thành phố biển: trời se lạnh, quán nhỏ, ấm, nhiều quán cocktail ẩn trong hẻm hay dưới tầng hầm, vài nơi có nhạc acoustic hay DJ. Phần lớn quán tập trung quanh đường Trương Công Định, gần chợ Đà Lạt và hồ Xuân Hương, nên bạn có thể đi bộ ghé vài quán trong một tối. Bài này gom 8 quán theo từng kiểu, kèm địa chỉ và mức chi tham khảo.
+**Bar Đà Lạt** khác hẳn bar ở thành phố biển: trời se lạnh, quán nhỏ, ấm, nhiều quán cocktail ẩn trong hẻm hay dưới tầng hầm, vài nơi có nhạc acoustic hay DJ. Phần lớn quán tập trung quanh đường Trương Công Định, gần chợ Đà Lạt và hồ Xuân Hương, nên bạn có thể đi bộ ghé vài quán trong một tối. Mình chọn 8 quán, từ hầm cocktail tới club, quán nào cũng ghi khu vực và mức chi tham khảo.
 
 ## Bar Đà Lạt tập trung ở đâu?
 
@@ -25,7 +25,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 ### On The Rocks Cocktail Bar
 
-[On The Rocks Cocktail Bar](/bar/on-the-rocks-cocktail-bar/) là quán cocktail dạng hầm ở số 69 Trương Công Định, mở từ cuối năm 2021. Không gian hiện đại, có hệ thống âm thanh, ánh sáng và thiết bị DJ, thỉnh thoảng có diễn nhạc rock. Cocktail được pha theo sở thích từng khách, nhiều món dùng nguyên liệu địa phương.
+[On The Rocks Cocktail Bar](/bar/on-the-rocks-cocktail-bar/) là quán cocktail dạng hầm trên phố Trương Công Định, mở từ cuối năm 2021. Không gian hiện đại, có hệ thống âm thanh, ánh sáng và thiết bị DJ, thỉnh thoảng có diễn nhạc rock. Cocktail được pha theo sở thích từng khách, nhiều món dùng nguyên liệu địa phương.
 
 - Phù hợp: hẹn hò, nhóm bạn
 - Mức chi tham khảo: từ 300.000đ/người
@@ -34,7 +34,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 ### Gemination Eatery & Bar
 
-[Gemination Eatery & Bar](/bar/gemination-eatery-va-bar/) ở 24 Trương Công Định, do đội ngũ On The Rocks vận hành. Quán đưa nhiều nông sản tươi của Đà Lạt vào cocktail, không gian ấm cúng, ánh sáng dịu và nhạc chọn lọc, hợp buổi tối yên tĩnh.
+[Gemination Eatery & Bar](/bar/gemination-eatery-va-bar/) cũng nằm trên phố Trương Công Định, do đội ngũ On The Rocks vận hành. Quán đưa nhiều nông sản tươi của Đà Lạt vào cocktail, không gian ấm cúng, ánh sáng dịu và nhạc chọn lọc, hợp buổi tối yên tĩnh.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -42,7 +42,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 ### The Balcony Speakeasy Bar
 
-[The Balcony Speakeasy Bar](/bar/the-balcony-speakeasy-bar/) nằm trên đường Quang Trung. Bên ngoài trông như một quán cà phê bình thường, bên trong là không gian tối với tông gỗ trầm, tầng trên có chỗ ngồi đệm ngoài trời nhìn ra thành phố. Các nguồn ghi số nhà khác nhau, bạn nên gọi tổng đài xác nhận địa chỉ trước khi đến.
+[The Balcony Speakeasy Bar](/bar/the-balcony-speakeasy-bar/) bên ngoài trông như một quán cà phê bình thường, bên trong là không gian tối với tông gỗ trầm, tầng trên có chỗ ngồi đệm ngoài trời nhìn ra thành phố. Quán có thể đã dời chỗ, nên gọi 0838 000 222 hỏi lại địa chỉ và giờ trước khi đến.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -50,7 +50,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 ### Fox's Den
 
-[Fox's Den](/bar/fox-s-den/) là quán bar nhỏ ẩn dưới tầng hầm trong một con hẻm trung tâm, lối vào là cầu thang dẫn xuống một cánh cửa gỗ. Nhạc thiên về acoustic và indie, hợp nhóm nhỏ thích quán kín đáo. Quán khó tìm và các nguồn ghi địa chỉ khác nhau, hãy gọi tổng đài để được chỉ đường.
+[Fox's Den](/bar/fox-s-den/) là quán bar nhỏ ẩn dưới tầng hầm trong một con hẻm trung tâm, lối vào là cầu thang dẫn xuống một cánh cửa gỗ. Nhạc thiên về acoustic và indie, hợp nhóm nhỏ thích quán kín đáo. Quán khó tìm, nên gọi tổng đài để được chỉ đường.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -58,7 +58,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 ### Woody Classic Bar
 
-[Woody Classic Bar](/bar/woody-classic-bar/) là quán cocktail phong cách cổ điển gần hồ Xuân Hương, không gian yên tĩnh, lãng mạn với nhạc jazz hoặc acoustic. Hợp cặp đôi hoặc nhóm nhỏ trong buổi tối se lạnh. Có nguồn cho biết quán đã chuyển địa điểm, hãy gọi tổng đài để xác nhận.
+[Woody Classic Bar](/bar/woody-classic-bar/) là quán cocktail phong cách cổ điển gần hồ Xuân Hương, không gian yên tĩnh, lãng mạn với nhạc jazz hoặc acoustic. Hợp cặp đôi hoặc nhóm nhỏ trong buổi tối se lạnh. Quán có thể đã chuyển địa điểm, nên gọi tổng đài hỏi lại trước khi đi.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -66,7 +66,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 ### Maze Bar (100 Roofs Café)
 
-[Maze Bar (100 Roofs Café)](/bar/maze-bar-100-roofs-cafe/), còn gọi là Đường Lên Trăng, ở 57 Phan Bội Châu, cách chợ Đà Lạt khoảng 100 m. Kiến trúc mê cung nhiều tầng với lối đi quanh co, hang hốc, phòng ẩn và cầu thang xoắn dẫn lên khu vườn trên mái. Hợp du khách thích khám phá không gian lạ.
+[Maze Bar (100 Roofs Café)](/bar/maze-bar-100-roofs-cafe/), còn gọi là Đường Lên Trăng, cách chợ Đà Lạt khoảng 100 m. Kiến trúc mê cung nhiều tầng với lối đi quanh co, hang hốc, phòng ẩn và cầu thang xoắn dẫn lên khu vườn trên mái. Hợp du khách thích khám phá không gian lạ.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -74,25 +74,25 @@ Xem toàn bộ danh sách tại trang [bar Đà Lạt](/bar-da-lat/) và [cockta
 
 ### Monaco Bar - Restaurant
 
-[Monaco Bar - Restaurant](/bar/monaco-bar-restaurant/) là club ở phường 8, Đà Lạt, được giới thiệu với DJ nhạc nonstop bass mạnh và ca sĩ biểu diễn. Giờ mở cửa các nguồn ghi khác nhau, hãy gọi 0838 000 222 xác nhận giờ trước khi đi.
+[Monaco Bar - Restaurant](/bar/monaco-bar-restaurant/) là club ở phường 8, Đà Lạt, được giới thiệu với DJ nhạc nonstop bass mạnh và ca sĩ biểu diễn. Trước khi đi, gọi 0838 000 222 hỏi giờ mở cửa.
 
 ### Rain Night Club
 
-[Rain Night Club](/bar/rain-night-club/) ở 1 Lê Hồng Phong, không gian rộng, tập trung nhạc dance và không khí sôi động, dành cho ai muốn quẩy thay vì ngồi chill.
+[Rain Night Club](/bar/rain-night-club/) có không gian rộng, tập trung nhạc dance và không khí sôi động, dành cho ai muốn quẩy thay vì ngồi chill.
 
-- Giờ mở cửa: 19:00 – 02:00
+- Giờ mở cửa: 20:00 – 02:00
 - Mức chi tham khảo: từ 400.000đ/người
 
 ## So sánh nhanh bar Đà Lạt
 
-| Bar | Loại hình | Địa chỉ / khu vực | Mức chi tham khảo |
+| Bar | Loại hình | Khu vực | Mức chi tham khảo |
 |---|---|---|---|
-| On The Rocks | Cocktail bar (hầm) | 69 Trương Công Định | Từ 300k/người |
-| Gemination | Cocktail bar | 24 Trương Công Định | Từ 300k/người |
-| The Balcony | Speakeasy | Quang Trung | Từ 400k/người |
-| Maze Bar | Quán độc lạ | 57 Phan Bội Châu | Từ 400k/người |
+| On The Rocks | Cocktail bar (hầm) | Trương Công Định | Từ 300k/người |
+| Gemination | Cocktail bar | Trương Công Định | Từ 300k/người |
+| The Balcony | Speakeasy | Gọi hỏi địa điểm | Từ 400k/người |
+| Maze Bar | Quán độc lạ | Gần chợ Đà Lạt | Từ 400k/người |
 | Monaco Bar - Restaurant | Club | Phường 8 | Gọi tổng đài xác nhận |
-| Rain Night Club | Club | 1 Lê Hồng Phong | Từ 400k/người |
+| Rain Night Club | Club | Trung tâm Đà Lạt | Từ 400k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể đổi theo mùa, gọi tổng đài để xác nhận trước khi đi.
 
@@ -106,8 +106,8 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 1. **Mang áo khoác:** đêm Đà Lạt lạnh, nhất là khi ngồi tầng trên hoặc ngoài trời.
 2. **Trương Công Định đi bộ được,** có thể ghé 2–3 quán trong một tối.
 3. **Cuối tuần và mùa lễ rất đông khách du lịch,** các quán nhỏ hết chỗ nhanh, nên đặt trước.
-4. **Quán trong hẻm, dưới hầm khó tìm,** hãy gọi tổng đài hoặc xem bản đồ trước khi đi.
-5. **Muốn thử cocktail nguyên liệu Đà Lạt,** hãy nói với bartender khẩu vị của bạn. Xem thêm bài [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
+4. **Quán trong hẻm, dưới hầm khó tìm,** nên gọi tổng đài hoặc xem bản đồ trước khi đi.
+5. **Muốn thử cocktail nguyên liệu Đà Lạt,** cứ nói với bartender khẩu vị của bạn. Xem thêm bài [các loại cocktail phổ biến](/blog/cac-loai-cocktail-pho-bien/).
 6. **Đường đèo, dốc:** tuyệt đối không lái xe sau khi uống rượu bia, gọi taxi hoặc xe công nghệ.
 
 Tối nào muốn đổi không khí sang nhạc sàn, đọc bài [gợi ý chọn club Đà Lạt](/blog/club-da-lat/).
@@ -128,7 +128,7 @@ Mức chi tham khảo khoảng 300.000đ–400.000đ mỗi người trở lên c
 
 ### Đà Lạt có club không?
 
-Có. Rain Night Club ở 1 Lê Hồng Phong là điểm quẩy nhạc dance, ngoài ra Monaco Bar - Restaurant có DJ và ca sĩ biểu diễn.
+Có. Rain Night Club là điểm quẩy nhạc dance, ngoài ra Monaco Bar - Restaurant có DJ và ca sĩ biểu diễn.
 
 ### Đặt bàn bar Đà Lạt qua TopChill có cần cọc không?
 
