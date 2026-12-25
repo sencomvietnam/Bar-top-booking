@@ -4,8 +4,8 @@ description: "Countdown 2027 Bình Dương: pháo hoa dự kiến 0 giờ ở Tr
 keyword: "countdown 2027 bình dương"
 date: 2026-12-24
 updated: 2026-12-25
-cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Toàn cảnh Social Club Rooftop Bar, Sài Gòn, điểm đến nếu rời Bình Dương đêm 31/12"
+cover: /img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-03-topchill.webp
+coverAlt: "Sân khấu ban nhạc sống ở Carmen Bar, Quận 1, Sài Gòn"
 tags: [Bình Dương, Đêm 31/12, Countdown]
 city: bd
 bars: [social-club-rooftop-bar, carmen-bar, fetti-social-club]

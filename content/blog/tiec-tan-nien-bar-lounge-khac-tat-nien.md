@@ -4,8 +4,8 @@ description: "Tiệc tân niên bar lounge là buổi gặp sau kỳ nghỉ Tế
 keyword: "tiệc tân niên bar lounge"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "TopChill: nhóm bạn ngồi quầy bar Top of Hanoi ngắm hoàng hôn, Hà Nội"
+cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-04-topchill.webp
+coverAlt: "TopChill: không gian bên trong Angelina trong Sofitel Legend Metropole, Hoàn Kiếm, Hà Nội"
 tags: [Tân niên, Công ty, Đặt bàn]
 bars: [top-of-hanoi, angelina-sofitel-legend-metropole, social-club-rooftop-bar, 2-lam-son]
 author: "Ban biên tập TopChill"
@@ -53,7 +53,7 @@ Tân niên cần chỗ nói chuyện được, có đồ ăn nhẹ và đủ ch�
 
 [Angelina](/bar/angelina-sofitel-legend-metropole/) nằm ở tầng trệt khách sạn Sofitel Legend Metropole, Hoàn Kiếm, vừa là bar, whisky lounge vừa là nhà hàng. Trang quán ghi giờ ngày thường 11:00 – 01:00 và DJ từ thứ Ba đến thứ Bảy, 21:30 – 23:30. Nếu nhóm muốn ăn trước rồi ngồi lại, đây là kiểu quán để hỏi. Mức chi tham khảo 400.000đ – 1.100.000đ mỗi người.
 
-![TopChill: mặt tiền Angelina trong Sofitel Legend Metropole, Hoàn Kiếm, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-04-topchill.webp)
+![TopChill: không gian bên trong Angelina trong Sofitel Legend Metropole, Hoàn Kiếm, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-04-topchill.webp)
 
 ### Social Club Rooftop Bar: bàn cao, ghế bành
 

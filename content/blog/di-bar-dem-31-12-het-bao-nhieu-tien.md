@@ -4,8 +4,8 @@ description: "Đi bar đêm 31/12 hết bao nhiêu tiền? Giá countdown 2027 �
 keyword: "đi bar đêm 31/12 hết bao nhiêu tiền"
 date: 2026-12-23
 updated: 2026-12-25
-cover: /img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Horizon Bar, rooftop ở Sơn Trà, Đà Nẵng"
+cover: /img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-05-topchill.webp
+coverAlt: "Lounge The Summit ban đêm, cửa sổ nhìn ra thành phố, Pan Pacific, Ba Đình, Hà Nội"
 tags: [Giá, Countdown, Giao thừa]
 bars: [horizon-bar, cloud-sky-bar, ink-360-rooftop-bar, social-club-rooftop-bar, angelina-sofitel-legend-metropole, heart-of-darkness-craft-brewery, the-haflington, te-cocktail-bar, le-club-bar-sofitel-legend-metropole, skylight-nha-trang, oasky-restaurant-va-lounge, on-the-rocks]
 author: "Ban biên tập TopChill"

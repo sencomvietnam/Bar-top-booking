@@ -4,8 +4,8 @@ description: "Countdown Cần Thơ 2027: đại nhạc hội 20:00 ngày 31/12/2
 keyword: "countdown Cần Thơ 2027"
 date: 2026-12-23
 updated: 2026-12-24
-cover: /img/bars/ct/35-iris-sky-bar/iris-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Iris Sky Bar, rooftop ở Ninh Kiều, Cần Thơ"
+cover: /img/bars/ct/36-holiday-one-sky-bar/holiday-one-sky-bar-rooftop-can-tho-khong-gian-01-topchill.webp
+coverAlt: "Không gian Holiday One Sky Bar, rooftop ở Cái Khế, Cần Thơ - TopChill"
 tags: [Countdown, Giao thừa, Cần Thơ]
 city: ct
 bars: [iris-sky-bar, holiday-one-sky-bar, deja-vu-cocktail-va-wine-bar]

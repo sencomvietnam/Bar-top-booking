@@ -4,8 +4,8 @@ description: "Club Hà Nội nào đáng đi? APLUS, 1900 Le Théâtre, Hero Clu
 keyword: "club hà nội"
 date: 2026-11-18
 updated: 2026-12-24
-cover: /img/bars/hn/19-aplus/aplus-hanoi-club-ha-noi-khong-gian-08-topchill.webp
-coverAlt: "APLUS HANOI: hệ loa và giàn đèn hình cánh treo trên sàn nhảy, khói đỏ cam phủ đám đông, biển A PLUS trên vách, Hà Nội"
+cover: /img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-07-topchill.webp
+coverAlt: "Hero Club Hà Nội: quầy bar với kệ rượu đèn cam, biển neon hồng trên trần và logo Hero Club neon trên quầy"
 tags: [Hà Nội, Club, Ba Đình]
 city: hn
 bars: [aplus-hanoi, 1900-le-theatre, hero-club, track-42, maxx-bar-va-lounge, cosmos-club]

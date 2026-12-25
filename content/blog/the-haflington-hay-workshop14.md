@@ -4,8 +4,8 @@ description: "The Haflington hay Workshop14: hai cocktail bar nổi tiếng Hà 
 keyword: "The Haflington hay Workshop14"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar và các bartender tại The Haflington, cocktail bar ở Hà Nội"
+cover: /img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-02-topchill.webp
+coverAlt: "Bộ xương khủng long treo trên trần gỗ ở The Haflington, Hà Nội"
 tags: [Hà Nội, Cocktail bar, Phố cổ, Tây Hồ, Đặt bàn]
 city: hn
 bars: [the-haflington, workshop14]

@@ -4,8 +4,8 @@ description: "Đặt bàn tất niên ở bar, lounge, club Hà Nội và Sài G
 keyword: "đặt bàn tất niên"
 date: 2026-12-18
 updated: 2026-12-24
-cover: /img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Sân thượng ban ngày, ghế trắng và gối sọc tại Banana Mama, Sài Gòn"
+cover: /img/bars/sg/175-banana-mama-rooftop-bar-kitchen-saigon/banana-mama-rooftop-bar-kitchen-saigon-rooftop-sai-gon-khong-gian-02-topchill.webp
+coverAlt: "Sofa trắng ban ngày và sân thượng lúc hoàng hôn tại Banana Mama, Sài Gòn"
 tags: [Tất niên, Hà Nội, Sài Gòn]
 bars: [1900-le-theatre, track-42, maxx-bar-va-lounge, gallery-bespoke-cocktail-bar, standing-bar, banana-mama-rooftop-bar-va-kitchen-saigon, district-k, b40, papi, empire-club, astrix-saigon]
 author: "Ban biên tập TopChill"

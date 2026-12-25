@@ -4,8 +4,8 @@ description: "Đêm 31/12 Tạ Hiện và phố cổ Hà Nội: vào lúc nào, 
 keyword: "đêm 31/12 tạ hiện"
 date: 2026-12-25
 updated: 2026-12-25
-cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "Chữ Lighthouse Sky Bar trên tường cây nhìn ra mái nhà phố cổ Hà Nội lúc hoàng hôn, TopChill"
+cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
+coverAlt: "Sofa kẻ sọc và bàn tròn trên sân thượng Cloud Sky Bar, Hà Nội"
 tags: [Đêm 31/12, Hà Nội, Phố cổ]
 city: hn
 bars: [lighthouse-sky-bar, cloud-sky-bar, binh-minh-jazz-club, cosmos-club, moonlight-sky-bar, ne-cocktail-bar, gallery-bespoke-cocktail-bar, polite-va-co]

@@ -4,8 +4,8 @@ description: "Bar mở cửa Tết Sài Gòn 2027: chọn theo kiểu đêm (nh�
 keyword: "bar mở cửa tết sài gòn"
 date: 2026-12-23
 updated: 2026-12-24
-cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp
-coverAlt: "TopChill: Social Club Rooftop Bar nhìn từ trên cao, Sài Gòn"
+cover: /img/bars/sg/184-snuffbox-speakeasy/snuffbox-speakeasy-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
+coverAlt: "TopChill: quầy bar với kệ rượu ánh xanh và quả cầu disco trong Snuffbox Speakeasy, Quận 1, Sài Gòn"
 tags: [Sài Gòn, Tết 2027, Đặt bàn]
 city: sg
 bars: [social-club-rooftop-bar, snuffbox-speakeasy, 2-lam-son, carmen-bar]

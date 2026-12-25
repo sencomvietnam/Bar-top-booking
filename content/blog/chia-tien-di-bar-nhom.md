@@ -4,8 +4,8 @@ description: "Cách chia tiền đi bar cho nhóm 4–8 người: so sánh chia 
 keyword: "chia tiền đi bar"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-02-topchill.webp
-coverAlt: "Bàn gỗ dài và bức tường logo ở Heart of Darkness Craft Brewery, Sài Gòn"
+cover: /img/bars/pq/151-happy-bear-beer-bar/happy-bear-beer-bar-pub-phu-quoc-khong-gian-01-topchill.webp
+coverAlt: "Mặt tiền Happy Bear Beer Bar lúc hoàng hôn ở Phú Quốc"
 tags: [Kinh nghiệm, Chi phí, Đi nhóm]
 bars: [district-k, standing-bar, happy-bear-beer-bar, heart-of-darkness-craft-brewery]
 author: "Ban biên tập TopChill"

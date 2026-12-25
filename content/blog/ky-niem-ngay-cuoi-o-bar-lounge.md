@@ -4,8 +4,8 @@ description: "Kỷ niệm ngày cưới ở bar hay lounge: đi đúng ngày hay
 keyword: "kỷ niệm ngày cưới ở bar"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-04-topchill.webp
-coverAlt: "Carmen Bar, Sài Gòn: góc ngồi trên gác gỗ, tường gạch đỏ, nến đặt trên thùng gỗ"
+cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp
+coverAlt: "Social Club Rooftop Bar, Sài Gòn: sân thượng buổi tối, hồ bơi và khu bàn nhìn ra thành phố"
 tags: [Cặp đôi, Kỷ niệm, Đặt bàn]
 bars: [carmen-bar, bam-bam, 90-s-house, fetti-social-club]
 author: "Ban biên tập TopChill"

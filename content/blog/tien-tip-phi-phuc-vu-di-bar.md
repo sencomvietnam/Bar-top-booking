@@ -4,8 +4,8 @@ description: "Tip khác phí phục vụ thế nào, đi bar có bắt buộc ti
 keyword: "tip và phí phục vụ ở bar"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar gỗ với kệ rượu và đèn chùm tại Stir, cocktail bar Sài Gòn"
+cover: /img/bars/hn/370-two-schmucks/two-schmucks-hanoi-lounge-ha-noi-khong-gian-09-topchill.webp
+coverAlt: "Two Schmucks Hanoi, Hà Nội: quầy gỗ dài, sofa da sát tường và bartender đang pha chế"
 tags: [Chi phí, Kinh nghiệm, Đặt bàn]
 bars: [stir, the-enigma-mansion, carmen-bar]
 author: "Ban biên tập TopChill"

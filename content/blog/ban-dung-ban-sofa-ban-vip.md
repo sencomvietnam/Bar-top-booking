@@ -4,8 +4,8 @@ description: "So sánh bàn đứng, bàn sofa, bàn VIP theo số người và 
 keyword: "bàn đứng bàn sofa bàn VIP"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-01-topchill.webp
-coverAlt: "Nhóm khách quanh bàn tại Rain Night Club, Đà Lạt dưới ánh đèn"
+cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp
+coverAlt: "Saigon Saigon Rooftop Bar, Sài Gòn: các cụm bàn ghế gỗ có tựa lưng quanh quầy bar, kiểu chỗ ngồi hợp nhóm muốn nói chuyện"
 tags: [Loại bàn, Nhóm bạn, Đặt bàn]
 bars: [rain-night-club, for-you-club]
 author: "Ban biên tập TopChill"

@@ -4,8 +4,8 @@ description: "Tết Dương lịch 2027 đi chơi đêm ở đâu? Kỳ nghỉ 1
 keyword: "tết dương lịch 2027 đi chơi đêm ở đâu"
 date: 2026-12-23
 updated: 2026-12-24
-cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Skylight Nha Trang, rooftop bar ở phố biển Nha Trang"
+cover: /img/bars/dl/44-woody-classic-bar/woody-classic-bar-cocktail-bar-da-lat-khong-gian-02-topchill.webp
+coverAlt: "Mặt tiền ấm đèn của Woody Classic Bar, quán cocktail ở Đà Lạt"
 tags: [Tết Dương lịch, Kỳ nghỉ, Đi chơi đêm]
 bars: [skylight-nha-trang, sailing-club-nha-trang, oasky-restaurant-va-lounge, rain-night-club, woody-classic-bar, ocsen-beach-bar-va-club, ink-360-rooftop-bar]
 author: "Ban biên tập TopChill"

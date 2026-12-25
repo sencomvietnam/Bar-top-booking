@@ -4,8 +4,8 @@ description: "Bàn VIP, phòng kín và thuê riêng cả bar khác nhau thế n
 keyword: "thuê riêng bar"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/sg/228-90-s-house/90-s-house-lounge-sai-gon-khong-gian-07-topchill.webp
-coverAlt: "Khu sofa cong quanh bàn tròn, tường đèn đỏ cam tại 90's House, lounge Sài Gòn"
+cover: /img/bars/sg/238-bam-bam/bam-bam-lounge-sai-gon-khong-gian-09-topchill.webp
+coverAlt: "Bam Bam, lounge ở Sài Gòn, khi vắng khách: quầy ở giữa, bàn cao hai bên"
 tags: [Đặt bàn, Bàn VIP, Tiệc riêng]
 bars: [90-s-house, bam-bam, amber-lounge, m-sphinx]
 author: "Ban biên tập TopChill"

@@ -4,8 +4,8 @@ description: "Bar nào ở Sài Gòn cho mang chó vào? 7 quán ở Thảo Đi�
 keyword: "bar cho mang thú cưng sài gòn"
 date: 2026-12-23
 updated: 2026-12-24
-cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Sofa dọc ban công sân thượng Social Club Rooftop Bar, Sài Gòn. Ảnh minh hoạ, chưa có thông tin về thú cưng"
+cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp
+coverAlt: "Saigon Saigon Rooftop Bar, Sài Gòn: dãy bàn ghế gỗ ngoài trời sát lan can. Ảnh minh hoạ, chưa có thông tin về thú cưng"
 tags: [Sài Gòn, Thú cưng, Kinh nghiệm]
 city: sg
 bars: [social-club-rooftop-bar, banana-mama-rooftop-bar-va-kitchen-saigon, chill-skybar]

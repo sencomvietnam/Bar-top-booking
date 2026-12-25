@@ -4,8 +4,8 @@ description: "Tất niên nhóm nhỏ 4–10 người: đặt bàn thường hay
 keyword: "tất niên nhóm nhỏ"
 date: 2026-12-25
 updated: 2026-12-25
-cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Sofa da và tường gạch treo tranh ở Gallery Bespoke, Hà Nội, hợp tất niên nhóm nhỏ"
+cover: /img/bars/hn/85-gallery-bespoke-cocktail-bar/gallery-bespoke-cocktail-bar-cocktail-bar-ha-noi-khong-gian-03-topchill.webp
+coverAlt: "Dãy sofa da bên tường treo tranh, đối diện quầy bar ở Gallery Bespoke, Hà Nội"
 tags: [Tất niên, Nhóm nhỏ, Đặt bàn]
 bars: [astrix-saigon, banana-mama-rooftop-bar-va-kitchen-saigon, b40, gallery-bespoke-cocktail-bar, standing-bar, lighthouse-sky-bar]
 author: "Ban biên tập TopChill"

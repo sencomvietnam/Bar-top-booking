@@ -4,8 +4,8 @@ description: "Bar quận 3 Sài Gòn có gì? Social Club Rooftop Bar, CoCo Dini
 keyword: "bar quận 3"
 date: 2026-12-22
 updated: 2026-12-22
-cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp
-coverAlt: "Sân thượng Social Club Rooftop Bar lúc hoàng hôn, bar quận 3 Sài Gòn đông khách"
+cover: /img/bars/sg/188-coco-dining/coco-dining-whisky-bar-sai-gon-khong-gian-05-topchill.webp
+coverAlt: "Quầy bar sàn gỗ đèn vàng, mặt quầy in tên các dòng whisky tại CoCo Dining, Quận 3 Sài Gòn"
 tags: [Sài Gòn, Quận 3]
 city: sg
 bars: [social-club-rooftop-bar, coco-dining, canalis-club, pocpoc-garden]

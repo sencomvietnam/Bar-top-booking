@@ -4,8 +4,8 @@ description: "Uống xong đêm 31/12 về bằng gì? Metro số 1 chạy đế
 keyword: "đêm 31/12 về bằng gì"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Lighthouse Sky Bar, rooftop ở Hoàn Kiếm, Hà Nội"
+cover: /img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp
+coverAlt: "Không gian Canalis Club ở Quận 3, Sài Gòn, quán mở khuya, ảnh TopChill"
 tags: [Đêm 31/12, Đi lại, An toàn]
 bars: [cosmos-club, canalis-club, top-of-hanoi, lighthouse-sky-bar, social-club-rooftop-bar]
 author: "Ban biên tập TopChill"
