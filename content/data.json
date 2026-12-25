@@ -4345,11 +4345,11 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
-        "hoursNote": "các nguồn đều ghi mở từ 16:00, giờ đóng cửa ghi khác nhau từ 21:00 đến 00:00",
+        "checked": "2026-12-25",
         "notes": [
-          "Quán vừa là nhà hàng vừa là bar, có thực đơn steak nên hợp ăn tối rồi ngồi lại uống. Từ tầng 17 bạn thấy sông Hàn và cầu Rồng.",
-          "Muốn chụp ảnh lúc còn nắng thì đến trước 18:00. Trang phục thoải mái, không cần quá chỉnh tề."
+          "Quán hợp với bữa tối ngắm sông Hàn hơn là một đêm nhảy: đây là nhà hàng kiêm bar, có cocktail, bia tươi, hàu và steak. Trang khách sạn ghi quán mở 16:00–23:00.",
+          "Quán có nhạc sống vào tối thứ Bảy hằng tuần và các ngày lễ. Muốn chụp ảnh lúc còn nắng thì đến trước 18:00.",
+          "Quán có sức chứa hơn 100 khách, bạn nên đặt trước nếu đi nhóm hoặc vào tối thứ Bảy."
         ],
         "link": [
           "Xem bài Countdown 2027 Đà Nẵng",
@@ -4358,14 +4358,37 @@
         "price": "Khoảng 400.000đ–1.000.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
         "src": [
           {
-            "n": "The Rooftop Guide",
+            "n": "trang chính thức Brilliant Hotel, mục Brilliant Top Bar",
+            "u": "https://brillianthotel.vn/brilliant-top-bar/brilliant-top-bar/"
+          },
+          {
+            "n": "The Rooftop Guide (cập nhật 07/2023)",
             "u": "https://www.therooftopguide.com/rooftop-bars-in-da-nang/brilliant-top-bar"
           },
           {
-            "n": "Wanderlog",
+            "n": "Wanderlog, đánh giá khách Google",
             "u": "https://wanderlog.com/place/details/1506856/brilliant-top-bar"
           }
-        ]
+        ],
+        "faq": [
+          {
+            "q": "Brilliant Top Bar mở cửa mấy giờ, có nhạc sống không?",
+            "a": "Trang Brilliant Hotel ghi quán mở 16:00–23:00. Quán có nhạc sống vào thứ Bảy hằng tuần và các ngày lễ; các đêm khác chưa có nguồn nói về nhạc."
+          },
+          {
+            "q": "Trời mưa thì sao?",
+            "a": "The Rooftop Guide mô tả quán có khu trong nhà với mái đóng mở và sân thượng ngoài trời. Quán chưa công bố cách xử lý khi mưa, nên hỏi lại khi đặt bàn."
+          },
+          {
+            "q": "Đi Brilliant Top Bar mặc gì?",
+            "a": "Trang khách sạn chưa nêu dress code. The Rooftop Guide ghi casual (thoải mái), nên bạn mặc gọn gàng là đủ."
+          },
+          {
+            "q": "Đi nhóm đông có được không?",
+            "a": "Trang khách sạn ghi quán có sức chứa hơn 100 khách. Nếu đi nhóm đông, bạn hỏi tổng đài TopChill để giữ chỗ phù hợp."
+          }
+        ],
+        "hoursNote": "trang khách sạn Brilliant ghi 16:00 – 23:00"
       }
     },
     {
@@ -4721,6 +4744,47 @@
           "Có bàn bi-a",
           "Đồ uống giá bình dân"
         ]
+      },
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Quán hợp với nhóm bạn và khách du lịch muốn một đêm nhạc sôi động, ngồi lại đến gần sáng.",
+          "Quán hơi nhỏ, có DJ, bàn bi-a và nhạc chủ yếu là pop thương mại, hip-hop, nhạc cũ.",
+          "Một số khách nhận xét nhạc khá to và có đêm khá vắng. Muốn biết tối nào đông, bạn hỏi tổng đài TopChill trước khi đi."
+        ],
+        "link": [
+          "Xem bài bar ở Sơn Trà, Đà Nẵng",
+          "blog/bar-son-tra-da-nang/"
+        ],
+        "src": [
+          {
+            "n": "gtrip.vn, bài tổng hợp bar Đà Nẵng (23/05/2026)",
+            "u": "https://gtrip.vn/travel-blogs/bars-in-da-nang"
+          },
+          {
+            "n": "VinWonders, các club ở Đà Nẵng (18/11/2025)",
+            "u": "https://vinwonders.com/en/wonderpedia/news/da-nang-clubs/"
+          },
+          {
+            "n": "Wanderlog, đánh giá khách Google",
+            "u": "https://wanderlog.com/place/details/9587447/new-golden-pine-pub"
+          }
+        ],
+        "faq": [
+          {
+            "q": "New Golden Pine mở cửa từ mấy giờ đến mấy giờ?",
+            "a": "Hai trang du lịch đều ghi quán mở 20:00–04:00. Quán chưa có trang chính thức để đối chiếu, nên ngày lễ bạn hỏi lại 0838 000 222 trước khi đi."
+          },
+          {
+            "q": "Quán chơi nhạc gì, có chỗ chơi bi-a không?",
+            "a": "Nhạc là pop thương mại, hip-hop và nhạc throwback, có DJ. Quán có bàn bi-a."
+          },
+          {
+            "q": "Quán có đêm ladies' night không?",
+            "a": "Có, theo một trang du lịch, nhưng trang đó không ghi thứ mấy trong tuần hay ưu đãi gì. Bạn hỏi tổng đài TopChill lịch tuần này khi đặt bàn."
+          }
+        ],
+        "hoursNote": "hai trang du lịch ghi 20:00 – 04:00, TopChill chưa xác nhận được với quán"
       }
     },
     {
@@ -5799,18 +5863,22 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
-        "hoursNote": "The Rooftop Guide và Vietnam Airlines ghi 17:00 – 00:00, TopChill chưa xác nhận được với quán",
+        "checked": "2026-12-25",
         "notes": [
-          "Sân thượng có hai tầng, nhìn ra hồ Hoàn Kiếm, mái nhà phố cổ và sông Hồng. Muốn ngồi sát lan can lúc hoàng hôn, bạn nên đặt trước.",
-          "Ngoài cocktail, quán có bia thủ công, đồ nhắm và vài món chính. Trang phục gợi ý là smart casual."
+          "Quán hợp với nhóm nhỏ và cặp đôi muốn uống cocktail ngắm phố cổ Hà Nội từ trên cao. Điều cần biết trước: sân thượng ngoài trời không có mái che, và quán chỉ phục vụ khách từ 18 tuổi.",
+          "Quán mở 17:00–24:00 hằng ngày, happy hour 17:00–18:30 cho một số đồ uống, thứ Bảy có violin sống 20:00–22:00. Muốn ngồi sát lan can lúc hoàng hôn, bạn nên đặt trước.",
+          "Cọc và mức chi tối thiểu nếu có (dịp Giáng sinh, Năm mới) là quy định riêng của quán, không liên quan đến đặt bàn qua TopChill."
         ],
         "link": [
-          "Xem bài Countdown 2027 Hà Nội",
+          "Xem các điểm Countdown 2027 ở Hà Nội",
           "blog/countdown-ha-noi/"
         ],
-        "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 500.000đ–900.000đ mỗi người là ước tính của TopChill. Trang của quán ghi cocktail đặc trưng 295.000đ–325.000đ mỗi ly, chưa nói đã gồm VAT và phí phục vụ hay chưa.",
         "src": [
+          {
+            "n": "Lighthouse Sky Bar (skybars.vn, trang liên kết từ La Siesta Hotels)",
+            "u": "https://skybars.vn/lighthouse-sky-bar/"
+          },
           {
             "n": "The Rooftop Guide",
             "u": "https://www.therooftopguide.com/rooftop-bars-in-hanoi/lighthouse-sky-bar"
@@ -5819,7 +5887,26 @@
             "n": "Vietnam Airlines",
             "u": "https://www.vietnamairlines.com/vn/en/useful-information/travel-guide/hanoi-rooftop-bar"
           }
-        ]
+        ],
+        "faq": [
+          {
+            "q": "Trời mưa đến Lighthouse Sky Bar được không?",
+            "a": "Trang của quán ghi sân thượng không có mái che khi mưa. Nếu trời mưa, bạn nên hỏi lại trước khi đi."
+          },
+          {
+            "q": "Quán có thu cọc hay chi tối thiểu không?",
+            "a": "Theo trang của quán, ngày thường không yêu cầu cọc hay mức chi tối thiểu. Dịp Giáng sinh, Năm mới có thể áp dụng, tiền cọc dịp lễ không hoàn lại và trang chưa nêu số tiền. Đây là quy định của quán, khác với đặt bàn qua TopChill không cọc."
+          },
+          {
+            "q": "Đặt bàn giữ đến mấy giờ?",
+            "a": "Quán ghi không bắt buộc đặt bàn nhưng nên đặt. Bàn được giữ 15 phút, quá giờ mà chưa liên lạc thì quán coi như hủy. Khi đi muộn, bạn báo trước cho tổng đài."
+          },
+          {
+            "q": "Đi Lighthouse mặc gì?",
+            "a": "Trang của quán ghi trang phục casual ngày thường, và có thể khác dịp Giáng sinh, Năm mới. Một số trang tổng hợp ghi smart casual, nên bạn mặc gọn gàng cho chắc."
+          }
+        ],
+        "hoursNote": "trang giới thiệu quán ghi 17:00 – 24:00 hằng ngày"
       }
     },
     {
@@ -9919,10 +10006,11 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-25",
         "notes": [
-          "Từ tầng 28, tầm nhìn rộng khoảng 270 độ, thấy cả trung tâm thành phố lẫn vịnh Nha Trang. Quán yên hơn các beach club dưới biển.",
-          "Có khách kể quầy dọn từ khoảng 22:30 khi vắng, nên bạn đừng đến quá muộn."
+          "Quán hợp với cặp đôi hoặc nhóm nhỏ muốn ngồi yên hơn các beach club để ngắm vịnh. Điều cần biết trước: quán mở 17:00–00:00 và Sheraton ghi dress code smart casual.",
+          "Từ tầng 28, tầm nhìn khoảng 270 độ ra cả bờ biển lẫn đèn thành phố, đẹp lúc hoàng hôn chuyển sang tối.",
+          "Một số khách nhận xét từng bị nhắc vì mặc áo sát nách dù không thấy biển báo, và có khách kể quầy bắt đầu dọn khoảng 22:30 khi vắng, nên bạn đừng đến quá muộn."
         ],
         "link": [
           "Xem bài Countdown 2027 Nha Trang",
@@ -9941,6 +10029,24 @@
           {
             "n": "VinWonders",
             "u": "https://vinwonders.com/en/news/bars-nha-trang-chill-to-the-fullest-at-16-hottest-places-for-nightlife/"
+          },
+          {
+            "n": "Wanderlog, đánh giá khách Google",
+            "u": "https://wanderlog.com/place/details/1324171/altitude-rooftop-bar--lounge"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Altitude có dress code không, áo sát nách có vào được không?",
+            "a": "Trang Sheraton Nha Trang ghi dress code smart casual, chưa nói rõ về áo sát nách, quần short hay dép. Một số khách nhận xét từng bị nhắc vì áo sát nách. Để chắc, bạn nên mặc áo có tay và giày hoặc sandal gọn gàng."
+          },
+          {
+            "q": "Quán mở cửa mấy giờ, đặt bàn ở đâu?",
+            "a": "Trang Sheraton ghi quán mở hằng ngày 17:00–00:00 và có mục tìm bàn trên trang của khách sạn. Một số khách nhận xét tối đông nên đặt trước."
+          },
+          {
+            "q": "Mấy giờ lên thì thấy cảnh đẹp nhất?",
+            "a": "Trang Club Marriott mô tả tầm nhìn 270 độ, đẹp nhất lúc chuyển từ hoàng hôn sang đèn thành phố. Bạn nên lên trước giờ hoàng hôn một chút để chọn chỗ."
           }
         ]
       }
@@ -10017,20 +10123,48 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
+        "checked": "2026-12-25",
         "notes": [
-          "Ban ngày bạn có thể ăn sáng, nằm ghế sát biển; combo sáng phục vụ từ 07:00 đến 10:30. Buổi tối mới chuyển sang nhạc DJ.",
-          "Web quán đã đăng tiệc bãi biển đêm 24/12 và đêm đếm ngược 31/12/2026, cả hai có ban nhạc sống và DJ."
+          "Quán hợp với nhóm bạn muốn ghé từ sáng đến khuya: ban ngày nằm ghế tắm nắng sát biển, tối chuyển sang nhạc DJ. Quán mở 07:00–02:00 hằng ngày.",
+          "Tiệc bãi biển diễn ra vào tối thứ Sáu và thứ Bảy. Dịp lễ có nhạc sống, múa lửa, DJ và MC.",
+          "Web quán đã đăng tiệc bãi biển đêm đếm ngược 31/12/2026, có ban nhạc sống và DJ.",
+          "Một số khách nhận xét buổi tối có thu vé vào cửa kèm một đồ uống và ghế sát biển nhanh hết, nên đến sớm."
         ],
         "link": [
           "Xem bài Countdown 2027 Nha Trang",
           "blog/countdown-nha-trang/"
         ],
-        "price": "Khoảng 450.000đ–950.000đ mỗi người là ước tính của TopChill. Quán công bố set menu Giáng sinh 1.300.000đ mỗi khách, gồm một ly vang sủi.",
+        "price": "Khoảng 450.000đ–950.000đ mỗi người là ước tính của TopChill. Chưa có bảng giá do quán công bố.",
         "src": [
           {
             "n": "trang chính thức Sailing Club Nha Trang",
             "u": "https://sailingclubnhatrang.com/"
+          },
+          {
+            "n": "trang Party & Events của Sailing Club",
+            "u": "https://sailingclubnhatrang.com/party-events/"
+          },
+          {
+            "n": "Wanderlog, đánh giá khách Google",
+            "u": "https://wanderlog.com/place/details/105739/sailing-club-nha-trang"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Sailing Club mở đến mấy giờ, ban ngày có vào được không?",
+            "a": "Trang của quán ghi mở từ thứ Hai đến Chủ nhật, 07:00–02:00. Ban ngày có ghế tắm nắng, ghế đậu (bean bag) và quầy bar bãi biển phục vụ đồ uống."
+          },
+          {
+            "q": "Đêm nào có tiệc bãi biển?",
+            "a": "Quán ghi tối thứ Sáu và thứ Bảy là các đêm tiệc bãi biển. Dịp lễ lớn quán có nhạc sống, múa lửa, DJ và MC."
+          },
+          {
+            "q": "Buổi tối có thu vé vào cửa không?",
+            "a": "Quán chưa công bố mức vé trên web. Một số khách nhận xét buổi tối có vé vào cửa kèm một đồ uống. Vé này do quán thu, không phải phí đặt bàn của TopChill."
+          },
+          {
+            "q": "Trời mưa có chỗ ngồi không?",
+            "a": "Quán chưa công bố cách xử lý khi mưa. Một số khách mô tả quán có cả bàn bán trong nhà có mái che, bàn bên hồ bơi và bàn ngoài bãi biển với ghế đậu."
           }
         ]
       }
@@ -14137,23 +14271,51 @@
         }
       ],
       "guide": {
-        "checked": "2026-12-23",
-        "hoursNote": "The Rooftop Guide ghi 17:30 – 01:30 hằng ngày, TopChill chưa xác nhận được với quán",
+        "checked": "2026-12-25",
         "notes": [
-          "Quán ở tầng 26, được The Rooftop Guide gọi là sky bar đầu tiên của Việt Nam. Quán mở từ chiều muộn nên kịp ngắm hoàng hôn, buổi tối có DJ.",
-          "Quán giữ quy định trang phục: áo ba lỗ và dép lê có thể bị từ chối. Cuối tuần và ngày lễ bạn nên đặt trước."
+          "Quán hợp với nhóm bạn đi tối thích đứng nhảy theo DJ hơn là ngồi lâu: sân thượng chủ yếu là bàn đứng quanh quầy bar phát sáng ở giữa. Quán ở tầng 26, mở từ chiều muộn nên kịp hoàng hôn.",
+          "Happy hour hằng ngày 17:30–20:00, thứ Năm có đêm Beat Bliss hip-hop và K-pop.",
+          "Menu của quán ghi giá chưa gồm 10% VAT và 5% phí phục vụ.",
+          "Quán giữ quy định trang phục: áo ba lỗ và dép lê có thể bị từ chối."
         ],
         "link": [
-          "Xem bài Countdown 2027 Sài Gòn",
+          "Xem các điểm Countdown 2027 ở Sài Gòn",
           "blog/countdown-sai-gon/"
         ],
-        "price": "Khoảng 350.000đ–1.250.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố.",
+        "price": "Khoảng 350.000đ–1.250.000đ mỗi người là ước tính của TopChill, chưa có bảng giá do quán công bố. Menu trên trang đặt bàn của quán ghi giá chưa gồm 10% VAT và 5% phí phục vụ. Đêm 31/12/2026 quán bán vé vào cửa riêng 1.500.000đ, đã gồm thuế và phí.",
         "src": [
           {
-            "n": "The Rooftop Guide",
+            "n": "Trang sự kiện của Chill Skybar",
+            "u": "https://chillsaigon.com/event/"
+          },
+          {
+            "n": "Trang đặt bàn và vé của Chill Skybar",
+            "u": "https://book.chillsaigon.com/english/"
+          },
+          {
+            "n": "The Rooftop Guide (cập nhật 24/06/2026)",
             "u": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/chill-sky-bar.html"
           }
-        ]
+        ],
+        "faq": [
+          {
+            "q": "Hóa đơn ở Chill Skybar có cộng VAT và phí phục vụ không?",
+            "a": "Có. Trang menu của quán ghi giá chưa gồm 10% VAT và 5% phí phục vụ, nên tổng hóa đơn cao hơn giá niêm yết. Vé đêm 31/12/2026 do quán ghi riêng là đã gồm thuế và phí."
+          },
+          {
+            "q": "Quán có happy hour không, mấy giờ?",
+            "a": "Có. Trang sự kiện của quán ghi happy hour hằng ngày 17:30–20:00 với các combo ưu đãi. Quán chưa công bố giá cụ thể trên trang này."
+          },
+          {
+            "q": "Đặt bàn ở Chill Skybar thế nào, có cọc không?",
+            "a": "Trang đặt bàn riêng của quán chỉ nhận đặt bàn cho gói chai (bottle service) và có khoản cọc riêng của quán. Khách uống cocktail hoặc bia lẻ được khuyên đến trực tiếp. Quy định này là của quán, khác với việc đặt bàn qua TopChill không cọc; bạn nên báo rõ nhu cầu khi đặt để được xác nhận chỗ."
+          },
+          {
+            "q": "Đêm 31/12/2026 vé vào quán bao nhiêu?",
+            "a": "Theo trang đặt vé của quán, vé vào cửa đêm đếm ngược 31/12/2026 giá 1.500.000đ, kèm một ly champagne Taittinger Nocturne, đã gồm thuế và phí. Chương trình bắt đầu 20:00 và đếm ngược lúc 00:00. Đây là vé riêng của quán."
+          }
+        ],
+        "hoursNote": "The Rooftop Guide ghi 17:30 – 01:30 hằng ngày, TopChill chưa xác nhận được với quán"
       }
     },
     {
@@ -14339,7 +14501,52 @@
           "title": "Saigon Saigon Rooftop Bar – Rooftop bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian Saigon Saigon Rooftop Bar, rooftop bar ở Quận 1, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Quán hợp với khách thích không khí khách sạn lịch sử và nhạc sống hơn là đêm club ồn ào. Điều cần biết trước: quán vừa mở lại từ 28/9/2026 sau thời gian đóng cửa cải tạo.",
+          "Chiều có chương trình xe đẩy cocktail Ritual 1959 kèm DJ từ 17:45 đến 19:45. Tối có ban nhạc sống, thứ Hai đến thứ Bảy 20:00–22:30, Chủ nhật 20:00–22:00.",
+          "Trang khách sạn chưa công bố bảng giá hay quy định trang phục. Một số khách nhận xét giá đồ uống cao, nên hỏi lại tổng đài TopChill về mức chi trước khi đi."
+        ],
+        "link": [
+          "Xem bài bar có nhạc sống",
+          "blog/bar-nhac-song/"
+        ],
+        "src": [
+          {
+            "n": "Caravelle Saigon, trang Saigon Saigon Rooftop Bar (thông báo 02/10/2026)",
+            "u": "https://www.caravellehotel.com/saigon-saigon-bar/"
+          },
+          {
+            "n": "The Rooftop Guide (cập nhật 24/06/2026)",
+            "u": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/saigon-saigon-bar.html"
+          },
+          {
+            "n": "Wanderlog, đánh giá khách Google",
+            "u": "https://wanderlog.com/place/details/1206576/saigon-saigon-rooftop-barcaravelle-hotel"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Saigon Saigon Rooftop Bar có nhạc sống không, mấy giờ?",
+            "a": "Có. Khách sạn Caravelle thông báo ban nhạc chơi thứ Hai đến thứ Bảy 20:00–22:30 và Chủ nhật 20:00–22:00."
+          },
+          {
+            "q": "Muốn đi lúc hoàng hôn thì có gì?",
+            "a": "Quán có chương trình Ritual 1959: xe đẩy cocktail kèm nhạc DJ, hằng ngày 17:45–19:45. Khách sạn chưa ghi giá của chương trình này."
+          },
+          {
+            "q": "Quán có đóng cửa sửa chữa không?",
+            "a": "Quán đã mở lại từ thứ Hai 28/9/2026. Một số trang tổng hợp còn ghi quán đóng cửa, đó là thông tin cũ."
+          },
+          {
+            "q": "Đi Saigon Saigon nên mặc gì?",
+            "a": "Trang khách sạn chưa nêu quy định riêng. The Rooftop Guide ghi smart casual, nên bạn mặc gọn gàng, lịch sự cho chắc."
+          }
+        ],
+        "hoursNote": "trang khách sạn Caravelle ghi mở từ 16:00 đến khuya, giờ đóng cửa chưa ghi rõ"
+      }
     },
     {
       "id": 175,
@@ -14768,7 +14975,40 @@
           "title": "Rooftop Garden Bar – Rex Hotel – Garden bar Sài Gòn – ảnh 4/4 | TopChill",
           "caption": "Không gian Rooftop Garden Bar – Rex Hotel, garden bar ở Quận 1, Sài Gòn – ảnh 4/4"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Quán hợp với khách thích ngồi vườn trên cao nghe nhạc nhẹ giữa trung tâm, không phải nơi cho đêm nhảy. Một trang tổng hợp mô tả nhạc sống mỗi tối, thường là nhạc xưa, hợp khách lớn tuổi hơn.",
+          "Chỗ ngồi có cả khu có mái và khu ngoài trời. Quán chưa công bố cách xử lý khi trời mưa, nên hỏi lại trước khi đi.",
+          "TopChill chưa xác nhận được giờ nhạc và bảng giá với quán. Một trang tổng hợp nhận xét giá đồ uống khá cao."
+        ],
+        "link": [
+          "Xem bài rooftop bar view đẹp ở Sài Gòn",
+          "blog/rooftop-bar-sai-gon-view-dep/"
+        ],
+        "src": [
+          {
+            "n": "The Rooftop Guide (cập nhật 24/06/2026)",
+            "u": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/rooftop-garden-at-rex-hotel.html"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Rooftop Garden Bar có nhạc sống mỗi tối không?",
+            "a": "Có. The Rooftop Guide ghi quán có nhạc sống mỗi tối, thường là nhạc xưa. Giờ biểu diễn cụ thể chưa có nguồn công khai."
+          },
+          {
+            "q": "Trời mưa ngồi ở đâu?",
+            "a": "Cũng theo The Rooftop Guide, quán có chỗ ngồi cả dưới mái che lẫn ngoài trời. Quán chưa nêu việc chuyển chỗ khi mưa, bạn nên hỏi lại khi đặt bàn."
+          },
+          {
+            "q": "Đi Rex Rooftop Garden nên mặc gì?",
+            "a": "Nguồn trên ghi dress code casual (thoải mái). Đây là thông tin từ trang tổng hợp, chưa phải quy định công bố của khách sạn."
+          }
+        ],
+        "hoursNote": "The Rooftop Guide ghi 10:00 – 23:00 hằng ngày, TopChill chưa xác nhận được với quán"
+      }
     },
     {
       "id": 180,
@@ -19652,7 +19892,48 @@
         ],
         "hoursNote": "giờ đóng cửa khác nhau theo ngày"
       },
-      "hoursKnown": true
+      "hoursKnown": true,
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Quán hợp với nhóm bạn từ 18 tuổi muốn một đêm club có DJ, sân khấu và laser. Bạn cần mang giấy tờ tùy thân và ăn mặc smart casual.",
+          "Trang giới thiệu quán và VinWonders đều ghi quán mở 19:30–03:00 mỗi đêm. Nhạc gồm EDM, hip-hop, house, tech-house và V-music.",
+          "Tối thứ Sáu, thứ Bảy và đêm có nghệ sĩ khách mời, trang giới thiệu khuyên đặt trước tối thiểu 24 giờ.",
+          "Giá vé, combo và mức chi tối thiểu chưa được công bố. TopChill chưa xác nhận các khoản này với quán."
+        ],
+        "link": [
+          "Xem bài club ở Đà Nẵng",
+          "blog/club-da-nang/"
+        ],
+        "src": [
+          {
+            "n": "Trang giới thiệu ADM Club Đà Nẵng (admclubdanang.com)",
+            "u": "https://admclubdanang.com/"
+          },
+          {
+            "n": "VinWonders, các club ở Đà Nẵng (18/11/2025)",
+            "u": "https://vinwonders.com/en/wonderpedia/news/da-nang-clubs/"
+          }
+        ],
+        "faq": [
+          {
+            "q": "ADM Club nhận khách từ mấy tuổi, cần mang gì?",
+            "a": "Quán chỉ đón khách từ 18 tuổi trở lên. Bạn mang theo CCCD, CMND hoặc hộ chiếu để kiểm tra tại cửa."
+          },
+          {
+            "q": "Đi ADM Club mặc gì thì được vào?",
+            "a": "Trang giới thiệu ghi quán yêu cầu smart casual. Dép lê, quần short thể thao và áo ba lỗ dễ bị nhắc ở cửa."
+          },
+          {
+            "q": "Có nên đặt bàn trước không, bao lâu?",
+            "a": "Trang giới thiệu khuyên đặt trước tối thiểu 24 giờ cho tối thứ Sáu, thứ Bảy và những đêm có nghệ sĩ khách mời. Trang cho biết giữ chỗ không mất phí."
+          },
+          {
+            "q": "Quán có những khu ngồi nào?",
+            "a": "Trang giới thiệu nêu bốn loại chỗ: quầy bar, bàn đứng, bàn Premium và VIP sofa. Nhóm đông nên ghi rõ khi đặt để quán chuẩn bị chỗ."
+          }
+        ]
+      }
     },
     {
       "id": 231,
@@ -19782,7 +20063,40 @@
           "source": "https://www.9life.com.vn/products/airdrop-club-118a-nguyen-chi-thanh"
         }
       ],
-      "verify": "no-source"
+      "verify": "no-source",
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Quán hợp với nhóm bạn từ 18 tuổi thích EDM, hip-hop, vinahouse. Quán không lớn, trang giới thiệu ghi sức chứa khoảng 200 khách.",
+          "Quán đông nhất vào cuối tuần và đêm sự kiện đặc biệt, nên đi những đêm này thì giữ chỗ trước.",
+          "Chưa có nguồn công khai đáng tin về giá vé, combo hay giá đồ uống. TopChill chưa xác nhận các khoản này với quán."
+        ],
+        "link": [
+          "Xem bài bar ở Hải Châu, Đà Nẵng",
+          "blog/bar-hai-chau-da-nang/"
+        ],
+        "src": [
+          {
+            "n": "Vietnam Nightlife, trang Airdrop Club",
+            "u": "https://vietnamnightlife.com/en/airdrop-club-816-16.html"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Airdrop Club chơi nhạc gì?",
+            "a": "Trang giới thiệu ghi EDM, hip-hop và vinahouse."
+          },
+          {
+            "q": "Mấy giờ đông nhất, có cần đặt chỗ không?",
+            "a": "Quán đông vào cuối tuần và đêm sự kiện, trang giới thiệu khuyên đặt chỗ trước khi đến. Giờ mở cửa mỗi nguồn ghi một khác, bạn hỏi 0838 000 222 trước khi đi."
+          },
+          {
+            "q": "Đi Airdrop Club mặc gì, có giới hạn tuổi không?",
+            "a": "Trang giới thiệu ghi dress code smart casual, hợp đi chơi đêm, và dành cho khách từ 18 tuổi. Bạn nên mang giấy tờ tùy thân."
+          }
+        ],
+        "hoursNote": "có nguồn ghi 21:00 – 04:00, các nguồn ghi khác nhau, bạn gọi 0838 000 222 hỏi trước khi đi"
+      }
     },
     {
       "id": 232,
@@ -26140,7 +26454,49 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/hybra-ultra-lounge-32-ma-may"
         }
-      ]
+      ],
+      "guide": {
+        "checked": "2026-12-25",
+        "notes": [
+          "Quán hợp với nhóm bạn từ 18 tuổi muốn một đêm sôi động ngay giữa phố cổ, có DJ, MC và ban nhạc. Quán càng khuya càng đông.",
+          "Hai trang đặt chỗ ghi quán mở 20:30–02:00 mỗi đêm, nhạc hip-hop, R&B, pop và house.",
+          "Ghế quầy sát sân khấu hết trước vào tối thứ Sáu, thứ Bảy và đêm có ban nhạc hoặc khách mời, nên đặt trước vài ngày nếu muốn khu này.",
+          "Mức chi tối thiểu thay đổi theo đêm và khu vực, chưa gồm VAT và phí phục vụ. TopChill chưa có con số đã xác nhận."
+        ],
+        "link": [
+          "Xem bài bar phố cổ Hà Nội",
+          "blog/bar-pho-co-ha-noi/"
+        ],
+        "src": [
+          {
+            "n": "Trang đặt chỗ Hybra Ultra Lounge (hybraultraloungehanoi.com)",
+            "u": "https://hybraultraloungehanoi.com/en"
+          },
+          {
+            "n": "nightclub.com.vn, trang Hybra Ultra (cập nhật 21/12/2026)",
+            "u": "https://nightclub.com.vn/en/hybra-ultra"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Hybra có thu vé vào cửa không?",
+            "a": "Trang đặt chỗ ghi khách không mất phí giữ chỗ và chỉ trả tiền đồ đã gọi. Mức chi tối thiểu theo đêm và khu vực do quán quyết định, không phải phí đặt bàn của TopChill."
+          },
+          {
+            "q": "Hybra có giới hạn tuổi và dress code gì?",
+            "a": "Quán chỉ phục vụ khách từ 18 tuổi, mang CCCD hoặc hộ chiếu vì có thể bị kiểm tra ở cửa. Trang phục smart casual, không dép lê, không quần short thể thao; đêm sự kiện có thể có quy định riêng."
+          },
+          {
+            "q": "Ngồi ở đâu, khu nào hết trước?",
+            "a": "Quán có ghế quầy gần sân khấu, bàn đứng tầng 1, sofa tầng 1 và khu tầng 2 cho nhóm trên 8 người. Tên và sức chứa từng khu được mô tả theo ảnh, quán chưa xác nhận chính thức."
+          },
+          {
+            "q": "Quán có ồn không?",
+            "a": "Quán có DJ, MC và ban nhạc sống nên nhạc khá lớn, nhất là khi đông. Nếu muốn nói chuyện thoải mái, bạn nên hỏi tổng đài TopChill khu nào phù hợp."
+          }
+        ],
+        "hoursNote": "hai trang đặt chỗ ghi 20:30 – 02:00 mỗi đêm, TopChill chưa xác nhận được với quán"
+      }
     },
     {
       "id": 292,
