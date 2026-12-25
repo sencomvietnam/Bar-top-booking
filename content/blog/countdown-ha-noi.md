@@ -3,7 +3,7 @@ title: "Countdown 2027 Hà Nội: đi đâu, đặt bàn bar rooftop"
 description: "Countdown 2027 Hà Nội đêm 31/12/2026: bar có countdown hoặc bữa tối giao thừa đã công bố, rooftop và club có DJ theo nhu cầu, pháo hoa dự kiến, cách đặt bàn."
 keyword: "countdown 2027 hà nội"
 date: 2026-12-10
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Cloud Sky Bar, Hà Nội"
 tags: [Countdown, Giao thừa, Hà Nội]
@@ -11,7 +11,7 @@ city: hn
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole, top-of-hanoi, lighthouse-sky-bar, moonlight-sky-bar, aplus-hanoi, 1900-le-theatre, cosmos-club, track-42, the-summit-pan-pacific-hanoi]
 author: "Ban biên tập TopChill"
 ---
-**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn ngồi quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [The Summit](/bar/the-summit-pan-pacific-hanoi/) bên hồ Tây có tiệc Midnight Rouge; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Lễ hội đếm ngược ở đường đua F1 Mỹ Đình đã công bố dàn nghệ sĩ, có Sơn Tùng M-TP và DJ Dimitri Vegas. Kiểm lại ngày 24/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết. Để giữ bàn đêm 31/12, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+**Trả lời nhanh:** Countdown 2027 Hà Nội dự kiến diễn ra ở Quảng trường Đông Kinh Nghĩa Thục, phố đi bộ hồ Hoàn Kiếm và khuôn viên đường đua F1 (phường Từ Liêm), đêm 31/12/2026. Pháo hoa dự kiến có 4 trận địa: hồ Hoàn Kiếm, hồ Tây, khu đường đua F1 và hồ Văn Quán. Muốn đến quán, [Cloud Sky Bar](/bar/cloud-sky-bar/) (bàn ngoài trời đã hết, hỏi vé đứng) và [Angelina](/bar/angelina-sofitel-legend-metropole/) đã công bố tiệc đếm ngược; [The Summit](/bar/the-summit-pan-pacific-hanoi/) bên hồ Tây có tiệc Midnight Rouge; [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) có buffet giao thừa. Lễ hội đếm ngược ở đường đua F1 Mỹ Đình đã công bố dàn nghệ sĩ, có Sơn Tùng M-TP và DJ Dimitri Vegas. Kiểm lại ngày 24/12/2026, chúng tôi chưa thấy nguồn nào nêu giờ bắn chi tiết. Để giữ bàn đêm 31/12, bạn gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Cloud Sky Bar, Angelina và Le Club Bar nằm quanh khu Hoàn Kiếm, The Summit ở Ba Đình. Giờ và giá chỉ được nêu khi có nguồn, kèm link; riêng The Summit lấy theo báo. Phần chọn quán theo nhu cầu ở dưới dùng dữ liệu tham khảo của TopChill. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -19,7 +19,7 @@ Cloud Sky Bar, Angelina và Le Club Bar nằm quanh khu Hoàn Kiếm, The Summit
 
 | Quán | Khu vực | Loại hình | Chương trình / giờ / giá (theo nguồn) | Trang quán |
 |---|---|---|---|---|
-| Cloud Sky Bar (JM Marvel Hotel), tầng 9 | Hoàn Kiếm, Hà Nội | Rooftop bar | Countdown Fireworks Party 31/12/2026: DJ 21:00–23:00, bốc thăm may mắn 23:00–23:30, DJ 23:30–23:59, đếm ngược và mục "Firework Show" lúc 23:59–00:00, DJ 00:00–01:30 ngày 01/01/2027; có buffet. Combo 2 người từ 3.199.000 đồng (1 chai vang đỏ, buffet, 2 nước khoáng); vé đứng 825.000 đồng (kèm 1 ly bia, tối đa 30 vé); combo bàn 3–4 người từ 5.799.000 đồng. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5% | [Xem trang quán](/bar/cloud-sky-bar/) |
+| Cloud Sky Bar (JM Marvel Hotel), tầng 9 | Hoàn Kiếm, Hà Nội | Rooftop bar | Countdown Fireworks Party 31/12/2026: DJ 21:00–23:00, bốc thăm may mắn 23:00–23:30, DJ 23:30–23:59, đếm ngược và mục "Firework Show" lúc 23:59–00:00, DJ 00:00–01:30 ngày 01/01/2027; có buffet. Combo 2 người từ 3.199.000 đồng (1 chai vang đỏ, buffet, 2 nước khoáng); vé đứng 825.000 đồng (kèm 1 ly bia, số vé có hạn); combo bàn 3–4 người từ 5.799.000 đồng. Theo sơ đồ chỗ quán đăng (xem ngày 25/12/2026), bàn ngoài trời đã hết; khu trong nhà còn bàn nhưng tiệc đếm ngược không diễn ra ở khu này. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5% | [Xem trang quán](/bar/cloud-sky-bar/) |
 | Le Club Bar (Sofitel Legend Metropole) | Hoàn Kiếm, Hà Nội | Bar khách sạn | Bữa tối giao thừa (không phải countdown): New Year's Eve Buffet Dinner từ 18:30; 4.600.000 đồng/khách, hoặc 5.700.000 đồng/khách kèm gói rượu vang theo công bố | [Xem trang quán](/bar/le-club-bar-sofitel-legend-metropole/) |
 | Angelina (Sofitel Legend Metropole) | Hoàn Kiếm, Hà Nội | Nhà hàng–bar trong khách sạn | Đêm 31/12 có hai mục công bố riêng. Bữa tối 6 món từ 18:00: 5.000.000 đồng/khách, hoặc 6.900.000 đồng/khách kèm gói rượu vang theo công bố. Countdown từ 22:30: bắt buộc đặt bàn, 6.600.000 đồng/gói bàn, gồm DJ trực tiếp, 1 chai champagne hoặc vang tự chọn, đĩa trái cây, đĩa charcuterie và phô mai | [Xem trang quán](/bar/angelina-sofitel-legend-metropole/) |
 
@@ -60,13 +60,15 @@ Với pháo hoa dịp Tết Dương lịch, Bộ Tư lệnh Thủ đô cùng S�
 
 Nguồn: [Báo điện tử Chính phủ, 06/12/2026](https://xaydungchinhsach.chinhphu.vn/tet-duong-lich-2027-cac-diem-ban-phao-hoa-bieu-dien-nghe-thuat-tai-tphcm-119261203143320208.htm), xem ngày 09/12/2026; [Tuổi Trẻ, "Hà Nội dự kiến bắn pháo hoa tại 4 điểm, countdown ở hồ Gươm và Mỹ Đình"](https://tuoitre.vn/ha-noi-du-kien-ban-phao-hoa-tai-4-diem-countdown-o-ho-guom-va-my-dinh-10026120315223361.htm), xem ngày 23/12/2026; [VTV, "Dàn nghệ sĩ Việt hội tụ trong Lễ hội đếm ngược chào năm mới tại Hà Nội"](https://vtv.vn/the-thao/dan-nghe-si-viet-hoi-tu-trong-le-hoi-dem-nguoc-chao-nam-moi-tai-ha-noi-10026122213523425.htm), xem ngày 24/12/2026.
 
-Vì điểm và giờ bắn còn dự kiến, chúng tôi không xác nhận thay quán nào nhìn được pháo hoa. Riêng Cloud Sky Bar, trang JM Marvel Hotel tự giới thiệu chương trình có view pháo hoa nhìn ra hồ Hoàn Kiếm và phố cổ. Đây là mô tả của quán, chưa phải xác nhận điểm bắn hay chỗ ngồi cụ thể. Bạn hãy hỏi thẳng quán về tầm nhìn và chỗ ngồi gần cửa sổ hoặc lan can.
+Vì điểm và giờ bắn còn dự kiến, chúng tôi không xác nhận thay quán nào nhìn được pháo hoa. Riêng Cloud Sky Bar, trang JM Marvel Hotel tự giới thiệu chương trình có view pháo hoa nhìn ra hồ Hoàn Kiếm và phố cổ. Đây là mô tả của quán, chưa phải xác nhận điểm bắn hay chỗ ngồi cụ thể. Bạn hãy hỏi thẳng quán về tầm nhìn từ bàn trong nhà và từ khu vé đứng.
 
 ## Ba quán khu Hoàn Kiếm nên hỏi gì trước khi đặt
 
 ### Cloud Sky Bar: có lịch và bảng giá riêng
 
-Trang sự kiện của quán nêu lịch từ 21:00, có DJ, buffet và mục "Firework Show" lúc 23:59–00:00 theo lịch trình quán đăng (nên hỏi quán là xem pháo hoa hồ Hoàn Kiếm hay có hiệu ứng riêng). Ngoài combo 2 người từ 3.199.000 đồng, bảng giá còn có combo 2 người với vang sủi 4.299.000 đồng và champagne 5.399.000 đồng; combo bàn 3–4 người từ 5.799.000 đến 10.299.000 đồng; combo VIP 4–6 người từ 14.099.000 đến 16.299.000 đồng; và vé đứng. Trang không nêu điều kiện giữ bàn hay thanh toán, nên bạn hãy hỏi rõ khi đặt. Bạn cũng nên hỏi tổng tiền sau phí phục vụ và thuế. Nếu bạn mang rượu vào, bảng giá ghi phí mở rượu là 500.000 đồng/chai.
+**Tình trạng chỗ:** theo [sơ đồ chỗ của quán](https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html), xem ngày 25/12/2026, toàn bộ bàn ngoài trời đã hết, kể cả VIP. Khu nhà hàng trong nhà còn bàn. Quán giới thiệu khu này yên tĩnh, ngồi xem pháo hoa, và ghi rõ tiệc đếm ngược không diễn ra ở đây. Muốn dự tiệc ngoài trời thì bạn hỏi vé đứng.
+
+Trang sự kiện của quán nêu lịch từ 21:00, có DJ, buffet và mục "Firework Show" lúc 23:59–00:00 theo lịch trình quán đăng (nên hỏi quán là xem pháo hoa hồ Hoàn Kiếm hay có hiệu ứng riêng). Ngoài combo 2 người từ 3.199.000 đồng, bảng giá còn có combo 2 người với vang sủi 4.299.000 đồng và champagne 5.399.000 đồng; combo bàn 3–4 người từ 5.799.000 đến 10.299.000 đồng; combo VIP ngoài trời cho 4–6 người từ 14.099.000 đến 16.299.000 đồng (đã hết bàn); và vé đứng. Trang không nêu điều kiện giữ bàn hay thanh toán, nên bạn hãy hỏi rõ khi đặt. Bạn cũng nên hỏi tổng tiền sau phí phục vụ và thuế. Nếu bạn mang rượu vào, bảng giá ghi phí mở rượu là 500.000 đồng/chai.
 
 ![Không gian Cloud Sky Bar, rooftop bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)
 
@@ -110,7 +112,7 @@ Danh sách đầy đủ ở [club Hà Nội](/club-ha-noi/).
 ## Chọn theo nhóm
 
 - **Cặp đôi:** nếu muốn ngồi ăn tối, bạn có thể chọn bữa tối ở Angelina hoặc buffet ở Le Club Bar, rồi hỏi khách sạn về chỗ ngồi cụ thể.
-- **Nhóm bạn:** bạn nên hỏi Cloud Sky Bar về bàn nhóm và mức chi tối thiểu nếu có. Nếu muốn nhảy qua nửa đêm, bạn xem APLUS HANOI, Cosmos Club hoặc 1900 Le Théâtre.
+- **Nhóm bạn:** Cloud Sky Bar chỉ còn bàn trong nhà, nơi không diễn ra tiệc đếm ngược; muốn dự tiệc thì bạn hỏi vé đứng. Nếu muốn nhảy qua nửa đêm, bạn xem APLUS HANOI, Cosmos Club hoặc 1900 Le Théâtre.
 - **Công ty, họp lớp:** cả nhóm nên chọn một người làm đầu mối, và người đó nên hỏi phí phục vụ, điều kiện đổi hoặc huỷ.
 
 Đi Sài Gòn dịp này, xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/). Đi chơi sớm hơn, đêm 24/12, có bài [bar Noel Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc](/blog/bar-noel-sai-gon-ha-noi/). Bạn có thể xem thêm [bar Hà Nội](/bar-ha-noi/), [bar Hoàn Kiếm](/bar-hoan-kiem/) và [dress code đi bar, club](/blog/dress-code-di-bar/).
@@ -146,7 +148,7 @@ Mỗi quán có điều kiện giữ bàn đêm lễ khác nhau, nên bạn hãy
 
 ### Cloud Sky Bar có giờ và giá cho đêm 31/12 chưa?
 
-Có. Quán đã đăng giờ và giá trên trang sự kiện chính thức, dưới dạng ảnh: DJ từ 21:00, đếm ngược và mục "Firework Show" lúc 23:59–00:00; combo 2 người từ 3.199.000 đồng, vé đứng 825.000 đồng, chưa gồm 10% VAT và 15% phí phục vụ. Trang không nêu điều kiện giữ bàn, nên bạn hãy hỏi khi đặt.
+Có. Quán đã đăng giờ và giá trên trang sự kiện chính thức, dưới dạng ảnh: DJ từ 21:00, đếm ngược và mục "Firework Show" lúc 23:59–00:00; combo 2 người từ 3.199.000 đồng, vé đứng 825.000 đồng, chưa gồm 10% VAT và 15% phí phục vụ. Theo sơ đồ chỗ quán đăng (xem ngày 25/12/2026), bàn ngoài trời đã hết; khu trong nhà còn bàn nhưng tiệc đếm ngược không diễn ra ở khu này. Trang không nêu điều kiện giữ bàn, nên bạn hãy hỏi khi đặt.
 
 ### Nên đặt bàn đêm 31/12 trước mấy ngày?
 

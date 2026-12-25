@@ -3,7 +3,7 @@ title: "Đi bar đêm 31/12 hết bao nhiêu tiền? Giá 2027 có nguồn"
 description: "Đi bar đêm 31/12 hết bao nhiêu tiền? Giá countdown 2027 đã công bố có nguồn, mức chi ngày thường để tham khảo, ví dụ cộng phí phục vụ và VAT cho từng mức chi."
 keyword: "đi bar đêm 31/12 hết bao nhiêu tiền"
 date: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Horizon Bar, rooftop ở Sơn Trà, Đà Nẵng"
 tags: [Giá, Countdown, Giao thừa]
@@ -18,7 +18,7 @@ Nội dung dành cho người từ 18 tuổi trở lên.
 
 ## Giá đêm 31/12 đã công bố, quán nào bao nhiêu?
 
-Giá ở Hà Nội, Sài Gòn, Huế, Hạ Long, Vũng Tàu và AURA (Phú Quốc) lấy từ trang của quán hoặc khách sạn, mở lại ngày 23 và 24/12/2026. Giá ở Đà Nẵng và INK 360 (Phú Quốc) lấy từ trang du lịch dẫn lại khách sạn, xem ngày 23/12/2026, nên bạn hỏi lại khách sạn trước khi thanh toán. Mỗi dòng ghi đúng đơn vị tính của nguồn.
+Giá ở Hà Nội, Sài Gòn, Huế, Hạ Long, Vũng Tàu và AURA (Phú Quốc) lấy từ trang của quán hoặc khách sạn, mở lại ngày 23 và 24/12/2026. Giá INK 360 (Phú Quốc) lấy từ trang khách sạn, xem ngày 25/12/2026. Giá ở Đà Nẵng lấy từ trang du lịch dẫn lại khách sạn, xem ngày 23/12/2026, nên bạn hỏi lại khách sạn trước khi thanh toán. Mỗi dòng ghi đúng đơn vị tính của nguồn.
 
 | Quán | Mục | Giá | Đơn vị | Phí và thuế |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ Giá ở Hà Nội, Sài Gòn, Huế, Hạ Long, Vũng Tàu và AURA (Phú Quố
 | [INK 360](/bar/ink-360-rooftop-bar/) (Phú Quốc) | Tiệc đếm ngược từ 21:00 | 2.200.000++ đồng | Mỗi khách | "++" thường là chưa gồm phí và thuế |
 | AURA Beach Club, Mövenpick (Phú Quốc) | Tiệc 23:00 đến 01:00, giá người lớn | 1.100.000 đồng nett | Mỗi khách | Giá nett |
 | Vivu Sky Bar, Grand Mercure Hanoi (Hà Nội) | Tiệc 22:00 đến 00:00 | 699.000++ đồng | Mỗi người lớn | Chưa gồm phí và thuế |
-| [Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội) | Vé đứng, kèm 1 ly bia, tối đa 30 vé | 825.000 đồng | Mỗi người | Chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5% |
+| [Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội) | Vé đứng, kèm 1 ly bia, số vé có hạn | 825.000 đồng | Mỗi người | Chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5% |
 | Cloud Sky Bar | Combo 2 người: 1 chai vang đỏ, buffet, 2 nước khoáng | Từ 3.199.000 đồng | Mỗi combo | Như trên |
 | Cloud Sky Bar | Combo bàn 3 đến 4 người | Từ 5.799.000 đồng | Mỗi combo | Như trên |
 | [Social Club Rooftop](/bar/social-club-rooftop-bar/) (Sài Gòn) | Vé Countdown Party, gồm 2 đồ uống | 3.500.000 đồng nett | Mỗi người | Đã gồm VAT và phí phục vụ |
@@ -41,9 +41,9 @@ Giá ở Hà Nội, Sài Gòn, Huế, Hạ Long, Vũng Tàu và AURA (Phú Quố
 | [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/), Sofitel Legend Metropole (Hà Nội) | Buffet giao thừa từ 18:30, không phải countdown | 4.600.000 đồng; 5.700.000 đồng kèm gói rượu vang | Mỗi khách | Chưa gồm 5% phí phục vụ và thuế |
 | [Skylight Nha Trang](/bar/skylight-nha-trang/) | Tiệc đếm ngược, mở 17:00 đến 01:00 | Chưa thấy công bố | Chưa rõ | Chưa rõ |
 
-Nguồn: [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Skylight Nha Trang](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/); [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027) cho Horizon; [Visit Danang](https://visitdanang.org/new-years-eve-da-nang/) cho BlackOut; [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho AURA; [Nara Travel Notes](https://naratravelnotes.com/new-years-eve-in-phu-quoc/) cho INK 360; [La Vela Hue Hotel](https://lavelahuehotel.com/vi/offer/%F0%9D%97%A0%F0%9D%97%9C%F0%9D%97%97%F0%9D%97%A1%F0%9D%97%9C%F0%9D%97%9A%F0%9D%97%9B%F0%9D%97%A7-%F0%9D%97%94%F0%9D%97%95%F0%9D%97%A2%F0%9D%97%A9%F0%9D%97%98-%F0%9D%97%A7%F0%9D%97%9B%F0%9D%97%98-2/); [On The Rocks](https://sc-foodieshalong.com/on-the-rocks/); [The IMPERIAL](https://countdownparty.imperialhotel.vn/); [Grand Mercure Hanoi](https://www.grandmercurehanoi.com/vi/offers/tiec-countdown-2027/) cho Vivu Sky Bar. Sky Bar La Vela, The IMPERIAL, Vivu Sky Bar, BlackOut và AURA chưa có trang trên TopChill.
+Nguồn: [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Skylight Nha Trang](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/); [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027) cho Horizon; [Visit Danang](https://visitdanang.org/new-years-eve-da-nang/) cho BlackOut; [Mövenpick Resort Waverly Phu Quoc](https://www.movenpickresortwaverlyphuquoc.com/events/countdown-party-phu-quoc/) cho AURA; [InterContinental Phu Quoc](https://phuquoc.intercontinental.com/festive-2026-2027/) cho INK 360; [La Vela Hue Hotel](https://lavelahuehotel.com/vi/offer/%F0%9D%97%A0%F0%9D%97%9C%F0%9D%97%97%F0%9D%97%A1%F0%9D%97%9C%F0%9D%97%9A%F0%9D%97%9B%F0%9D%97%A7-%F0%9D%97%94%F0%9D%97%95%F0%9D%97%A2%F0%9D%97%A9%F0%9D%97%98-%F0%9D%97%A7%F0%9D%97%9B%F0%9D%97%98-2/); [On The Rocks](https://sc-foodieshalong.com/on-the-rocks/); [The IMPERIAL](https://countdownparty.imperialhotel.vn/); [Grand Mercure Hanoi](https://www.grandmercurehanoi.com/vi/offers/tiec-countdown-2027/) cho Vivu Sky Bar. Sky Bar La Vela, The IMPERIAL, Vivu Sky Bar, BlackOut và AURA chưa có trang trên TopChill.
 
-Lịch và giá của Cloud Sky Bar nằm trong hai ảnh trên trang sự kiện, và chúng tôi chép từ đó. Bạn gọi quán xác nhận trước khi chuyển tiền. Với Angelina, đừng lấy 6.600.000 đồng chia cho số người, vì trang khách sạn không nói một gói ngồi mấy người.
+Lịch và giá của Cloud Sky Bar nằm trong hai ảnh trên trang sự kiện, và chúng tôi chép từ đó. Theo [sơ đồ chỗ của quán](https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html), xem ngày 25/12/2026, bàn ngoài trời đã hết; các combo trong bảng chỉ còn cho bàn trong nhà, nơi quán ghi rõ không diễn ra tiệc đếm ngược. Bạn gọi quán xác nhận trước khi chuyển tiền. Với Angelina và Le Club Bar, khách sạn yêu cầu đặt trước và thanh toán trước. Riêng Angelina, đừng lấy 6.600.000 đồng chia cho số người, vì trang khách sạn không nói một gói ngồi mấy người.
 
 ![Không gian Social Club Rooftop Bar, rooftop ở Quận 3, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp)
 
@@ -83,7 +83,7 @@ Vivu Sky Bar ở Hà Nội niêm yết 699.000++ đồng/người lớn, chưa g
 
 Mức này có nhiều lựa chọn đã công bố giá nhất:
 
-- Cloud Sky Bar, Hà Nội: vé đứng sau phí ước tính 1,03 đến 1,04 triệu đồng, gồm 1 ly bia; combo 2 người sau phí khoảng 2 triệu đồng mỗi người.
+- Cloud Sky Bar, Hà Nội: vé đứng sau phí ước tính 1,03 đến 1,04 triệu đồng, gồm 1 ly bia; combo 2 người ở bàn trong nhà, sau phí khoảng 2 triệu đồng mỗi người.
 - AURA Beach Club, Phú Quốc: 1.100.000 đồng nett/người lớn.
 - Horizon, Đà Nẵng: 1.500.000 đồng nett/khách, đồ uống không giới hạn.
 - INK 360, Phú Quốc: 2.200.000++ đồng/khách, chưa gồm phí và thuế.
