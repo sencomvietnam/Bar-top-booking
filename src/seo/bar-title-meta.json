@@ -7,20 +7,20 @@
     "mo": "APLUS Club, tên đầy đủ APLUS HANOI, là super club nhạc điện tử ở Ba Đình, Hà Nội. Ngày thường vào cửa không mất vé, chỉ một số đêm có DJ khách mới bán vé. Chi khoảng 300.000đ–1.000.000đ mỗi người, từ 18 tuổi, mang giấy tờ gốc."
   },
   "dram-bar": {
-    "title": "Dram Bar Thảo Điền: cocktail speakeasy, giá, đặt bàn",
-    "desc": "Dram Bar, cocktail speakeasy ở Thảo Điền (TP. Thủ Đức), Sài Gòn. Chuyên whisky, cocktail cổ điển, mocktail. 300k–1200k/người. Gọi 0838 000 222 giữ bàn."
+    "title": "Dram Bar Thảo Điền, Sài Gòn: speakeasy whisky, từ 300k/người",
+    "desc": "Dram Bar nằm trên nhà hàng Stoker ở Thảo Điền, vào qua một cánh cửa kín. Hợp uống whisky, cocktail cổ điển. 300k–1200k/người. Gọi 0838 000 222 giữ bàn."
   },
   "anora-cocktail-bar": {
     "title": "Anora Cocktail Bar Vũng Tàu: menu cocktail, giá, đặt bàn",
     "desc": "Anora Cocktail Bar, hidden bar ở TP. Vũng Tàu. Thực đơn cocktail, DJ tối thứ Sáu – Chủ nhật, mức chi tham khảo 100k–300k/người. Gọi 0838 000 222 giữ bàn."
   },
   "no-21-eatery-va-bar": {
-    "title": "No 21 Eatery & Bar Phường 1, Vũng Tàu: cocktail, giá, đặt bàn",
-    "desc": "No 21 Eatery & Bar, quán ăn nhẹ kiêm cocktail bar nhỏ ở Phường 1, Vũng Tàu, có hôm nhạc sống. Mức chi 100k–500k/người. Gọi 0838 000 222 hỏi giờ và giữ bàn."
+    "title": "No 21 Eatery & Bar Vũng Tàu: cocktail, đồ ăn, giá 100k–500k",
+    "desc": "No 21 Eatery & Bar ở Phường 1, Vũng Tàu: quán nhỏ có ly tên Canh chua, Quất, đồ ăn nhẹ, có hôm nhạc sống. 100k–500k/người. Gọi 0838 000 222 hỏi giờ, giữ bàn."
   },
   "turtle-lake-brewing-company": {
-    "title": "Turtle Lake Brewing Tây Hồ, Hà Nội: bia thủ công, giá, đặt bàn",
-    "desc": "Turtle Lake Brewing Company, xưởng bia thủ công kiêm brewpub ở Tây Hồ, gần Hồ Tây, Hà Nội. Mức chi 350k–650k/người. Gọi 0838 000 222 hỏi giờ mở và giữ bàn."
+    "title": "Turtle Lake Brewing Company Hà Nội: bia thủ công, từ 350k/người",
+    "desc": "Turtle Lake Brewing Company ở Tây Hồ, Hà Nội: bia tự nấu như IPA, pilsner, kèm cánh gà, burger. 350k–650k/người. Gọi 0838 000 222 hỏi giờ mở và giữ bàn."
   },
   "drinking-va-healing": {
     "title": "Drinking & Healing Sài Gòn: cocktail bar Quận 1, giá, đặt bàn",
@@ -35,8 +35,8 @@
     "mo": "The View Rooftop Bar nằm trên tầng 8–9 khách sạn Đức Vượng ở phố Tây Quận 1, Sài Gòn. Mỗi người chi khoảng 500.000–900.000đ. Quán treo đèn lồng kiểu Hội An, nhìn về phía tháp Bitexco và yên hơn hẳn dưới phố."
   },
   "brown-eyes-bar": {
-    "title": "Brown Eyes Bar Huế (phố Tây): giá, giờ mở cửa, đặt bàn",
-    "desc": "Brown Eyes Bar, quán bar lâu năm ở Thuận Hóa (khu phố Tây), Huế. 500k–800k/người. Gọi 0838 000 222 giữ bàn.",
+    "title": "Brown Eyes Bar Huế: sàn nhảy phố Tây, mở khuya, từ 500k/người",
+    "desc": "Brown Eyes Bar ở khu phố Tây Huế: quán lâu năm, sàn nhảy rộng, DJ EDM, hip-hop, có sân vườn phía sau. 500k–800k/người. Gọi 0838 000 222 giữ bàn.",
     "afterDesc": "Mức chi tham khảo 500.000đ–800.000đ mỗi người. Gọi 0838 000 222 để giữ bàn, nhất là tối cuối tuần."
   },
   "sixteen-saloon-ha-long": {
@@ -409,5 +409,13 @@
     "desc": "Sunset Beach Bar & Restaurant ở Dương Đông, Phú Quốc: bar kiêm nhà hàng sát biển, mở 09:00 – 01:00, 500k–900k mỗi người. Phân biệt với Sunset Sanato.",
     "h1": "Sunset Beach Bar & Restaurant, Phú Quốc",
     "mo": "Sunset Beach Bar & Restaurant là bar kiêm nhà hàng sát biển ở Dương Đông, Phú Quốc, mở 09:00 – 01:00. Mỗi người chi khoảng 500.000đ – 900.000đ. Ban ngày có nhạc sống, tối có DJ và múa lửa, nên ghé từ lúc hoàng hôn rồi ngồi luôn tới khuya là hợp nhất."
+  },
+  "track-42": {
+    "title": "Track 42 Hà Nội: club EDM Ba Đình, từ 500k, đặt bàn giảm 5%",
+    "desc": "Track 42 là club ở Ba Đình, Hà Nội, nhạc mainstream và EDM, có bàn quầy, bàn đứng và SVIP. Mức chi 500k–1200k/người. Đặt qua TopChill giảm 5%."
+  },
+  "standing-bar": {
+    "title": "Standing Bar Hà Nội: gần 20 vòi bia thủ công, hồ Trúc Bạch",
+    "desc": "Standing Bar bên hồ Trúc Bạch, Hà Nội: gần 20 vòi bia thủ công Việt Nam, xiên nướng, ban công nhìn ra hồ. 400k–1300k/người. Gọi 0838 000 222 giữ bàn."
   }
 }
