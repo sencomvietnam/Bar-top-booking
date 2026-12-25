@@ -22,7 +22,7 @@ Taproom là quán lấy bia làm chính: quầy có dãy vòi, bạn gọi theo 
 ![Ban công gỗ phủ dây leo phía trên quầy bia của Standing Bar, Ba Đình, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-06-topchill.webp)
 *Standing Bar: ban công gỗ phủ dây leo ngay phía trên quầy bia.*
 
-Chỗ ngồi chia hai kiểu. Tầng quầy có vài bàn đứng, hợp ghé ngắn một hai ly; ban công nhìn ra hồ Trúc Bạch ngồi được lâu, dễ chịu hơn. Thỉnh thoảng quán có những buổi tap takeover. Đồ ăn là điểm cộng, gồm xiên nướng kiểu yakitori và các món kiểu tapas, nướng bằng than. Nhóm bốn người nên gọi chia, mỗi người một ly khác nhau rồi đổi nhau nếm. Mỗi người tốn khoảng 400.000–1.300.000đ. Gọi 0838 000 222 để hỏi giờ mở cửa.
+Chỗ ngồi chia hai kiểu. Tầng quầy có vài bàn đứng, hợp ghé ngắn một hai ly; ban công nhìn ra hồ Trúc Bạch ngồi được lâu, dễ chịu hơn. Thỉnh thoảng quán có những buổi tap takeover. Đồ ăn là điểm cộng, gồm xiên nướng kiểu yakitori và các món kiểu tapas, nướng bằng than. Nhóm bốn người nên gọi bốn ly khác nhau, rồi xin quán rót thêm ly nhỏ để mỗi người nếm một ít, không chuyền ly của nhau. Mỗi người tốn khoảng 400.000–1.300.000đ. Gọi 0838 000 222 để hỏi giờ mở cửa.
 
 ## Đi đông, muốn ngồi lâu và chơi thì sao?
 

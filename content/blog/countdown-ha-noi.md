@@ -94,7 +94,7 @@ Muốn nhảy qua nửa đêm, phải sang club. [APLUS HANOI](/bar/aplus-hanoi/
 
 Cặp đôi muốn ngồi ăn tối nên nghiêng về bữa tối ở Angelina hoặc buffet ở Le Club Bar, rồi hỏi khách sạn chỗ ngồi cụ thể. Với nhóm bạn, Cloud Sky Bar chỉ dự tiệc được bằng vé đứng; nếu cả nhóm muốn nhảy thì APLUS HANOI, Cosmos Club hay 1900 Le Théâtre hợp hơn. Công ty hoặc họp lớp nên cử một người làm đầu mối, hỏi phí phục vụ cùng điều kiện đổi, huỷ.
 
-Đi Sài Gòn dịp này thì xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/); đi sớm hơn, đêm 24/12, có bài [bar Noel Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc](/blog/bar-noel-sai-gon-ha-noi/). Cần thêm gợi ý, có [bar Hà Nội](/bar-ha-noi/), [bar Hoàn Kiếm](/bar-hoan-kiem/) và [dress code đi bar, club](/blog/dress-code-di-bar/).
+Đi Sài Gòn dịp này thì xem [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/); chuyện Noel vừa rồi nằm ở bài [bar Noel Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc](/blog/bar-noel-sai-gon-ha-noi/). Cần thêm gợi ý, có [bar Hà Nội](/bar-ha-noi/), [bar Hoàn Kiếm](/bar-hoan-kiem/) và [dress code đi bar, club](/blog/dress-code-di-bar/).
 
 ## Đặt bàn và về nhà an toàn
 

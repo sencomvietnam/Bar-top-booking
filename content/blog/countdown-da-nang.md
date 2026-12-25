@@ -101,7 +101,7 @@ Trang quán ghi "đặt bàn không cần cọc" và "giảm đến 15% bill", m
 
 Chọn cách về trước khi uống, và không lái xe sau khi uống rượu bia. Bàn chuyện đi về thì có [đi về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
-Ở lại Đà Nẵng qua mấy ngày đầu năm thì đọc [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/). Đi thành phố khác dịp này có [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/), [Countdown 2027 Huế](/blog/countdown-hue/), còn đêm 24/12 thì có [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/).
+Ở lại Đà Nẵng qua mấy ngày đầu năm thì đọc [đi chơi đêm 1–3/1](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/). Đi thành phố khác dịp này có [Countdown 2027 Hà Nội](/blog/countdown-ha-noi/), [Countdown 2027 Sài Gòn](/blog/countdown-sai-gon/), [Countdown 2027 Huế](/blog/countdown-hue/). Chuyện Noel vừa rồi nằm ở bài [bar Noel Sài Gòn, Hà Nội, Đà Nẵng](/blog/bar-noel-sai-gon-ha-noi/).
 
 ## Câu hỏi thường gặp
 
