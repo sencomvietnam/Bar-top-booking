@@ -4,8 +4,8 @@ description: "Top bar Hà Nội theo kiểu đi: Cloud Sky Bar ngắm phố cổ
 keyword: "top bar hà nội"
 date: 2026-11-07
 updated: 2026-12-25
-cover: /img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp
-coverAlt: "TopChill: không gian Moonlight Sky Bar, Hà Nội"
+cover: /img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
+coverAlt: "Quầy bar dài và kệ rượu gỗ trong The Haflington, cocktail bar ở phố cổ Hà Nội"
 tags: [Hà Nội, Top bar, Rooftop, Cocktail bar]
 city: hn
 bars: [aplus-hanoi, cloud-sky-bar, workshop14, 1900-le-theatre, the-haflington, cosmos-club]
@@ -58,7 +58,7 @@ Lên [Cloud Sky Bar](/bar/cloud-sky-bar/) thì đi từ chiều. Sân thượng 
 
 Quán mở 16:00 – 00:30, thứ Năm đến Chủ nhật tới 01:00, nên gọi hỏi lại trước khi đi. Ít chỗ, tối cuối tuần phải giữ trước. Mức chi từ 350.000đ/người.
 
-![Quầy gỗ và bàn dài trong Workshop14, cocktail bar ở Tây Hồ, Hà Nội](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
+![Bàn ghế gỗ cạnh khoảng sân có cây ở Workshop14, cocktail bar ở Tây Hồ, Hà Nội](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
 
 *Không gian gỗ mộc của Workshop14.*
 
