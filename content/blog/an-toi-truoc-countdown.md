@@ -37,7 +37,7 @@ Cách này kịp nhất, miễn là quán có set. Đêm 31/12 bếp hay chạy 
 
 *Quầy bar và bàn cao của Cloud Sky Bar lúc trời tối.*
 
-Đêm 31/12 quán có buffet đặc biệt, DJ từ 21:00, bốc thăm 23:00–23:30, pháo hoa lúc 23:59, DJ đến 01:30. Bàn ngoài trời và VIP hết rồi. Trong nhà còn vài bàn, combo 2 người từ 3.199.000 đồng (chưa phí, thuế), nhưng tiệc đếm ngược không diễn ra ở khu này. Ngồi đó là ngồi ăn yên tĩnh, không phải dự tiệc. Vé đứng 825.000 đồng, số lượng có hạn, vé gồm gì hỏi quán cho rõ. Số bàn đổi theo giờ, gọi trước khi đến.
+Đêm 31/12 quán có buffet đặc biệt, DJ từ 21:00, bốc thăm 23:00–23:30, mục Firework Show lúc 23:59, DJ đến 01:30. Bàn ngoài trời và VIP hết rồi. Trong nhà còn vài bàn, combo 2 người từ 3.199.000 đồng (chưa phí, thuế), nhưng tiệc đếm ngược không diễn ra ở khu này. Ngồi đó là ngồi ăn yên tĩnh, không phải dự tiệc. Vé đứng 825.000 đồng, số lượng có hạn, vé gồm gì hỏi quán cho rõ. Số bàn đổi theo giờ, gọi trước khi đến.
 
 ## Ăn tối ngay trong khách sạn
 
@@ -53,7 +53,7 @@ Hay ở chỗ ăn xong khỏi đi đâu: set 18:00 của Angelina còn dư thờ
 
 *Le Club Bar, Hoàn Kiếm, Hà Nội.*
 
-Sang Sài Gòn, Hôtel des Arts Saigon mở Countdown Party 2027 từ 21:00 tại [Social Club Rooftop](/bar/social-club-rooftop-bar/), tầng 24. Vé vào cửa 3.500.000 đồng mỗi khách, gồm 2 đồ uống; bàn tối thiểu 20.000.000 đồng. Ngay tầng 2 có nhà hàng Saigon Kitchen làm buffet tối 31/12, mở 19:00–23:00, từ 2.780.000 đồng mỗi người lớn (giá ++, chưa gồm thuế VAT và phí dịch vụ). Gọn nhất là ăn ở tầng 2 từ 19:00, khoảng 21:00 lên tầng 24. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP), đi tàu đến được, còn về sau nửa đêm phải gọi xe.
+Sang Sài Gòn, Hôtel des Arts Saigon mở Countdown Party 2027 từ 21:00 tại [Social Club Rooftop](/bar/social-club-rooftop-bar/), tầng 24. Vé vào cửa 3.500.000 đồng mỗi khách, gồm 2 đồ uống; bàn tối thiểu 20.000.000++ đồng, chưa gồm thuế và phí. Ngay tầng 2 có nhà hàng Saigon Kitchen làm buffet tối 31/12, mở 19:00–23:00, từ 2.780.000 đồng mỗi người lớn (giá ++, chưa gồm thuế VAT và phí dịch vụ). Gọn nhất là ăn ở tầng 2 từ 19:00, khoảng 21:00 lên tầng 24. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP), đi tàu đến được, còn về sau nửa đêm phải gọi xe.
 
 ![Quầy bar dưới mái lam gỗ với ghế mây lúc hoàng hôn tại Social Club Rooftop, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-05-topchill.webp)
 

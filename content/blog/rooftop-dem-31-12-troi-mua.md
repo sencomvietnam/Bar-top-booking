@@ -61,7 +61,7 @@ Bản tin chỉ nói theo vùng, chưa có số liệu từng thành phố, nên
 
 ### Sài Gòn
 
-[Social Club Rooftop](/bar/social-club-rooftop-bar/) có tiệc 21:00, vé 3.500.000 đồng gồm 2 đồ uống. Quầy bar có mái lam gỗ phía trên, còn chỗ trú mưa hay khu trong nhà ra sao thì phải hỏi quán. [Blank Lounge](/bar/blank-lounge/) ở tầng 75 phần lớn nằm trong nhà, chỉ có một khoảng ngoài trời nhỏ nhô ra khỏi tòa nhà. Giờ và chương trình đêm 31/12 của quán này gọi hỏi giúp mình.
+[Social Club Rooftop](/bar/social-club-rooftop-bar/) có tiệc 21:00, vé 3.500.000 đồng gồm 2 đồ uống. Quầy bar có mái lam gỗ phía trên, còn chỗ trú mưa hay khu trong nhà ra sao thì phải hỏi quán. [Blank Lounge](/bar/blank-lounge/) ở tầng 75 phần lớn nằm trong nhà, chỉ có một khoảng ngoài trời nhỏ nhô ra khỏi tòa nhà. Giờ và chương trình đêm 31/12 của quán này, gọi 0838 000 222 để hỏi.
 
 ![Quầy bar dưới mái lam gỗ với ghế mây lúc hoàng hôn tại Social Club Rooftop, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-03-topchill.webp)
 

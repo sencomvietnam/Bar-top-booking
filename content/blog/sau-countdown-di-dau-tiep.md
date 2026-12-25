@@ -42,10 +42,10 @@ Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm
 
 | Quán | Giờ |
 |---|---|
-| [Canalis Club](/bar/canalis-club/) | 20:30–03:30 (VinWonders) hoặc 20:00–03:00 (Foody) |
+| [Canalis Club](/bar/canalis-club/) | Khoảng 20:30–03:30 |
 | [Drinking & Healing](/bar/drinking-va-healing/) | 17:00–02:00 |
 | [Social Club Rooftop](/bar/social-club-rooftop-bar/) | Tiệc countdown từ 21:00 đến "late"; ngày thường thứ Năm đóng 00:00 |
-| [CINÉ Saigon](/bar/cine-saigon/) | 21:00–03:00 |
+| [CINÉ Saigon](/bar/cine-saigon/) | Tiệc đêm 31/12: 22:00–04:00, vé 550.000đ |
 | [D-Rave Club SGN](/bar/d-rave-club-sgn/) | 22:00–04:00 |
 
 Giờ của Canalis có thể xê dịch nửa tiếng, nên càng phải gọi. Social Club ghi tiệc kéo đến khuya, chưa nói kết thúc lúc mấy giờ.
@@ -54,7 +54,7 @@ Giờ của Canalis có thể xê dịch nửa tiếng, nên càng phải gọi.
 
 *Sân khấu Canalis Club, đèn chùm tia nhiều màu và vũ công.*
 
-Pháo hoa Sài Gòn dự kiến 00:00–00:15 ngày 01/01/2027 ở 3 điểm bắn tầm cao. Năm ngoái hơn 20 tuyến đường trung tâm bị cấm từ 21:00 đến 01:00 (VnExpress), năm nay chưa thấy kế hoạch. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP), sau pháo hoa bạn không có metro để đi.
+Pháo hoa Sài Gòn dự kiến 00:00–00:15 ngày 01/01/2027 ở 3 điểm bắn tầm cao. Năm ngoái hơn 20 tuyến đường trung tâm bị cấm từ 21:00 đến 01:00 (VnExpress), năm nay chưa thấy kế hoạch. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP). Có tin tàu chờ khách sau nửa đêm nhưng chưa chắc, nên đừng trông vào metro; chi tiết ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 
 ![Hồ bơi và sân thượng Social Club Rooftop buổi tối nhìn ra các tòa nhà cao tầng, Sài Gòn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-04-topchill.webp)
 
