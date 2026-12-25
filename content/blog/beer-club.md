@@ -29,7 +29,7 @@ Beer club hợp khi bạn **đi nhóm 6–15 người**, muốn nghe nhạc sôi
 
 [District K](/bar/district-k/) gần chợ Bến Thành, Quận 1, là tổ hợp gastrobar, **beer club** và lounge sức chứa khoảng 400 khách. Không gian thiết kế như "con phố mini" tương lai rực đèn neon. Ngoài DJ và cocktail còn có beer pong, bi-a, bi lắc và múa lửa.
 
-- Giờ mở cửa: 16:00 – 02:00
+- Giờ mở cửa: thường 16:00 – 02:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 300.000đ/người
 
 ![Sàn nhảy đông khách ở District K, Quận 1, Sài Gòn](/img/bars/sg/221-district-k/district-k-club-sai-gon-khong-gian-07-topchill.webp)

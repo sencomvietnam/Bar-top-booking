@@ -50,7 +50,7 @@ Altitude đóng 00:00 vào ngày thường, nên hỏi quán có mở qua giờ 
 
 ### Club quẩy
 
-Ba club đáng cân nhắc: [Paradise Club](/bar/paradise-club/) là club ven biển trong Công viên Bốn Mùa, EDM và các đêm hip-hop, Google Maps ghi mở đến 03:00, 500.000đ đến 900.000đ. [HK Club Nha Trang](/bar/hk-club-nha-trang/), trước là Havana Club, nằm tầng hầm khách sạn Havana, mở 20:00 đến 02:00, 450.000đ đến 850.000đ. [DOM](/bar/dom/) mở 20:30 đến 04:00, 450.000đ đến 900.000đ; lịch nhạc của DOM chưa có trên trang quán nên gọi tổng đài hỏi. Xem thêm [club Nha Trang](/club-nha-trang/).
+Ba club đáng cân nhắc: [Paradise Club](/bar/paradise-club/) là club ven biển trong Công viên Bốn Mùa, EDM và các đêm hip-hop, Google Maps ghi mở đến 03:00, 500.000đ đến 900.000đ. [HK Club Nha Trang](/bar/hk-club-nha-trang/), trước là Havana Club, nằm tầng hầm khách sạn Havana, mở 20:00 đến 02:00, 450.000đ đến 850.000đ. [DOM](/bar/dom/) mở 20:30 đến 04:00; mức chi và lịch nhạc của DOM gọi tổng đài hỏi. Xem thêm [club Nha Trang](/club-nha-trang/).
 
 ![Paradise Club Nha Trang: cột đèn hồng quanh khu bàn khách, màn LED lớn phía sân khấu](/img/bars/nt/131-paradise-club/paradise-club-club-nha-trang-khong-gian-09-topchill.webp)
 
@@ -58,7 +58,7 @@ Ba club đáng cân nhắc: [Paradise Club](/bar/paradise-club/) là club ven bi
 
 ### Lounge và cocktail ngồi chill
 
-[Cartier Lounge](/bar/cartier-lounge/) hợp nhóm bạn gặp nhau, 400.000đ đến 1.000.000đ mỗi người. [Wolpertinger Cocktail Vault](/bar/wolpertinger-cocktail-vault/) là quán cocktail kiểu ẩn mình ra mắt năm 2023, siro tự làm, có board game, 350.000đ đến 1.250.000đ. Giờ mở cửa của cả hai cần gọi tổng đài xác nhận.
+[Cartier Lounge](/bar/cartier-lounge/) hợp nhóm bạn gặp nhau. [Wolpertinger Cocktail Vault](/bar/wolpertinger-cocktail-vault/) là quán cocktail kiểu ẩn mình ra mắt năm 2023, siro tự làm, có board game. Giờ mở cửa và mức chi của cả hai cần gọi tổng đài xác nhận.
 
 ![Wolpertinger Nha Trang: ba bartender đứng sau quầy, kệ rượu sáng đèn và biển neon xanh trên tường](/img/bars/nt/136-wolpertinger-cocktail-vault/wolpertinger-cocktail-vault-cocktail-bar-nha-trang-khong-gian-02-topchill.webp)
 
@@ -68,7 +68,7 @@ Còn lại ở [lounge Nha Trang](/lounge-nha-trang/) và [cocktail bar Nha Tran
 
 ### Beach club và pub sát biển
 
-Sát biển nhất là [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/), beach club rộng hơn 2.400 m² trên bãi biển, cuối tuần có DJ. Quán đã đăng tiệc đêm 31/12 với ban nhạc từ Sài Gòn, DJ SUSU, MC VASCO và đếm ngược bên biển ([trang quán](https://sailingclubnhatrang.com/)); giá vé và giá bàn cần gọi hỏi. Ngày thường mở 07:00 đến 02:00, 450.000đ đến 950.000đ mỗi người. [Z Beach](/bar/z-beach/) kê ghế lười ngay trên cát, nhìn thẳng ra biển, 450.000đ đến 850.000đ, ngày thường đóng khoảng 23:00 nên hỏi đêm 31/12 có mở qua nửa đêm không. [Louisiane Brewhouse](/bar/louisiane-brewhouse/) là xưởng bia thủ công sát biển, tối cuối tuần có nhạc sống, mở 07:00 đến 00:00, 350.000đ đến 950.000đ.
+Sát biển nhất là [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/), beach club rộng hơn 2.400 m² trên bãi biển, cuối tuần có DJ. Quán đã đăng tiệc đêm 31/12 với ban nhạc từ Sài Gòn, DJ SUSU, MC VASCO và đếm ngược bên biển ([trang quán](https://sailingclubnhatrang.com/)); giá vé và giá bàn cần gọi hỏi. Ngày thường mở 07:00 đến 02:00, 450.000đ đến 950.000đ mỗi người. [Z Beach](/bar/z-beach/) kê ghế lười ngay trên cát, nhìn thẳng ra biển, mức chi và giờ mở cửa gọi hỏi, nhớ hỏi luôn đêm 31/12 có mở qua nửa đêm không. [Louisiane Brewhouse](/bar/louisiane-brewhouse/) là xưởng bia thủ công sát biển, tối cuối tuần có nhạc sống, mở 07:00 đến 00:00, 350.000đ đến 950.000đ.
 
 ![Sailing Club Nha Trang: bàn gỗ trên cát buổi tối, khu nhà mái lá sáng đèn phía sau hàng dừa](/img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-02-topchill.webp)
 

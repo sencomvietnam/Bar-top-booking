@@ -36,7 +36,7 @@ Club lớn đêm cuối tuần thì tạm đừng, nhất là khi bạn chưa qu
 
 [Buzz Pub](/bar/buzz-pub/) ở Hải An, Hải Phòng, là pub Ireland truyền thống: nhiều gỗ, ánh sáng dịu và **quầy bar dài như pub châu Âu**. Khách địa phương lẫn người nước ngoài sống ở Hải Phòng đều quen quán.
 
-Quán chiếu bóng đá Ngoại hạng Anh, vài hôm có ban nhạc hoặc ca sĩ trẻ biểu diễn. Đồ uống có cocktail, mocktail, bia tươi, kèm đồ ăn nhanh. Mở 15:00 – 02:00, mức chi 300.000đ – 600.000đ một người.
+Quán chiếu bóng đá Ngoại hạng Anh, vài hôm có ban nhạc hoặc ca sĩ trẻ biểu diễn. Đồ uống có cocktail, mocktail, bia tươi, kèm đồ ăn nhanh. Thường mở 15:00 – 02:00, mức chi 300.000đ – 600.000đ một người.
 
 Đặt qua TopChill: giảm 5% bill
 
@@ -46,7 +46,7 @@ Quán chiếu bóng đá Ngoại hạng Anh, vài hôm có ban nhạc hoặc ca 
 
 ![Không gian Bittersweet & Co., cocktail bar ở Dương Tơ, Phú Quốc](/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-01-topchill.webp)
 
-Quán mở 18:00 – 01:00, mức chi 300.000đ – 700.000đ một người. Khách lẻ ghé rất hợp, vì chuyện trò với bartender chính là cái thú ở đây.
+Quán thường mở 18:00 – 01:00, mức chi 300.000đ – 700.000đ một người. Khách lẻ ghé rất hợp, vì chuyện trò với bartender chính là cái thú ở đây.
 
 ### Imperial Craft Bia Brewpub – 14 vòi bia thủ công (Huế)
 
@@ -60,7 +60,7 @@ Quán mở 14:00 – 23:00, mức chi 300.000đ – 700.000đ một người. Đ
 
 ![Không gian Secret Lounge Hue, whisky bar ở Thuận Hóa, Huế](/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp)
 
-Quán thường mở 13:00 – 02:00, gọi hỏi lại trước khi đi. Mức chi 300.000đ – 600.000đ một người.
+Quán thường mở 13:00 – 02:00, gọi hỏi lại trước khi đi. Mức chi cũng nên hỏi luôn khi gọi.
 
 ### 2 Lam Son – quầy bar khách sạn Park Hyatt (Sài Gòn)
 
@@ -100,7 +100,7 @@ Ngồi quầy bar: không cần đặt cả bàn, dễ nói chuyện với barte
 
 ### Đi bar một mình hết bao nhiêu tiền?
 
-Bốn quán ở Hải Phòng, Phú Quốc và Huế tầm 300.000đ – 700.000đ một người cho 2–3 ly. 2 Lam Son nằm trong khách sạn nên cao hơn, khoảng 400.000đ – 1.000.000đ.
+Buzz Pub, Bittersweet & Co. và Imperial Craft Bia Brewpub tầm 300.000đ – 700.000đ một người cho 2–3 ly. 2 Lam Son nằm trong khách sạn nên cao hơn, khoảng 400.000đ – 1.000.000đ.
 
 ### Có cần đặt chỗ khi đi một mình không?
 

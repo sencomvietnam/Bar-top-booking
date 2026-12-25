@@ -74,7 +74,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 [Firkin Bar](/bar/firkin-bar/) ở Quận 1, **hơn 200 loại whisky**, chủ yếu single malt Nhật Bản và Scotland, cùng cocktail pha theo yêu cầu, chỉ khoảng 30 chỗ.
 
-- Mức chi tham khảo: từ 350.000đ/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
 ### CoCo Dining (Quận 3)
 
@@ -101,7 +101,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 | Snuffbox | Speakeasy từ 2015 | Quận 1 | Từ 300k/người |
 | Drinking & Healing | Gin tonic | Quận 1, tòa nhà Pháp cổ | Từ 300k/người |
 | Dram Bar | Whisky, Thảo Điền | Thảo Điền | Từ 300k/người |
-| Firkin Bar | 200+ whisky | Quận 1 | Từ 350k/người |
+| Firkin Bar | 200+ whisky | Quận 1 | Gọi hỏi |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
 

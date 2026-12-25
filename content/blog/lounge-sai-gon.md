@@ -42,7 +42,7 @@ Muốn hiểu thêm về mô hình này, đọc [lounge bar là gì](/blog/loung
 - Phục vụ cocktail và món ăn nhẹ
 - **Nên đặt chỗ trước** nếu muốn ngồi đúng giờ hoàng hôn
 - Giờ mở cửa: gọi tổng đài để xác nhận
-- Mức chi tham khảo: 350.000đ – 1.050.000đ/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
 ![Không gian Blank Lounge trên tầng 75 Landmark 81, Bình Thạnh, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp)
 
@@ -80,11 +80,11 @@ Chi tiết từng hạng bàn nằm ở bài [giá bàn VIP club Sài Gòn](/blo
 | Lounge | Vị trí | Hợp với | Mức chi tham khảo |
 |---|---|---|---|
 | Zion Sky Lounge & Dining | Tầng 14, Q1 | Hoàng hôn, nhóm bạn, DJ | Gọi tổng đài |
-| Blank Lounge | Tầng 75–76 Landmark 81 | Ngắm hoàng hôn, chụp ảnh | 350k–1.050k/người |
+| Blank Lounge | Tầng 75–76 Landmark 81 | Ngắm hoàng hôn, chụp ảnh | Gọi tổng đài |
 | 2 Lam Son | Sảnh Park Hyatt, Q1 | Tiếp khách, whisky | 400k–1.000k/người |
 | Fetti Social Club | Quận 1 | Nhóm bạn, tiệc, DJ | 400k–1.000k/người |
 
-Mức chi của Blank Lounge, 2 Lam Son và Fetti Social Club là **giá tham khảo**, có thể thay đổi theo đêm sự kiện.
+Mức chi của 2 Lam Son và Fetti Social Club là **giá tham khảo**, có thể thay đổi theo đêm sự kiện.
 
 ## Thêm vài lounge Quận 1 có trên TopChill
 
@@ -112,7 +112,7 @@ Blank Lounge ở tầng 75–76 Landmark 81, Bình Thạnh. Ở Quận 1 có Zio
 
 ### Đi lounge Sài Gòn hết bao nhiêu tiền?
 
-Mức chi tham khảo khoảng 350.000đ – 1.050.000đ mỗi người tuỳ quán. Bàn sofa VIP thường tính mức chi tối thiểu cho cả bàn.
+Mức chi tham khảo ở 2 Lam Son và Fetti Social Club khoảng 400.000đ – 1.000.000đ mỗi người. Bàn sofa VIP thường tính mức chi tối thiểu cho cả bàn.
 
 ### Lounge Sài Gòn có cần đặt bàn trước không?
 

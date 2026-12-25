@@ -35,7 +35,7 @@ Danh sách đủ có ở trang [bar Huế](/bar-hue/) và [bar phố Tây Huế]
 
 ### Đông Bar
 
-[Đông Bar](/bar/dong-bar/) ở phố Tây là chỗ dành cho người mê nhạc điện tử. DJ chơi trực tiếp EDM, house, tech-house, quán thường mời cả DJ trong và ngoài thành phố nên giới trẻ Huế rất thích. Không gian trang trí kiểu retro, tông đỏ gạch. Quán mở 21:00 – 02:00, mức chi từ 500.000đ/người.
+[Đông Bar](/bar/dong-bar/) ở phố Tây là chỗ dành cho người mê nhạc điện tử. DJ chơi trực tiếp EDM, house, tech-house, quán thường mời cả DJ trong và ngoài thành phố nên giới trẻ Huế rất thích. Không gian trang trí kiểu retro, tông đỏ gạch. Quán thường mở 21:00 – 02:00, mức chi từ 500.000đ/người.
 
 ### Brown Eyes Bar
 

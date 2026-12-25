@@ -87,7 +87,7 @@ Cần chi tiết từng quán trên cao, xem bài [rooftop bar Nha Trang](/blog/
 
 - **Chiều tà:** Aqualine Bar còn mở đến 18:00, hợp nếu bạn muốn ngồi bên hồ bơi khi nắng đã dịu. Sailing Club và Louisiane Brewhouse mở từ sáng nên cũng ngồi được cả buổi chiều.
 - **Tối:** Sailing Club, Louisiane Brewhouse, Altitude và Skylight đều đã mở. Riêng Z Beach nên gọi tổng đài xác nhận giờ trước khi đi.
-- **Khuya:** Sailing Club mở đến 02:00, Louisiane Brewhouse đến 00:00. Nếu muốn nhạc mạnh hơn, [Paradise Club](/bar/paradise-club/) là club ven biển trong khu Công viên Bốn Mùa, thiên về EDM và hip-hop, giờ mở cửa gọi 0838 000 222 xác nhận. Quán này là club, không phải chỗ ngồi yên nhìn biển.
+- **Khuya:** Sailing Club mở đến 02:00, Louisiane Brewhouse đến 00:00. Nếu muốn nhạc mạnh hơn, [Paradise Club](/bar/paradise-club/) là club ven biển trong khu Công viên Bốn Mùa, thiên về EDM và hip-hop, thường mở đến 03:00, nên gọi 0838 000 222 hỏi lại. Quán này là club, không phải chỗ ngồi yên nhìn biển.
 
 Giờ mở cửa có thể đổi theo mùa và sự kiện, nên gọi tổng đài xác nhận trước khi đi.
 

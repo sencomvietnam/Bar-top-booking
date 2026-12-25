@@ -30,7 +30,7 @@ Cột nhà hàng là cách hay gặp chứ không phải số liệu, nơi nào 
 
 ## Nhóm bao nhiêu người?
 
-**Dưới 15 người.** Quán nhỏ làm được, miễn đừng nhỏ quá. [Workshop14](/bar/workshop14/) ở Tây Hồ, Hà Nội là quán cocktail nhỏ, tối giản, hợp nhóm ít người hơn là tiệc công ty đông. Giờ mở cửa của quán cần gọi 0838 000 222 để hỏi.
+**Dưới 15 người.** Quán nhỏ làm được, miễn đừng nhỏ quá. [Workshop14](/bar/workshop14/) ở Tây Hồ, Hà Nội là quán cocktail nhỏ, tối giản, hợp nhóm ít người hơn là tiệc công ty đông. Ngày thường quán mở 16:00 – 00:30, thứ Năm đến Chủ nhật đến 01:00.
 
 ![Không gian Workshop14, cocktail bar nhỏ tối giản ở Tây Hồ, Hà Nội](/img/bars/hn/82-workshop14/workshop14-cocktail-bar-ha-noi-khong-gian-01-topchill.webp)
 

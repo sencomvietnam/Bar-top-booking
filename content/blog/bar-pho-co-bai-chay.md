@@ -19,7 +19,7 @@ Danh sách rộng hơn có ở trang [bar Bãi Cháy](/bar-bai-chay/) và [bar H
 
 ### Chill Beach Bar
 
-Dạo phố mỏi chân mà chỉ muốn ngồi nói chuyện, mình chọn [Chill Beach Bar](/bar/chill-beach-bar/). Quán nằm bên biển, gần Valley Beach Club, nhìn ra vịnh với những dãy núi đá vôi và yên hơn các điểm quanh đó. Quán mở 10:30 – 23:00, nên bạn đừng ghé quá muộn. Mức chi từ 500.000đ/người.
+Dạo phố mỏi chân mà chỉ muốn ngồi nói chuyện, mình chọn [Chill Beach Bar](/bar/chill-beach-bar/). Quán nằm bên biển, gần Valley Beach Club, nhìn ra vịnh với những dãy núi đá vôi và yên hơn các điểm quanh đó. Quán thường mở 10:30 – 23:00, nên bạn đừng ghé quá muộn. Mức chi từ 500.000đ/người.
 
 ![Hàng cọ và bàn ghế gỗ trên cát ở Chill Beach Bar, Bãi Cháy, Hạ Long](/img/bars/ql/171-chill-beach-bar/chill-beach-bar-beach-club-ha-long-khong-gian-08-topchill.webp)
 

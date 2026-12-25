@@ -18,7 +18,7 @@ Kinh nghiệm đi club Đà Nẵng gói được trong một câu: quyết xem m
 ## Chọn club Đà Nẵng theo nhu cầu
 
 - **Đèn, laser, mini-game:** [ADM Club Đà Nẵng](/bar/adm-club-da-nang/) ở Hải Châu, kiến trúc thực tế ảo chủ đề cyber city, có mini-game có thưởng, mở 19:30 – 03:00.
-- **Chơi muộn, đồ uống giá mềm:** [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/) ở Sơn Trà, mở 20:00 – 04:00, mức chi tham khảo 450.000đ – 750.000đ mỗi người.
+- **Chơi muộn, đồ uống giá mềm:** [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/) ở Sơn Trà, thường mở 20:00 – 04:00, mức chi tham khảo 450.000đ – 750.000đ mỗi người.
 - **Thử chỗ khác ở Hải Châu:** [Airdrop Club](/bar/airdrop-club/) và [For You Club](/bar/for-you-club/).
 - **Ở Sơn Trà hoặc Ngũ Hành Sơn:** [Koto Club Da Nang](/bar/koto-club-da-nang/) ở Sơn Trà, [Black Hole Bar](/bar/black-hole-bar/) ở Ngũ Hành Sơn.
 
@@ -50,7 +50,7 @@ ADM gây chú ý nhờ **hệ thống ánh sáng hiện đại và kiến trúc 
 
 ### New Golden Pine Pub & Club – mở đến 4h sáng
 
-Đây là bản mới của Golden Pine, quán pub từng quen với khách quốc tế, nay chuyển về Sơn Trà. Không khí thân thiện, sôi động, thường có DJ, nhạc pop thương mại, hip-hop và throwback. Quán có **đêm ladies' night** và **bàn bi-a**, đồ uống giá bình dân. Mở 20:00 – 04:00, mức chi tham khảo 450.000đ – 750.000đ mỗi người.
+Đây là bản mới của Golden Pine, quán pub từng quen với khách quốc tế, nay chuyển về Sơn Trà. Không khí thân thiện, sôi động, thường có DJ, nhạc pop thương mại, hip-hop và throwback. Quán có **đêm ladies' night** và **bàn bi-a**, đồ uống giá bình dân. Thường mở 20:00 – 04:00, mức chi tham khảo 450.000đ – 750.000đ mỗi người.
 
 Hợp khách du lịch muốn kéo dài cuộc vui sau nửa đêm. Muốn thêm chỗ chơi khuya, xem [bar mở xuyên đêm](/blog/bar-mo-xuyen-dem/).
 
@@ -69,7 +69,7 @@ Hợp khách du lịch muốn kéo dài cuộc vui sau nửa đêm. Muốn thêm
 | Quán | Khu vực | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
 | ADM Club | Hải Châu | Cyber city, mini-game | 19:30 – 03:00 | 500k–1.100k/người |
-| New Golden Pine | Sơn Trà | Ladies' night, bi-a | 20:00 – 04:00 | 450k–750k/người |
+| New Golden Pine | Sơn Trà | Ladies' night, bi-a | Thường 20:00 – 04:00 | 450k–750k/người |
 | Koto Club | Sơn Trà | Tiện cho khách ở Sơn Trà | Gọi hỏi | 500k–1.100k/người |
 | Airdrop Club | Hải Châu | Club trung tâm | Đến 4h sáng theo Google Maps, gọi xác nhận | 500k–1.100k/người |
 | For You Club | Hải Châu | Club trung tâm | Gọi hỏi | 500k–1.100k/người |

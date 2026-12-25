@@ -29,7 +29,7 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 [Blank Lounge](/bar/blank-lounge/) trên tầng 75–76 Landmark 81, quận Bình Thạnh. Khu ngoài trời tầng 75 có **vách kính nhô ra khỏi tòa nhà**, nhìn gần như toàn cảnh thành phố, là góc ngắm hoàng hôn và chụp ảnh nổi tiếng.
 
-- Mức chi tham khảo: từ 350.000đ/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
 ![Blank Lounge trên tầng 75 Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp)
 
@@ -96,7 +96,7 @@ Danh sách lounge đầy đủ theo thành phố có ở trang [lounge Hà Nội
 
 | Lounge | Thành phố | Điểm nổi bật | Mức chi tham khảo |
 |---|---|---|---|
-| Blank Lounge | Sài Gòn | Tầng 75–76 Landmark 81 | Từ 350k/người |
+| Blank Lounge | Sài Gòn | Tầng 75–76 Landmark 81 | Gọi hỏi |
 | 2 Lam Son | Sài Gòn | Sảnh Park Hyatt | Từ 400k/người |
 | Fetti Social Club | Sài Gòn | Lounge kiêm club | Từ 400k/người |
 | The Summit | Hà Nội | Tầng 20, nhìn Hồ Tây | Từ 450k/người |

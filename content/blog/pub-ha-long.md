@@ -25,7 +25,7 @@ Nhóm thích nhạc lớn và sàn nhảy hơn là ngồi bia nên xem [club H�
 
 ### Chill Beach Bar – bia thủ công bên biển
 
-Mới từ tàu lên mà muốn ngồi ngay, mình chọn [Chill Beach Bar](/bar/chill-beach-bar/), vì quán mở từ 10:30 đến 23:00. Quán nằm bên biển ở Bãi Cháy, gần Valley Beach Club, nhìn ra vịnh với những dãy núi đá vôi và yên hơn các điểm xung quanh. Ở đây có bia thủ công, burger, món chiên và biểu diễn acoustic.
+Mới từ tàu lên mà muốn ngồi ngay, mình chọn [Chill Beach Bar](/bar/chill-beach-bar/), vì quán thường mở từ 10:30 đến 23:00. Quán nằm bên biển ở Bãi Cháy, gần Valley Beach Club, nhìn ra vịnh với những dãy núi đá vôi và yên hơn các điểm xung quanh. Ở đây có bia thủ công, burger, món chiên và biểu diễn acoustic.
 
 Mức chi khoảng 500.000đ – 900.000đ/người.
 
@@ -57,7 +57,7 @@ Mức chi khoảng 300.000đ – 600.000đ/người, nhẹ hơn Chill Beach Bar.
 
 | Quán | Khu vực | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
-| Chill Beach Bar | Bãi Cháy | Bia thủ công, acoustic, gần biển | 10:30 – 23:00 | 500k–900k/người |
+| Chill Beach Bar | Bãi Cháy | Bia thủ công, acoustic, gần biển | Thường 10:30 – 23:00 | 500k–900k/người |
 | Pirates Club | Bãi Cháy | Chủ đề tàu cướp biển, biểu diễn trực tiếp | Gọi hỏi | Gọi hỏi |
 | Sixteen Saloon Hạ Long | P. Hồng Hải | Quầy gỗ phong cách cao bồi | Gọi hỏi | Gọi hỏi |
 | Love Drunkery | Hồng Gai | Cocktail, ấm cúng | 20:00 – 02:00 | 300k–600k/người |

@@ -31,7 +31,7 @@ Danh sách đầy đủ ở [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và
 
 ## On The Top Bar – ibis Styles (Bãi Sau)
 
-[On The Top Bar](/bar/on-the-top-bar-ibis-styles/) trên tầng thượng ibis Styles, phường Thắng Tam, **cạnh hồ bơi và nhìn ra Bãi Sau**. Quán có rượu vang, đồ ăn nhẹ, một số đêm có DJ, hợp thư giãn sau ngày tắm biển. Mở 15:30 – 23:00, mức chi tham khảo từ 400.000đ mỗi người.
+[On The Top Bar](/bar/on-the-top-bar-ibis-styles/) trên tầng thượng ibis Styles, phường Thắng Tam, **cạnh hồ bơi và nhìn ra Bãi Sau**. Quán có rượu vang, đồ ăn nhẹ, một số đêm có DJ, hợp thư giãn sau ngày tắm biển. Thường mở 15:30 – 23:00, mức chi tham khảo từ 400.000đ mỗi người.
 
 ![Hồ bơi trên tầng thượng nhìn ra biển tại On The Top Bar – ibis Styles, Vũng Tàu](/img/bars/vt/196-on-the-top-bar-ibis-styles/on-the-top-bar-ibis-styles-rooftop-vung-tau-khong-gian-02-topchill.webp)
 
@@ -41,7 +41,7 @@ Danh sách đầy đủ ở [rooftop bar Vũng Tàu](/rooftop-bar-vung-tau/) và
 |---|---|---|---|---|
 | OASKY | 36 | Cao nhất, sự kiện cuối tuần | 16:00–00:00 | Từ 400k/người |
 | Breeze | 20 | Hồ bơi vô cực, mở từ sáng | 07:30–23:00 | Từ 500k/người |
-| On The Top Bar | Tầng thượng ibis | Bãi Sau, DJ | 15:30–23:00 | Từ 400k/người |
+| On The Top Bar | Tầng thượng ibis | Bãi Sau, DJ | Thường 15:30–23:00 | Từ 400k/người |
 
 Mức chi là con số TopChill tổng hợp để tham khảo, tuỳ đồ uống bạn gọi. Giờ mở cửa có thể đổi, gọi 0838 000 222 xác nhận trước khi đi.
 

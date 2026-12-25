@@ -51,7 +51,7 @@ Giờ mở cửa của Anora và No 21: gọi 0838 000 222 hỏi trước khi qu
 
 ## On The Top Bar – rooftop hồ bơi nhìn ra Bãi Sau
 
-[On The Top Bar – ibis Styles](/bar/on-the-top-bar-ibis-styles/) là rooftop bar trên tầng thượng khách sạn ibis Styles Vũng Tàu, **cạnh hồ bơi và nhìn ra Bãi Sau**. Quán có đồ uống, rượu vang và món ăn nhẹ, vài đêm có DJ lên nhạc. Đây không phải cocktail bar thuần, nhưng đáng ghé nếu bạn muốn một ly rượu trên cao sau ngày tắm biển. Hợp du khách thư giãn, nhóm bạn gặp nhau nhẹ nhàng. Mở 15:30 – 23:00, mức chi tham khảo 400.000đ – 1.300.000đ/người.
+[On The Top Bar – ibis Styles](/bar/on-the-top-bar-ibis-styles/) là rooftop bar trên tầng thượng khách sạn ibis Styles Vũng Tàu, **cạnh hồ bơi và nhìn ra Bãi Sau**. Quán có đồ uống, rượu vang và món ăn nhẹ, vài đêm có DJ lên nhạc. Đây không phải cocktail bar thuần, nhưng đáng ghé nếu bạn muốn một ly rượu trên cao sau ngày tắm biển. Hợp du khách thư giãn, nhóm bạn gặp nhau nhẹ nhàng. Thường mở 15:30 – 23:00, mức chi tham khảo 400.000đ – 1.300.000đ/người.
 
 ![Hồ bơi vô cực nhìn ra biển trên tầng thượng On The Top Bar, ibis Styles Vũng Tàu](/img/bars/vt/196-on-the-top-bar-ibis-styles/on-the-top-bar-ibis-styles-rooftop-vung-tau-khong-gian-02-topchill.webp)
 
@@ -64,7 +64,7 @@ Giờ mở cửa của Anora và No 21: gọi 0838 000 222 hỏi trước khi qu
 | Déjà Vu | Phường 1 | Sang, ấm, nhạc vừa phải | 18:30 – 02:00 | 350k–650k/người |
 | No 21 Eatery & Bar | Phường 1 | Ban công nhìn Bãi Trước | Gọi hỏi | 100k–500k/người |
 | Anora | TP. Vũng Tàu | Hidden bar, DJ T6–CN | Gọi hỏi | 100k–300k/người |
-| On The Top Bar | Bãi Sau | Rooftop, hồ bơi, nhìn biển | 15:30 – 23:00 | 400k–1.300k/người |
+| On The Top Bar | Bãi Sau | Rooftop, hồ bơi, nhìn biển | Thường 15:30 – 23:00 | 400k–1.300k/người |
 
 Mức chi là con số TopChill tổng hợp để tham khảo, có thể thay đổi.
 

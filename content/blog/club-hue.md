@@ -25,13 +25,13 @@ Club thường sau 22h mới đông. Đến sớm, bạn dạo phố đi bộ ho
 
 Mê nhạc điện tử, bạn vào [Đông Bar](/bar/dong-bar/) đầu tiên. Quán có **DJ set trực tiếp** chơi EDM, house, tech-house, thường mời DJ trong và ngoài thành phố, nên giới trẻ Huế thích chỗ này. Không gian trang trí **kiểu retro, tông đỏ gạch**.
 
-Quán mở 21:00 – 02:00, mức chi 500.000đ – 1.000.000đ/người.
+Quán thường mở 21:00 – 02:00, mức chi 500.000đ – 1.000.000đ/người.
 
 ## Brown Eyes Bar – sàn nhảy, mở đến 3h sáng
 
 [Brown Eyes Bar](/bar/brown-eyes-bar/) là **quán bar lâu năm** của khu phố Tây, chỗ quen của dân du lịch ba lô và người nước ngoài. **Sàn nhảy rộng**, DJ chơi EDM, hip-hop, R&B, house đến khuya. Nhảy mệt, bạn ra **khu sân vườn phía sau** ngồi nghỉ.
 
-Quán mở 17:00 – 03:00, đóng cửa muộn hơn Đông Bar một tiếng. Đồ uống giá mềm, mức chi 500.000đ – 800.000đ/người.
+Quán thường mở 17:00 – 03:00, đóng cửa muộn hơn Đông Bar một tiếng. Đồ uống giá mềm, mức chi 500.000đ – 800.000đ/người.
 
 ![Nhóm khách quanh bàn cao trong Brown Eyes Bar, khu phố Tây Huế](/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-02-topchill.webp)
 
@@ -55,8 +55,8 @@ Quán mở 17:00 – 03:00, đóng cửa muộn hơn Đông Bar một tiếng. �
 
 | Quán | Khu vực | Nhạc, điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
-| Đông Bar | Phố Tây | EDM, house, tech-house | 21:00 – 02:00 | 500k–1.000k/người |
-| Brown Eyes Bar | Phố Tây | Sàn nhảy rộng, sân vườn | 17:00 – 03:00 | 500k–800k/người |
+| Đông Bar | Phố Tây | EDM, house, tech-house | Thường 21:00 – 02:00 | 500k–1.000k/người |
+| Brown Eyes Bar | Phố Tây | Sàn nhảy rộng, sân vườn | Thường 17:00 – 03:00 | 500k–800k/người |
 | Asta The Club | Trung tâm Huế | Hip-hop, dance, có tầng trên | Gọi hỏi | 450k–1.150k/người |
 | Xà Bần Bar | Gần phố Tây | DJ, vũ công | Gọi hỏi | 450k–850k/người |
 | New DTV Bar | Gần phố Tây | Rượu nhập khẩu | Gọi hỏi | 600k–1.200k/người |

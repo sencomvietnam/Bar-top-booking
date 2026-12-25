@@ -43,7 +43,7 @@ Lịch riêng của các quán dưới đây cho 1–3/1 đến 23/12 vẫn chư
 
 ### Vũng Tàu: ngắm thành phố từ tầng 36
 
-[OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/) là rooftop ở tầng 36 tòa Oasky (Sơn Thịnh 2), phường Thắng Tam, nhìn bao quát thành phố lẫn biển. DJ chơi từ khoảng 22:00, tối thứ Bảy có acoustic, tức đêm 2/1 là tối đáng hỏi nhất. Mức chi 400.000đ – 700.000đ mỗi người. Giờ mở cửa chưa rõ, có khách còn nói quán chỉ mở cuối tuần, nên gọi 0838 000 222 hỏi trước khi đi.
+[OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/) là rooftop ở tầng 36 tòa Oasky (Sơn Thịnh 2), phường Thắng Tam, nhìn bao quát thành phố lẫn biển. DJ chơi từ khoảng 22:00, tối thứ Bảy có acoustic, tức đêm 2/1 là tối đáng hỏi nhất. Mức chi 400.000đ – 700.000đ mỗi người. Ngày thường quán mở 16:00 – 00:00, nhưng có khách nói quán chỉ mở cuối tuần, nên gọi 0838 000 222 hỏi trước khi đi.
 
 ![OASKY Vũng Tàu: tượng đàn lia trắng trước quầy bar tròn, mái căng ánh tím và bậc thềm viền đèn vàng](/img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp)
 

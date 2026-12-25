@@ -33,7 +33,7 @@ Muốn xem thêm rooftop ở trung tâm, mở [rooftop bar Sài Gòn](/rooftop-b
 
 [Khu 13](/bar/khu-13-sai-gon/) nằm trong một con hẻm sát khu Bùi Viện, thiết kế công nghiệp với khung thép, lưới kim loại và **trần LED đổi hiệu ứng theo nhạc**.
 
-Nhạc là techno, house, minimal, xen vài set hip-hop. Quán chứa khoảng 200 khách, có khu VIP Sofa và Ultra VIP (bàn chứ không phải phòng kín), và mỗi tuần có đêm chủ đề "Friday 13". Mở 21:00 – 03:00, mức chi 400.000đ – 1.000.000đ một người.
+Nhạc là techno, house, minimal, xen vài set hip-hop. Quán chứa khoảng 200 khách, có khu VIP Sofa và Ultra VIP (bàn chứ không phải phòng kín), và mỗi tuần có đêm chủ đề "Friday 13". Thường mở 21:00 – 03:00, mức chi 400.000đ – 1.000.000đ một người.
 
 Dress code là phong cách, năng động; không dép lê, không đồ thể thao, và quán chỉ nhận khách 18+.
 
@@ -69,7 +69,7 @@ Quanh phố Tây còn [86 Phố Tây](/bar/86-pho-tay/) và [Viet Star Buffet Cl
 | Quán | Kiểu | Hợp với | Giờ mở cửa |
 |---|---|---|---|
 | The View Rooftop Bar | Rooftop | Ngắm phố, du khách | Gọi hỏi |
-| Khu 13 Sài Gòn | Club underground | Mê techno, house | 21:00 – 03:00 |
+| Khu 13 Sài Gòn | Club underground | Mê techno, house | Thường 21:00 – 03:00 |
 | Frolic Bar | Bar LGBTQ+ | Drag show, DJ | 20:00 – 03:00 |
 | Quán mặt phố Bùi Viện | Pub, club | Nhóm bạn, xem phố | Gọi hỏi |
 

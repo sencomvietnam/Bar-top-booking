@@ -31,7 +31,7 @@ Giờ mặt trời lặn và chỗ ngồi đẹp thì có [ngắm hoàng hôn Ph
 
 ## Sunset Sanato Beach Club – điêu khắc và cầu gỗ ra biển
 
-[Sunset Sanato Beach Club](/bar/sunset-sanato-beach-club/) ở Dương Tơ vừa là beach club, vừa có nhà hàng và quầy bar ven biển. Người ta hay đến đây vì mấy **tác phẩm điêu khắc lớn, sắp đặt và cây cầu gỗ vươn ra biển**, đứng chụp ảnh lúc hoàng hôn rất quen. Vào cửa mất **100.000đ/người**, khách ở Sunset Sanato Resort vào miễn phí. Quán mở 08:00 – 22:00, mức chi tham khảo 500.000đ – 1.100.000đ/người. Gia đình, cặp đôi hay nhóm bạn đều hợp.
+[Sunset Sanato Beach Club](/bar/sunset-sanato-beach-club/) ở Dương Tơ vừa là beach club, vừa có nhà hàng và quầy bar ven biển. Người ta hay đến đây vì mấy **tác phẩm điêu khắc lớn, sắp đặt và cây cầu gỗ vươn ra biển**, đứng chụp ảnh lúc hoàng hôn rất quen. Vào cửa mất **100.000đ/người**, khách ở Sunset Sanato Resort vào miễn phí. Quán thường mở 08:00 – 22:00, mức chi tham khảo 500.000đ – 1.100.000đ/người. Gia đình, cặp đôi hay nhóm bạn đều hợp.
 
 ![Không gian Sunset Sanato Beach Club trên đường Bào, Dương Tơ, Phú Quốc](/img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-02-topchill.webp)
 
@@ -56,7 +56,7 @@ Muốn ngả lưng trên ghế lười nhìn ra biển thì có [OCSEN Beach Bar
 | Quán | Khu vực | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
 | Sailing Club | Bãi Trường (Marina) | Hồ bơi vô cực, múa lửa, DJ | Liên hệ | 400k–800k/người |
-| Sunset Sanato | Dương Tơ | Điêu khắc, cầu gỗ, vé 100k | 08:00 – 22:00 | 500k–1.100k/người |
+| Sunset Sanato | Dương Tơ | Điêu khắc, cầu gỗ, vé 100k | Thường 08:00 – 22:00 | 500k–1.100k/người |
 | OCSEN | Bãi Trường | Ghế lười, múa lửa | 16:00 – 01:00 | 350k–950k/người |
 | Sunset Beach Bar | Dương Đông | Hàng dừa, mở đến 1h | 09:00 – 01:00 | 500k–900k/người |
 | Sim Bar | Bãi Dài (Vinpearl) | Acoustic cuối tuần | Liên hệ | 450k–1.350k/người |

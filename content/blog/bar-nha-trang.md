@@ -77,21 +77,21 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 
 [HK Club Nha Trang](/bar/hk-club-nha-trang/) (trước đây là Havana Club) nằm dưới tầng hầm đối diện và kết nối với khách sạn Havana. Club hoạt động từ năm 2014, nổi bật với DJ và không khí sôi động đến khuya.
 
-- Giờ mở cửa: gọi 0838 000 222 để xác nhận
+- Giờ mở cửa: thường 20:00 – 02:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Paradise Club
 
 [Paradise Club](/bar/paradise-club/) là club ven biển trong khu Công viên Bốn Mùa, thuộc nhóm club hoạt động lâu năm của thành phố. Quán được biết đến với nhạc EDM và các đêm hip-hop, thu hút nhiều khách quốc tế.
 
-- Giờ mở cửa: gọi 0838 000 222 để xác nhận
+- Giờ mở cửa: thường mở đến 03:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 500.000đ/người
 
 ### Why Not Bar
 
 [Why Not Bar](/bar/why-not-bar/) trong khu phố Tây, chỉ cách bờ biển một quãng đi bộ ngắn. Quán đông khách trẻ với không khí tiệc tùng và là một trong số ít nơi ở Nha Trang mở rất khuya, thường đông hơn sau khi các quán ven biển đóng cửa. Quán đã dời sang chỗ mới, vẫn trong khu phố Tây, mà nhiều bản đồ cũ còn chỉ chỗ trước. Gọi 0838 000 222 hỏi đường rồi hãy đi.
 
-- Mức chi tham khảo: từ 400.000đ/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
 ## Pub và quán bia
 
@@ -118,7 +118,7 @@ Danh sách club đi đêm nằm ở bài [club Nha Trang](/blog/club-nha-trang/)
 
 [Wolpertinger Cocktail Vault](/bar/wolpertinger-cocktail-vault/) là quán cocktail kiểu ẩn mình, ra mắt năm 2023. Không gian ấm cúng mang chút bí ẩn, có máy lạnh và board game, cocktail dùng siro tự làm. Hợp khách muốn tìm lựa chọn khác ngoài các quán đông khách du lịch.
 
-- Mức chi tham khảo: từ 350.000đ/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
 ## So sánh nhanh bar Nha Trang
 
@@ -129,7 +129,7 @@ Danh sách club đi đêm nằm ở bài [club Nha Trang](/blog/club-nha-trang/)
 | Sailing Club | Beach club | Ven biển | Từ 450k/người |
 | HK Club | Club | Ven biển | Từ 450k/người |
 | Paradise Club | Club | Ven biển | Từ 500k/người |
-| Why Not Bar | Club | Khu phố Tây | Từ 400k/người |
+| Why Not Bar | Club | Khu phố Tây | Gọi hỏi |
 | Louisiane Brewhouse | Pub, bia thủ công | Ven biển | Từ 350k/người |
 | Hybrid Nha Trang | Cocktail bar | Lộc Thọ | Từ 300k/người |
 

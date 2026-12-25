@@ -3,7 +3,7 @@ title: "Bar Noel 2026: Hà Nội, Sài Gòn, Đà Nẵng, Phú Quốc 24/12"
 description: "Đêm Noel 24/12/2026 đi bar ở đâu: giờ và giá đã công bố ở Hà Nội, Phú Quốc, Nha Trang, quán ở Sài Gòn, Đà Nẵng theo nhu cầu và cách đặt bàn."
 keyword: "đặt bàn bar noel"
 date: 2026-12-10
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Le Club Bar (Sofitel Legend Metropole), Hà Nội"
 tags: [Noel, Giáng sinh, Sài Gòn, Hà Nội, Đà Nẵng, Phú Quốc, Nha Trang]
@@ -71,7 +71,7 @@ Chúng tôi chưa thấy nguồn nêu chương trình, vé và giá tiệc tối
 - [Canalis Club](/bar/canalis-club/), Quận 3: nhạc Vinahouse, sân khấu trung tâm có DJ và vũ công, có dịch vụ chai. Mở 20:30–03:30, mức chi 500.000–1.200.000đ/người.
 - [CINÉ Saigon](/bar/cine-saigon/), Quận 1: sức chứa 800 chỗ, nhạc EDM, House, Techno, Vinahouse. Mở 21:00–03:00, mức chi 500.000–1.200.000đ/người.
 - [Fetti Social Club](/bar/fetti-social-club/), Quận 1 (lounge có DJ): DJ resident mỗi tối, nhạc EDM, Hip-hop, House, Vinahouse. Trang phục dự tiệc, nam không mang dép lê. Mở 20:00–02:00, mức chi 400.000–1.000.000đ/người.
-- [District K](/bar/district-k/), Quận 1: có khu game bi-a, bóng bàn, arcade. Mở 16:00–02:00, smart casual, mức chi 300.000–800.000đ/người.
+- [District K](/bar/district-k/), Quận 1: có khu game bi-a, bóng bàn, arcade. Thường mở 16:00–02:00, smart casual, mức chi 300.000–800.000đ/người.
 
 ![Không gian Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
 
@@ -102,7 +102,7 @@ Chúng tôi chưa thấy nguồn nêu chương trình, vé và giá tiệc tối
 
 Năm quán dưới đây là lựa chọn TopChill có đủ thông tin cơ bản; xem thêm [bar Đà Nẵng](/bar-da-nang/).
 
-- [ADM Club Đà Nẵng](/bar/adm-club-da-nang/), Hải Châu: dàn DJ, nhạc thịnh hành, ánh sáng theo chủ đề cyber city, có mini-game có thưởng. Mở 20:00–04:00, mức chi tham khảo 500.000–1.100.000đ/người.
+- [ADM Club Đà Nẵng](/bar/adm-club-da-nang/), Hải Châu: dàn DJ, nhạc thịnh hành, ánh sáng theo chủ đề cyber city, có mini-game có thưởng. Mở 19:30–03:00, mức chi tham khảo 500.000–1.100.000đ/người.
 - [Sky36](/bar/sky36/), Hải Châu: rooftop có DJ và tiệc theo chủ đề, smart casual. Mở 18:00–02:00, mức chi 300.000–700.000đ/người.
 - [Horizon Bar](/bar/horizon-bar/), Sơn Trà: rooftop, ban nhạc sống vào một số ngày trong tuần. Giờ mở cửa gọi tổng đài xác nhận, mức chi 500.000–1.200.000đ/người.
 - [The Top Bar – A La Carte Da Nang Beach](/bar/the-top-bar-a-la-carte-da-nang-beach/), Sơn Trà: rooftop, giờ mở cửa gọi tổng đài xác nhận, mức chi 350.000–1.050.000đ/người.

@@ -93,7 +93,7 @@ Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Qu�
 
 [Bittersweet & Co.](/bar/bittersweet-va-co/) ở khu Cửa Lấp, Dương Tơ, đối diện Salinda Resort, mở từ năm 2016 và được xem là quán speakeasy đầu tiên trên đảo. Lối vào là một cánh cửa bí mật trong một cửa hàng sô-cô-la, không có thực đơn cố định mà mỗi ly cocktail được pha riêng theo sở thích của khách.
 
-- Giờ mở cửa: 18:00 – 01:00
+- Giờ mở cửa: thường 18:00 – 01:00, nên gọi hỏi lại
 - Phù hợp: người thích khám phá, cocktail cá nhân hoá
 - Mức chi tham khảo: từ 300.000đ/người
 
