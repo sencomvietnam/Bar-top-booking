@@ -49,7 +49,8 @@
     "desc": "Sixteen Saloon Móng Cái, cocktail bar ở phường Ka Long, TP Móng Cái, Quảng Ninh. Tham khảo 300k–900k/người. Đặt qua TopChill giảm 5%."
   },
   "adm-club-da-nang": {
-    "title": "ADM Club Đà Nẵng: giá, menu, đặt bàn giảm 5%"
+    "title": "ADM Club Đà Nẵng: DJ, laser, đặt bàn giảm 5%",
+    "desc": "ADM Club Đà Nẵng, club ở Hải Châu: EDM, hip-hop, house, laser show, khách từ 18 tuổi, mở 19:30–03:00. Đặt qua TopChill giảm 5%."
   },
   "aplus-saigon": {
     "title": "Aplus Saigon: giá, menu, đặt bàn giảm 5%"
@@ -138,10 +139,12 @@
     "afterDesc": "Ảnh thực tế cho thấy quầy bar dài chiếu đèn xanh, chữ neon Room Mate trên tường, khu sofa cạnh khung cửa sổ lớn và cocktail trái cây nhiều màu."
   },
   "saigon-saigon-rooftop-bar": {
-    "title": "Saigon Saigon Rooftop Bar: giá, địa chỉ, đặt bàn"
+    "title": "Saigon Saigon Rooftop Bar Sài Gòn: nhạc sống, đặt bàn",
+    "desc": "Saigon Saigon Rooftop Bar ở khách sạn Caravelle, Quận 1: mở lại từ 28/9/2026, nhạc sống mỗi tối, cocktail kèm DJ lúc hoàng hôn. 450k–1150k/người."
   },
   "sailing-club-nha-trang": {
-    "title": "Sailing Club Nha Trang: giá, địa chỉ, đặt bàn"
+    "title": "Sailing Club Nha Trang: beach club mở 7h–2h, đặt bàn",
+    "desc": "Sailing Club Nha Trang, beach club trên bãi biển, mở 07:00–02:00, tiệc bãi biển tối thứ Sáu và thứ Bảy. Mức chi 450k–950k/người. Gọi 0838 000 222 giữ bàn."
   },
   "sailing-club-phu-quoc": {
     "title": "Sailing Club Phu Quoc: giá, địa chỉ, giờ mở cửa, đặt bàn"
@@ -210,7 +213,7 @@
   },
   "hybra-ultra-lounge": {
     "title": "Hybra Ultra Lounge Hà Nội (Hoàn Kiếm): lounge, đặt bàn giảm 5%",
-    "desc": "Hybra Ultra Lounge ở phố cổ Hoàn Kiếm, Hà Nội: quầy bar ánh đỏ, kệ rượu giữa rèm nhung, cocktail. Đặt qua TopChill giảm 5%.",
+    "desc": "Hybra Ultra Lounge ở phố cổ Hoàn Kiếm, Hà Nội: DJ, ban nhạc sống, hip-hop – R&B – house, khách từ 18 tuổi. Đặt qua TopChill giảm 5%.",
     "afterDesc": "Ảnh thực tế cho thấy quầy bar dài trong ánh đèn đỏ, kệ rượu phát sáng giữa hai tấm rèm nhung, góc kệ đèn xanh cạnh cây xanh và cocktail bọt hồng."
   },
   "the-tramp-cocktail-va-wine-bar": {
@@ -232,7 +235,7 @@
   },
   "chill-skybar": {
     "title": "Chill Skybar Quận 1: rooftop AB Tower Sài Gòn, giá, đặt bàn",
-    "desc": "Chill Skybar trên tầng cao AB Tower, Quận 1, nhìn toàn cảnh trung tâm, nhạc DJ buổi tối. Mức chi tham khảo 350k–1,25 triệu/người. Gọi 0838 000 222 giữ bàn."
+    "desc": "Chill Skybar tầng 26 AB Tower, Quận 1: DJ, happy hour 17:30–20:00, menu chưa gồm 10% VAT và 5% phí phục vụ. Gọi 0838 000 222 giữ bàn."
   },
   "sax-n-art-jazz-club": {
     "title": "Sax n' Art Jazz Club Quận 1: jazz sống mỗi tối, giá, đặt bàn",
@@ -248,7 +251,7 @@
   },
   "lighthouse-sky-bar": {
     "title": "Lighthouse Sky Bar Hà Nội: rooftop phố cổ, giá, đặt bàn",
-    "desc": "Lighthouse Sky Bar trên tầng 10–11 khách sạn La Siesta Premium, phố cổ Hà Nội, thiết kế như con thuyền có hải đăng. Mức chi 500k–900k/người."
+    "desc": "Lighthouse Sky Bar tầng 10–11 La Siesta Premium, phố cổ Hà Nội: mở 17:00–24:00, happy hour 17:00–18:30, cocktail từ 295k, khách từ 18 tuổi."
   },
   "moonlight-sky-bar": {
     "title": "Moonlight Sky Bar Hoàn Kiếm, Hà Nội: rooftop phố cổ, đặt bàn",
@@ -272,7 +275,7 @@
   },
   "brilliant-top-bar": {
     "title": "Brilliant Top Bar Đà Nẵng: rooftop cầu Rồng, giá, đặt bàn",
-    "desc": "Brilliant Top Bar trên tầng 17 khách sạn Brilliant, nhìn sông Hàn và cầu Rồng; cocktail, bia tươi, hàu, steak. Mở từ 16:00, mức chi 400k–1 triệu/người."
+    "desc": "Brilliant Top Bar tầng 17 khách sạn Brilliant, Đà Nẵng: nhìn sông Hàn và cầu Rồng, mở 16:00–23:00, nhạc sống tối thứ Bảy và ngày lễ. 400k–1 triệu/người."
   },
   "new-phuong-dong": {
     "title": "New Phương Đông Đà Nẵng: club lâu năm Hải Châu, giá, đặt bàn",
@@ -280,7 +283,7 @@
   },
   "altitude-rooftop-bar": {
     "title": "Altitude Rooftop Bar Nha Trang: tầng 28 Sheraton, đặt bàn",
-    "desc": "Altitude Rooftop Bar trên tầng 28 Sheraton Nha Trang, nhìn vịnh và bờ biển về đêm. Mở 17:00–00:00, mức chi 350k–1,25 triệu/người. Gọi 0838 000 222."
+    "desc": "Altitude Rooftop Bar tầng 28 Sheraton Nha Trang: tầm nhìn khoảng 270 độ ra vịnh, mở 17:00–00:00, dress code smart casual. Mức chi 350k–1,25 triệu/người."
   },
   "louisiane-brewhouse": {
     "title": "Louisiane Brewhouse Nha Trang: bia tươi sát biển, đặt bàn",
@@ -368,7 +371,15 @@
   },
   "rooftop-garden-bar-rex-hotel": {
     "title": "Rooftop Garden Bar Rex Hotel Quận 1: nhạc sống, giá, đặt bàn",
-    "desc": "Rooftop Garden Bar ở tầng 5 khách sạn Rex, đầu phố đi bộ Nguyễn Huệ, Quận 1. Nhạc sống mỗi tối, 350k–750k/người. Gọi 0838 000 222 giữ bàn.",
+    "desc": "Rooftop Garden Bar tầng 5 khách sạn Rex, Quận 1, Sài Gòn: vườn trên cao, nhạc sống mỗi tối, có khu có mái. 350k–750k/người. Gọi 0838 000 222 giữ bàn.",
     "afterDesc": "Mức chi tham khảo 350.000đ–750.000đ mỗi người. Giờ mở cửa và giờ ban nhạc chơi chưa có nguồn xác nhận, bạn gọi 0838 000 222 để hỏi trước và giữ bàn."
+  },
+  "new-golden-pine-pub-va-club": {
+    "title": "New Golden Pine Pub & Club Đà Nẵng: DJ, bi-a, đặt bàn giảm 5%",
+    "desc": "New Golden Pine Pub & Club ở Sơn Trà, Đà Nẵng: DJ, bàn bi-a, nhạc pop, hip-hop, throwback, 450k–750k/người. Đặt qua TopChill giảm 5%."
+  },
+  "airdrop-club": {
+    "title": "Airdrop Club Đà Nẵng: EDM, hip-hop, đặt bàn giảm 5%",
+    "desc": "Airdrop Club ở Hải Châu, Đà Nẵng: EDM, hip-hop, vinahouse, DJ và MC, khách từ 18 tuổi, đông nhất cuối tuần. Đặt qua TopChill giảm 5%."
   }
 }
