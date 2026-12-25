@@ -3,7 +3,7 @@ title: "Chọn khu đi bar Quận 1: Bến Nghé, Bến Thành hay phố Tây?"
 description: "Chọn khu đi bar Quận 1 giữa Bến Nghé, Bến Thành và phố Tây: chọn cocktail, bar cổ điển hay rooftop, hỏi lịch đêm 31/12 và 1/1 trước khi đặt."
 keyword: "chọn khu đi bar Quận 1"
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Quầy gỗ, kệ chai và đèn chùm tại STIR, Sài Gòn"
 tags: [Sài Gòn, Quận 1, Chọn khu vực]
@@ -45,8 +45,8 @@ Giờ mở cửa có thể thay đổi, hãy gọi 0838 000 222 xác nhận gi�
 
 [STIR](/bar/stir/) là cocktail bar trong một tòa nhà cũ gần chợ Bến Thành. Không gian nhỏ, phong cách Indochine, hợp với người muốn ngồi thử cocktail.
 
-![Dãy quầy gỗ dài và ánh đèn vàng trong STIR, Quận 1, Sài Gòn – TopChill](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
-*Dãy quầy gỗ dài bên trong STIR.*
+![Lối vào STIR ở Quận 1, Sài Gòn: cửa gỗ gắn biển tên quán, tường xanh và sàn gạch hoa – TopChill](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
+*Lối vào STIR với cửa gỗ và sàn gạch hoa đen trắng.*
 
 Quán có quầy gỗ, kệ chai và đèn chùm ánh ấm. Nếu muốn theo dõi pha chế, hãy hỏi có nhận chỗ ngồi tại quầy không. Nếu muốn trò chuyện riêng, hỏi bàn tách khỏi quầy và số ghế thực tế.
 

@@ -3,7 +3,7 @@ title: "Cocktail workshop nhóm ở Sài Gòn: cách chọn buổi hợp"
 description: "Cocktail workshop cho nhóm bạn ở Sài Gòn khác lớp học nghề thế nào? Cách chọn số người, thời lượng, nội dung đã gồm và câu cần hỏi trước khi đặt chỗ."
 keyword: "cocktail workshop sài gòn"
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-25
 cover: /img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Stir, cocktail bar Sài Gòn: quầy gỗ, kệ chai nhiều tầng, đèn chùm. Ảnh minh hoạ, không phải buổi workshop"
 tags: [Cocktail, Nhóm bạn, Trải nghiệm]
@@ -30,7 +30,7 @@ Cần phân biệt hai thứ dễ nhầm:
 
 Nếu bạn chỉ muốn một tối vui khác thường, workshop trải nghiệm là đủ. Đừng kỳ vọng ra về là bartender, và cũng đừng chọn khóa nghề cho một nhóm chỉ muốn đi chơi.
 
-![STIR, cocktail bar ở Sài Gòn: quầy gỗ dài với một hàng ghế (ảnh minh hoạ không gian quán, không phải buổi workshop)](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-02-topchill.webp)
+![Lối vào STIR, cocktail bar ở Sài Gòn: cửa gỗ, sàn gạch hoa đen trắng (ảnh minh hoạ không gian quán, không phải buổi workshop)](/img/bars/sg/180-stir/stir-cocktail-bar-sai-gon-khong-gian-04-topchill.webp)
 
 ## Xác định số người và thời lượng trước khi tìm
 
