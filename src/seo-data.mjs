@@ -48,13 +48,13 @@ export const CITY_SEO = {
   nt: {
     description: 'Bar Nha Trang: lounge, sky bar, beach club dọc đường Trần Phú. Xem địa chỉ, giá tham khảo và đặt bàn bar Nha Trang không cần cọc qua TopChill.',
     intro: 'Bar Nha Trang tập trung dọc đường Trần Phú, nhìn ra biển, nhiều nơi có live band từ 21h. Phù hợp cho nhóm du lịch muốn ngồi chill sau bữa tối.',
-    areas: [['Đường Trần Phú, Lộc Thọ', 'Lounge và beach bar sát biển, gió mát cả đêm, nhiều quán phục vụ hải sản nướng kèm đồ uống.']],
+    areas: [['Đường Trần Phú, Lộc Thọ', 'Lounge và beach bar sát biển, gió mát cả đêm, nhiều quán phục vụ hải sản nướng kèm đồ uống.'], ['Bar biển Nha Trang, bar view biển', 'Sailing Club nằm ngay trên bãi biển trung tâm, ban ngày có ghế tắm nắng, cuối tuần có DJ. Louisiane Brewhouse sát biển, có hồ bơi và bia nấu tại chỗ. Z Beach kê ghế lười thẳng trên cát. Muốn nhảy gần biển thì có Paradise Club, nhạc EDM và hip-hop. Còn thích nhìn cả vịnh từ trên cao thì lên Skylight hoặc Altitude.']],
     tips: ['Đặt bàn ngoài trời vào mùa khô (tháng 1–8) để ngắm biển đêm.', 'Hỏi lịch live band khi đặt bàn, thường từ 21h.'],
   },
   pq: {
     description: 'Bar Phú Quốc: beach bar ngắm hoàng hôn, sky bar, club khu Dương Đông. Xem địa chỉ, giá tham khảo và đặt bàn bar Phú Quốc không cần cọc.',
     intro: 'Đi bar ở Phú Quốc là đi ngắm hoàng hôn. Các beach bar Bãi Trường, Dương Đông có sunset session từ 17h30 và fire show cuối tuần.',
-    areas: [['Bãi Trường, Dương Đông', 'Beach bar trên cát, ghế lười, DJ chơi nhạc house từ lúc mặt trời lặn. Đẹp nhất từ 17h đến 19h.']],
+    areas: [['Bãi Trường, Dương Đông', 'Beach bar trên cát, ghế lười, DJ chơi nhạc house từ lúc mặt trời lặn. Đẹp nhất từ 17h đến 19h.'], ['Bar biển Phú Quốc theo từng bãi', 'Bãi Trường có OCSEN với ghế lười hướng ra biển và múa lửa buổi tối. Sailing Club cùng khu, có hồ bơi vô cực và DJ. Sunset Sanato hợp đi ban ngày để chụp ảnh, có vé vào cổng 100.000đ/người. Dương Đông có Sunset Beach Bar, quanh có hàng dừa. Phía bắc đảo thì có Sim Bar trong khuôn viên Vinpearl ở Bãi Dài.']],
     tips: ['Đến trước 17h để có ghế đầu hàng ngắm hoàng hôn.', 'Mùa khô tháng 11–4 là thời điểm hoàng hôn đẹp và ít mưa nhất.'],
   },
   dl: {
