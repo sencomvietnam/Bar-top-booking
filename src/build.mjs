@@ -234,7 +234,7 @@ vm.createContext(ctx);
 vm.runInContext(
   grab('const CITIES=[', 'const cityName') +
   grab('const BARS=[', 'const pad=') +
-  grab('const MENU={', 'const REVIEWERS') +
+  grab('const MENU={', 'const GROUPS=') +
   grab('const POOL={', 'function imgTag') +
   ';this.out={CITIES,BARS,MENU,POOL,TYPE_POOL,CITY_IMG};', ctx);
 const { CITIES, BARS, MENU, POOL, TYPE_POOL, CITY_IMG } = ctx.out;
@@ -652,6 +652,8 @@ const CONTACT_POINT = { '@type': 'ContactPoint', telephone: intlTel(CFG.hotline)
   hoursAvailable: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' } };
 const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: CFG.siteName, alternateName: ['TopChill.vn', 'Top Chill'], url: SITE + '/', logo: { '@type': 'ImageObject', url: url('icon-512.png'), width: 512, height: 512, caption: 'Logo TopChill' }, image: url('logo-topchill.jpg'), description: 'TopChill là nền tảng đặt bàn bar, lounge, club tại Việt Nam: tổng đài giữ bàn 24/7, không cần cọc, thông tin bar có nguồn rõ ràng.', areaServed: 'VN',
   contactPoint: CONTACT_POINT };
+/* Bản khai ngắn cùng @id cho trang chỉ trỏ tới #org (trang quán, /diem-topchill/): name, url, logo; không sameAs. Trang đã có ORG đầy đủ thì không khai thêm. */
+const ORG_MIN = { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG['@id'], name: ORG.name, url: ORG.url, logo: ORG.logo };
 function breadcrumbLd(items) {
   return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: url(it[1]) })) };
 }
@@ -1832,7 +1834,7 @@ ${morePosts.length ? `<section class="sec"><div class="wrap"><h2>Cẩm nang đi 
     if (f.capacity) biz.maximumAttendeeCapacity = f.capacity;
     const am = [f.vip && 'Khu VIP', f.privateRoom === true && 'Phòng riêng'].filter(Boolean);
     if (am.length) biz.amenityFeature = am.map(n => ({ '@type': 'LocationFeatureSpecification', name: n, value: true }));  }
-  const ld = [breadcrumbLd(crumbs), main ? mainPageLd(b.path, `${b.name} ${c.name}`, main, capB, url(b.path) + '#place') : null, biz, faqLd(faq), ...EVENTS.filter(e => e.bar === b).map(eventLd)];
+  const ld = [breadcrumbLd(crumbs), main ? mainPageLd(b.path, `${b.name} ${c.name}`, main, capB, url(b.path) + '#place') : null, biz, faqLd(faq), ...EVENTS.filter(e => e.bar === b).map(eventLd), ORG_MIN];
   { const ev = EVENTS.filter(e => e.bar === b).map(({ bar, ...e }) => e);
     // Trang có title/meta viết tay: đưa phần ghi đè vào mã băm để lastmod đổi khi sửa; trang khác giữ mã băm như cũ.
     LM_SIG.set(b.path, lmSig('bar', b, ov ? [ev, ov] : ev)); }
@@ -1958,7 +1960,7 @@ function tcPage() {
 </div>
 ${hubGallery(H, 'Ảnh không gian một số quán đã được chấm điểm')}`;
   const title = 'Điểm TopChill: cách chấm điểm bar, club theo 4 tiêu chí', desc = 'Điểm TopChill là điểm biên tập thang 10 chấm theo không gian, âm nhạc, giá và vị trí của từng bar, club. Không phải đánh giá của khách.';
-  const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': url('diem-topchill/') + '#webpage', name: title, description: desc, url: url('diem-topchill/'), inLanguage: 'vi-VN', isPartOf: { '@id': SITE + '/#website' }, publisher: { '@id': SITE + '/#org' } }, breadcrumbLd(crumbs)];
+  const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': url('diem-topchill/') + '#webpage', name: title, description: desc, url: url('diem-topchill/'), inLanguage: 'vi-VN', isPartOf: { '@id': SITE + '/#website' }, publisher: { '@id': SITE + '/#org' } }, breadcrumbLd(crumbs), ORG_MIN];
   write('diem-topchill/index.html', page({ title, desc, pathRel: 'diem-topchill/', ...withPageImg('diem-topchill/', title, ld, { into: ld[0], H }) }, body));
 }
 function aboutPage() {
@@ -1979,7 +1981,7 @@ function aboutPage() {
     <p>TopChill (topchill.vn) là nền tảng tìm và đặt bàn bar, lounge, club, rooftop, beach club tại Việt Nam. Hiện có <b>${BARS.length} địa điểm</b> ở <b>${nCity} thành phố</b>: Hà Nội, Sài Gòn, Đà Nẵng, Nha Trang, Phú Quốc, Đà Lạt, Hải Phòng, Vũng Tàu, Hạ Long, Cần Thơ, Huế và Bình Dương, kèm hơn ${Math.floor(nImg / 100) * 100} ảnh thực tế.</p>
     <h2 id="dat-ban-the-nao">Đặt bàn qua TopChill thế nào?</h2>
     <ol>
-      <li><b>Chọn bar:</b> lọc theo thành phố, loại hình, xem ảnh, địa chỉ, mức chi tham khảo.</li>
+      <li><b>Chọn bar:</b> lọc theo thành phố, loại hình, xem ảnh, khu vực, mức chi tham khảo; gọi hoặc nhắn Zalo để nhận địa chỉ chính xác.</li>
       <li><b>Liên hệ theo cách bạn thích:</b> gọi <a href="tel:${tel}">${esc(CFG.hotline)}</a>, nhắn Zalo hoặc Telegram có sẵn nội dung, hoặc để lại số điện thoại.</li>
       <li><b>Tổng đài gọi lại xác nhận</b> trong vài phút và giữ bàn cho bạn. Đến bar, báo tên hoặc mã đặt bàn là xong.</li>
     </ol>
@@ -2263,18 +2265,24 @@ function misc(pages) {
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`);
   // llms.txt: bản tóm tắt cho ChatGPT, Gemini, Perplexity, Claude đọc và trích dẫn
   if (INDEX) {
-    const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}, không cần đặt cọc. Mỗi trang quán có địa chỉ, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp.`, '',
+    const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}, không cần đặt cọc. Mỗi trang quán có khu vực, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp. Địa chỉ chính xác: gọi hoặc nhắn Zalo ${CFG.hotline} để nhận.`, '',
       `- Hotline đặt bàn: ${CFG.hotline} (gọi, Zalo)`, '- Đặt bàn không cọc, tổng đài gọi lại xác nhận', `- Ưu đãi: giảm đến ${PROMO.max}% bill khi đặt ${PROMO.advance} hoặc giờ vàng ${PROMO.golden} (tuỳ bar)`, ''];
+    // Chỉ link trang đang index: cùng nguồn quyết định với sitemap (isNoindex = cờ noindex của trang + src/seo/noindex-s3.txt).
+    const NOIDX = new Set([...pages.filter(isNoindex).map(p => p.path), ...NOINDEX_FOLLOW]);
+    let llmsCut = 0;
+    const okL = path => NOIDX.has(path) ? (llmsCut++, false) : true;
+    const section = (title, items) => { const it = items.filter(Boolean); if (it.length) L.push(title, '', ...it, ''); };
     for (const c of CITIES) {
-      const list = ranked(BARS.filter(b => b.city === c.id)).slice(0, 25); if (!list.length) continue;
-      L.push(`## Bar ${c.name}`, '', `- [Tất cả bar ${c.name}](${url(c.path)})`);
-      for (const N of NEEDS.filter(x => x.city === c.id)) L.push(`- [${N.name}](${url(N.path)}): ${N.bars.slice(0, 5).map(b => b.name).join(', ')}`);
-      for (const b of list) L.push(`- [${b.name}](${url(b.path)})${b.tc ? ` (Điểm TopChill ${b.tc.s.toFixed(1)}/10, điểm biên tập)` : ''}${b.facts?.capacity ? ` (sức chứa ~${b.facts.capacity} khách${b.facts.vip ? ', có khu VIP' : ''})` : b.facts?.vip ? ' (có khu VIP)' : ''}: ${b.type}, ${b.addr && b.addr.toLowerCase().includes(String(b.area).toLowerCase()) ? b.addr : [b.addr, b.area].filter(Boolean).join(', ')}. Giờ: ${hoursTxt(b)}. ${priceTxtS(b)}${b.music ? '. Nhạc: ' + b.music : ''}`);
-      L.push('');
+      const list = ranked(BARS.filter(b => b.city === c.id)).slice(0, 25);
+      section(`## Bar ${c.name}`, [
+        okL(c.path) && `- [Tất cả bar ${c.name}](${url(c.path)})`,
+        ...NEEDS.filter(x => x.city === c.id).map(N => okL(N.path) && `- [${N.name}](${url(N.path)}): ${N.bars.filter(b => !NOIDX.has(b.path)).slice(0, 5).map(b => b.name).join(', ')}`),
+        ...list.map(b => okL(b.path) && `- [${b.name}](${url(b.path)})${b.tc ? ` (Điểm TopChill ${b.tc.s.toFixed(1)}/10, điểm biên tập)` : ''}${b.facts?.capacity ? ` (sức chứa ~${b.facts.capacity} khách${b.facts.vip ? ', có khu VIP' : ''})` : b.facts?.vip ? ' (có khu VIP)' : ''}: ${b.type}, ${b.area}. Giờ: ${hoursTxt(b)}. ${priceTxtS(b)}${b.music ? '. Nhạc: ' + b.music : ''}`)]);
     }
-    if (KTV.length) { L.push('## Karaoke Hà Nội', '', `- [Danh sách karaoke Hà Nội](${url('karaoke-ha-noi/')})`); for (const k of KTV.slice(0, 25)) L.push(`- [${k.name}](${url(k.path)}): ${ktvAddr(k)}, Hà Nội. ${ktvPrice(k)}`); L.push(''); }
-    L.push('## Cẩm nang', ''); for (const p of POSTS) L.push(`- [${p.title}](${url(p.path)}): ${p.description}`);
-    L.push('', '## Khác', '', `- [Ghép bàn đi bar](${url('ghep-ban/')})`, `- [Sơ đồ web](${url('so-do-web/')})`, `- [Giới thiệu](${url('gioi-thieu/')})`, '');
+    if (KTV.length) section('## Karaoke Hà Nội', [okL('karaoke-ha-noi/') && `- [Danh sách karaoke Hà Nội](${url('karaoke-ha-noi/')})`, ...KTV.slice(0, 25).map(k => okL(k.path) && `- [${k.name}](${url(k.path)}): ${ktvAddr(k)}, Hà Nội. ${ktvPrice(k)}`)]);
+    section('## Cẩm nang', POSTS.map(p => okL(p.path) && `- [${p.title}](${url(p.path)}): ${p.description}`));
+    section('## Khác', ['ghep-ban/', 'so-do-web/', 'gioi-thieu/'].map(x => okL(x) && `- [${{ 'ghep-ban/': 'Ghép bàn đi bar', 'so-do-web/': 'Sơ đồ web', 'gioi-thieu/': 'Giới thiệu' }[x]}](${url(x)})`));
+    console.log(`llms.txt: bỏ ${llmsCut} link trang noindex.`);
     write('llms.txt', L.join('\n'));
   }
   const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'Google-Extended', 'PerplexityBot', 'Perplexity-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'Applebot-Extended', 'Bingbot'];
