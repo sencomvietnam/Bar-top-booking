@@ -5,105 +5,110 @@ keyword: "đặt bàn nhóm đông đêm 31/12"
 date: 2026-12-23
 updated: 2026-12-25
 cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-04-topchill.webp
-coverAlt: "TopChill: không gian Cosmos Club ở Hoàn Kiếm, Hà Nội, cho nhóm bạn đêm 31/12"
+coverAlt: "Cosmos Club Hà Nội: sàn nhảy dưới đèn tím, trần ô gương và biểu tượng quỹ đạo phát sáng"
 tags: [Nhóm đông, Countdown, Đặt bàn]
 bars: [cosmos-club, canalis-club, heart-of-darkness-craft-brewery, louisiane-brewhouse, sailing-club-nha-trang, oasky-restaurant-va-lounge, sky36, cloud-sky-bar]
 author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Nhóm từ 6 người trở lên muốn ngồi chung đêm 31/12 nên chốt bốn việc trước khi gọi quán: số người chắc chắn, một người đại diện đặt và thu tiền, mức chi cả nhóm chấp nhận, và giờ cả nhóm có mặt. Sau đó hỏi quán về ghép bàn, giữ bàn đến mấy giờ, tổng tiền sau phí phục vụ và thuế. Gọi 0838 000 222 để đặt qua TopChill, không cần cọc. Mẫu tin nhắn đặt bàn ở cuối bài.
 
-Muốn **đặt bàn nhóm đông đêm 31/12** mà không ai phải đứng, không ai bị tách bàn và không có khoản tiền bất ngờ, phần lớn việc nằm ở khâu chuẩn bị trước khi gọi. Bài này chia việc theo cỡ nhóm, liệt kê câu nên hỏi quán, rồi gợi ý quán theo thành phố.
+Gọi quán chỉ mất vài phút, rủ cho đủ người mới lâu. Muốn **đặt bàn nhóm đông đêm 31/12** mà không ai phải đứng, không ai bị tách bàn và không dính khoản tiền bất ngờ, cả nhóm nên bàn xong với nhau trước đã. Nội dung dành cho người từ 18 tuổi trở lên.
 
-Giá sự kiện đêm 31/12 lấy từ trang của quán, khách sạn hoặc trang du lịch dẫn lại khách sạn, có link nguồn. Giờ mở cửa và mức chi ghi "ngày thường" là dữ liệu tham khảo của TopChill, không phải lịch đêm giao thừa. Nội dung dành cho người từ 18 tuổi trở lên.
+Giờ mở cửa và mức chi ngày thường ở dưới là con số TopChill ước tính, dịp lễ bạn hỏi lại quán.
 
-## Việc phải chốt trước, theo cỡ nhóm
+## Nhóm bao nhiêu người thì vướng chỗ nào
 
-| Cỡ nhóm | Điều dễ vướng | Nên chốt trước |
-|---|---|---|
-| 6 đến 8 người | Một bàn có đủ chỗ không, ngồi dạng ghế dài hay ghế rời | Số người chắc chắn, người đại diện, mức chi mỗi người |
-| 10 đến 12 người | Thường phải ghép từ hai bàn trở lên | Quán có ghép bàn cạnh nhau không, ai gọi món chung |
-| Trên 15 người | Quán có thể không còn chỗ liền kề nếu hỏi muộn | Gọi sớm nhất có thể, hỏi khu vực dành cho nhóm, người phụ trách từng nhóm nhỏ |
+Nhóm 6 đến 8 người lo nhất là bàn có đủ chỗ không, ghế dài hay ghế rời. Một đầu mối là đủ: người đó nói chuyện với quán, chốt số người, mức chi mỗi người.
 
-Nhóm 6 đến 8 người cần một đầu mối. Nhóm 10 đến 12 nên có hai người: một người nói chuyện với quán, một người giữ danh sách và thu tiền. Nhóm trên 15 nên chia thành các nhóm nhỏ, mỗi nhóm một người phụ trách.
+Nhóm 10 đến 12 người thường phải ghép từ hai bàn trở lên, nên hỏi quán có xếp hai bàn cạnh nhau không và ai gọi món chung. Chia hai việc: một người liên hệ quán, một người giữ danh sách và thu tiền.
 
-Một lưu ý về sức chứa: dữ liệu của TopChill không ghi sức chứa hay phòng riêng của các quán trong bài. Vì vậy mọi câu hỏi về "chứa được bao nhiêu người" bạn cần hỏi thẳng quán.
+Nhóm trên 15 người dễ hết chỗ liền kề nếu hỏi muộn. Gọi sớm nhất có thể, hỏi khu vực dành cho nhóm, và chia thành các nhóm nhỏ, mỗi nhóm một người phụ trách.
 
-## Giá sự kiện đã công bố có dùng được cho nhóm không?
+Cần phòng riêng, hoặc muốn biết quán chứa được bao nhiêu người, bạn hỏi thẳng quán.
 
-Chỉ một vài quán đã công bố giá cho đêm 31/12, và đơn vị tính khác nhau. Bạn đọc kỹ đơn vị trước khi chia:
+## Giá đêm 31/12 chia cho cả nhóm thế nào?
 
-- **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** theo [sơ đồ chỗ của quán](https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html), xem ngày 25/12/2026, bàn ngoài trời đã hết, kể cả VIP. Khu trong nhà còn bàn, combo 3 đến 4 người từ 5.799.000 đồng, nhưng quán ghi rõ tiệc đếm ngược không diễn ra ở khu này. Vé đứng 825.000 đồng/người, số vé có hạn. Giá chưa gồm 10% VAT và 15% phí phục vụ. Phí mở rượu mang vào là 500.000 đồng/chai. Nhóm trên 4 người cần hỏi quán ghép bàn thế nào. Ví dụ nhóm 8 người lấy hai combo bàn 4 người là từ 11.598.000 đồng, chưa gồm phí và thuế.
-- **[Angelina](/bar/angelina-sofitel-legend-metropole/) (Hà Nội):** gói bàn đếm ngược 6.600.000 đồng/gói, chưa gồm 5% phí phục vụ và thuế, bắt buộc đặt bàn và thanh toán trước theo quy định của khách sạn. Trang không nói một gói ngồi mấy người, nên đừng tự chia theo đầu người.
-- **[Social Club Rooftop](/bar/social-club-rooftop-bar/) (Sài Gòn):** đặt bàn có mức chi tối thiểu 20.000.000++ đồng/bàn, trang không nói bàn ngồi mấy người.
-- **[Horizon](/bar/horizon-bar/) (Đà Nẵng):** 1.500.000 đồng nett/khách, tính theo người nên dễ chia nhất: nhóm 10 người là 15.000.000 đồng.
+Bốn quán dưới đây đã có giá đêm 31/12, mỗi nơi tính một kiểu. Đọc kỹ đơn vị trước khi chia:
 
-Nguồn (xem ngày 09/12/2026, mở lại 23/12/2026): [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/). Giá của Horizon (xem ngày 23/12/2026) lấy từ [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027), trang du lịch dẫn lại khách sạn.
+- **[Horizon](/bar/horizon-bar/) (Đà Nẵng):** 1.500.000 đồng nett/khách, tính theo người nên dễ chia nhất. Nhóm 10 người là 15.000.000 đồng.
+- **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** theo [sơ đồ chỗ của quán](https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html), bàn ngoài trời đã hết, kể cả VIP. Khu trong nhà còn bàn, combo 3 đến 4 người từ 5.799.000 đồng, nhưng quán ghi rõ tiệc đếm ngược không diễn ra ở khu này. Vé đứng 825.000 đồng/người, số vé có hạn. Giá chưa gồm 10% VAT và 15% phí phục vụ. Phí mở rượu mang vào là 500.000 đồng/chai. Nhóm trên 4 người cần hỏi quán ghép bàn thế nào. Ví dụ nhóm 8 người lấy hai combo bàn 4 người là từ 11.598.000 đồng, chưa gồm phí và thuế.
+- **[Angelina](/bar/angelina-sofitel-legend-metropole/) (Hà Nội):** gói bàn đếm ngược 6.600.000 đồng/gói, chưa gồm 5% phí phục vụ và thuế, bắt buộc đặt bàn và thanh toán trước theo quy định của khách sạn. Hỏi rõ một gói ngồi được mấy người đã, đừng tự chia theo đầu người.
+- **[Social Club Rooftop](/bar/social-club-rooftop-bar/) (Sài Gòn):** đặt bàn có mức chi tối thiểu 20.000.000++ đồng/bàn, nhớ hỏi bàn ngồi được mấy người.
 
-Các quán còn lại trong bài chưa thấy công bố giá cho đêm 31/12, tính đến ngày 24/12/2026 (Sailing Club Nha Trang đã đăng lịch tiệc DJ và đếm ngược nhưng chưa đăng giá). Bạn gọi hỏi, và đừng lấy mức chi ngày thường làm giá đêm lễ.
+![Social Club Rooftop Sài Gòn: dãy bàn dài kín khách dọc sân thượng, nhìn từ trên cao lúc hoàng hôn](/img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-02-topchill.webp)
 
-## Sáu câu nên hỏi quán trước khi chốt
+*Bàn dọc sân thượng Social Club Rooftop, nhóm đông nên hỏi rõ ghép được mấy bàn.*
 
-1. **Ghép bàn:** nhóm của mình ngồi chung được không, hay chia thành các bàn rời?
-2. **Giữ bàn đến mấy giờ:** nếu vài người đến muộn thì bàn còn giữ không?
-3. **Gói hoặc combo:** gói tính cho bao nhiêu người, gồm những gì?
-4. **Phí phục vụ và thuế:** giá đã gồm chưa, tổng tiền cuối cùng là bao nhiêu?
-5. **Mang bánh hoặc rượu:** có được mang không, có phí mở rượu hay phí cắt bánh không?
-6. **Thanh toán:** trả trước hay trả cuối đêm, trả thẻ có phụ thu không, xuất hóa đơn một lần hay nhiều lần?
+Nguồn, xem ngày 25/12/2026: [Cloud Sky Bar, Countdown 2027](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html); [JM Marvel Hotel](https://jmmarvelhotel.com/restaurants-bars/festive-season-2026); [Sofitel Legend Metropole](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/); [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/). Giá Horizon xem trên trang du lịch [Danang Leisure](https://danangleisure.com/four-points-by-sheraton-danang-christmas-new-year-2027), nên hỏi lại khách sạn rồi mới trả tiền.
+
+Quán nào chưa có giá đêm 31/12, bạn gọi hỏi, đừng lấy mức chi ngày thường làm giá đêm lễ.
 
 Về cọc: đặt qua TopChill không cần cọc. Nếu gói sự kiện do quán bán, điều kiện thanh toán theo quán, bạn hãy hỏi rõ trước khi chuyển tiền.
 
-## Chia tiền sao cho rõ
+## Chia tiền cho rõ ngay từ đầu
 
-Bạn nên thống nhất trước ba điều: ai trả trước, mỗi người góp bao nhiêu, và phần nào chia đều.
+Thống nhất trước ba điều: ai ứng tiền, mỗi người góp bao nhiêu, phần nào chia đều.
 
-- **Mức chi tham khảo:** dùng để ước tính chứ không phải giá chốt. Ví dụ nhóm 10 người ở Cosmos Club với mức tham khảo 500.000 đến 1.300.000 đồng/người sẽ ra khoảng 5.000.000 đến 13.000.000 đồng cả nhóm. Đêm lễ có thể cao hơn.
+- **Ước tính theo mức chi tham khảo:** chỉ để dự trù, chưa phải giá chốt. Nhóm 10 người ở Cosmos Club, mức tham khảo 500.000 đến 1.300.000 đồng/người, ra khoảng 5.000.000 đến 13.000.000 đồng cả nhóm. Đêm lễ có thể cao hơn.
 - **Gói theo bàn:** chia theo số người thật sự ngồi bàn đó, sau khi quán báo tổng tiền gồm phí và thuế.
-- **Người không uống:** thống nhất từ đầu có tính chia đều hay tính theo món, để cuối đêm không tranh luận.
+- **Người không uống:** nói luôn từ đầu là chia đều hay tính theo món, cuối đêm đỡ tranh luận.
 
-Hãy lập danh sách tên và số tiền góp từ trước ngày 31/12, gửi vào nhóm chat.
+Lập danh sách tên và số tiền góp trước ngày 31/12, gửi vào nhóm chat.
 
 ## Quán gợi ý cho nhóm đông, theo thành phố
 
-Các quán dưới đây chưa có chương trình hay giá riêng cho đêm 31/12 trên nguồn đã kiểm. Giờ và mức chi là của ngày thường.
+Giờ và mức chi ở mục này là của ngày thường. Đêm 31/12, Sailing Club Nha Trang và Sky36 đã đăng có tiệc đếm ngược nhưng chưa có giá, các quán khác bạn gọi hỏi có chương trình gì không.
 
 ### Hà Nội và Sài Gòn
 
-- [Cosmos Club](/bar/cosmos-club/), Hoàn Kiếm, club nhạc house, tech house, EDM: mở 21:00 đến 04:00, mức chi tham khảo 500.000 đến 1.300.000 đồng/người.
-- [Canalis Club](/bar/canalis-club/), Quận 3, club nhạc Vinahouse, có dịch vụ chai: mở 20:30 đến 03:30, mức chi tham khảo 500.000 đến 1.200.000 đồng/người.
-- [Heart of Darkness Craft Brewery](/bar/heart-of-darkness-craft-brewery/), Quận 1, pub: mở 11:00 đến 00:00, mức chi tham khảo 300.000 đến 600.000 đồng/người. Pub đóng 00:00 ngày thường, nên nhóm muốn qua nửa đêm cần hỏi giờ đêm 31/12.
+- Cả nhóm thích nhảy, ở Hoàn Kiếm có [Cosmos Club](/bar/cosmos-club/) chơi house, tech house và EDM. Quán mở 21:00 đến 04:00, mỗi người khoảng 500.000 đến 1.300.000 đồng.
+- [Canalis Club](/bar/canalis-club/) ở Quận 3 chơi Vinahouse, có dịch vụ gọi rượu theo chai. Tầm 500.000 đến 1.200.000 đồng/người, mở 20:30 đến 03:30.
+- Nhẹ tiền nhất trong ba chỗ là [Heart of Darkness Craft Brewery](/bar/heart-of-darkness-craft-brewery/), pub ở Quận 1, 300.000 đến 600.000 đồng/người. Quán mở từ 11:00 nhưng 00:00 đã đóng, nhóm muốn ngồi qua nửa đêm phải hỏi giờ đêm 31/12.
 
-![Không gian Heart of Darkness Craft Brewery, pub ở Quận 1, Sài Gòn](/img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-01-topchill.webp)
+![Canalis Club Sài Gòn: bàn khách vây quanh sân khấu tròn, laser nhiều màu quét khắp phòng](/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp)
 
-Xem lịch từng thành phố ở [countdown Hà Nội](/blog/countdown-ha-noi/) và [countdown Sài Gòn](/blog/countdown-sai-gon/), danh sách quán ở [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/).
+*Bàn quanh sân khấu tròn ở Canalis Club, cả nhóm cùng nhìn được về giữa phòng.*
+
+Lịch từng thành phố ở [countdown Hà Nội](/blog/countdown-ha-noi/) và [countdown Sài Gòn](/blog/countdown-sai-gon/), danh sách quán ở [bar Hà Nội](/bar-ha-noi/) và [bar Sài Gòn](/bar-sai-gon/).
+
+![Heart of Darkness Sài Gòn: dãy bàn gỗ dài ngoài trời cạnh bức tường sơn tên quán, giàn cây phía trên](/img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-02-topchill.webp)
+
+*Dãy bàn gỗ dài ở Heart of Darkness, dễ ngồi chung cả nhóm.*
 
 ### Đà Nẵng, Nha Trang và Vũng Tàu
 
-- [Sky36](/bar/sky36/), Hải Châu, Đà Nẵng, rooftop có DJ: mở từ khoảng 18:00, giờ đóng cửa nên hỏi lại, mức chi tham khảo 300.000 đến 700.000 đồng/người.
-- [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/), beach club: mở 07:00 đến 02:00, DJ cuối tuần, mức chi tham khảo 450.000 đến 950.000 đồng/người. Quán đã công bố tiệc đêm 31/12 có DJ và đếm ngược bên bãi biển ([trang Sailing Club Nha Trang](https://sailingclubnhatrang.com/), xem ngày 24/12/2026); giá vé và bàn cho nhóm bạn hỏi quán.
-- [Louisiane Brewhouse](/bar/louisiane-brewhouse/), Nha Trang, pub: mở 07:00 đến 00:00, nhạc sống tối thứ Sáu và thứ Bảy, mức chi tham khảo 350.000 đến 950.000 đồng/người. Lịch nhạc sống cuối tuần không rơi vào thứ Năm 31/12, nên bạn gọi hỏi quán xem đêm lễ có ban nhạc không.
-- [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), Thắng Tam, Vũng Tàu, rooftop: mở 16:00 đến 00:00, mức chi tham khảo 400.000 đến 700.000 đồng/người.
+- Ở Đà Nẵng, [Sky36](/bar/sky36/) là rooftop có DJ ngay Hải Châu, mỗi người khoảng 300.000 đến 700.000 đồng. Quán mở từ khoảng 18:00, giờ đóng cửa nên hỏi lại.
+- [Sailing Club Nha Trang](/bar/sailing-club-nha-trang/), beach club: mở 07:00 đến 02:00, DJ cuối tuần, mức chi tham khảo 450.000 đến 950.000 đồng/người. Quán đã công bố tiệc đêm 31/12 có DJ và đếm ngược bên bãi biển ([trang Sailing Club Nha Trang](https://sailingclubnhatrang.com/)); giá vé và bàn cho nhóm, bạn hỏi quán.
+- Cũng ở Nha Trang, pub [Louisiane Brewhouse](/bar/louisiane-brewhouse/) có nhạc sống tối thứ Sáu và thứ Bảy. Đêm 31/12 lại rơi vào thứ Năm, nên gọi hỏi xem đêm lễ có ban nhạc không. Quán mở 07:00 đến 00:00, khoảng 350.000 đến 950.000 đồng/người.
+- Nhóm đi Vũng Tàu xem [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), rooftop ở Thắng Tam, 400.000 đến 700.000 đồng/người. Quán mở 16:00 đến 00:00, đêm lễ có mở muộn hơn không phải hỏi trước.
 
-![Không gian Sailing Club Nha Trang, beach club ở phường Nha Trang](/img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-01-topchill.webp)
+![Sailing Club Nha Trang: chòi mái lá trên bãi biển lúc chạng vạng, bàn ghế gỗ và đèn vàng bên dưới](/img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-01-topchill.webp)
 
-![Không gian OASKY Restaurant & Lounge, rooftop ở Thắng Tam, Vũng Tàu](/img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp)
+*Dãy chòi mái lá sát biển của Sailing Club khi trời vừa tối.*
 
-Lịch theo thành phố: [countdown Đà Nẵng](/blog/countdown-da-nang/), [countdown Nha Trang](/blog/countdown-nha-trang/), [countdown Vũng Tàu](/blog/countdown-vung-tau/), [countdown Phú Quốc](/blog/countdown-phu-quoc/). Quán đã kín chỗ: [hết bàn phút chót thì làm gì](/blog/countdown-khong-dat-ban-truoc/). Kết hợp sinh nhật: [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/).
+Lịch theo thành phố: [countdown Đà Nẵng](/blog/countdown-da-nang/), [countdown Nha Trang](/blog/countdown-nha-trang/), [countdown Vũng Tàu](/blog/countdown-vung-tau/), [countdown Phú Quốc](/blog/countdown-phu-quoc/). Quán đã kín chỗ thì xem [hết bàn phút chót làm gì](/blog/countdown-khong-dat-ban-truoc/). Kết hợp sinh nhật: [tổ chức sinh nhật ở bar](/blog/to-chuc-sinh-nhat-o-bar/).
+
+![OASKY Vũng Tàu: sân ban đêm với quầy tròn dưới mái căng tím, tượng đàn lia trắng và bậc thềm viền đèn vàng](/img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp)
+
+*Sân thượng OASKY về đêm, quầy tròn nằm giữa sân.*
 
 ## Mẫu tin nhắn đặt bàn, chép dùng luôn
 
-Bạn thay chỗ trong ngoặc vuông bằng thông tin của nhóm:
+Thay chỗ trong ngoặc vuông bằng thông tin của nhóm:
 
 > Chào quán, mình muốn đặt bàn đêm 31/12/2026 cho [số người] người, đến khoảng [giờ]. Nhóm muốn ngồi chung, nếu cần ghép bàn thì quán cho mình xin các bàn gần nhau. Số điện thoại người đặt: [số].
 
 Gửi kèm năm câu hỏi này:
 
 1. Đêm 31/12 quán mở đến mấy giờ và có chương trình gì?
-2. Giá tính theo người, theo gói hay theo bàn? Tổng tiền sau phí phục vụ và thuế là bao nhiêu?
-3. Quán giữ bàn đến mấy giờ?
-4. Nhóm có mang bánh hoặc rượu được không, có phí không?
-5. Thanh toán trước hay cuối đêm, trả thẻ có phụ thu không?
+2. Giá tính theo người, theo gói hay theo bàn, gói tính cho bao nhiêu người? Tổng tiền sau phí phục vụ và thuế là bao nhiêu?
+3. Quán giữ bàn đến mấy giờ nếu có người đến muộn?
+4. Nhóm có mang bánh hoặc rượu được không, có phí mở rượu hay cắt bánh không?
+5. Thanh toán trước hay cuối đêm, trả thẻ có phụ thu không, xuất hóa đơn một lần hay nhiều lần?
 
-Nhóm đông dễ uống nhiều hơn dự định: hãy cử người không uống hoặc đặt xe về trước, và không ai tự lái xe sau khi uống. Nội dung dành cho người từ 18 tuổi trở lên.
+Nhóm đông dễ uống nhiều hơn dự định: cử một người không uống hoặc đặt xe về trước, và không ai tự lái xe sau khi uống.
+
+Giờ chép mẫu tin trên, điền số người và giờ, thả vào nhóm chat xem ai chắc chắn đi. Đủ người là gọi quán luôn.
 
 :::cta
 Đặt bàn nhóm đêm 31/12
@@ -114,16 +119,12 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài giữ bàn cho nhóm, �
 
 ### Nhóm bao nhiêu người thì nên đặt bàn thay vì đến thẳng?
 
-Từ 6 người trở lên bạn nên đặt bàn, vì ghép chỗ liền nhau khó hơn nhiều so với ngồi hai đến bốn người. Đêm 31/12 càng như vậy.
+Từ 6 người trở lên nên đặt bàn, vì ghép chỗ liền nhau khó hơn nhiều so với ngồi hai đến bốn người. Đêm 31/12 càng như vậy.
 
 ### Có đặt bàn riêng hoặc phòng riêng cho nhóm được không?
 
-TopChill chưa có dữ liệu về phòng riêng hay sức chứa của các quán trong bài. Bạn hãy hỏi trực tiếp quán, hoặc gọi 0838 000 222 để tổng đài hỏi giúp.
+Tuỳ quán, phải hỏi trước. Bạn hỏi thẳng quán, hoặc gọi 0838 000 222 để tổng đài hỏi giúp, nhớ nói số người và có cần phòng riêng không.
 
 ### Đặt bàn nhóm qua TopChill có phải cọc không?
 
 Đặt qua TopChill không cần cọc. Gói sự kiện do quán bán thì điều kiện thanh toán theo quán, bạn hỏi rõ trước khi chuyển tiền.
-
-### Nên chia tiền theo đầu người hay theo món?
-
-Gói và combo thường chia đều theo số người ngồi bàn, còn gọi theo món thì tuỳ nhóm. Quan trọng là thống nhất trước ngày 31/12 và xin quán tổng tiền sau phí, thuế.
