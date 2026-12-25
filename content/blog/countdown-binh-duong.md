@@ -3,7 +3,7 @@ title: "Countdown 2027 ở Bình Dương: ở lại hay lên Sài Gòn?"
 description: "Countdown 2027 Bình Dương: pháo hoa dự kiến 0 giờ ở Trung tâm thành phố mới, nhạc từ 19 giờ 30. So sánh ở lại hay lên Sài Gòn, cách chọn quán và đường về."
 keyword: "countdown 2027 bình dương"
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Toàn cảnh Social Club Rooftop Bar, Sài Gòn, điểm đến nếu rời Bình Dương đêm 31/12"
 tags: [Bình Dương, Đêm 31/12, Countdown]
@@ -82,7 +82,7 @@ Ba quán ở Sài Gòn dưới đây để bạn hình dung các kiểu không k
 ![Khu lounge ánh đèn tím đỏ của Fetti Social Club, Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
 *Fetti Social Club, Sài Gòn: lounge pha club, hợp nhóm thích nhạc sôi động.*
 
-Ví dụ tự tính, không phải giá của quán nào: một nhóm 4 người đi Carmen Bar, theo mức chi tham khảo thì 4 × 300.000đ = 1.200.000đ ở mức thấp và 4 × 800.000đ = 3.200.000đ ở mức cao. Tiền xe hoặc vé metro chưa tính. Danh sách đầy đủ ở trang [bar Sài Gòn](/bar-sai-gon/); chương trình từng quán xem bài [countdown Sài Gòn](/blog/countdown-sai-gon/).
+Danh sách đầy đủ ở trang [bar Sài Gòn](/bar-sai-gon/); chương trình từng quán xem bài [countdown Sài Gòn](/blog/countdown-sai-gon/).
 
 Sáng 31/12, bạn đọc lại tin cấm đường và giờ metro; trước ly đầu tiên, chốt người lái hoặc xe về.
 

@@ -18,7 +18,7 @@ Nhiều người tìm **đêm 30 tết đi đâu** vì muốn ngồi yên một 
 
 Mùng Một Tết là thứ Bảy 06/02/2027. Theo [VTC News](https://vtcnews.vn/con-bao-nhieu-ngay-nua-den-tet-nguyen-dan-2027-ar1054508.html) (đăng 01/12/2026) và [Sforum](https://cellphones.com.vn/sforum/nam-2027-co-30-tet-khong) (cập nhật 20/12/2026), tháng Chạp năm Bính Ngọ chỉ có 29 ngày. Vì vậy đêm "30" trong cách nói quen thuộc thực ra là tối 29 tháng Chạp, tức tối thứ Sáu 05/02/2027. Thời khắc sang năm mới là 0 giờ ngày 06/02.
 
-Khi gọi quán, hãy nói ngày dương lịch, đừng chỉ nói "đêm 30". Nhân viên có thể hiểu theo lịch của năm khác.
+Khi gọi quán, hãy nói ngày dương lịch, đừng chỉ nói "đêm 30".
 
 ## Xếp đêm theo giờ: ngồi trước hay sau giao thừa?
 
@@ -46,7 +46,7 @@ Các quán dưới đây có trong dữ liệu TopChill. Giờ ghi là giờ ng�
 ![Ghế bar bọc xanh và kệ rượu cao ở Angelina, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-04-topchill.webp)
 *Bàn cao cạnh tủ rượu ở Angelina, Hà Nội.*
 
-[Angelina](/bar/angelina-sofitel-legend-metropole/) là bar và nhà hàng ở tầng trệt khách sạn Sofitel Legend Metropole, Hoàn Kiếm. Trang quán ghi giờ ngày thường 11:00 – 01:00, đồ ăn khuya phục vụ từ 22:30 đến 00:30. Giờ ngày thường của quán đi qua nửa đêm. Mức chi tham khảo 400.000đ – 1.100.000đ mỗi người là của ngày thường.
+[Angelina](/bar/angelina-sofitel-legend-metropole/) là bar và nhà hàng ở tầng trệt khách sạn Sofitel Legend Metropole, Hoàn Kiếm. Trang quán ghi giờ ngày thường 11:00 – 01:00, đồ ăn khuya phục vụ từ 22:30 đến 00:30. Mức chi tham khảo 400.000đ – 1.100.000đ mỗi người là của ngày thường.
 
 ![Sân thượng phố cổ với ghế sofa sọc đen trắng và bàn nhỏ ở Cloud Sky Bar, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)
 *Sân thượng Cloud Sky Bar nhìn xuống mái nhà phố cổ.*
@@ -60,7 +60,7 @@ Các quán dưới đây có trong dữ liệu TopChill. Giờ ghi là giờ ng�
 
 [Social Club Rooftop Bar](/bar/social-club-rooftop-bar/) ở tầng 24 khách sạn Hôtel des Arts Saigon, Quận 3. Giờ ngày thường là 15:00 – 00:00, riêng thứ Sáu và thứ Bảy đến 01:00. Đêm 05/02 là thứ Sáu nhưng cũng là giao thừa, nên hãy hỏi quán đúng ngày này. Mức chi tham khảo 450.000đ – 1.350.000đ mỗi người.
 
-![Khách đứng và ngồi quanh quầy tối màu với kệ rượu ở Snuffbox Speakeasy, Sài Gòn](/img/bars/sg/184-snuffbox-speakeasy/snuffbox-speakeasy-cocktail-bar-sai-gon-khong-gian-03-topchill.webp)
+![Khách ngồi quanh bàn nhỏ trước quầy bar có kệ rượu ở Snuffbox Speakeasy, Sài Gòn](/img/bars/sg/184-snuffbox-speakeasy/snuffbox-speakeasy-cocktail-bar-sai-gon-khong-gian-03-topchill.webp)
 *Khu quầy đông khách ở Snuffbox Speakeasy, Quận 1.*
 
 [Snuffbox Speakeasy](/bar/snuffbox-speakeasy/) là quán cocktail kiểu speakeasy ở Quận 1, mức chi tham khảo 300.000đ – 800.000đ mỗi người. TopChill chưa có giờ xác nhận của quán, hãy gọi 0838 000 222 để hỏi giờ và lịch ngày Tết.
@@ -83,7 +83,7 @@ Nếu quán chưa công bố, hãy hỏi lại một lần nữa vào đầu th�
 
 - **Dời sang tối mùng Một hoặc mùng Hai.** Mùng Một là thứ Bảy 06/02, mùng Hai là Chủ nhật 07/02. Hai bài kiểm lịch ở trên có bảng ngày để hỏi.
 - **Ngồi sớm hơn một tối**, tức tối thứ Năm 04/02, nếu bạn chỉ muốn một buổi gặp bạn trước Tết.
-- **Ở nhà đến giao thừa rồi ngủ sớm.** Đây là lựa chọn bình thường. Không cần ép mình ra quán chỉ vì đêm đó đặc biệt.
+- **Ở nhà đến giao thừa rồi ngủ sớm.**
 
 Chốt xe công nghệ hoặc taxi cho lượt về từ trước, và đừng lái xe sau khi uống rượu bia.
 
