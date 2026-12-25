@@ -3,7 +3,7 @@ title: "Giá bàn VIP club Sài Gòn: bảng giá sofa, VIP 6 club Quận 1"
 description: "Giá bàn VIP club Sài Gòn bao nhiêu? Weeknd SGN, Khu 13, Fetti, District K công bố mức chi tối thiểu từ 300k đến 19,9 triệu; CINÉ, D-Rave có khu VIP sofa."
 keyword: "giá bàn vip club sài gòn"
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-25
 cover: /img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-02-topchill.webp
 coverAlt: "TopChill: không gian Fetti Social Club, Sài Gòn"
 tags: [Sài Gòn, Club, Giá bàn VIP]
@@ -11,7 +11,7 @@ city: sg
 bars: [weeknd-sgn, khu-13-sai-gon, fetti-social-club, district-k, cine-saigon, d-rave-club-sgn]
 author: "Ban biên tập TopChill"
 ---
-**Giá bàn VIP club Sài Gòn** thường tính theo **mức chi tối thiểu (minimum spend)**: bạn không trả tiền "thuê bàn" mà cam kết gọi đồ uống đủ một số tiền nhất định cho cả bàn. Bài này tổng hợp bảng giá bàn mà các club Quận 1 **tự công bố trên website chính thức**, kèm sức chứa và lưu ý, kiểm tra ngày 03/12/2026.
+**Giá bàn VIP club Sài Gòn** thường tính theo **mức chi tối thiểu (minimum spend)**: bạn không trả tiền "thuê bàn" mà cam kết gọi đồ uống đủ một số tiền nhất định cho cả bàn. Giá bàn dưới đây do các club Quận 1 **tự công bố trên website chính thức**, xem ngày 03/12/2026.
 
 Giá có thể thay đổi theo đêm sự kiện. **Gọi tổng đài 0838 000 222 để hỏi giá bàn tối nay** trước khi đi.
 

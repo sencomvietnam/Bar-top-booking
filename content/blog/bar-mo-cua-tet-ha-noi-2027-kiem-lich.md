@@ -44,7 +44,7 @@ Cả ba quán dưới đây đều nằm trong khách sạn, nên lịch Tết c
 
 ![Bàn ăn bày ly pha lê trong nhà hàng Angelina, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-02-topchill.webp)
 
-[Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) ở tầng 10–11 khách sạn La Siesta Premium Hàng Bè, nhìn ra hồ Hoàn Kiếm và mái nhà phố cổ. Giờ mở cửa của quán, gọi tổng đài hỏi.
+[Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) ở tầng 10–11 khách sạn La Siesta Premium Hàng Bè, nhìn ra hồ Hoàn Kiếm và mái nhà phố cổ. Ngày thường quán mở khoảng 17:00 – 00:00, nên gọi hỏi lại.
 
 ![Sân thượng nhiều tầng, sofa xanh và cây cảnh lúc hoàng hôn ở Lighthouse Sky Bar, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 

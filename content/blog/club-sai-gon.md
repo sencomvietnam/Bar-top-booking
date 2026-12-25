@@ -46,6 +46,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 ![Không gian D-Rave Club SGN, club ở Quận 1, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-02-topchill.webp)
 
+- Giờ mở cửa: 22:00 – 04:00
 - Mức chi tham khảo: từ 400.000đ/người
 
 ![Một góc khác tại D-Rave Club SGN, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-03-topchill.webp)
@@ -86,7 +87,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 ![Không gian Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
 
 - Giờ mở cửa: 20:00 – 02:00
-- Dress code: trang phục dự tiệc, nam không mang dép lê
+- Dress code: smart casual, không dép lê, đồ thể thao
 - Mức chi tham khảo: từ 400.000đ/người
 
 ### District K

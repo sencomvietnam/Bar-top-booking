@@ -34,9 +34,9 @@ Thích ngồi nhẹ, nghe nhạc, xem [cocktail bar Đà Lạt](/cocktail-bar-da
 
 Rain Night Club ở trung tâm Đà Lạt, quen mặt với nhóm bạn trẻ thích nhảy. Không gian rộng, tập trung vào nhạc dance và không khí sôi động về đêm.
 
-![Rain Night Club – Club Trung tâm Đà Lạt: không gian ảnh 3/3](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp)
+![Ca sĩ hát trên sân khấu giữa khách ở Rain Night Club, Đà Lạt](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-03-topchill.webp)
 
-![Rain Night Club – Club Trung tâm Đà Lạt: không gian ảnh 2/3](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-02-topchill.webp)
+![Đèn lồng đỏ, cây hoa phát sáng và khách đứng kín sàn ở Rain Night Club, Đà Lạt](/img/bars/dl/53-rain-night-club/rain-night-club-club-da-lat-khong-gian-02-topchill.webp)
 
 - Nhạc: dance
 - Hợp nhóm bạn, du khách muốn quẩy thay vì ngồi chill như ở quán cocktail

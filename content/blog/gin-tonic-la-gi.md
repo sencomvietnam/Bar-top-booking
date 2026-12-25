@@ -57,7 +57,7 @@ Hỏi giá ngay lúc đó luôn, vì ly đắt hay rẻ là do chai gin. Ở [2 
 
 ## Uống gin tonic ở đâu tại Sài Gòn?
 
-Muốn thử nhiều kiểu, ghé [Drinking & Healing](/bar/drinking-va-healing/) trước. Theo tạp chí Tatler, thực đơn ở đây có gần 15 biến tấu gin tonic. Giờ mở cửa của quán đang có hai mốc, 17:00 và 18:30, nên định đến sớm cứ gọi 0838 000 222, bên mình hỏi giúp giờ và giữ bàn luôn.
+Muốn thử nhiều kiểu, ghé [Drinking & Healing](/bar/drinking-va-healing/) trước. Theo tạp chí Tatler, thực đơn ở đây có gần 15 biến tấu gin tonic. Quán mở 17:00 – 02:00, định đến sớm cứ gọi 0838 000 222, bên mình giữ bàn giúp.
 
 [Stir](/bar/stir/) cũng ở Quận 1, có quầy gỗ dài, hợp đi một hai người để vừa uống vừa xem pha.
 

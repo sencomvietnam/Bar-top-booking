@@ -29,7 +29,7 @@ Xem đủ quán ở trang [bar Hải Phòng](/bar-hai-phong/) và [bar Hồng B�
 
 Lần đầu tới Hải Phòng, mình khuyên bạn lên [Endless Summer Rooftop Bar & Lounge](/bar/endless-summer-rooftop-bar-va-lounge-hai-phong/) trước. Quán ở tầng 22 của Wink Hotel Hai Phong, quận Hồng Bàng, đứng trên đó nhìn được 360 độ quanh trung tâm thành phố.
 
-![Endless Summer Rooftop Bar & Lounge – Rooftop bar Hồng Bàng, Hải Phòng: không gian ảnh 2/3](/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-02-topchill.webp)
+![Hai người bạn ngồi bên hồ bơi lúc hoàng hôn ở Endless Summer Rooftop Bar & Lounge, Hải Phòng](/img/bars/hp/96-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-hai-phong-khong-gian-02-topchill.webp)
 
 Trên mái có hồ bơi vô cực, mùa đông nước được làm ấm. Chiều bạn ngồi bên hồ ngắm hoàng hôn, cuối tuần quán có tiệc hồ bơi. Mức chi từ 450.000đ/người.
 

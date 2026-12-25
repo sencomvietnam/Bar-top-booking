@@ -138,7 +138,7 @@ Xem thêm [bài gợi ý quán cocktail Vũng Tàu](/blog/cocktail-bar-vung-tau/
 
 - Giờ mở cửa: 20:00 – 01:00. Mức chi tham khảo: từ 400k/người
 
-Hạ Long chưa có bài riêng, bạn xem danh sách ở trang [cocktail bar Hạ Long](/cocktail-bar-ha-long/).
+Xem thêm quán ở trang [cocktail bar Hạ Long](/cocktail-bar-ha-long/).
 
 ## Cocktail bar Cần Thơ
 
@@ -164,7 +164,7 @@ Xem thêm [bài gợi ý quán cocktail Cần Thơ](/blog/cocktail-bar-can-tho/)
 
 - Mức chi: gọi 0838 000 222 để hỏi
 
-Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](/bar-nha-trang/).
+Xem thêm [quán cocktail ở Nha Trang](/blog/cocktail-bar-nha-trang/) và trang [bar Nha Trang](/bar-nha-trang/).
 
 ## Bảng so sánh nhanh
 
@@ -178,7 +178,7 @@ Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](
 | Vũng Tàu | Déjà Vu, No 21 | Phường 1 | Từ 100k/người |
 | Hạ Long | Love Drunkery, Circle | Hồng Gai | Từ 300k/người |
 | Cần Thơ | Déjà Vu | Ninh Kiều | Từ 300k/người |
-| Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Gọi hỏi mức chi |
+| Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Hybrid từ 300k/người, Wolpertinger gọi hỏi |
 
 Mức chi chỉ là giá tham khảo, thay đổi theo ly bạn gọi. Quán chưa ghi giờ thì gọi 0838 000 222 hỏi trước khi đi; giờ của các quán khác cũng có thể đổi.
 

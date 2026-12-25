@@ -3,14 +3,14 @@ title: "Whisky cho người mới: cách chọn, cách uống, cách gọi ở b
 description: "Whisky cho người mới: phân biệt Scotch, bourbon, whisky Nhật, cách uống neat, với đá, highball và cách gọi ở whisky bar. Quán whisky nên ghé ở Hà Nội, Sài Gòn."
 keyword: "whisky cho người mới"
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-25
 cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "TopChill: không gian Angelina (Sofitel Legend Metropole), Hà Nội"
 tags: [Đồ uống, Whisky]
 bars: [angelina-sofitel-legend-metropole, dram-bar, secret-lounge-hue]
 author: "Ban biên tập TopChill"
 ---
-**Whisky cho người mới** thường khiến nhiều người ngại vì cảm giác "khó uống": nồng, nóng cổ, nhiều loại và nhãn khó đọc. Thực ra bạn chỉ cần nắm vài ý: whisky có những phong cách khác nhau, có nhiều cách uống từ nhẹ đến nguyên chất, và ở bar bạn có thể gọi từng ly nhỏ để thử trước khi mua cả chai. Bài này giải thích ngắn gọn và dễ hiểu nhất.
+**Whisky cho người mới** thường khiến nhiều người ngại vì cảm giác "khó uống": nồng, nóng cổ, nhiều loại và nhãn khó đọc. Thực ra bạn chỉ cần nắm vài ý: whisky có những phong cách khác nhau, có nhiều cách uống từ nhẹ đến nguyên chất, và ở bar bạn có thể gọi từng ly nhỏ để thử trước khi mua cả chai.
 
 Đang ở Hà Nội và muốn chọn quán, xem [whisky bar Hà Nội: 5 quán theo số loại whisky](/blog/whisky-bar-ha-noi/).
 
