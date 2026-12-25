@@ -3,7 +3,7 @@ title: "Bar giá mềm Đà Nẵng: 6 quán xếp theo mức chi tham khảo"
 description: "Bar giá mềm Đà Nẵng: 6 quán xếp theo mức chi tham khảo mỗi người, quán nào có giờ xác nhận, ví dụ tự tính và cách đi mà không vượt ngân sách."
 keyword: "bar giá mềm đà nẵng"
 date: 2026-12-28
-updated: 2026-12-25
+updated: 2026-12-28
 cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-05-topchill.webp
 coverAlt: "Sân thượng Sky36 lúc chiều muộn với dãy bàn đặt nến nhìn ra thành phố và núi, Hải Châu, Đà Nẵng, TopChill"
 tags: [Giá bar, Ngân sách, Đà Nẵng]

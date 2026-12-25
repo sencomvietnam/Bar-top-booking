@@ -3,7 +3,7 @@ title: "Đi hai quán trong một đêm: xếp giờ, tính tiền, về an toà
 description: "Đi hai quán trong một đêm ở Hà Nội và Sài Gòn: xếp quán nào trước, rời lúc nào, tính mức chi cho hai người và cách về nhà an toàn khi đã uống."
 keyword: "đi hai quán trong một đêm"
 date: 2026-12-26
-updated: 2026-12-25
+updated: 2026-12-26
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-03-topchill.webp
 coverAlt: "Nhóm bạn ngồi cạnh lan can Cloud Sky Bar nhìn ra mái nhà phố cổ lúc hoàng hôn, rooftop bar Hoàn Kiếm, Hà Nội, TopChill"
 tags: [Lộ trình, Hai quán một đêm, Đặt bàn]

@@ -3,7 +3,7 @@ title: "Tối 1/1/2027 đi đâu: chọn quán tại ba thành phố"
 description: "Tối 1/1/2027 đi đâu ở Hà Nội, Sài Gòn, Đà Nẵng? Chọn rooftop hoặc nhạc sống theo nhu cầu, kiểm lịch tối thứ Sáu và gửi mẫu hỏi đặt bàn."
 keyword: "tối 1/1/2027 đi đâu"
 date: 2026-12-24
-updated: 2026-12-23
+updated: 2026-12-24
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Bàn cao và quầy ngoài trời Cloud Sky Bar, Hà Nội chiều tà"
 tags: [Tết Dương lịch 2027, Rooftop, Nhạc sống]

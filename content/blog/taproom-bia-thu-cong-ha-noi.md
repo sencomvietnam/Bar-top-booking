@@ -3,7 +3,7 @@ title: "Taproom bia thủ công Hà Nội: chọn theo vòi, đồ ăn, chỗ ng
 description: "Taproom bia thủ công Hà Nội nên chọn thế nào: so Standing Bar và Turtle Lake theo dàn vòi, đồ ăn, kiểu ngồi, cỡ nhóm, kèm hai quán có bán bia thủ công."
 keyword: "taproom bia thủ công hà nội"
 date: 2026-12-28
-updated: 2026-12-25
+updated: 2026-12-28
 cover: /img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp
 coverAlt: "Dãy vòi bia và bảng menu bia trên tường gạch men trắng ở quầy Standing Bar, Ba Đình, Hà Nội, TopChill"
 tags: [Bia thủ công, Pub, Taproom]

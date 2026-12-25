@@ -3,7 +3,7 @@ title: "Bar pha cocktail theo yêu cầu Sài Gòn: gọi sao cho đúng gu"
 description: "Bar pha cocktail theo yêu cầu Sài Gòn: quán nào nhận gợi ý theo khẩu vị, bảng câu nói với bartender theo từng gu và những điều cần báo trước khi gọi ly."
 keyword: "bar pha cocktail theo yêu cầu sài gòn"
 date: 2026-12-28
-updated: 2026-12-25
+updated: 2026-12-28
 cover: /img/bars/sg/185-madam-kew/madam-kew-cocktail-bar-sai-gon-khong-gian-03-topchill.webp
 coverAlt: "Quầy bar Madam Kew với dãy ghế cao và đèn ống lớn treo trên trần, cocktail bar Quận 1, Sài Gòn, TopChill"
 tags: [Cocktail, Bartender, Khẩu vị]
