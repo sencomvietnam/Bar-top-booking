@@ -40,7 +40,7 @@ Năm ngoái, báo Nhân Dân ghi đêm 31/12 miền Bắc rét, có nơi rét đ
 Ba quán dưới đây có quy định, xem ngày 25/12/2026. Đêm lễ quán có thể đổi, nên hỏi lại khi giữ bàn.
 
 - **Top of Hanoi (Hà Nội):** smart casual, không dép lê, không áo ba lỗ, theo [The Rooftop Guide](https://therooftopguide.com/rooftop-bars-in-hanoi/top-of-hanoi-at-lotte-hotel-hanoi.html). Ngày thường mở 17:00 – 00:00. Xem [trang quán](/bar/top-of-hanoi/).
-- **Chill Skybar (Sài Gòn):** smart casual, không áo ba lỗ, không dép xỏ ngón, theo [The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/chill-sky-bar.html). Xem [trang quán](/bar/chill-skybar/).
+- **Chill Skybar (Sài Gòn):** smart casual, không áo ba lỗ, không dép xỏ ngón, theo [The Rooftop Guide](https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/chill-sky-bar.html). Xem [trang quán](/bar/chill-skybar/). Sân thượng khác có ở [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
 - **Skylight (Nha Trang):** không nhận đồ bơi hoặc đồ ngủ, khách dưới 18 tuổi không vào khu bar sau 21:00, theo [trang sự kiện của quán](https://skylightnhatrang.com/new-years-eve-countdown-at-skylight-nha-trang/). Xem [trang quán](/bar/skylight-nha-trang/).
 
 ![Top of Hanoi Hà Nội: sân thượng về đêm nhìn từ trên cao, quầy bar tròn và chữ LOVE sáng đèn](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-03-topchill.webp)

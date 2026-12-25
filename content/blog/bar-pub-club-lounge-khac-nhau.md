@@ -13,7 +13,7 @@ author: "Ban biên tập TopChill"
 ---
 > **Trả lời nhanh:** Bar để ngồi uống cocktail và nói chuyện, pub để uống bia ăn món mặn với cả nhóm, lounge có sofa ngồi lâu, còn club là để nhảy tới khuya. Đi hai người, chọn bar hoặc lounge. Đi đông cứ vào pub, còn club để dành cho hôm cả nhóm muốn quẩy.
 
-Nghe rủ "đi bar", người nghĩ tới ly cocktail, người lại nghĩ tới sàn nhảy. **Bar pub club lounge khác nhau** nhiều nhất ở tiếng nhạc và chỗ ngồi, hai thứ đó kéo theo giờ đông, tiền và cả đôi giày bạn nên mang. Mình lấy bốn quán ở Sài Gòn làm ví dụ cho dễ hình dung.
+Nghe rủ "đi bar", người nghĩ tới ly cocktail, người lại nghĩ tới sàn nhảy. **Bar pub club lounge khác nhau** nhiều nhất ở tiếng nhạc và chỗ ngồi, hai thứ đó kéo theo giờ đông, tiền và cả đôi giày bạn nên mang. Mình lấy bốn quán ở Sài Gòn làm ví dụ cho dễ hình dung. Muốn xem đủ quán từng kiểu thì vào [danh sách bar Sài Gòn](/bar-sai-gon/).
 
 | | Bar | Pub | Club | Lounge |
 |---|---|---|---|---|

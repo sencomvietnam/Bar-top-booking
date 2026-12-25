@@ -57,7 +57,7 @@ Về đêm khu này khá sôi động, muốn nói chuyện được nên hỏi 
 
 31/12 năm nay là thứ Năm, 1/1 là thứ Sáu, nên hỏi riêng từng ngày: giờ nhận khách cuối, vé hoặc thực đơn riêng nếu có, tổng chi phí và điều kiện khi đổi số người. Đến ngày 23/12, mình chưa thấy ba quán này báo chương trình riêng cho đêm 31/12. Muốn xem pháo hoa, hỏi thẳng quán về hướng nhìn.
 
-Chọn một quán chính trước, xin vị trí chính xác, rồi bàn luôn điểm đón xe với người nhận bàn. Để lên kế hoạch cả đêm, xem thêm [đủ danh sách bar Quận 1](/bar-quan-1/), [bar Sài Gòn](/bar-sai-gon/), [countdown Sài Gòn](/blog/countdown-sai-gon/) và [đường về đêm 31/12](/blog/dem-31-12-ve-bang-gi/).
+Chọn một quán chính trước, xin vị trí chính xác, rồi bàn luôn điểm đón xe với người nhận bàn. Để lên kế hoạch cả đêm, xem thêm [đủ danh sách bar Quận 1](/bar-quan-1/), [bar Sài Gòn](/bar-sai-gon/), [countdown Sài Gòn](/blog/countdown-sai-gon/) và [đường về đêm 31/12](/blog/dem-31-12-ve-bang-gi/). Riêng quán trên cao thì lọc ở [rooftop Sài Gòn](/rooftop-bar-sai-gon/).
 
 ## Mẫu tin nhắn đặt bàn theo kiểu tối
 

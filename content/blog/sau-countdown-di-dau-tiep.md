@@ -4,8 +4,8 @@ description: "Sau countdown đi đâu lúc 00:15 đêm 31/12: quán mở khuya �
 keyword: "sau countdown đi đâu"
 date: 2026-12-25
 updated: 2026-12-25
-cover: /img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-02-topchill.webp
-coverAlt: "Sân khấu có dàn đèn chùm tia nhiều màu và vũ công tại Canalis Club, Sài Gòn, TopChill"
+cover: /img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-06-topchill.webp
+coverAlt: "Khói CO2 tím và pháo giấy trên sàn nhảy đông khách tại Cosmos Club, Hà Nội"
 tags: [Countdown, Sau nửa đêm, Đêm 31/12]
 city: hn
 bars: [cloud-sky-bar, cosmos-club, aplus-hanoi, weeknd-hanoi, canalis-club, drinking-va-healing, social-club-rooftop-bar, sky36]
@@ -50,9 +50,9 @@ Khu Hồ Gươm còn dính chuyện cấm đường. Năm ngoái Hà Nội cấm
 
 Giờ của Canalis có thể xê dịch nửa tiếng, nên càng phải gọi. Social Club ghi tiệc kéo đến khuya, chưa nói kết thúc lúc mấy giờ.
 
-![Sân khấu có dàn đèn chùm tia nhiều màu, vũ công và khách đứng quanh tại Canalis Club, Sài Gòn](/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-02-topchill.webp)
+![Tia laser nhiều màu quét qua sân khấu tròn có vũ công, khách đứng và ngồi quanh tại Canalis Club, Sài Gòn](/img/bars/sg/214-canalis-club/canalis-club-club-sai-gon-khong-gian-07-topchill.webp)
 
-*Sân khấu Canalis Club, đèn chùm tia nhiều màu và vũ công.*
+*Sân khấu giữa sàn của Canalis Club, laser nhiều màu quét qua đầu khách.*
 
 Pháo hoa Sài Gòn dự kiến 00:00–00:15 ngày 01/01/2027 ở 3 điểm bắn tầm cao. Năm ngoái hơn 20 tuyến đường trung tâm bị cấm từ 21:00 đến 01:00 (VnExpress), năm nay chưa thấy kế hoạch. Metro số 1 chạy đến 23:00 đêm 31/12 (báo SGGP). Có tin tàu chờ khách sau nửa đêm nhưng chưa chắc, nên đừng trông vào metro; chi tiết ở bài [đêm 31/12 về bằng gì](/blog/dem-31-12-ve-bang-gi/).
 

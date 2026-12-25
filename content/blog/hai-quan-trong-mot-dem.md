@@ -19,7 +19,7 @@ Muốn **đi hai quán trong một đêm**, đừng chọn hai quán giống nha
 
 Ăn trước đã. Bụng rỗng mà đi hai quán là cách nhanh nhất để hỏng cả đêm.
 
-Quán thoáng thường đi trước: rooftop hay sân hiên hợp đầu tối, quán nhạc sống với quán whisky thì để dành giờ khuya. Quán đóng sớm thường đi trước, trừ khi quán kia có nhạc bắt đầu muộn, như Carmen Bar ở lộ trình Sài Gòn bên dưới.
+Quán thoáng thường đi trước: rooftop hay sân hiên hợp đầu tối, quán nhạc sống với quán whisky thì để dành giờ khuya. Quán đóng sớm thường đi trước, trừ khi quán kia có nhạc bắt đầu muộn, như Carmen Bar ở lộ trình Sài Gòn bên dưới. Chọn quán đầu tối ở Sài Gòn thì xem [nhóm rooftop](/rooftop-bar-sai-gon/).
 
 Hai quán nên cùng quận cho khỏi lạc đường hay phải lái. Và dừng ở hai quán, đừng thêm quán thứ ba.
 

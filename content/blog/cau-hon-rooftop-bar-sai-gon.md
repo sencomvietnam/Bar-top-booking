@@ -79,7 +79,7 @@ Gọi 0838 000 222 để TopChill gửi yêu cầu cho bạn. Yêu cầu gửi q
 ## Câu hỏi thường gặp
 
 ### Quán nào ở Sài Gòn nhận setup cầu hôn?
-Chưa thấy quán rooftop nào ở Sài Gòn công bố gói cầu hôn. Social Club nói có hỗ trợ sắp xếp riêng cho dịp đặc biệt, nên gửi yêu cầu cụ thể cho từng quán.
+Chưa thấy quán rooftop nào ở Sài Gòn công bố gói cầu hôn. Social Club nói có hỗ trợ sắp xếp riêng cho dịp đặc biệt, nên gửi yêu cầu cụ thể cho từng quán. Cần quán dự phòng thì lọc ở trang [bar ở Sài Gòn](/bar-sai-gon/).
 
 ### Nên cầu hôn ở rooftop vào giờ nào?
 Nên đến sớm hơn hoàng hôn khoảng 30 phút vào một tối trong tuần: còn ánh sáng để chụp ảnh và dễ xin chỗ ngồi hơn cuối tuần.

@@ -22,7 +22,7 @@ author: "Ban biên tập TopChill"
 - **Phố Tây Bùi Viện, Phạm Ngũ Lão:** rooftop giá mềm, quán đông khách du lịch. Muốn ngồi cao ngắm thành phố thì có [The View Rooftop Bar](/bar/the-view-rooftop-bar/).
 - **Bình Thạnh, Thảo Điền:** Landmark 81 và các quán cocktail yên tĩnh hơn.
 
-Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Quận 1](/bar-quan-1/).
+Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Quận 1](/bar-quan-1/). Chỉ tìm sân thượng thì mở [danh sách rooftop Sài Gòn](/rooftop-bar-sai-gon/).
 
 ## Rooftop ngắm trung tâm Sài Gòn
 

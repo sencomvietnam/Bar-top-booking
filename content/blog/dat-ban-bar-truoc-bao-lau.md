@@ -42,9 +42,9 @@ Chưa chốt được ngày cũng cứ gọi hỏi tình trạng bàn. Tổng đ
 
 Hai quán nhỏ dưới đây có lời nhắc riêng.
 
-[Workshop14](/bar/workshop14/), Tây Hồ, Hà Nội, là quán cocktail nhỏ, tối giản, tối cuối tuần nên giữ chỗ trước. Quán mở 16:00 – 00:30, từ thứ Năm đến Chủ nhật mở đến 01:00. Quán có nghỉ thứ Hai hay không thì gọi 0838 000 222 hỏi. Mức chi tham khảo 350.000đ – 1.050.000đ mỗi người.
+[Workshop14](/bar/workshop14/), Tây Hồ, Hà Nội, là quán cocktail nhỏ, tối giản, tối cuối tuần nên giữ chỗ trước. Quán mở 16:00 – 00:30, từ thứ Năm đến Chủ nhật mở đến 01:00. Quán có nghỉ thứ Hai hay không thì gọi 0838 000 222 hỏi. Mức chi tham khảo 350.000đ – 1.050.000đ mỗi người. Quán hết chỗ thì xem [các cocktail bar khác ở Hà Nội](/cocktail-bar-ha-noi/).
 
-[Drinking & Healing](/bar/drinking-va-healing/) ở Quận 1, Sài Gòn, nằm trên tầng 2 một tòa nhà cũ, cũng nhỏ. Tối cuối tuần nên gọi 0838 000 222 giữ bàn trước. Quán mở 17:00 – 02:00, mức chi tham khảo 300.000đ – 1.000.000đ.
+[Drinking & Healing](/bar/drinking-va-healing/) ở Quận 1, Sài Gòn, nằm trên tầng 2 một tòa nhà cũ, cũng nhỏ. Tối cuối tuần nên gọi 0838 000 222 giữ bàn trước. Quán mở 17:00 – 02:00, mức chi tham khảo 300.000đ – 1.000.000đ. Hết bàn thì chọn quán khác trong [danh sách bar ở Sài Gòn](/bar-sai-gon/).
 
 Mức chi ở đây là TopChill ước tính cho ngày thường; đi dịp lễ nhớ hỏi lại.
 

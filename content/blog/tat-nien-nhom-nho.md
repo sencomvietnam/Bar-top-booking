@@ -26,7 +26,7 @@ Lúc gọi cứ báo số đông nhất có thể đến, ví dụ "8 đến 10 
 
 ## Mấy quán khác, ngồi ra sao
 
-Dưới đây là năm quán nữa, ba quán ở Hà Nội, hai quán ở Sài Gòn. Cỡ bàn thì bạn cứ hỏi theo số người của nhóm.
+Dưới đây là năm quán nữa, ba quán ở Hà Nội, hai quán ở Sài Gòn. Cỡ bàn thì bạn cứ hỏi theo số người của nhóm. Ở Sài Gòn mà muốn nhiều lựa chọn hơn thì xem [các bar Sài Gòn khác](/bar-sai-gon/).
 
 | Quán | Thành phố | Mức chi mỗi người |
 |---|---|---|

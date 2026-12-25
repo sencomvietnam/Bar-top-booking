@@ -73,7 +73,7 @@ Trước khi đi, gọi hỏi hôm đó khu ngoài trời có mở không và m�
 
 > “Tối [ngày] mình đi [số người] người, tới [Top of Hanoi/Lighthouse] khoảng [giờ]. Muốn ngồi [sát lan can/khuất gió]. Tối đó khu ngoài trời có mở không, mưa thì ngồi đâu, nhận gọi món tới mấy giờ, tổng tiền gồm thuế phí khoảng bao nhiêu?”
 
-Bạn so thêm các sân thượng khác ở bài [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/), xem lịch tiệc đêm giao thừa Dương lịch ở [countdown Hà Nội](/blog/countdown-ha-noi/). Quán kiểu khác có ở trang [bar Hà Nội](/bar-ha-noi/).
+Bạn so thêm các sân thượng khác ở bài [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/), xem lịch tiệc đêm giao thừa Dương lịch ở [countdown Hà Nội](/blog/countdown-ha-noi/). Quán kiểu khác có ở trang [bar Hà Nội](/bar-ha-noi/). Muốn ngồi trong nhà, uống ly pha kỹ thì xem [danh sách cocktail bar Hà Nội](/cocktail-bar-ha-noi/).
 
 ## Câu hỏi thường gặp
 
