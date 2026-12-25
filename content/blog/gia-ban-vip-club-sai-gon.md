@@ -30,7 +30,7 @@ Giá theo website của từng club, **chưa gồm VAT và phí dịch vụ** (D
 
 ## Weeknd SGN – bàn VIP đắt nhất danh sách
 
-[Weeknd SGN](/bar/weeknd-sgn/) ở tầng 3, 66 Huỳnh Thúc Kháng, Quận 1, club **hip-hop và R&B**, chỉ mở **thứ Sáu đến Chủ nhật**, 22:00 – 05:00.
+[Weeknd SGN](/bar/weeknd-sgn/) ở tầng 3 một tòa nhà tại Quận 1, club **hip-hop và R&B**, chỉ mở **thứ Sáu đến Chủ nhật**, thường 22:00 – 05:00, nên gọi hỏi lại.
 
 - Sofa: 5.990.000đ, 1–4 khách
 - Premium: 10.990.000đ, 1–8 khách
@@ -38,7 +38,7 @@ Giá theo website của từng club, **chưa gồm VAT và phí dịch vụ** (D
 
 ## Khu 13 Sài Gòn – có vé đứng giá mềm
 
-[Khu 13](/bar/khu-13-sai-gon/) trong hẻm 175 Phạm Ngũ Lão, Quận 1, club **underground techno, house**, mở 21:00 – 03:00. Đây là club hiếm hoi có hạng đứng giá thấp cho người đi ít.
+[Khu 13](/bar/khu-13-sai-gon/) ở khu Phạm Ngũ Lão, Quận 1, club **underground techno, house**, thường mở 21:00 – 03:00, nên gọi hỏi lại. Đây là club hiếm hoi có hạng đứng giá thấp cho người đi ít.
 
 - Standing: 759.000đ
 - Stage Area: 2.399.000đ
@@ -49,7 +49,7 @@ Khu VIP ở đây là **bàn sofa, không phải phòng kín**.
 
 ## Fetti Social Club – giá khác nhau theo ngày
 
-[Fetti](/bar/fetti-social-club/) ở 20 Nguyễn Công Trứ, Quận 1, không gian đỏ thẫm với cụm quả cầu gương, **giá bàn ngày thường chỉ bằng một nửa cuối tuần**:
+[Fetti](/bar/fetti-social-club/) ở Quận 1, không gian đỏ thẫm với cụm quả cầu gương, **giá bàn ngày thường chỉ bằng một nửa cuối tuần**:
 
 ![Không gian Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
 
@@ -63,7 +63,7 @@ Muốn tiết kiệm thì đi tối thứ Tư Ladies Night hoặc ngày trong tu
 
 ## District K – có phòng VIP cho tiệc
 
-[District K](/bar/district-k/) ở 30 Thủ Khoa Huân, gần chợ Bến Thành, tổ hợp gastrobar, beer club, lounge sức chứa khoảng 400 khách, mở 16:00 – 02:00.
+[District K](/bar/district-k/) gần chợ Bến Thành, tổ hợp gastrobar, beer club, lounge sức chứa khoảng 400 khách, thường mở 16:00 – 02:00, nên gọi hỏi lại.
 
 - Ngồi quầy bar: 300.000đ
 - Sofa Standard: 1,5 triệu
@@ -74,7 +74,7 @@ Hợp nhóm tổ chức sinh nhật, tiệc công ty vì có khu game bi-a, bón
 
 ## CINÉ Saigon và D-Rave – có VIP, hỏi giá qua tổng đài
 
-[CINÉ Saigon](/bar/cine-saigon/) ở 148 Cống Quỳnh, cải tạo từ rạp Thăng Long cũ, **sức chứa 800 khách**, có hạng bàn VIP Sofa. [D-Rave Club SGN](/bar/d-rave-club-sgn/) ở 11-21 Hàm Nghi, sức chứa khoảng 200 khách, có khu VIP Sofa cho nhóm lớn. Hai club này **không công bố giá bàn**, giá thay đổi theo DJ khách mời từng đêm.
+[CINÉ Saigon](/bar/cine-saigon/) ở Quận 1, cải tạo từ rạp Thăng Long cũ, **sức chứa 800 khách**, có hạng bàn VIP Sofa. [D-Rave Club SGN](/bar/d-rave-club-sgn/) ở Quận 1, sức chứa khoảng 200 khách, có khu VIP Sofa cho nhóm lớn. Hai club này **không công bố giá bàn**, giá thay đổi theo DJ khách mời từng đêm.
 
 ![Không gian D-Rave Club SGN, club ở Quận 1, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp)
 

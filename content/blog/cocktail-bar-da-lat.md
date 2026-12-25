@@ -11,7 +11,7 @@ city: dl
 bars: [gemination-eatery-va-bar, on-the-rocks-cocktail-bar, fox-s-den, the-balcony-speakeasy-bar, woody-classic-bar]
 author: "Ban biên tập TopChill"
 ---
-**Cocktail bar Đà Lạt** hợp nhất với tiết trời se lạnh: ly cocktail ấm, nhạc nhẹ, quầy bar nhỏ để trò chuyện. Nhiều quán đưa **nông sản Đà Lạt** vào ly, nhiều quán ẩn dưới hầm hoặc sau một quán cà phê. Bài này gom 5 quán cocktail ở trung tâm, phần lớn quanh đường Trương Công Định, chia theo phong cách, kèm địa chỉ và mức chi tham khảo.
+**Cocktail bar Đà Lạt** hợp nhất với tiết trời se lạnh: ly cocktail ấm, nhạc nhẹ, quầy bar nhỏ để trò chuyện. Nhiều quán đưa **nông sản Đà Lạt** vào ly, nhiều quán ẩn dưới hầm hoặc sau một quán cà phê. 5 quán bên dưới đều ở trung tâm, phần lớn quanh phố Trương Công Định, mỗi quán một phong cách và có mức chi tham khảo.
 
 Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà Lạt](/bar-da-lat/).
 
@@ -19,7 +19,7 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 ### Gemination Eatery & Bar
 
-[Gemination](/bar/gemination-eatery-va-bar/) ở 24 Trương Công Định, do đội On The Rocks vận hành, **dùng nhiều nông sản tươi Đà Lạt** trong cocktail. Không gian ấm cúng, ánh sáng dịu.
+[Gemination](/bar/gemination-eatery-va-bar/) nằm trên phố Trương Công Định, do đội On The Rocks vận hành, **dùng nhiều nông sản tươi Đà Lạt** trong cocktail. Không gian ấm cúng, ánh sáng dịu.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -27,7 +27,7 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 ### On The Rocks Cocktail Bar
 
-[On The Rocks](/bar/on-the-rocks-cocktail-bar/) là quán dạng hầm ở 69 Trương Công Định, mở từ cuối 2021, **cocktail pha theo sở thích từng khách**, nhiều món dùng nguyên liệu địa phương, thỉnh thoảng có đêm nhạc rock.
+[On The Rocks](/bar/on-the-rocks-cocktail-bar/) là quán dạng hầm trên phố Trương Công Định, mở từ cuối 2021, **cocktail pha theo sở thích từng khách**, nhiều món dùng nguyên liệu địa phương, thỉnh thoảng có đêm nhạc rock.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -43,7 +43,7 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 ### The Balcony Speakeasy Bar
 
-[The Balcony](/bar/the-balcony-speakeasy-bar/) ở 6 Quang Trung, **bên ngoài như quán cà phê**, bên trong tối với tông gỗ trầm, tầng trên có chỗ ngồi ngoài trời nhìn ra thành phố.
+[The Balcony](/bar/the-balcony-speakeasy-bar/) **bên ngoài như quán cà phê**, bên trong tối với tông gỗ trầm, tầng trên có chỗ ngồi ngoài trời nhìn ra thành phố. Quán có thể đã dời chỗ, nên gọi 0838 000 222 hỏi lại địa chỉ và giờ trước khi đến.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -53,7 +53,7 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 ### Woody Classic Bar
 
-[Woody Classic Bar](/bar/woody-classic-bar/) ở 6 Nguyễn Chí Thanh, gần hồ Xuân Hương, phong cách cổ điển, **yên tĩnh, lãng mạn với jazz hoặc acoustic**, hợp cặp đôi.
+[Woody Classic Bar](/bar/woody-classic-bar/) gần hồ Xuân Hương, phong cách cổ điển, **yên tĩnh, lãng mạn với jazz hoặc acoustic**, hợp cặp đôi.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -61,13 +61,13 @@ Xem thêm [cocktail bar Đà Lạt](/cocktail-bar-da-lat/) và bài [bar Đà L�
 
 ## So sánh nhanh
 
-| Quán | Địa chỉ | Phong cách | Mức chi tham khảo |
+| Quán | Khu vực | Phong cách | Mức chi tham khảo |
 |---|---|---|---|
-| Gemination | 24 Trương Công Định | Nông sản Đà Lạt | Từ 300k/người |
-| On The Rocks | 69 Trương Công Định | Hầm, pha theo khẩu vị | Từ 300k/người |
+| Gemination | Trương Công Định | Nông sản Đà Lạt | Từ 300k/người |
+| On The Rocks | Trương Công Định | Hầm, pha theo khẩu vị | Từ 300k/người |
 | Fox's Den | Hẻm trung tâm | Speakeasy hầm | Từ 300k/người |
-| The Balcony | 6 Quang Trung | Speakeasy, view phố | Từ 400k/người |
-| Woody Classic | 6 Nguyễn Chí Thanh | Jazz, hẹn hò | Từ 300k/người |
+| The Balcony | Gọi hỏi địa điểm | Speakeasy, view phố | Từ 400k/người |
+| Woody Classic | Gần hồ Xuân Hương | Jazz, hẹn hò | Từ 300k/người |
 
 Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
 
@@ -78,7 +78,7 @@ Quán cocktail Đà Lạt thường nhỏ, cuối tuần dễ hết chỗ. Gọi
 
 ## Kinh nghiệm đi cocktail bar Đà Lạt
 
-1. **Đi một vòng Trương Công Định:** On The Rocks và Gemination cách nhau vài bước chân.
+1. **Đi một vòng phố Trương Công Định:** On The Rocks và Gemination cách nhau vài bước chân.
 2. **Ngồi quầy bar** và kể bartender bạn thích vị gì, nhiều quán pha theo yêu cầu.
 3. **Mang áo ấm:** đêm Đà Lạt lạnh, nhất là ngồi ngoài trời ở The Balcony.
 4. **Quán hầm ít chỗ:** Fox's Den, On The Rocks nên đặt trước cuối tuần.
@@ -96,7 +96,7 @@ Gemination Eatery & Bar dùng nhiều nông sản tươi Đà Lạt. On The Rock
 
 ### Đà Lạt có quán speakeasy nào?
 
-Fox's Den (hầm trong hẻm trung tâm) và The Balcony Speakeasy Bar (6 Quang Trung, bên ngoài như quán cà phê).
+Fox's Den (hầm trong hẻm trung tâm) và The Balcony Speakeasy Bar (bên ngoài như quán cà phê, nên gọi hỏi lại địa điểm trước khi đi).
 
 ### Đi cocktail bar Đà Lạt hết bao nhiêu tiền?
 

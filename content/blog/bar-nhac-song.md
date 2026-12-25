@@ -10,7 +10,7 @@ tags: [Nhạc sống, Acoustic, Pub]
 bars: [saigon-saigon-rooftop-bar, rooftop-garden-bar-rex-hotel, on-the-radio-bar, esco-beach-bar-lounge-va-restaurant, the-cheeky-traveller-english-pub-va-bar, luna-bar, fang-pub]
 author: "Ban biên tập TopChill"
 ---
-**Bar nhạc sống** là nơi bạn vừa uống vừa nghe ban nhạc chơi ngay trước mặt: rock, ballad, nhạc xưa, acoustic hay country, khác hẳn không khí DJ ở club. Bài này gom 7 quán có nhạc sống theo thông tin quán công bố, từ rooftop khách sạn ở Sài Gòn đến pub ở Phú Quốc, Vũng Tàu, kèm khu vực và mức chi tham khảo. Muốn nghe jazz thì xem riêng bài [jazz bar](/blog/jazz-bar/).
+**Bar nhạc sống** là nơi bạn vừa uống vừa nghe ban nhạc chơi ngay trước mặt: rock, ballad, nhạc xưa, acoustic hay country, khác hẳn không khí DJ ở club. Có 7 quán để bạn chọn, từ rooftop khách sạn ở Sài Gòn đến pub ở Phú Quốc, Vũng Tàu, kèm khu vực và mức chi tham khảo. Muốn nghe jazz thì xem riêng bài [jazz bar](/blog/jazz-bar/).
 
 Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-sai-gon/), [bar Đà Nẵng](/bar-da-nang/) hoặc [bar Vũng Tàu](/bar-vung-tau/).
 
@@ -36,7 +36,7 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 
 [On The Radio Bar](/bar/on-the-radio-bar/) ở Hải Châu, chủ đề radio cổ, đèn vàng ấm, **ban nhạc chơi rock, ballad, nhạc Anh và nhạc Việt**, có đêm open mic.
 
-- Giờ mở cửa: 19:00 – 02:00
+- Giờ mở cửa: 19:30 – 02:00
 - Mức chi tham khảo: từ 350.000đ/người
 
 ![Sân khấu ban nhạc tại On The Radio Bar, Đà Nẵng](/img/bars/dn/65-on-the-radio-bar/on-the-radio-bar-pub-da-nang-khong-gian-01-topchill.webp)
@@ -57,9 +57,9 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 
 ### Luna Bar (Phú Quốc)
 
-[Luna Bar](/bar/luna-bar/) ở Dương Đông, sân vườn, bàn bi-a và **nhạc sống**, mở từ tối đến gần sáng.
+[Luna Bar](/bar/luna-bar/) ở Dương Đông, sân vườn, bàn bi-a và **nhạc sống**, mở từ tối đến khuya.
 
-- Giờ mở cửa: 20:00 – 03:00
+- Giờ mở cửa: thường từ 20:00 đến gần sáng, nên gọi hỏi lại
 - Mức chi tham khảo: từ 400.000đ/người
 
 ![Khu sân vườn Luna Bar, pub Phú Quốc về đêm](/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp)
@@ -83,7 +83,7 @@ Muốn xem hết quán theo thành phố, bạn mở trang [bar Sài Gòn](/bar-
 | On The Radio Bar | Đà Nẵng | Rock, ballad, open mic | Từ 350k/người |
 | The Cheeky Traveller | Phú Quốc | Nhạc sống mỗi tối | Từ 300k/người |
 
-Lịch nhạc theo thông tin quán công bố, có thể thay đổi. Gọi tổng đài để xác nhận tối nay có ban nhạc trước khi đi.
+Lịch nhạc có thể thay đổi theo ngày. Gọi tổng đài để xác nhận tối nay có ban nhạc trước khi đi.
 
 :::cta
 Giữ bàn gần sân khấu tối nay
