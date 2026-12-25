@@ -1,6 +1,7 @@
 ---
 title: "Bar Cần Thơ: 8 club, sky bar, quán bia Ninh Kiều nên đi"
-description: "Bar Cần Thơ nào đáng đi? 8 club, beer club, sky bar và quán cocktail ở Ninh Kiều kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
+seoTitle: "Bar Cần Thơ: 8 quán cocktail, sky bar, club, giá từ 300k"
+description: "8 bar Cần Thơ ở Ninh Kiều: Déjà Vu pha cocktail, Iris Sky Bar ngắm phố, 777 Club có DJ. Khu vực, mức chi từ 300k/người và cách đặt bàn không cần cọc."
 keyword: "bar cần thơ"
 date: 2026-11-12
 updated: 2026-12-25
