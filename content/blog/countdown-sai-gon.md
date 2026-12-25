@@ -111,7 +111,7 @@ Smart casual là vào được Chill Skybar: không áo ba lỗ, không dép lê
 
 ### Đón giao thừa ở rooftop Sài Gòn xong, sang club tiếp có kịp không?
 
-Kịp, nếu club còn nhận khách. Tiệc ở CINÉ Saigon kéo tới 04:00, còn Canalis Club và D-Rave Club SGN ngày thường đóng lúc 03:30 và 04:00. Nên hỏi club giờ vào cửa trước khi mua vé rooftop.
+Kịp, nếu club còn nhận khách. Tiệc ở CINÉ Saigon kéo tới 04:00, còn Canalis Club và D-Rave Club SGN ngày thường đóng lúc 03:30 và 04:00. Nên hỏi club giờ vào cửa trước khi mua vé rooftop. Có sẵn gợi ý [sau countdown đi đâu tiếp](/blog/sau-countdown-di-dau-tiep/) và [ăn tối trước countdown](/blog/an-toi-truoc-countdown/).
 
 ### Tối 01/01/2027 ở trung tâm Sài Gòn còn gì xem không?
 
