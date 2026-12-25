@@ -1408,12 +1408,13 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
     <div class="community">
       <div class="groups" id="groups"></div>
       <div class="chat">
-        <div class="chat-head"><span class="gi" id="chatIcon"></span><h3 id="chatTitle">Hội Rooftop Hà Nội</h3><span class="online">Hội thoại mẫu</span></div>
+        <div class="chat-head"><span class="gi" id="chatIcon"></span><h3 id="chatTitle">Hội Rooftop Hà Nội</h3><span class="online">Chỉ mình bạn thấy</span></div>
         <div class="msgs" id="msgs"></div>
-        <form class="chat-in" id="chatForm"><input id="chatInput" maxlength="500" placeholder="Nhắn gì đó cho hội… (vd: tối nay ai đi Mộc không?)" autocomplete="off"><button class="btn btn-gold btn-sm" type="submit">Gửi</button></form>
+        <form class="chat-in" id="chatForm"><input id="chatInput" maxlength="500" placeholder="Nhắn gì đó cho hội…" autocomplete="off"><button class="btn btn-gold btn-sm" type="submit">Gửi</button></form>
+        <p class="muted" style="font-size:12px;padding:0 14px 12px;margin:0">Tin bạn gõ ở đây chỉ hiện trên máy của bạn, chưa gửi cho ai.</p>
       </div>
       <div>
-        <div class="eyebrow" style="margin-bottom:10px">Review mẫu</div>
+        <div class="eyebrow" style="margin-bottom:10px">Review của khách</div>
         <div class="reviews-feed" id="reviewsFeed"></div>
       </div>
     </div>
@@ -1456,7 +1457,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
   <section class="block"><div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Miễn phí lên sàn</div><h2>Đăng ký bar của bạn</h2></div></div>
     <form class="reg" id="regForm" novalidate>
-      <div class="field"><label for="regName">Tên bar</label><input id="regName" maxlength="80" placeholder="VD: Saigon 52 Rooftop" required></div>
+      <div class="field"><label for="regName">Tên bar</label><input id="regName" maxlength="80" placeholder="VD: tên quán của bạn" required></div>
       <div class="field"><label for="regCity">Thành phố</label><select id="regCity"></select></div>
       <div class="field"><label for="regPhone">Số điện thoại / Zalo</label><input id="regPhone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="09xx xxx xxx" required></div>
       <button class="btn btn-gold" type="submit" id="regBtn">Gửi đăng ký</button>
@@ -1535,24 +1536,6 @@ const cityName=id=>CITIES.find(c=>c.id===id)?.name||'';
 
 const KTV=[];
 const BARS=[
- {id:1,name:'Mộc Sky Bar',city:'hn',area:'Tây Hồ',type:'Rooftop',rating:4.8,reviews:1240,price:[350,700],deal:20,bonus:'Tặng 1 chai Chivas 18 cho bàn VIP từ 5 triệu',boost:'top',hue:42,music:'Deep house · R&B',dress:'Smart casual',hours:'18:00 – 02:00',addr:'Tầng 26, phố Trích Sài',desc:'View toàn cảnh Hồ Tây 360°, DJ quốc tế cuối tuần. Bar rooftop được đặt nhiều nhất Hà Nội 3 tháng liên tiếp.',gpct:15},
- {id:2,name:'Ngõ Nhỏ Cocktail',city:'hn',area:'Hoàn Kiếm',type:'Cocktail bar',rating:4.7,reviews:860,price:[180,350],deal:15,bonus:'Free 2 cocktail signature cho nhóm từ 4 người',boost:'hot',hue:300,music:'Jazz-hop · Soul',dress:'Tự do',hours:'17:00 – 01:00',addr:'Ngõ Hàng Bạc',desc:'Bar giấu mình trong ngõ phố cổ, 12 ghế quầy, bartender từng thi World Class. Hợp hẹn hò và nhóm nhỏ.',gpct:10},
- {id:3,name:'Tạ Hiện Underground',city:'hn',area:'Hoàn Kiếm',type:'Club',rating:4.5,reviews:2100,price:[250,600],deal:10,bonus:'Tặng tháp bia 3L cho bàn từ 6 người',boost:null,hue:190,music:'EDM · Hip-hop',dress:'Tự do',hours:'21:00 – 04:00',addr:'Phố Tạ Hiện',desc:'Club hầm 400 chỗ, âm thanh Funktion-One, line-up DJ đổi mỗi tối. Cuối tuần luôn kín bàn trước 23h.',gpct:20},
- {id:4,name:'Hồ Tây Sunset Lounge',city:'hn',area:'Tây Hồ',type:'Lounge',rating:4.6,reviews:540,price:[300,600],deal:15,bonus:'Tặng khay tapas cho bàn check-in trước 20:00',boost:null,hue:20,music:'Chill · Acoustic',dress:'Smart casual',hours:'16:00 – 00:00',addr:'Đường Nguyễn Đình Thi',desc:'Lounge sát mặt hồ, ngắm hoàng hôn với cocktail và tapas. Có acoustic live tối thứ 5 và chủ nhật.',gpct:20},
- {id:5,name:'Saigon 52 Rooftop',city:'sg',area:'Quận 1',type:'Rooftop',rating:4.9,reviews:3400,price:[400,900],deal:20,bonus:'Tặng 1 chai Macallan 12 cho bàn VIP',boost:'top',hue:210,music:'House · Afro · Hip-hop',dress:'Smart casual, không dép lê',hours:'18:00 – 02:00',addr:'Tầng 52, phố đi bộ Nguyễn Huệ',desc:'Rooftop cao nhất Sài Gòn, view sông và skyline Landmark. Bar có điểm đánh giá cao nhất toàn hệ thống.',gpct:15},
- {id:6,name:'Bùi Viện Neon Club',city:'sg',area:'Quận 1',type:'Club',rating:4.4,reviews:2800,price:[200,500],deal:10,bonus:'Free vào cửa + 1 shot chào mừng mỗi khách',boost:'hot',hue:330,music:'EDM · Vinahouse',dress:'Tự do',hours:'21:00 – 05:00',addr:'Phố Tây Bùi Viện',desc:'Club 3 tầng ngay phố Tây, sàn mở đến 5h sáng. Hợp nhóm đông muốn quẩy tới bến.',gpct:20},
- {id:7,name:'Thảo Điền Garden Bar',city:'sg',area:'Thủ Đức',type:'Garden bar',rating:4.7,reviews:920,price:[250,500],deal:15,bonus:'Tặng khay tapas cho bàn từ 4 người',boost:null,hue:120,music:'Indie · Lo-fi',dress:'Tự do',hours:'17:00 – 01:00',addr:'Đường Xuân Thuỷ, Thảo Điền',desc:'Sân vườn 600m², nhiều cây, bia craft và cocktail trái cây. Hợp tụ tập tối thứ 6 không ồn ào.',gpct:10},
- {id:8,name:'Bến Nghé Jazz House',city:'sg',area:'Quận 1',type:'Jazz bar',rating:4.8,reviews:610,price:[300,600],deal:10,bonus:'Tặng 1 ly whisky sour cho mỗi khách đặt trước',boost:null,hue:40,music:'Jazz live mỗi tối',dress:'Smart casual',hours:'19:00 – 01:00',addr:'Đường Lê Lợi',desc:'Ban nhạc jazz live 21:00 mỗi tối, 180 chỗ. Dàn whisky hơn 120 chai.',gpct:10},
- {id:9,name:'Mỹ Khê Beach Club',city:'dn',area:'Sơn Trà',type:'Beach club',rating:4.7,reviews:1500,price:[300,700],deal:20,bonus:'Tặng bucket 6 chai bia cho bàn từ 4 người',boost:'top',hue:185,music:'Tropical house · Pool party',dress:'Beachwear',hours:'15:00 – 02:00',addr:'Bãi biển Mỹ Khê',desc:'Beach club sát biển, hồ bơi vô cực, DJ từ 20h. Pool party mỗi thứ 7.',gpct:15},
- {id:10,name:'Cầu Rồng Sky Lounge',city:'dn',area:'Hải Châu',type:'Rooftop',rating:4.6,reviews:780,price:[350,650],deal:15,bonus:'Tặng 1 chai vang cho cặp đôi',boost:null,hue:10,music:'R&B · Chill',dress:'Smart casual',hours:'18:00 – 01:00',addr:'Tầng 36, đường Bạch Đằng',desc:'Ngắm cầu Rồng phun lửa 21h thứ 7, chủ nhật ngay từ bàn. Cocktail theo mùa.',gpct:15},
- {id:11,name:'Trần Phú Sea Lounge',city:'nt',area:'Lộc Thọ',type:'Lounge',rating:4.5,reviews:430,price:[250,500],deal:15,bonus:'Free khay hải sản nướng cho bàn từ 6',boost:null,hue:200,music:'Chill · Live band',dress:'Tự do',hours:'17:00 – 01:00',addr:'Đường Trần Phú',desc:'Lounge mặt biển, gió thổi suốt đêm, live band Philippines từ 21h.',gpct:10},
- {id:12,name:'Sương Mù Whisky Bar',city:'dl',area:'Phường 1',type:'Whisky bar',rating:4.9,reviews:390,price:[200,450],deal:10,bonus:'Tặng tasting set 3 loại whisky cho bàn đặt trước',boost:null,hue:30,music:'Blues · Acoustic',dress:'Ấm áp, tự do',hours:'18:00 – 00:00',addr:'Dốc Nhà Làng',desc:'Lò sưởi, 200 chai whisky, nhạc blues. Chỗ ngồi hợp tối lạnh Đà Lạt.',gpct:10},
- {id:13,name:'Sunset Sành Beach Bar',city:'pq',area:'Dương Đông',type:'Beach club',rating:4.8,reviews:1100,price:[300,700],deal:20,bonus:'Tặng 1 chai vang sủi cho cặp đôi, bucket bia cho nhóm',boost:'hot',hue:350,music:'Sunset session · House',dress:'Beachwear',hours:'15:00 – 01:00',addr:'Bãi Trường',desc:'Hoàng hôn đẹp nhất Phú Quốc, sunset session 17:30 mỗi ngày, fire show cuối tuần.',gpct:20},
- {id:14,name:'Cát Bi Pub & Grill',city:'hp',area:'Ngô Quyền',type:'Pub',rating:4.4,reviews:320,price:[150,300],deal:10,bonus:'Tặng khay nướng cho bàn từ 4',boost:null,hue:90,music:'Rock · Bóng đá',dress:'Tự do',hours:'17:00 – 01:00',addr:'Đường Lê Hồng Phong',desc:'Pub chiếu bóng đá màn hình lớn, bia tươi, đồ nướng. Hợp hội anh em.',gpct:15},
- {id:15,name:'Bãi Sau Beach Pub',city:'vt',area:'Phường 2',type:'Pub',rating:4.3,reviews:280,price:[150,350],deal:15,bonus:'Free 1 tháp bia cho bàn từ 8 người',boost:null,hue:170,music:'Pop · Live acoustic',dress:'Tự do',hours:'16:00 – 01:00',addr:'Đường Thuỳ Vân',desc:'Pub bãi biển, bàn ngoài trời, acoustic cuối tuần. Giá mềm nhất Vũng Tàu.',gpct:10},
- {id:16,name:'Ninh Kiều Night Lounge',city:'ct',area:'Ninh Kiều',type:'Lounge',rating:4.5,reviews:210,price:[200,400],deal:15,bonus:'Tặng 2 cocktail cho bàn đặt trước 20h',boost:null,hue:270,music:'R&B · Chill',dress:'Smart casual',hours:'18:00 – 01:00',addr:'Bến Ninh Kiều',desc:'Lounge ven sông Hậu, view bến Ninh Kiều về đêm.',gpct:15},
- {id:17,name:'Bãi Cháy Marina Club',city:'ql',area:'Bãi Cháy',type:'Club',rating:4.4,reviews:260,price:[250,500],deal:10,bonus:'Tặng tháp bia 3L cho nhóm từ 6',boost:null,hue:230,music:'EDM · Vinahouse',dress:'Tự do',hours:'21:00 – 03:00',addr:'Bến du thuyền Bãi Cháy',desc:'Club lớn nhất Hạ Long, ngay bến du thuyền. Hợp nhóm du lịch.',gpct:20},
- {id:18,name:'Huế Night Garden',city:'hue',area:'Phú Hội',type:'Garden bar',rating:4.6,reviews:190,price:[150,300],deal:15,bonus:'Tặng khay nem lụi cho bàn từ 4',boost:null,hue:110,music:'Acoustic · Indie',dress:'Tự do',hours:'17:00 – 00:00',addr:'Đường Phạm Ngũ Lão',desc:'Sân vườn yên tĩnh bên bờ sông Hương, cocktail hương trà và nhạc acoustic.',gpct:10},
 ];
 const pad=n=>String(n).padStart(2,'0');
 /* Khung giờ: mở cửa → đóng cửa, 2 giờ đầu là giờ vàng */
@@ -1571,8 +1554,6 @@ const MENU={
  'Whisky bar':[['Tasting set 3 loại',290],['Lagavulin 16',3200],['Nikka from the barrel',2100],['Highball',150]],
  'Garden bar':[['Bia craft Pasteur',110],['Cocktail trái cây',160],['Tapas set',300],['Vang vải',750]],
 };
-const REVIEWERS=[['Minh Trí','Gold'],['Hà Linh','Platinum'],['Quốc Bảo','Silver'],['Thu Trang','Gold'],['Đức Anh','Newbie'],['Ngọc Mai','Gold'],['Hoàng Nam','Silver'],['Khánh Vy','Platinum']];
-const REVIEW_TEXT=['Bàn đẹp đúng như đặt, nhân viên ra đón tận cửa. Rượu tặng có thật, không phải chiêu trò.','Đặt giờ vàng 18h được giảm thêm 15%, cộng hạng Gold nữa là bớt gần 1 triệu cho nhóm 6 người.','Nhạc hay, âm thanh ổn, giá hơi cao nhưng xứng đáng. Sẽ quay lại.','Check-in QR nhanh, không phải xếp hàng. Dùng 600 điểm trừ luôn 300k vào bill.','Bartender ok, cocktail signature khá đỉnh. Chỗ ngồi hơi chật tối thứ 7.','Đi hẹn hò hợp. Có góc chụp ảnh đẹp, bill có giảm giá thành viên.'];
 const GROUPS=[
  {id:'g1',name:'Hội Rooftop Hà Nội',hue:42,ico:'HN'},
  {id:'g2',name:'Sài Gòn By Night',hue:210,ico:'SG'},
@@ -1580,14 +1561,7 @@ const GROUPS=[
  {id:'g4',name:'Whisky Lovers VN',hue:30,ico:'W'},
  {id:'g5',name:'Hội Đi Bar Một Mình',hue:300,ico:'1'},
 ];
-const MSGS={
- g1:[['Minh Trí','Gold','Tối nay ai đi Mộc không? Giờ vàng 18–20h giảm thêm 15%, bàn VIP còn 2 slot.','17:02'],['Hà Linh','Platinum','Mình đặt 19h rồi, bàn gần DJ. Ai đi thì ghép bàn cho vui.','17:04'],['Đức Anh','Newbie','Hồ Tây Sunset Lounge giờ vàng là mấy giờ mọi người?','17:05'],['Ngọc Mai','Gold','16–18h bạn ơi, giảm thêm 20%. Mai thứ 5 có acoustic, đi sớm là được.','17:06'],['Quốc Bảo','Silver','Tạ Hiện Underground tối qua line-up đỉnh, nhưng 23h là kín bàn, nhớ đặt trước.','17:10']],
- g2:[['Khánh Vy','Platinum','Saigon 52 tối nay có guest DJ từ Bangkok, ai chưa đặt thì nhanh.','20:41'],['Hoàng Nam','Silver','Bùi Viện Neon vẫn free vào cửa chứ? Nhóm mình 8 người.','20:45'],['Thu Trang','Gold','Free + 1 shot mỗi người nhé, mình vừa đi hôm qua. Tháp bia 3L 550k.','20:46'],['Minh Trí','Gold','Thảo Điền Garden hợp ngồi chill, không ồn. Tapas tặng kèm ngon.','20:52']],
- g3:[['Ngọc Mai','Gold','Mỹ Khê Beach Club pool party thứ 7 này, bucket bia tặng cho bàn 4 người.','19:30'],['Đức Anh','Newbie','Cầu Rồng Sky Lounge xem phun lửa từ bàn luôn hả?','19:33'],['Hà Linh','Platinum','Đúng rồi, tầng 36 nhìn thẳng. Đặt bàn sát kính nhé.','19:35']],
- g4:[['Quốc Bảo','Silver','Sương Mù Đà Lạt có Lagavulin 16 giá 3.2tr, rẻ hơn Hà Nội.','18:20'],['Khánh Vy','Platinum','Tasting set 290k 3 loại, đáng thử cho người mới.','18:25'],['Minh Trí','Gold','Bến Nghé Jazz House dàn whisky 120 chai, nhạc live hay, hợp tối thứ 4.','18:40']],
- g5:[['Thu Trang','Gold','Đi bar một mình thì Ngõ Nhỏ Cocktail là nhất, ngồi quầy nói chuyện với bartender.','22:10'],['Hoàng Nam','Silver','Mình hay ngồi Hồ Tây Sunset Lounge, ghế đơn view hồ, không ai làm phiền.','22:14']],
-};
-const FEED=[['Minh T.','vừa đặt bàn VIP giờ vàng tại','Mộc Sky Bar','Hà Nội'],['Hà L.','vừa nhận','1 chai Macallan 12','Saigon 52 Rooftop'],['Quốc B.','vừa đổi','1.000 điểm = 500.000đ','về Momo'],['Ngọc M.','lên hạng','Gold','Tích 2.000 điểm'],['Đức A.','vừa đặt bàn tại','Bùi Viện Neon Club','Sài Gòn'],['Thu T.','vừa review 5★','Sunset Sành Beach Bar','Phú Quốc'],['Khánh V.','vừa dùng 800 điểm trừ bill tại','Tạ Hiện Underground','Hà Nội']];
+const MSGS={g1:[],g2:[],g3:[],g4:[],g5:[]}; /* tin khách gõ chỉ nằm trên máy họ, không có tin dựng sẵn */
 
 const PT=500;            // 1 điểm = 500đ
 const PT_CAP=.3;         // trừ bill tối đa 30%
@@ -1597,7 +1571,7 @@ const USER={name:'Khách',tier:'Guest',tierPct:0,points:0,guest:true,phone:'',id
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 const GUEST_NO=(()=>{let n=LS.get('topchill-guest-no',0);if(!n){n=1000+Math.floor(Math.random()*9000);LS.set('topchill-guest-no',n)}return n})();
 const DEMO_PHONE='0900000000';
-const DEMO_PTS=[['Đặt bàn Saigon 52 Rooftop','24/10',118],['Trừ bill tại Mộc Sky Bar','11/10',-400],['Đặt bàn Mộc Sky Bar','11/10',150],['Đổi điểm về Momo','05/10',-1000],['Đặt bàn Ngõ Nhỏ Cocktail','03/10',36],['Thưởng lên hạng Gold','28/09',500]];
+const DEMO_PTS=[];
 const escH=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const fmt=n=>n.toLocaleString('vi-VN');
 const money=k=>fmt(Math.round(k*1000))+'đ';
@@ -1834,7 +1808,6 @@ function openBar(id,time,fromRoute){
   cur=BARS.find(b=>b.id===id);if(!cur)return;
   if(!fromRoute){const p='/bar/'+slugOf(cur)+'/';if(location.pathname!==p){barFrom=location.pathname+location.search;history.pushState({bar:1,pushed:1},'',p)}}
   bk={name:bk.name||'',phone:bk.phone||(USER.phone||''),table:'normal',guests:4,spend:cur.priceKnown===false?2000:Math.round((cur.price[0]+cur.price[1])/2*4/100)*100,time:time||cur.slots[Math.min(3,cur.slots.length-1)],usePts:false,pts:0,day:0,date:new Date().toISOString().slice(0,10),more:false,note:''};
-  const rv=[0,1,2].map(i=>{const r=REVIEWERS[(id+i*3)%REVIEWERS.length];return `<div class="review"><span class="avatar">${r[0].split(' ').map(w=>w[0]).join('')}</span><div><div class="who">${r[0]}<span class="tier-tag">${r[1]}</span></div><div class="stars">${'★'.repeat(5-(i%2))}${'☆'.repeat(i%2)}</div><p>${REVIEW_TEXT[(id+i)%REVIEW_TEXT.length]}</p></div></div>`}).join('');
   document.getElementById('sheet').innerHTML=`
     <div class="sheet-art${cur.images&&cur.images.length?' has-real':''}">${cur.images&&cur.images.length?heroStage(cur.images[0],cur.name):barImg(cur,1400)}<button class="close" id="closeM" aria-label="Đóng">✕</button><button type="button" class="share-bar" id="shareBar" aria-label="Gửi link bar này">🔗 Gửi link</button>
       <div class="sheet-title"><div class="badges" style="position:static;margin-bottom:8px">${cur.boost==='top'?'<span class="badge top">★ Top '+cityName(cur.city)+'</span>':''}${cur.boost==='hot'?'<span class="badge hot">Hot</span>':''}<span class="badge type">${cur.type}</span></div><h2>${cur.name}</h2>
@@ -2011,7 +1984,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!document.getElementById('authModal').hidden){closeAuth();return}closeM()}if(e.key==='Enter'&&e.target.dataset?.id&&e.target.matches?.('.card,.rk1,.rk-row'))openBar(+e.target.dataset.id)});
 
 /* ---------- MEMBER ---------- */
-const DEMO_HIST=[{bar:'Saigon 52 Rooftop',hue:210,date:'24/10 · 21:00',st:'done',save:1180},{bar:'Mộc Sky Bar',hue:42,date:'11/10 · 18:00 ⚡',st:'done',save:1700},{bar:'Ngõ Nhỏ Cocktail',hue:300,date:'03/10 · 20:00',st:'done',save:360}];
+const DEMO_HIST=[];
 const HIST=[],PTS_HIST=[];
 function renderHist(){if(!HIST.length){document.getElementById('hist').innerHTML='<div class="hist-empty">Chưa có lần đặt bàn nào. Chọn bar ở mục Khám phá để đặt bàn đầu tiên.</div>';return}document.getElementById('hist').innerHTML=HIST.map(h=>`<div class="hist-item"><div class="sq" style="background:linear-gradient(135deg,hsl(${h.hue} 80% 55%),hsl(${(h.hue+60)%360} 80% 35%))"></div><div><b>${h.bar}</b><div class="muted" style="font-size:12.5px">${h.date} · tiết kiệm <span class="num">${money(h.save)}</span></div></div><span class="st ${h.st}">${h.st==='done'?'Đã đến':'Sắp tới'}</span></div>`).join('')}
 function renderPtsHist(){if(!PTS_HIST.length){document.getElementById('ptsHist').innerHTML='<div class="hist-empty">'+(USER.guest?'Đăng ký để bắt đầu tích điểm. Tặng ngay 100 điểm.':'Chưa có giao dịch điểm.')+'</div>';return}document.getElementById('ptsHist').innerHTML=PTS_HIST.slice(0,7).map(p=>`<div class="kv"><span>${p[0]}<br><small class="muted">${p[1]}</small></span><b class="num ${p[2]>0?'plus':'minus'}">${p[2]>0?'+':''}${fmt(p[2])} điểm</b></div>`).join('')}
@@ -2036,22 +2009,18 @@ function renderPtsHist(){if(!PTS_HIST.length){document.getElementById('ptsHist')
 /* ---------- COMMUNITY ---------- */
 let curG='g1';
 function renderGroups(){
-  document.getElementById('groups').innerHTML=GROUPS.map(g=>`<button class="group ${g.id===curG?'on':''}" data-g="${g.id}"><span class="gi" style="background:hsl(${g.hue} 70% 22%);color:hsl(${g.hue} 90% 75%)">${g.ico}</span><span><b>${g.name}</b><small>Hội thoại mẫu</small></span></button>`).join('');
+  document.getElementById('groups').innerHTML=GROUPS.map(g=>`<button class="group ${g.id===curG?'on':''}" data-g="${g.id}"><span class="gi" style="background:hsl(${g.hue} 70% 22%);color:hsl(${g.hue} 90% 75%)">${g.ico}</span><span><b>${g.name}</b><small>Hội nhóm</small></span></button>`).join('');
   document.getElementById('groups').onclick=e=>{const b=e.target.closest('.group');if(b){curG=b.dataset.g;renderGroups();renderChat()}};
 }
 function renderChat(mode){
   const g=GROUPS.find(x=>x.id===curG);document.getElementById('chatTitle').textContent=g.name;
   const ic=document.getElementById('chatIcon');ic.style.background=`hsl(${g.hue} 70% 22%)`;ic.style.color=`hsl(${g.hue} 90% 75%)`;ic.textContent=g.ico;
-  const el=document.getElementById('msgs');el.innerHTML=MSGS[curG].map(m=>`<div class="msg ${m[0]===USER.name?'me':''}"><span class="avatar">${escH(m[0].split(' ').map(w=>w[0]).join(''))}</span><div class="b"><small>${escH(m[0])} <b>· ${escH(m[1])}</b> · ${escH(m[3])}</small>${escH(m[2])}</div></div>`).join('');el.scrollTop=el.scrollHeight;
+  const el=document.getElementById('msgs');el.innerHTML=!MSGS[curG].length?'<div class="hist-empty">Chưa có tin nhắn nào. Muốn tìm người đi cùng, bạn đăng ở trang <a href="/ghep-ban/" style="color:var(--gold2);text-decoration:underline">Ghép bàn</a>.</div>':MSGS[curG].map(m=>`<div class="msg ${m[0]===USER.name?'me':''}"><span class="avatar">${escH(m[0].split(' ').map(w=>w[0]).join(''))}</span><div class="b"><small>${escH(m[0])} <b>· ${escH(m[1])}</b> · ${escH(m[3])}</small>${escH(m[2])}</div></div>`).join('');el.scrollTop=el.scrollHeight;
   const ms=[...el.querySelectorAll('.msg')];(mode==='last'?ms.slice(-1):ms).forEach((m,i)=>{m.style.setProperty('--i',mode==='last'?0:i);m.classList.add('pop')});
 }
-document.getElementById('chatForm').onsubmit=e=>{e.preventDefault();const i=document.getElementById('chatInput');if(!i.value.trim())return;const t=new Date();MSGS[curG].push([USER.name,USER.tier,i.value.trim().slice(0,500),`${t.getHours()}:${pad(t.getMinutes())}`]);i.value='';renderChat('last');
-  setTimeout(()=>{const r=REVIEWERS[Math.floor(Math.random()*REVIEWERS.length)];MSGS[curG].push([r[0],r[1],['Đi đi, tối nay mình cũng đi!','Đặt giờ vàng đi, giảm thêm 15% nữa.','Nhóm mình 6 người, ghép bàn không?','Bàn VIP còn slot không bạn?'][Math.floor(Math.random()*4)],'vừa xong']);renderChat('last')},1500)};
+document.getElementById('chatForm').onsubmit=e=>{e.preventDefault();const i=document.getElementById('chatInput');if(!i.value.trim())return;const t=new Date();MSGS[curG].push([USER.name,USER.tier,i.value.trim().slice(0,500),`${t.getHours()}:${pad(t.getMinutes())}`]);i.value='';renderChat('last');};
 document.getElementById('btnNewGroup').onclick=()=>toast('Tính năng tạo hội sẽ mở cho hạng Gold trở lên.');
-function renderReviews(){
-  const RVB=BARS.filter(x=>isP(x)).slice(0,5);if(!RVB.length){document.getElementById('reviewsFeed').innerHTML='<div class="hist-empty">Review của khách sẽ hiện sau khi đặt bàn qua TopChill.</div>';return}
-  document.getElementById('reviewsFeed').innerHTML=RVB.map((b,i)=>{const r=REVIEWERS[(i*2+1)%REVIEWERS.length];return `<div class="rv"><div class="bar">${b.name} <span class="muted" style="font-weight:500">· ${cityName(b.city)}</span></div><div class="stars">${'★'.repeat(5-(i%3?0:1))}${i%3?'':'☆'}</div><p>${REVIEW_TEXT[(i+2)%REVIEW_TEXT.length]}</p><div class="by">${r[0]} · hạng ${r[1]}</div></div>`}).join('');
-}
+function renderReviews(){document.getElementById('reviewsFeed').innerHTML='<div class="hist-empty">Review của khách sẽ hiện sau khi đặt bàn qua TopChill.</div>'}
 
 /* ---------- PARTNER ---------- */
 let regPlan='';

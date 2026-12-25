@@ -137,19 +137,83 @@
     ]
   },
   "bar-nha-trang/": {
-    "title": "Bar Nha Trang: {n} quán rooftop, beach club, pub ({nam})",
-    "desc": "Bar Nha Trang: {n} quán gồm rooftop nhìn ra vịnh, beach club trên biển Trần Phú, pub khu phố Tây. Xem mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
+    "title": "Bar Nha Trang: {n} quán bar biển, rooftop, club ({nam})",
+    "desc": "Bar Nha Trang: {n} quán gồm bar biển ngồi sát cát, rooftop nhìn ra vịnh, pub và club. Xem mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
     "khu": "Phần lớn quán nằm quanh khu Lộc Thọ, gần biển Trần Phú",
     "chon": [
-      { "nhu": "Ngắm vịnh từ trên cao", "quan": ["skylight-nha-trang", "altitude-rooftop-bar"], "trang": ["rooftop-bar-nha-trang/", "Rooftop bar Nha Trang"] },
-      { "nhu": "Ngồi trên bãi biển", "quan": ["sailing-club-nha-trang", "louisiane-brewhouse"] },
-      { "nhu": "Nhảy, nghe DJ", "quan": ["hk-club-nha-trang", "paradise-club"], "trang": ["club-nha-trang/", "Club Nha Trang"] },
-      { "nhu": "Pub, uống bia", "quan": ["louisiane-brewhouse"] }
+      {
+        "nhu": "Ngắm vịnh từ trên cao",
+        "quan": [
+          "skylight-nha-trang",
+          "altitude-rooftop-bar"
+        ],
+        "trang": [
+          "rooftop-bar-nha-trang/",
+          "Rooftop bar Nha Trang"
+        ]
+      },
+      {
+        "nhu": "Bar biển, ngồi sát cát",
+        "quan": [
+          "sailing-club-nha-trang",
+          "louisiane-brewhouse",
+          "z-beach"
+        ],
+        "trang": [
+          "blog/bar-view-bien-nha-trang/",
+          "Bar view biển Nha Trang"
+        ]
+      },
+      {
+        "nhu": "Nhảy, nghe DJ",
+        "quan": [
+          "hk-club-nha-trang",
+          "paradise-club"
+        ],
+        "trang": [
+          "club-nha-trang/",
+          "Club Nha Trang"
+        ]
+      },
+      {
+        "nhu": "Pub, uống bia",
+        "quan": [
+          "louisiane-brewhouse"
+        ]
+      }
     ],
     "faq": [
-      { "q": "Bar nào ở Nha Trang mở khuya nhất?", "a": "Trong các quán đã xác nhận giờ, Sailing Club mở {gio:sailing-club-nha-trang}. Ban ngày đây là chỗ ăn uống trên bãi biển, buổi tối chuyển sang nhạc DJ." },
-      { "q": "Nên chọn Skylight hay Altitude ở Nha Trang?", "a": "Skylight mở {gio:skylight-nha-trang}, có DJ và nhạc EDM, hợp nhóm muốn sôi động. Altitude trên tầng 28 khách sạn Sheraton mở {gio:altitude-rooftop-bar}, hợp ngồi ngắm vịnh." },
-      { "q": "Quán nào ở Nha Trang có bia tự nấu?", "a": "Louisiane Brewhouse là nhà hàng kiêm xưởng bia thủ công sát biển, bia nấu tại chỗ. Tối thứ Sáu và thứ Bảy quán có nhạc sống.", "can": ["louisiane-brewhouse"] }
+      {
+        "q": "Bar biển nào ở Nha Trang ngồi sát cát?",
+        "a": "Sailing Club nằm ngay trên bãi biển, mở {gio:sailing-club-nha-trang}. Louisiane Brewhouse cũng sát biển, mở {gio:louisiane-brewhouse}, có bia nấu tại chỗ. Z Beach kê ghế lười trên cát nhưng chưa chốt giờ, bạn gọi 0838 000 222 để hỏi trước.",
+        "can": [
+          "z-beach"
+        ]
+      },
+      {
+        "q": "Bar view biển ở Nha Trang giá bao nhiêu?",
+        "a": "Mức chi tham khảo mỗi người: Sailing Club 450.000đ–950.000đ, Louisiane Brewhouse 350.000đ–950.000đ, Altitude trên tầng 28 khách sạn Sheraton 350.000đ–1.250.000đ.",
+        "can": [
+          "sailing-club-nha-trang",
+          "louisiane-brewhouse",
+          "altitude-rooftop-bar"
+        ]
+      },
+      {
+        "q": "Bar nào ở Nha Trang mở khuya nhất?",
+        "a": "Trong các quán đã xác nhận giờ, DOM mở {gio:dom}, Paradise Club mở {gio:paradise-club}. Thích ngồi sát biển thì Sailing Club mở {gio:sailing-club-nha-trang}, tối cuối tuần có DJ."
+      },
+      {
+        "q": "Nên chọn Skylight hay Altitude ở Nha Trang?",
+        "a": "Skylight mở {gio:skylight-nha-trang}, có DJ và nhạc EDM, hợp nhóm muốn sôi động. Altitude trên tầng 28 khách sạn Sheraton mở {gio:altitude-rooftop-bar}, hợp ngồi ngắm vịnh."
+      },
+      {
+        "q": "Quán nào ở Nha Trang có bia tự nấu?",
+        "a": "Louisiane Brewhouse là nhà hàng kiêm xưởng bia thủ công sát biển, bia nấu tại chỗ. Tối thứ Sáu và thứ Bảy quán có nhạc sống.",
+        "can": [
+          "louisiane-brewhouse"
+        ]
+      }
     ]
   },
   "bar-vung-tau/": {
@@ -232,18 +296,75 @@
     ]
   },
   "bar-phu-quoc/": {
-    "title": "Bar Phú Quốc: {n} beach bar, rooftop, club ({nam})",
-    "desc": "Bar Phú Quốc: {n} quán gồm beach bar Bãi Trường, rooftop ngắm hoàng hôn, quán ở Dương Đông. Xem mức chi, giờ mở, đặt bàn bar Phú Quốc không cần cọc.",
+    "title": "Bar Phú Quốc: {n} quán bar biển, rooftop, pub ({nam})",
+    "desc": "Bar Phú Quốc: {n} quán gồm bar biển Bãi Trường, rooftop ngắm hoàng hôn, quán ở Dương Đông. Xem mức chi, giờ mở, đặt bàn bar Phú Quốc không cần cọc.",
     "khu": "Ba cụm chính: Bãi Trường, Dương Đông và Sunset Town (An Thới)",
     "chon": [
-      { "nhu": "Ngắm hoàng hôn từ trên cao", "quan": ["ink-360-rooftop-bar", "chuon-chuon-bistro-va-skybar", "times-corner-sky-bar"], "trang": ["rooftop-bar-phu-quoc/", "Rooftop bar Phú Quốc"] },
-      { "nhu": "Ngồi trên bãi biển", "quan": ["ocsen-beach-bar-va-club", "sailing-club-phu-quoc", "sunset-beach-bar-va-restaurant"], "trang": ["beach-club-phu-quoc/", "Beach club Phú Quốc"] },
-      { "nhu": "Uống cocktail, bia thủ công", "quan": ["bittersweet-va-co", "happy-bear-beer-bar"] }
+      {
+        "nhu": "Ngắm hoàng hôn từ trên cao",
+        "quan": [
+          "ink-360-rooftop-bar",
+          "chuon-chuon-bistro-va-skybar",
+          "times-corner-sky-bar"
+        ],
+        "trang": [
+          "rooftop-bar-phu-quoc/",
+          "Rooftop bar Phú Quốc"
+        ]
+      },
+      {
+        "nhu": "Bar biển, ngồi sát cát",
+        "quan": [
+          "ocsen-beach-bar-va-club",
+          "sailing-club-phu-quoc",
+          "sunset-beach-bar-va-restaurant"
+        ],
+        "trang": [
+          "beach-club-phu-quoc/",
+          "Beach club Phú Quốc"
+        ]
+      },
+      {
+        "nhu": "Uống cocktail, bia thủ công",
+        "quan": [
+          "bittersweet-va-co",
+          "happy-bear-beer-bar"
+        ]
+      }
     ],
     "faq": [
-      { "q": "Đi bar ở Phú Quốc nên chọn khu nào?", "a": "Chọn theo chỗ bạn ở. Bãi Trường có OCSEN và INK 360, Dương Đông có Sunset Beach Bar và Chuồn Chuồn, phía nam đảo có Times Corner Sky Bar ở Sunset Town. Các khu cách xa nhau nên khó đi hai khu trong một tối.", "can": ["ocsen-beach-bar-va-club", "ink-360-rooftop-bar", "sunset-beach-bar-va-restaurant", "chuon-chuon-bistro-va-skybar", "times-corner-sky-bar"] },
-      { "q": "Bar nào ở Phú Quốc mở sau 23h?", "a": "Sunset Beach Bar & Restaurant ở Dương Đông mở {gio:sunset-beach-bar-va-restaurant}, OCSEN Beach Bar & Club ở Bãi Trường mở {gio:ocsen-beach-bar-va-club}." },
-      { "q": "Rooftop nào ở Phú Quốc ngắm hoàng hôn?", "a": "INK 360 trên tầng 19 khách sạn InterContinental ở Bãi Trường mở {gio:ink-360-rooftop-bar}. Chuồn Chuồn trên đồi Sao Mai, Dương Đông mở {gio:chuon-chuon-bistro-va-skybar}, hợp nếu bạn muốn đến từ sớm." }
+      {
+        "q": "Bar biển Phú Quốc nào ngắm hoàng hôn đẹp?",
+        "a": "OCSEN ở Bãi Trường mở {gio:ocsen-beach-bar-va-club}, có ghế lười hướng ra biển. Sunset Beach Bar ở Dương Đông mở {gio:sunset-beach-bar-va-restaurant}, muốn ngồi sát biển thì đến sớm."
+      },
+      {
+        "q": "Đi bar biển ở Phú Quốc hết bao nhiêu tiền?",
+        "a": "Mức chi tham khảo mỗi người: OCSEN 350.000đ–950.000đ, Sailing Club 400.000đ–800.000đ, Sunset Sanato 500.000đ–1.100.000đ. Riêng Sunset Sanato có vé vào cổng 100.000đ/người.",
+        "can": [
+          "ocsen-beach-bar-va-club",
+          "sailing-club-phu-quoc",
+          "sunset-sanato-beach-club"
+        ]
+      },
+      {
+        "q": "Đi bar ở Phú Quốc nên chọn khu nào?",
+        "a": "Chọn theo chỗ bạn ở. Bãi Trường có OCSEN và INK 360, Dương Đông có Sunset Beach Bar và Chuồn Chuồn, phía nam đảo có Times Corner Sky Bar ở Sunset Town. Các khu cách xa nhau nên khó đi hai khu trong một tối.",
+        "can": [
+          "ocsen-beach-bar-va-club",
+          "ink-360-rooftop-bar",
+          "sunset-beach-bar-va-restaurant",
+          "chuon-chuon-bistro-va-skybar",
+          "times-corner-sky-bar"
+        ]
+      },
+      {
+        "q": "Bar nào ở Phú Quốc mở sau 23h?",
+        "a": "Sunset Beach Bar & Restaurant ở Dương Đông mở {gio:sunset-beach-bar-va-restaurant}, OCSEN Beach Bar & Club ở Bãi Trường mở {gio:ocsen-beach-bar-va-club}."
+      },
+      {
+        "q": "Rooftop nào ở Phú Quốc ngắm hoàng hôn?",
+        "a": "INK 360 trên tầng 19 khách sạn InterContinental ở Bãi Trường mở {gio:ink-360-rooftop-bar}. Chuồn Chuồn trên đồi Sao Mai, Dương Đông mở {gio:chuon-chuon-bistro-va-skybar}, hợp nếu bạn muốn đến từ sớm."
+      }
     ]
   },
   "bar-ha-long/": {
@@ -525,16 +646,91 @@
       { "q": "Club Sài Gòn nào nằm ngoài Quận 1?", "a": "Canalis Club ở Quận 3, trước đây mang tên Barocco Club, chơi Vinahouse. Mức chi tham khảo khoảng 500.000đ–1.200.000đ mỗi người.", "can": ["canalis-club"] }
     ]
   },
+  "lounge-sai-gon/": {
+    "title": "Lounge bar Sài Gòn: {n} lounge theo khu vực, mức chi ({nam})",
+    "desc": "Lounge Sài Gòn: {n} lounge bar từ Quận 1 đến Landmark 81 như Zion, Blank Lounge, 2 Lam Son, Fetti. Xem khu vực, kiểu nhạc, đặt bàn không cần cọc qua TopChill.",
+    "h1": "Lounge bar Sài Gòn",
+    "mo": "Lounge bar Sài Gòn hợp tối muốn ngồi sofa, nghe nhạc vừa tai và nói chuyện lâu. Muốn ngắm phố thì lên Zion hoặc Blank Lounge, tiếp khách thì chọn 2 Lam Son. Nhóm thích DJ thì qua Fetti Social Club, nhớ mặc smart casual.",
+    "khu": "Phần lớn ở Quận 1, thêm Bình Thạnh, Quận 4, Quận 5, Gò Vấp, Tân Phú và Thủ Đức",
+    "chon": [
+      {
+        "nhu": "Ngắm thành phố từ trên cao",
+        "quan": [
+          "zion-sky-lounge-va-dining",
+          "blank-lounge"
+        ],
+        "trang": [
+          "rooftop-bar-sai-gon/",
+          "Rooftop bar Sài Gòn"
+        ]
+      },
+      {
+        "nhu": "Ngồi nói chuyện, tiếp khách",
+        "quan": [
+          "2-lam-son"
+        ],
+        "trang": [
+          "bar-tiep-khach-sai-gon/",
+          "Bar tiếp khách Sài Gòn"
+        ]
+      },
+      {
+        "nhu": "Nghe DJ, đi nhóm",
+        "quan": [
+          "fetti-social-club",
+          "astrix-saigon",
+          "m-sphinx"
+        ]
+      },
+      {
+        "nhu": "Đọc kỹ trước khi chọn",
+        "quan": [],
+        "trang": [
+          "blog/lounge-sai-gon/",
+          "Bài viết lounge Sài Gòn"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Lounge bar khác club ở chỗ nào?",
+        "a": "Lounge bar ưu tiên chỗ ngồi: sofa, nhạc vừa đủ để nói chuyện. Club ưu tiên sàn nhảy và loa lớn. Sài Gòn có quán trộn cả hai, như Fetti Social Club có DJ và khu sofa sát sân khấu.",
+        "can": [
+          "fetti-social-club"
+        ]
+      },
+      {
+        "q": "Lounge nào ở Sài Gòn mở đến 2 giờ sáng?",
+        "a": "Fetti Social Club ở Quận 1 mở {gio:fetti-social-club}. Các lounge còn lại chưa chốt giờ, bạn gọi 0838 000 222 để hỏi đúng đêm mình đi.",
+        "can": [
+          "fetti-social-club"
+        ]
+      },
+      {
+        "q": "Đi lounge ở Sài Gòn mặc gì?",
+        "a": "Mặc smart casual là an toàn. Fetti Social Club không nhận dép lê và đồ thể thao, khách phải từ 18 tuổi.",
+        "can": [
+          "fetti-social-club"
+        ]
+      }
+    ]
+  },
   "rooftop-bar-sai-gon/": {
-    "title": "Rooftop bar Sài Gòn: {n} quán Quận 1, Quận 3 ({nam})",
-    "desc": "Rooftop bar Sài Gòn: {n} quán có view trung tâm như Social Club, Chill Skybar, Saigon Saigon. So sánh mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
-    "khu": "Phần lớn ở Quận 1, Social Club ở Quận 3",
+    "title": "Rooftop bar Sài Gòn: {n} quán, sky bar ngắm thành phố ({nam})",
+    "desc": "Rooftop bar, sky bar Sài Gòn: {n} quán ngắm thành phố như Social Club, Chill Skybar, Saigon Saigon. So sánh mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
+    "khu": "Phần lớn ở Quận 1, thêm Social Club ở Quận 3 và Blank Lounge ở Bình Thạnh",
     "chon": [
       {
         "nhu": "Đến từ chiều, ngắm hoàng hôn",
         "quan": [
           "social-club-rooftop-bar",
           "banana-mama-rooftop-bar-va-kitchen-saigon"
+        ]
+      },
+      {
+        "nhu": "Lên thật cao, ngồi trong nhà",
+        "quan": [
+          "blank-lounge"
         ]
       },
       {
@@ -561,6 +757,14 @@
       }
     ],
     "faq": [
+      {
+        "q": "Sky bar Sài Gòn khác rooftop bar ở chỗ nào?",
+        "a": "Nhiều quán dùng lẫn hai tên, nên bạn hỏi thẳng chỗ ngồi. Blank Lounge ở tầng 75 Landmark 81 phần lớn là ghế trong nhà sau cửa kính, khu ngoài trời nhỏ. Chill Skybar ở Quận 1 có cả khu ngoài trời lẫn khu lounge.",
+        "can": [
+          "blank-lounge",
+          "chill-skybar"
+        ]
+      },
       {
         "q": "Rooftop nào ở Sài Gòn có nhạc sống?",
         "a": "Saigon Saigon Rooftop Bar trên khách sạn Caravelle có ban nhạc. Bạn cũng có thể xem Rooftop Garden Bar ở tầng 5 khách sạn Rex, quán sân vườn trên cao có nhạc sống mỗi tối. Bạn hỏi giờ ban nhạc chơi khi đặt bàn.",
@@ -594,7 +798,7 @@
         ]
       }
     ],
-    "mo": "Rooftop bar Sài Gòn gom quanh trung tâm Quận 1. Muốn ngắm hoàng hôn thì lên Social Club ở Quận 3, mở từ 15:00. Thích DJ thì Chill Skybar, nghe ban nhạc thì Saigon Saigon, ngồi giữa phố Tây thì The View. Mức chi khoảng 350.000đ–1.350.000đ mỗi người."
+    "mo": "Rooftop bar, sky bar Sài Gòn gom quanh trung tâm Quận 1. Muốn ngắm hoàng hôn thì lên Social Club ở Quận 3, mở từ 15:00. Thích DJ thì Chill Skybar, nghe ban nhạc thì Saigon Saigon, ngồi giữa phố Tây thì The View. Mức chi khoảng 350.000đ–1.350.000đ mỗi người."
   },
   "bar-hoan-kiem/": {
     "title": "Bar Hoàn Kiếm, Hà Nội: {n} quán phố cổ, gần hồ ({nam})",
