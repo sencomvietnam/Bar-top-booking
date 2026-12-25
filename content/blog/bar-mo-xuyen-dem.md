@@ -3,14 +3,14 @@ title: "Bar mở xuyên đêm: 9 bar, club mở đến 3–5 giờ sáng"
 description: "Bar mở xuyên đêm ở đâu? Weeknd SGN mở đến 5h, Cosmos Hà Nội, New Golden Pine Đà Nẵng đến 4h, Canalis, Khu 13, CINÉ, Brown Eyes Huế… giờ mở cửa, mức chi."
 keyword: "bar mở xuyên đêm"
 date: 2026-12-02
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-02-topchill.webp
 coverAlt: "TopChill: không gian Luna Bar về đêm, Phú Quốc"
 tags: [Club, Đi chơi khuya, Toàn quốc]
 bars: [weeknd-sgn, canalis-club, khu-13-sai-gon, cine-saigon, cosmos-club, new-golden-pine-pub-va-club, pavo-cuisine-va-mixology, brown-eyes-bar, luna-bar]
 author: "Ban biên tập TopChill"
 ---
-**Bar mở xuyên đêm** là lựa chọn khi cuộc vui chưa muốn dừng lúc nửa đêm: sau bữa tiệc, sau ca làm, hay chuyến bay đêm vừa hạ cánh. Bài này gom 9 bar, club mở **đến 3–5 giờ sáng** ở Sài Gòn, Hà Nội, Đà Nẵng, Huế, Phú Quốc, theo giờ mở cửa quán công bố, kèm khu vực và mức chi tham khảo.
+**Bar mở xuyên đêm** là lựa chọn khi cuộc vui chưa muốn dừng lúc nửa đêm: sau bữa tiệc, sau ca làm, hay chuyến bay đêm vừa hạ cánh. Có 9 bar, club mở **đến 3–5 giờ sáng** ở Sài Gòn, Hà Nội, Đà Nẵng, Huế, Phú Quốc, kèm khu vực và mức chi tham khảo.
 
 Giờ đóng cửa thực tế có thể sớm hơn tuỳ ngày và quy định địa phương. **Gọi tổng đài 0838 000 222 để xác nhận tối nay quán mở đến mấy giờ** trước khi đi.
 
@@ -18,43 +18,43 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 
 ## Sài Gòn
 
-### Weeknd SGN – đến 5h sáng
+### Weeknd SGN – thường đến 5h sáng
 
 [Weeknd SGN](/bar/weeknd-sgn/) ở Quận 1, club **hip-hop và R&B**, sức chứa khoảng 300 khách. **Chỉ mở thứ Sáu đến Chủ nhật.**
 
-- Giờ mở cửa: 22:00 – 05:00
+- Thường mở 22:00 – 05:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 500.000đ/người
 
-### Canalis Club – đến 3h30
+### Canalis Club – thường đến 3h30
 
 [Canalis](/bar/canalis-club/) ở Quận 3, hộp đêm lớn (tên cũ Barocco), **nhạc Vinahouse**, màn LED cỡ lớn.
 
-- Giờ mở cửa: 20:30 – 03:30
+- Thường mở 20:30 – 03:30, nên gọi hỏi lại
 - Mức chi tham khảo: từ 500.000đ/người
 
 ### Khu 13 Sài Gòn và CINÉ Saigon – đến 3h
 
 [Khu 13](/bar/khu-13-sai-gon/) ở Quận 1, club **underground techno, house, minimal**. [CINÉ Saigon](/bar/cine-saigon/) ở Quận 1, cải tạo từ rạp Thăng Long cũ, trần cao khoảng 13 mét, EDM, house, techno.
 
-- Giờ mở cửa: 21:00 – 03:00
+- CINÉ Saigon mở 21:00 – 03:00. Khu 13 thường mở cùng giờ, nên gọi hỏi lại
 - Mức chi tham khảo: từ 400.000–500.000đ/người
 
 ## Hà Nội
 
-### Cosmos Club – đến 4h
+### Cosmos Club – thường đến 4h
 
 [Cosmos Club](/bar/cosmos-club/) ở Hoàn Kiếm, cách hồ Gươm vài phút đi bộ, **house, tech house, EDM**, mái vòm LED và màn hình LED cong 360 độ.
 
-- Giờ mở cửa: 21:00 – 04:00
+- Thường mở 21:00 – 04:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 500.000đ/người
 
 ## Đà Nẵng
 
-### New Golden Pine Pub & Club – đến 4h
+### New Golden Pine Pub & Club – thường đến 4h
 
 [New Golden Pine](/bar/new-golden-pine-pub-va-club/) ở Sơn Trà, bản mới của Golden Pine quen với khách quốc tế, **có DJ, mở đến gần sáng**.
 
-- Giờ mở cửa: 20:00 – 04:00
+- Thường mở 20:00 – 04:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 450.000đ/người
 
 ### Pavo Cuisine & Mixology – đến 3h
@@ -68,39 +68,38 @@ Danh sách đầy đủ theo thành phố có ở trang [bar Sài Gòn](/bar-sai
 
 ## Huế và Phú Quốc
 
-### Brown Eyes Bar (Huế) – đến 3h
+### Brown Eyes Bar (Huế) – thường đến 3h
 
 [Brown Eyes](/bar/brown-eyes-bar/) ở khu phố Tây Huế, quán lâu năm, **sàn nhảy, DJ EDM, hip-hop**, đồ uống giá mềm.
 
 ![Mặt tiền Brown Eyes Bar về đêm với biển đèn neon tím, khu phố Tây Huế](/img/bars/hue/112-brown-eyes-bar/brown-eyes-bar-club-hue-khong-gian-01-topchill.webp)
 
-- Giờ mở cửa: 17:00 – 03:00
+- Thường mở 17:00 – 03:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 500.000đ/người
 
-### Luna Bar (Phú Quốc) – đến 3h
+### Luna Bar (Phú Quốc) – thường đến 3h
 
 [Luna Bar](/bar/luna-bar/) ở Dương Đông, sân vườn, bi-a, nhạc sống.
 
 ![Không gian Luna Bar, pub ở Dương Đông, Phú Quốc](/img/bars/pq/149-luna-bar/luna-bar-pub-phu-quoc-khong-gian-01-topchill.webp)
 
-- Giờ mở cửa: 20:00 – 03:00
-- Mức chi tham khảo: từ 400.000đ/người
+- Thường mở 20:00 – 03:00, nên gọi hỏi lại giờ và mức chi
 
 ## So sánh nhanh
 
 | Quán | Thành phố | Đóng cửa | Thể loại |
 |---|---|---|---|
-| Weeknd SGN | Sài Gòn | 05:00 (T6–CN) | Hip-hop, R&B |
-| Cosmos Club | Hà Nội | 04:00 | House, EDM |
-| New Golden Pine | Đà Nẵng | 04:00 | Pub & club, DJ |
-| Canalis | Sài Gòn | 03:30 | Vinahouse |
-| Khu 13 | Sài Gòn | 03:00 | Techno, underground |
+| Weeknd SGN | Sài Gòn | thường 05:00 (T6–CN) | Hip-hop, R&B |
+| Cosmos Club | Hà Nội | thường 04:00 | House, EDM |
+| New Golden Pine | Đà Nẵng | thường 04:00 | Pub & club, DJ |
+| Canalis | Sài Gòn | thường 03:30 | Vinahouse |
+| Khu 13 | Sài Gòn | thường 03:00 | Techno, underground |
 | CINÉ Saigon | Sài Gòn | 03:00 | EDM, house |
 | Pavo | Đà Nẵng | 03:00 | Lounge, nhạc sống |
-| Brown Eyes | Huế | 03:00 | EDM, hip-hop |
-| Luna Bar | Phú Quốc | 03:00 | Pub, nhạc sống |
+| Brown Eyes | Huế | thường 03:00 | EDM, hip-hop |
+| Luna Bar | Phú Quốc | thường 03:00 | Pub, nhạc sống |
 
-Giờ mở cửa theo thông tin quán công bố, mức chi là giá tham khảo, đều có thể thay đổi.
+Mức chi là giá tham khảo, giờ mở cửa cũng có thể đổi, nên gọi hỏi lại trước khi đi.
 
 :::cta
 Đi khuya tối nay? Hỏi quán nào còn mở
@@ -121,15 +120,15 @@ Xem thêm [club Sài Gòn](/club-sai-gon/), [club Hà Nội](/club-ha-noi/) và 
 
 ### Bar nào ở Sài Gòn mở đến sáng?
 
-Weeknd SGN (Quận 1) mở đến 5h sáng các đêm thứ Sáu đến Chủ nhật. Canalis mở đến 3h30, Khu 13 và CINÉ Saigon đến 3h.
+Weeknd SGN (Quận 1) thường mở đến 5h sáng các đêm thứ Sáu đến Chủ nhật. Canalis thường mở đến 3h30, Khu 13 và CINÉ Saigon đến 3h. Gọi hỏi lại cho chắc.
 
 ### Club nào ở Hà Nội mở khuya nhất?
 
-Cosmos Club (Hoàn Kiếm) mở từ 21h đến 4h sáng.
+Cosmos Club (Hoàn Kiếm) thường mở từ 21h đến 4h sáng.
 
 ### Đà Nẵng có bar nào mở đến gần sáng?
 
-New Golden Pine Pub & Club (Sơn Trà) mở đến 4h. Pavo mở đến 3h.
+New Golden Pine Pub & Club (Sơn Trà) thường mở đến 4h. Pavo mở đến 3h.
 
 ### Đặt bàn bar khuya qua TopChill có cần cọc không?
 

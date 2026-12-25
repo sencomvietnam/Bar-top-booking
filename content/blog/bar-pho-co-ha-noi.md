@@ -1,9 +1,9 @@
 ---
 title: "Bar phố cổ Hà Nội: 10 quán rooftop, cocktail, club nên đi"
-description: "Bar phố cổ Hà Nội nào đáng đi? 10 quán: sky bar Hàng Bè, Mã Mây, cocktail bar Tống Duy Tân, jazz Tràng Tiền, club Tạ Hiện kèm địa chỉ, giờ mở cửa, mức chi."
+description: "Bar phố cổ Hà Nội nào đáng đi? 10 quán: sky bar Hàng Bè, Mã Mây, cocktail bar Tống Duy Tân, jazz Tràng Tiền, club Tạ Hiện kèm khu vực, giờ mở cửa, mức chi."
 keyword: "bar phố cổ hà nội"
 date: 2026-11-23
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Lighthouse Sky Bar, bar phố cổ Hà Nội trên sân thượng về đêm"
 tags: [Hà Nội, Phố cổ, Hoàn Kiếm]
@@ -11,7 +11,7 @@ city: hn
 bars: [lighthouse-sky-bar, moonlight-sky-bar, cloud-sky-bar, ne-cocktail-bar, gallery-bespoke-cocktail-bar, the-haflington, polite-va-co, binh-minh-jazz-club, 1900-le-theatre, cosmos-club]
 author: "Ban biên tập TopChill"
 ---
-**Bar phố cổ Hà Nội** gói gọn trong vài con phố quanh hồ Hoàn Kiếm, đi bộ là tới. Bạn có thể lên sky bar ở Hàng Bè, Mã Mây, Hàng Da ngắm mái nhà phố cổ lúc chiều tối, rẽ sang Tống Duy Tân, Phùng Hưng uống cocktail, nghe jazz ở Tràng Tiền rồi kết thúc ở club Tạ Hiện. Bài này gom 10 quán theo lộ trình một tối, kèm địa chỉ, giờ mở cửa và mức chi tham khảo.
+**Bar phố cổ Hà Nội** gói gọn trong vài con phố quanh hồ Hoàn Kiếm, đi bộ là tới. Một tối đi được cả chuỗi: lên sky bar ở Hàng Bè, Mã Mây, Hàng Da ngắm mái nhà phố cổ lúc chiều tối, rẽ sang Tống Duy Tân, Phùng Hưng uống cocktail, nghe jazz ở Tràng Tiền rồi kết thúc ở club Tạ Hiện. 10 quán bên dưới đi theo đúng thứ tự ấy, từ sky bar đến club, kèm giờ mở cửa và mức chi tham khảo.
 
 ## Bar phố cổ tập trung ở đâu?
 
@@ -26,16 +26,16 @@ Xem toàn bộ danh sách tại trang [bar Hoàn Kiếm](/bar-hoan-kiem/) và [b
 
 ### Lighthouse Sky Bar
 
-[Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) trên tầng 10–11 khách sạn La Siesta Premium Hàng Bè, 27 Hàng Bè. Quán thiết kế như một con thuyền neo trên mái, có **ngọn hải đăng đỏ trắng cao khoảng 6 m** nhấp nháy về đêm, nhìn ra hồ Hoàn Kiếm, mái nhà phố cổ và sông Hồng.
+[Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) trên tầng 10–11 khách sạn La Siesta Premium Hàng Bè. Quán thiết kế như một con thuyền neo trên mái, có **ngọn hải đăng đỏ trắng cao khoảng 6 m** nhấp nháy về đêm, nhìn ra hồ Hoàn Kiếm, mái nhà phố cổ và sông Hồng.
 
-- Giờ mở cửa: 17:00 – 00:00
+- Giờ mở cửa: thường 17:00 – 00:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 500.000đ/người
 
 ![Lighthouse Sky Bar trên mái khách sạn ở phố Hàng Bè, phố cổ Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ### Moonlight Sky Bar
 
-[Moonlight Sky Bar](/bar/moonlight-sky-bar/) trên tầng cao khách sạn La Siesta Classic Mã Mây, 94 Mã Mây. Điểm đặc trưng là **mô hình cầu Long Biên thu nhỏ** bắc ngang phía trên quầy bar, cùng tầm nhìn toàn cảnh phố cổ và hồ Hoàn Kiếm.
+[Moonlight Sky Bar](/bar/moonlight-sky-bar/) trên tầng cao khách sạn La Siesta Classic Mã Mây. Điểm đặc trưng là **mô hình cầu Long Biên thu nhỏ** bắc ngang phía trên quầy bar, cùng tầm nhìn toàn cảnh phố cổ và hồ Hoàn Kiếm.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -43,7 +43,7 @@ Xem toàn bộ danh sách tại trang [bar Hoàn Kiếm](/bar-hoan-kiem/) và [b
 
 ### Cloud Sky Bar
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) trên tầng 9 khách sạn JM Marvel, Hoàn Kiếm, nhìn bao quát mái nhà phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp du khách lưu trú quanh phố cổ.
+[Cloud Sky Bar](/bar/cloud-sky-bar/) trên tầng 9 khách sạn JM Marvel, Hoàn Kiếm, nhìn bao quát mái nhà phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, du khách ở quanh phố cổ ghé rất tiện.
 
 - Mức chi tham khảo: từ 400.000đ/người
 
@@ -51,9 +51,9 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 ## Chặng 2: cocktail bar và speakeasy
 
-### Nê Cocktail Bar (Tống Duy Tân)
+### Nê Cocktail Bar
 
-[Nê Cocktail Bar](/bar/ne-cocktail-bar/) ở 3B Tống Duy Tân nổi tiếng với **cocktail Phở** và các ly dùng nguyên liệu Việt.
+[Nê Cocktail Bar](/bar/ne-cocktail-bar/) nổi tiếng với **cocktail Phở** và các ly dùng nguyên liệu Việt.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
@@ -61,13 +61,13 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 ### Gallery Bespoke Cocktail Bar
 
-[Gallery Bespoke](/bar/gallery-bespoke-cocktail-bar/) ở khu Phùng Hưng, Hoàn Kiếm, phía sau một phòng tranh nhỏ, pha cocktail theo yêu cầu.
+[Gallery Bespoke](/bar/gallery-bespoke-cocktail-bar/) ở Hoàn Kiếm, phía sau một phòng tranh nhỏ, pha cocktail theo yêu cầu.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### The Haflington và Polite & Co
 
-[The Haflington](/bar/the-haflington/) ở 94 Hàng Mã có **bộ xương khủng long** treo trên quầy bar, mở 15:00 – 01:00. [Polite & Co](/bar/polite-va-co/) ở 5B Bảo Khánh, vài bước từ hồ Hoàn Kiếm, hoạt động từ năm 1995 với khoảng 25 loại cocktail kinh điển.
+[The Haflington](/bar/the-haflington/) có **bộ xương khủng long** treo trên quầy bar, mở 15:00 – 00:00. [Polite & Co](/bar/polite-va-co/) cách hồ Hoàn Kiếm vài bước chân, hoạt động từ năm 1995 với khoảng 25 loại cocktail kinh điển.
 
 - Mức chi tham khảo: từ 300.000đ (Haflington), 400.000đ (Polite & Co) mỗi người
 
@@ -77,13 +77,13 @@ Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [speakeasy Việt 
 
 ### Binh Minh Jazz Club
 
-[Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) ở 1 Tràng Tiền, phía sau Nhà hát Lớn, do nghệ sĩ saxophone Quyền Văn Minh sáng lập, có **jazz sống mỗi tối từ khoảng 21:00**.
+[Binh Minh Jazz Club](/bar/binh-minh-jazz-club/) nằm phía sau Nhà hát Lớn, do nghệ sĩ saxophone Quyền Văn Minh sáng lập, có **jazz sống mỗi tối từ khoảng 21:00**.
 
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### 1900 Le Théâtre
 
-[1900 Le Théâtre](/bar/1900-le-theatre/) ở 8B Tạ Hiện, trong tòa nhà nhà hát Quảng Lạc cũ, sức chứa khoảng 1.500 khách, từng vào top 100 club DJ Mag 2024. Thường có DJ quốc tế, live band và tiệc chủ đề.
+[1900 Le Théâtre](/bar/1900-le-theatre/) ở khu Tạ Hiện, trong tòa nhà nhà hát Quảng Lạc cũ, sức chứa khoảng 1.500 khách, từng vào top 100 club DJ Mag 2024. Thường có DJ quốc tế, live band và tiệc chủ đề.
 
 - Mức chi tham khảo: từ 600.000đ/người
 
@@ -91,27 +91,27 @@ Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [speakeasy Việt 
 
 ### Cosmos Club
 
-[Cosmos Club](/bar/cosmos-club/) ở 21 Tràng Tiền, mái vòm LED và màn hình cong 360 độ quanh sân khấu, nhạc house, tech house, EDM.
+[Cosmos Club](/bar/cosmos-club/) gần hồ Hoàn Kiếm, có mái vòm LED và màn hình cong 360 độ quanh sân khấu, chơi house, tech house, EDM.
 
-- Giờ mở cửa: 21:00 – 04:00
+- Giờ mở cửa: thường 21:00 – 04:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 500.000đ/người
 
 Xem thêm [club Hà Nội](/club-ha-noi/) và [jazz bar](/blog/jazz-bar/).
 
 ## So sánh nhanh bar phố cổ Hà Nội
 
-| Bar | Loại hình | Địa chỉ | Mức chi tham khảo |
+| Bar | Loại hình | Khu vực | Mức chi tham khảo |
 |---|---|---|---|
-| Lighthouse Sky Bar | Sky bar | 27 Hàng Bè | Từ 500k/người |
-| Moonlight Sky Bar | Sky bar | 94 Mã Mây | Từ 400k/người |
-| Cloud Sky Bar | Sky bar | JM Marvel Hotel, Hoàn Kiếm | Từ 400k/người |
-| Nê Cocktail Bar | Cocktail vị Việt | 3B Tống Duy Tân | Từ 300k/người |
-| The Haflington | Cocktail | 94 Hàng Mã | Từ 300k/người |
-| Binh Minh Jazz Club | Jazz sống | 1 Tràng Tiền | Từ 300k/người |
-| 1900 Le Théâtre | Club | 8B Tạ Hiện | Từ 600k/người |
-| Cosmos Club | Club | 21 Tràng Tiền | Từ 500k/người |
+| Lighthouse Sky Bar | Sky bar | Hàng Bè | Từ 500k/người |
+| Moonlight Sky Bar | Sky bar | Mã Mây | Từ 400k/người |
+| Cloud Sky Bar | Sky bar | Hoàn Kiếm | Từ 400k/người |
+| Nê Cocktail Bar | Cocktail vị Việt | Hoàn Kiếm | Từ 300k/người |
+| The Haflington | Cocktail | Hoàn Kiếm | Từ 300k/người |
+| Binh Minh Jazz Club | Jazz sống | Hoàn Kiếm | Từ 300k/người |
+| 1900 Le Théâtre | Club | Tạ Hiện | Từ 600k/người |
+| Cosmos Club | Club | Hoàn Kiếm | Từ 500k/người |
 
-Mức chi là giá tham khảo, thay đổi theo đồ uống bạn chọn. Giờ mở cửa có thể thay đổi, gọi tổng đài để xác nhận trước khi đi.
+Mức chi là giá tham khảo, đổi theo đồ uống bạn gọi. Giờ mở cửa có thể thay đổi, nên gọi tổng đài xác nhận trước khi đi.
 
 :::cta
 Đặt bàn bar phố cổ tối nay
@@ -137,7 +137,7 @@ Quanh hồ Hoàn Kiếm: sky bar ở Hàng Bè, Mã Mây, Hàng Da; cocktail bar
 
 ### Sky bar nào ở phố cổ nhìn ra hồ Hoàn Kiếm?
 
-Lighthouse Sky Bar (27 Hàng Bè) và Moonlight Sky Bar (94 Mã Mây) đều nhìn ra phố cổ và hồ Hoàn Kiếm từ trên cao.
+Lighthouse Sky Bar và Moonlight Sky Bar đều nhìn ra phố cổ và hồ Hoàn Kiếm từ trên cao.
 
 ### Đi bar phố cổ hết bao nhiêu tiền?
 

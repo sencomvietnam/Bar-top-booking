@@ -3,7 +3,7 @@ title: "Các loại cocktail phổ biến: 12 ly nên thử khi đi bar"
 description: "Các loại cocktail phổ biến: Mojito, Margarita, Old Fashioned, Negroni, Espresso Martini... Nguyên liệu, vị và cách chọn cocktail hợp khẩu vị khi đi bar."
 keyword: "các loại cocktail"
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-25
 cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-02-topchill.webp
 coverAlt: "TopChill: không gian Nê Cocktail Bar, Hà Nội"
 tags: [Đồ uống, Cocktail]
@@ -52,9 +52,9 @@ Xem thêm bài [đi bar nên uống gì](/blog/di-bar-nen-uong-gi/) để chọn
 
 ## Quán cocktail nên ghé
 
-Mỗi quán dưới đây nằm trong danh sách của TopChill. Mô tả lấy từ dữ liệu công khai, bạn nên gọi tổng đài để xác nhận giờ mở cửa và đặt bàn.
+Giờ mở cửa các quán này gọi tổng đài hỏi lại cho chắc, đặt bàn luôn cũng được.
 
-- **Hà Nội:** [Nê Cocktail Bar](/bar/ne-cocktail-bar/) trên phố Tống Duy Tân, mở từ năm 2017 và gắn với bartender Phạm Tiến Tiệp. [Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-bar/) ở phố Phùng Hưng, ẩn sau một phòng trưng bày nghệ thuật nhỏ. [The Haflington](/bar/the-haflington/) ở phố Hàng Mã, kiểu speakeasy trên tầng trên một ngôi nhà cũ.
+- **Hà Nội:** [Nê Cocktail Bar](/bar/ne-cocktail-bar/) mở từ năm 2017 và gắn với bartender Phạm Tiến Tiệp. [Gallery Bespoke Cocktail Bar](/bar/gallery-bespoke-cocktail-bar/) ẩn sau một phòng trưng bày nghệ thuật nhỏ. [The Haflington](/bar/the-haflington/) ở Hoàn Kiếm, kiểu speakeasy trên tầng trên một ngôi nhà cũ.
 - **Sài Gòn:** [STIR](/bar/stir/) làm mới các công thức cocktail cổ điển, ở gần chợ Bến Thành. [Snuffbox Speakeasy](/bar/snuffbox-speakeasy/) theo phong cách thập niên 1920 ở Quận 1.
 - **Nha Trang:** [Hybrid Nha Trang](/bar/hybrid-nha-trang/) là speakeasy khuất trong một con hẻm khu Lộc Thọ.
 

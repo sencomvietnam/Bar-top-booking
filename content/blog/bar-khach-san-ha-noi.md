@@ -3,7 +3,7 @@ title: "Bar khách sạn Hà Nội: 4 quầy bar sang ở Lotte, Metropole"
 description: "Bar khách sạn Hà Nội nào đáng đi? Top of Hanoi tầng 65 Lotte, The Summit Pan Pacific, Angelina và Le Club Bar ở Metropole: view, nhạc jazz, mức chi."
 keyword: "bar khách sạn hà nội"
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-25
 cover: /img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-03-topchill.webp
 coverAlt: "Sân thượng The Summit lúc hoàng hôn, lounge tầng 20 Pan Pacific, Ba Đình, Hà Nội"
 tags: [Hà Nội, Lounge, Tiếp khách]
@@ -11,7 +11,7 @@ city: hn
 bars: [top-of-hanoi, the-summit-pan-pacific-hanoi, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole]
 author: "Ban biên tập TopChill"
 ---
-**Bar khách sạn Hà Nội** là lựa chọn an toàn khi bạn cần một nơi lịch sự để tiếp khách, hẹn hò hay ngồi một mình: phục vụ chuyên nghiệp, đồ uống ổn định, không ồn ào như club. Bài này chọn 4 quầy bar trong các khách sạn lớn ở Ba Đình và Hoàn Kiếm, có view cao, có whisky hiếm, có jazz sống, kèm mức chi tham khảo.
+Không ồn như club, phục vụ chuyên nghiệp, đồ uống ổn định: **bar khách sạn Hà Nội** là chỗ để tiếp khách, hẹn hò hay ngồi một mình cho yên. Có 4 quầy bar trong khách sạn lớn ở Ba Đình và Hoàn Kiếm, nơi thì view cao, nơi có whisky hiếm, nơi có jazz sống, đều kèm mức chi tham khảo. Giờ mở cửa của The Summit và Le Club nên gọi 0838 000 222 hỏi lại trước khi đi.
 
 Xem thêm danh sách đầy đủ tại [bar Hà Nội](/bar-ha-noi/), [lounge Hà Nội](/lounge-ha-noi/) hoặc [bar tiếp khách Hà Nội](/bar-tiep-khach-ha-noi/).
 
@@ -26,7 +26,7 @@ Xem thêm danh sách đầy đủ tại [bar Hà Nội](/bar-ha-noi/), [lounge H
 
 ## Top of Hanoi – tầng 65 Lotte Hotel
 
-[Top of Hanoi](/bar/top-of-hanoi/) là **quầy bar ngoài trời trên tầng thượng Lotte Hotel Hanoi**, tòa Lotte Center ở 54 Liễu Giai, Ba Đình, nằm phía trên đài quan sát. Từ đây bạn ngắm **toàn cảnh Hà Nội 360 độ**, đẹp nhất lúc trời tối.
+[Top of Hanoi](/bar/top-of-hanoi/) là **quầy bar ngoài trời trên tầng thượng Lotte Hotel Hanoi**, tòa Lotte Center ở Ba Đình, nằm phía trên đài quan sát. Từ đây bạn ngắm **toàn cảnh Hà Nội 360 độ**, đẹp nhất lúc trời tối.
 
 - Thực đơn: cocktail, rượu vang, bia, đồ ăn nhẹ
 - Giờ mở cửa: 17:00 – 00:00
@@ -39,11 +39,10 @@ Hợp hẹn hò, tiếp khách hoặc du khách muốn ngắm Hà Nội từ tr�
 
 ## The Summit – tầng 20 Pan Pacific Hanoi
 
-[The Summit](/bar/the-summit-pan-pacific-hanoi/) là lounge trên **tầng 20 khách sạn Pan Pacific Hanoi**, số 1 Thanh Niên, Ba Đình. Không gian rộng, nhìn ra **Hồ Tây, hồ Trúc Bạch, đường chân trời thành phố và sông Hồng**.
+[The Summit](/bar/the-summit-pan-pacific-hanoi/) là lounge trên **tầng 20 khách sạn Pan Pacific Hanoi**, Ba Đình. Không gian rộng, nhìn ra **Hồ Tây, hồ Trúc Bạch, đường chân trời thành phố và sông Hồng**.
 
 - Cocktail signature, các món cổ điển của khách sạn, đồ ăn nhẹ kiểu châu Á
 - Hợp buổi chiều tối ngắm hoàng hôn, gặp bạn bè, tiếp đối tác
-- Giờ mở cửa: gọi tổng đài 0838 000 222 để xác nhận
 - Mức chi tham khảo: 450.000đ – 1.150.000đ/người
 
 Muốn ngồi gần hồ hơn, xem thêm [bar Hồ Tây](/blog/bar-ho-tay/).
@@ -52,11 +51,11 @@ Muốn ngồi gần hồ hơn, xem thêm [bar Hồ Tây](/blog/bar-ho-tay/).
 
 ## Angelina – whisky lounge ở Sofitel Legend Metropole
 
-[Angelina](/bar/angelina-sofitel-legend-metropole/) là bar kiêm whisky lounge và nhà hàng ở **tầng trệt khách sạn Sofitel Legend Metropole Hanoi**, 15 Ngô Quyền, Hoàn Kiếm. Tên quán gợi nhắc thuật ngữ "Angel's Share" trong ủ whisky.
+[Angelina](/bar/angelina-sofitel-legend-metropole/) là bar kiêm whisky lounge và nhà hàng ở **tầng trệt khách sạn Sofitel Legend Metropole Hanoi**, Hoàn Kiếm. Tên quán gợi nhắc thuật ngữ "Angel's Share" trong ủ whisky.
 
 - **Hơn 200 loại whisky**, nhiều chai hiếm và cổ điển
 - Được công nhận là **Habanos Lounge** dành cho người mê xì gà
-- Giờ mở cửa: gọi tổng đài để xác nhận
+- Giờ mở cửa: 11:00 – 01:00
 - Mức chi tham khảo: 400.000đ – 1.100.000đ/người
 
 Mới làm quen whisky? Đọc trước [whisky cho người mới](/blog/whisky-cho-nguoi-moi/) để biết cách gọi.
@@ -67,10 +66,9 @@ Mới làm quen whisky? Đọc trước [whisky cho người mới](/blog/whisky
 
 - **Nhạc jazz và swing sống từ 20:00, thứ Ba đến Chủ nhật**
 - Không khí cocktail lounge giàu lịch sử, thanh lịch
-- Giờ mở cửa: gọi tổng đài để xác nhận
 - Mức chi tham khảo: 350.000đ – 750.000đ/người
 
-Đây là lựa chọn mềm nhất trong 4 quán. Ai mê nhạc sống có thể xem thêm [jazz bar](/blog/jazz-bar/) và [bar nhạc sống](/blog/bar-nhac-song/).
+Trong 4 quán thì đây là chỗ dịu nhất. Ai mê nhạc sống có thể xem thêm [jazz bar](/blog/jazz-bar/) và [bar nhạc sống](/blog/bar-nhac-song/).
 
 ![Không gian Le Club Bar trong khách sạn Sofitel Legend Metropole, Hoàn Kiếm, Hà Nội](/img/bars/hn/89-le-club-bar-sofitel-legend-metropole/le-club-bar-sofitel-legend-metropole-jazz-bar-ha-noi-khong-gian-02-topchill.webp)
 
@@ -101,7 +99,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill hỏi chỗ ng
 
 ### Bar khách sạn nào ở Hà Nội có view cao nhất?
 
-Top of Hanoi trên tầng thượng Lotte Hotel Hanoi, 54 Liễu Giai, Ba Đình, nằm phía trên đài quan sát của tòa nhà.
+Top of Hanoi trên tầng thượng Lotte Hotel Hanoi, Ba Đình, nằm ngay phía trên đài quan sát của tòa nhà.
 
 ### Bar khách sạn Hà Nội nào có nhạc jazz sống?
 

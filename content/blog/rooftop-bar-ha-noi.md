@@ -3,7 +3,7 @@ title: "Rooftop bar Hà Nội: 5 sky bar ngắm phố cổ, Hồ Tây về đêm
 description: "Rooftop bar Hà Nội nào view đẹp? 5 sky bar ở phố cổ, Hồ Tây, Ba Đình kèm khu vực, không gian, mức chi tham khảo và cách đặt bàn không cần cọc."
 keyword: "rooftop bar hà nội"
 date: 2026-11-04
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "Rooftop bar Hà Nội nhìn ra phố cổ về đêm"
 tags: [Hà Nội, Rooftop]
@@ -11,7 +11,7 @@ city: hn
 bars: [lighthouse-sky-bar, moonlight-sky-bar, cloud-sky-bar, top-of-hanoi, the-summit-pan-pacific-hanoi]
 author: "Ban biên tập TopChill"
 ---
-**Rooftop bar Hà Nội** là lựa chọn quen thuộc khi bạn muốn vừa nhâm nhi một ly cocktail vừa ngắm thành phố lên đèn. Bài này tổng hợp 5 sky bar ở phố cổ, Ba Đình và ven Hồ Tây, kèm khu vực, không gian và mức chi tham khảo để bạn chọn nhanh trước khi đặt bàn.
+Ly cocktail trên tay, thành phố lên đèn bên dưới: đó là lý do người ta tìm **rooftop bar Hà Nội**. Có 5 sky bar ở phố cổ, Ba Đình và ven Hồ Tây, kèm khu vực, không gian và mức chi tham khảo để bạn chọn nhanh trước khi đặt bàn.
 
 Danh sách rooftop đầy đủ, kèm giá tham khảo, có ở trang [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
@@ -19,7 +19,7 @@ Danh sách rooftop đầy đủ, kèm giá tham khảo, có ở trang [rooftop b
 
 ## Rooftop bar Hà Nội tập trung ở đâu?
 
-Phần lớn rooftop ở Hà Nội nằm trên tầng cao của khách sạn. Có hai cụm chính:
+Phần lớn rooftop ở Hà Nội nằm trên tầng cao của khách sạn. Chia làm hai cụm chính:
 
 - **Phố cổ, Hoàn Kiếm:** các sky bar tầng 9–11 nhìn xuống mái ngói phố cổ, hồ Hoàn Kiếm và sông Hồng. Không gian nhỏ, ấm cúng, hợp hẹn hò.
 - **Ba Đình, Tây Hồ:** quầy bar trên tòa nhà cao tầng, view rộng ra Hồ Tây, hồ Trúc Bạch và đường chân trời thành phố.
@@ -30,7 +30,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 ### Lighthouse Sky Bar
 
-[Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) nằm trên tầng 10 và 11 khách sạn La Siesta Premium, quận Hoàn Kiếm. Quán được thiết kế như một con thuyền neo trên mái, với ngọn hải đăng đỏ trắng nhấp nháy về đêm. Từ sân thượng bạn nhìn ra hồ Hoàn Kiếm, mái nhà phố cổ và sông Hồng.
+[Lighthouse Sky Bar](/bar/lighthouse-sky-bar/) nằm trên tầng 10 và 11 khách sạn La Siesta Premium, quận Hoàn Kiếm. Quán dựng như một con thuyền neo trên mái, với ngọn hải đăng đỏ trắng nhấp nháy về đêm. Từ sân thượng nhìn ra hồ Hoàn Kiếm, mái nhà phố cổ và sông Hồng.
 
 - Khu vực: Hoàn Kiếm, giữa phố cổ
 - Phù hợp: hẹn hò, nhóm nhỏ, khách du lịch
@@ -48,7 +48,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 ### Cloud Sky Bar
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) nằm trên tầng 9 khách sạn JM Marvel, Hoàn Kiếm. Từ sân thượng bạn nhìn bao quát mái nhà và đường chân trời phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, hợp ngồi lâu trò chuyện.
+[Cloud Sky Bar](/bar/cloud-sky-bar/) nằm trên tầng 9 khách sạn JM Marvel, Hoàn Kiếm. Từ sân thượng nhìn bao quát mái nhà và đường chân trời phố cổ, đẹp nhất lúc hoàng hôn. Không khí thoải mái, ngồi lâu trò chuyện cũng không bị giục.
 
 - Khu vực: Hoàn Kiếm, trong phố cổ
 - Phù hợp: nhóm bạn, du khách ở quanh phố cổ
@@ -60,7 +60,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 
 ### Top of Hanoi
 
-[Top of Hanoi](/bar/top-of-hanoi/) là quầy bar ngoài trời trên tầng thượng khách sạn Lotte Hotel Hanoi, tòa Lotte Center, Ba Đình. Đây là một trong những điểm ngắm Hà Nội 360 độ trên cao, đặc biệt đẹp khi trời tối. Thực đơn gồm cocktail, rượu vang, bia và đồ ăn nhẹ.
+[Top of Hanoi](/bar/top-of-hanoi/) là quầy bar ngoài trời trên tầng thượng khách sạn Lotte Hotel Hanoi, tòa Lotte Center, Ba Đình. Đây là một trong những điểm ngắm Hà Nội 360 độ từ trên cao, nhất là khi trời tối. Thực đơn gồm cocktail, rượu vang, bia và đồ ăn nhẹ.
 
 - Khu vực: Ba Đình
 - Phù hợp: hẹn hò, tiếp khách, dịp đặc biệt
@@ -86,7 +86,7 @@ Xem toàn bộ danh sách tại trang [bar Hà Nội](/bar-ha-noi/).
 | Top of Hanoi | Ba Đình | Toàn cảnh 360 độ | Từ 450k/người |
 | The Summit | Ba Đình | Hồ Tây, hồ Trúc Bạch | Từ 450k/người |
 
-Mức chi là giá tham khảo, có thể thay đổi theo thực đơn và thời điểm. Giờ mở cửa của từng quán có thể đổi theo mùa, gọi tổng đài để xác nhận trước khi đi.
+Mức chi là giá tham khảo, có thể đổi theo thực đơn và thời điểm. Giờ mở cửa mỗi quán có thể đổi theo mùa, nên gọi tổng đài xác nhận trước khi đi.
 
 :::cta
 Đặt bàn rooftop Hà Nội tối nay

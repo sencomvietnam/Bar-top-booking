@@ -3,14 +3,14 @@ title: "Bia thủ công là gì? Hướng dẫn gọi craft beer ở pub, brewpu
 description: "Bia thủ công (craft beer) là gì? Phân biệt IPA, pale ale, stout, lager, cách gọi set thử và các quán bia thủ công ở Hà Nội, Sài Gòn, Huế, Nha Trang, Phú Quốc."
 keyword: "bia thủ công"
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-25
 cover: /img/bars/hn/95-turtle-lake-brewing-company/turtle-lake-brewing-company-pub-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Turtle Lake Brewing Company, Hà Nội"
 tags: [Đồ uống, Bia thủ công]
 bars: [standing-bar, turtle-lake-brewing-company, heart-of-darkness-craft-brewery, imperial-craft-bia-brewpub, louisiane-brewhouse, happy-bear-beer-bar, t-pub-craft-beer-station]
 author: "Ban biên tập TopChill"
 ---
-**Bia thủ công** (craft beer) đang là xu hướng ở các thành phố lớn: những xưởng bia nhỏ nấu theo mẻ, nhiều vị khác nhau, uống ở quán có vòi bia chảy trực tiếp từ bồn. Nếu bạn quen bia lon quen thuộc, lần đầu nhìn thực đơn với IPA, stout, pale ale có thể hơi choáng. Bài này giải thích ngắn gọn các loại bia, cách gọi đồ để thử nhiều vị mà không say, và các quán bia thủ công nên ghé.
+**Bia thủ công** (craft beer) đang là xu hướng ở các thành phố lớn: những xưởng bia nhỏ nấu theo mẻ, nhiều vị khác nhau, uống ở quán có vòi bia chảy trực tiếp từ bồn. Nếu bạn quen bia lon, lần đầu nhìn thực đơn với IPA, stout, pale ale có thể hơi choáng. Dưới đây giải thích ngắn gọn các loại bia, cách gọi đồ để thử nhiều vị mà không say, và vài quán bia thủ công nên ghé.
 
 ## Bia thủ công là gì?
 
@@ -28,7 +28,7 @@ Bia thủ công là bia do các nhà nấu bia độc lập, quy mô nhỏ sản
 | **Stout / Porter** | Màu đen, vị cà phê, chocolate, mạch nha rang | Người thích vị đậm, béo |
 | **Sour (bia chua)** | Chua tươi như trái cây | Người thích vị chua |
 
-Mẹo nhỏ: nếu bạn chưa quen vị đắng, hãy bắt đầu với **lager, wheat hoặc pale ale** rồi mới thử IPA.
+Mẹo nhỏ: nếu bạn chưa quen vị đắng, bắt đầu với **lager, wheat hoặc pale ale** rồi mới thử IPA.
 
 ## Cách gọi bia thủ công không bị lúng túng
 
@@ -40,29 +40,29 @@ Mẹo nhỏ: nếu bạn chưa quen vị đắng, hãy bắt đầu với **lage
 
 ## Quán bia thủ công nên ghé
 
-Thông tin dưới đây tổng hợp từ nguồn công khai, bạn nên gọi tổng đài để xác nhận giờ mở cửa và đặt bàn.
+Trước khi đi, gọi tổng đài hỏi giờ mở cửa và đặt bàn luôn.
 
 **Hà Nội**
-- [Standing Bar](/bar/standing-bar/) ở 170 Trấn Vũ, bên hồ Trúc Bạch, có gần 20 vòi bia từ các nhà nấu bia độc lập khắp Việt Nam, thường có những buổi tap takeover với xưởng bia khách mời, ăn kèm xiên nướng và tapas.
-- [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) ở 105 Quảng Khánh, Tây Hồ, là xưởng bia kiêm brewpub phục vụ bia tự nấu như IPA, pale ale, stout, lager, có bàn shuffleboard cho nhóm đông.
+- [Standing Bar](/bar/standing-bar/) bên hồ Trúc Bạch, có gần 20 vòi bia từ các nhà nấu bia độc lập khắp Việt Nam, thường có những buổi tap takeover với xưởng bia khách mời, ăn kèm xiên nướng và tapas.
+- [Turtle Lake Brewing Company](/bar/turtle-lake-brewing-company/) ở Tây Hồ, là xưởng bia kiêm brewpub phục vụ bia tự nấu như IPA, pale ale, stout, lager, có bàn shuffleboard cho nhóm đông.
 
 ![Dãy vòi bia và bảng menu bia ở quầy Standing Bar, Hà Nội](/img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-07-topchill.webp)
 
 **Sài Gòn**
-- [Heart of Darkness Craft Brewery](/bar/heart-of-darkness-craft-brewery/) ở 31D Lý Tự Trọng, Quận 1, là taproom của nhà nấu bia thành lập năm 2016, với hơn 30 loại bia tự nấu và đồ ăn kiểu pub.
+- [Heart of Darkness Craft Brewery](/bar/heart-of-darkness-craft-brewery/) ở Quận 1, là taproom của nhà nấu bia thành lập năm 2016, với hơn 30 loại bia tự nấu và đồ ăn kiểu pub.
 
 ![Không gian Heart of Darkness Craft Brewery, pub ở Quận 1, Sài Gòn](/img/bars/sg/192-heart-of-darkness-craft-brewery/heart-of-darkness-craft-brewery-pub-sai-gon-khong-gian-01-topchill.webp)
 
 **Huế**
-- [Imperial Craft Bia Brewpub](/bar/imperial-craft-bia-brewpub/) trong hẻm 21 Ngô Gia Tự có 14 vòi bia, phần lớn nấu tại chỗ gồm IPA, pale ale, stout và lager.
+- [Imperial Craft Bia Brewpub](/bar/imperial-craft-bia-brewpub/) ở Huế có 14 vòi bia, phần lớn nấu tại chỗ gồm IPA, pale ale, stout và lager.
 
 **Nha Trang**
-- [Louisiane Brewhouse](/bar/louisiane-brewhouse/) là nhà hàng kiêm xưởng bia thủ công sát biển trên đường Trần Phú, bia nấu ngay tại chỗ, thực đơn có món Việt, Âu và Nhật.
+- [Louisiane Brewhouse](/bar/louisiane-brewhouse/) là nhà hàng kiêm xưởng bia thủ công sát biển, bia nấu ngay tại chỗ, thực đơn có món Việt, Âu và Nhật.
 
 ![Không gian Louisiane Brewhouse, pub ở Nha Trang](/img/bars/nt/128-louisiane-brewhouse/louisiane-brewhouse-pub-nha-trang-khong-gian-01-topchill.webp)
 
 **Phú Quốc**
-- [Happy Bear Beer Bar](/bar/happy-bear-beer-bar/) ở Phu Quoc Centre, 01 Trần Hưng Đạo, Dương Đông, có nhiều bia thủ công trong nước và quốc tế, có khu vui chơi cho trẻ em.
+- [Happy Bear Beer Bar](/bar/happy-bear-beer-bar/) ở Phu Quoc Centre, Dương Đông, có nhiều bia thủ công trong nước và quốc tế, có khu vui chơi cho trẻ em.
 
 **Hải Phòng**
 - [T-Pub Craft Beer Station](/bar/t-pub-craft-beer-station/) ở khu Vinhomes Imperia, nhìn ra quảng trường Ánh Sáng, có nhiều bia thủ công trong nước, gồm cả bia nặng độ.

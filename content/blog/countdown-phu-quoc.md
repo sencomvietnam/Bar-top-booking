@@ -91,7 +91,7 @@ Danh sách đầy đủ ở [beach club Phú Quốc](/beach-club-phu-quoc/).
 
 ### Pub và bar nhạc sống ở Dương Đông
 
-[Luna Bar](/bar/luna-bar/) có khu sân vườn, bi-a và nhạc sống, tham khảo 300.000đ đến 800.000đ mỗi người. [Happy Bear Beer Bar](/bar/happy-bear-beer-bar/) là quán bia thủ công có nhạc sống, cuối tuần có DJ, lại có khu vui chơi trẻ em nên hợp nhóm đi cùng gia đình; 350.000đ đến 1.050.000đ. Giờ mở cửa của cả hai cần gọi tổng đài xác nhận.
+[Luna Bar](/bar/luna-bar/) có khu sân vườn, bi-a và nhạc sống, mức chi gọi 0838 000 222 hỏi trước. [Happy Bear Beer Bar](/bar/happy-bear-beer-bar/) là quán bia thủ công có nhạc sống, cuối tuần có DJ, lại có khu vui chơi trẻ em nên hợp nhóm đi cùng gia đình; 350.000đ đến 1.050.000đ. Giờ mở cửa của cả hai cần gọi tổng đài xác nhận.
 
 ![Happy Bear Phú Quốc: mặt tiền mái tròn giăng đèn, biển hiệu nhiều màu, hai chú gấu bông ở lối vào](/img/bars/pq/151-happy-bear-beer-bar/happy-bear-beer-bar-pub-phu-quoc-khong-gian-01-topchill.webp)
 

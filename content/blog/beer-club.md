@@ -42,7 +42,7 @@ Xem thêm bài [club Sài Gòn](/club-sai-gon/).
 
 ### Knight Beer Club
 
-[Knight Beer Club](/bar/knight-beer-club/) ở phường Cái Khế. Bàn đặt thoáng, nhạc mạnh, có shisha, nhân viên được khách khen nhiệt tình.
+[Knight Beer Club](/bar/knight-beer-club/) ở phường Cái Khế. Bàn đặt thoáng, nhạc mạnh, nhân viên được khách khen nhiệt tình. Trước khi đi, gọi 0838 000 222 hỏi quán còn nhận khách không.
 
 - Mức chi tham khảo: từ 450.000đ/người
 
@@ -94,7 +94,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 ## Kinh nghiệm đi beer club
 
 1. **Gọi bia theo tháp hoặc thùng** sẽ lợi hơn gọi lẻ khi đi nhóm đông.
-2. **Hỏi trước phụ thu** sân khấu, ca sĩ hoặc shisha nếu có.
+2. **Hỏi trước phụ thu** sân khấu, ca sĩ nếu có.
 3. **Đến trước 21h** cuối tuần để có bàn gần sân khấu.
 4. **Chọn người không uống** để lo đường về, hoặc gọi taxi, xe công nghệ.
 5. **Không lái xe sau khi uống rượu bia.**
