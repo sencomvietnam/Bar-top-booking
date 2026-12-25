@@ -86,19 +86,19 @@ Trang Sofitel còn nêu một chương trình đếm ngược tại Bamboo Bar b
 
 ## Giao thừa Hà Nội đi đâu: chọn quán theo nhu cầu
 
-Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mức chi và loại nhạc là của ngày thường. Chúng tôi chưa thấy nguồn nêu chương trình, vé và giờ đêm 31/12 của từng quán, nên bạn gọi tổng đài 0838 000 222 để hỏi trước khi chốt.
+Các quán dưới đây lấy từ dữ liệu TopChill. Giờ mở cửa, mức chi và loại nhạc là của ngày thường. Trừ Lighthouse Sky Bar và Moonlight Sky Bar, chúng tôi chưa thấy nguồn nêu chương trình, vé và giờ đêm 31/12 của từng quán, nên bạn gọi tổng đài 0838 000 222 để hỏi trước khi chốt.
 
 ### Rooftop ngồi chill
 
 - [Top of Hanoi](/bar/top-of-hanoi/), Ba Đình: mở 17:00–00:00, mức chi 450.000–1.050.000đ/người. Smart casual, không dép lê, không áo ba lỗ.
-- [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/), Hoàn Kiếm: mở 17:00–00:00, mức chi 500.000–900.000đ/người.
-- [Moonlight Sky Bar](/bar/moonlight-sky-bar/), Hoàn Kiếm: giờ mở cửa gọi tổng đài xác nhận, mức chi 400.000–1.000.000đ/người.
+- [Lighthouse Sky Bar](/bar/lighthouse-sky-bar/), Hoàn Kiếm: ngày thường mở 17:00–00:00, mức chi 500.000–900.000đ/người. Đêm 31/12 quán có tiệc đếm ngược 17:00–01:00 ([trang của quán](https://skybars.vn/lighthouse-sky-bar/)), giá đêm này tính riêng.
+- [Moonlight Sky Bar](/bar/moonlight-sky-bar/), Hoàn Kiếm: ngày thường mở 17:00–00:00, mức chi 400.000–1.000.000đ/người. Đêm 31/12 quán có tiệc đếm ngược 17:00–01:00 ([trang của quán](https://skybars.vn/moonlight-sky-bar/)), giá đêm này tính riêng.
 
 ![Không gian Top of Hanoi, rooftop bar ở Ba Đình, Hà Nội](/img/bars/hn/75-top-of-hanoi/top-of-hanoi-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
 ![Không gian Moonlight Sky Bar, rooftop bar ở Hoàn Kiếm, Hà Nội](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 
-**Lưu ý giờ đóng cửa:** giờ ngày thường của Top of Hanoi và Lighthouse Sky Bar đóng lúc 00:00. Theo website của quán (xem ngày 23/12/2026), Cloud Sky Bar ngày thường mở 16:00–24:00, nhận món cuối lúc 21:30 và đồ uống cuối lúc 23:30, nên đêm 31/12 chương trình chạy đến 01:30 là muộn hơn ngày thường. Với quán đóng 00:00, bạn cần hỏi có mở muộn hơn qua giờ chuyển năm không. Giờ mở cửa của Moonlight Sky Bar chưa xác nhận trên TopChill, bạn gọi tổng đài hỏi trước.
+**Lưu ý giờ đóng cửa:** Top of Hanoi ngày thường đóng lúc 00:00. Lighthouse Sky Bar và Moonlight Sky Bar ngày thường cũng đóng lúc 00:00, riêng đêm 31/12 mở đến 01:00. Theo website của quán (xem ngày 23/12/2026), Cloud Sky Bar ngày thường mở 16:00–24:00, nhận món cuối lúc 21:30 và đồ uống cuối lúc 23:30, nên đêm 31/12 chương trình chạy đến 01:30 là muộn hơn ngày thường. Với quán đóng 00:00, bạn cần hỏi có mở muộn hơn qua giờ chuyển năm không.
 
 ### Club có DJ
 
@@ -136,7 +136,7 @@ Chúng tôi không biết các quán còn bao nhiêu bàn, nên không thể h�
 
 ### Đêm 31/12 ở Hà Nội quán nào trên TopChill đã công bố chương trình?
 
-Tính đến 23/12/2026, Cloud Sky Bar và Angelina có chương trình đếm ngược đã công bố; The Summit (Pan Pacific Hanoi) có tiệc Midnight Rouge 21:30–00:30, giá 2.899.000++ đồng/người theo CafeF; Le Club Bar có bữa buffet giao thừa từ 18:30, không phải chương trình đếm ngược. Chi tiết giờ và giá nằm trong bảng và mục riêng bên trên của bài. Ngoài TopChill, Vivu Sky Bar của Grand Mercure Hanoi có tiệc 22:00–00:00, giá 699.000++ đồng/người lớn, chưa gồm thuế và phí.
+Tính đến 25/12/2026, Cloud Sky Bar, Angelina, Lighthouse Sky Bar và Moonlight Sky Bar có chương trình đếm ngược đã công bố; The Summit (Pan Pacific Hanoi) có tiệc Midnight Rouge 21:30–00:30, giá 2.899.000++ đồng/người theo CafeF; Le Club Bar có bữa buffet giao thừa từ 18:30, không phải chương trình đếm ngược. Chi tiết giờ và giá nằm trong bảng và mục riêng bên trên của bài. Ngoài TopChill, Vivu Sky Bar của Grand Mercure Hanoi có tiệc 22:00–00:00, giá 699.000++ đồng/người lớn, chưa gồm thuế và phí.
 
 ### Pháo hoa đêm giao thừa dương lịch ở Hà Nội bắn ở đâu, lúc mấy giờ?
 

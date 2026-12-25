@@ -54,7 +54,7 @@ Về đi lại, [Docnhanh](https://docnhanh.vn/xa-hoi/ha-noi-gia-gui-xe-quanh-ho
 ![Sàn nhảy dưới đèn tím và trần vòm ở Cosmos Club, Hà Nội](/img/bars/hn/213-cosmos-club/cosmos-club-club-ha-noi-khong-gian-04-topchill.webp)
 *Cosmos Club.*
 
-Ngoài Cloud Sky Bar (ngày thường 16:00 – 24:00), giờ mở cửa 7 quán còn lại chưa được xác nhận; gọi 0838 000 222 hỏi giờ đêm 31/12. Mức chi trên là của ngày thường, đêm 31/12 có thể khác. Xem thêm [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/) và [bar Hoàn Kiếm](/bar-hoan-kiem/).
+Cloud Sky Bar ngày thường mở 16:00 – 24:00; Lighthouse Sky Bar và Moonlight Sky Bar 17:00 – 24:00. Giờ mở cửa 5 quán còn lại chưa được xác nhận; gọi 0838 000 222 hỏi giờ đêm 31/12. Mức chi trên là của ngày thường, đêm 31/12 có thể khác. Xem thêm [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/) và [bar Hoàn Kiếm](/bar-hoan-kiem/).
 
 ## Vào phố cổ lúc nào cho đỡ vất vả?
 
@@ -98,4 +98,4 @@ Không phải lựa chọn dễ chịu: năm ngoái khu Tạ Hiện đi lại c�
 
 ### Quán nào ở phố cổ có tiệc đêm 31/12?
 
-Trong 8 quán của bài này, chỉ Cloud Sky Bar công bố tiệc đếm ngược. Các quán khác ở Hoàn Kiếm có chương trình (như Angelina, Le Club Bar) xem tại [countdown Hà Nội](/blog/countdown-ha-noi/), hoặc gọi 0838 000 222 để hỏi.
+Trong 8 quán của bài này, Cloud Sky Bar, Lighthouse Sky Bar và Moonlight Sky Bar đã công bố tiệc đếm ngược. Lighthouse và Moonlight mở 17:00 – 01:00 đêm đó. Các quán khác ở Hoàn Kiếm có chương trình (như Angelina, Le Club Bar) xem tại [countdown Hà Nội](/blog/countdown-ha-noi/), hoặc gọi 0838 000 222 để hỏi.
