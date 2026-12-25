@@ -102,8 +102,8 @@
     ]
   },
   "bar-can-tho/": {
-    "title": "Bar Cần Thơ: {n} quán club, cocktail, sky bar ({nam})",
-    "desc": "Bar Cần Thơ: {n} quán, phần lớn ở Ninh Kiều, gồm club, cocktail bar và sky bar khách sạn. Xem mức chi, giờ mở, đặt bàn không cần cọc qua TopChill.",
+    "title": "Đặt bàn bar Cần Thơ: {n} quán, mức chi, khu vực ({nam})",
+    "desc": "So mức chi, khu vực của {n} quán bar Cần Thơ, từ 300.000đ mỗi người, rồi gọi 0838 000 222 hỏi giờ mở và giữ chỗ. Đặt bàn không cần cọc qua TopChill.",
     "khu": "Các quán tập trung ở quận Ninh Kiều",
     "chon": [
       { "nhu": "Uống cocktail, rượu vang", "quan": ["deja-vu-cocktail-va-wine-bar"] },
@@ -272,8 +272,8 @@
     "mo": "Lounge là quán để ngồi lâu: ghế êm, đèn dịu, nhạc vừa đủ nói chuyện, nằm giữa cocktail bar và club. Ở Hà Nội, ngắm Hồ Tây thì chọn The Summit, thích đĩa than jazz thì Tadioto, cần DJ cho sinh nhật nhóm thì Maxx Bar & Lounge. Mức chi khoảng 400.000đ–1.150.000đ mỗi người."
   },
   "cocktail-bar-ha-noi/": {
-    "title": "Cocktail bar Hà Nội: {n} quán phố cổ, Hồ Tây ({nam})",
-    "desc": "Cocktail bar Hà Nội: {n} quán như Nê, The Haflington, Workshop14, phần lớn ở Hoàn Kiếm. So sánh mức chi, không khí, đặt bàn không cần cọc qua TopChill.",
+    "title": "Đặt bàn cocktail bar Hà Nội: {n} quán, mức chi, khu vực ({nam})",
+    "desc": "So mức chi, khu vực của {n} cocktail bar Hà Nội, từ 300.000đ mỗi người, rồi gọi 0838 000 222 hỏi giờ mở và giữ chỗ. Đặt bàn không cần cọc qua TopChill.",
     "khu": "Phần lớn ở Hoàn Kiếm, Workshop14 ở Tây Hồ",
     "chon": [
       { "nhu": "Cocktail thủ công ở phố cổ", "quan": ["ne-cocktail-bar", "the-alchemist-cocktail-bar"], "trang": ["bar-hoan-kiem/", "Bar Hoàn Kiếm"] },

@@ -101,7 +101,7 @@ Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChil
 5. **Mùa đông Hà Nội lạnh,** mang áo khoác và gửi đồ ở quầy nếu club có.
 6. **Uống có trách nhiệm,** không lái xe sau khi uống rượu bia. Gọi taxi hoặc xe công nghệ.
 
-Muốn ngồi rooftop trước khi vào club? Đọc [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và [top bar Hà Nội](/bar-ha-noi/). Sắp vào Sài Gòn thì có [club Sài Gòn](/club-sai-gon/). Còn tối nay chỉ muốn ngồi trò chuyện, không quẩy, mở [bài gợi ý cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) hoặc [quán bar quanh Hồ Tây](/blog/bar-ho-tay/). Bảng so nhanh 6 điểm quẩy đêm nằm ở [top 6 bar Hà Nội](/blog/top-bar-ha-noi/).
+Muốn ngồi rooftop trước khi vào club? Đọc [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và danh sách [bar Hà Nội](/bar-ha-noi/). Sắp vào Sài Gòn thì có [club Sài Gòn](/club-sai-gon/). Còn tối nay chỉ muốn ngồi trò chuyện, không quẩy, mở [bài gợi ý cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) hoặc [quán bar quanh Hồ Tây](/blog/bar-ho-tay/). Muốn xen kẽ sky bar, cocktail bar với club, xem [top 6 bar Hà Nội](/blog/top-bar-ha-noi/).
 
 ## Câu hỏi thường gặp
 
