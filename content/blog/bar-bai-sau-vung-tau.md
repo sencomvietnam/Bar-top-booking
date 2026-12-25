@@ -4,8 +4,8 @@ description: "Nghỉ ở Bãi Sau Vũng Tàu: lên OASKY tầng 36, ngồi cạn
 keyword: "bar gần khách sạn Bãi Sau Vũng Tàu"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar OASKY Restaurant & Lounge Vũng Tàu dưới ánh đèn xanh tím"
+cover: /img/bars/vt/196-on-the-top-bar-ibis-styles/on-the-top-bar-ibis-styles-rooftop-vung-tau-khong-gian-02-topchill.webp
+coverAlt: "Hồ bơi trên sân thượng nhìn ra biển ở On The Top Bar, ibis Styles Vũng Tàu"
 tags: [Vũng Tàu, Bãi Sau, Rooftop]
 city: vt
 bars: [oasky-restaurant-va-lounge, on-the-top-bar-ibis-styles, la-sirena-bar-va-grill, breeze-rooftop-bar, deja-vu-cocktail-bar]

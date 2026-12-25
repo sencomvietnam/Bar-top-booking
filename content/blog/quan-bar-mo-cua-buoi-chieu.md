@@ -4,8 +4,8 @@ description: "Quán bar mở cửa buổi chiều ở Sài Gòn, Hà Nội, Đà
 keyword: "quán bar mở cửa buổi chiều"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "TopChill: Social Club Rooftop Bar, rooftop mở từ 15:00 ở Sài Gòn"
+cover: /img/bars/dn/56-endless-summer-rooftop-bar-lounge/endless-summer-rooftop-bar-lounge-rooftop-da-nang-khong-gian-01-topchill.webp
+coverAlt: "Ban công Endless Summer Rooftop Bar & Lounge nhìn ra sông Hàn lúc chiều tối, Đà Nẵng - TopChill"
 tags: [Giờ mở cửa, Buổi chiều, Đặt bàn]
 city: sg
 bars: [social-club-rooftop-bar, heart-of-darkness-craft-brewery, cloud-sky-bar, angelina-sofitel-legend-metropole, maia-beach-bar, vive-oceane-beach-club, endless-summer-rooftop-bar-va-lounge-da-nang, sailing-club-nha-trang, sunset-beach-bar-va-restaurant, chuon-chuon-bistro-va-skybar, on-the-rocks]

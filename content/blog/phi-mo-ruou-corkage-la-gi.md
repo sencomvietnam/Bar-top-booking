@@ -4,8 +4,8 @@ description: "Phí mở rượu (corkage) là khoản quán thu khi bạn mang c
 keyword: "phí mở rượu là gì"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/sg/217-carmen-bar/carmen-bar-jazz-bar-sai-gon-khong-gian-04-topchill.webp
-coverAlt: "Góc ngồi lan can gỗ, tường gạch đỏ, nến trên thùng gỗ tại Carmen Bar, Sài Gòn"
+cover: /img/bars/sg/303-m-sphinx/m-sphinx-lounge-sai-gon-khong-gian-09-topchill.webp
+coverAlt: "M Sphinx, lounge ở Sài Gòn: quầy bar ánh cam, kệ chai phía sau"
 tags: [Chi phí, Rượu vang, Kinh nghiệm]
 bars: [carmen-bar, fetti-social-club, m-sphinx]
 author: "Ban biên tập TopChill"

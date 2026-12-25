@@ -4,8 +4,8 @@ description: "Tổ chức sinh nhật ở bar cần chuẩn bị gì, chi phí b
 keyword: "tổ chức sinh nhật ở bar"
 date: 2026-11-26
 updated: 2026-12-24
-cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp
-coverAlt: "TopChill: sky bar Sky36 Đà Nẵng, địa điểm tổ chức sinh nhật ở bar"
+cover: /img/bars/vt/208-fang-pub/fang-pub-pub-vung-tau-khong-gian-04-topchill.webp
+coverAlt: "Quầy bar và bàn ghế trong Fang Pub, pub Vũng Tàu"
 tags: [Sinh nhật, Kinh nghiệm, Đặt bàn]
 bars: [maxx-bar-va-lounge, sky36, chich-pub-food-va-beer, new-square-bar, endless-summer-rooftop-bar-va-lounge-hai-phong, fang-pub, la-sirena-bar-va-grill]
 author: "Ban biên tập TopChill"

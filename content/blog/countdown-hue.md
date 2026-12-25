@@ -4,8 +4,8 @@ description: "Countdown Huế 2027: tiệc Sky Bar La Vela từ 199.000đ, đạ
 keyword: "countdown Huế 2027"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-01-topchill.webp
-coverAlt: "TopChill: không gian Zenith Bar, rooftop ở Huế"
+cover: /img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-02-topchill.webp
+coverAlt: "Không gian Zenith Bar, rooftop ở Thuận Hóa, Huế - TopChill"
 tags: [Countdown, Giao thừa, Huế]
 city: hue
 bars: [zenith-bar, dmz-bar-va-restaurant, dong-bar, imperial-craft-bia-brewpub]

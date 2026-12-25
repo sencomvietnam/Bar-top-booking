@@ -4,8 +4,8 @@ description: "300 nghìn mỗi người đi bar ngày thường gọi được m
 keyword: "đi bar 300k có đủ không"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar và bộ xương khủng long ở The Haflington, Hà Nội"
+cover: /img/bars/pq/150-the-cheeky-traveller-english-pub-bar/the-cheeky-traveller-english-pub-bar-pub-phu-quoc-khong-gian-02-topchill.webp
+coverAlt: "Mặt tiền có biển tên của The Cheeky Traveller ở Phú Quốc"
 tags: [Chi phí, Kinh nghiệm, Ngân sách]
 bars: [the-haflington, gallery-bespoke-cocktail-bar, heart-of-darkness-craft-brewery, the-cheeky-traveller-english-pub-va-bar]
 author: "Ban biên tập TopChill"

@@ -4,8 +4,8 @@ description: "Muốn đón năm mới yên tĩnh, không ồn? Cách đọc mô 
 keyword: "đón năm mới yên tĩnh"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar gỗ và dãy ghế cao ở The Haflington, quán cocktail phố cổ Hà Nội"
+cover: /img/bars/hn/91-tadioto/tadioto-lounge-ha-noi-khong-gian-03-topchill.webp
+coverAlt: "Phòng ngồi tường gạch trần và ghế bành ở Tadioto, lounge ở Hoàn Kiếm, Hà Nội"
 tags: [Đêm 31/12, Lounge, Cocktail bar]
 city: hn
 bars: [workshop14, the-haflington, tadioto, drinking-va-healing, dram-bar]

@@ -5,8 +5,8 @@ description: "Speakeasy là bar giấu lối vào sau quán cà phê, xe bánh m
 keyword: "speakeasy"
 date: 2026-11-19
 updated: 2026-12-24
-cover: /img/bars/hn/81-the-haflington/the-haflington-cocktail-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Quán bar speakeasy ánh đèn mờ, ẩn mình trong thành phố"
+cover: /img/bars/sg/185-madam-kew/madam-kew-cocktail-bar-sai-gon-khong-gian-01-topchill.webp
+coverAlt: "Không gian kể chuyện tại Madam Kew, Quận 1, Sài Gòn"
 tags: [Speakeasy, Cocktail bar, Hà Nội, Sài Gòn]
 bars: [the-haflington, the-alchemist-cocktail-bar, polite-va-co, snuffbox-speakeasy, madam-kew, drinking-va-healing, dram-bar, united-bar-danang, the-craftsman-cocktail-bar, hybrid-nha-trang, bittersweet-va-co, the-balcony-speakeasy-bar]
 author: "Ban biên tập TopChill"

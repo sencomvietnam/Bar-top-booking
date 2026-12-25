@@ -4,8 +4,8 @@ description: "Đêm 30 tết 2027 là tối 05/02, tháng Chạp chỉ có 29 ng
 keyword: "đêm 30 tết đi đâu"
 date: 2026-12-25
 updated: 2026-12-25
-cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar ghế bọc xanh lá và kệ rượu cao ở Angelina, Hà Nội, hợp đêm 30 tết"
+cover: /img/bars/sg/184-snuffbox-speakeasy/snuffbox-speakeasy-cocktail-bar-sai-gon-khong-gian-03-topchill.webp
+coverAlt: "Khách ngồi quanh bàn nhỏ trước quầy bar có kệ rượu ở Snuffbox Speakeasy, Sài Gòn"
 tags: [Tết 2027, Giao thừa, Đặt bàn]
 bars: [angelina-sofitel-legend-metropole, cloud-sky-bar, social-club-rooftop-bar, snuffbox-speakeasy]
 author: "Ban biên tập TopChill"

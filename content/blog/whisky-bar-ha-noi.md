@@ -4,8 +4,8 @@ description: "Whisky bar Hà Nội: Angelina và The 371 Bar được ghi có h�
 keyword: "whisky bar Hà Nội"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "TopChill: quầy bar ghế xanh lá và kệ chai cao tại Angelina, whisky bar Hà Nội"
+cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-05-topchill.webp
+coverAlt: "Khu lounge ghế nhung, sofa vàng và tường ốp gỗ tại Angelina, Hà Nội - TopChill"
 tags: [Hà Nội, Whisky bar, Đặt bàn]
 city: hn
 bars: [angelina-sofitel-legend-metropole, the-alchemist-cocktail-bar, the-astro-ha-noi-whisky-va-cocktail-bar]

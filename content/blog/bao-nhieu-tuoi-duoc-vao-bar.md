@@ -4,8 +4,8 @@ description: "Bao nhiêu tuổi được vào bar, club? Xem luật về tuổi 
 keyword: "bao nhiêu tuổi được vào bar"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
-coverAlt: "Bàn ghế ngoài trời Social Club Rooftop Bar, Sài Gòn ban ngày"
+cover: /img/bars/sg/173-social-club-rooftop-bar/social-club-rooftop-bar-rooftop-sai-gon-khong-gian-05-topchill.webp
+coverAlt: "Quầy bar ngoài trời Social Club Rooftop Bar, Sài Gòn lúc hoàng hôn"
 tags: [Độ tuổi, Đi bar, Giấy tờ]
 city: sg
 bars: [social-club-rooftop-bar, cloud-sky-bar, top-of-hanoi]

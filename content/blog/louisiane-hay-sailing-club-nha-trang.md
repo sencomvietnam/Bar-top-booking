@@ -4,8 +4,8 @@ description: "Louisiane hay Sailing Club Nha Trang: bia thủ công cạnh biể
 keyword: "Louisiane hay Sailing Club Nha Trang"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/nt/128-louisiane-brewhouse/louisiane-brewhouse-pub-nha-trang-khong-gian-01-topchill.webp
-coverAlt: "Lối vào Louisiane Brewhouse với thùng bia gỗ lớn, Nha Trang"
+cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-02-topchill.webp
+coverAlt: "Bàn ăn ngoài trời trên cát lúc chiều tối ở Sailing Club Nha Trang"
 tags: [Nha Trang, Beach club, Bia thủ công, Đặt bàn]
 city: nt
 bars: [louisiane-brewhouse, sailing-club-nha-trang]

@@ -4,8 +4,8 @@ description: "Bar khách sạn Hà Nội nào đáng đi? Top of Hanoi tầng 65
 keyword: "bar khách sạn hà nội"
 date: 2026-12-05
 updated: 2026-12-05
-cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Không gian Angelina ở Sofitel Legend Metropole, bar khách sạn Hà Nội phố Ngô Quyền"
+cover: /img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp
+coverAlt: "Không gian The Summit tầng 20 Pan Pacific, Ba Đình, Hà Nội"
 tags: [Hà Nội, Lounge, Tiếp khách]
 city: hn
 bars: [top-of-hanoi, the-summit-pan-pacific-hanoi, angelina-sofitel-legend-metropole, le-club-bar-sofitel-legend-metropole]

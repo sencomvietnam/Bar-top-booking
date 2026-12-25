@@ -4,8 +4,8 @@ description: "Cocktail bar Nha Trang: Hybrid và Wolpertinger là quầy pha ch�
 keyword: "cocktail bar Nha Trang"
 date: 2026-12-23
 updated: 2026-12-23
-cover: /img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-02-topchill.webp
-coverAlt: "TopChill: trần đèn uốn lượn như sóng tại Hybrid Nha Trang, cocktail bar ở Nha Trang"
+cover: /img/bars/nt/135-hybrid-nha-trang/hybrid-nha-trang-cocktail-bar-nha-trang-khong-gian-01-topchill.webp
+coverAlt: "Bartender đứng sau quầy Hybrid Nha Trang, cocktail bar ở Nha Trang - TopChill"
 tags: [Nha Trang, Cocktail bar, Đặt bàn]
 city: nt
 bars: [hybrid-nha-trang, wolpertinger-cocktail-vault, altitude-rooftop-bar, skylight-nha-trang]

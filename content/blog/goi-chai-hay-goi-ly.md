@@ -4,8 +4,8 @@ description: "Gọi chai rượu mạnh hay gọi ly: chia tổng tiền chai ch
 keyword: "gọi chai hay gọi ly"
 date: 2026-12-24
 updated: 2026-12-24
-cover: /img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp
-coverAlt: "Quầy bar và tủ rượu cao ở Angelina, Hà Nội"
+cover: /img/bars/dn/66-te-cocktail-bar/te-cocktail-bar-cocktail-bar-da-nang-khong-gian-05-topchill.webp
+coverAlt: "Hai khách ngồi quầy trước tủ rượu ở Tê Cocktail Bar, Đà Nẵng"
 tags: [Rượu mạnh, Kinh nghiệm, Chi phí]
 city: hn
 bars: [angelina-sofitel-legend-metropole, atelier-cocktail-bar, te-cocktail-bar]
