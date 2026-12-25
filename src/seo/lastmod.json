@@ -1,5 +1,5 @@
 {
-  "": ["2026-12-25","019cd83a5d8c"],
+  "": ["2026-12-25","e64ffa969e47"],
   "bar-ba-dinh/": ["2026-12-25","dea1fc955291"],
   "bar-bai-chay/": ["2026-12-25","d406af83bbcb"],
   "bar-bai-sau/": ["2026-12-25","738321d161df"],
@@ -26,8 +26,8 @@
   "bar-ninh-kieu/": ["2026-12-25","180418561330"],
   "bar-pho-tay-hue/": ["2026-12-25","db1a3f163525"],
   "bar-phu-quoc/": ["2026-12-25","27129f3d4a23"],
-  "bar-quan-1/": ["2026-12-25","7795bcb386ba"],
-  "bar-sai-gon/": ["2026-12-25","5bd5a9813d9d"],
+  "bar-quan-1/": ["2026-12-25","eb5050953c72"],
+  "bar-sai-gon/": ["2026-12-25","8729a8a2ed17"],
   "bar-sinh-nhat-da-nang/": ["2026-12-25","71e6d93fc5e6"],
   "bar-sinh-nhat-ha-noi/": ["2026-12-25","18e1e5d32890"],
   "bar-sinh-nhat-sai-gon/": ["2026-12-25","b3f664fdb12b"],
@@ -325,7 +325,7 @@
   "bar/soje-lounge/": ["2026-12-23","b1c7fd9bfa48"],
   "bar/standing-bar/": ["2026-12-24","205646d3d082"],
   "bar/station-sport-bar/": ["2026-12-23","c3019607ad80"],
-  "bar/stir/": ["2026-12-23","3239baf7f0b0"],
+  "bar/stir/": ["2026-12-25","cca89ca88035"],
   "bar/summer-wine-corner-bar/": ["2026-12-11","7fe01b1f40a2"],
   "bar/sunset-beach-bar-va-restaurant/": ["2026-11-29","4da0685bdc2e"],
   "bar/sunset-sanato-beach-club/": ["2026-12-11","3697de458285"],
@@ -416,7 +416,7 @@
   "beach-club-ha-long/": ["2026-12-25","5088f981dbf6"],
   "beach-club-nha-trang/": ["2026-12-25","3525990403b4"],
   "beach-club-phu-quoc/": ["2026-12-25","85ca03f69265"],
-  "blog/": ["2026-12-25","43fae06d2269"],
+  "blog/": ["2026-12-25","909778954a9e"],
   "chu-bar/": ["2026-12-25","daf8d7f10366"],
   "club-binh-duong/": ["2026-12-25","dee41eed7d30"],
   "club-can-tho/": ["2026-12-25","c166cc6cd1ba"],
@@ -435,7 +435,7 @@
   "cocktail-bar-ha-noi/": ["2026-12-25","d9095da9c603"],
   "cocktail-bar-hai-phong/": ["2026-12-25","c663ee1ff43c"],
   "cocktail-bar-nha-trang/": ["2026-12-25","5aa17ed585ec"],
-  "cocktail-bar-sai-gon/": ["2026-12-25","6be10cca2131"],
+  "cocktail-bar-sai-gon/": ["2026-12-25","b1941695bff2"],
   "cocktail-bar-vung-tau/": ["2026-12-25","bd40dc7dfc61"],
   "diem-topchill/": ["2026-12-24","8efe3fdd9581"],
   "ghep-ban/": ["2026-12-24","b45824c895d0"],
@@ -635,5 +635,5 @@
   "so-do-web/": ["2026-12-25","2e0339ad184a"],
   "su-kien/": ["2026-12-23","93c30100c294"],
   "thanh-vien/": ["2026-12-25","20afc658eb56"],
-  "whisky-bar-sai-gon/": ["2026-12-25","20faf9296d8b"]
+  "whisky-bar-sai-gon/": ["2026-12-25","4e8850596c97"]
 }
