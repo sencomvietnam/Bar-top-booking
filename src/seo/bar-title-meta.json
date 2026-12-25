@@ -1,5 +1,5 @@
 {
-  "_ghiChu": "Title/meta viết tay cho trang quán, theo slug (bar/<slug>/). title thay <title> và og:title; desc thay meta description và og:description. Không đổi H1, slug, tên quán trong JSON-LD. afterDesc: đoạn thêm ngay sau đoạn mô tả đầu tiên của mục 'Giới thiệu'. descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên chính trang đó, data.json giữ nguyên. Nguồn: spec title/meta + GEO TopChill 10/12/2026.",
+  "_ghiChu": "Title/meta viết tay cho trang quán, theo slug (bar/<slug>/). title thay <title> và og:title; desc thay meta description và og:description. Không đổi slug, tên quán trong JSON-LD. h1 (tuỳ chọn): thay chữ thẻ H1, breadcrumb và các tiêu đề H2 vẫn dùng tên quán. mo (tuỳ chọn): đoạn mở 30–55 chữ hiện ngay dưới H1. Chữ thường, không HTML; trang quán đã đóng hoặc tạm ngừng không dùng h1, mo. afterDesc: đoạn thêm ngay sau đoạn mô tả đầu tiên của mục 'Giới thiệu'. descReplace: [chữ cũ, chữ mới] chỉ sửa mô tả quán trên chính trang đó, data.json giữ nguyên. Nguồn: spec title/meta + GEO TopChill 10/12/2026.",
   "aplus-hanoi": {
     "title": "APLUS Club Hà Nội (Ba Đình): giá, menu, đặt bàn giảm 5%",
     "desc": "APLUS Club (APLUS HANOI), club EDM ở Ba Đình, Hà Nội. 300k–1000k/người. Đặt qua TopChill giảm 5%, giờ vàng giảm thêm 5%.",
