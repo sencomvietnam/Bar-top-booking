@@ -14,7 +14,7 @@ author: "Ban biên tập TopChill"
 
 Chưa đặt gì mà đêm 31/12 đã gần kề, việc **đi countdown không đặt bàn trước** vẫn còn đường, chỉ là hẹp và đổi từng giờ. Mình không dám hứa quán nào còn bàn. Điều mình nói được là quán nào bắt buộc đặt trước, quán nào bán vé đứng, nên hỏi câu gì và hết chỗ thì đi đâu. Nội dung dành cho người từ 18 tuổi trở lên.
 
-Còn đủ thời gian và muốn có bàn đàng hoàng, đọc [cách đặt bàn bar không cần cọc](/blog/dat-ban-bar-khong-coc/) trước. Đã sát giờ thì đọc tiếp.
+Nếu bạn còn đủ thời gian và muốn đặt bàn đàng hoàng, đọc [cách đặt bàn bar không cần cọc](/blog/dat-ban-bar-khong-coc/) trước. Đã sát giờ thì đọc tiếp.
 
 ## Quán nào bắt buộc đặt trước, quán nào có vé đứng
 
