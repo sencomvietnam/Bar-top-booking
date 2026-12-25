@@ -42,7 +42,7 @@ Về đi lại, [Docnhanh](https://docnhanh.vn/xa-hoi/ha-noi-gia-gui-xe-quanh-ho
 ![Sofa kẻ sọc và bàn tròn trên sân thượng Cloud Sky Bar, Hà Nội](/img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-02-topchill.webp)
 *Cloud Sky Bar, Hoàn Kiếm.*
 
-[Cloud Sky Bar](/bar/cloud-sky-bar/) trên tầng 9 một khách sạn ở phố cổ, ngày thường mở từ 16:00 đến 24:00, mức chi 400.000đ – 700.000đ. Đêm 31/12/2026 quán có Countdown Fireworks Party, có buffet, nhạc DJ kéo dài đến 01:30 ngày 01/01/2027. Lịch và giá từng gói nằm trong bài [countdown Hà Nội](/blog/countdown-ha-noi/).
+[Cloud Sky Bar](/bar/cloud-sky-bar/) trên tầng 9 một khách sạn ở phố cổ, ngày thường mở từ 16:00 đến 24:00, mức chi 400.000đ – 700.000đ. Đêm 31/12/2026 quán có Countdown Fireworks Party, có buffet, nhạc DJ kéo dài đến 01:30 ngày 01/01/2027. Theo sơ đồ chỗ quán đăng (xem ngày 25/12/2026), bàn ngoài trời đã hết; khu trong nhà còn bàn nhưng tiệc đếm ngược không diễn ra ở khu này. Lịch và giá từng gói nằm trong bài [countdown Hà Nội](/blog/countdown-ha-noi/).
 
 **Cocktail bar.** [Nê Cocktail Bar](/bar/ne-cocktail-bar/) nổi với cocktail nguyên liệu Việt như ly Phở. [Gallery Bespoke](/bar/gallery-bespoke-cocktail-bar/) nằm sau một phòng trưng bày nhỏ, có sofa da. [Polite & Co](/bar/polite-va-co/) theo hướng cổ điển, nên đặt trước nếu muốn ngồi quầy. Mức chi lần lượt 300.000đ – 800.000đ, 300.000đ – 700.000đ và 400.000đ – 1.100.000đ.
 

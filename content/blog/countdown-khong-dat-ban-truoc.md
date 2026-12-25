@@ -3,14 +3,14 @@ title: "Đi countdown không đặt bàn trước: còn vào được không?"
 description: "Chưa đặt bàn mà vẫn muốn đi countdown đêm 31/12? Xem quán nào bắt buộc đặt trước, nơi có vé đứng, cách chọn giờ và gọi ai để hỏi chỗ phút chót."
 keyword: "đi countdown không đặt bàn trước"
 date: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Cloud Sky Bar rooftop ở Hoàn Kiếm, Hà Nội, đêm countdown"
 tags: [Countdown, Đặt bàn, Đêm 31/12]
 bars: [cloud-sky-bar, angelina-sofitel-legend-metropole, social-club-rooftop-bar, horizon-bar, skylight-nha-trang, on-the-rocks]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Chưa đặt bàn vẫn có thể còn chỗ đêm 31/12, nhưng không chắc, và mỗi quán một kiểu. Có quán bắt buộc đặt trước (Angelina, Sofitel), có quán bán vé đứng (Cloud Sky Bar tối đa 30 vé, 825.000 đồng chưa thuế phí; BlackOut Đà Nẵng từ 499.000 đồng) hoặc vé vào tiệc theo người (On The Rocks Hạ Long 250.000 đồng). Cách nhanh nhất là gọi 0838 000 222 để hỏi quán nào còn chỗ cho đúng số người và khu vực của bạn. Đặt qua TopChill không cần cọc.
+> **Trả lời nhanh:** Chưa đặt bàn vẫn có thể còn chỗ đêm 31/12, nhưng không chắc, và mỗi quán một kiểu. Có quán bắt buộc đặt trước (Angelina, Sofitel), có quán bán vé đứng (Cloud Sky Bar 825.000 đồng chưa thuế phí, số vé có hạn; BlackOut Đà Nẵng từ 499.000 đồng) hoặc vé vào tiệc theo người (On The Rocks Hạ Long 250.000 đồng). Cách nhanh nhất là gọi 0838 000 222 để hỏi quán nào còn chỗ cho đúng số người và khu vực của bạn. Đặt qua TopChill không cần cọc.
 
 Bài này dành cho người **đi countdown không đặt bàn trước** và đang tìm chỗ sát ngày. Số bàn trống thay đổi từng giờ nên bài không hứa quán nào còn chỗ. Bài cho bạn biết quán nào phải đặt trước, quán nào bán vé đứng, cần hỏi câu gì và nếu hết chỗ thì đi đâu. Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -21,7 +21,7 @@ Nếu bạn còn đủ thời gian và muốn đặt bàn đàng hoàng, đọc 
 Thông tin xem ngày 23/12/2026: Angelina, Cloud Sky Bar, Social Club và Skylight lấy từ trang của quán hoặc khách sạn; BlackOut và Horizon lấy từ trang du lịch dẫn lại. On The Rocks, Sky Bar La Vela và The IMPERIAL xem ngày 24/12/2026 trên trang của quán hoặc khách sạn. Giá có thể đổi, bạn hỏi lại khi gọi.
 
 - **[Angelina](/bar/angelina-sofitel-legend-metropole/), Sofitel Legend Metropole (Hà Nội):** countdown từ 22:30, bắt buộc đặt bàn, 6.600.000 đồng/gói bàn, chưa gồm 5% phí phục vụ và thuế. Trang không nói một gói ngồi mấy người. Khách sạn yêu cầu đặt trước và thanh toán trước cho các chương trình đêm 31/12. Nguồn: [trang chương trình lễ hội của Sofitel](https://www.sofitel-legend-metropole-hanoi.com/dining/2026-festive-programme/).
-- **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** có vé đứng 825.000 đồng, kèm 1 bia, tối đa 30 vé. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5%. Vì số vé có giới hạn, bạn nên hỏi còn vé hay không trước khi lên kế hoạch. Nguồn: [trang sự kiện Cloud Sky Bar](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html).
+- **[Cloud Sky Bar](/bar/cloud-sky-bar/) (Hà Nội):** có vé đứng 825.000 đồng, kèm 1 bia, số vé có hạn. Giá chưa gồm 10% VAT và 15% phí phục vụ; trả thẻ phụ thu 5%. Theo [sơ đồ chỗ của quán](https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html), xem ngày 25/12/2026, bàn ngoài trời đã hết, nên bạn hỏi vé đứng còn hay không trước khi lên kế hoạch. Nguồn: [trang sự kiện Cloud Sky Bar](https://cloudskybar.com/events/new-year-eve-2026-countdown-celebration.html).
 - **[Social Club Rooftop](/bar/social-club-rooftop-bar/) (Sài Gòn):** vé 3.500.000 đồng/người nett, gồm 2 đồ uống. Đặt bàn có mức chi tối thiểu 20.000.000++ đồng, trang không nói bàn ngồi mấy người. Nguồn: [Hôtel des Arts Saigon](https://www.hoteldesartssaigon.com/festive-season-2026/).
 - **BlackOut Rooftop Bar, Radisson RED (Đà Nẵng):** vé đứng từ 499.000 đồng kèm 2 đồ uống, bàn từ 1.499.000 đồng trừ vào đồ ăn uống, chương trình từ 20:00. Nguồn: [Visit Danang](https://visitdanang.org/new-years-eve-da-nang/).
 - **[On The Rocks](/bar/on-the-rocks/) (Hạ Long):** vé 250.000 đồng NET/khách, gồm 1 đồ uống và 1 ly sparkling, tiệc 20:00 – 00:00 có Live DJ. Nguồn: [trang On The Rocks](https://sc-foodieshalong.com/on-the-rocks/), xem ngày 24/12/2026.
@@ -87,7 +87,7 @@ Một lưu ý cuối: đêm đông người, hãy sắp xếp người không u�
 
 ### Không đặt bàn trước có vào bar được đêm 31/12 không?
 
-Có thể, nhưng không chắc. Một số quán bắt buộc đặt trước, như Angelina và chương trình của Sofitel. Một số quán bán vé đứng số lượng giới hạn, như Cloud Sky Bar tối đa 30 vé. Hãy gọi hỏi quán còn chỗ không, đừng đến thẳng.
+Có thể, nhưng không chắc. Một số quán bắt buộc đặt trước, như Angelina và chương trình của Sofitel. Một số quán bán vé đứng số lượng giới hạn, như Cloud Sky Bar. Hãy gọi hỏi quán còn chỗ không, đừng đến thẳng.
 
 ### Có chỗ nào đi countdown dưới 500 nghìn đồng không?
 

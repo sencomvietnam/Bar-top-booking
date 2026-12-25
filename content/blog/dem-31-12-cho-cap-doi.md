@@ -3,14 +3,14 @@ title: "Đêm 31/12 đi đâu cho cặp đôi: 3 kiểu tối, quán gợi ý"
 description: "Đêm 31/12 đi đâu cho cặp đôi? So ba kiểu tối: ăn tối về sớm, rooftop chờ đếm ngược, cocktail yên tĩnh. Có giá công bố kèm nguồn và câu hỏi nên hỏi khi đặt bàn."
 keyword: "đêm 31/12 đi đâu cho cặp đôi"
 date: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/hn/79-cloud-sky-bar/cloud-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp
 coverAlt: "TopChill: Cloud Sky Bar, rooftop ở Hoàn Kiếm, Hà Nội, cho cặp đôi đêm 31/12"
 tags: [Cặp đôi, Countdown, Giao thừa]
 bars: [angelina-sofitel-legend-metropole, cloud-sky-bar, social-club-rooftop-bar, skylight-nha-trang, the-haflington, workshop14, drinking-va-healing]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Hai người muốn ngồi yên, nói chuyện được thì chọn kiểu tối trước, chọn quán sau. Muốn ăn tối rồi về trước giờ đếm ngược: [Angelina](/bar/angelina-sofitel-legend-metropole/) có bữa tối 6 món từ 18:00, 5.000.000 đồng/khách (chưa phí, thuế). Muốn ngồi rooftop chờ nửa đêm: [Cloud Sky Bar](/bar/cloud-sky-bar/) có combo 2 người từ 3.199.000 đồng (chưa phí, thuế), [Social Club Rooftop](/bar/social-club-rooftop-bar/) bán vé 3.500.000 đồng nett/người. Muốn tránh đám đông: các cocktail bar ngày thường, nhưng giờ đêm 31/12 phải gọi hỏi. Giữ bàn hai người: gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
+> **Trả lời nhanh:** Hai người muốn ngồi yên, nói chuyện được thì chọn kiểu tối trước, chọn quán sau. Muốn ăn tối rồi về trước giờ đếm ngược: [Angelina](/bar/angelina-sofitel-legend-metropole/) có bữa tối 6 món từ 18:00, 5.000.000 đồng/khách (chưa phí, thuế). Muốn ngồi rooftop chờ nửa đêm: [Social Club Rooftop](/bar/social-club-rooftop-bar/) bán vé 3.500.000 đồng nett/người; [Cloud Sky Bar](/bar/cloud-sky-bar/) đã hết bàn ngoài trời, còn bàn trong nhà với combo 2 người từ 3.199.000 đồng (chưa phí, thuế, xem ngày 25/12/2026). Muốn tránh đám đông: các cocktail bar ngày thường, nhưng giờ đêm 31/12 phải gọi hỏi. Giữ bàn hai người: gọi 0838 000 222 hoặc gửi yêu cầu trên trang quán.
 
 Nếu bạn đang tìm **đêm 31/12 đi đâu cho cặp đôi**, đừng bắt đầu bằng tên quán. Hãy hỏi cả hai muốn gì: một bữa tối yên rồi về, ngồi trên cao đợi đồng hồ điểm 0 giờ, hay một ly cocktail ở chỗ ít người. Mỗi kiểu có một nhóm quán và một mức chi khác nhau.
 
@@ -21,7 +21,7 @@ Giá và chương trình đêm 31/12 dưới đây chỉ lấy từ trang chính
 | Kiểu tối | Hợp khi | Quán gợi ý | Giá đêm 31/12 đã công bố |
 |---|---|---|---|
 | Ăn tối rồi về trước giờ đếm ngược | Muốn yên, không thức khuya | Angelina (Hà Nội) | Bữa tối 6 món từ 18:00, 5.000.000 đồng/khách |
-| Ngồi rooftop chờ đếm ngược | Muốn có không khí tiệc, có DJ | Cloud Sky Bar, Social Club Rooftop, Skylight Nha Trang | Cloud: combo 2 người từ 3.199.000 đồng. Social Club: 3.500.000 đồng/người. Skylight: chưa thấy giá |
+| Ngồi rooftop chờ đếm ngược | Muốn có không khí tiệc, có DJ | Cloud Sky Bar, Social Club Rooftop, Skylight Nha Trang | Cloud: hết bàn ngoài trời (xem ngày 25/12), còn vé đứng 825.000 đồng nếu chưa bán hết. Social Club: 3.500.000 đồng/người. Skylight: chưa thấy giá |
 | Cocktail yên tĩnh, tránh đám đông | Muốn nói chuyện lâu, chi vừa phải | The Haflington, Workshop14, Drinking & Healing | Chưa có chương trình hay giá 31/12, gọi hỏi |
 
 ## Kiểu 1: ăn tối rồi về trước giờ đếm ngược
@@ -32,7 +32,7 @@ Hợp nếu một trong hai người không thích đông hoặc phải dậy s�
 
 Theo trang chương trình lễ hội của khách sạn, đêm 31/12 Angelina có hai mục công bố riêng. Bữa tối 6 món bắt đầu từ 18:00, giá 5.000.000 đồng/khách, hoặc 6.900.000 đồng/khách kèm gói rượu vang theo công bố. Hai người ăn tối là 10.000.000 đồng, chưa gồm 5% phí phục vụ và thuế theo điều khoản trên trang khách sạn.
 
-Phần đếm ngược của Angelina bắt đầu từ 22:30, bắt buộc đặt bàn, 6.600.000 đồng/gói bàn. Trang không nói một gói ngồi được mấy người, nên bạn đừng tự chia giá. Trang cũng không nói khách ăn tối có được ở lại dự phần đếm ngược hay không. Nếu chỉ ăn tối, hãy hỏi giờ kết thúc bữa dự kiến.
+Phần đếm ngược của Angelina bắt đầu từ 22:30, bắt buộc đặt bàn, 6.600.000 đồng/gói bàn. Trang không nói một gói ngồi được mấy người, nên bạn đừng tự chia giá. Trang cũng không nói khách ăn tối có được ở lại dự phần đếm ngược hay không. Nếu chỉ ăn tối, hãy hỏi giờ kết thúc bữa dự kiến. Khách sạn yêu cầu đặt trước và thanh toán trước cho các chương trình ngày 31/12.
 
 - Khu vực: Hoàn Kiếm, Hà Nội
 - Loại hình: whisky bar trong khách sạn
@@ -48,7 +48,9 @@ Hợp với cặp muốn có chút không khí tiệc nhưng vẫn có bàn riê
 
 ### Cloud Sky Bar, Hoàn Kiếm, Hà Nội
 
-Trang sự kiện của quán nêu Countdown Fireworks Party đêm 31/12/2026: DJ từ 21:00, bốc thăm may mắn 23:00 đến 23:30, đếm ngược và mục "Firework Show" lúc 23:59 theo lịch trình quán đăng, DJ tiếp đến 01:30 ngày 01/01/2027, có buffet. Combo 2 người từ 3.199.000 đồng gồm 1 chai vang đỏ, buffet và 2 nước khoáng. Vé đứng 825.000 đồng/người, kèm 1 ly bia, tối đa 30 vé.
+Trang sự kiện của quán nêu Countdown Fireworks Party đêm 31/12/2026: DJ từ 21:00, bốc thăm may mắn 23:00 đến 23:30, đếm ngược và mục "Firework Show" lúc 23:59 theo lịch trình quán đăng, DJ tiếp đến 01:30 ngày 01/01/2027, có buffet. Combo 2 người từ 3.199.000 đồng gồm 1 chai vang đỏ, buffet và 2 nước khoáng. Vé đứng 825.000 đồng/người, kèm 1 ly bia, số vé có hạn.
+
+Theo [sơ đồ chỗ của quán](https://cloudskybar.com/UploadFile/COUNTDOWN2026/CLOUD_SKY_BAR_2026.html), xem ngày 25/12/2026, bàn ngoài trời đã hết. Khu trong nhà còn bàn, yên tĩnh hơn, nhưng quán ghi rõ tiệc đếm ngược không diễn ra ở khu này. Hai người thích ngồi riêng, ít ồn có thể hợp; muốn đứng giữa tiệc thì hỏi vé đứng.
 
 Giá chưa gồm 10% VAT và 15% phí phục vụ, trả thẻ phụ thu 5%. Quán chỉ đăng lịch và giá trong ảnh trên trang sự kiện, nên hãy gọi xác nhận lại trước khi chuyển tiền. Bạn nên hỏi quán "Firework Show" là pháo hoa ngoài trời hay hiệu ứng của quán.
 
