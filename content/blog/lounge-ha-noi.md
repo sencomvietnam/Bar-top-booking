@@ -45,7 +45,7 @@ Muốn hiểu kỹ hơn về loại hình này, đọc [lounge bar là gì](/blo
 
 The Summit là lounge ở khách sạn Pan Pacific Hanoi, Ba Đình. Không gian rộng, tầm nhìn 360 độ ra Hồ Tây, hồ Trúc Bạch, đường chân trời thành phố và sông Hồng. Quán phục vụ cocktail signature, các món cổ điển của khách sạn và đồ ăn nhẹ kiểu châu Á.
 
-![The Summit (Pan Pacific Hanoi) – Lounge Ba Đình, Hà Nội: không gian ảnh 2/5](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
+![Hồ và phố phường Hà Nội lên đèn, nhìn từ The Summit ở khách sạn Pan Pacific, Ba Đình](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
 
 - Hợp: ngắm hoàng hôn, gặp bạn bè, tiếp đối tác
 - Mức chi tham khảo: 450.000đ – 1.150.000đ/người

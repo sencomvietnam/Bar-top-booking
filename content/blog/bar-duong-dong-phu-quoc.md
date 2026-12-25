@@ -11,7 +11,7 @@ city: pq
 bars: [sunset-beach-bar-va-restaurant, chuon-chuon-bistro-va-skybar, luna-bar, the-cheeky-traveller-english-pub-va-bar, happy-bear-beer-bar]
 author: "Ban biên tập TopChill"
 ---
-> **Trả lời nhanh:** Bar Dương Đông Phú Quốc tối nay có năm lựa chọn: Sunset Beach nếu muốn ngồi sát biển, Chuồn Chuồn nếu muốn ngắm thị trấn từ trên đồi, Luna Bar và The Cheeky Traveller nếu thích pub, Happy Bear nếu thích bia thủ công và nhạc sống. Sunset Beach mở 09:00 – 01:00, Chuồn Chuồn 07:30 – 23:00. Giờ của ba quán còn lại, gọi 0838 000 222 để hỏi giúp.
+> **Trả lời nhanh:** Bar Dương Đông Phú Quốc tối nay có năm lựa chọn: Sunset Beach nếu muốn ngồi sát biển, Chuồn Chuồn nếu muốn ngắm thị trấn từ trên đồi, Luna Bar và The Cheeky Traveller nếu thích pub, Happy Bear nếu thích bia thủ công và nhạc sống. Sunset Beach mở 09:00 – 01:00, Chuồn Chuồn 07:30 – 23:00. Luna Bar thường mở 20:00 – 03:00, nên gọi hỏi lại. Giờ của hai quán còn lại, gọi 0838 000 222 để hỏi giúp.
 
 Nội dung dành cho người từ 18 tuổi trở lên.
 
@@ -50,7 +50,7 @@ Nội dung dành cho người từ 18 tuổi trở lên.
 | Chuồn Chuồn | Skybar | 07:30 – 23:00 | 450 – 1.150 |
 | Happy Bear | Pub, bia thủ công | Gọi xác nhận | 350 – 1.050 |
 | The Cheeky Traveller | Pub | Gọi xác nhận | 300 – 600 |
-| Luna Bar | Pub | Gọi xác nhận | Gọi xác nhận |
+| Luna Bar | Pub | Thường 20:00 – 03:00, gọi hỏi lại | Gọi xác nhận |
 
 Mức chi là ước tính của TopChill, không phải bảng giá của quán.
 

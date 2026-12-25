@@ -3,7 +3,7 @@ title: "Bar Sài Gòn: 15 rooftop, speakeasy, jazz bar nên đi"
 description: "Bar Sài Gòn nào đáng đi? 15 rooftop, lounge Landmark 81, speakeasy, jazz bar và club Quận 1 kèm địa chỉ, mức chi, đặt bàn không cần cọc."
 keyword: "bar sài gòn"
 date: 2026-11-14
-updated: 2026-12-24
+updated: 2026-12-25
 cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "Bar Sài Gòn trên sân thượng nhìn ra trung tâm Quận 1 về đêm"
 tags: [Sài Gòn, Rooftop, Speakeasy]
@@ -58,7 +58,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 [Blank Lounge](/bar/blank-lounge/) trên tầng 75–76 tòa Landmark 81, Bình Thạnh. Khu ngoài trời tầng 75 có vách kính nhô ra khỏi tòa nhà, nhìn gần như toàn cảnh thành phố, là góc chụp ảnh được nhiều người tìm đến.
 
-- Mức chi tham khảo: từ 350.000đ/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
 ![Blank Lounge trên tầng 75 Landmark 81, Sài Gòn](/img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-01-topchill.webp)
 *Blank Lounge trên tầng 75 Landmark 81.*
@@ -110,7 +110,7 @@ Xem toàn bộ danh sách tại trang [bar Sài Gòn](/bar-sai-gon/) và [bar Qu
 
 [Firkin Bar](/bar/firkin-bar/) là whisky bar nhỏ kín đáo ở Quận 1, có bộ sưu tập hơn 200 loại whisky, chủ yếu single malt Nhật Bản và Scotland, chỉ khoảng 30 chỗ. Xem thêm bài [whisky cho người mới](/blog/whisky-cho-nguoi-moi/).
 
-- Mức chi tham khảo: từ 350.000đ/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
 Nếu muốn thêm vài lựa chọn khác ở Quận 1: [Zion Sky Lounge & Dining](/bar/zion-sky-lounge-va-dining/) ở tầng 14, ngồi nhìn tháp Bitexco và sông Sài Gòn lúc hoàng hôn rất đẹp. [M Sphinx](/bar/m-sphinx/) là lounge chọn chủ đề Ai Cập, còn [Bodega Saigon](/bar/bodega-saigon/) nhìn từ ngoài giống một tiệm tạp hóa, đi sâu vào trong mới thấy chỗ tiệc tùng.
 
@@ -128,7 +128,7 @@ Nếu muốn thêm vài lựa chọn khác ở Quận 1: [Zion Sky Lounge & Dini
 
 ### Apocalypse Now
 
-[Apocalypse Now](/bar/apocalypse-now/) là bar và club lâu đời ở Quận 1, thu hút khách du lịch, người nước ngoài và khách địa phương, nổi tiếng vì mở muộn hơn phần lớn club trong thành phố, tới khoảng 4 giờ sáng.
+[Apocalypse Now](/bar/apocalypse-now/) là bar và club lâu đời ở Quận 1, thu hút khách du lịch, người nước ngoài và khách địa phương, nổi tiếng vì mở muộn hơn phần lớn club trong thành phố, thường tới khoảng 4 giờ sáng.
 
 - Mức chi tham khảo: từ 550.000đ/người
 
@@ -147,12 +147,12 @@ Mê xem biểu diễn trực tiếp, bạn ghé [Mirage Bar & Lounge](/bar/mirag
 |---|---|---|---|
 | Saigon Saigon | Rooftop, nhạc sống | Công trường Lam Sơn | Từ 450k/người |
 | Chill Skybar | Rooftop, DJ | Gần chợ Bến Thành | Từ 350k/người |
-| Blank Lounge | Lounge trên cao | Landmark 81, Bình Thạnh | Từ 350k/người |
+| Blank Lounge | Lounge trên cao | Landmark 81, Bình Thạnh | Gọi hỏi |
 | Banana Mama | Rooftop | Phạm Ngũ Lão | Từ 450k/người |
 | 2 Lam Son | Lounge khách sạn | Park Hyatt, Lam Sơn | Từ 400k/người |
 | Stir | Cocktail bar | Gần chợ Bến Thành | Từ 300k/người |
 | The Enigma Mansion | Cocktail bar cổ điển | Bến Nghé, Quận 1 | Từ 350k/người |
-| Firkin Bar | Whisky bar | Quận 1 | Từ 350k/người |
+| Firkin Bar | Whisky bar | Quận 1 | Gọi hỏi |
 | Carmen Bar | Nhạc sống, jazz bar | Quận 1 | Từ 300k/người |
 | Apocalypse Now | Club | Quận 1 | Từ 550k/người |
 

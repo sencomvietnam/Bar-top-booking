@@ -55,7 +55,7 @@ Trước khi trả tiền, bạn hỏi năm câu: ly đó là loại gì, tên c
 
 [Angelina](/bar/angelina-sofitel-legend-metropole/) có gói bữa tối 31/12 kèm vang. Vang loại nào, bạn hỏi quán.
 
-Menu vang sủi của [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [The Summit](/bar/the-summit-pan-pacific-hanoi/) chưa thấy đăng công khai, nên không có giá để ghi. Muốn biết có champagne theo ly không, gọi 0838 000 222 để mình hỏi quán giúp. Đặt qua TopChill không cọc, còn vé hay cọc riêng của quán thì là của quán.
+Menu vang sủi của [Le Club Bar](/bar/le-club-bar-sofitel-legend-metropole/) và [The Summit](/bar/the-summit-pan-pacific-hanoi/) chưa thấy đăng công khai, giá phải hỏi quán. Muốn biết có champagne theo ly không, gọi 0838 000 222 để mình hỏi quán giúp. Đặt qua TopChill không cọc, còn vé hay cọc riêng của quán thì là của quán.
 
 ![Toàn cảnh về đêm từ The Summit Pan Pacific Hà Nội nhìn xuống mặt hồ và các toà nhà ven hồ, lounge Hà Nội](/img/bars/hn/78-the-summit-pan-pacific-hanoi/the-summit-pan-pacific-hanoi-lounge-ha-noi-khong-gian-02-topchill.webp)
 *Cảnh đêm nhìn từ The Summit Pan Pacific Hanoi, Hà Nội.*

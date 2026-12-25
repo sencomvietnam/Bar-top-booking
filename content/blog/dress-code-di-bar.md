@@ -3,14 +3,14 @@ title: "Dress code đi bar, club: mặc gì để không bị chặn ở cửa"
 description: "Dress code đi bar là gì? Smart casual, không dép lê, đồ thể thao, áo ba lỗ: quy định thật của CINÉ, District K, Fetti, Khu 13, APLUS, gợi ý cho nam, nữ."
 keyword: "dress code đi bar"
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-25
 cover: /img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp
 coverAlt: "TopChill: không gian Fetti Social Club, Sài Gòn"
 tags: [Kinh nghiệm, Club, Toàn quốc]
 bars: [cine-saigon, district-k, fetti-social-club, khu-13-sai-gon, d-rave-club-sgn, aplus-hanoi]
 author: "Ban biên tập TopChill"
 ---
-**Dress code đi bar** là quy định trang phục quán đặt ra để giữ không khí chung. Phần lớn bar, club ở Việt Nam áp dụng **smart casual**: gọn gàng, lịch sự vừa phải, không cần vest. Mặc sai có thể bị bảo vệ từ chối ở cửa, kể cả khi đã đặt bàn. Bài này tổng hợp **quy định thật mà các club tự công bố**, kiểm tra ngày 03/12/2026, kèm gợi ý mặc cho nam và nữ.
+**Dress code đi bar** là quy định trang phục quán đặt ra để giữ không khí chung. Phần lớn bar, club ở Việt Nam áp dụng **smart casual**: gọn gàng, lịch sự vừa phải, không cần vest. Mặc sai có thể bị bảo vệ từ chối ở cửa, kể cả khi đã đặt bàn. Quy định dưới đây **do các club tự công bố**, xem ngày 03/12/2026.
 
 ## Smart casual là gì?
 

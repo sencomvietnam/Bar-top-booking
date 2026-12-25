@@ -37,7 +37,7 @@ Xem thêm [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/) và bài [bar Đà N�
 
 [Brilliant Top Bar](/bar/brilliant-top-bar/) trên tầng 17 khách sạn Brilliant, Hải Châu, nhìn ra **sông Hàn, cầu Rồng** và thành phố. Thực đơn có cocktail, mocktail, mojito nhiều vị, bia tươi, vang và món ăn.
 
-- Giờ mở cửa: 16:00 – 23:00
+- Giờ mở cửa: thường 16:00 – 23:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 400.000đ/người
 
 ### Endless Summer Rooftop Bar & Lounge

@@ -120,7 +120,7 @@ Xem thêm [bài gợi ý quán cocktail Hải Phòng](/blog/cocktail-bar-hai-pho
 
 [No 21 Eatery & Bar](/bar/no-21-eatery-va-bar/) nhỏ, thân mật, có ban công rộng nhìn về phía Bãi Trước.
 
-- Mức chi tham khảo: từ 300k/người
+- Mức chi tham khảo: từ 100k/người
 
 Xem thêm [bài gợi ý quán cocktail Vũng Tàu](/blog/cocktail-bar-vung-tau/) và trang [cocktail bar Vũng Tàu](/cocktail-bar-vung-tau/).
 
@@ -138,7 +138,7 @@ Xem thêm [bài gợi ý quán cocktail Vũng Tàu](/blog/cocktail-bar-vung-tau/
 
 - Giờ mở cửa: 20:00 – 01:00. Mức chi tham khảo: từ 400k/người
 
-Hạ Long chưa có bài riêng, bạn xem danh sách ở trang [cocktail bar Hạ Long](/cocktail-bar-ha-long/).
+Xem thêm quán ở trang [cocktail bar Hạ Long](/cocktail-bar-ha-long/).
 
 ## Cocktail bar Cần Thơ
 
@@ -162,9 +162,9 @@ Xem thêm [bài gợi ý quán cocktail Cần Thơ](/blog/cocktail-bar-can-tho/)
 
 [Wolpertinger Cocktail Vault](/bar/wolpertinger-cocktail-vault/) ra mắt năm 2023, không gian ấm, có máy lạnh và board game. Cocktail dùng siro tự làm.
 
-- Mức chi tham khảo: từ 350k/người
+- Mức chi: gọi 0838 000 222 để hỏi
 
-Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](/bar-nha-trang/).
+Xem thêm [quán cocktail ở Nha Trang](/blog/cocktail-bar-nha-trang/) và trang [bar Nha Trang](/bar-nha-trang/).
 
 ## Bảng so sánh nhanh
 
@@ -175,10 +175,10 @@ Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](
 | Đà Lạt | The Balcony, Gemination | Trung tâm | Từ 300k/người |
 | Đà Nẵng | Tê, United Bar | Hải Châu | Từ 300k/người |
 | Hải Phòng | Atelier, Eyeconic | Lê Chân, Hồng Bàng | Từ 300k/người |
-| Vũng Tàu | Déjà Vu, No 21 | Phường 1 | Từ 300k/người |
+| Vũng Tàu | Déjà Vu, No 21 | Phường 1 | Từ 100k/người |
 | Hạ Long | Love Drunkery, Circle | Hồng Gai | Từ 300k/người |
 | Cần Thơ | Déjà Vu | Ninh Kiều | Từ 300k/người |
-| Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Từ 300k/người |
+| Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Hybrid từ 300k/người, Wolpertinger gọi hỏi |
 
 Mức chi chỉ là giá tham khảo, thay đổi theo ly bạn gọi. Quán chưa ghi giờ thì gọi 0838 000 222 hỏi trước khi đi; giờ của các quán khác cũng có thể đổi.
 

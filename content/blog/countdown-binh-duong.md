@@ -76,7 +76,7 @@ Ba quán ở Sài Gòn dưới đây cho bạn hình dung các kiểu không kh�
 
 *Một đêm nhạc ở Carmen Bar, khách ngồi sát sân khấu.*
 
-[Fetti Social Club](/bar/fetti-social-club/) là lounge kết hợp club ở Quận 1, sức chứa khoảng 200 khách, nhạc EDM, hip-hop, house, mức chi tham khảo 400.000–1.000.000đ mỗi người. Giờ mở cửa nên gọi 0838 000 222 hỏi trước, đừng đến thẳng.
+[Fetti Social Club](/bar/fetti-social-club/) là lounge kết hợp club ở Quận 1, sức chứa khoảng 200 khách, nhạc EDM, hip-hop, house, mức chi tham khảo 400.000–1.000.000đ mỗi người. Ngày thường quán mở 20:00 – 02:00, giờ đêm 31/12 nên gọi 0838 000 222 hỏi trước, đừng đến thẳng.
 
 ![Fetti Social Club Sài Gòn: phòng lounge tối với sofa và gối, bục sáng đỏ, vệt neon uốn cong trên tường](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
 

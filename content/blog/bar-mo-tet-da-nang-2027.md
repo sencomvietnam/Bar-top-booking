@@ -75,4 +75,4 @@ Bên sông Hàn dễ hơn: cả ba quán có giờ ngày thường, và một qu
 Từ đầu tháng 1/2027 là vừa. Quán hay chốt lịch Tết muộn, lần đầu chưa có câu trả lời thì sát Tết hỏi lại.
 
 ### Quán bên sông Hàn ngày thường mở mấy giờ?
-Sky36 mở sớm nhất, từ khoảng 18:00. ADM Club và On The Radio Bar cùng mở lúc 19:30. Ngồi được muộn nhất là ADM Club, tới 03:00.
+Trong ba quán Sky36, ADM Club và On The Radio Bar, Sky36 mở sớm nhất, từ khoảng 18:00; hai quán kia cùng mở lúc 19:30. Đóng muộn nhất trong ba quán là ADM Club, tới 03:00.

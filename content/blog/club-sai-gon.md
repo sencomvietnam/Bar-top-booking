@@ -46,6 +46,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 ![Không gian D-Rave Club SGN, club ở Quận 1, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-02-topchill.webp)
 
+- Giờ mở cửa: 22:00 – 04:00
 - Mức chi tham khảo: từ 400.000đ/người
 
 ![Một góc khác tại D-Rave Club SGN, Sài Gòn](/img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-03-topchill.webp)
@@ -56,14 +57,14 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 [Khu 13 Sài Gòn](/bar/khu-13-sai-gon/) là club underground trong một con hẻm ở khu phố Tây Phạm Ngũ Lão, Quận 1, thiết kế hơi hướng công nghiệp. Nhạc chủ đạo là techno, house và minimal, xen các set hip-hop, có các đêm chủ đề như "Friday 13".
 
-- Giờ mở cửa: 21:00 – 03:00
+- Giờ mở cửa: thường 21:00 – 03:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 400.000đ/người
 
 ### Weeknd SGN
 
 [Weeknd SGN](/bar/weeknd-sgn/) là club hip-hop và R&B ở tầng 3, Quận 1, cơ sở chị em của Weeknd Hà Nội. Club chỉ mở các đêm cuối tuần từ thứ Sáu đến Chủ nhật, sức chứa khoảng 300 khách, có bàn sofa theo mức chi tối thiểu.
 
-- Giờ mở cửa: 22:00 – 05:00 (thứ Sáu – Chủ nhật)
+- Giờ mở cửa: thường 22:00 – 05:00 (thứ Sáu – Chủ nhật), nên gọi hỏi lại
 - Mức chi tham khảo: từ 500.000đ/người
 
 ### Frolic Bar
@@ -86,19 +87,19 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 ![Không gian Fetti Social Club, lounge ở Quận 1, Sài Gòn](/img/bars/sg/219-fetti-social-club/fetti-social-club-lounge-sai-gon-khong-gian-01-topchill.webp)
 
 - Giờ mở cửa: 20:00 – 02:00
-- Dress code: trang phục dự tiệc, nam không mang dép lê
+- Dress code: smart casual, không dép lê, đồ thể thao
 - Mức chi tham khảo: từ 400.000đ/người
 
 ### District K
 
 [District K](/bar/district-k/) là tổ hợp gastrobar, beer club và lounge ở gần chợ Bến Thành, thiết kế như một "con phố mini" tương lai rực đèn neon, sức chứa khoảng 400 khách. Ngoài DJ và cocktail còn có beer pong, bi-a, bi lắc và múa lửa.
 
-- Giờ mở cửa: 16:00 – 02:00
+- Giờ mở cửa: thường 16:00 – 02:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 300.000đ/người
 
 ### Apocalypse Now
 
-[Apocalypse Now](/bar/apocalypse-now/) là bar và club lâu đời ở Quận 1, thu hút khách du lịch, người nước ngoài và khách địa phương, nổi tiếng vì mở muộn hơn phần lớn club trong thành phố, tới khoảng 4 giờ sáng.
+[Apocalypse Now](/bar/apocalypse-now/) là bar và club lâu đời ở Quận 1, thu hút khách du lịch, người nước ngoài và khách địa phương, nổi tiếng vì mở muộn hơn phần lớn club trong thành phố, thường tới khoảng 4 giờ sáng.
 
 - Mức chi tham khảo: từ 550.000đ/người
 

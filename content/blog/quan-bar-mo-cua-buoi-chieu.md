@@ -87,7 +87,7 @@ Gọi 0838 000 222 hoặc nhắn quán và nói:
 Social Club Rooftop Bar, mở từ 15:00. Heart of Darkness còn mở sớm hơn, từ 11:00.
 
 ### Quán nào mở sớm nhất?
-Sailing Club Nha Trang và Maia Beach Bar ở Đà Nẵng, cùng mở từ 07:00. Kế đó là Chuồn Chuồn ở Phú Quốc, 07:30.
+Trong 11 quán của danh sách, Sailing Club Nha Trang và Maia Beach Bar ở Đà Nẵng sớm nhất, cùng mở từ 07:00. Kế đó là Chuồn Chuồn ở Phú Quốc, 07:30.
 
 ### Dịp Tết Dương lịch các quán có mở đúng giờ này không?
 Chưa chắc. Đây là giờ ngày thường, hãy gọi xác nhận cho đúng ngày bạn đi.

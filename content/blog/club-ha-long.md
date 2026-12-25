@@ -27,13 +27,13 @@ Nhóm đông mà không muốn đi xa, mình khuyên chọn [H Club](/bar/h-club
 
 ![Sân khấu biểu diễn và ánh sáng laser ở H Club, Bãi Cháy, Hạ Long](/img/bars/ql/161-h-club/h-club-club-ha-long-khong-gian-10-topchill.webp)
 
-Khu VIP có **30 bàn**, mỗi bàn mang tên một địa danh Hạ Long và có booth dancer riêng. Khách doanh nhân và các nhóm làm tiệc quen tới đây, nên cuối tuần bàn VIP thường kín sớm. Quán mở 20:00 – 02:00, mức chi khoảng 500.000đ – 1.100.000đ/người.
+Khu VIP có **30 bàn**, mỗi bàn mang tên một địa danh Hạ Long và có booth dancer riêng. Khách doanh nhân và các nhóm làm tiệc quen tới đây, nên cuối tuần bàn VIP thường kín sớm. Quán thường mở 20:00 – 02:00, mức chi khoảng 500.000đ – 1.100.000đ/người.
 
 Đặt qua TopChill: giảm 5% bill
 
 ## New Hạ Long Club – sức chứa 1.500 khách
 
-2 giờ sáng vẫn chưa muốn về thì còn [New Hạ Long Club](/bar/new-ha-long-club/), mở từ 19:00 đến tận 04:00. Đây là vũ trường **chứa khoảng 1.500 khách**, vốn đầu tư được công bố hơn 3 triệu USD. Sân khấu lớn đặt ở giữa, có ca sĩ và DJ biểu diễn, nhạc dance sôi động.
+2 giờ sáng vẫn chưa muốn về thì còn [New Hạ Long Club](/bar/new-ha-long-club/), thường mở từ 19:00 đến tận 04:00. Đây là vũ trường **chứa khoảng 1.500 khách**, vốn đầu tư được công bố hơn 3 triệu USD. Sân khấu lớn đặt ở giữa, có ca sĩ và DJ biểu diễn, nhạc dance sôi động.
 
 Ai cần chỗ riêng tư để tiếp khách, hỏi **khu VIP ở tầng 3**. Mức chi nhỉnh hơn H Club, khoảng 600.000đ – 1.500.000đ/người.
 
@@ -59,8 +59,8 @@ Trước đây quán được giới thiệu là chỗ không quá lớn, hợp 
 
 | Club | Khu vực | Điểm nổi bật | Giờ mở cửa | Mức chi tham khảo |
 |---|---|---|---|---|
-| H Club | Bãi Cháy | ~1.200 khách, 30 bàn VIP | 20:00 – 02:00 | 500k–1.100k/người |
-| New Hạ Long Club | Yết Kiêu | ~1.500 khách, VIP tầng 3 | 19:00 – 04:00 | 600k–1.500k/người |
+| H Club | Bãi Cháy | ~1.200 khách, 30 bàn VIP | Thường 20:00 – 02:00 | 500k–1.100k/người |
+| New Hạ Long Club | Yết Kiêu | ~1.500 khách, VIP tầng 3 | Thường 19:00 – 04:00 | 600k–1.500k/người |
 | Pirates Club | Bãi Cháy | Chủ đề tàu cướp biển | Gọi hỏi | Gọi hỏi |
 | New Square Bar | Bãi Cháy | Hỏi còn mở không trước khi đi | Từng đăng 20:00 – 00:00 | 550k–1.050k/người |
 

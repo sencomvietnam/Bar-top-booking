@@ -51,7 +51,7 @@ Mức chi dưới đây là con số TopChill ước tính cho ngày thường, 
 
 ### Rooftop nhìn biển
 
-[On The Top Bar – ibis Styles](/bar/on-the-top-bar-ibis-styles/) ở Thắng Tam là rooftop cạnh hồ bơi, nhìn ra Bãi Sau, có những đêm DJ. Mở 15:30 đến 23:00, mỗi người 400.000đ đến 1.300.000đ. Qua Phường 2 có [Breeze Rooftop Bar](/bar/breeze-rooftop-bar/) trong khách sạn Fusion Suites, hồ bơi vô cực nhìn ra biển lẫn thành phố; mở 07:30 đến 23:00, 500.000đ đến 900.000đ. [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), cũng ở Thắng Tam, nhìn bao quát thành phố và biển, quán giới thiệu tối cuối tuần thường có sự kiện. Mở 16:00 đến 00:00, 400.000đ đến 700.000đ.
+[On The Top Bar – ibis Styles](/bar/on-the-top-bar-ibis-styles/) ở Thắng Tam là rooftop cạnh hồ bơi, nhìn ra Bãi Sau, có những đêm DJ. Thường mở 15:30 đến 23:00, mỗi người 400.000đ đến 1.300.000đ. Qua Phường 2 có [Breeze Rooftop Bar](/bar/breeze-rooftop-bar/) trong khách sạn Fusion Suites, hồ bơi vô cực nhìn ra biển lẫn thành phố; mở 07:30 đến 23:00, 500.000đ đến 900.000đ. [OASKY Restaurant & Lounge](/bar/oasky-restaurant-va-lounge/), cũng ở Thắng Tam, nhìn bao quát thành phố và biển, quán giới thiệu tối cuối tuần thường có sự kiện. Mở 16:00 đến 00:00, 400.000đ đến 700.000đ.
 
 ![On The Top Bar Vũng Tàu: quầy bar hình quả dứa sáng hồng về đêm, khách ngồi quanh quầy, đèn khối trên sân](/img/bars/vt/196-on-the-top-bar-ibis-styles/on-the-top-bar-ibis-styles-rooftop-vung-tau-khong-gian-03-topchill.webp)
 
@@ -121,7 +121,7 @@ Ngày thường không mở muộn vậy: OASKY đóng 00:00, On The Top Bar và
 
 ### Quẩy qua nửa đêm ở Vũng Tàu nên chọn quán nào?
 
-U.S Bar và Déjà Vu Cocktail Bar đều mở đến 02:00 vào ngày thường. Giờ đêm 31/12 do quán quyết định, bạn gọi 0838 000 222 để hỏi.
+Ngày thường Déjà Vu Cocktail Bar mở đến 02:00. U.S Bar cũng đến 02:00 theo Google Maps, nên gọi hỏi lại. Giờ đêm 31/12 do quán quyết định, bạn gọi 0838 000 222 để hỏi.
 
 ### Đặt bàn countdown ở Vũng Tàu có phải đặt cọc không?
 

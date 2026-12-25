@@ -47,7 +47,7 @@ Xem toàn bộ danh sách tại trang [bar Đà Nẵng](/bar-da-nang/), [bar H�
 
 [Brilliant Top Bar](/bar/brilliant-top-bar/) là rooftop kiêm nhà hàng ngoài trời trên tầng 17 khách sạn Brilliant, nhìn ra sông Hàn, cầu Rồng và thành phố. Thực đơn có cocktail, mocktail, bia tươi, rượu vang và các món như salad, hàu, steak.
 
-- Giờ mở cửa: 16:00 – 23:00
+- Giờ mở cửa: thường 16:00 – 23:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 400.000đ/người
 
 ### Horizon Bar

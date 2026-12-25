@@ -31,7 +31,7 @@ Love Drunkery bên Hồng Gai là quán mở khuya nhất trong nhóm này: ngà
 
 *Phòng sofa có màn chiếu ở Love Drunkery, mỗi bàn một ngọn nến.*
 
-Cũng ở Hồng Gai có [Circle Mixology & Bar](/bar/circle-mixology-va-bar/), quán cocktail, mức chi 400.000–900.000đ/người. Giờ mở cửa quán chưa rõ, bạn gọi 0838 000 222, tổng đài hỏi giúp. Đừng nhầm với Circle Social Club, một quán khác cũng nằm ở Hồng Gai.
+Cũng ở Hồng Gai có [Circle Mixology & Bar](/bar/circle-mixology-va-bar/), quán cocktail, mức chi 400.000–900.000đ/người. Ngày thường quán mở 20:00 – 01:00, còn giờ đêm 31/12 bạn gọi 0838 000 222, tổng đài hỏi giúp. Đừng nhầm với Circle Social Club, một quán khác cũng nằm ở Hồng Gai.
 
 ![Circle Mixology Hạ Long: nhìn từ tầng trên xuống quầy, ghế da sáng màu, nến và khách đứng quanh bàn](/img/bars/ql/159-circle-mixology-bar/circle-mixology-bar-cocktail-bar-ha-long-khong-gian-04-topchill.webp)
 

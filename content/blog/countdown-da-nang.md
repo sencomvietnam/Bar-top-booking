@@ -50,7 +50,7 @@ Mấy quán còn lại như sau. Sky36 (Novotel) có [bài riêng về countdown
 
 ## Trước khi ra sông Hàn: ngồi quán lúc chiều tối
 
-[Brilliant Top Bar](/bar/brilliant-top-bar/) ở Hải Châu nhìn ra sông Hàn, cầu Rồng và cả thành phố, mở 16:00 đến 23:00, mỗi người 400.000đ đến 1.000.000đ. Đẹp, nhưng đóng 23:00, đúng lúc chương trình ở Bạch Đằng bắt đầu, nên đêm 31/12 phải hỏi quán có mở muộn hơn không.
+[Brilliant Top Bar](/bar/brilliant-top-bar/) ở Hải Châu nhìn ra sông Hàn, cầu Rồng và cả thành phố, thường mở 16:00 đến 23:00, mỗi người 400.000đ đến 1.000.000đ. Đẹp, nhưng đóng 23:00, đúng lúc chương trình ở Bạch Đằng bắt đầu, nên đêm 31/12 phải hỏi quán có mở muộn hơn không.
 
 ![Brilliant Top Bar Đà Nẵng: dãy ghế mây tối màu sát kính, cầu Rồng sáng đèn bên ngoài](/img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-02-topchill.webp)
 
@@ -70,7 +70,7 @@ Rộng hơn nữa thì có [lounge Đà Nẵng](/lounge-da-nang/), [cocktail bar
 
 ## Sau 0 giờ còn quán nào mở
 
-Qua nửa đêm vẫn còn hai chỗ chạy nhạc. [ADM Club Đà Nẵng](/bar/adm-club-da-nang/) ở Hải Châu mở 19:30 đến 03:00, mỗi người 500.000đ đến 1.100.000đ. [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/) ở Sơn Trà thường có DJ, mở 20:00 đến 04:00, 450.000đ đến 750.000đ, đóng muộn nhất trong tất cả quán ở đây.
+Qua nửa đêm vẫn còn hai chỗ chạy nhạc. [ADM Club Đà Nẵng](/bar/adm-club-da-nang/) ở Hải Châu mở 19:30 đến 03:00, mỗi người 500.000đ đến 1.100.000đ. [New Golden Pine Pub & Club](/bar/new-golden-pine-pub-va-club/) ở Sơn Trà hay có DJ, thường mở 20:00 đến 04:00, 450.000đ đến 750.000đ, đóng muộn nhất trong tất cả quán ở đây.
 
 ![ADM Club Đà Nẵng: tia sáng vàng đan chéo dưới trần LED đỏ, sàn và dãy bàn chưa có khách](/img/bars/dn/230-adm-club/adm-club-da-nang-club-da-nang-khong-gian-09-topchill.webp)
 
@@ -119,7 +119,7 @@ Tuỳ chỗ. Công viên Biển Đông từ 19:00 theo cổng du lịch thành p
 
 ### Rooftop nào ở Đà Nẵng đóng cửa trước nửa đêm?
 
-Brilliant Top Bar đóng 23:00, Endless Summer và Sky 21 đóng 00:00 vào ngày thường. Đêm 31/12 bạn hỏi từng quán có mở thêm giờ hay không.
+Brilliant Top Bar thường đóng 23:00, Endless Summer và Sky 21 đóng 00:00 vào ngày thường. Đêm 31/12 bạn hỏi từng quán có mở thêm giờ hay không.
 
 ### Muốn quẩy qua nửa đêm ở Đà Nẵng thì chọn quán nào?
 

@@ -85,7 +85,7 @@ Bốn quán dưới đây là đối tác ưu tiên: gọi tổng đài là đư
 Nhóm ở phía tây thành phố còn mấy lựa chọn nữa. Giờ mở cửa dưới đây quán có thể đổi, nên gọi lại trước khi đi.
 
 - [Karaoke Babylon](/karaoke/karaoke-babylon/): phường Trung Hòa, Cầu Giấy, mở đến 2 giờ sáng.
-- [Karaoke Hoàng Gia (Karaoke Royal)](/karaoke/karaoke-hoang-gia-karaoke-royal/): phường Trung Hòa, Cầu Giấy, 15 phòng kiểu minibar, phòng lớn nhất chứa đến 50 người, hợp tiệc công ty.
+- [Karaoke Hoàng Gia (Karaoke Royal)](/karaoke/karaoke-hoang-gia-karaoke-royal/): phường Trung Hòa, Cầu Giấy, 15 phòng kiểu minibar, chứa tới 50 người, hợp tiệc công ty.
 - [Karaoke KTV Trung Kính](/karaoke/karaoke-ktv-trung-kinh/): phường Yên Hòa, Cầu Giấy, mở 11:00–02:00. Quán không công bố giá, cần gọi hỏi.
 - [Sunny Royal Karaoke](/karaoke/sunny-royal-karaoke-xa-dan/): Đống Đa, có combo 2 giờ hát kèm trái cây và đồ ăn vặt.
 - [Karaoke Monaco Mỹ Đình](/karaoke/karaoke-monaco-my-dinh/): phường Mỹ Đình, Nam Từ Liêm, tiện cho nhóm ở khu Mỹ Đình.

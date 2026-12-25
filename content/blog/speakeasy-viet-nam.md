@@ -104,7 +104,7 @@ Tập trung ở Quận 1 và Thảo Điền. Xem thêm [cocktail bar Sài Gòn](
 
 [Bittersweet & Co.](/bar/bittersweet-va-co/) ở khu Cửa Lấp, Dương Tơ, mở từ năm 2016, được xem là speakeasy đầu tiên trên đảo. Lối vào là **cánh cửa bí mật trong một cửa hàng sô-cô-la**, không có thực đơn cố định, mỗi ly pha riêng theo sở thích.
 
-- Giờ mở cửa: 18:00 – 01:00
+- Giờ mở cửa: thường 18:00 – 01:00, nên gọi hỏi lại
 - Mức chi tham khảo: từ 300.000đ/người
 
 ![Bittersweet & Co., speakeasy trên đảo Phú Quốc](/img/bars/pq/144-bittersweet-co/bittersweet-co-cocktail-bar-phu-quoc-khong-gian-01-topchill.webp)
