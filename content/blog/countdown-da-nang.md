@@ -119,7 +119,7 @@ Tuỳ chỗ. Công viên Biển Đông từ 19:00 theo cổng du lịch thành p
 
 ### Rooftop nào ở Đà Nẵng đóng cửa trước nửa đêm?
 
-Brilliant Top Bar đóng 23:00, Endless Summer và Sky 21 đóng 00:00 vào ngày thường. Đêm 31/12 bạn hỏi từng quán có mở thêm giờ hay không.
+Brilliant Top Bar thường đóng 23:00, Endless Summer và Sky 21 đóng 00:00 vào ngày thường. Đêm 31/12 bạn hỏi từng quán có mở thêm giờ hay không.
 
 ### Muốn quẩy qua nửa đêm ở Đà Nẵng thì chọn quán nào?
 

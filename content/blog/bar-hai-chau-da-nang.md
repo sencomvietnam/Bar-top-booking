@@ -30,7 +30,7 @@ Dành cho khách từ 18 tuổi. Hải Châu là khu trung tâm, bar nhiều nh�
 
 ## Từ 17:00: ăn tối trên cao hoặc uống bia
 
-[Brilliant Top Bar](/bar/brilliant-top-bar/) ở tầng 17 khách sạn Brilliant, nhìn ra sông Hàn và cầu Rồng. Có salad, hàu, steak, nên nhóm chưa ăn tối vào đây là gọn nhất. Quán đóng lúc 23:00, hợp làm chặng đầu hơn chặng cuối. Mức chi tham khảo khoảng 400.000–1.000.000 đồng một người. Đang phân vân với Sky36 thì xem [so sánh Sky36 và Brilliant](/blog/sky36-hay-brilliant-top-bar/).
+[Brilliant Top Bar](/bar/brilliant-top-bar/) ở tầng 17 khách sạn Brilliant, nhìn ra sông Hàn và cầu Rồng. Có salad, hàu, steak, nên nhóm chưa ăn tối vào đây là gọn nhất. Quán thường đóng lúc 23:00, hợp làm chặng đầu hơn chặng cuối. Mức chi tham khảo khoảng 400.000–1.000.000 đồng một người. Đang phân vân với Sky36 thì xem [so sánh Sky36 và Brilliant](/blog/sky36-hay-brilliant-top-bar/).
 
 ![Bàn ngoài trời của Brilliant Top Bar Đà Nẵng nhìn ra sông Hàn và cầu Rồng](/img/bars/dn/58-brilliant-top-bar/brilliant-top-bar-rooftop-da-nang-khong-gian-01-topchill.webp)
 *Bàn ngoài trời ở Brilliant.*
@@ -76,10 +76,10 @@ Xem hết quán trong khu ở [bar Hải Châu](/bar-hai-chau/), cả thành ph�
 ## Câu hỏi thường gặp
 
 ### Ở Hải Châu có bar nào mở từ 17:00 không?
-Có. Bamboo 2 đón khách từ 17:00, Brilliant Top Bar từ 16:00 ngày thường.
+Có. Bamboo 2 đón khách từ 17:00, Brilliant Top Bar thường từ 16:00.
 
 ### Quán nào mở muộn nhất?
-Ở Hải Châu, Pavo Cuisine & Mixology và ADM Club mở tới 03:00 ngày thường, On The Radio tới 02:00. Bamboo 2 đóng khoảng 01:00, có tin cuối tuần mở tới 03:00, nên gọi hỏi trước nếu định ngồi khuya.
+Trong sáu quán Hải Châu ở danh sách này, On The Radio mở muộn nhất, tới 02:00 ngày thường. Bamboo 2 đóng khoảng 01:00, có tin cuối tuần mở tới 03:00, nên gọi hỏi trước nếu định ngồi khuya.
 
 ### Muốn nghe jazz thì tới đâu?
 The 1920's Lounge, mở từ 18:30. Hỏi trước giờ ban nhạc lên sân khấu.

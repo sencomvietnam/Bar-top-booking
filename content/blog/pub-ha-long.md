@@ -49,7 +49,7 @@ Lúc tìm đường, bạn nhớ chọn đúng quán ở phường Hồng Hải,
 
 ### Love Drunkery Cocktail Bar – cocktail ấm cúng ở Hồng Gai
 
-Sau 23:00, Chill Beach Bar đã đóng cửa, còn [Love Drunkery Cocktail Bar](/bar/love-drunkery-cocktail-bar/) mở từ 20:00 đến tận 02:00. Quán ở khu Hồng Gai, ghế ngồi êm, không gian ấm cúng, hợp cặp đôi hoặc nhóm nhỏ muốn uống cocktail riêng tư.
+Sau 23:00, Chill Beach Bar thường đã đóng cửa, còn [Love Drunkery Cocktail Bar](/bar/love-drunkery-cocktail-bar/) mở từ 20:00 đến tận 02:00. Quán ở khu Hồng Gai, ghế ngồi êm, không gian ấm cúng, hợp cặp đôi hoặc nhóm nhỏ muốn uống cocktail riêng tư.
 
 Mức chi khoảng 300.000đ – 600.000đ/người, nhẹ hơn Chill Beach Bar.
 
@@ -89,7 +89,7 @@ Không. Đặt qua TopChill không cần cọc, tổng đài 0838 000 222 hỗ t
 
 ### Buổi trưa ở Hạ Long có quán nào mở để ngồi bia không?
 
-Có Chill Beach Bar ở Bãi Cháy, quán mở từ 10:30. Love Drunkery phải đến 20:00 mới mở cửa.
+Có Chill Beach Bar ở Bãi Cháy, quán thường mở từ 10:30. Love Drunkery phải đến 20:00 mới mở cửa.
 
 ### Bốn người đi pub Hạ Long nên mang bao nhiêu tiền?
 

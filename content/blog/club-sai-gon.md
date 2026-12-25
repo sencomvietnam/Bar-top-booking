@@ -98,7 +98,7 @@ Xem toàn bộ danh sách tại trang [club Sài Gòn](/club-sai-gon/) và [bar 
 
 ### Apocalypse Now
 
-[Apocalypse Now](/bar/apocalypse-now/) là bar và club lâu đời ở Quận 1, thu hút khách du lịch, người nước ngoài và khách địa phương, nổi tiếng vì mở muộn hơn phần lớn club trong thành phố, thường tới khoảng 4 giờ sáng, nên gọi hỏi lại.
+[Apocalypse Now](/bar/apocalypse-now/) là bar và club lâu đời ở Quận 1, thu hút khách du lịch, người nước ngoài và khách địa phương, nổi tiếng vì mở muộn hơn phần lớn club trong thành phố, thường tới khoảng 4 giờ sáng.
 
 - Mức chi tham khảo: từ 550.000đ/người
 

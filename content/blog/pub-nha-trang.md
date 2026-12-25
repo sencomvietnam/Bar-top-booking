@@ -100,7 +100,7 @@ Louisiane Brewhouse và Sailing Club nằm dọc đường biển Trần Phú. C
 
 ### Pub hay beach club nào ở Nha Trang mở khuya nhất?
 
-Booze Cruise Sports Bar & Grill thường mở đến 03:00, nên gọi hỏi lại. Sailing Club Nha Trang mở đến 02:00. Louisiane Brewhouse đóng lúc 00:00. Cartier Lounge và Wolpertinger cần gọi 0838 000 222 hỏi giờ trước khi đi.
+Trong mấy quán đã biết giờ, Sailing Club Nha Trang mở khuya nhất, đến 02:00. Louisiane Brewhouse đóng lúc 00:00. Cartier Lounge và Wolpertinger cần gọi 0838 000 222 hỏi giờ trước khi đi.
 
 ### Nha Trang có quán bia thủ công không?
 

@@ -178,7 +178,7 @@ Nha Trang chưa có bài riêng, bạn xem danh sách ở trang [bar Nha Trang](
 | Vũng Tàu | Déjà Vu, No 21 | Phường 1 | Từ 100k/người |
 | Hạ Long | Love Drunkery, Circle | Hồng Gai | Từ 300k/người |
 | Cần Thơ | Déjà Vu | Ninh Kiều | Từ 300k/người |
-| Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Từ 300k/người |
+| Nha Trang | Hybrid, Wolpertinger | TP. Nha Trang | Gọi hỏi mức chi |
 
 Mức chi chỉ là giá tham khảo, thay đổi theo ly bạn gọi. Quán chưa ghi giờ thì gọi 0838 000 222 hỏi trước khi đi; giờ của các quán khác cũng có thể đổi.
 

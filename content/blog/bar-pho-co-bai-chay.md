@@ -80,4 +80,4 @@ Hai người chi từ khoảng 1.000.000đ ở Chill Beach Bar hoặc Valley Bea
 
 ### Sau 23 giờ ở Bãi Cháy còn chỗ nào ngồi?
 
-Chill Beach Bar đóng lúc 23:00, nên sau giờ đó bạn hỏi Valley Beach Club hoặc Pirates Club. Hai quán này phải gọi trước để biết tối đó mở đến mấy giờ.
+Chill Beach Bar thường đóng lúc 23:00, nên sau giờ đó bạn hỏi Valley Beach Club hoặc Pirates Club. Hai quán này phải gọi trước để biết tối đó mở đến mấy giờ.

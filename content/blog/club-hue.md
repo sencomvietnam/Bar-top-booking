@@ -11,7 +11,7 @@ city: hue
 bars: [dong-bar, brown-eyes-bar, asta-the-club, xa-ban-bar, new-dtv-bar]
 author: "Ban biên tập TopChill"
 ---
-Đông Bar mở tới 2 giờ sáng, Brown Eyes Bar tới 3 giờ, nên ban ngày bạn cứ thong thả đi Đại Nội, lăng tẩm rồi tối hẵng tính chuyện quẩy. **Club Huế** không nhiều như Hà Nội hay Sài Gòn, bù lại các quán nằm gọn trong **khu phố Tây** và quanh đó, đi bộ hoặc taxi vài phút là tới.
+Đông Bar thường mở tới 2 giờ sáng, Brown Eyes Bar tới 3 giờ, nên ban ngày bạn cứ thong thả đi Đại Nội, lăng tẩm rồi tối hẵng tính chuyện quẩy. **Club Huế** không nhiều như Hà Nội hay Sài Gòn, bù lại các quán nằm gọn trong **khu phố Tây** và quanh đó, đi bộ hoặc taxi vài phút là tới.
 
 Danh sách đầy đủ có ở trang [club Huế](/club-hue/), [bar phố Tây Huế](/bar-pho-tay-hue/) và [bar Huế](/bar-hue/).
 
@@ -84,7 +84,7 @@ Lần đầu vào club còn ngại, bạn đọc trước [kinh nghiệm đi bar
 
 ### Trước 21 giờ ở Huế có club nào mở chưa?
 
-Brown Eyes Bar ngày thường mở từ 17:00, còn Đông Bar phải 21:00 mới mở. Asta The Club, Xà Bần Bar và New DTV Bar thì bạn gọi hỏi giờ trước.
+Brown Eyes Bar ngày thường mở từ 17:00, còn Đông Bar thường phải 21:00 mới mở. Asta The Club, Xà Bần Bar và New DTV Bar thì bạn gọi hỏi giờ trước.
 
 ### Đặt bàn club Huế qua TopChill có cần cọc không?
 
