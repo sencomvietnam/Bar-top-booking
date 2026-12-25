@@ -35,7 +35,7 @@ Rồi hỏi tối đó khách rảnh đến mấy giờ, mai có lịch sớm kh
 | [2 Lam Son](/bar/2-lam-son/) | Sài Gòn | gọi hỏi |
 | [The Enigma Mansion](/bar/the-enigma-mansion/) | Sài Gòn | 350.000đ – 1.250.000đ |
 
-Mức chi là con số TopChill ước tính, không phải bảng giá của quán, đi dịp lễ nên hỏi lại. Giờ mở cửa: Angelina 11:00 – 01:00, Social Club Rooftop 15:00 – 00:00 (thứ Sáu, thứ Bảy đến 01:00), The Summit 14:00 – 24:00 (nhận khách cuối 23:30), 2 Lam Son mở từ 17:00, Saigon Saigon từ 16:00. Các quán còn lại gọi 0838 000 222 hỏi trước khi hẹn khách, kẻo hẹn rồi mới biết quán chưa mở.
+Mức chi là con số TopChill ước tính, không phải bảng giá của quán, đi dịp lễ nên hỏi lại. Giờ mở cửa: Angelina 11:00 – 01:00, Social Club Rooftop 15:00 – 00:00 (thứ Sáu, thứ Bảy đến 01:00), The Summit 14:00 – 24:00 (gọi đồ cuối 23:30), 2 Lam Son mở từ 17:00, Saigon Saigon từ 16:00. Các quán còn lại gọi 0838 000 222 hỏi trước khi hẹn khách, kẻo hẹn rồi mới biết quán chưa mở.
 
 ![Quầy bar sáng đèn với ghế cao bọc nhung xanh ở Angelina, Hà Nội](/img/bars/hn/88-angelina-sofitel-legend-metropole/angelina-sofitel-legend-metropole-whisky-bar-ha-noi-khong-gian-01-topchill.webp)
 *Angelina, trong khách sạn Sofitel Legend Metropole.*

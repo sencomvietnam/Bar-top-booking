@@ -41,7 +41,7 @@ Chỗ nào còn lấn cấn, gọi 0838 000 222, bên mình hỏi giúp. Vài qu
 ![Mô hình cầu Long Biên trên sân thượng Moonlight Sky Bar, Hà Nội](/img/bars/hn/77-moonlight-sky-bar/moonlight-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp)
 *Moonlight Sky Bar, mô hình cầu Long Biên thu nhỏ bắc ngang phía trên quầy.*
 
-Muốn lên rooftop thì có [Moonlight Sky Bar](/bar/moonlight-sky-bar/), tầng cao một khách sạn ở Hoàn Kiếm, khoảng 400.000đ – 1.000.000đ mỗi người. Con số này TopChill ước tính, không phải bảng giá của quán, nên khi đặt cứ hỏi lại. Ngày thường quán mở từ 17:00 đến 24:00.
+Muốn lên rooftop thì có [Moonlight Sky Bar](/bar/moonlight-sky-bar/), tầng cao một khách sạn ở Hoàn Kiếm, khoảng 400.000đ – 1.000.000đ mỗi người. Con số này TopChill ước tính, không phải bảng giá của quán, nên khi đặt cứ hỏi lại. Ngày thường quán mở khoảng 17:00 đến 24:00, nên hỏi lại giờ khi đặt.
 
 ![Hai người sát lan can sân thượng Lighthouse Sky Bar, Hà Nội](/img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-03-topchill.webp)
 *Lighthouse Sky Bar, sân thượng nhìn ra hồ Hoàn Kiếm.*
