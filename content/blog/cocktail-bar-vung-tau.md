@@ -1,7 +1,7 @@
 ---
-title: "Cocktail bar Vũng Tàu: 4 quán yên tĩnh, nhìn ra biển"
+title: "Cách chọn cocktail bar Vũng Tàu: so 4 quán, view, giờ mở"
 description: "Cocktail bar Vũng Tàu nào đáng ghé? No 21 ban công nhìn Bãi Trước, Déjà Vu mở đến 2h, Anora hidden bar có DJ, On The Top rooftop có hồ bơi nhìn ra Bãi Sau."
-keyword: "cocktail bar vũng tàu"
+keyword: "cách chọn cocktail bar vũng tàu"
 date: 2026-12-07
 updated: 2026-12-25
 cover: /img/bars/vt/201-deja-vu-cocktail-bar/deja-vu-cocktail-bar-cocktail-bar-vung-tau-khong-gian-01-topchill.webp

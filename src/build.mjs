@@ -1864,6 +1864,23 @@ const postCrops = p => {
   }
   return POST_CROPS.get(p.path);
 };
+/* Mỗi từ khoá một trang trụ: từ khoá "[Loại] [Thành phố]" thuộc về trang danh mục, bài blog chỉ hỗ trợ.
+   Mọi bài có một dòng ngay đầu thân bài dẫn về trang trụ: trang loại hình cùng tên (nếu đang index), rồi trang thành phố.
+   Bài chung, không gắn thành phố: dẫn về ba thành phố lớn nhất. POST_HUB: bài có slug khác trang trụ của nó. */
+const POST_HUB = { 'top-bar-ha-noi': 'bar-ha-noi/', 'rooftop-bar-sai-gon-view-dep': 'rooftop-bar-sai-gon/', 'jazz-bar': 'jazz-bar-sai-gon/' };
+const HUBS = new Map([
+  ...CITIES.map(c => [c.path, { name: 'Bar ' + c.name, n: BARS.filter(b => b.city === c.id).length }]),
+  ...Object.values(LAND).map(L => [L.path, { name: L.name, n: L.bars.length }]),
+  ...AREAS.map(A => [A.path, { name: A.name, n: A.bars.length }]),
+  ...(KTV.length ? [['karaoke-ha-noi/', { name: 'Karaoke Hà Nội', n: KTV.length }]] : []),
+].filter(([k, h]) => h.n && !NOINDEX_FOLLOW.has(k)));
+const postHubs = p => {
+  const ktv = /^karaoke-/.test(p.slug), c = p.city && cityOf(p.city);
+  const own = [POST_HUB[p.slug] || p.slug + '/', ktv ? 'karaoke-ha-noi/' : c ? c.path : ''];
+  const hit = [...new Set(own)].filter(k => HUBS.has(k));
+  return hit.length ? hit : ['hn', 'sg', 'dn'].map(id => cityOf(id).path).filter(k => HUBS.has(k));
+};
+const postHubLine = p => { const hs = postHubs(p); return hs.length ? `<p class="hubline">Danh sách đầy đủ: ${hs.map(k => `<a href="${href(k)}">${esc(HUBS.get(k).name)}</a> (${HUBS.get(k).n} quán)`).join(' · ')}</p>` : ''; };
 function postPage(p, idx) {
   const crumbs = [['Trang chủ', ''], ['Cẩm nang', 'blog/'], [p.title, p.path]];
   const barsIn = p.bars.map(s => BARS.find(b => b.slug === s)).filter(Boolean);
@@ -1890,7 +1907,7 @@ function postPage(p, idx) {
   </header>
   <div class="cover">${img([p.cover, POOL.cocktail[0]], 1400, p.coverAlt, { eager: true, ratio: [16, 8], set: 'hero' })}</div>
   <div class="post-grid">
-    <div class="prose">${postHtml}
+    <div class="prose">${postHubLine(p)}${postHtml}
       <aside class="ctabox"><b>Đặt bàn qua TopChill</b><p>Giảm thẳng vào bill, giờ vàng giảm thêm đến 20%, đặt bàn không cần cọc, hạng thành viên giảm đến 10% bill.</p><a class="btn btn-gold" ${bookTo(bookOne)}>Đặt Bàn Ngay</a></aside>
       ${p.tags.length ? `<div class="tags">${p.tags.map(t => `<a href="${href('blog/')}#${slugify(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
       <div class="share">Chia sẻ:
@@ -2254,15 +2271,26 @@ function misc(pages) {
   let imgSkipped = 0;
   const LM = lastmodMap(pages);
   const isNoindex = p => p.noindex || NOINDEX_FOLLOW.has(p.path);
-  const urls = pages.filter(p => !isNoindex(p)).map(p => {
+  const lmOf = p => p.lastmod || LM[p.path] || TODAY_VN;
+  const urlTag = p => {
     const imgs = (p.images || []).filter(m => { const u = absImg(m.src); if (SITEMAP_IMG_SKIP.has(u.startsWith(SITE) ? u.slice(SITE.length) : u)) { imgSkipped++; return false; } return true; });
     const imageTags = imgs.map(m => `<image:image><image:loc>${esc(absImg(m.src))}</image:loc><image:title>${esc(m.title || m.alt || '')}</image:title>${m.caption ? `<image:caption>${esc(m.caption)}</image:caption>` : ''}</image:image>`).join('');
-    return `  <url><loc>${url(p.path)}</loc><lastmod>${p.lastmod || LM[p.path] || TODAY_VN}</lastmod>${p.priority ? `<priority>${p.priority}</priority>` : ''}${imageTags}</url>`;
-  }).join('\n');
+    return `  <url><loc>${url(p.path)}</loc><lastmod>${lmOf(p)}</lastmod>${p.priority ? `<priority>${p.priority}</priority>` : ''}${imageTags}</url>`;
+  };
+  // sitemap.xml là tệp mục lục, mỗi cụm một tệp con để xem riêng tình trạng index từng cụm trong Search Console.
+  const hubPaths = new Set([...CITIES.map(c => c.path), 'karaoke-ha-noi/']);
+  const cum = p => /^bar\/./.test(p.path) ? 'quan' : /^karaoke\/./.test(p.path) ? 'karaoke' : /^blog\//.test(p.path) ? 'cam-nang'
+    : hubPaths.has(p.path) ? 'thanh-pho' : AREA_ALL.some(A => A.path === p.path) ? 'khu-vuc' : HUBS.has(p.path) || /^bar-(vip|nhom-dong|sinh-nhat|tiep-khach)-/.test(p.path) ? 'loai-hinh' : 'trang-chung';
+  const SM = new Map(['thanh-pho', 'khu-vuc', 'loai-hinh', 'quan', 'karaoke', 'cam-nang', 'trang-chung'].map(k => [k, []]));
+  for (const p of pages) if (!isNoindex(p)) SM.get(cum(p)).push(p);
   if (SITEMAP_IMG_SKIP.size) console.log(`Sitemap ảnh: bỏ ${imgSkipped} thẻ ảnh theo src/seo/sitemap-anh-bo.txt.`);
   { const ni = pages.filter(p => isNoindex(p) && (p.images || []).length);
     console.log(`Sitemap ảnh: không đưa ${ni.reduce((s, p) => s + p.images.length, 0)} ảnh của ${ni.length} trang noindex.`); }
-  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`);
+  const smFiles = [...SM].filter(([, ps]) => ps.length).map(([k, ps]) => {
+    write(`sitemap-${k}.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${ps.map(urlTag).join('\n')}\n</urlset>\n`);
+    return { k, last: ps.map(lmOf).sort().pop() }; });
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${smFiles.map(f => `  <sitemap><loc>${url(`sitemap-${f.k}.xml`)}</loc><lastmod>${f.last}</lastmod></sitemap>`).join('\n')}\n</sitemapindex>\n`);
+  console.log(`Sitemap: ${[...SM].map(([k, ps]) => `${k} ${ps.length}`).join(', ')}.`);
   // llms.txt: bản tóm tắt cho ChatGPT, Gemini, Perplexity, Claude đọc và trích dẫn
   if (INDEX) {
     const L = [`# ${CFG.siteName}`, '', `> ${CFG.siteName} (topchill.vn) là nền tảng đặt bàn bar, club, lounge, rooftop và phòng karaoke tại Việt Nam. Đặt bàn qua tổng đài ${CFG.hotline}, không cần đặt cọc. Mỗi trang quán có khu vực, giờ mở cửa, mức chi tham khảo, thể loại nhạc, dress code và câu hỏi thường gặp. Địa chỉ chính xác: gọi hoặc nhắn Zalo ${CFG.hotline} để nhận.`, '',

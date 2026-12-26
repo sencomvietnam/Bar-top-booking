@@ -40,7 +40,7 @@ Cả ba quán nằm ở Hải Châu, khu trung tâm. [ADM Club Đà Nẵng](/bar
 
 ## Phía biển
 
-Quanh Sơn Trà và ven biển có nhiều rooftop, lounge. Chọn quán ở [trang bar Đà Nẵng](/bar-da-nang/) rồi gọi hỏi giờ từng nơi. Quán trong khách sạn thường chạy theo lịch khách sạn, quán độc lập thường tự quyết từng ngày, nên hỏi xem quán thuộc loại nào trước đã. Cần thêm gợi ý, đọc bài [bar Đà Nẵng](/blog/bar-da-nang/).
+Quanh Sơn Trà và ven biển có nhiều rooftop, lounge. Chọn quán ở [trang bar Đà Nẵng](/bar-da-nang/) rồi gọi hỏi giờ từng nơi. Quán trong khách sạn thường chạy theo lịch khách sạn, quán độc lập thường tự quyết từng ngày, nên hỏi xem quán thuộc loại nào trước đã. Cần thêm gợi ý, đọc bài [kinh nghiệm đi bar Đà Nẵng](/blog/bar-da-nang/).
 
 ## Nhắn hỏi quán thế nào
 

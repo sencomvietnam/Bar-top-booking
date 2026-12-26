@@ -91,6 +91,6 @@ Các quán nói đến ở đây dành cho người từ 18 tuổi trở lên.
 
 ## Đọc thêm
 
-- [Bar Nha Trang](/blog/bar-nha-trang/)
+- [Kinh nghiệm đi bar Nha Trang](/blog/bar-nha-trang/)
 - [Countdown 2027 Nha Trang](/blog/countdown-nha-trang/)
 - [Bar mở Tết Nha Trang 2027](/blog/bar-mo-tet-nha-trang-2027/)

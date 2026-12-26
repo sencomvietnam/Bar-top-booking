@@ -1,7 +1,7 @@
 ---
-title: "Pub Hà Nội: quán bia thủ công, pub chill ven hồ"
+title: "Kinh nghiệm đi pub Hà Nội: so 5 quán bia thủ công, ven hồ"
 description: "Pub Hà Nội nào đáng đi? Standing Bar gần 20 vòi bia bên hồ Trúc Bạch, Turtle Lake Brewing ở Tây Hồ, các pub phố cổ, Hai Bà Trưng, Cầu Giấy cho nhóm bạn."
-keyword: "pub hà nội"
+keyword: "kinh nghiệm đi pub hà nội"
 date: 2026-12-05
 updated: 2026-12-25
 cover: /img/bars/hn/94-standing-bar/standing-bar-pub-ha-noi-khong-gian-06-topchill.webp

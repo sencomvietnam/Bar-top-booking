@@ -20,7 +20,7 @@ Quán mở nhạc nhẹ quanh năm vẫn có thể bán vé đếm ngược và 
 
 Social Club Rooftop là ví dụ. Ngày thường đầu tối quán vốn có nhạc nhẹ, nhưng đêm 31/12 có Countdown Party từ 21:00 đến khuya, vé vào cửa 3.500.000 đồng nett mỗi người, gồm hai đồ uống (theo trang Hôtel des Arts Saigon, xem lại ngày 25/12/2026). Quán này không nằm trong năm quán dưới đây, nhưng đủ để thấy một chỗ dễ chịu đổi hẳn trong một đêm.
 
-Cách đoán sơ qua cũng có. Quán nhỏ, ít bàn khó biến thành tiệc đứng. Quán tả mình bằng chữ "yên tĩnh", "ấm cúng", "đĩa than" đáng tin hơn quán dùng chữ "sôi động", "bùng nổ". Quán chưa công bố vé sự kiện cũng dễ giữ nếp ngày thường, nhưng đó mới chỉ là khả năng. Còn phân vân nên chọn kiểu quán nào, đọc [lounge Hà Nội](/blog/lounge-ha-noi/), [lounge Sài Gòn](/blog/lounge-sai-gon/) và [listening bar Hà Nội](/blog/listening-bar-ha-noi/).
+Cách đoán sơ qua cũng có. Quán nhỏ, ít bàn khó biến thành tiệc đứng. Quán tả mình bằng chữ "yên tĩnh", "ấm cúng", "đĩa than" đáng tin hơn quán dùng chữ "sôi động", "bùng nổ". Quán chưa công bố vé sự kiện cũng dễ giữ nếp ngày thường, nhưng đó mới chỉ là khả năng. Còn phân vân nên chọn kiểu quán nào, đọc [cách chọn lounge Hà Nội](/blog/lounge-ha-noi/), [lounge Sài Gòn](/lounge-sai-gon/) và [listening bar Hà Nội](/blog/listening-bar-ha-noi/).
 
 ## Năm quán nghiêng về chuyện trò
 

@@ -1,7 +1,7 @@
 ---
-title: "Bar Đà Lạt: 8 quán cocktail, speakeasy, club nên ghé"
+title: "Kinh nghiệm đi bar Đà Lạt: 8 quán gợi ý theo gu, mức chi"
 description: "Bar Đà Lạt nào đáng đi? 8 quán cocktail, speakeasy, pub và club ở trung tâm Đà Lạt kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
-keyword: "bar đà lạt"
+keyword: "kinh nghiệm đi bar đà lạt"
 date: 2026-11-09
 updated: 2026-12-24
 cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp

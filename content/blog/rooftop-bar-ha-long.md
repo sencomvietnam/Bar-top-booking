@@ -1,7 +1,7 @@
 ---
-title: "Rooftop bar Hạ Long: 3 sky bar view vịnh, Bãi Cháy"
+title: "Kinh nghiệm đi rooftop Hạ Long: so 3 sky bar view vịnh"
 description: "Rooftop bar Hạ Long nào view vịnh đẹp? Skylight tầng 22, Sky Bar Royal Lotus tầng 16, On The Rocks Citadines ở Bãi Cháy kèm mức chi tham khảo."
-keyword: "rooftop bar hạ long"
+keyword: "kinh nghiệm đi rooftop hạ long"
 date: 2026-12-01
 updated: 2026-12-25
 cover: /img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-03-topchill.webp

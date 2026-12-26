@@ -86,7 +86,7 @@ Nhắn hoặc gọi trước ngày đi, rồi lưu lại câu trả lời. Một
 
 ## Chọn quán và đặt bàn
 
-Lúc đặt bàn, nói ngay từ đầu là bạn đi cùng thú cưng và chờ quán xác nhận. Hôm nào để bạn bốn chân ở nhà, xem [rooftop bar Sài Gòn view đẹp](/blog/rooftop-bar-sai-gon-view-dep/) hoặc [cocktail bar Sài Gòn](/blog/cocktail-bar-sai-gon/).
+Lúc đặt bàn, nói ngay từ đầu là bạn đi cùng thú cưng và chờ quán xác nhận. Hôm nào để bạn bốn chân ở nhà, xem [rooftop bar Sài Gòn view đẹp](/blog/rooftop-bar-sai-gon-view-dep/) hoặc [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/).
 
 :::cta
 Đi cùng thú cưng thì nói trước

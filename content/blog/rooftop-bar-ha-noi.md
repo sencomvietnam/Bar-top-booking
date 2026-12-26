@@ -1,7 +1,7 @@
 ---
-title: "Rooftop bar Hà Nội: 5 sky bar ngắm phố cổ, Hồ Tây về đêm"
+title: "Kinh nghiệm đi rooftop Hà Nội: phố cổ hay Hồ Tây, so 5 quán"
 description: "Rooftop bar Hà Nội nào view đẹp? 5 sky bar ở phố cổ, Hồ Tây, Ba Đình kèm khu vực, không gian, mức chi tham khảo và cách đặt bàn không cần cọc."
-keyword: "rooftop bar hà nội"
+keyword: "kinh nghiệm đi rooftop hà nội"
 date: 2026-11-04
 updated: 2026-12-25
 cover: /img/bars/hn/76-lighthouse-sky-bar/lighthouse-sky-bar-rooftop-ha-noi-khong-gian-01-topchill.webp

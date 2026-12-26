@@ -60,7 +60,7 @@ Mức chi là ước tính của TopChill, không phải bảng giá của quán
 - **Muốn nhảy, muốn ở lại sau nửa đêm:** Sailing Club, mở đến 02:00.
 - **Chỉ muốn ngồi sát biển ăn sáng, tắm nắng:** cả hai đều mở từ 07:00.
 
-Đi hai nơi trong một tối cũng được: bắt đầu ở Louisiane, sang Sailing Club khi Louisiane đóng cửa lúc 00:00. Còn nhiều quán khác ở [bar Nha Trang](/bar-nha-trang/). Muốn hiểu thêm về bia nấu tại quán, đọc [bia thủ công](/blog/bia-thu-cong-craft-beer/); muốn so với các điểm ăn chơi khác trong thành phố, đọc [bar Nha Trang](/blog/bar-nha-trang/).
+Đi hai nơi trong một tối cũng được: bắt đầu ở Louisiane, sang Sailing Club khi Louisiane đóng cửa lúc 00:00. Còn nhiều quán khác ở [bar Nha Trang](/bar-nha-trang/). Muốn hiểu thêm về bia nấu tại quán, đọc [bia thủ công](/blog/bia-thu-cong-craft-beer/); muốn so với các điểm ăn chơi khác trong thành phố, đọc [kinh nghiệm đi bar Nha Trang](/blog/bar-nha-trang/).
 
 **Tối thứ Sáu hoặc thứ Bảy:** cả hai quán đều có nhạc, nên đặt bàn sớm và nói rõ số người. Đến để nghe ban nhạc sống thì chọn Louisiane và có mặt trước 20:30. Muốn nhạc DJ, chọn Sailing Club và hỏi quán lịch của đêm đó.
 

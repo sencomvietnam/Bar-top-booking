@@ -76,7 +76,7 @@ Nếu muốn xem pháo hoa, hỏi thẳng bàn đó có nhìn thấy không, vì
 
 > “Tối [ngày] mình đi [số người] người, tới [Sky36/Brilliant] khoảng [giờ]. Muốn ngồi [khu sofa/bàn cao/ngoài trời/cạnh kính]. Tối đó quán mở mấy giờ, có DJ hay chương trình riêng không, tổng tiền một người gồm thuế phí khoảng bao nhiêu?”
 
-Muốn so thêm sân thượng khác thì đọc [rooftop bar Đà Nẵng](/blog/rooftop-bar-da-nang/). Đi cuối năm có bài [countdown Đà Nẵng](/blog/countdown-da-nang/). Tìm kiểu quán khác ở [bar Đà Nẵng](/bar-da-nang/).
+Muốn so thêm sân thượng khác thì đọc [kinh nghiệm đi rooftop Đà Nẵng](/blog/rooftop-bar-da-nang/). Đi cuối năm có bài [countdown Đà Nẵng](/blog/countdown-da-nang/). Tìm kiểu quán khác ở [bar Đà Nẵng](/bar-da-nang/).
 
 ## Câu hỏi thường gặp
 

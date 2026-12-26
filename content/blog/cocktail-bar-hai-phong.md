@@ -1,7 +1,7 @@
 ---
-title: "Cocktail bar Hải Phòng: 5 quán Lê Chân, Hồng Bàng"
+title: "Cách chọn cocktail bar Hải Phòng: so 5 quán, gọi ly gì"
 description: "Cocktail bar Hải Phòng nào đáng thử? Atelier, Eyeconic mở đến 2h30, Insider, People Cocktail neon, Sixsense Saloon: giờ mở cửa, mức chi."
-keyword: "cocktail bar hải phòng"
+keyword: "cách chọn cocktail bar hải phòng"
 date: 2026-12-06
 updated: 2026-12-25
 cover: /img/bars/hp/97-atelier-cocktail-bar/atelier-cocktail-bar-cocktail-bar-hai-phong-khong-gian-04-topchill.webp

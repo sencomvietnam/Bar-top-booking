@@ -1,7 +1,7 @@
 ---
-title: "Bar Phú Quốc: 10 beach club, rooftop, speakeasy nên ghé"
+title: "Kinh nghiệm đi bar Phú Quốc: chọn khu nào, 10 quán gợi ý"
 description: "Bar Phú Quốc nào đáng đi? 10 beach club ngắm hoàng hôn, rooftop, speakeasy và pub Dương Đông, Bãi Trường, Sunset Town kèm khu vực, mức chi và cách đặt bàn."
-keyword: "bar phú quốc"
+keyword: "kinh nghiệm đi bar phú quốc"
 date: 2026-11-08
 updated: 2026-12-25
 cover: /img/bars/pq/140-ocsen-beach-bar-club/ocsen-beach-bar-club-beach-club-phu-quoc-khong-gian-01-topchill.webp
@@ -55,7 +55,7 @@ Xem toàn bộ danh sách tại trang [bar Phú Quốc](/bar-phu-quoc/).
 
 ![Sunset Sanato Beach Club ở Bãi Trường, Phú Quốc](/img/bars/pq/145-sunset-sanato-beach-club/sunset-sanato-beach-club-beach-club-phu-quoc-khong-gian-01-topchill.webp)
 
-Muốn xem riêng nhóm beach club ven biển, đọc bài [beach club Phú Quốc](/blog/beach-club-phu-quoc/). Nếu ở khu Bãi Dài, [Scorpio Bar](/bar/scorpio-bar-vinholidays-fiesta/) là quầy bar trong khách sạn VinHolidays Fiesta, có khung cửa nhìn ra biển.
+Muốn xem riêng nhóm beach club ven biển, đọc bài [kinh nghiệm đi beach club Phú Quốc](/blog/beach-club-phu-quoc/). Nếu ở khu Bãi Dài, [Scorpio Bar](/bar/scorpio-bar-vinholidays-fiesta/) là quầy bar trong khách sạn VinHolidays Fiesta, có khung cửa nhìn ra biển.
 
 ## Rooftop và sky bar ngắm đảo
 

@@ -86,7 +86,7 @@ Các quán ở đây dành cho người từ 18 tuổi trở lên.
 
 ## Đọc thêm
 
-- [Bar Cần Thơ](/blog/bar-can-tho/)
+- [Kinh nghiệm đi bar Cần Thơ](/blog/bar-can-tho/)
 - [Countdown Sài Gòn](/blog/countdown-sai-gon/)
 - [Countdown Vũng Tàu](/blog/countdown-vung-tau/)
 - [Đi bar đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/)

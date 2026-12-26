@@ -73,7 +73,7 @@ Cách đi gọn nhất: chiều sang Breeze ngắm hoàng hôn, tối về lại
 
 > “Mình ở khách sạn [tên] khu Bãi Sau. Tối [ngày] đi [số người] người, tới khoảng [giờ]. Muốn ngồi [OASKY/On The Top/La Sirena], bàn [trong nhà/ngoài trời/nhìn biển]. Tối đó quán mở đến mấy giờ, có nhạc không, bếp nhận món đến lúc nào?”
 
-Xem đủ quán trong khu ở [bar Bãi Sau](/bar-bai-sau/), hoặc cả thành phố ở [bar Vũng Tàu](/bar-vung-tau/). Chỉ thích sân thượng thì đọc [rooftop bar Vũng Tàu](/blog/rooftop-bar-vung-tau/). Còn đêm giao thừa Dương lịch có bài [countdown Vũng Tàu](/blog/countdown-vung-tau/).
+Xem đủ quán trong khu ở [bar Bãi Sau](/bar-bai-sau/), hoặc cả thành phố ở [bar Vũng Tàu](/bar-vung-tau/). Chỉ thích sân thượng thì đọc [kinh nghiệm đi rooftop Vũng Tàu](/blog/rooftop-bar-vung-tau/). Còn đêm giao thừa Dương lịch có bài [countdown Vũng Tàu](/blog/countdown-vung-tau/).
 
 ## Câu hỏi thường gặp
 

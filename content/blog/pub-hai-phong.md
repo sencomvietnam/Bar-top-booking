@@ -1,7 +1,7 @@
 ---
-title: "Pub Hải Phòng: 4 quán pub bia thủ công, chill buổi tối"
+title: "Kinh nghiệm đi pub Hải Phòng: so 4 quán, bia thủ công"
 description: "Pub Hải Phòng nào chill? T-Pub bia thủ công Vinhomes Imperia, Buzz Pub kiểu Ireland, Guzzle Waterfront, Oasis Cát Bà: khu vực, điểm nổi bật, mức chi tham khảo."
-keyword: "pub hải phòng"
+keyword: "kinh nghiệm đi pub hải phòng"
 date: 2026-12-01
 updated: 2026-12-25
 cover: /img/bars/hp/102-t-pub-craft-beer-station/t-pub-craft-beer-station-pub-hai-phong-khong-gian-05-topchill.webp

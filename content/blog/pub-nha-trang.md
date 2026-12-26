@@ -15,13 +15,13 @@ Pub Nha Trang đúng nghĩa không nhiều, và cái tên rõ nhất vẫn là L
 
 Phần lớn nằm dọc **đường biển Trần Phú** và khu phố Tây, đi bộ được từ nhiều khách sạn ven biển. Khu vực, giờ mở cửa và mức chi của từng quán nằm ngay bên dưới.
 
-Xem đủ danh sách tại [bar Nha Trang](/bar-nha-trang/) hoặc bài tổng hợp [bar Nha Trang](/blog/bar-nha-trang/).
+Xem đủ danh sách tại [bar Nha Trang](/bar-nha-trang/) hoặc bài tổng hợp [kinh nghiệm đi bar Nha Trang](/blog/bar-nha-trang/).
 
 ## Pub Nha Trang ở khu nào?
 
 Louisiane Brewhouse nằm ngay sát bãi biển Trần Phú, Sailing Club thì hẳn trên bãi cát. Cartier Lounge ở khu phố Tây. Wolpertinger Cocktail Vault ở trung tâm thành phố, trên tầng hai và khá kín đáo.
 
-Muốn quẩy nhạc sàn, xem [club Nha Trang](/blog/club-nha-trang/). Muốn ngắm vịnh từ trên cao, xem [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/).
+Muốn quẩy nhạc sàn, xem [club Nha Trang](/club-nha-trang/). Muốn ngắm vịnh từ trên cao, xem [rooftop bar Nha Trang](/rooftop-bar-nha-trang/).
 
 ## Pub đáng ghé nhất: Louisiane Brewhouse
 

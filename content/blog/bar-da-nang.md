@@ -1,7 +1,7 @@
 ---
-title: "Bar Đà Nẵng: 14 rooftop sông Hàn, beach bar Mỹ Khê, cocktail"
+title: "Kinh nghiệm đi bar Đà Nẵng: ven sông Hàn hay biển Mỹ Khê?"
 description: "Bar Đà Nẵng nào đáng đi? 14 rooftop nhìn sông Hàn, beach bar biển Mỹ Khê, cocktail bar và quán nhạc sống Hải Châu kèm địa chỉ, mức chi, đặt bàn không cọc."
-keyword: "bar đà nẵng"
+keyword: "kinh nghiệm đi bar đà nẵng"
 date: 2026-11-13
 updated: 2026-12-25
 cover: /img/bars/dn/55-sky36/sky36-rooftop-da-nang-khong-gian-01-topchill.webp

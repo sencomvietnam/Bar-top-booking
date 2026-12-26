@@ -1497,7 +1497,6 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
         <div class="field"><label for="lPhone">Số điện thoại</label><input id="lPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"></div>
         <div class="field"><label for="lPass">Mật khẩu</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Ít nhất 6 ký tự"></div>
         <button class="btn btn-gold btn-block" type="submit">Đăng nhập</button>
-        <button class="btn btn-ghost btn-block" type="button" id="demoLogin">Dùng tài khoản mẫu hạng Gold</button>
       </form>
       <form id="fReg" class="auth-form" novalidate hidden>
         <div class="field"><label for="rName">Tên hiển thị</label><input id="rName" autocomplete="name" placeholder="VD: Minh Anh" maxlength="30"></div>
@@ -1508,7 +1507,7 @@ html,body{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}
       </form>
       <p class="auth-msg" id="authMsg" role="status"></p>
       <button class="auth-guest" type="button" id="authGuest">Tiếp tục với tư cách khách</button>
-      <p class="auth-note">Bản demo: tài khoản lưu trên máy này, chưa gửi lên máy chủ.</p>
+      <p class="auth-note">Tài khoản lưu trên trình duyệt này. Đặt bàn không cần đăng nhập, gọi hoặc Zalo 0838 000 222.</p>
     </div>
   </div>
 </div>
@@ -2090,7 +2089,6 @@ document.querySelector('.auth-tabs').onclick=e=>{const b=e.target.closest('[data
 document.getElementById('authClose').onclick=closeAuth;
 document.getElementById('authGuest').onclick=closeAuth;
 document.getElementById('authModal').addEventListener('click',e=>{if(e.target.id==='authModal')closeAuth()});
-document.getElementById('demoLogin').onclick=()=>{if(!accts()[DEMO_PHONE])demoAcct();signIn(DEMO_PHONE,'Đã đăng nhập tài khoản mẫu Tuấn Anh, hạng Gold.')};
 document.getElementById('fLogin').onsubmit=async e=>{e.preventDefault();const ph=document.getElementById('lPhone').value.replace(/\D/g,''),pw=document.getElementById('lPass').value;
   if(!/^0\d{9}$/.test(ph))return authMsg('Số điện thoại cần đủ 10 số, bắt đầu bằng 0.');
   const a=accts()[ph];if(!a||ph===DEMO_PHONE&&!a.pw)return authMsg('Số này chưa đăng ký. Chuyển sang tab Đăng ký để tạo tài khoản.');

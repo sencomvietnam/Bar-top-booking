@@ -192,3 +192,48 @@ bar/xu-restaurant-va-lounge/  # XU Restaurant & Lounge, Sài Gòn — tạm đó
 bar/aura-bar/  # Aura Bar, Sài Gòn — chưa xác minh quán có thật
 bar/den-haag-bar/  # Den Haag Bar, Sài Gòn — chưa xác minh quán có thật
 bar/love-drunkery-cocktail-va-more/  # Love Drunkery - Cocktail & More, Hạ Long — trùng quán với /bar/love-drunkery-cocktail-bar/ (cùng địa chỉ), giữ trang có mô tả thật
+
+# 26/12/2026: quán đã đóng, đổi tên hoặc ngừng nhận bàn (status trong content/data.json). Quán mở lại: xoá status và dòng ở đây.
+bar/the-grand-anan-hotel-nightclub/  # The Grand ANAN Hotel Nightclub, Cần Thơ — đã đổi tên
+bar/mode-dj-lounge/  # Mode DJ Lounge, Cần Thơ — đã đóng
+bar/hiraeth-cocktail-bar-va-kitchen/  # Hiraeth Cocktail Bar & Kitchen, Cần Thơ — đã đóng
+bar/legi-cocktails-va-dining/  # LEGI Cocktails & Dining, Cần Thơ — đã đóng
+bar/the-fog-bar/  # The Fog Bar, Đà Lạt — đã đóng
+bar/b21-bar/  # B21 Bar, Đà Lạt — đã đóng
+bar/leon-bar/  # Léon Bar, Đà Lạt — đã đóng
+bar/heyla-cocktail-bar/  # Heyla Cocktail Bar, Đà Lạt — đã đóng
+bar/envy-lounge-bar/  # Envy Lounge Bar, Đà Lạt — đã đóng
+bar/the-escape-bar-va-cafe/  # The Escape Bar & Café, Đà Lạt — tạm ngừng nhận bàn
+bar/new-phuong-dong/  # New Phương Đông, Đà Nẵng — đã đóng
+bar/the-black-sheep/  # The Black Sheep, Hà Nội — đã đóng
+bar/bee-znees/  # Bee'Znees, Hà Nội — tạm ngừng nhận bàn
+bar/eywa-cocktail-va-eatery/  # EYWA Cocktail & Eatery, Hải Phòng — đã đóng
+bar/royal-disco/  # Royal Disco, Hải Phòng — đã đóng
+bar/chill-pub/  # Chill Pub, Hải Phòng — đã đóng
+bar/cat-ba-sky-bar/  # Cat Ba Sky Bar, Hải Phòng — đã đóng
+bar/barlab/  # BarLab, Huế — đã đóng
+bar/booze-cruise-sports-bar-va-grill/  # Booze Cruise Sports Bar & Grill, Nha Trang — đã đóng
+bar/lunar-rooftop-bar-va-grill/  # Lunar Rooftop Bar & Grill, Nha Trang — đã đóng
+bar/oasis-bar-va-restaurant/  # Oasis Bar & Restaurant, Nha Trang — đã đóng
+bar/the-s-hookah/  # The S Hookah, Nha Trang — đã đóng
+bar/teatro-club/  # Teatro Club, Phú Quốc — đã đóng
+bar/night-beach/  # Night Beach, Phú Quốc — tạm ngừng nhận bàn
+bar/shri-beach-club-va-bar/  # Shri Beach Club & Bar, Phú Quốc — đã đổi tên
+bar/sky21-bar-va-lounge/  # Sky21 Bar & Lounge, Hạ Long — tạm ngừng nhận bàn
+bar/fom-club/  # FOM Club, Hạ Long — tạm ngừng nhận bàn
+bar/the-mine-bar/  # The Mine Bar, Hạ Long — đã đóng
+bar/brothers-pub/  # Brothers Pub, Hạ Long — đã đóng
+bar/hot-pub-cafe-va-lounge/  # Hot Pub - Cafe & Lounge, Hạ Long — đã đóng
+bar/funky-bar-halong/  # Funky Bar Halong, Hạ Long — đã đóng
+bar/eon-heli-bar/  # EON Heli Bar, Sài Gòn — đã đóng
+bar/the-rabbit-hole/  # The Rabbit Hole, Sài Gòn — tạm ngừng nhận bàn
+bar/finno-messymood/  # FINNO Messymood, Vũng Tàu — tạm ngừng nhận bàn
+bar/gazebo-beach-front-lounge-va-cafe/  # Gazebo Beach Front Lounge & Cafe, Vũng Tàu — đã đóng
+bar/black-pearl-bar/  # Black Pearl Bar, Vũng Tàu — đã đóng
+bar/pineapple-beach-bar/  # Pineapple Beach Bar, Vũng Tàu — đã đóng
+bar/bestie-b-lounge/  # Bestie B Lounge, Sài Gòn — đã đóng
+bar/hop-sky-bar/  # Hợp Sky Bar, Sài Gòn — đã đổi tên
+bar/nep-bar/  # Nếp Bar, Đà Nẵng — tạm ngừng nhận bàn
+bar/ocean-bar-va-lounge/  # Ocean Bar & Lounge, Sài Gòn — đã đổi tên
+bar/rumor-lounge/  # Rumor Lounge, Đà Nẵng — tạm ngừng nhận bàn
+bar/xor-lounge/  # XOR Lounge, Sài Gòn — đã đóng

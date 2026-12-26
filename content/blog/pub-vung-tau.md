@@ -1,7 +1,7 @@
 ---
-title: "Pub Vũng Tàu: 6 quán pub, bar nhỏ Bãi Sau, Bãi Trước"
+title: "Kinh nghiệm đi pub Vũng Tàu: 6 quán Bãi Sau, Bãi Trước"
 description: "Pub Vũng Tàu nào chill? Anchor Bar và La Sirena ở Bãi Sau, Fang Pub nhạc sống, Summer Wine, No 21, Anora hidden bar kèm khu vực, mức chi tham khảo."
-keyword: "pub vũng tàu"
+keyword: "kinh nghiệm đi pub vũng tàu"
 date: 2026-12-02
 updated: 2026-12-25
 cover: /img/bars/vt/208-fang-pub/fang-pub-pub-vung-tau-khong-gian-01-topchill.webp

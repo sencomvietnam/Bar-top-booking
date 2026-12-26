@@ -93,5 +93,5 @@ Dời một đêm trước đã. Không dời được, đổi từ rooftop sang
 
 - [Bar mở Tết Đà Nẵng 2027](/blog/bar-mo-tet-da-nang-2027/)
 - [Bar mở cửa Tết Sài Gòn 2027: cách kiểm lịch](/blog/bar-mo-cua-tet-sai-gon-2027-kiem-lich/)
-- [Bar Nha Trang](/blog/bar-nha-trang/)
+- [Kinh nghiệm đi bar Nha Trang](/blog/bar-nha-trang/)
 - [Tết dương lịch 2027 đi chơi đêm ở đâu](/blog/tet-duong-lich-2027-di-choi-dem-o-dau/)

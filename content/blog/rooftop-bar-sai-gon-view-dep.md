@@ -1,5 +1,5 @@
 ---
-title: "Rooftop bar Sài Gòn view đẹp: 5 quán Quận 1, Quận 3"
+title: "Kinh nghiệm đi rooftop Sài Gòn: 5 quán view đẹp, ngắm hoàng hôn"
 description: "Rooftop bar Sài Gòn view đẹp nào đáng đi? Chill Skybar, Social Club, Saigon Saigon, Banana Mama, The View: khu vực, nhạc, giờ mở cửa, mức chi tham khảo."
 keyword: "rooftop bar sài gòn view đẹp"
 date: 2026-12-21

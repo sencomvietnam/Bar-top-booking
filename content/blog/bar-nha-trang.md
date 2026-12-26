@@ -1,7 +1,7 @@
 ---
-title: "Bar Nha Trang: 10 quán rooftop, beach club, phố Tây nên đi"
+title: "Kinh nghiệm đi bar Nha Trang: 10 quán gợi ý theo gu"
 description: "Bar Nha Trang nào đáng đi? 10 quán rooftop ngắm vịnh, beach club Trần Phú, club, cocktail bar kèm khu vực, mức chi tham khảo, đặt bàn không cần cọc."
-keyword: "bar nha trang"
+keyword: "kinh nghiệm đi bar nha trang"
 date: 2026-11-07
 updated: 2026-12-25
 cover: /img/bars/nt/124-skylight-nha-trang/skylight-nha-trang-rooftop-nha-trang-khong-gian-01-topchill.webp
@@ -101,7 +101,7 @@ Xem toàn bộ danh sách tại trang [bar Nha Trang](/bar-nha-trang/).
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-Danh sách club đi đêm nằm ở bài [club Nha Trang](/blog/club-nha-trang/).
+Danh sách club đi đêm nằm ở bài [kinh nghiệm đi club Nha Trang](/blog/club-nha-trang/).
 
 ## Cocktail bar kín đáo
 

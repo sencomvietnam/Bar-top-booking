@@ -15,7 +15,7 @@ author: "Ban biên tập TopChill"
 
 **Bar view biển Nha Trang** không đồng nghĩa với rooftop. Có quán bạn đặt chân xuống cát, có quán chỉ cách biển một dải đường ven biển, có quán nằm cạnh hồ bơi của khách sạn nhìn thẳng ra vịnh. Mỗi kiểu cho một cảm giác khác, nên chọn đúng kiểu trước rồi mới chọn quán. Khách nước ngoài hay tìm nhóm quán này bằng cụm "sea view bar Nha Trang" hoặc "beachfront bar Nha Trang", tức là quán sát bãi cát.
 
-Cần danh sách đủ các kiểu bar khác, xem bài tổng hợp [bar Nha Trang](/blog/bar-nha-trang/) hoặc trang [bar Nha Trang](/bar-nha-trang/). Riêng tầng cao có bài [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/).
+Cần danh sách đủ các kiểu bar khác, xem bài tổng hợp [kinh nghiệm đi bar Nha Trang](/blog/bar-nha-trang/) hoặc trang [bar Nha Trang](/bar-nha-trang/). Riêng tầng cao có bài [kinh nghiệm đi rooftop Nha Trang](/blog/rooftop-bar-nha-trang/).
 
 ## Bar view biển Nha Trang gồm những kiểu nào?
 
@@ -74,7 +74,7 @@ Cần danh sách đủ các kiểu bar khác, xem bài tổng hợp [bar Nha Tra
 
 ## Nhìn biển từ trên cao: hai rooftop ngắn gọn
 
-Cần chi tiết từng quán trên cao, xem bài [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/).
+Cần chi tiết từng quán trên cao, xem bài [kinh nghiệm đi rooftop Nha Trang](/blog/rooftop-bar-nha-trang/).
 
 - [Altitude Rooftop Bar](/bar/altitude-rooftop-bar/) ở tầng 28 khách sạn Sheraton, nhìn ra vịnh và đường bờ biển từ sân hiên mở. Không khí yên tĩnh, hợp buổi hẹn hò. Giờ mở cửa 17:00 – 00:00.
 - [Skylight Nha Trang](/bar/skylight-nha-trang/) trên nóc khách sạn Premier Havana, có Skydeck 360°, Skywalk và Rooftop Beach Club. Đêm có DJ, nhạc EDM. Giờ mở cửa 17:00 – 00:45, khu sàn nhảy không nhận khách dưới 18 tuổi sau 21h.
@@ -105,7 +105,7 @@ Giờ mở cửa có thể đổi theo mùa và sự kiện, nên gọi tổng �
 Gọi 0838 000 222 hoặc để lại số điện thoại, tổng đài TopChill giữ bàn giúp bạn, không cần cọc.
 :::
 
-Đang cân nhắc thêm các kiểu quán khác ở thành phố biển này? Xem [club Nha Trang](/blog/club-nha-trang/) hoặc quay lại trang [bar Nha Trang](/bar-nha-trang/).
+Đang cân nhắc thêm các kiểu quán khác ở thành phố biển này? Xem [club Nha Trang](/club-nha-trang/) hoặc quay lại trang [bar Nha Trang](/bar-nha-trang/).
 
 ## Câu hỏi thường gặp
 
@@ -119,7 +119,7 @@ Sailing Club mở từ 07:00 đến 02:00. Z Beach thường mở cả ngày, c�
 
 ### Muốn ngắm biển từ trên cao thì chọn quán nào?
 
-Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton và Skylight trên nóc Premier Havana đều nhìn ra biển hoặc vịnh. Xem thêm ở bài [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/).
+Altitude Rooftop Bar ở tầng 28 khách sạn Sheraton và Skylight trên nóc Premier Havana đều nhìn ra biển hoặc vịnh. Xem thêm ở bài [kinh nghiệm đi rooftop Nha Trang](/blog/rooftop-bar-nha-trang/).
 
 ### Quán bar ven biển Nha Trang có cần đặt bàn trước không?
 

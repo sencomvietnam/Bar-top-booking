@@ -1,7 +1,7 @@
 ---
-title: "Pub Huế: 4 quán bia, nhạc sống ở phố Tây, trung tâm"
+title: "Kinh nghiệm đi pub Huế: so 4 quán, gợi ý lịch một tối"
 description: "Pub Huế nào đáng ghé? DMZ Bar có acoustic và DJ, Imperial Craft Bia 14 vòi bia, Tà Vẹt, Secret Lounge Hue: khu vực, giờ mở cửa, mức chi tham khảo."
-keyword: "pub huế"
+keyword: "kinh nghiệm đi pub huế"
 date: 2026-12-21
 updated: 2026-12-25
 cover: /img/bars/hue/113-dmz-bar-restaurant/dmz-bar-restaurant-pub-hue-khong-gian-01-topchill.webp

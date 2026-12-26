@@ -1,7 +1,7 @@
 ---
-title: "Club Nha Trang: 4 club ven biển và trung tâm đi đêm"
+title: "Kinh nghiệm đi club Nha Trang: so 4 quán, mức chi"
 description: "Club Nha Trang nào vui? HK Club dưới hầm khách sạn Havana, Paradise Club hơn 1.000 m² ven biển, DOM industrial, Yasaka Club kèm mức chi tham khảo."
-keyword: "club nha trang"
+keyword: "kinh nghiệm đi club nha trang"
 date: 2026-12-03
 updated: 2026-12-25
 cover: /img/bars/nt/126-sailing-club-nha-trang/sailing-club-nha-trang-beach-club-nha-trang-khong-gian-03-topchill.webp

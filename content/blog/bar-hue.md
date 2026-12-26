@@ -1,7 +1,7 @@
 ---
-title: "Bar Huế: 10 quán phố Tây, rooftop, club nên đi khi tới cố đô"
+title: "Kinh nghiệm đi bar Huế: phố Tây hay rooftop, 10 quán gợi ý"
 description: "Bar Huế nào đáng đi? 10 quán ở phố Tây Phạm Ngũ Lão, Chu Văn An, Lê Lợi, rooftop ngắm sông Hương và club, kèm địa chỉ, mức chi và cách đặt bàn không cọc."
-keyword: "bar huế"
+keyword: "kinh nghiệm đi bar huế"
 date: 2026-11-11
 updated: 2026-12-25
 cover: /img/bars/hue/121-zenith-bar/zenith-bar-rooftop-hue-khong-gian-01-topchill.webp
@@ -73,7 +73,7 @@ Tầm 300.000đ/người trở lên, [Tà Vẹt Coffee & Pub](/bar/ta-vet-coffee
 
 ![Không gian Secret Lounge Hue, whisky bar ở Thuận Hóa, Huế](/img/bars/hue/114-secret-lounge-hue/secret-lounge-hue-whisky-bar-hue-khong-gian-01-topchill.webp)
 
-Tối nay chỉ muốn nhảy, bạn đọc bài [club Huế](/blog/club-hue/).
+Tối nay chỉ muốn nhảy, bạn đọc bài [kinh nghiệm đi club Huế](/blog/club-hue/).
 
 ## So sánh nhanh bar Huế
 

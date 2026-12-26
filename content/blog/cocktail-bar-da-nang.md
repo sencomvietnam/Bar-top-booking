@@ -1,7 +1,7 @@
 ---
-title: "Cocktail bar Đà Nẵng: 5 quán speakeasy, hidden bar"
+title: "Cách chọn cocktail bar Đà Nẵng: so 5 quán, có hidden bar"
 description: "Cocktail bar Đà Nẵng nào đáng thử? United Bar sau xe bánh mì, Linger hidden bar, Tê, Vấn cocktail vị Việt ở Sơn Trà, The Craftsman gần biển Mỹ Khê."
-keyword: "cocktail bar đà nẵng"
+keyword: "cách chọn cocktail bar đà nẵng"
 date: 2026-12-06
 updated: 2026-12-25
 cover: /img/bars/dn/68-united-bar-danang/united-bar-danang-cocktail-bar-da-nang-khong-gian-01-topchill.webp

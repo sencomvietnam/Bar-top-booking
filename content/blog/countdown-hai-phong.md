@@ -92,7 +92,7 @@ Các quán ở đây đều dành cho người từ 18 tuổi trở lên.
 
 ## Đọc thêm
 
-- [Bar Hải Phòng](/blog/bar-hai-phong/)
+- [Kinh nghiệm đi bar Hải Phòng](/blog/bar-hai-phong/)
 - [Countdown Hạ Long](/blog/countdown-ha-long/)
 - [Countdown Hà Nội](/blog/countdown-ha-noi/)
 - [Đi bar đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/)

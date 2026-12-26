@@ -24,7 +24,7 @@ Biển đề chữ "whisky" chưa chắc bên trong đã có nhiều whisky. Vì
 | [Angelina](/bar/angelina-sofitel-legend-metropole/) | Hoàn Kiếm | Hơn 200 loại, có lounge whisky và xì gà | Quầy bar 11:00 – 01:00 |
 | The Hudson Rooms | Hoàn Kiếm | Khoảng 200 nhãn | T2 – T5 từ 17:30, T6 – CN từ 11:30, đến 00:00 |
 | The 371 Bar | Phố cổ | Hơn 200 loại (theo Wanderlog) | 20:00 – 00:00, thứ Năm đến thứ Bảy theo Wanderlog, cần gọi lại |
-| [The Alchemist](/bar/the-alchemist-cocktail-bar/) | Hoàn Kiếm | Hợp người thích whisky, chưa rõ số loại | Từ 18:00, nên gọi hỏi lại |
+| [The Alchemist](/bar/the-alchemist-cocktail-bar/) | Hoàn Kiếm | Hợp người thích whisky, chưa rõ số loại | 19:00 – 01:00 |
 | [The Astro](/bar/the-astro-ha-noi-whisky-va-cocktail-bar/) | Ba Đình | Chưa rõ, xin menu trước | Gọi hỏi |
 
 Nguồn (xem lại ngày 25/12/2026): [trang Angelina của khách sạn](https://www.sofitel-legend-metropole-hanoi.com/dining/angelina/), [Asia Bars](https://www.asia-bars.com/?p=86385) và [Wanderlog](https://wanderlog.com/place/details/1077465).
@@ -57,7 +57,7 @@ Quán bé mà có tới hơn 200 loại whisky, nhiều chai là single malt, v�
 
 ### The Alchemist Cocktail Bar
 
-Nhóm có người uống whisky, có người chỉ thích cocktail, tới The Alchemist là dễ chiều cả hai bên. Thế mạnh của quán là cocktail, nhưng Asia Bars vẫn gợi ý nơi này cho người thích whisky và những tối cần yên tĩnh. Đã nhắm sẵn một nhãn whisky nào thì hỏi quán còn không rồi hẵng đến. Còn nếu chỉ quan tâm cocktail, bạn xem thêm bài [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/). Cần so mức chi từng quán thì vào [danh sách quán cocktail Hà Nội](/cocktail-bar-ha-noi/).
+Nhóm có người uống whisky, có người chỉ thích cocktail, tới The Alchemist là dễ chiều cả hai bên. Thế mạnh của quán là cocktail, nhưng Asia Bars vẫn gợi ý nơi này cho người thích whisky và những tối cần yên tĩnh. Đã nhắm sẵn một nhãn whisky nào thì hỏi quán còn không rồi hẵng đến. Còn nếu chỉ quan tâm cocktail, bạn xem thêm bài [cách chọn cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/). Cần so mức chi từng quán thì vào [danh sách quán cocktail Hà Nội](/cocktail-bar-ha-noi/).
 
 ![Quầy gỗ dài, kệ chai và đèn vàng tại The Alchemist Cocktail Bar, Hà Nội - TopChill](/img/bars/hn/87-the-alchemist-cocktail-bar/the-alchemist-cocktail-bar-cocktail-bar-ha-noi-khong-gian-02-topchill.webp)
 *Quầy gỗ dài ở The Alchemist.*

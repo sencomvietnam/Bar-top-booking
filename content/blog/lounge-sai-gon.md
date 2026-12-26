@@ -1,7 +1,7 @@
 ---
-title: "Lounge Sài Gòn: 4 lounge view cao, sang trọng ở Quận 1"
+title: "Cách chọn lounge Sài Gòn: so 4 nơi view cao, mức chi"
 description: "Lounge Sài Gòn nào đáng đi? Zion Sky Lounge tầng 14, Blank Lounge tầng 75 Landmark 81, 2 Lam Son Park Hyatt, Fetti Social Club: khu vực, mức chi."
-keyword: "lounge sài gòn"
+keyword: "cách chọn lounge sài gòn"
 date: 2026-12-04
 updated: 2026-12-25
 cover: /img/bars/sg/178-blank-lounge/blank-lounge-lounge-sai-gon-khong-gian-02-topchill.webp

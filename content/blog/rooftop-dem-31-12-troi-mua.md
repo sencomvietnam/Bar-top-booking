@@ -73,7 +73,7 @@ Bản tin chỉ nói theo vùng, chưa có số liệu từng thành phố, nên
 
 Chọn quán có cả hai khu như Sky36 hoặc Horizon cũng đỡ lo. Cách khác là kiếm sẵn một quán B trong nhà gần quán đã đặt, nhưng đừng đoán giờ mở của nó giống ngày thường, gọi hỏi luôn. Mang áo mưa gọn và áo ấm; ô cầm dễ vướng giữa chỗ đông. Chưa chốt được bàn trong nhà thì đọc [countdown khi không đặt bàn trước](/blog/countdown-khong-dat-ban-truoc/).
 
-Muốn đổi quán, xem [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/) và [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
+Muốn đổi quán, xem [rooftop bar Hà Nội](/rooftop-bar-ha-noi/) và [rooftop bar Sài Gòn](/rooftop-bar-sai-gon/).
 
 ## Câu hỏi thường gặp
 

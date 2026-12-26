@@ -71,7 +71,7 @@ On The Radio sôi hơn. Quán lấy chủ đề radio cổ, ban nhạc chơi roc
 
 > “Mình đang ở Hải Châu, tối [ngày] đi [số người] người, tới [tên quán] khoảng [giờ]. Muốn ngồi [gần sân khấu/chỗ dễ nói chuyện/nhìn sông]. Tối đó mấy giờ có nhạc, quán nhận khách cuối lúc nào?”
 
-Xem hết quán trong khu ở [bar Hải Châu](/bar-hai-chau/), cả thành phố ở [bar Đà Nẵng](/bar-da-nang/). Tối nghe nhạc sống có thêm danh sách [bar nhạc sống](/blog/bar-nhac-song/), còn tối chuyên cocktail thì đọc [cocktail bar Đà Nẵng](/blog/cocktail-bar-da-nang/).
+Xem hết quán trong khu ở [bar Hải Châu](/bar-hai-chau/), cả thành phố ở [bar Đà Nẵng](/bar-da-nang/). Tối nghe nhạc sống có thêm danh sách [bar nhạc sống](/blog/bar-nhac-song/), còn tối chuyên cocktail thì đọc [cách chọn cocktail bar Đà Nẵng](/blog/cocktail-bar-da-nang/).
 
 ## Câu hỏi thường gặp
 

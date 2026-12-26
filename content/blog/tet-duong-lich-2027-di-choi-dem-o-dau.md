@@ -83,7 +83,7 @@ Muốn xem thêm quán, mở trang [bar Vũng Tàu](/bar-vung-tau/).
 
 *Quầy nhỏ bên trong Woody Classic Bar, đèn thả thấp vừa đủ sáng mặt bàn.*
 
-Ai muốn nhảy, [Rain Night Club](/bar/rain-night-club/) ở trung tâm, không gian rộng, nhạc dance. Giờ ngày thường 20:00 – 02:00, mức chi 400.000đ – 900.000đ. Thêm quán có [bar Đà Lạt](/bar-da-lat/) và [cocktail bar Đà Lạt](/blog/cocktail-bar-da-lat/).
+Ai muốn nhảy, [Rain Night Club](/bar/rain-night-club/) ở trung tâm, không gian rộng, nhạc dance. Giờ ngày thường 20:00 – 02:00, mức chi 400.000đ – 900.000đ. Thêm quán có [bar Đà Lạt](/bar-da-lat/) và [cocktail bar Đà Lạt](/cocktail-bar-da-lat/).
 
 ## Ba đêm 1, 2, 3/1 chia thế nào?
 

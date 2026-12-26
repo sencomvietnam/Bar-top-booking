@@ -35,7 +35,7 @@ for (const entity of entities) {
 
 for (const same of hashes.values()) if (same.length > 1) errors.push(`Ảnh trùng hash: ${same.join(', ')}`);
 
-const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+const sitemap = fs.readdirSync(ROOT).filter(f => /^sitemap-[a-z-]+\.xml$/.test(f)).map(f => fs.readFileSync(path.join(ROOT, f), 'utf8')).join('\n');
 const sitemapImages = (sitemap.match(/<image:image>/g) || []).length;
 const expectedSitemapImages = [...data.bars, ...data.ktv].filter(x => !x.hidden).reduce((n, x) => n + (x.images || []).length, 0);
 if (!sitemap.includes('xmlns:image=')) errors.push('Sitemap thiếu namespace image');

@@ -88,7 +88,7 @@ Các quán ở đây đều dành cho người từ 18 tuổi trở lên.
 
 ## Đọc thêm
 
-- [Bar Huế](/blog/bar-hue/)
+- [Kinh nghiệm đi bar Huế](/blog/bar-hue/)
 - [Countdown Đà Nẵng](/blog/countdown-da-nang/)
 - [Đi bar đêm 31/12 hết bao nhiêu tiền](/blog/di-bar-dem-31-12-het-bao-nhieu-tien/)
 - [Mặc gì đi countdown 2027](/blog/mac-gi-di-countdown-2027/)

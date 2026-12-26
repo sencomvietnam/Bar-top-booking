@@ -48,7 +48,7 @@ Nhóm có người thích bia, người thích cocktail hợp với [Lighthouse 
 
 Ly nhỏ hoặc cỡ thử giúp bạn nếm nhiều loại mà không say sớm. Ăn cùng bia: xiên nướng, cánh gà hay khoai chiên đều hợp bia có vị hoa bia mạnh.
 
-Muốn so thêm các quán bia khác, xem bài [pub Hà Nội](/blog/pub-ha-noi/) hoặc trang [bar Hà Nội](/bar-ha-noi/).
+Muốn so thêm các quán bia khác, xem bài [kinh nghiệm đi pub Hà Nội](/blog/pub-ha-noi/) hoặc trang [bar Hà Nội](/bar-ha-noi/).
 
 :::cta
 Đặt bàn taproom tối nay

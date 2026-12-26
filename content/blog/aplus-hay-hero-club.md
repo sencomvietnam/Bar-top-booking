@@ -74,7 +74,7 @@ Cuối cùng, hỏi quán giữ bàn tới mấy giờ. Tới trễ vào tối c
 
 > “Tối [ngày] mình đi [số người] người, tới [APLUS/Hero] khoảng [giờ], cần [số] người có ghế. Tối đó DJ nào chơi, nhạc gì? Bàn còn khu nào, mức gọi tối thiểu bao nhiêu và gồm những gì, giữ bàn tới mấy giờ?”
 
-Xem thêm club khác ở [club Hà Nội](/blog/club-ha-noi/), danh sách theo khu ở [bar Hà Nội](/bar-ha-noi/). Đi đêm giao thừa Dương lịch, đọc [countdown Hà Nội](/blog/countdown-ha-noi/).
+Xem thêm club khác ở [club Hà Nội](/club-ha-noi/), danh sách theo khu ở [bar Hà Nội](/bar-ha-noi/). Đi đêm giao thừa Dương lịch, đọc [countdown Hà Nội](/blog/countdown-ha-noi/).
 
 ## Câu hỏi thường gặp
 
