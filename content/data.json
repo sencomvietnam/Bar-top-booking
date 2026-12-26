@@ -5858,7 +5858,7 @@
         1050
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Nhạc sống nhiều tối, DJ thứ Sáu 21:30–22:30",
       "dress": "Smart casual, không dép lê, không áo ba lỗ",
       "desc": "Top of Hanoi là quầy bar ngoài trời trên tầng thượng khách sạn Lotte Hotel Hanoi, tòa Lotte Center ở 54 Liễu Giai, Ba Đình, nằm phía trên đài quan sát của tòa nhà. Từ đây có thể ngắm toàn cảnh thành phố 360 độ, đặc biệt lúc trời tối. Thực đơn gồm cocktail, rượu vang, bia và đồ ăn nhẹ, phù hợp cho buổi hẹn hò, tiếp khách hay du khách muốn ngắm Hà Nội từ trên cao.",
       "rating": null,
@@ -5937,6 +5937,13 @@
             "u": "https://www.lottehotel.com/hanoi-hotel/en/dining/restaurant-top-of-hanoi"
           }
         ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://lottehotel.com/hanoi-hotel/en/dining/restaurant-top-of-hanoi.html",
+          "https://www.therooftopguide.com/rooftop-bars-in-hanoi/top-of-hanoi-at-lotte-hotel-hanoi"
+        ]
       }
     },
     {
@@ -5947,13 +5954,13 @@
       "addr": "Tầng 10, 27 Hàng Bè, Hoàn Kiếm",
       "type": "Rooftop",
       "hours": "17:00 – 00:00",
-      "hoursKnown": false,
+      "hoursKnown": true,
       "price": [
         500,
         900
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Nhạc nền chill-out",
       "dress": "",
       "desc": "Lighthouse Sky Bar là sky bar nằm trên tầng 10 và 11 của khách sạn La Siesta Premium Hàng Bè, số 27 Hàng Bè, giữa lòng phố cổ. Quán được thiết kế như một con thuyền neo trên mái, với ngọn hải đăng đỏ trắng cao khoảng 6 m nhấp nháy về đêm. Từ sân thượng có thể nhìn ra hồ Hoàn Kiếm, mái nhà phố cổ và sông Hồng, hợp cho những buổi tối nhâm nhi cocktail ngắm thành phố.",
       "rating": null,
@@ -6062,8 +6069,15 @@
             "q": "Đi Lighthouse mặc gì?",
             "a": "Trang của quán ghi trang phục casual ngày thường, và có thể khác dịp Giáng sinh, Năm mới. Một số trang tổng hợp ghi smart casual, nên bạn mặc gọn gàng cho chắc."
           }
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://lasiestahotels.com/hangbe/wine-dine/lighthouse-sky-bar",
+          "https://www.therooftopguide.com/rooftop-bars-in-hanoi/lighthouse-sky-bar"
         ],
-        "hoursNote": "trang giới thiệu quán ghi 17:00 – 24:00 hằng ngày"
+        "capacity": 200
       }
     },
     {
@@ -6073,14 +6087,14 @@
       "area": "Hoàn Kiếm",
       "addr": "Tầng 11, 94 Mã Mây, Hoàn Kiếm",
       "type": "Rooftop",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "16:00 – 00:00",
+      "hoursKnown": true,
       "price": [
         400,
         1000
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Nhạc sống và DJ cuối tuần",
       "dress": "",
       "desc": "Moonlight Sky Bar nằm trên tầng cao của khách sạn La Siesta Classic Mã Mây, số 94 Mã Mây, Hoàn Kiếm. Điểm đặc trưng của quán là mô hình cầu Long Biên thu nhỏ bắc ngang phía trên quầy bar, cùng tầm nhìn toàn cảnh khu phố cổ và hồ Hoàn Kiếm về đêm. Thực đơn có cocktail cổ điển lẫn signature, rượu vang và món ăn nhẹ, phù hợp với khách thích không gian lãng mạn, trang nhã.",
       "rating": null,
@@ -6141,7 +6155,14 @@
           "title": "Moonlight Sky Bar – Rooftop bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Moonlight Sky Bar, rooftop bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://lasiestahotels.com/mamay/wine-dine/moonlight-sky-bar",
+          "https://www.therooftopguide.com/rooftop-bars-in-hanoi/moonlight-sky-bar"
+        ]
+      }
     },
     {
       "id": 78,
@@ -6150,14 +6171,14 @@
       "area": "Ba Đình",
       "addr": "Tầng 20, Pan Pacific Hanoi, 1 Thanh Niên, Ba Đình",
       "type": "Lounge",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "14:00 – 00:00",
+      "hoursKnown": true,
       "price": [
         450,
         1150
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Soft house, DJ chơi trực tiếp",
       "dress": "",
       "desc": "The Summit là lounge trên tầng 20 khách sạn Pan Pacific Hanoi, số 1 Thanh Niên, Ba Đình. Không gian rộng rãi với tầm nhìn 360 độ ra Hồ Tây, hồ Trúc Bạch, đường chân trời thành phố và sông Hồng. Quán phục vụ cocktail signature, các món cổ điển của khách sạn cùng đồ ăn nhẹ kiểu châu Á, hợp cho buổi chiều tối ngắm hoàng hôn, gặp gỡ bạn bè hoặc tiếp đối tác.",
       "rating": null,
@@ -6245,6 +6266,14 @@
             "a": "2.899.000đ mỗi người, chưa gồm thuế và phí. Gói có đồ uống không giới hạn gồm bia, whisky, rượu mạnh, cocktail, vang, vang sủi, và có bốc thăm. Thông tin theo báo CafeF; gọi 0838 000 222 để hỏi chỗ còn trống."
           }
         ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.panpacific.com/en/hotels-resorts/vietnam/hanoi/stay/dining/the-summit.html",
+          "https://www.therooftopguide.com/rooftop-bars-in-hanoi/summit-lounge-at-pan-pacific-hanoi"
+        ],
+        "capacity": 90
       }
     },
     {
@@ -6374,7 +6403,7 @@
         800
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Jazz sống tối thứ Ba",
       "dress": "",
       "desc": "Nê Cocktail Bar là quán cocktail ở phường Hàng Bông, Hoàn Kiếm, mở từ năm 2017 và gắn với bartender Phạm Tiến Tiệp. Quán theo đuổi cocktail thủ công mang hương vị Việt, dùng nguyên liệu đặc trưng trong nước, tiêu biểu là món cocktail Phở. Đây là điểm đến dành cho những ai tò mò muốn thưởng thức hương vị Việt Nam qua ly cocktail.",
       "rating": null,
@@ -6435,7 +6464,14 @@
           "title": "Nê Cocktail Bar – Cocktail bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Nê Cocktail Bar, cocktail bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://vietcetera.com/en/vietnam-bar-week-2022-9-must-visit-bars-in-hanoi",
+          "https://www.theworlds50best.com/discovery/Establishments/Vietnam/Hanoi/N%C3%AA-Cocktail-Bar.html"
+        ]
+      }
     },
     {
       "id": 81,
@@ -6751,14 +6787,14 @@
       "area": "Hoàn Kiếm",
       "addr": "5B Bảo Khánh, Hàng Trống, Hoàn Kiếm",
       "type": "Cocktail bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "17:00 – 00:00",
+      "hoursKnown": true,
       "price": [
         400,
         1100
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Jazz sống cuối tuần",
       "dress": "",
       "desc": "Polite & Co là quán bar phong cách cổ điển tại 5B Bảo Khánh, Hàng Trống, chỉ cách hồ Hoàn Kiếm vài bước chân, hoạt động từ năm 1995. Không gian mang hơi hướng speakeasy, ấm cúng và hoài cổ, với thực đơn khoảng 25 loại cocktail thay đổi theo thời gian, chú trọng các công thức kinh điển. Quán hợp với những buổi tối thư thả bên bạn bè; nên đặt trước nếu muốn ngồi quầy bar.",
       "rating": null,
@@ -6820,7 +6856,14 @@
           "title": "Polite & Co – Cocktail bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Polite & Co, cocktail bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.esquireindia.co.in/amp/story/food-and-drinks/where-to-drink/5-best-cocktail-bars-in-hanoi-vietnam",
+          "https://wanderlog.com/place/details/1077298"
+        ]
+      }
     },
     {
       "id": 85,
@@ -6836,7 +6879,7 @@
         700
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Nhạc sống và DJ ở tầng trên",
       "dress": "",
       "desc": "Gallery Bespoke Cocktail Bar nằm phía sau một phòng trưng bày nghệ thuật nhỏ ở quận Hoàn Kiếm và là quán anh em với Jigger. Không gian có sàn gỗ, tường gạch thô và sofa da êm ái. Điểm đặc biệt là cocktail pha theo yêu cầu và Bespoke Bottles, bên cạnh cocktail signature, cổ điển, rượu vang, bia thủ công và đồ uống không cồn.",
       "rating": null,
@@ -6898,7 +6941,13 @@
           "title": "Gallery Bespoke Cocktail Bar – Cocktail bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian Gallery Bespoke Cocktail Bar, cocktail bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://asia-bars.com/?p=81117"
+        ]
+      }
     },
     {
       "id": 86,
@@ -6969,10 +7018,10 @@
       "name": "The Alchemist Cocktail Bar",
       "city": "hn",
       "area": "Hoàn Kiếm",
-      "addr": "",
+      "addr": "25 Bát Sứ, Hoàn Kiếm",
       "type": "Cocktail bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "19:00 – 01:00",
+      "hoursKnown": true,
       "price": [
         350,
         750
@@ -7042,7 +7091,15 @@
           "title": "The Alchemist Cocktail Bar – Cocktail bar Hà Nội – ảnh 5/5 | TopChill",
           "caption": "Không gian The Alchemist Cocktail Bar, cocktail bar ở Hoàn Kiếm, Hà Nội – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://vietcetera.com/en/vietnam-bar-week-2022-9-must-visit-bars-in-hanoi",
+          "https://vinwonders.com/en/wonderpedia/news/bars-in-hanoi-bars-pubs/",
+          "https://wanderlog.com/place/details/420543"
+        ]
+      }
     },
     {
       "id": 88,
@@ -7163,8 +7220,8 @@
       "area": "Hoàn Kiếm",
       "addr": "15 Ngô Quyền, Tràng Tiền, Hoàn Kiếm",
       "type": "Jazz bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "06:00 – 23:00",
+      "hoursKnown": true,
       "price": [
         350,
         750
@@ -7247,6 +7304,12 @@
             "q": "Buffet đêm 31/12/2026 ở Le Club Bar bao nhiêu tiền?",
             "a": "4.600.000đ mỗi người, hoặc 5.700.000đ nếu chọn gói vang không giới hạn. Buffet phục vụ từ 18:30. Giá chưa gồm 5% phí phục vụ và thuế. Khách sạn yêu cầu đặt trước và thanh toán trước cho các chương trình ngày 31/12. Gọi 0838 000 222 để hỏi bàn còn trống."
           }
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.sofitel-legend-metropole-hanoi.com/dining/le-club-bar/"
         ]
       }
     },
@@ -7415,8 +7478,8 @@
       "area": "Hoàn Kiếm",
       "addr": "8B Tạ Hiện, Hoàn Kiếm",
       "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "21:00 – 02:00",
+      "hoursKnown": true,
       "price": [
         600,
         1100
@@ -7529,13 +7592,15 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-26",
         "sources": [
           "https://djmag.com/top100clubs/2024/44/1900-le-theatre",
           "https://www.vietnamairlines.com/en/plan-book/travel/travel-guide/hanoi-nightclub",
           "https://www.viberate.com/venue/1900-le-theatre",
           "https://www.technoairlines.com/club/1900-le-theatre-hanoi",
-          "https://mia.vn/cam-nang-du-lich/night-club-1900-le-theatre-13866"
+          "https://mia.vn/cam-nang-du-lich/night-club-1900-le-theatre-13866",
+          "https://www.vietnamairlines.com/ph/en/plan-book/travel/travel-guide/hanoi-nightclub",
+          "https://thesmartlocal.com/vietnam/hanoi-bars/"
         ],
         "capacity": 1500,
         "age": "18+",
@@ -7548,7 +7613,6 @@
       },
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "DJ Mag (2024) ghi quán mở đến 02:00, giờ mở cửa buổi tối chưa xác nhận được với quán",
         "notes": [
           "Club nằm trong tòa nhà từng là nhà hát Quảng Lạc ở phố cổ. DJ Mag xếp quán hạng 44 trong Top 100 Clubs năm 2024.",
           "Lịch DJ đổi theo tuần, bạn hỏi lịch diễn và giá vé vào cửa trước khi chốt ngày."
@@ -7769,8 +7833,8 @@
       "area": "Ba Đình",
       "addr": "170 Trấn Vũ, Trúc Bạch, Ba Đình",
       "type": "Pub",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "15:00 – 00:00",
+      "hoursKnown": true,
       "price": [
         400,
         1300
@@ -7830,7 +7894,20 @@
           "credit": "Viet Nam News",
           "source": "https://vietnamnews.vn/sunday/restaurant-review/1402815/still-standing-bar-brings-craft-beer-and-bites-galore.html"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://beerandbrewing.com/love-handles-standing-bar",
+          "https://wanderlog.com/place/details/434137/standing-bar",
+          "https://beerasia.net/craft-beer-guides/craft-beer-in-hanoi-guide"
+        ],
+        "openDays": "thứ Bảy và Chủ nhật mở từ 12:00",
+        "ld": [
+          "Mo-Fr 15:00-00:00",
+          "Sa-Su 12:00-00:00"
+        ]
+      }
     },
     {
       "id": 95,
@@ -7839,14 +7916,14 @@
       "area": "Tây Hồ",
       "addr": "105 Quảng Khánh, Quảng An, Tây Hồ",
       "type": "Pub",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "11:00 – 00:00",
+      "hoursKnown": true,
       "price": [
         350,
         650
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Nhạc sống, DJ Chủ nhật",
       "dress": "",
       "desc": "Turtle Lake Brewing Company là xưởng bia thủ công kiêm brewpub ở phường Quảng An, Tây Hồ, gần Hồ Tây. Không gian mang tinh thần cộng đồng, thoải mái và có bàn shuffleboard, phù hợp cho nhóm bạn đông người. Quán phục vụ các dòng bia tự nấu như IPA, pale ale, stout và lager, và có thêm một cơ sở khác ở Tây Hồ.",
       "rating": null,
@@ -7913,7 +7990,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "quán chưa công bố giờ ở nguồn TopChill kiểm được, nên gọi hỏi quán có mở không trước khi đi",
         "notes": [
           "Turtle Lake tự nấu bia và có sân ngồi ngoài trời nhìn ra hồ. Khách trên Wanderlog nhắc nhiều đến Hanoi IPA, pilsner, bia chua ổi Guava Mama và hard lemonade.",
           "Đồ ăn nghiêng về món Âu Mỹ: cánh gà nhiều vị, burger, khoai tây chiên tỏi. Trong quán có bàn bi-a và phi tiêu."
@@ -7928,6 +8004,15 @@
             "n": "Vietcetera",
             "u": "https://vietcetera.com/en/turtle-lake-brewing-co-vietnam-craft-beer-built-around-community"
           }
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.vietnamairlines.com/us/en/plan-book/travel/travel-guide/craft-beer-in-hanoi",
+          "https://spinach.guide/venues/turtle-lake-brewing-company-191272/",
+          "https://wanderlog.com/place/details/2612366/turtle-lake-brewing-company",
+          "https://www.rustycompass.com/vietnam-travel-guide-233/hanoi-5/nightlife-17/craft-beer-exploring-hanois-craft-beer-scene-1380"
         ]
       }
     },
@@ -14680,8 +14765,8 @@
       "area": "Quận 1 (P. Bến Thành)",
       "addr": "Tầng 26–27, AB Tower, 76A Lê Lai, Quận 1",
       "type": "Rooftop",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "17:30 – 01:30",
+      "hoursKnown": true,
       "price": [
         350,
         1250
@@ -14793,8 +14878,15 @@
             "q": "Đêm 31/12/2026 vé vào quán bao nhiêu?",
             "a": "Theo trang đặt vé của quán, vé vào cửa đêm đếm ngược 31/12/2026 giá 1.500.000đ, kèm một ly champagne Taittinger Nocturne, đã gồm thuế và phí. Chương trình bắt đầu 20:00 và đếm ngược lúc 00:00. Đây là vé riêng của quán."
           }
-        ],
-        "hoursNote": "The Rooftop Guide ghi 17:30 – 01:30 hằng ngày, TopChill chưa xác nhận được với quán"
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/chill-sky-bar",
+          "https://wanderlog.com/place/details/116862",
+          "https://vinwonders.com/en/wonderpedia/news/rooftop-bars-in-ho-chi-minh-city/"
+        ]
       }
     },
     {
@@ -14921,8 +15013,8 @@
       "area": "Quận 1",
       "addr": "Tầng thượng khách sạn Caravelle, 19-23 Công trường Lam Sơn",
       "type": "Rooftop",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "16:00 – 01:00",
+      "hoursKnown": true,
       "price": [
         450,
         1150
@@ -15033,8 +15125,14 @@
             "q": "Đi Saigon Saigon nên mặc gì?",
             "a": "Trang khách sạn chưa nêu quy định riêng. The Rooftop Guide ghi smart casual, nên bạn mặc gọn gàng, lịch sự cho chắc."
           }
-        ],
-        "hoursNote": "trang khách sạn Caravelle ghi mở từ 16:00 đến khuya, giờ đóng cửa chưa ghi rõ"
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://e.vnexpress.net/photo/places/ho-chi-minh-citys-famous-wartime-bar-gets-new-look-5129391.html",
+          "https://wanderlog.com/place/details/1206576"
+        ]
       }
     },
     {
@@ -15044,14 +15142,14 @@
       "area": "Quận 1 (P. Phạm Ngũ Lão)",
       "addr": "Tầng 10, WMC Tower, 102 Cống Quỳnh",
       "type": "Rooftop",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "16:00 – 02:00",
+      "hoursKnown": true,
       "price": [
         450,
         950
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "House, funk, disco; DJ thứ Năm đến Chủ nhật",
       "dress": "",
       "desc": "Banana Mama Rooftop Bar & Kitchen Saigon nằm trên tầng 10 tòa WMC Tower, 102 Cống Quỳnh, khu Phạm Ngũ Lão, Quận 1, và được nhiều hướng dẫn du lịch gợi ý là điểm ngắm hoàng hôn. Không gian rộng với chỗ ngồi sát lan can, bàn dài cho nhóm đông và sofa cho buổi tối nhẹ nhàng; cuối tuần sôi động hơn với nhạc house, funk, disco. Thực đơn có burger, món ăn kiểu Pháp và cocktail Banana Mama.",
       "rating": null,
@@ -15116,7 +15214,21 @@
           "title": "Banana Mama Rooftop Bar & Kitchen Saigon – Rooftop bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian Banana Mama Rooftop Bar & Kitchen Saigon, rooftop bar ở Quận 1, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.bananamamabar.com",
+          "https://www.vietnamairlines.com/en/useful-information/travel-guide/rooftop-bars-in-ho-chi-minh-city",
+          "https://mia.vn/cam-nang-du-lich/banana-mama-rooftop-bar-kitchen-saigon-18165"
+        ],
+        "openDays": "thứ Sáu và thứ Bảy đến 03:00, nghỉ thứ Hai",
+        "ld": [
+          "Tu-Th 16:00-02:00",
+          "Fr-Sa 16:00-03:00",
+          "Su 16:00-02:00"
+        ]
+      }
     },
     {
       "id": 176,
@@ -15132,7 +15244,7 @@
         900
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Pop quốc tế, acoustic; có tối acoustic sống",
       "dress": "",
       "desc": "The View Rooftop Bar là quán sân thượng hai tầng của khách sạn Đức Vượng, ngay trên khu phố Tây Quận 1. Quán trang trí theo kiểu phố Hội, có đèn lồng nhiều màu, đồ gỗ mộc và nhiều cây xanh ngoài trời. Thực đơn có cocktail, bia thủ công, sinh tố và các món Á, nên bạn ăn tối nhẹ ở đây cũng được. Có khách kể ngồi trên sân thượng gần như không nghe tiếng ồn dưới đường. Chỗ này hợp với cặp đôi và nhóm bạn muốn nghỉ chân trước khi xuống dạo phố, còn ai tìm nhạc sàn thì nên chọn quán khác.",
       "rating": null,
@@ -15251,6 +15363,12 @@
         "link": [
           "Xem bài bar Bùi Viện",
           "blog/bar-bui-vien/"
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.vietnamairlines.com/en/useful-information/travel-guide/rooftop-bars-in-ho-chi-minh-city"
         ]
       }
     },
@@ -15562,14 +15680,14 @@
       "area": "Quận 1 (P. Bến Thành)",
       "addr": "Tầng 1, 136 Lê Thánh Tôn",
       "type": "Cocktail bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "16:30 – 01:30",
+      "hoursKnown": true,
       "price": [
         0,
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Jazz, nhạc sống tối thứ Sáu",
       "dress": "",
       "desc": "STIR nằm trên tầng một của một tòa nhà cũ ở phường Bến Thành, gần chợ Bến Thành. Quán hơi kín đáo nên bạn có thể phải tìm một chút, nhưng bước vào là thấy ngay một không gian nhỏ ấm cúng, với những mảng tường gạch trần được giữ nguyên, đồ nội thất phong cách Indochine và chút hoài niệm về Sài Gòn xưa.",
       "rating": null,
@@ -15629,7 +15747,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Điều làm STIR khác biệt là đồ uống. Bartender đưa những nguyên liệu và hương vị quen thuộc của ẩm thực Việt vào cocktail kiểu cổ điển hiện đại. Ly Nước Mía Highball là một trong những món đặc trưng của quán. Ly Xôi Mít dùng mít, hoa nhài, gạo nếp và whisky khói, lấy ý tưởng từ món xôi mít. Quán phục vụ cocktail cổ điển và có thể có lựa chọn không cồn; hãy hỏi thực đơn hiện tại trước khi đặt. Nhờ không gian nhỏ, STIR hợp với cặp đôi hoặc nhóm bạn ít người muốn ngồi gần quầy, thong thả thưởng thức từng ly; cuối tuần bạn nên đặt bàn trước để chắc chỗ."
         ],
@@ -15657,6 +15774,15 @@
             "n": "En Primeur Club",
             "u": "https://www.enprimeurclub.com/bars/stir-ho-chi-minh-city"
           }
+        ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://wanderlog.com/place/details/4121356/stir-modern-classic-cocktail",
+          "https://vietcetera.com/en/5-saigon-bars-to-match-your-mood-celebrate-date-or-unwind",
+          "https://vietnamisawesome.com/articles/live-music-in-saigon/",
+          "https://izitour.com/en/blog/best-live-music-saigon-ho-chi-minh"
         ]
       }
     },
@@ -15754,7 +15880,7 @@
         1000
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Hip-hop old-school",
       "dress": "",
       "desc": "Drinking & Healing nằm trên tầng 2 một toà nhà Pháp cổ hơn 150 năm tuổi ở Quận 1. Quán theo kiểu speakeasy, lối lên là cầu thang hẹp nên lần đầu tới rất dễ đi lướt qua. Trong quán có tường gạch trần, đèn vàng dịu và kệ rượu cao sau quầy. Người pha chế ở đây được gọi là \"healer\", nghĩa là người chữa lành. Bạn kể hôm nay thấy thế nào, họ sẽ pha một ly theo tâm trạng đó. Quán hợp với hai đến bốn người muốn ngồi nói chuyện, còn nhóm thích nhảy nhót thì nên chọn club.",
       "rating": null,
@@ -15820,9 +15946,10 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-24",
+        "checked": "2026-12-26",
         "sources": [
-          "https://booking.drinkinghealing.com/"
+          "https://booking.drinkinghealing.com/",
+          "https://www.diffordsguide.com/bars/9dOG87/drinking-and-healing"
         ]
       },
       "guide": {
@@ -15898,14 +16025,14 @@
       "area": "Quận 1",
       "addr": "Sảnh khách sạn Park Hyatt Saigon, 2 Công trường Lam Sơn",
       "type": "Lounge",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "17:00 – 01:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "DJ; jazz sống tối thứ Năm, Latin sống tối thứ Sáu",
       "dress": "",
       "desc": "2 Lam Son là quầy bar ở tầng sảnh khách sạn Park Hyatt Sài Gòn, ngay Quận 1. Không gian ánh sáng ấm, tường kệ chai rượu và những chùm đèn tròn trên các bàn sang trọng, hợp để ngồi lâu và nói chuyện.",
       "rating": null,
@@ -15970,7 +16097,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "mở từ 17:00 theo trang chính thức, giờ đóng cửa chưa xác nhận",
         "notes": [
           "Ngoài menu martini và cocktail cổ điển, quán có một số ly pha chế lấy cảm hứng từ hương vị Việt. Ly Canh Chua lấy cảm hứng từ món canh chua; hãy hỏi quán về thành phần và thực đơn hiện tại. Một số tối trong tuần quán có DJ hoặc ban nhạc sống. Theo trang chính thức của nhà hàng khách sạn, quầy mở từ 17:00 và khách ăn mặc smart casual là phù hợp. Quán hợp để tiếp khách, hẹn bạn bè hay kỷ niệm một dịp nhỏ ở khu trung tâm."
         ],
@@ -16000,6 +16126,14 @@
           }
         ],
         "hoursCell": "Mở từ 17:00, giờ đóng cửa gọi xác nhận"
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.parkhyattsaigonrestaurants.com/2-lam-son",
+          "https://wanderlog.com/place/details/35473",
+          "https://joinpearl.co/bars/ho-chi-minh-city/2-lam-son"
+        ]
       }
     },
     {
@@ -16016,7 +16150,7 @@
         800
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Jazz sống, DJ",
       "dress": "",
       "desc": "Snuffbox Speakeasy là quán bar phong cách speakeasy thập niên 1920 tại 14 Tôn Thất Đạm, Quận 1, hoạt động từ năm 2015. Quán tập trung vào cocktail thủ công và được nhiều hướng dẫn xem là điểm tham chiếu của làng cocktail Sài Gòn. Vào một số tối trong tuần có nhạc sống như jazz, swing hoặc DJ khách mời, phù hợp người thích không khí cổ điển và giai điệu sống động.",
       "rating": null,
@@ -16080,7 +16214,14 @@
           "title": "Snuffbox Speakeasy – Cocktail bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian Snuffbox Speakeasy, cocktail bar ở Quận 1, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://wanderlog.com/place/details/410005",
+          "https://vietcetera.com/vn/vietnam-bar-week-2022-sac-nang-luong-cung-7-quan-bar-tai-sai-gon"
+        ]
+      }
     },
     {
       "id": 185,
@@ -16096,7 +16237,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Nhạc sống và DJ",
       "dress": "",
       "desc": "Madam Kew nằm trên tầng lầu phía trên nhà hàng Quince, ở phường Nguyễn Thái Bình, Quận 1. Không gian lấy cảm hứng từ Sài Gòn thập niên 1930–1940 pha nét Thượng Hải và Á Đông xưa.",
       "rating": null,
@@ -16181,6 +16322,13 @@
             "u": "https://thedotmagazine.com/one-night-eating-and-drinking-through-saigons-nguyen-thai-binh-ward/"
           }
         ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://epicurevietnam.com/bars-clubs-1/saigon-1/escape-the-city",
+          "https://wink-hotels.com/?p=4381"
+        ]
       }
     },
     {
@@ -16188,7 +16336,7 @@
       "name": "Dot Bar Drinkery & Kitchen",
       "city": "sg",
       "area": "Quận 1",
-      "addr": "Tầng 3, 75 Hai Bà Trưng",
+      "addr": "37 Lý Tự Trọng",
       "type": "Cocktail bar",
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
@@ -16199,7 +16347,7 @@
       "priceKnown": true,
       "music": "",
       "dress": "",
-      "desc": "Dot Bar Drinkery & Kitchen, trước đây là Dot Bar, đã chuyển về địa điểm mới tại tầng 3, 75 Hai Bà Trưng, Quận 1. Quán theo đuổi cocktail cân bằng, nhiều công thức lấy cảm hứng từ hương vị Việt Nam, kèm các món ăn nhẹ. Dot Bar nằm trong danh sách Tatler Best 20 Bars Việt Nam 2025, phù hợp người yêu cocktail muốn tìm một quầy bar có thiết kế chỉn chu giữa trung tâm.",
+      "desc": "Dot Bar Drinkery & Kitchen, trước đây là Dot Bar, đã trở về địa điểm cũ trên đường Lý Tự Trọng, Quận 1. Quán theo đuổi cocktail cân bằng, nhiều công thức lấy cảm hứng từ hương vị Việt Nam, kèm các món ăn nhẹ. Dot Bar nằm trong danh sách Tatler Best 20 Bars Việt Nam 2025, phù hợp người yêu cocktail muốn tìm một quầy bar có thiết kế chỉn chu giữa trung tâm.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -16249,7 +16397,14 @@
           "credit": "Dot Bar Drinkery & Kitchen (Google Maps)",
           "source": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIABIhDZWxEhqMhCAj92WWXXfVmP!2e10?hl=en"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://thedotmagazine.com/?p=24797",
+          "https://wanderlog.com/place/details/1122235/dot-bar-drinkery--kitchen"
+        ]
+      }
     },
     {
       "id": 187,
@@ -16258,8 +16413,8 @@
       "area": "Quận 1",
       "addr": "20 Mạc Thị Bưởi",
       "type": "Whisky bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "18:00 – 01:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
@@ -16332,7 +16487,6 @@
       ],
       "guide": {
         "checked": "2026-12-23",
-        "hoursNote": "chưa đủ nguồn xác nhận, gọi tổng đài hỏi trước khi đi",
         "notes": [
           "Không gian lấy cảm hứng từ những quán whisky kiểu Tokyo: trầm và không ồn. Ngoài tủ whisky, quán có cocktail kinh điển như Old Fashioned, Manhattan và các ly riêng dùng nguyên liệu châu Á, chẳng hạn một ly kết hợp Scotch xông khói với yuzu và nước dừa ngâm dứa. Quán nhỏ, hợp cặp đôi hoặc hai ba người bạn hơn nhóm đông."
         ],
@@ -16365,6 +16519,13 @@
             "u": "https://tablejourney.com/vietnam/ho-chi-minh-city/bars/firkin-bar/"
           }
         ]
+      },
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://wanderlog.com/place/details/435300/firkin-bar",
+          "https://vinwonders.com/en/wonderpedia/news/best-bars-in-ho-chi-minh-city/"
+        ]
       }
     },
     {
@@ -16374,14 +16535,14 @@
       "area": "Quận 3 (P. Võ Thị Sáu)",
       "addr": "143 Nam Kỳ Khởi Nghĩa",
       "type": "Whisky bar",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "18:00 – 01:00",
+      "hoursKnown": true,
       "price": [
         300,
         1200
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Jazz sống tối cuối tuần",
       "dress": "",
       "desc": "CoCo Dining thuộc khu ẩm thực CoCo Saigon tại 143 Nam Kỳ Khởi Nghĩa, Quận 3, gồm phòng ăn với quầy bếp mở, biệt thự tiệc riêng và một quầy whisky riêng. Bếp trưởng Võ Thanh Vương theo đuổi ẩm thực Việt đương đại với kỹ thuật hiện đại và lên men, nhà hàng được Michelin Guide giới thiệu. Quầy whisky phù hợp khách muốn nhâm nhi trước hoặc sau bữa tối trong không gian riêng tư.",
       "rating": null,
@@ -16445,7 +16606,15 @@
           "title": "CoCo Dining – Whisky bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian CoCo Dining, whisky bar ở Quận 3, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://cocosgn.com/coco-bar",
+          "https://cocosgn.com/reservation/",
+          "https://izitour.com/en/blog/best-live-music-saigon-ho-chi-minh"
+        ]
+      }
     },
     {
       "id": 189,
@@ -16534,8 +16703,8 @@
       "id": 190,
       "name": "Sax n' Art Jazz Club",
       "city": "sg",
-      "area": "Quận 1 (P. Bến Nghé)",
-      "addr": "28 Lê Lợi",
+      "area": "Thảo Điền (TP. Thủ Đức)",
+      "addr": "BB4, hẻm 188 Nguyễn Văn Hưởng",
       "type": "Jazz bar",
       "hours": "18:00 – 02:00",
       "hoursKnown": false,
@@ -16546,7 +16715,7 @@
       "priceKnown": true,
       "music": "Jazz sống",
       "dress": "",
-      "desc": "Sax n' Art Jazz Club là câu lạc bộ jazz lâu năm tại 28 Lê Lợi, Quận 1, do nghệ sĩ saxophone Trần Mạnh Tuấn làm chủ. Quán có nhạc sống mỗi tối, các set nhạc thường bắt đầu khoảng 20–21 giờ và kéo dài qua nửa đêm, với những bản jazz kinh điển được ban nhạc thể hiện theo cách riêng. Đây là lựa chọn phù hợp cho người yêu jazz và khách muốn nghe nhạc sống giữa trung tâm.",
+      "desc": "Sax n' Art Jazz Club là câu lạc bộ jazz lâu năm ở Sài Gòn, gắn với nghệ sĩ saxophone Trần Mạnh Tuấn. Quán đã rời địa điểm cũ ở Quận 1, nay ở khu Thảo Điền. Nhạc pha jazz đương đại với âm nhạc truyền thống Việt Nam. Quán không diễn mọi tối trong tuần, nên bạn gọi tổng đài hỏi lịch diễn trước khi đi.",
       "rating": null,
       "reviews": 0,
       "deal": 0,
@@ -16609,7 +16778,14 @@
           "title": "Sax n' Art Jazz Club – Jazz bar Sài Gòn – ảnh 5/5 | TopChill",
           "caption": "Không gian Sax n' Art Jazz Club, jazz bar ở Quận 1, Sài Gòn – ảnh 5/5"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://saxnartclub.com",
+          "https://wanderlog.com/place/details/8857133"
+        ]
+      }
     },
     {
       "id": 191,
@@ -16625,7 +16801,7 @@
         850
       ],
       "priceKnown": true,
-      "music": "",
+      "music": "Pop, rock, nhạc hit quen thuộc",
       "dress": "",
       "desc": "Apocalypse Now là bar và club lâu đời tại 2B Thi Sách, Quận 1, thu hút cả khách du lịch ba lô, người nước ngoài sinh sống tại Sài Gòn lẫn khách địa phương. Quán nổi tiếng vì mở cửa muộn hơn phần lớn club trong thành phố, tới khoảng 4 giờ sáng, với khu club sôi động và nhiều lựa chọn đồ uống. Phù hợp nhóm bạn muốn kéo dài cuộc vui về khuya.",
       "rating": null,
@@ -16683,7 +16859,13 @@
           "title": "Apocalypse Now – Club Sài Gòn – ảnh 4/4 | TopChill",
           "caption": "Không gian Apocalypse Now, club ở Quận 1, Sài Gòn – ảnh 4/4"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://gtrip.vn/travel-blogs/night-clubs-in-ho-chi-minh-city"
+        ]
+      }
     },
     {
       "id": 192,
@@ -19744,14 +19926,14 @@
       "area": "Quận Gò Vấp",
       "addr": "303 Phạm Văn Đồng, Phường 1, Quận Gò Vấp, Hồ Chí Minh",
       "type": "Lounge",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "15:00 – 00:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Nhạc sống acoustic, Deep House, Chill Pop",
       "dress": "",
       "desc": "303 Garden Station là lounge tại 303 Phạm Văn Đồng, Phường 1, Quận Gò Vấp, Hồ Chí Minh, Sài Gòn. Địa điểm phù hợp với những buổi gặp gỡ, sinh nhật và tụ tập nhóm vào buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
@@ -19846,7 +20028,15 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/303-garden-station-303-pham-van-dong"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://nightclub.com.vn/en/303-garden-station",
+          "https://gonight.vn/beer-club/303-garden-station-pham-van-dong-go-vap/",
+          "https://303gardenstation.com"
+        ]
+      }
     },
     {
       "id": 225,
@@ -20243,7 +20433,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Vinahouse, EDM, Hip-hop",
       "dress": "",
       "desc": "A9 Club là club tại 37 Nguyễn Hoàng, Phường Mỹ Đình, Quận Nam Từ Liêm, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
@@ -20347,7 +20537,13 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/a9-club-37-nguyen-hoang"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://gonight.vn/club/a9-club-nguyen-hoang-my-dinh/"
+        ]
+      }
     },
     {
       "id": 230,
@@ -20906,7 +21102,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Techno, House",
       "dress": "",
       "desc": "Aplus Saigon là câu lạc bộ nhạc điện tử mới nhất của thương hiệu APLUS, mở các tuần \"soft opening\" từ giữa tháng 1 năm 2026. Thông cáo của chủ quán mô tả một không gian trong nhà theo kiểu lễ hội, đầu tư hệ thống âm thanh L-Acoustics L2 và LED phủ khắp trần, có cả hình mắt hoạt hình chuyển động. Hai đêm mở màn mang hai màu sắc khác nhau: house với chủ đề 80s glamour cùng Dombresky, và melodic techno theo kiểu indoor festival cùng Argy. Quán hướng đến khách thích nghe DJ quốc tế và xem trình diễn ánh sáng ở Sài Gòn.",
       "rating": null,
@@ -21012,9 +21208,11 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-15",
+        "checked": "2026-12-26",
         "sources": [
-          "https://en.antaranews.com/news/398650/vietnams-newest-edm-destination-aplus-saigon-debuts-with-star-studded-soft-opening-weekends"
+          "https://en.antaranews.com/news/398650/vietnams-newest-edm-destination-aplus-saigon-debuts-with-star-studded-soft-opening-weekends",
+          "https://gonight.vn/club/aplus-saigon-vo-van-kiet-quan-1/",
+          "https://nightclub.com.vn/en/aplus-saigon"
         ],
         "highlights": [
           "Soft opening từ 17/1/2026 (Dombresky) và 23/1/2026 (Argy)",
@@ -21241,14 +21439,14 @@
       "area": "Quận 1",
       "addr": "12 Trần Hưng Đạo, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh",
       "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "18:00 – 04:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "EDM, House, Hip-hop; DJ thứ Ba đến thứ Bảy",
       "dress": "",
       "desc": "B40 là điểm ăn uống kết hợp giải trí về đêm ở trung tâm Quận 1, TP.HCM. Quán có DJ chơi EDM, house và hip-hop với âm lượng vừa đủ để trò chuyện, xen kẽ các trò chơi tập thể như lô tô, bầu cua. Không gian mang phong cách chợ đêm Việt Nam trong nhà, với biển đèn LED đỏ lớn và dây đèn trang trí. Thực đơn thiên về món Việt, hải sản và món ăn chung để cả nhóm quây quần quanh bàn, có thể hỏi thêm phòng riêng. Phù hợp nhóm bạn, người trẻ và du khách muốn ăn tối rồi ở lại vui chơi.",
       "rating": null,
@@ -21364,7 +21562,15 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/b40-12-14-tran-hung-dao"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://b40.vn",
+          "https://gonight.vn/beer-club/b40-saigon-12-18-tran-hung-dao-quan-1/",
+          "https://vietnamnightlife.com/en/b40-tran-hung-dao-899-16.html"
+        ]
+      }
     },
     {
       "id": 238,
@@ -21495,17 +21701,19 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-15",
+        "checked": "2026-12-26",
         "sources": [
           "https://thedotmagazine.com/from-bali-to-bam-bam-as-head-bartender-agung-satria-shares-his-saigon-guide",
           "https://mia.vn/cam-nang-du-lich/bam-bam-bar-nam-ky-khoi-nghia-21440",
-          "https://tuoitre.vn/sap-nhap-ban-quan-ly-cho-ben-thanh-cho-dan-sinh-va-cho-thai-binh-20250708155224066.htm"
+          "https://tuoitre.vn/sap-nhap-ban-quan-ly-cho-ben-thanh-cho-dan-sinh-va-cho-thai-binh-20250708155224066.htm",
+          "https://vietnamnightlife.com/en/bam-bam-112-16.html"
         ],
         "highlights": [
           "Quầy bar hình hồ bơi vô cực, cây nhiệt đới và nội thất mây tre",
           "Phong cách Bali nhiệt đới, gợi beach club Địa Trung Hải",
           "DJ chơi hip-hop và electronic"
-        ]
+        ],
+        "capacity": 200
       }
     },
     {
@@ -23459,7 +23667,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "EDM, Vinahouse, Hip-hop",
       "dress": "",
       "desc": "CICI Lounge là lounge tại 25 Tạ Hiện, Phường Hàng Buồm, Quận Hoàn Kiếm, Hà Nội. Địa điểm phù hợp với những buổi gặp gỡ, sinh nhật và tụ tập nhóm vào buổi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
@@ -23554,7 +23762,13 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/cici-lounge-25-ta-hien"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://gonight.vn/lounge/cici-lounge-ta-hien-quan-hoan-kiem/"
+        ]
+      }
     },
     {
       "id": 259,
@@ -25647,14 +25861,14 @@
       "area": "Quận 1",
       "addr": "194 Bùi Viện, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh",
       "type": "Club",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "21:00 – 04:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "EDM, VietMix",
       "dress": "",
       "desc": "Hair Of The Dog Club Saigon nằm trong khu phố Tây ở phường Phạm Ngũ Lão, Quận 1. Nhóm bạn định đi theo đêm tiệc nên chốt ngày và số người với tổng đài TopChill trước khi đến.",
       "rating": null,
@@ -25749,7 +25963,14 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/hair-of-the-dog-club-saigon-194-bui-vien"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.vietnamairlines.com/us/en/useful-information/travel-guide/bui-vien-walking-street",
+          "https://www.tripadvisor.ca/Attraction_Review-g293925-d27150168-Reviews-194_Bui_Vi_n_Thanh_ph_H_Chi_Minh-Ho_Chi_Minh_City.html"
+        ]
+      }
     },
     {
       "id": 280,
@@ -33459,7 +33680,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Rock, acoustic, ban nhạc sống thứ Ba, Năm, Bảy",
       "dress": "",
       "desc": "Station Sport Bar là quán bar thể thao ở phường Phạm Ngũ Lão, Quận 1, Sài Gòn, kiểu chỗ vừa xem trận vừa nghe nhạc sống. Một cẩm nang du lịch mô tả quán như góc nhỏ ấm cúng cho người mê rock và mê thể thao giữa khu đi bộ nhộn nhịp. Quán có nhạc rock và acoustic do ban nhạc chơi vào một số buổi trong tuần, kèm các trận bóng chiếu trực tiếp. Cuối tuần thường đông nên nhóm bạn nên đặt chỗ trước.",
       "rating": null,
@@ -33522,7 +33743,7 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-15",
+        "checked": "2026-12-26",
         "sources": [
           "https://www.vietnamairlines.com/us/en/plan-book/travel/travel-guide/bui-vien-walking-street"
         ],
@@ -35978,7 +36199,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Rock'n'Roll, ban nhạc sống từ 21:00",
       "dress": "",
       "desc": "Giữa khu phố Tây ở phường Phạm Ngũ Lão, Quận 1, Waikiki gom hai việc vào một chỗ: ăn và uống. Hàng quán quanh đây quen mở nhạc lớn về đêm, nên hợp với nhóm bạn muốn bữa tối kéo dài sang ly đầu tiên mà không phải di chuyển xa. Đi đông thì nên báo số người với tổng đài TopChill để được xếp chỗ ngồi gần nhau.",
       "rating": null,
@@ -36082,7 +36303,13 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/waikiki-bar-restaurant-222-bui-vien"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.vietnamairlines.com/us/en/plan-book/travel/travel-guide/bui-vien-walking-street"
+        ]
+      }
     },
     {
       "id": 378,
@@ -36251,7 +36478,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Hip-hop",
       "dress": "",
       "desc": "Weeknd Hanoi là club hip-hop ở phường Cửa Nam, Hà Nội, và không liên quan đến ca sĩ The Weeknd. Nhạc chính là hip-hop, R&B và trap.",
       "rating": null,
@@ -36353,7 +36580,11 @@
         "ld": "Th-Su 20:00-03:00"
       },
       "facts": {
-        "openDays": "Thứ Năm – Chủ nhật"
+        "openDays": "Thứ Năm – Chủ nhật",
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.vietnamairlines.com/us/en/plan-book/travel/travel-guide/hanoi-nightclub"
+        ]
       }
     },
     {
@@ -36829,7 +37060,14 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/xu-restaurant-lounge-71-75-hai-ba-trung"
         }
-      ]
+      ],
+      "status": "paused",
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://www.xusaigon.com/"
+        ]
+      }
     },
     {
       "id": 385,
@@ -37414,14 +37652,14 @@
       "area": "Quận 1",
       "addr": "87A Hàm Nghi, Phường Nguyễn Thái Bình, Quận 1, Thành phố Hồ Chí Minh",
       "type": "Lounge",
-      "hours": "18:00 – 02:00",
-      "hoursKnown": false,
+      "hours": "17:30 – 02:00",
+      "hoursKnown": true,
       "price": [
         0,
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "House, Hip-hop, EDM, Amapiano, DJ hằng đêm",
       "dress": "",
       "desc": "Zion nằm trên tầng 14 của một tòa nhà ở Quận 1, nên view là thứ khách nhắc tới nhiều nhất: từ khu ghế thư giãn nhìn thấy tháp Bitexco, sông Sài Gòn, Thủ Thiêm và cả mái đỏ chợ Bến Thành, đẹp nhất lúc hoàng hôn khi đèn thành phố bắt đầu lên. Đây là sân thượng mở có chỗ ngồi thoải mái lẫn bàn ăn kín đáo, khu ghế cao dành cho nhóm gọi chai hoặc shisha. DJ chơi các bản mới và set mix riêng, quán có chương trình định kỳ như Mellow Dusk (house vào giờ hoàng hôn) và đêm ladies' night thứ Tư. Phần đồ ăn được báo mô tả là sáng tạo, hợp để tụ tập bạn bè. Dịp Giáng sinh quán còn dựng cả máy tạo tuyết.",
       "rating": null,
@@ -37527,9 +37765,12 @@
         }
       ],
       "facts": {
-        "checked": "2026-12-15",
+        "checked": "2026-12-26",
         "sources": [
-          "https://saigoneer.com/eat-drink/27941-savoring-the-spectacular-views-from-zion-sky-lounge-dining"
+          "https://saigoneer.com/eat-drink/27941-savoring-the-spectacular-views-from-zion-sky-lounge-dining",
+          "https://zionrooftopclub.com/",
+          "https://vietcetera.com/vn/mua-he-diu-mat-khoi-dong-tu-mot-ly-cocktail-tai-zion",
+          "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/zion-sky-lounge-and-dining"
         ],
         "highlights": [
           "Tầng 14, sân thượng mở nhìn Bitexco, sông Sài Gòn, Thủ Thiêm, chợ Bến Thành",
@@ -37553,7 +37794,7 @@
         0
       ],
       "priceKnown": false,
-      "music": "",
+      "music": "Nhạc sống tối thứ Tư và Chủ nhật",
       "dress": "",
       "desc": "Zodiac - Mixology And Wine là club tại 13 Đặng Dung, Phường Quán Thánh, Quận Ba Đình, Hà Nội. Địa điểm phù hợp với nhóm bạn muốn trải nghiệm âm nhạc, không khí sôi động và đặt bàn đi chơi tối. Gọi tổng đài TopChill để giữ bàn và xác nhận giờ mở cửa, lịch nhạc cùng mức chi hiện tại trước khi đến.",
       "rating": null,
@@ -37666,7 +37907,13 @@
           "credit": "9Life",
           "source": "https://www.9life.com.vn/products/zodiac-mixology-and-wine-13-dang-dung"
         }
-      ]
+      ],
+      "facts": {
+        "checked": "2026-12-26",
+        "sources": [
+          "https://vietcetera.com/vn/vietnam-bar-week-2022-5-quan-bar-cho-ban-doi-gio-o-ha-noi"
+        ]
+      }
     }
   ],
   "ktv": [

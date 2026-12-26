@@ -24,7 +24,7 @@ Biển đề chữ "whisky" chưa chắc bên trong đã có nhiều whisky. Vì
 | [Angelina](/bar/angelina-sofitel-legend-metropole/) | Hoàn Kiếm | Hơn 200 loại, có lounge whisky và xì gà | Quầy bar 11:00 – 01:00 |
 | The Hudson Rooms | Hoàn Kiếm | Khoảng 200 nhãn | T2 – T5 từ 17:30, T6 – CN từ 11:30, đến 00:00 |
 | The 371 Bar | Phố cổ | Hơn 200 loại (theo Wanderlog) | 20:00 – 00:00, thứ Năm đến thứ Bảy theo Wanderlog, cần gọi lại |
-| [The Alchemist](/bar/the-alchemist-cocktail-bar/) | Hoàn Kiếm | Hợp người thích whisky, chưa rõ số loại | Từ 18:00, nên gọi hỏi lại |
+| [The Alchemist](/bar/the-alchemist-cocktail-bar/) | Hoàn Kiếm | Hợp người thích whisky, chưa rõ số loại | 19:00 – 01:00 |
 | [The Astro](/bar/the-astro-ha-noi-whisky-va-cocktail-bar/) | Ba Đình | Chưa rõ, xin menu trước | Gọi hỏi |
 
 Nguồn (xem lại ngày 25/12/2026): [trang Angelina của khách sạn](https://www.sofitel-legend-metropole-hanoi.com/dining/angelina/), [Asia Bars](https://www.asia-bars.com/?p=86385) và [Wanderlog](https://wanderlog.com/place/details/1077465).

@@ -37,7 +37,7 @@ Xem thêm [cocktail bar Sài Gòn](/cocktail-bar-sai-gon/) và bài [bar Sài G�
 
 ### Dot Bar Drinkery & Kitchen
 
-[Dot Bar](/bar/dot-bar-drinkery-va-kitchen/) đã chuyển về tầng 3 ở Quận 1, theo đuổi cocktail cân bằng, nhiều công thức lấy cảm hứng hương vị Việt, kèm món nhẹ. Có tên trong **Tatler Best 20 Bars Việt Nam 2025**.
+[Dot Bar](/bar/dot-bar-drinkery-va-kitchen/) đã trở về địa điểm cũ trên đường Lý Tự Trọng, Quận 1, theo đuổi cocktail cân bằng, nhiều công thức lấy cảm hứng hương vị Việt, kèm món nhẹ. Có tên trong **Tatler Best 20 Bars Việt Nam 2025**.
 
 - Mức chi tham khảo: từ 350.000đ/người
 
