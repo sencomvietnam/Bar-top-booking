@@ -62,7 +62,7 @@ Mức chi là TopChill ước tính, không phải bảng giá của quán, nên
 
 Mình khuyên đừng ép cả hai quán vào một đêm. Hai quán ở hai khu khác nhau, mà quán nào cũng đáng ngồi lâu hơn một ly, nên có hai tối thì chia mỗi tối một quán. Chỉ có một tối, bạn cứ chọn quán gần chỗ mình đang ở, rồi gọi xác nhận bàn trước khi đi.
 
-Còn phân vân giữa hai khu, bạn đọc [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/) và [bar Hồ Tây](/blog/bar-ho-tay/). Bài [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) và trang [bar Hà Nội](/bar-ha-noi/) có thêm quán khác để so.
+Còn phân vân giữa hai khu, bạn đọc [bar phố cổ Hà Nội](/blog/bar-pho-co-ha-noi/) và [bar Hồ Tây](/blog/bar-ho-tay/). Bài [cách chọn cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) và trang [bar Hà Nội](/bar-ha-noi/) có thêm quán khác để so.
 
 ## Mẫu tin nhắn đặt bàn
 

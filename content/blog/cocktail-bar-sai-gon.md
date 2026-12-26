@@ -1,7 +1,7 @@
 ---
-title: "Cocktail bar Sài Gòn: 9 quán cocktail ngon Quận 1"
+title: "Cách chọn cocktail bar Sài Gòn: so 9 quán theo kiểu ngồi"
 description: "Cocktail bar Sài Gòn nào ngon? STIR, The Enigma Mansion, Dot Bar, Madam Kew, Snuffbox, Firkin… 9 quán Quận 1, Thảo Điền kèm khu vực, mức chi tham khảo."
-keyword: "cocktail bar sài gòn"
+keyword: "cách chọn cocktail bar sài gòn"
 date: 2026-11-29
 updated: 2026-12-25
 cover: /img/bars/sg/181-the-enigma-mansion/the-enigma-mansion-cocktail-bar-sai-gon-khong-gian-01-topchill.webp

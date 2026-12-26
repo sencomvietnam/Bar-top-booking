@@ -1,7 +1,7 @@
 ---
-title: "Cocktail bar Đà Lạt: 5 quán cocktail chill, speakeasy ẩn"
+title: "Cách chọn cocktail bar Đà Lạt: so 5 quán, từ speakeasy tới hẹn hò"
 description: "Cocktail bar Đà Lạt nào chill? Gemination, On The Rocks, Fox's Den, The Balcony, Woody: cocktail nông sản Đà Lạt, speakeasy ẩn."
-keyword: "cocktail bar đà lạt"
+keyword: "cách chọn cocktail bar đà lạt"
 date: 2026-11-30
 updated: 2026-12-24
 cover: /img/bars/dl/47-on-the-rocks-cocktail-bar/on-the-rocks-cocktail-bar-cocktail-bar-da-lat-khong-gian-01-topchill.webp

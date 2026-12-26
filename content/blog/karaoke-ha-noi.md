@@ -1,7 +1,7 @@
 ---
-title: "Karaoke Hà Nội: quán hát đẹp, phòng VIP, đặt không cọc"
+title: "Kinh nghiệm đặt phòng karaoke Hà Nội: chọn quán, phòng VIP"
 description: "Karaoke Hà Nội nào đẹp? Sing KTV Thái Thịnh, Tố Hữu, Karaoke Level, London Hà Đông, Top One, Kenz, Golden Crown… phòng VIP, quán mở 24/7, đặt phòng không cọc."
-keyword: "karaoke hà nội"
+keyword: "kinh nghiệm đặt phòng karaoke hà nội"
 date: 2026-11-30
 updated: 2026-12-25
 cover: /img/ktv/karaoke-kenz-club/karaoke-kenz-club-khong-gian-karaoke-ha-noi-topchill.webp

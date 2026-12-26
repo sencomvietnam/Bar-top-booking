@@ -1,7 +1,7 @@
 ---
-title: "Bar Sài Gòn: 15 rooftop, speakeasy, jazz bar nên đi"
+title: "Kinh nghiệm đi bar Sài Gòn: chọn khu, 15 quán gợi ý theo gu"
 description: "Bar Sài Gòn nào đáng đi? 15 rooftop, lounge Landmark 81, speakeasy, jazz bar và club Quận 1 kèm địa chỉ, mức chi, đặt bàn không cần cọc."
-keyword: "bar sài gòn"
+keyword: "kinh nghiệm đi bar sài gòn"
 date: 2026-11-14
 updated: 2026-12-25
 cover: /img/bars/sg/174-saigon-saigon-rooftop-bar/saigon-saigon-rooftop-bar-rooftop-sai-gon-khong-gian-01-topchill.webp

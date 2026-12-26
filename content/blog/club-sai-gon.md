@@ -1,7 +1,7 @@
 ---
-title: "Club Sài Gòn: 9 club, lounge quẩy đêm Quận 1 nên đi"
+title: "Kinh nghiệm đi club Sài Gòn: chọn quán theo dòng nhạc, giờ mở"
 description: "Club Sài Gòn nào đáng đi? 9 club, lounge Quận 1, Quận 3: Canalis, Khu 13, CINÉ, D-Rave, Weeknd… kèm địa chỉ, giờ mở cửa, thể loại nhạc, đặt bàn không cọc."
-keyword: "club sài gòn"
+keyword: "kinh nghiệm đi club sài gòn"
 date: 2026-11-17
 updated: 2026-12-25
 cover: /img/bars/sg/218-d-rave-club-sgn/d-rave-club-sgn-club-sai-gon-khong-gian-01-topchill.webp

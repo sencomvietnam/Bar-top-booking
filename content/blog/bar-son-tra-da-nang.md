@@ -19,7 +19,7 @@ Tối nay bạn tìm chỗ ngồi phía bãi biển Mỹ Khê. Đừng hỏi "qu
 
 ## Sơn Trà khác Hải Châu ở điểm nào?
 
-Quán ở Sơn Trà bán tầm nhìn ra biển, nên cách chọn khác hẳn khu Hải Châu. Ở Sơn Trà, chọn theo tầm nhìn và kiểu ngồi: tầng cao ngắm biển, hồ bơi vô cực hay chân chạm cát. Hải Châu thì chọn theo gu nhạc và nhóm đi cùng, khu đó đọc riêng ở [bar Đà Nẵng](/blog/bar-da-nang/).
+Quán ở Sơn Trà bán tầm nhìn ra biển, nên cách chọn khác hẳn khu Hải Châu. Ở Sơn Trà, chọn theo tầm nhìn và kiểu ngồi: tầng cao ngắm biển, hồ bơi vô cực hay chân chạm cát. Hải Châu thì chọn theo gu nhạc và nhóm đi cùng, khu đó đọc riêng ở [kinh nghiệm đi bar Đà Nẵng](/blog/bar-da-nang/).
 
 Danh sách đầy đủ nằm ở trang [bar Đà Nẵng](/bar-da-nang/); ở đây chỉ để bạn khoanh còn một hai quán.
 

@@ -1,7 +1,7 @@
 ---
-title: "Club Hà Nội: 6 club, lounge quẩy đêm hồ Trúc Bạch, phố cổ"
+title: "Kinh nghiệm đi club Hà Nội: Trúc Bạch hay phố cổ, so 6 quán"
 description: "Club Hà Nội nào đáng đi? APLUS, 1900 Le Théâtre, Hero Club, Track 42, Maxx, Cosmos kèm khu vực Trúc Bạch, phố cổ, gu nhạc, giờ mở cửa, đặt bàn không cọc."
-keyword: "club hà nội"
+keyword: "kinh nghiệm đi club hà nội"
 date: 2026-11-18
 updated: 2026-12-25
 cover: /img/bars/hn/93-hero-club/hero-club-club-ha-noi-khong-gian-07-topchill.webp

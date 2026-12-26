@@ -1,7 +1,7 @@
 ---
-title: "Beach club Phú Quốc: 5 quán ven biển ngắm hoàng hôn"
+title: "Kinh nghiệm đi beach club Phú Quốc: so 5 quán, vé, mức chi"
 description: "Beach club Phú Quốc nào đáng đi? Sailing Club hồ bơi vô cực, Sunset Sanato, OCSEN múa lửa, Sunset Beach Bar, Sim Bar Bãi Dài: giờ mở cửa, vé, mức chi."
-keyword: "beach club phú quốc"
+keyword: "kinh nghiệm đi beach club phú quốc"
 date: 2026-12-07
 updated: 2026-12-25
 cover: /img/bars/pq/143-sailing-club-phu-quoc/sailing-club-phu-quoc-beach-club-phu-quoc-khong-gian-01-topchill.webp

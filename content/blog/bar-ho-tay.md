@@ -66,7 +66,7 @@ Xem thêm [rooftop bar Hà Nội](/rooftop-bar-ha-noi/).
 
 - Mức chi tham khảo: từ 350.000đ/người
 
-Xem thêm [cocktail bar Hà Nội](/blog/cocktail-bar-ha-noi/) và [bia thủ công](/blog/bia-thu-cong-craft-beer/).
+Xem thêm [cocktail bar Hà Nội](/cocktail-bar-ha-noi/) và [bia thủ công](/blog/bia-thu-cong-craft-beer/).
 
 ## Club phố Yên Phụ
 

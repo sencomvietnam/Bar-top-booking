@@ -1,7 +1,7 @@
 ---
-title: "Club Cần Thơ: 3 club, beer club Ninh Kiều đi đêm"
+title: "Kinh nghiệm đi club Cần Thơ: so 3 quán có ca sĩ, DJ"
 description: "Club Cần Thơ nào vui? 777 Club có ca sĩ, vũ đoàn, XK Club có DJ, Knight Beer Club cho nhóm ngồi bàn: khu vực, mức chi, cách đặt bàn."
-keyword: "club cần thơ"
+keyword: "kinh nghiệm đi club cần thơ"
 date: 2026-12-06
 updated: 2026-12-25
 cover: /img/bars/ct/30-777-club/777-club-club-can-tho-khong-gian-08-topchill.webp

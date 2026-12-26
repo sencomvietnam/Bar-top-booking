@@ -70,7 +70,7 @@ Nghỉ ở phía này, hỏi [Times Corner Sky Bar](/bar/times-corner-sky-bar/) 
 
 Mùng 3 là thứ Hai, hợp nhóm chỉ muốn ngồi yên ngắm hoàng hôn trên rooftop. Đi với người lớn tuổi hoặc trẻ nhỏ, chọn chỗ thoáng ban ngày như skybar, hoặc pub có khu trẻ em.
 
-Muốn so thêm beach club, đọc [beach club Phú Quốc](/blog/beach-club-phu-quoc/). Danh sách đủ các quán nằm ở trang [bar Phú Quốc](/bar-phu-quoc/).
+Muốn so thêm beach club, đọc [kinh nghiệm đi beach club Phú Quốc](/blog/beach-club-phu-quoc/). Danh sách đủ các quán nằm ở trang [bar Phú Quốc](/bar-phu-quoc/).
 
 :::cta
 Giữ bàn dịp Tết ở Phú Quốc

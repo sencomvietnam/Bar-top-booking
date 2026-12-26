@@ -1,7 +1,7 @@
 ---
-title: "Club Huế: 5 quán bar nhạc sàn khu phố Tây đi đêm"
+title: "Kinh nghiệm đi club Huế: so 5 quán nhạc sàn, giờ mở, mức chi"
 description: "Club Huế nào vui? Đông Bar DJ EDM, house, Brown Eyes mở đến 3h, Asta The Club, Xà Bần Bar, New DTV Bar: khu vực, giờ mở cửa, mức chi."
-keyword: "club huế"
+keyword: "kinh nghiệm đi club huế"
 date: 2026-12-07
 updated: 2026-12-25
 cover: /img/bars/hue/111-dong-bar/dong-bar-club-hue-khong-gian-01-topchill.webp

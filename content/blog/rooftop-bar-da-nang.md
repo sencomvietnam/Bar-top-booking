@@ -1,7 +1,7 @@
 ---
-title: "Rooftop bar Đà Nẵng: 6 sky bar view sông Hàn, biển Mỹ Khê"
+title: "Kinh nghiệm đi rooftop Đà Nẵng: view sông Hàn hay view biển?"
 description: "Rooftop bar Đà Nẵng nào view đẹp? 6 sky bar nhìn sông Hàn, cầu Rồng, biển Mỹ Khê, có hồ bơi vô cực: Sky36, Horizon, Brilliant, Sky 21 kèm giờ mở cửa, mức chi."
-keyword: "rooftop bar đà nẵng"
+keyword: "kinh nghiệm đi rooftop đà nẵng"
 date: 2026-11-28
 updated: 2026-12-25
 cover: /img/bars/dn/57-horizon-bar/horizon-bar-rooftop-da-nang-khong-gian-01-topchill.webp

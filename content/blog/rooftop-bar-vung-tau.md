@@ -1,7 +1,7 @@
 ---
-title: "Rooftop bar Vũng Tàu: 3 sky bar view biển ngắm hoàng hôn"
+title: "Kinh nghiệm đi rooftop Vũng Tàu: so 3 quán view biển"
 description: "Rooftop bar Vũng Tàu nào view đẹp? OASKY tầng 36, Breeze tầng 20 hồ bơi vô cực, On The Top Bar cạnh hồ bơi ở Bãi Sau, kèm giờ mở cửa, mức chi."
-keyword: "rooftop bar vũng tàu"
+keyword: "kinh nghiệm đi rooftop vũng tàu"
 date: 2026-11-30
 updated: 2026-12-25
 cover: /img/bars/vt/194-oasky-restaurant-lounge/oasky-restaurant-lounge-rooftop-vung-tau-khong-gian-01-topchill.webp

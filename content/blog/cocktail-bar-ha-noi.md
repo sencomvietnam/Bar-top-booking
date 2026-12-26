@@ -1,8 +1,7 @@
 ---
-title: "Cocktail bar Hà Nội nào đáng thử? 7 quán từ phố cổ đến Tây Hồ"
-seoTitle: "Cocktail bar Hà Nội: 7 quán phố cổ, Tây Hồ và giá mỗi ly"
+title: "Cách chọn cocktail bar Hà Nội: so 7 quán và giá mỗi ly"
 description: "Cocktail bar Hà Nội nào ngon? 7 quán cocktail ở phố cổ và Tây Hồ: Nê, Workshop14, The Haflington, Polite & Co… kèm ly nên gọi, giá mỗi ly, mức chi."
-keyword: "cocktail bar hà nội"
+keyword: "cách chọn cocktail bar hà nội"
 date: 2026-11-21
 updated: 2026-12-25
 cover: /img/bars/hn/80-ne-cocktail-bar/ne-cocktail-bar-cocktail-bar-ha-noi-khong-gian-01-topchill.webp

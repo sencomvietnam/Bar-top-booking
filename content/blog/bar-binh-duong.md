@@ -1,7 +1,7 @@
 ---
-title: "Bar Bình Dương: 7 lounge, pub, cocktail bar nên đi"
+title: "Kinh nghiệm đi bar Bình Dương: chọn khu, 7 quán gợi ý"
 description: "Bar Bình Dương nào đáng đi? 7 lounge, pub, cocktail bar ở Thủ Dầu Một, Thuận An, Dĩ An kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
-keyword: "bar bình dương"
+keyword: "kinh nghiệm đi bar bình dương"
 date: 2026-11-15
 updated: 2026-12-24
 cover: /img/bars/bd/21-vita-club/vita-club-lounge-binh-duong-khong-gian-01-topchill.webp

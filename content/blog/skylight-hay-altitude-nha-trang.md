@@ -64,7 +64,7 @@ Còn Altitude, trang khách sạn không nói có thu vé vào cửa hay không.
 
 Giờ trong bảng là giờ thường lệ, không thay được lịch lễ. Đêm 31/12/2026, hỏi chương trình đếm ngược và mấy giờ quán nhận khách. Đi tối 1/1/2027 là một buổi khác, nói rõ ngay từ đầu. Pháo hoa cũng đừng tự đoán là có, hay nhìn được từ bàn.
 
-Phân vân thêm quán khác, xem [bar Nha Trang](/bar-nha-trang/), [rooftop bar Nha Trang](/blog/rooftop-bar-nha-trang/) và [countdown Nha Trang](/blog/countdown-nha-trang/).
+Phân vân thêm quán khác, xem [bar Nha Trang](/bar-nha-trang/), [rooftop bar Nha Trang](/rooftop-bar-nha-trang/) và [countdown Nha Trang](/blog/countdown-nha-trang/).
 
 ## Mẫu hỏi để quyết định giữa hai quán
 

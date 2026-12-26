@@ -1,7 +1,7 @@
 ---
-title: "Club Hạ Long: 4 club Bãi Cháy, Yết Kiêu cho đêm quẩy"
+title: "Kinh nghiệm đi club Hạ Long: so 4 quán, giờ mở, mức chi"
 description: "Club Hạ Long nào đáng đi? H Club 1.200 khách, New Hạ Long Club 1.500 khách, Pirates Club chủ đề tàu cướp biển, New Square Bar: khu vực, giờ mở cửa, mức chi."
-keyword: "club hạ long"
+keyword: "kinh nghiệm đi club hạ long"
 date: 2026-12-04
 updated: 2026-12-25
 cover: /img/bars/ql/162-new-club/new-ha-long-club-club-ha-long-khong-gian-07-topchill.webp

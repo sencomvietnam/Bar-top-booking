@@ -73,7 +73,7 @@ Gọi 0838 000 222 hoặc để lại số, tổng đài TopChill giữ bàn gi�
 
 Chiều muộn, bạn ra Chill Beach Bar uống bia thủ công và nghe acoustic. Tối đến, cả nhóm còn muốn vui thêm thì chuyển sang Pirates Club nếu hôm đó quán có tiệc, hoặc qua Sixteen Saloon ngồi quầy gỗ kiểu pub. Khuya rồi mà chỉ muốn một ly yên tĩnh, bạn sang Love Drunkery ở Hồng Gai.
 
-Đang ở gần phố đi bộ, bạn xem thêm [bar phố cổ Bãi Cháy](/blog/bar-pho-co-bai-chay/). Còn định quẩy khuya, đọc bài [club Hạ Long](/blog/club-ha-long/).
+Đang ở gần phố đi bộ, bạn xem thêm [bar phố cổ Bãi Cháy](/blog/bar-pho-co-bai-chay/). Còn định quẩy khuya, đọc bài [kinh nghiệm đi club Hạ Long](/blog/club-ha-long/).
 
 ## Kinh nghiệm đi pub Hạ Long
 

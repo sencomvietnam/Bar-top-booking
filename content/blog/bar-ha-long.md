@@ -1,7 +1,7 @@
 ---
-title: "Bar Hạ Long: 9 quán beach club, rooftop, club, pub nên ghé"
+title: "Kinh nghiệm đi bar Hạ Long: chọn beach club, rooftop hay club?"
 description: "Bar Hạ Long nào đáng đi? 9 quán beach club, rooftop ngắm vịnh, club, pub ở Bãi Cháy, Hồng Gai kèm địa chỉ, mức chi tham khảo và cách đặt bàn không cần cọc."
-keyword: "bar hạ long"
+keyword: "kinh nghiệm đi bar hạ long"
 date: 2026-11-06
 updated: 2026-12-25
 cover: /img/bars/ql/160-on-the-rocks/on-the-rocks-rooftop-ha-long-khong-gian-03-topchill.webp
@@ -77,7 +77,7 @@ Mấy người bạn muốn uống bia, trò chuyện và nghe nhạc buổi t�
 
 [Love Drunkery Cocktail Bar](/bar/love-drunkery-cocktail-bar/) ở khu Hồng Gai có ghế ngồi êm, không gian ấm cúng và mở cửa đến khuya. Hai người hoặc một nhóm nhỏ muốn ngồi riêng tư sẽ thích chỗ này. Mức chi từ 300.000đ/người.
 
-Ở Bãi Cháy còn có [Pirates Club](/bar/pirates-club/), quán trang trí như một con tàu cướp biển, có đêm tiệc theo chủ đề và biểu diễn trực tiếp. Phía phường Cao Thắng, bạn có thể hỏi [The Room Mixology](/bar/the-room-mixology/). Còn đang phân vân giữa các club, bạn đọc bài [club Hạ Long](/blog/club-ha-long/).
+Ở Bãi Cháy còn có [Pirates Club](/bar/pirates-club/), quán trang trí như một con tàu cướp biển, có đêm tiệc theo chủ đề và biểu diễn trực tiếp. Phía phường Cao Thắng, bạn có thể hỏi [The Room Mixology](/bar/the-room-mixology/). Còn đang phân vân giữa các club, bạn đọc bài [kinh nghiệm đi club Hạ Long](/blog/club-ha-long/).
 
 ## So sánh nhanh bar Hạ Long
 

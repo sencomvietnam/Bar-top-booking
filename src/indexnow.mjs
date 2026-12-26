@@ -45,7 +45,8 @@ function readBlobs(specs) {
 
 let urls = [];
 if (args[0] === 'all') {
-  const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+  // sitemap.xml là mục lục; địa chỉ trang nằm trong các tệp sitemap-*.xml
+  const sm = fs.readdirSync(ROOT).filter(f => /^sitemap-[a-z-]+\.xml$/.test(f)).map(f => fs.readFileSync(path.join(ROOT, f), 'utf8')).join('\n');
   urls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 } else if (args[0] === '--git') {
   const [a, b] = [args[1] || 'HEAD~1', args[2] || 'HEAD'];

@@ -70,7 +70,7 @@ Mấy ví dụ dưới đây là TopChill tự tính từ mức chi tham khảo,
 - **Chia phần với bạn bè.** Gọi vài ly, nhờ quán chia ra ly nhỏ nếu quán đồng ý, để mỗi người có ly riêng thay vì chuyền nhau một ly.
 - **Xen nước lọc.** Vừa đỡ say vừa đỡ tốn.
 
-Muốn xem danh sách đầy đủ hơn, mở bài [bar Đà Nẵng](/blog/bar-da-nang/), bài [cocktail bar Đà Nẵng](/blog/cocktail-bar-da-nang/) hoặc trang [bar Đà Nẵng](/bar-da-nang/).
+Muốn xem danh sách đầy đủ hơn, mở bài [kinh nghiệm đi bar Đà Nẵng](/blog/bar-da-nang/), bài [cách chọn cocktail bar Đà Nẵng](/blog/cocktail-bar-da-nang/) hoặc trang [bar Đà Nẵng](/bar-da-nang/).
 
 :::cta
 Đặt bàn bar Đà Nẵng tối nay

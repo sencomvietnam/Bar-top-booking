@@ -54,7 +54,7 @@ Gọi quán khách sạn, hỏi bốn việc: ngày bạn chọn quán có mở 
 
 Quán nhỏ độc lập hơn, nên cứ hỏi thẳng chủ quán: đúng ngày nào mở, giờ mấy, tối đó có nhạc sống như thường lệ không, số chỗ có bị giới hạn không. Lịch nhạc ngày thường chưa chắc áp dụng cho ngày Tết.
 
-Xem thêm quán ở [bar Hà Nội](/bar-ha-noi/) và [rooftop bar Hà Nội](/blog/rooftop-bar-ha-noi/). Đi biển dịp Tết, cách kiểm lịch ở [Đà Nẵng](/blog/bar-mo-tet-da-nang-2027/).
+Xem thêm quán ở [bar Hà Nội](/bar-ha-noi/) và [rooftop bar Hà Nội](/rooftop-bar-ha-noi/). Đi biển dịp Tết, cách kiểm lịch ở [Đà Nẵng](/blog/bar-mo-tet-da-nang-2027/).
 
 ## Phụ thu, menu và giữ bàn
 

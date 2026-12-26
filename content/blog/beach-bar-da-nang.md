@@ -13,11 +13,11 @@ author: "Ban biên tập TopChill"
 ---
 Chiều ngồi ghế trên cát ngắm sóng, tối nghe nhạc sống, DJ hoặc xem múa lửa: đó là lý do người ta tìm **beach bar Đà Nẵng**. Các quán trải dọc **trục Võ Nguyên Giáp – Trường Sa**, từ biển Mỹ Khê (Sơn Trà) xuống Non Nước (Ngũ Hành Sơn). Dưới đây là các beach bar và quán gần biển, kèm khu vực, giờ mở cửa và mức chi tham khảo.
 
-Danh sách đầy đủ nằm ở [bar Đà Nẵng](/bar-da-nang/) hoặc bài tổng hợp [bar Đà Nẵng](/blog/bar-da-nang/).
+Danh sách đầy đủ nằm ở [bar Đà Nẵng](/bar-da-nang/) hoặc bài tổng hợp [kinh nghiệm đi bar Đà Nẵng](/blog/bar-da-nang/).
 
 ## Beach bar khác rooftop và club thế nào?
 
-Beach bar ngồi trên cát hoặc sát bãi, không khí thoải mái, mở từ chiều. Chỗ này hợp ngắm biển, chụp ảnh, tụ tập nhẹ. Ngắm thành phố và sông Hàn từ trên cao là việc của [rooftop bar Đà Nẵng](/blog/rooftop-bar-da-nang/), nhạc sàn tới khuya là chuyện của [club Đà Nẵng](/blog/club-da-nang/). Chưa rõ beach club khác gì, đọc [beach club là gì](/blog/beach-club-viet-nam/).
+Beach bar ngồi trên cát hoặc sát bãi, không khí thoải mái, mở từ chiều. Chỗ này hợp ngắm biển, chụp ảnh, tụ tập nhẹ. Ngắm thành phố và sông Hàn từ trên cao là việc của [rooftop bar Đà Nẵng](/rooftop-bar-da-nang/), nhạc sàn tới khuya là chuyện của [club Đà Nẵng](/club-da-nang/). Chưa rõ beach club khác gì, đọc [beach club là gì](/blog/beach-club-viet-nam/).
 
 ## 3 beach bar Đà Nẵng nên đi
 

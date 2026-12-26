@@ -1,7 +1,7 @@
 ---
-title: "Rooftop bar Nha Trang: 4 sky bar view vịnh, phố biển"
+title: "Kinh nghiệm đi rooftop Nha Trang: so 4 quán view vịnh"
 description: "Rooftop bar Nha Trang nào view đẹp? Skylight tầng 43–45, Altitude Sheraton, Riviera, Aqualine nhìn vịnh Nha Trang, kèm tầng cao, giờ mở cửa, mức chi."
-keyword: "rooftop bar nha trang"
+keyword: "kinh nghiệm đi rooftop nha trang"
 date: 2026-11-29
 updated: 2026-12-25
 cover: /img/bars/nt/125-altitude-rooftop-bar/altitude-rooftop-bar-rooftop-nha-trang-khong-gian-01-topchill.webp
