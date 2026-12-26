@@ -1,0 +1,32 @@
+# Chỉ để thử trên bản fork: đóng gói như GitHub Pages rồi so danh sách tệp. Không đăng web.
+name: Thu dong goi Pages
+on:
+  push:
+    branches: [thu-chi-phuc-vu-2612]
+permissions:
+  contents: read
+jobs:
+  dong-goi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Đóng gói như Pages
+        uses: actions/jekyll-build-pages@v1
+        with: { source: ./, destination: ./_site }
+      - run: |
+          git -c core.quotepath=off ls-files -z | xargs -0 sha256sum | sed 's/  /\t/' | sort -k2 > truoc.tsv
+          (cd _site && find . -type f -printf '%P\0' | xargs -0 sha256sum | sed 's/  /\t/' | sort -k2) > sau.tsv
+          du -sm _site; wc -l truoc.tsv sau.tsv
+      - uses: actions/upload-artifact@v4
+        with: { name: dong-goi, path: "*.tsv" }
+  dung:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install --no-audit --no-fund
+      - run: OUT_DIR=dist node src/build.mjs
+      - run: (cd dist && find . -type f -printf '%P\0' | xargs -0 sha256sum | sed 's/  /\t/' | sort -k2) > dung.tsv; wc -l dung.tsv
+      - uses: actions/upload-artifact@v4
+        with: { name: dung, path: dung.tsv }
